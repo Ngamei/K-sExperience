@@ -29,6 +29,10 @@ Local harness change: `supabase/local/grants.sql` no longer runs `grant execute 
 
 Not verified here: 0018 on hosted Supabase (applies on merge to `main`; runbook check in `docs/STAGING_RUNBOOK.md`); KEX-01 retest by Codex in the role matrix (S5-B4).
 
+## D89 follow-up — 2 held dish photos added after PO licence check (2026-11-29, branch `claude/dish-photos-held-2`)
+
+Thịt kho trứng (Flickr, CC BY 2.0, Huyzee Vu) and bánh flan (Pexels License, Võ Văn Tiến): PO opened both source pages and confirmed licence + style. `npm run data:dish-photos` → 2 added (87/180). `tests/integration/data-integrity.test.ts` photo guard is now an explicit allow-list (CC/PD from Commons or Flickr; Pexels License only for pexels.com). `npm run qa` ✅ (221 unit/integration · e2e 125 + 1 skipped · auth 62 · modules 62); `npm run test:db` ✅ ALL DB TESTS PASSED.
+
 ## D89 — dish photos from PO package PHOTOS-131 (2026-11-29, branch `claude/dish-photos-131`)
 
 | # | Check | Result |

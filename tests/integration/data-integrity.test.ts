@@ -113,9 +113,14 @@ describe("HCMC establishments", () => {
     const withPhotos = catalogue.dishes.filter((d: { photos: unknown[] }) => d.photos.length);
     expect(withPhotos.length).toBeGreaterThan(30);
     for (const d of withPhotos) for (const p of d.photos) {
-      expect(p.license, d.id).toMatch(/CC|Public domain|CC0/i);
       expect(p.credit).toBeTruthy();
-      expect(p.sourceUrl).toMatch(/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+      // Allow-list (D89): CC / public-domain photos from Wikimedia Commons or Flickr; the Pexels License only for a
+      // pexels.com source. Any other licence or host fails.
+      if (/^https:\/\/www\.pexels\.com\/photo\//.test(p.sourceUrl)) expect(p.license, d.id).toBe("Pexels License");
+      else {
+        expect(p.license, d.id).toMatch(/CC|Public domain|CC0/i);
+        expect(p.sourceUrl, d.id).toMatch(/^https:\/\/(commons\.wikimedia\.org\/wiki\/File:|www\.flickr\.com\/photos\/)/);
+      }
     }
   });
   it("rejects a point outside HCMC (Hà Nội)", () => {
