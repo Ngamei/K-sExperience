@@ -179,6 +179,11 @@ headless Chromium (Playwright 1.63) with SwiftShader WebGL._ The exact commit is
 - CC-CAT-001 intake dry run + `--apply`: matched `banh-troi-banh-chay` by id (renamed Bánh chay; photo kept), added `banh-troi` → 181 dishes, no orphan links.
 - New `tests/unit/maps-search.test.ts` (every term belongs to a dish and is shorter than its name; fallback to the Vietnamese name) and e2e `priority-journey.spec.ts` › "Google Maps search uses the shorter search term" (href for ba-khia-muoi-rach-goc = "Ba khía, Hồ Chí Minh"; bún bò Huế unchanged).
 - `npm run qa` → **exit 0**: vitest 30 files / 223 tests, e2e 127, e2e-auth 62, e2e-modules 62. `npm run test:db` → ALL DB TESTS PASSED (parity 181 dishes).
+## 2026-11-29 · PO-GMAPS-003 (13 held-back Google Maps venues)
+
+- 13 source-listed rows from `ks-google-maps-24-dishes-venues.csv` that PO-GMAPS-002 skipped. Pins re-read from each Google Maps place page (name and address matched the research).
+- `npm run intake` dry run 13 accepted / 0 rejected; `--apply` OK. Regenerated: db:seed-sql (180 dishes / 544 restaurants / 549 links), data:report (0 possible duplicates), data:coverage, data:experiences, data:what-to-eat (61/180), data:food-coverage (0 = 119 · 1–4 = 32 · 5+ = 29), data:gaps, data:profile-completeness, data:neighbourhoods, exchange:export.
+- **Not run:** `npm run qa`, `data:validate`, `test:db` — the session had no npm registry access or Linux platform binaries (vitest/next/esbuild). Run `npm run qa` before merging.
 
 ## 2026-11-29 · PO-GMAPS-002 (Google Maps venues for 24 dishes)
 

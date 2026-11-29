@@ -1,0 +1,301 @@
+{
+  "batchId": "PO-GMAPS-003",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "product-owner",
+  "researchedOn": "2026-11-29",
+  "method": "Follow-up to PO-GMAPS-002: the 13 source-listed Google Maps venues from the same 24-dish research that were held back because their Google Maps address has no house number (street, market or plus code only), plus one temporarily closed listing kept as a closure record. Each venue was re-opened on Google Maps by name + address; the exact pin is taken from the place URL (!3d/!4d) and the listing's address was checked against the research. Ratings, review counts, phone numbers, hours, websites and prices are not imported (D79).",
+  "venues": [
+    {
+      "name": "Chả cá lã vọng",
+      "address": "Phố Chả Cá/14 Phố cổ Hà Nội, Khu dân cư Phước Kiển A",
+      "venueType": "restaurant",
+      "sources": [
+        "https://maps.app.goo.gl/5PJXUgipGtD9YTvH8"
+      ],
+      "dishes": [
+        {
+          "dishId": "cha-ca-la-vong",
+          "evidence": "Google Maps listing “Chả cá lã vọng”: Business name 'Chả cá lã vọng'; no reviews — listing unverified (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/5PJXUgipGtD9YTvH8"
+        }
+      ],
+      "lon": 106.6964545,
+      "lat": 10.720727,
+      "note": "Google Maps address: Phố Chả Cá/14 Phố cổ Hà Nội, Khu dân cư Phước Kiển A, Nhà Bè, Hồ Chí Minh, Vietnam · Maps category: Restaurant · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.720727,106.6964545,17z/data=!4m5!3m4!1s0x31752f001ba4e3bb:0x565ed5b3be0006f6!8m2!3d10.720727!4d106.6964545",
+      "googleMapsUrl": "https://maps.app.goo.gl/5PJXUgipGtD9YTvH8",
+      "id": "cha-ca-la-vong-pho-cha-ca-14-pho-co-ha-noi"
+    },
+    {
+      "name": "Bún Đậu Bánh Tôm Hồ Tây",
+      "address": "Nơ Trang Long",
+      "venueType": "eatery",
+      "sources": [
+        "https://maps.app.goo.gl/8B2DYmGFgZWtpzAUA"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-tom-ho-tay",
+          "evidence": "Google Maps listing “Bún Đậu Bánh Tôm Hồ Tây”: Business name 'Bún Đậu Bánh Tôm Hồ Tây'; only 1 review — low activity (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/8B2DYmGFgZWtpzAUA"
+        }
+      ],
+      "lon": 106.6975796,
+      "lat": 10.8141777,
+      "note": "Google Maps address: Nơ Trang Long, Bình Thạnh, Hồ Chí Minh, Vietnam · Maps category: Bistro · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.8141777,106.6975796,17z/data=!4m5!3m4!1s0x317529ab12f0aa39:0x9241ee27f39d244e!8m2!3d10.8141777!4d106.6975796",
+      "googleMapsUrl": "https://maps.app.goo.gl/8B2DYmGFgZWtpzAUA",
+      "id": "bun-dau-banh-tom-ho-tay-no-trang-long"
+    },
+    {
+      "name": "ĐẶC SẢN TÂY BẮC XỨ MÙ",
+      "address": "86 Hồ Văn Long",
+      "venueType": "restaurant",
+      "sources": [
+        "https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8"
+      ],
+      "dishes": [
+        {
+          "dishId": "pa-pinh-top",
+          "evidence": "Google Maps listing “ĐẶC SẢN TÂY BẮC XỨ MÙ”: Listing text names 'Cá Nướng Pa Pỉnh Tộp - Tây Bắc' among its dishes; Maps shows Temporarily closed (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8"
+        }
+      ],
+      "lon": 106.6003172,
+      "lat": 10.8206579,
+      "note": "Google Maps address: 86 Hồ Văn Long, Bình Tân, Hồ Chí Minh, Vietnam · Maps category: Restaurant · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.8206579,106.6003172,17z/data=!4m5!3m4!1s0x31752beee394e063:0x7786d6fdb87b7dfe!8m2!3d10.8206579!4d106.6003172",
+      "googleMapsUrl": "https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8",
+      "closure": {
+        "status": "temporarily-closed",
+        "reportedOn": "2026-11-29",
+        "source": "Google Maps listing shows \"Temporarily closed\" (https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8); checked 2026-11-29"
+      },
+      "id": "dac-san-tay-bac-xu-mu-86-ho-van-long"
+    },
+    {
+      "name": "BÁNH CHƯNG BÀ KHOA",
+      "address": "VQ9X+CP8",
+      "venueType": "market-stall",
+      "sources": [
+        "https://maps.app.goo.gl/mv35Tr59eTJN1u996"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-chung",
+          "evidence": "Google Maps listing “BÁNH CHƯNG BÀ KHOA”: Name 'Bánh Chưng'; review describes the bánh chưng (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/mv35Tr59eTJN1u996"
+        }
+      ],
+      "lon": 106.7993118,
+      "lat": 10.8684152,
+      "note": "Google Maps address: VQ9X+CP8, Linh Xuân, Hồ Chí Minh, Vietnam · Maps category: Bakery · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.8684152,106.7993118,17z/data=!4m5!3m4!1s0x317527001ff58521:0x77c4f67207738a74!8m2!3d10.8684152!4d106.7993118",
+      "googleMapsUrl": "https://maps.app.goo.gl/mv35Tr59eTJN1u996",
+      "id": "banh-chung-ba-khoa-vq9x-cp8"
+    },
+    {
+      "name": "Đặc Sản Kẹo Cu Đơ Hà Tĩnh Tại Tp. Hồ Chí Minh",
+      "address": "RP7J+M2, cầu phú",
+      "venueType": "market-stall",
+      "sources": [
+        "https://maps.app.goo.gl/36GAPNRUmvcuqNr49"
+      ],
+      "dishes": [
+        {
+          "dishId": "keo-cu-do-ha-tinh",
+          "evidence": "Google Maps listing “Đặc Sản Kẹo Cu Đơ Hà Tĩnh Tại Tp. Hồ Chí Minh”: Name 'Kẹo Cu Đơ Hà Tĩnh'; no reviews; address is a plus code only (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/36GAPNRUmvcuqNr49"
+        }
+      ],
+      "lon": 106.7300122,
+      "lat": 10.8139905,
+      "note": "Google Maps address: RP7J+M2, cầu phú, An Khánh, Hồ Chí Minh, Vietnam · Maps category: Gourmet grocery store · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.8139905,106.7300122,17z/data=!4m5!3m4!1s0x31752623fa9fd527:0x8172b8d6a6bb8114!8m2!3d10.8139905!4d106.7300122",
+      "googleMapsUrl": "https://maps.app.goo.gl/36GAPNRUmvcuqNr49",
+      "id": "dac-san-keo-cu-do-ha-tinh-tai-tp-ho-chi-minh-rp7j-m2"
+    },
+    {
+      "name": "Hội An Quán",
+      "address": "308 Đ. Hoàng Văn Thụ",
+      "venueType": "restaurant",
+      "sources": [
+        "https://maps.app.goo.gl/vVidCBqvN5B1zoz78"
+      ],
+      "dishes": [
+        {
+          "dishId": "cao-lau-hoi-an",
+          "evidence": "Google Maps listing “Hội An Quán”: Maps menu highlight lists 'Cao Lầu'; review: cao lầu very good (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/vVidCBqvN5B1zoz78"
+        }
+      ],
+      "lon": 106.6582805,
+      "lat": 10.7991351,
+      "note": "Google Maps address: 308, Đ. Hoàng Văn Thụ/26 Út Tịch, Tân Sơn Nhất, Hồ Chí Minh, Vietnam · Maps category: Vietnamese restaurant · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.7991351,106.6582805,17z/data=!4m5!3m4!1s0x31752936b52e1a03:0x303a9cff3c33a97a!8m2!3d10.7991351!4d106.6582805",
+      "googleMapsUrl": "https://maps.app.goo.gl/vVidCBqvN5B1zoz78",
+      "id": "hoi-an-quan-308-d-hoang-van-thu"
+    },
+    {
+      "name": "Bánh Hỏi Cháo Lòng Bình Định - Mr. Tú",
+      "address": "Đ. 59",
+      "venueType": "restaurant",
+      "sources": [
+        "https://maps.app.goo.gl/tUAhDCxU5VhuNDV16"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-hoi-chao-long",
+          "evidence": "Google Maps listing “Bánh Hỏi Cháo Lòng Bình Định - Mr. Tú”: Name 'Bánh Hỏi Cháo Lòng Bình Định'; Maps menu highlights 'Bánh Hỏi Lòng Heo', 'Cháo Lòng' (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/tUAhDCxU5VhuNDV16"
+        }
+      ],
+      "lon": 106.6531188,
+      "lat": 10.8534089,
+      "note": "Google Maps address: Đ. 59, An Hội Tây, Hồ Chí Minh, Vietnam · Maps category: Restaurant · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.8534089,106.6531188,17z/data=!4m5!3m4!1s0x3175297d780847ed:0x10a035d5abb2c77e!8m2!3d10.8534089!4d106.6531188",
+      "googleMapsUrl": "https://maps.app.goo.gl/tUAhDCxU5VhuNDV16",
+      "id": "banh-hoi-chao-long-binh-dinh-mr-tu-d-59"
+    },
+    {
+      "name": "Bánh hỏi cháo lòng Bình Định",
+      "address": "Đường số 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://maps.app.goo.gl/9NfYSAFEbS5asAW17"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-hoi-chao-long",
+          "evidence": "Google Maps listing “Bánh hỏi cháo lòng Bình Định”: Name 'Bánh hỏi cháo lòng Bình Định'; review mentions 2 plates of bánh hỏi cháo lòng (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/9NfYSAFEbS5asAW17"
+        }
+      ],
+      "lon": 106.7164322,
+      "lat": 10.830876,
+      "note": "Google Maps address: Đường số 8, Hiệp Bình, Hồ Chí Minh, Vietnam · Maps category: Bistro · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.830876,106.7164322,17z/data=!4m5!3m4!1s0x3175299d6f95bf2d:0x8f0cef67672e26fc!8m2!3d10.830876!4d106.7164322",
+      "googleMapsUrl": "https://maps.app.goo.gl/9NfYSAFEbS5asAW17",
+      "id": "banh-hoi-chao-long-binh-dinh-duong-so-8"
+    },
+    {
+      "name": "Sâm bổ lượng xúa láng",
+      "address": "Chợ Đ. Nguyễn Văn Trỗi",
+      "venueType": "restaurant",
+      "sources": [
+        "https://maps.app.goo.gl/HyTbnsqAEgcwMUdY7"
+      ],
+      "dishes": [
+        {
+          "dishId": "sam-bo-luong",
+          "evidence": "Google Maps listing “Sâm bổ lượng xúa láng”: Name 'Sâm bổ lượng'; visitor update lists chè sâm bổ lượng ingredients (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/HyTbnsqAEgcwMUdY7"
+        }
+      ],
+      "lon": 106.6798974,
+      "lat": 10.7864185,
+      "note": "Google Maps address: Chợ Đ. Nguyễn Văn Trỗi, Nhiêu Lộc, Hồ Chí Minh, Vietnam · Maps category: Restaurant · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.7864185,106.6798974,17z/data=!4m5!3m4!1s0x31752ff9f4d395e3:0x97218636a048c874!8m2!3d10.7864185!4d106.6798974",
+      "googleMapsUrl": "https://maps.app.goo.gl/HyTbnsqAEgcwMUdY7",
+      "id": "sam-bo-luong-xua-lang-cho-d-nguyen-van-troi"
+    },
+    {
+      "name": "Nem Lai Vung Út Thẳng HCM",
+      "address": "Thanh Đa",
+      "venueType": "market-stall",
+      "sources": [
+        "https://maps.app.goo.gl/1d6NHPNXLHvkwiKA8"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-lai-vung",
+          "evidence": "Google Maps listing “Nem Lai Vung Út Thẳng HCM”: Name 'Nem Lai Vung Út Thẳng HCM'; review: bought authentic Út Thẳng nem twice (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/1d6NHPNXLHvkwiKA8"
+        }
+      ],
+      "lon": 106.7206317,
+      "lat": 10.8133286,
+      "note": "Google Maps address: Thanh Đa, Binh Thanh, Ho Chi Minh 72300, Vietnam · Maps category: Food products supplier · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.8133286,106.7206317,17z/data=!4m5!3m4!1s0x317529ed91825f27:0xe46b420bf98b9791!8m2!3d10.8133286!4d106.7206317",
+      "googleMapsUrl": "https://maps.app.goo.gl/1d6NHPNXLHvkwiKA8",
+      "id": "nem-lai-vung-ut-thang-hcm-thanh-da"
+    },
+    {
+      "name": "Đặc Sản Kẹo Dừa Bến Tre Thanh Long",
+      "address": "Q24 Nguyễn Hữu Hào",
+      "venueType": "market-stall",
+      "sources": [
+        "https://maps.app.goo.gl/KQF5HWRyACc7HUZQ6"
+      ],
+      "dishes": [
+        {
+          "dishId": "keo-dua-ben-tre",
+          "evidence": "Google Maps listing “Đặc Sản Kẹo Dừa Bến Tre Thanh Long”: Name 'Kẹo Dừa Bến Tre Thanh Long' (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/KQF5HWRyACc7HUZQ6"
+        }
+      ],
+      "lon": 106.7008975,
+      "lat": 10.7619253,
+      "note": "Google Maps address: QP62+Q9C, Q24 Nguyễn Hữu Hào, Khánh Hội, Hồ Chí Minh, Vietnam · Maps category: Business center · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.7619253,106.7008975,17z/data=!4m5!3m4!1s0x31752f04d4043009:0x3b98236e439dbe83!8m2!3d10.7619253!4d106.7008975",
+      "googleMapsUrl": "https://maps.app.goo.gl/KQF5HWRyACc7HUZQ6",
+      "id": "dac-san-keo-dua-ben-tre-thanh-long-q24-nguyen-huu-hao"
+    },
+    {
+      "name": "Gánh Mưu Sinh (Bánh da lợn & bánh khoai mì- anh Trí)",
+      "address": "QMFM+6WQ",
+      "venueType": "street-stall",
+      "sources": [
+        "https://maps.app.goo.gl/cDH1xHD16qySS4P27"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-da-lon",
+          "evidence": "Google Maps listing “Gánh Mưu Sinh (Bánh da lợn & bánh khoai mì- anh Trí)”: Name 'Bánh da lợn'; street vendor (plus-code address) (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/cDH1xHD16qySS4P27"
+        }
+      ],
+      "lon": 106.6848606,
+      "lat": 10.7730903,
+      "note": "Google Maps address: QMFM+6WQ, Bàn Cờ, Hồ Chí Minh, Vietnam · Maps category: Hawker stall · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.7730903,106.6848606,17z/data=!4m5!3m4!1s0x31752f0060ab475d:0x8dea23f27f687717!8m2!3d10.7730903!4d106.6848606",
+      "googleMapsUrl": "https://maps.app.goo.gl/cDH1xHD16qySS4P27",
+      "id": "ganh-muu-sinh-banh-da-lon-banh-khoai-mi-anh-tri-qmfm-6wq"
+    },
+    {
+      "name": "Bánh bò, bánh da lợn",
+      "address": "QP64+FVX, Đoàn Văn Bơ",
+      "venueType": "street-stall",
+      "sources": [
+        "https://maps.app.goo.gl/m8b7BNU4Gbr11S7v7"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-da-lon",
+          "evidence": "Google Maps listing “Bánh bò, bánh da lợn”: Name 'bánh da lợn'; street vendor (plus-code address) (collected for the PO from the dish page's Google Maps search, 2026-11-29).",
+          "url": "https://maps.app.goo.gl/m8b7BNU4Gbr11S7v7"
+        }
+      ],
+      "lon": 106.7072443,
+      "lat": 10.7612292,
+      "note": "Google Maps address: QP64+FVX, Đoàn Văn Bơ, Xóm Chiếu, Hồ Chí Minh, Vietnam · Maps category: Boutique · no house number on Google Maps — pin is the Maps place location",
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.google.com/maps/place/@10.7612292,106.7072443,17z/data=!4m5!3m4!1s0x31752f003587100f:0x6c11aa4ce82d16d5!8m2!3d10.7612292!4d106.7072443",
+      "googleMapsUrl": "https://maps.app.goo.gl/m8b7BNU4Gbr11S7v7",
+      "id": "banh-bo-banh-da-lon-qp64-fvx"
+    }
+  ]
+}

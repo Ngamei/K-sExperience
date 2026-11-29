@@ -12,20 +12,20 @@
   "reconciliation": {
     "dishes": 181,
     "bucketSum": 181,
-    "dishesWithVenue": 60,
-    "realVenues": 530,
+    "dishesWithVenue": 61,
+    "realVenues": 542,
     "realVenuesOutsideHcmc": 0,
-    "venuesWithAtLeastOneDish": 530,
-    "publicRealLinks": 535,
+    "venuesWithAtLeastOneDish": 542,
+    "publicRealLinks": 547,
     "candidateLinksExcluded": 0,
     "sampleLinksExcluded": 0,
     "temporarilyUnavailableLinksExcluded": 0,
     "ok": true
   },
   "buckets": {
-    "0": 121,
+    "0": 120,
     "1-4": 32,
-    "5+": 28
+    "5+": 29
   },
   "scouting": [
     {
@@ -34,7 +34,7 @@
       "formerDistrict": "Thủ Đức",
       "researchOwner": "chatgpt (GPT-FOOD-001)",
       "overlapsGptFood001": true,
-      "dishesWithVenueInArea": 1,
+      "dishesWithVenueInArea": 2,
       "topDishesToScout": [
         {
           "id": "banh-da-cua-hai-phong",
@@ -677,8 +677,8 @@
       "dishType": "grilled",
       "prominence": 2,
       "lunch": true,
-      "venues": 7,
-      "venuesIncludingTemporarilyUnavailable": 7,
+      "venues": 8,
+      "venuesIncludingTemporarilyUnavailable": 8,
       "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
@@ -767,9 +767,9 @@
       "dishType": "fried",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1343,8 +1343,8 @@
       "dishType": "banh",
       "prominence": 2,
       "lunch": true,
-      "venues": 9,
-      "venuesIncludingTemporarilyUnavailable": 9,
+      "venues": 10,
+      "venuesIncludingTemporarilyUnavailable": 10,
       "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
@@ -1487,12 +1487,12 @@
       "dishType": "confection",
       "prominence": 2,
       "lunch": false,
-      "venues": 3,
-      "venuesIncludingTemporarilyUnavailable": 3,
+      "venues": 4,
+      "venuesIncludingTemporarilyUnavailable": 4,
       "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
-        "thao-dien": 0,
+        "thao-dien": 1,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
         "phu-my-hung": 0
@@ -1757,8 +1757,8 @@
       "dishType": "noodles",
       "prominence": 2,
       "lunch": true,
-      "venues": 6,
-      "venuesIncludingTemporarilyUnavailable": 6,
+      "venues": 7,
+      "venuesIncludingTemporarilyUnavailable": 7,
       "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
@@ -2009,8 +2009,8 @@
       "dishType": "noodles",
       "prominence": 3,
       "lunch": false,
-      "venues": 8,
-      "venuesIncludingTemporarilyUnavailable": 8,
+      "venues": 10,
+      "venuesIncludingTemporarilyUnavailable": 10,
       "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
@@ -2441,8 +2441,8 @@
       "dishType": "che",
       "prominence": 3,
       "lunch": false,
-      "venues": 9,
-      "venuesIncludingTemporarilyUnavailable": 9,
+      "venues": 10,
+      "venuesIncludingTemporarilyUnavailable": 10,
       "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
@@ -2603,8 +2603,8 @@
       "dishType": "cured",
       "prominence": 3,
       "lunch": false,
-      "venues": 1,
-      "venuesIncludingTemporarilyUnavailable": 1,
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
       "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
@@ -2855,8 +2855,8 @@
       "dishType": "confection",
       "prominence": 1,
       "lunch": false,
-      "venues": 2,
-      "venuesIncludingTemporarilyUnavailable": 2,
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
       "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
@@ -2963,9 +2963,9 @@
       "dishType": "banh",
       "prominence": 3,
       "lunch": false,
-      "venues": 4,
-      "venuesIncludingTemporarilyUnavailable": 4,
-      "bucket": "1-4",
+      "venues": 6,
+      "venuesIncludingTemporarilyUnavailable": 6,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,

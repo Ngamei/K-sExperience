@@ -70,31 +70,31 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 583,
+    "total": 596,
     "fields": {
       "nameCategory": {
-        "count": 583,
+        "count": 596,
         "pct": 100
       },
       "address": {
-        "count": 583,
-        "pct": 100
+        "count": 593,
+        "pct": 99.5
       },
       "location": {
-        "count": 188,
-        "pct": 32.2
+        "count": 201,
+        "pct": 33.7
       },
       "status": {
-        "count": 201,
-        "pct": 34.5
+        "count": 202,
+        "pct": 33.9
       },
       "contact": {
         "count": 18,
-        "pct": 3.1
+        "pct": 3
       },
       "hours": {
         "count": 194,
-        "pct": 33.3
+        "pct": 32.6
       },
       "menu": {
         "count": 0,
@@ -102,7 +102,7 @@
       },
       "prices": {
         "count": 27,
-        "pct": 4.6
+        "pct": 4.5
       },
       "photo": {
         "count": 1,
@@ -110,10 +110,10 @@
       },
       "phone": {
         "count": 18,
-        "pct": 3.1
+        "pct": 3
       },
       "fresh90": {
-        "count": 583,
+        "count": 596,
         "pct": 100
       }
     },
@@ -126,19 +126,19 @@
       "label": "Thảo Điền & An Phú",
       "owner": "ChatGPT",
       "rule": "inside the Thảo Điền or An Phú – An Khánh polygon",
-      "total": 10,
+      "total": 11,
       "fields": {
         "nameCategory": {
-          "count": 10,
+          "count": 11,
           "pct": 100
         },
         "address": {
-          "count": 10,
+          "count": 11,
           "pct": 100
         },
         "location": {
-          "count": 3,
-          "pct": 30
+          "count": 4,
+          "pct": 36.4
         },
         "status": {
           "count": 0,
@@ -169,7 +169,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 10,
+          "count": 11,
           "pct": 100
         }
       },
@@ -456,23 +456,23 @@
       "label": "District not in address",
       "owner": "unassigned",
       "rule": "address omits the district (pin-only)",
-      "total": 118,
+      "total": 130,
       "fields": {
         "nameCategory": {
-          "count": 118,
+          "count": 130,
           "pct": 100
         },
         "address": {
-          "count": 118,
-          "pct": 100
+          "count": 127,
+          "pct": 97.7
         },
         "location": {
-          "count": 99,
-          "pct": 83.9
+          "count": 111,
+          "pct": 85.4
         },
         "status": {
-          "count": 0,
-          "pct": 0
+          "count": 1,
+          "pct": 0.8
         },
         "contact": {
           "count": 0,
@@ -499,7 +499,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 118,
+          "count": 130,
           "pct": 100
         }
       },
@@ -510,31 +510,31 @@
   "byExperience": [
     {
       "experience": "food",
-      "total": 531,
+      "total": 544,
       "fields": {
         "nameCategory": {
-          "count": 531,
+          "count": 544,
           "pct": 100
         },
         "address": {
-          "count": 531,
-          "pct": 100
+          "count": 541,
+          "pct": 99.4
         },
         "location": {
-          "count": 169,
-          "pct": 31.8
+          "count": 182,
+          "pct": 33.5
         },
         "status": {
-          "count": 199,
-          "pct": 37.5
+          "count": 200,
+          "pct": 36.8
         },
         "contact": {
           "count": 18,
-          "pct": 3.4
+          "pct": 3.3
         },
         "hours": {
           "count": 194,
-          "pct": 36.5
+          "pct": 35.7
         },
         "menu": {
           "count": 0,
@@ -542,7 +542,7 @@
         },
         "prices": {
           "count": 27,
-          "pct": 5.1
+          "pct": 5
         },
         "photo": {
           "count": 1,
@@ -550,10 +550,10 @@
         },
         "phone": {
           "count": 18,
-          "pct": 3.4
+          "pct": 3.3
         },
         "fresh90": {
-          "count": 531,
+          "count": 544,
           "pct": 100
         }
       },
@@ -876,6 +876,19 @@
           "id": "biacraft-thao-dien-90-xuan-thuy",
           "experience": "bars",
           "name": "BiaCraft – Thảo Điền",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "dac-san-keo-cu-do-ha-tinh-tai-tp-ho-chi-minh-rp7j-m2",
+          "experience": "food",
+          "name": "Đặc Sản Kẹo Cu Đơ Hà Tĩnh Tại Tp. Hồ Chí Minh",
           "links": 1,
           "missing": [
             "status",
