@@ -74,6 +74,13 @@ describe("report payload", () => {
     expect(en.success).toBe("Thanks — our team will review it. Your report does not change the listing directly.");
     for (const c of REPORT_CATEGORIES) { expect(vi.categories[c]).toBeTruthy(); expect(vi.categories[c]).not.toBe(en.categories[c]); }
   });
+  it("KEX-13: the form never promises anonymity; signed-in copy says the report is linked to the account", () => {
+    for (const r of [reportDict("en"), reportDict("vi")]) {
+      for (const s of Object.values(r)) if (typeof s === "string") expect(s).not.toMatch(/anonym|ẩn danh/i);
+    }
+    expect(reportDict("en").emailHintSignedIn).toContain("linked to your account");
+    expect(reportDict("vi").emailHintSignedIn).toContain("liên kết với tài khoản");
+  });
   it("admin link and error mapping", () => {
     expect(establishmentHref("food", "pho-hoa-pasteur")).toBe("/places/pho-hoa-pasteur/");
     expect(establishmentHref("sport", "pickoland-thao-dien")).toBe("/sport/nearby/?id=pickoland-thao-dien");

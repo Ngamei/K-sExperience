@@ -138,8 +138,34 @@ describe("Hôm nay ăn gì? engine rules", () => {
     for (const x of recommend(data.dishes, f({ regions: ["mien-bac"] }), mk()).results) expect(x.dish.regionIds).toContain("mien-bac");
     const peanut = new Set(data.dishes.filter((d) => eatingProfile(d).allergens.value?.includes("peanut")).map((d) => d.id));
     const r = recommend(data.dishes, f({ allergens: ["peanut"] }), mk());
-    for (const x of r.results) { expect(peanut.has(x.dish.id)).toBe(false); expect(x.cautions.map((c) => c.en).join()).toMatch(/Allergen information is incomplete/); }
+    for (const x of r.results) { expect(peanut.has(x.dish.id)).toBe(false); expect(x.allergenUnknown).toEqual(["peanut"]); }
     for (const x of recommend(data.dishes, f({ excludeIngredients: "cơm" }), mk()).results) expect(x.dish.nameVi.toLowerCase()).not.toContain("cơm");
+  });
+
+  it("KEX-03: peanut avoidance is one control, never reads as \"fits\", and every result says unknown — confirm first", () => {
+    const peanut = new Set(data.dishes.filter((d) => eatingProfile(d).allergens.value?.includes("peanut") || d.dietary.includes("contains-peanut")).map((d) => d.id));
+    expect(peanut.size).toBeGreaterThan(0);
+    const viaDiet = rankAll(data.dishes, f({ diet: ["no-peanut"] }), mk());
+    const viaAllergen = rankAll(data.dishes, f({ allergens: ["peanut"] }), mk());
+    // the two entry points exclude exactly the same dishes (one semantic)
+    expect(viaDiet.map((x) => x.dish.id).sort()).toEqual(viaAllergen.map((x) => x.dish.id).sort());
+    for (const x of viaDiet) {
+      expect(peanut.has(x.dish.id)).toBe(false);
+      expect(x.reasons.map((c) => c.en).join(" ")).not.toMatch(/fits|safe/i);
+      expect(x.allergenUnknown).toEqual(["peanut"]);
+    }
+    // a lifestyle diet still explains itself; adding peanut avoidance adds the unknown status, not a "fits"
+    const both = rankAll(data.dishes, f({ diet: ["no-pork", "no-peanut"], allergens: ["egg"] }), mk());
+    for (const x of both) expect(x.allergenUnknown.sort()).toEqual(["egg", "peanut"]);
+    // no allergen avoidance → no allergen status on the card
+    for (const x of rankAll(data.dishes, f({ diet: ["no-pork"] }), mk())) expect(x.allergenUnknown).toEqual([]);
+  });
+
+  it("KEX-11: Vietnamese reasons never show raw English filter values", () => {
+    const rec = rankAll(data.dishes, f({ proteins: ["poultry", "pork"], tastes: ["savory", "sour"], goals: ["protein"] }), mk());
+    const vi = rec.flatMap((x) => x.reasons.map((c) => c.vi)).join(" | ");
+    expect(vi).toMatch(/gia cầm|thịt heo/);
+    expect(vi).not.toMatch(/\b(poultry|pork|beef|seafood|savory|sour)\b/);
   });
 
   it("history: recent, not-interested, new-only, saved-only", () => {

@@ -127,3 +127,17 @@ test("an empty module dataset shows honest empty states", async ({ page }) => {
   await page.goto("/coffee/");
   await expect(page.getByTestId("module-empty")).toContainText("No cafés in Ho Chi Minh City have been verified yet");
 });
+
+test("KEX-08: a filter with no recorded evidence is not reported as 'none in Ho Chi Minh City'", async ({ page }) => {
+  await page.goto("/coffee/nearby/");
+  const total = await page.getByTestId("establishment-card").count();
+  expect(total).toBeGreaterThan(0);
+  await page.getByTestId("est-chip-wifi-yes").click();
+  await expect(page.getByTestId("establishment-count")).toHaveText(`0/${total}`);
+  const empty = page.getByTestId("establishment-empty");
+  await expect(empty).toHaveAttribute("data-kind", "no-evidence");
+  await expect(empty).toContainText(`We have not recorded “Wi-Fi” for any of the ${total} cafés we list yet`);
+  await expect(empty).not.toContainText("Ho Chi Minh City");
+  await page.getByTestId("establishment-clear-filters").click();
+  await expect(page.getByTestId("establishment-card")).toHaveCount(total);
+});

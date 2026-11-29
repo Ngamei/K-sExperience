@@ -44,6 +44,7 @@ What they change: 0009 makes `dishes.spice_level` nullable (unknown ≠ 0; the 0
 
 - **0016** `0016_menu_unlocks.sql` (D82, D83, D88): `menu_unlocks` + `unlock_menu()` / `menu_unlock_usage()`, quota key `menu_views` → `menu_unlocks`, `membership_settings.default_tier` = `'plus'`, `member_tier()`, Founding Member (`founding_programme` enabled, cap 100, 90 days; `founding_claims`; `claim_founding_membership()`, `founding_places_left()`). After apply: as anon, `select founding_places_left()` → 100; direct insert into `menu_unlocks` refused.
 - **0017** `0017_info_reports.sql` (D84): `info_reports` + private bucket `report-evidence`. After apply: as anon, inserting a `status='new'` report succeeds and select returns 0 rows; a non-staff update changes nothing.
+- **0018** `0018_membership_lookup_caller_bound.sql` (D91, KEX-01): revokes EXECUTE on `member_tier(uuid)`, `member_limit(uuid, text)`, `member_stored_tier(uuid)` from `anon`/`authenticated`; adds `my_member_tier()` / `my_member_limit(text)` for the caller. No data changes. After apply: `select has_function_privilege('authenticated', 'member_tier(uuid)', 'execute')` is false, and `select p.proname from pg_proc p join pg_namespace n on n.oid = p.pronamespace where n.nspname = 'public' and p.prosecdef and 'uuid'::regtype = any (p.proargtypes::regtype[]) and has_function_privilege('authenticated', p.oid, 'execute')` returns no rows.
 
 ## 3. Seed + parity
 

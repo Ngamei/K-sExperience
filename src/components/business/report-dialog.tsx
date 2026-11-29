@@ -6,6 +6,7 @@
  * nothing can be sent, so the dialog says so and offers "Copy report" instead. A report never edits the listing.
  */
 import * as Dialog from "@radix-ui/react-dialog";
+import { useReturnFocus } from "@/components/ui/use-return-focus";
 import { CheckCircle2, Copy, Flag, Send, X } from "lucide-react";
 import { useId, useState } from "react";
 import { REPORT_CATEGORIES, REPORT_LIMITS, formatReportText, validateReport, type CleanReport, type ReportDraft, type ReportField, type ReportProblem, type ReportTarget } from "@/lib/business/report";
@@ -88,6 +89,7 @@ export function ReportDialog({ target, open, onOpenChange }: { target: ReportTar
   const labelCls = "mb-1 block text-sm font-medium text-charcoal";
   const hint = "mt-1 text-xs text-muted";
 
+  const onCloseAutoFocus = useReturnFocus(open);
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>
@@ -95,6 +97,7 @@ export function ReportDialog({ target, open, onOpenChange }: { target: ReportTar
         <Dialog.Content
           className="fixed inset-x-0 bottom-0 z-50 max-h-[92dvh] overflow-y-auto rounded-t-3xl bg-ivory p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl outline-none md:inset-auto md:left-1/2 md:top-1/2 md:max-h-[88dvh] md:w-[520px] md:-translate-x-1/2 md:-translate-y-1/2 md:rounded-3xl md:p-7"
           onOpenAutoFocus={(e) => { e.preventDefault(); (e.currentTarget as HTMLElement).focus(); }}
+          onCloseAutoFocus={onCloseAutoFocus}
           tabIndex={-1} style={{ outline: "none" }}
           data-testid="report-dialog" data-mode={supabaseEnabled ? "supabase" : "local"} data-phase={phase.kind}
         >
@@ -160,7 +163,7 @@ export function ReportDialog({ target, open, onOpenChange }: { target: ReportTar
               <div>
                 <label htmlFor={`${ids}-email`} className={labelCls}>{r.email}</label>
                 <input id={`${ids}-email`} type="email" inputMode="email" autoComplete="email" value={d.contactEmail} onChange={set("contactEmail")} className={cn(input, "h-10")} data-testid="report-email" aria-invalid={Boolean(errors.contactEmail)} />
-                <p className={hint}>{r.emailHint}</p>
+                <p className={hint} data-testid="report-email-hint">{supabaseEnabled && signedIn ? r.emailHintSignedIn : r.emailHint}</p>
                 {err("contactEmail")}
               </div>
               {supabaseEnabled

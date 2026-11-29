@@ -36,3 +36,9 @@ export const VENUE_LABELS: L = {
 export const SPICE_LABELS: L = { "0": { en: "Not spicy", vi: "Không cay" }, "1": { en: "Mild", vi: "Cay nhẹ" }, "2": { en: "Spicy", vi: "Cay" }, "3": { en: "Very spicy", vi: "Rất cay" } };
 
 export const lbl = (m: L, k: string, loc: Locale) => m[k]?.[loc] ?? k;
+
+/** Proteins (What to eat filters + reasons; KEX-11 — never shown raw in the Vietnamese UI). */
+export const PROTEIN_LABELS: L = {
+  pork: { en: "pork", vi: "thịt heo" }, beef: { en: "beef", vi: "thịt bò" }, poultry: { en: "poultry", vi: "gia cầm" }, seafood: { en: "seafood", vi: "hải sản" },
+  fish: { en: "fish", vi: "cá" }, egg: { en: "egg", vi: "trứng" }, tofu: { en: "tofu", vi: "đậu phụ" },
+};

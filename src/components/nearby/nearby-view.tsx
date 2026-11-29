@@ -66,8 +66,16 @@ export function NearbyView() {
           </div>
         </div>
 
-        {venues.length === 0 ? (
-          <div className="mt-6 rounded-3xl border border-dashed border-line bg-paper p-6 text-center" data-testid="nearby-empty">
+        {venues.length === 0 && availability.restaurants.size > 0 ? (
+          // KEX-08: places exist but the filters hide them — never "no verified establishments".
+          <div className="mt-6 rounded-3xl border border-dashed border-line bg-paper p-6 text-center" data-testid="nearby-empty" data-kind="too-narrow">
+            <Store className="mx-auto size-8 text-muted" />
+            <h2 className="mt-2 font-display text-xl">{t("nearby.emptyFiltered")}</h2>
+            <p className="mx-auto mt-1 max-w-sm text-sm text-muted">{t("nearby.emptyFilteredBody", { n: availability.restaurants.size })}</p>
+            <Button className="mt-4" variant="outline" onClick={() => set({ maxDistanceKm: null, openNow: false, budget: [], venueTypes: [] })} data-testid="nearby-clear-filters">{t("nearby.clearFilters")}</Button>
+          </div>
+        ) : venues.length === 0 ? (
+          <div className="mt-6 rounded-3xl border border-dashed border-line bg-paper p-6 text-center" data-testid="nearby-empty" data-kind="no-venues">
             <Store className="mx-auto size-8 text-muted" />
             <h2 className="mt-2 font-display text-xl">{t("nearby.empty")}</h2>
             <p className="mx-auto mt-1 max-w-sm text-sm text-muted">{t("nearby.emptyBody")}</p>

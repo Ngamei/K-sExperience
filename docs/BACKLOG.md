@@ -128,3 +128,74 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | S4-DUP-01 | P1 | CC / CX | Review suspected duplicates flagged by CC-ENRICH-001 (Hồng Phát hủ tiếu ×2, Nhân Quán ×2, O Lê / Quán Xưa at 48 CMT8, `quan-269-de-tham` name) | decision per pair | ⬜ |
 | S4-PHOTO-01 | P1 | CC → PO | Integrate PO photo package PHOTOS-131 (D89) | licences re-checked, visual check, integrity test | ✅ 36 integrated (85/180 dishes now have a photo); 2 held (thịt kho trứng, bánh flan) until their Flickr/Pexels licences are verified in a normal browser; 93 dishes still without a photo (leads in `research-exchange/incoming/PHOTOS-131/missing-images.csv`) |
 | S4-ADS-01 | P3 | — | Advertising / sponsored placements | — | future |
+
+## Sprint 5 — Pilot sprint: one reliable lunch decision (PO action plan 2026-11-29, D90)
+
+Hold the broad launch. Two weeks, five parallel streams; then a 25–40 person opt-in cohort in District 1 + Thảo Điền for four weeks. Owner decisions are listed in D90 and gate day 1.
+Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product Owner · **R** research (data / people).
+
+### A · Trust and privacy fixes (days 1–4, engineering)
+
+| ID | QA | Owner | Item | Acceptance | Status |
+| --- | --- | --- | --- | --- | --- |
+| S5-A1 | KEX-01 P1 | CC → CX | Bind membership lookups to the caller; uid-taking functions internal only | migration 0018 + DB tests (cross-user lookup denied; no uuid-taking SECURITY DEFINER function executable by API roles); **retest in B4** | ✅ code + DB tests · ⬜ CX retest, ⬜ applies on merge to `main` |
+| S5-A2 | KEX-13 P1 | CC | Report form copy: signed-in reports are linked to the account; no anonymity promise | unit (no "anonymous" in EN/VI) + auth e2e (guest vs signed-in hint) | ✅ |
+| S5-A3 | KEX-03 P1 | CC | Strict diet: never "fits" when allergen status is unknown; "unknown — confirm first" on the card; one peanut control (D92) | unit (both entry points identical; no "fits"; status on every card) + e2e | ✅ |
+| S5-A4 | KEX-08 P2 | CC | Empty states split: filters too narrow · no evidence recorded · no venues; no "none in HCMC" when venues exist | unit (`establishmentsEmptyState`) + modules e2e (Coffee Wi-Fi 0/9 → "not recorded") | ✅ module Nearby + Food Nearby |
+| S5-A5 | KEX-10 P2 | CC | Focus returns to the opening control when a dialog closes (Escape / ✕ / overlay) | e2e (filter sheet + report dialog) | ✅ `useReturnFocus` on Sheet, report and auth dialogs |
+| S5-A6 | KEX-11 P2 | CC | English leaks in VI: tasting notes, Passport stats + "Stamps", raw filter values (poultry …) and reason text | unit (VI reasons have no raw values) + e2e (VI chips + Passport) | ✅ |
+
+### B · Release gate and accounts (days 1–9, engineering) — gates the cohort invite
+
+| ID | Owner | Item | Status |
+| --- | --- | --- | --- |
+| S5-B1 | CC + PO | Approved QA environment; one release record = commit + applied migration version + data revision; promotion gated on migration state (tech debt P0 #1) | ⬜ needs PO decision (D90) |
+| S5-B2 | CC | Guest adoption: session-scoped guard, serialised + retryable mutations incl. deletes (tech debt P0 #2) | ⬜ |
+| S5-B3 | CX (+ PO inboxes) | Account matrix: email confirm, Google callback, recovery, logout, guest→account carryover ×2, second device add/remove, fast account switching, delete account | ⬜ needs QA environment |
+| S5-B4 | CX | Role matrix: guest, two members on different tiers, reviewer, editor, admin; cross-account isolation + admin denial; **KEX-01 retest** | ⬜ |
+| S5-B5 | CC + PO | Backup restore drill into an isolated target; record recovery time + owner | ⬜ |
+| S5-B6 | CX | One synthetic correction report walked through staff triage to resolution | ⬜ |
+| S5-B7 | CC | Test runners: fix the `tsx` IPC error; Playwright Chromium in CI; e2e on every PR | ⬜ (all suites ran green locally in this container on 2026-11-29 — see QA_REPORT) |
+
+### C · Lunch shortlist UI (days 3–8, engineering) — gates the first test session
+
+| ID | QA | Owner | Item | Status |
+| --- | --- | --- | --- | --- |
+| S5-C1 | — | CC | Coherent branch card: one exact branch per option with *that* branch's price, unit, hours, source date, Maps share link (fixes Huỳnh Hoa price next to Như Lan) | ⬜ |
+| S5-C2 | — | CC | 2–3 actionable results on the first mobile screen; advanced filters collapsed | ⬜ |
+| S5-C3 | — | CC | Default area as text ("distance from Bến Thành"), no GPS required | ⬜ |
+| S5-C4 | KEX-04 | CC | "Confirm first" group for unknowns; hide unsupported chips (Wi-Fi, nail …) where supply is empty | ⬜ (A4 already words the empty state honestly) |
+| S5-C5 | — | CC | Separate entry points: "Where does this dish come from" (Atlas) vs "Find food near me" | ⬜ |
+| S5-C6 | KEX-06 | CC | Picker for co-located / shared pins | ⬜ |
+| S5-C7 | KEX-07 | CC | Visible "Reference image" caption (after PO revisits D80) | ⬜ PO |
+
+### D · Data: verify one catchment (days 1–10, research)
+
+| ID | QA | Owner | Item | Status |
+| --- | --- | --- | --- | --- |
+| S5-D1 | KEX-12 | R / GPT | Enrich 20–25 District 1 branches; survey + add 10–15 Thảo Điền lunch branches (0 Food records today): validated pin, Maps share URL, lunch hours, ≥ 1 VND price + unit, contact, source date | ⬜ needs anchors (D90) |
+| S5-D2 | KEX-09 | R / GPT | Verify the 10 most-requested regional dish matches; licensed photos + VI/EN copy for pilot items | ⬜ |
+| S5-D3 | KEX-05, KEX-06 | R → CC | UFiTU address 3/38**A** + booking link; PickoLand and Bang Bang pins (through the importer) | ⬜ |
+| S5-D4 | — | CX | PR #16 intake dry run against `main`; merge only links that meet the rubric | ⬜ |
+| S5-D5 | — | CC | Coverage reports for the pilot view only | ⬜ |
+
+### E · People research (days 1–10)
+
+| ID | Owner | Item | Status |
+| --- | --- | --- | --- |
+| S5-E1 | PO / R | Recruit 8–12 participants (4 VN office workers, 2 expats, 2 visitors, 2–4 spa/Pilates/solo) + 3–5 operators | ⬜ |
+| S5-E2 | R | Baseline five tasks (days 1–3): office lunch, vegan zero-state, tourist, near me, signed-in Passport | ⬜ |
+| S5-E3 | R | 25-min VI/EN think-aloud sessions on own phones (days 9–10); log every switch to Google Maps for a basic fact | ⬜ |
+
+### Pilot gate (end of day 10) — proposed targets, not measured
+
+- ⬜ 20–25 featured District 1 branches and 10–15 in Thảo Điền, each with validated pin, verified hours, ≥ 1 confirmed price, sourced + dated
+- ⬜ 4 of 5 first-task participants pick a suitable branch within 2 minutes without opening Maps for basic facts
+- ⬜ Directions handoff works with no errors for every featured branch
+- ⬜ Account matrix passes (carryover, second device, recovery, isolation, delete)
+- ⬜ Zero critical access issues (KEX-01 retested in QA) and zero misleading allergy claims (KEX-03)
+- ⬜ One correction report goes from submission to resolution by staff
+- ⬜ Versioned, recoverable release: commit + migration + data revision recorded, restore drill done
+
+If District 1 passes and Thảo Điền's data does not, launch District 1 and give Thảo Điền until week 4. Don't widen either catchment.
+Later (weeks 3–12, "Not now" list and KEX-02 before any charging): see the plan; tracked in D90.

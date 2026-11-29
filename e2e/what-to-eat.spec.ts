@@ -144,6 +144,42 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("hcmc-block")).toBeVisible();
   });
 
+  test("KEX-03: one peanut control; every card says unknown — confirm first, never fits", async ({ page }) => {
+    await page.goto("/what-to-eat/");
+    await page.getByTestId("wte-more").click();
+    await expect(page.getByTestId("wte-allergen-egg")).toBeVisible();
+    await expect(page.getByTestId("wte-allergen-peanut")).toHaveCount(0); // peanut lives only in the Dietary row
+    await page.getByTestId("wte-apply").click();
+    await expect(page.getByTestId("wte-allergen-unknown")).toHaveCount(0);
+    await page.getByTestId("wte-diet-no-peanut").click();
+    await expect(page.getByTestId("wte-diet-no-peanut")).toHaveAttribute("aria-pressed", "true");
+    const cards = page.getByTestId("wte-card");
+    await cards.first().waitFor();
+    const n = await cards.count();
+    for (let i = 0; i < n; i++) {
+      await expect(cards.nth(i).getByTestId("wte-allergen-unknown")).toHaveText("Peanut: unknown — confirm first");
+      await expect(cards.nth(i).getByTestId("wte-reasons")).not.toContainText(/fits/i);
+    }
+  });
+
+  test("KEX-10: closing a dialog with Escape returns focus to the control that opened it", async ({ page }) => {
+    await page.goto("/what-to-eat/");
+    await page.getByTestId("wte-more").focus();
+    await page.keyboard.press("Enter");
+    await expect(page.getByTestId("wte-filter-panel")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(page.getByTestId("wte-filter-panel")).toHaveCount(0);
+    await expect(page.getByTestId("wte-more")).toBeFocused();
+    // the business report dialog behaves the same way
+    await page.goto("/places/pho-hoa-pasteur/");
+    await page.getByTestId("action-report").focus();
+    await page.keyboard.press("Enter");
+    await expect(page.getByTestId("report-dialog")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(page.getByTestId("report-dialog")).toHaveCount(0);
+    await expect(page.getByTestId("action-report")).toBeFocused();
+  });
+
   test("marking as eaten with skip-recent removes the dish", async ({ page }) => {
     await page.goto("/what-to-eat/");
     const card = page.getByTestId("wte-card").first();
@@ -173,6 +209,14 @@ test.describe("Hôm nay ăn gì?", () => {
     await page.goto("/what-to-eat/");
     await expect(page.getByTestId("wte-find")).toContainText("Gợi ý món ăn");
     await expect(page.getByTestId("wte-card").first().getByTestId("wte-reasons")).toContainText("Hợp cho bữa trưa");
+    // KEX-11: no raw English filter values or Passport labels in the Vietnamese UI
+    await page.getByTestId("wte-more").click();
+    await expect(page.getByTestId("wte-protein-poultry")).toHaveText("Gia cầm");
+    await page.keyboard.press("Escape");
+    await page.goto("/passport/");
+    await expect(page.getByTestId("passport-more-stats")).toContainText("Ghi chú nếm thử");
+    await expect(page.getByText("Con dấu", { exact: true })).toBeVisible();
+    await expect(page.locator("main")).not.toContainText(/\b(Stamps|Tasting notes|Venues visited)\b/);
   });
 
   test("Admin shows recommendation data completeness", async ({ page }) => {

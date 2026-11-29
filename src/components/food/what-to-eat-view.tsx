@@ -137,7 +137,9 @@ export function WhatToEatView() {
     const per = (v: number | null) => (v === null ? null : budgetMode === "total" ? Math.round(v / Math.max(1, f.people)) : v);
     return {
       ...f,
-      diet: [...new Set([...f.diet, ...prefs.diet.filter((d) => !savedOff.includes(d))])],
+      // KEX-03: one peanut control. A "peanut" allergen chip kept from an older session shows as "No peanuts".
+      diet: [...new Set([...f.diet, ...prefs.diet.filter((d) => !savedOff.includes(d)), ...(f.allergens.includes("peanut") ? ["no-peanut" as const] : [])])],
+      allergens: f.allergens.filter((a) => a !== "peanut"),
       maxSpice: spiceOff ? f.maxSpice : Math.min(f.maxSpice, prefs.maxSpice),
       budgetMinVnd: budgetId === "custom" ? null : per(preset?.min ?? null),
       budgetMaxVnd: budgetId === "custom" ? per(customBudget) : per(preset?.max ?? null),
@@ -157,10 +159,12 @@ export function WhatToEatView() {
   const toggle = <V extends string>(xs: V[], v: V) => (xs.includes(v) ? xs.filter((x) => x !== v) : [...xs, v]);
   const scrollToResults = () => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   const toggleDiet = (d: DietPref) => {
+    // KEX-03: "No peanuts" is the one peanut control; turning it off also clears a peanut allergen kept from before.
+    if (d === "no-peanut" && filters.diet.includes(d) && f.allergens.includes("peanut")) set({ allergens: f.allergens.filter((a) => a !== "peanut") });
     if (prefs.diet.includes(d)) setUi({ savedOff: toggle(st.savedOff, d), showAlt: false, picked: null });
     else set({ diet: toggle(f.diet, d) });
   };
-  const advancedCount = [f.allergens.length, f.excludeIngredients.trim() ? 1 : 0, f.tastes.length, f.proteins.length, f.cooking.length, f.portion ? 1 : 0, f.moreVeg ? 1 : 0, f.maxSpice < 3 ? 1 : 0,
+  const advancedCount = [filters.allergens.length, f.excludeIngredients.trim() ? 1 : 0, f.tastes.length, f.proteins.length, f.cooking.length, f.portion ? 1 : 0, f.moreVeg ? 1 : 0, f.maxSpice < 3 ? 1 : 0,
     f.maxDistanceKm ? 1 : 0, f.openNow ? 1 : 0, f.service !== "any" ? 1 : 0, f.atmosphere.length, f.excludeRecentDays ? 1 : 0, f.newOnly ? 1 : 0, f.savedOnly ? 1 : 0, f.people > 1 ? 1 : 0].reduce((a, b) => a + b, 0);
 
   const removeBlocker = (id: string) => {
@@ -184,12 +188,13 @@ export function WhatToEatView() {
       </span>
     ) },
     { kind: "chips", id: "allergens", title: l === "vi" ? "Tránh dị ứng (khi đã biết)" : "Avoid allergens (when known)", note: l === "vi" ? "Chỉ loại món đã biết có chất này. Luôn hỏi quán." : "Only removes dishes known to contain them. Always ask the venue.",
-      options: ["peanut", "egg", "dairy", "fish", "shellfish"].map((a) => ({ value: a, label: ({ peanut: l === "vi" ? "Đậu phộng" : "Peanut", egg: l === "vi" ? "Trứng" : "Egg", dairy: l === "vi" ? "Sữa" : "Dairy", fish: l === "vi" ? "Cá" : "Fish", shellfish: l === "vi" ? "Hải sản có vỏ" : "Shellfish" } as Record<string, string>)[a], testid: `wte-allergen-${a}` })),
+      // Peanut is not repeated here: "No peanuts" in the Dietary row is the single peanut control (KEX-03).
+      options: ["egg", "dairy", "fish", "shellfish"].map((a) => ({ value: a, label: ALLERGEN_L[a][l], testid: `wte-allergen-${a}` })),
       selected: f.allergens, onToggle: (v) => set({ allergens: toggle(f.allergens, v) }) },
     { kind: "custom", id: "exclude", title: l === "vi" ? "Không ăn (thành phần)" : "Exclude ingredients", render: <input value={f.excludeIngredients} onChange={(e) => set({ excludeIngredients: e.target.value })} placeholder={l === "vi" ? "vd. nghêu, mắm tôm" : "e.g. clams, shrimp paste"} className="h-9 w-full rounded-xl border border-line bg-paper px-3 text-sm" data-testid="wte-exclude" /> },
     { kind: "chips", id: "tastes", title: l === "vi" ? "Khẩu vị" : "Taste", options: TASTES.slice(0, 12).map((x) => ({ value: x, label: lbl(TASTE_LABELS, x, l) })), selected: f.tastes, onToggle: (v) => set({ tastes: toggle(f.tastes, v as Taste) }) },
-    { kind: "chips", id: "proteins", title: l === "vi" ? "Đạm" : "Protein", options: ["pork", "beef", "poultry", "seafood", "fish", "egg", "tofu"].map((x) => ({ value: x, label: x })), selected: f.proteins, onToggle: (v) => set({ proteins: toggle(f.proteins, v) }) },
-    { kind: "chips", id: "cooking", title: l === "vi" ? "Cách nấu" : "Cooking", options: ["grilled", "fried", "simmered", "braised", "raw-fresh"].map((x) => ({ value: x, label: x })), selected: f.cooking, onToggle: (v) => set({ cooking: toggle(f.cooking, v) }) },
+    { kind: "chips", id: "proteins", title: l === "vi" ? "Đạm" : "Protein", options: ["pork", "beef", "poultry", "seafood", "fish", "egg", "tofu"].map((x) => ({ value: x, label: valueLabel(x, l), testid: `wte-protein-${x}` })), selected: f.proteins, onToggle: (v) => set({ proteins: toggle(f.proteins, v) }) },
+    { kind: "chips", id: "cooking", title: l === "vi" ? "Cách nấu" : "Cooking", options: ["grilled", "fried", "simmered", "braised", "raw-fresh"].map((x) => ({ value: x, label: valueLabel(x, l) })), selected: f.cooking, onToggle: (v) => set({ cooking: toggle(f.cooking, v) }) },
     { kind: "single", id: "portion", title: l === "vi" ? "Khẩu phần" : "Meal size", value: f.portion ?? "any", onPick: (v) => set({ portion: v === "any" ? null : (v as WhatToEatFilters["portion"]) }), options: [{ value: "any", label: l === "vi" ? "Bất kỳ" : "Any" }, { value: "light", label: l === "vi" ? "Nhẹ" : "Light" }, { value: "hearty", label: l === "vi" ? "No lâu" : "Hearty" }] },
     { kind: "chips", id: "veg", title: l === "vi" ? "Rau" : "Vegetables", options: [{ value: "yes", label: l === "vi" ? "Nhiều rau" : "More vegetables" }], selected: f.moreVeg ? ["yes"] : [], onToggle: () => set({ moreVeg: !f.moreVeg }) },
     { kind: "single", id: "spice", title: l === "vi" ? "Độ cay tối đa" : "Max spice", value: String(f.maxSpice), onPick: (v) => set({ maxSpice: Number(v) }), options: [0, 1, 2, 3].map((n) => ({ value: String(n), label: lbl(SPICE_LABELS, String(n), l) })) },
@@ -202,7 +207,7 @@ export function WhatToEatView() {
     ) },
     { kind: "chips", id: "open", title: l === "vi" ? "Giờ mở cửa" : "Opening hours", options: [{ value: "yes", label: l === "vi" ? "Đang mở (khi biết giờ)" : "Open now (where known)" }], selected: f.openNow ? ["yes"] : [], onToggle: () => set({ openNow: !f.openNow }) },
     { kind: "single", id: "service", title: l === "vi" ? "Hình thức" : "How", value: f.service, onPick: (v) => set({ service: v as WhatToEatFilters["service"] }), options: [["any", "Any", "Bất kỳ"], ["dine-in", "Dine in", "Ăn tại quán"], ["takeaway", "Takeaway", "Mang đi"], ["delivery", "Delivery", "Giao hàng"], ["home-cooking", "Cook at home", "Tự nấu"]].map(([v, en, vi]) => ({ value: v, label: l === "vi" ? vi : en, testid: `wte-service-${v}` })) },
-    { kind: "chips", id: "atmosphere", title: l === "vi" ? "Không gian (khi có dữ liệu)" : "Atmosphere (where recorded)", options: ["romantic", "quiet", "lively", "family-friendly", "upscale", "outdoor"].map((x) => ({ value: x, label: x })), selected: f.atmosphere, onToggle: (v) => set({ atmosphere: toggle(f.atmosphere, v) }) },
+    { kind: "chips", id: "atmosphere", title: l === "vi" ? "Không gian (khi có dữ liệu)" : "Atmosphere (where recorded)", options: ["romantic", "quiet", "lively", "family-friendly", "upscale", "outdoor"].map((x) => ({ value: x, label: valueLabel(x, l) })), selected: f.atmosphere, onToggle: (v) => set({ atmosphere: toggle(f.atmosphere, v) }) },
     { kind: "heading", id: "you", title: l === "vi" ? "Của bạn" : "Personal" },
     { kind: "single", id: "recent", title: l === "vi" ? "Bỏ món đã ăn gần đây" : "Skip recently eaten", value: String(f.excludeRecentDays), onPick: (v) => set({ excludeRecentDays: Number(v) }), options: [["0", "Off", "Tắt"], ["3", "3 days", "3 ngày"], ["7", "7 days", "7 ngày"], ["14", "14 days", "14 ngày"]].map(([v, en, vi]) => ({ value: v, label: l === "vi" ? vi : en, testid: `wte-recent-${v}` })) },
     { kind: "chips", id: "personal", title: l === "vi" ? "Lọc" : "Only", options: [{ value: "new", label: l === "vi" ? "Món chưa thử" : "Not tried yet" }, { value: "saved", label: l === "vi" ? "Đã lưu" : "Saved" }], selected: [...(f.newOnly ? ["new"] : []), ...(f.savedOnly ? ["saved"] : [])], onToggle: (v) => set(v === "new" ? { newOnly: !f.newOnly } : { savedOnly: !f.savedOnly }) },
@@ -388,6 +393,22 @@ function PresetCard({ p, l, onPick }: { p: Preset; l: Lc; onPick: () => void }) 
   );
 }
 
+/** KEX-11: filter values are labelled, never shown raw (e.g. "poultry" in the Vietnamese UI). */
+const VALUE_L: Record<string, Record<Lc, string>> = {
+  pork: { en: "Pork", vi: "Thịt heo" }, beef: { en: "Beef", vi: "Thịt bò" }, poultry: { en: "Poultry", vi: "Gia cầm" }, seafood: { en: "Seafood", vi: "Hải sản" },
+  fish: { en: "Fish", vi: "Cá" }, egg: { en: "Egg", vi: "Trứng" }, tofu: { en: "Tofu", vi: "Đậu phụ" },
+  grilled: { en: "Grilled", vi: "Nướng" }, fried: { en: "Fried", vi: "Chiên" }, simmered: { en: "Simmered", vi: "Hầm, ninh" }, braised: { en: "Braised", vi: "Kho" }, "raw-fresh": { en: "Raw / fresh", vi: "Tươi sống" },
+  romantic: { en: "Romantic", vi: "Lãng mạn" }, quiet: { en: "Quiet", vi: "Yên tĩnh" }, lively: { en: "Lively", vi: "Sôi động" }, "family-friendly": { en: "Family-friendly", vi: "Hợp gia đình" },
+  upscale: { en: "Upscale", vi: "Sang trọng" }, outdoor: { en: "Outdoor", vi: "Ngoài trời" },
+};
+const valueLabel = (v: string, l: Lc) => VALUE_L[v]?.[l] ?? v;
+
+/** Allergen chip labels (EN / VI). Peanut lives in the Dietary row as "No peanuts" (one control, KEX-03). */
+const ALLERGEN_L: Record<string, Record<Lc, string>> = {
+  peanut: { en: "Peanut", vi: "Đậu phộng" }, egg: { en: "Egg", vi: "Trứng" }, dairy: { en: "Dairy", vi: "Sữa" },
+  fish: { en: "Fish", vi: "Cá" }, shellfish: { en: "Shellfish", vi: "Hải sản có vỏ" },
+};
+
 function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNotInterested: () => void }) {
   const d = rec.dish;
   const saved = useUser((s) => s.saved.includes(d.id));
@@ -411,6 +432,11 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
         </div>
       </div>
       <ul className="mt-3 space-y-0.5 text-[12.5px] text-forest" data-testid="wte-reasons" aria-label={t("why", l)}>{rec.reasons.slice(0, 3).map((x) => <li key={x.en}>✓ {x[l]}</li>)}</ul>
+      {rec.allergenUnknown.length > 0 && (
+        <p className="mt-1.5 rounded-xl bg-[#fff1c2] px-2 py-1 text-[11.5px] font-medium text-[#5f4a0f] ring-1 ring-[#e4c35a]" data-testid="wte-allergen-unknown" data-allergens={rec.allergenUnknown.join(" ")}>
+          {rec.allergenUnknown.map((a) => ALLERGEN_L[a]?.[l] ?? a).join(", ")}: {l === "vi" ? "chưa rõ — hãy hỏi quán trước" : "unknown — confirm first"}
+        </p>
+      )}
       {rec.cautions.length > 0 && <ul className="mt-1.5 space-y-0.5 text-[11.5px] text-[#8a5a12]" data-testid="wte-cautions" aria-label={t("note", l)}>{rec.cautions.slice(0, 3).map((x) => <li key={x.en}>! {x[l]}</li>)}</ul>}
       {priced?.priceVnd && <p className="mt-1.5 text-xs text-charcoal" data-testid="wte-price">{t("price", l)}: {vnd(priced.priceVnd.min)}{priced.priceVnd.max !== priced.priceVnd.min ? `–${vnd(priced.priceVnd.max)}` : ""} · {priced.restaurant.name}</p>}
       <p className="mt-2 text-xs text-muted" data-testid="wte-nearest">

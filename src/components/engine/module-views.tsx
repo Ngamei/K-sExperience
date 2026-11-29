@@ -24,7 +24,7 @@ import { Chip } from "@/components/ui/chip";
 import { moduleStats } from "@/lib/data/platform-stats";
 import { ActiveFilterBar, CatalogueLayout, FilterDrawer, type ActiveChip, type FilterDef } from "./filter-drawer";
 import { DetailBlock, OfferingsSection } from "./detail";
-import { filterEstablishments, filterItems, type ModuleFilters } from "@/engine/filters";
+import { establishmentsEmptyState, filterEstablishments, filterItems, type ModuleFilters } from "@/engine/filters";
 import { useModuleFilters, useModuleFilterState } from "@/lib/store/module-filters";
 import { StatusDot } from "@/components/food/badges";
 import { NAV_ICONS } from "@/components/shell/icons";
@@ -359,7 +359,21 @@ export function EstablishmentsView({ d, title }: { d: ModuleData; title: L }) {
             }))}
           </div>
         )}
-        {list.length === 0 ? <Empty text={fill(loc(COPY.emptyEstablishments, locale), { establishments: loc(m.terms.establishments, locale) })} art={<ItemArt moduleId={m.id} category={m.categories[0]?.id ?? ""} accent={m.accent} size={72} />} /> : (
+        {list.length === 0 ? (() => {
+          const all = [...d.index.establishments.values()];
+          const empty = establishmentsEmptyState(all, f) ?? { kind: "no-venues" as const };
+          const est = loc(m.terms.establishments, locale).toLowerCase();
+          const text = empty.kind === "no-venues" ? fill(loc(COPY.emptyEstablishments, locale), { establishments: loc(m.terms.establishments, locale) })
+            : empty.kind === "no-evidence" ? fill(loc(COPY.emptyNoEvidence, locale), { n: all.length, establishments: est,
+              features: empty.attributes.map((k) => { const a = m.establishmentAttributes.find((x) => x.id === k); return a ? loc(a.label, locale) : k; }).join(", ") })
+            : fill(loc(COPY.emptyTooNarrow, locale), { n: all.length, establishments: est });
+          return (
+            <div data-testid="establishment-empty" data-kind={empty.kind}>
+              <Empty text={text} art={<ItemArt moduleId={m.id} category={m.categories[0]?.id ?? ""} accent={m.accent} size={72} />} />
+              {empty.kind !== "no-venues" && <div className="mt-3 flex justify-center"><Button variant="outline" size="sm" onClick={() => set({ est: {} })} data-testid="establishment-clear-filters">{loc(COPY.clearFilters, locale)}</Button></div>}
+            </div>
+          );
+        })() : (
           <div className="grid gap-2" data-testid="establishment-list">
             {list.map(({ e, km }) => (
               <Link key={e.id} href={`${m.routes.establishment}?id=${e.id}`} className="flex items-center gap-3 rounded-2xl border border-line/80 bg-paper p-3 hover:border-forest/30" data-testid="establishment-card">

@@ -81,3 +81,9 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 4. Create Supabase project (PO approval), apply migration, implement `SupabaseRepository` behind the `FoodData` shape, add Auth for Saved/Passport/Admin.
 5. Source licensed photography; add Supabase Storage upload in Admin.
 6. Fill the 4 provinces without dishes (Thái Nguyên, Đắk Nông, Đồng Nai, Hậu Giang) from the master catalogue.
+
+## Sprint 5 — Pilot sprint (PO action plan 2026-11-29, D90)
+- ✅ Stream A (trust + privacy, QA findings KEX-01, -03, -08, -10, -11, -13) — migration 0018, unit, DB and e2e tests; see `docs/BACKLOG.md` → Sprint 5 and `docs/QA_REPORT.md`.
+- ⬜ Stream B (release gate + accounts) — blocked on the PO's QA-environment decision (D90).
+- ⬜ Stream C (lunch shortlist UI) — next for Claude Code: C1 coherent branch card, C2 first-screen results, C3 default area text, C4 hide empty-supply chips, C5 entry points, C6 shared-pin picker.
+- ⬜ Streams D (data) and E (people research) — need the two pilot anchors (D90).
