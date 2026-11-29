@@ -1,5 +1,17 @@
 # QA report
 
+## Sprint 5 C4–C7 — Confirm first, entry points, shared-pin picker, reference caption (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+| # | Command | Result |
+| --- | --- | --- |
+| 1 | `npm run qa` at the final commit | ✅ typecheck · lint (1 pre-existing warning) · **245** unit/integration · build · e2e **139** + 1 skipped · auth e2e 62 · modules e2e **66** |
+| 2 | `npm run test:db` | ✅ ALL DB TESTS PASSED (PostgreSQL had stopped in the container once; restarted, not a test failure) |
+| 3 | C4 on a Pixel 7 | the first "Confirm first" box pushed card 2's Maps link 27 px below the nav — **caught by the C2 e2e guard**; made it one compact line + tighter phone spacing → ✅ two full options still on the first screen |
+| 4 | Merge with `main` @ `8a59d3d` (#23) | `main` took **D90** → this branch's decisions renumbered D91–D96 (only lines not on `main`); seed + exports regenerated |
+
+New tests: `tests/unit/branch.test.ts` (Confirm first), `tests/unit/engine.test.ts` (unsupported chips hidden; selected value stays), `tests/unit/pin-groups.test.ts` (KEX-06 regression on real Sport data; every Food venue in exactly one group), e2e C4 (Confirm first vs branch facts per card), C5 (both doors), modules e2e C4/KEX-08 (no Wi-Fi chip; Bars too-narrow case), C6 (PickoLand + Bang Bang both reachable from the shared pin), business-profile C7 (visible caption).
+
+
 ## Sprint 5 C3 — "Distance from Bến Thành", no GPS (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
 | # | Command | Result |
