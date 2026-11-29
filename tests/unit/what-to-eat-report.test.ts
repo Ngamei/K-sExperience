@@ -9,7 +9,7 @@ const r = whatToEatReport(data.dishes, data.restaurants, data.links);
 
 describe("What-to-eat report headline (KEX-QA-01)", () => {
   it("counts only dishes linked to a real (non-sample, non-candidate) HCMC establishment", () => {
-    const real = new Set(data.restaurants.filter((x) => !x.isSample).map((x) => x.id));
+    const real = new Set(data.restaurants.filter((x) => !x.isSample && !x.closure).map((x) => x.id)); // D67: closed venues are not counted
     const linked = new Set(data.links.filter((l) => !l.isSample && l.status !== "candidate" && real.has(l.restaurantId)).map((l) => l.dishId));
     expect(r.dishesWithVenue).toBe(linked.size);
     expect(r.dishesWithVenue).toBe(foodStats(data).itemsWithEstablishments); // same as the public counts
@@ -17,7 +17,8 @@ describe("What-to-eat report headline (KEX-QA-01)", () => {
   });
 
   it("unlinked dishes are excluded from the headline even though they remain suggestible", () => {
-    const unlinked = data.dishes.filter((d) => !data.links.some((l) => l.dishId === d.id && !l.isSample));
+    const open = new Set(data.restaurants.filter((x) => !x.isSample && !x.closure).map((x) => x.id)); // D67
+    const unlinked = data.dishes.filter((d) => !data.links.some((l) => l.dishId === d.id && !l.isSample && l.status !== "candidate" && open.has(l.restaurantId)));
     expect(unlinked.length).toBeGreaterThan(0);
     expect(r.dishesEligible).toBe(data.dishes.length);
     expect(r.dishesWithVenue).toBe(r.dishesEligible - unlinked.length);

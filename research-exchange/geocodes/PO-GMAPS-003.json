@@ -1,0 +1,122 @@
+{
+  "at": "2026-11-29T04:39:48.279Z",
+  "pins": {
+    "Chả cá lã vọng|Phố Chả Cá/14 Phố cổ Hà Nội, Khu dân cư Phước Kiển A|": {
+      "lon": 106.6964545,
+      "lat": 10.720727,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.720727,106.6964545,17z/data=!4m5!3m4!1s0x31752f001ba4e3bb:0x565ed5b3be0006f6!8m2!3d10.720727!4d106.6964545",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.720727,106.6964545,17z/data=!4m5!3m4!1s0x31752f001ba4e3bb:0x565ed5b3be0006f6!8m2!3d10.720727!4d106.6964545"
+    },
+    "Bún Đậu Bánh Tôm Hồ Tây|Nơ Trang Long|": {
+      "lon": 106.6975796,
+      "lat": 10.8141777,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.8141777,106.6975796,17z/data=!4m5!3m4!1s0x317529ab12f0aa39:0x9241ee27f39d244e!8m2!3d10.8141777!4d106.6975796",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.8141777,106.6975796,17z/data=!4m5!3m4!1s0x317529ab12f0aa39:0x9241ee27f39d244e!8m2!3d10.8141777!4d106.6975796"
+    },
+    "ĐẶC SẢN TÂY BẮC XỨ MÙ|86 Hồ Văn Long|": {
+      "lon": 106.6003172,
+      "lat": 10.8206579,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.8206579,106.6003172,17z/data=!4m5!3m4!1s0x31752beee394e063:0x7786d6fdb87b7dfe!8m2!3d10.8206579!4d106.6003172",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.8206579,106.6003172,17z/data=!4m5!3m4!1s0x31752beee394e063:0x7786d6fdb87b7dfe!8m2!3d10.8206579!4d106.6003172"
+    },
+    "BÁNH CHƯNG BÀ KHOA|VQ9X+CP8|": {
+      "lon": 106.7993118,
+      "lat": 10.8684152,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.8684152,106.7993118,17z/data=!4m5!3m4!1s0x317527001ff58521:0x77c4f67207738a74!8m2!3d10.8684152!4d106.7993118",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.8684152,106.7993118,17z/data=!4m5!3m4!1s0x317527001ff58521:0x77c4f67207738a74!8m2!3d10.8684152!4d106.7993118"
+    },
+    "Đặc Sản Kẹo Cu Đơ Hà Tĩnh Tại Tp. Hồ Chí Minh|RP7J+M2, cầu phú|": {
+      "lon": 106.7300122,
+      "lat": 10.8139905,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.8139905,106.7300122,17z/data=!4m5!3m4!1s0x31752623fa9fd527:0x8172b8d6a6bb8114!8m2!3d10.8139905!4d106.7300122",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.8139905,106.7300122,17z/data=!4m5!3m4!1s0x31752623fa9fd527:0x8172b8d6a6bb8114!8m2!3d10.8139905!4d106.7300122"
+    },
+    "Hội An Quán|308 Đ. Hoàng Văn Thụ|": {
+      "lon": 106.6582805,
+      "lat": 10.7991351,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.7991351,106.6582805,17z/data=!4m5!3m4!1s0x31752936b52e1a03:0x303a9cff3c33a97a!8m2!3d10.7991351!4d106.6582805",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.7991351,106.6582805,17z/data=!4m5!3m4!1s0x31752936b52e1a03:0x303a9cff3c33a97a!8m2!3d10.7991351!4d106.6582805"
+    },
+    "Bánh Hỏi Cháo Lòng Bình Định - Mr. Tú|Đ. 59|": {
+      "lon": 106.6531188,
+      "lat": 10.8534089,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.8534089,106.6531188,17z/data=!4m5!3m4!1s0x3175297d780847ed:0x10a035d5abb2c77e!8m2!3d10.8534089!4d106.6531188",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.8534089,106.6531188,17z/data=!4m5!3m4!1s0x3175297d780847ed:0x10a035d5abb2c77e!8m2!3d10.8534089!4d106.6531188"
+    },
+    "Bánh hỏi cháo lòng Bình Định|Đường số 8|": {
+      "lon": 106.7164322,
+      "lat": 10.830876,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.830876,106.7164322,17z/data=!4m5!3m4!1s0x3175299d6f95bf2d:0x8f0cef67672e26fc!8m2!3d10.830876!4d106.7164322",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.830876,106.7164322,17z/data=!4m5!3m4!1s0x3175299d6f95bf2d:0x8f0cef67672e26fc!8m2!3d10.830876!4d106.7164322"
+    },
+    "Sâm bổ lượng xúa láng|Chợ Đ. Nguyễn Văn Trỗi|": {
+      "lon": 106.6798974,
+      "lat": 10.7864185,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.7864185,106.6798974,17z/data=!4m5!3m4!1s0x31752ff9f4d395e3:0x97218636a048c874!8m2!3d10.7864185!4d106.6798974",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.7864185,106.6798974,17z/data=!4m5!3m4!1s0x31752ff9f4d395e3:0x97218636a048c874!8m2!3d10.7864185!4d106.6798974"
+    },
+    "Nem Lai Vung Út Thẳng HCM|Thanh Đa|": {
+      "lon": 106.7206317,
+      "lat": 10.8133286,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.8133286,106.7206317,17z/data=!4m5!3m4!1s0x317529ed91825f27:0xe46b420bf98b9791!8m2!3d10.8133286!4d106.7206317",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.8133286,106.7206317,17z/data=!4m5!3m4!1s0x317529ed91825f27:0xe46b420bf98b9791!8m2!3d10.8133286!4d106.7206317"
+    },
+    "Đặc Sản Kẹo Dừa Bến Tre Thanh Long|Q24 Nguyễn Hữu Hào|": {
+      "lon": 106.7008975,
+      "lat": 10.7619253,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.7619253,106.7008975,17z/data=!4m5!3m4!1s0x31752f04d4043009:0x3b98236e439dbe83!8m2!3d10.7619253!4d106.7008975",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.7619253,106.7008975,17z/data=!4m5!3m4!1s0x31752f04d4043009:0x3b98236e439dbe83!8m2!3d10.7619253!4d106.7008975"
+    },
+    "Gánh Mưu Sinh (Bánh da lợn & bánh khoai mì- anh Trí)|QMFM+6WQ|": {
+      "lon": 106.6848606,
+      "lat": 10.7730903,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.7730903,106.6848606,17z/data=!4m5!3m4!1s0x31752f0060ab475d:0x8dea23f27f687717!8m2!3d10.7730903!4d106.6848606",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.7730903,106.6848606,17z/data=!4m5!3m4!1s0x31752f0060ab475d:0x8dea23f27f687717!8m2!3d10.7730903!4d106.6848606"
+    },
+    "Bánh bò, bánh da lợn|QP64+FVX, Đoàn Văn Bơ|": {
+      "lon": 106.7072443,
+      "lat": 10.7612292,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/@10.7612292,106.7072443,17z/data=!4m5!3m4!1s0x31752f003587100f:0x6c11aa4ce82d16d5!8m2!3d10.7612292!4d106.7072443",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/@10.7612292,106.7072443,17z/data=!4m5!3m4!1s0x31752f003587100f:0x6c11aa4ce82d16d5!8m2!3d10.7612292!4d106.7072443"
+    }
+  }
+}
