@@ -18,6 +18,7 @@ import {
 } from "@/lib/food/what-to-eat";
 import { COLLECTIONS, GOAL_L, MODES, OCCASION_L, applyPreset, type Preset } from "@/lib/food/what-to-eat-presets";
 import { OriginSelect } from "./origin-select";
+import { AtlasEntry } from "@/components/shell/entry-points";
 import { useFilters } from "@/lib/store/filters";
 import { branchFacts, confirmFirst, pickBranch, type BranchFacts, type ConfirmItem } from "@/lib/food/branch";
 import { DIET_LABELS, MEAL_LABELS, lbl, SPICE_LABELS, TASTE_LABELS } from "@/lib/i18n/labels";
@@ -230,10 +231,14 @@ export function WhatToEatView() {
   return (
     <div className="min-h-full bg-sage-soft/40" data-testid="what-to-eat">
       <div className="mx-auto max-w-6xl px-4 pb-10 pt-5 md:px-6 md:pt-8">
-        <header className="mb-3 lg:mb-4">
+        <header className="mb-3 flex flex-wrap items-end justify-between gap-3 lg:mb-4">
+          <div>
           <p className="hidden text-[11px] font-semibold uppercase tracking-[0.2em] text-forest/70 sm:block">{l === "vi" ? "Ẩm thực Việt · TP.HCM" : "Vietnamese Food · Ho Chi Minh City"}</p>
           <h1 className="font-display text-3xl text-forest md:text-4xl">Hôm nay ăn gì?</h1>
           <p className="mt-1 hidden text-sm text-charcoal/70 sm:block">{t("sub", l)}</p>
+          </div>
+          {/* C5: the way to the Atlas; on phones the bottom nav's Explore tab is that door (first screen stays for options). */}
+          <AtlasEntry className="hidden w-full max-w-sm sm:flex" />
         </header>
 
         {/* C2 (Sprint 5): on phones the meal row comes first, then the results, then the other controls — so 2–3

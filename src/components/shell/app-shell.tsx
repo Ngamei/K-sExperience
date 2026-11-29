@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { NearMeEntry } from "./entry-points";
 import { useEffect } from "react";
 import { recordPath } from "@/lib/nav-history";
 import { usePathname } from "next/navigation";
@@ -124,6 +125,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       )}
 
+      {exp.id === "food" && (onMap || onDiscover) && (
+        /* C5 (Sprint 5): the Atlas answers "where does this dish come from?"; today's meal has its own door. */
+        <div className="z-30 border-b border-line/70 bg-ivory/95 px-4 py-2 md:px-6" data-testid="entry-near-bar">
+          <div className="mx-auto max-w-lg lg:max-w-7xl"><NearMeEntry className="lg:max-w-md" /></div>
+        </div>
+      )}
       <main className={cn("flex-1", fullBleed ? "min-h-0 pb-[calc(57px+env(safe-area-inset-bottom))] lg:pb-0" : "pb-24 lg:pb-12")}>{children}</main>
 
       <nav

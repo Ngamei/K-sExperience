@@ -261,6 +261,25 @@ test.describe("Hôm nay ăn gì?", () => {
     expect(asked, "no GPS request without choosing My location").toBe(false);
   });
 
+  test("C5: two separate doors — the Atlas leads to 'Find food near me', the lunch shortlist leads back", async ({ page, isMobile }) => {
+    for (const path of ["/", "/discover/"]) {
+      await page.goto(path);
+      await expect(page.getByTestId("entry-near")).toContainText("Find food near me");
+    }
+    await page.getByTestId("entry-near").click();
+    await expect(page).toHaveURL(/\/what-to-eat\/$/);
+    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor();
+    await expect(page.getByTestId("entry-near")).toHaveCount(0); // not repeated on the shortlist itself
+    if (isMobile) {
+      await expect(page.getByTestId("entry-atlas")).toBeHidden(); // phones: the Explore tab is the way back; options keep the first screen
+      await page.getByRole("navigation", { name: "Main mobile" }).getByRole("link", { name: /Explore/ }).click();
+    } else {
+      await expect(page.getByTestId("entry-atlas")).toContainText("Where does this dish come from?");
+      await page.getByTestId("entry-atlas").click();
+    }
+    await expect(page).toHaveURL(/\/$/);
+  });
+
   test("marking as eaten with skip-recent removes the dish", async ({ page }) => {
     await page.goto("/what-to-eat/");
     const card = page.getByTestId("wte-card").first();

@@ -85,5 +85,5 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 ## Sprint 5 — Pilot sprint (PO action plan 2026-11-29, D90)
 - ✅ Stream A (trust + privacy, QA findings KEX-01, -03, -08, -10, -11, -13) — migration 0018, unit, DB and e2e tests; see `docs/BACKLOG.md` → Sprint 5 and `docs/QA_REPORT.md`.
 - ⬜ Stream B (release gate + accounts) — blocked on the PO's QA-environment decision (D90).
-- 🔄 Stream C (lunch shortlist UI) — ✅ C1 coherent branch card (D93 `priceUnit`, D94 branch choice) · ✅ C2 first-screen results on phones · ✅ C3 "Distance from Bến Thành", no GPS · ✅ C4 "Confirm first" + no empty-supply chips; next: C5 entry points, C6 shared-pin picker.
+- 🔄 Stream C (lunch shortlist UI) — ✅ C1 coherent branch card (D93 `priceUnit`, D94 branch choice) · ✅ C2 first-screen results on phones · ✅ C3 "Distance from Bến Thành", no GPS · ✅ C4 "Confirm first" + no empty-supply chips · ✅ C5 separate entry points; next: C6 entry points, C6 shared-pin picker.
 - ⬜ Streams D (data) and E (people research) — need the two pilot anchors (D90).
