@@ -180,6 +180,29 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("action-report")).toBeFocused();
   });
 
+  test("C1: each option is one coherent branch — its own price, today's hours and a Maps link", async ({ page, request }) => {
+    const food = await (await request.get("/data/food.json")).json();
+    const linkOf = (dish: string, rest: string) => food.links.find((x: { dishId: string; restaurantId: string }) => x.dishId === dish && x.restaurantId === rest);
+    await page.goto("/what-to-eat/");
+    const cards = page.getByTestId("wte-results").getByTestId("wte-card");
+    await cards.first().waitFor();
+    for (const card of await cards.all()) {
+      const dish = (await card.getAttribute("data-dish-id"))!;
+      const branch = card.getByTestId("wte-branch");
+      const id = (await branch.getAttribute("data-restaurant-id"))!;
+      await expect(branch.getByTestId("wte-branch-name")).toHaveAttribute("href", `/places/${id}/`);
+      const link = linkOf(dish, id);
+      expect(link, `${dish} @ ${id}`).toBeTruthy();
+      const price = branch.getByTestId("wte-branch-price");
+      if (link.priceVnd) await expect(price).toContainText(link.priceVnd.min.toLocaleString("vi-VN"));
+      else await expect(price).toHaveText("Not recorded at this branch");
+      await expect(branch.getByTestId("wte-branch-hours")).not.toBeEmpty();
+      const maps = branch.getByTestId("wte-branch-maps");
+      await expect(maps).toHaveAttribute("href", /^https:\/\//);
+      await expect(maps).toHaveAttribute("target", "_blank");
+    }
+  });
+
   test("marking as eaten with skip-recent removes the dish", async ({ page }) => {
     await page.goto("/what-to-eat/");
     const card = page.getByTestId("wte-card").first();

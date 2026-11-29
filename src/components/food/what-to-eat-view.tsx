@@ -18,6 +18,7 @@ import {
 } from "@/lib/food/what-to-eat";
 import { COLLECTIONS, GOAL_L, MODES, OCCASION_L, applyPreset, type Preset } from "@/lib/food/what-to-eat-presets";
 import { HCMC_CENTER, HCMC_NEIGHBOURHOODS } from "@/lib/food/hcmc";
+import { branchFacts, pickBranch, type BranchFacts } from "@/lib/food/branch";
 import { DIET_LABELS, MEAL_LABELS, lbl, SPICE_LABELS, TASTE_LABELS } from "@/lib/i18n/labels";
 import { useT } from "@/lib/i18n/use-t";
 import { useUser } from "@/lib/store/user";
@@ -51,6 +52,13 @@ const T = {
   eaten: { en: "Ate this", vi: "Đã ăn" }, notToday: { en: "Not today", vi: "Không thích" },
   noPlace: { en: "No HCMC place listed yet", vi: "Chưa có quán ở TP.HCM trong dữ liệu" }, places: { en: "{n} HCMC places · nearest", vi: "{n} quán ở TP.HCM · gần nhất" },
   price: { en: "Recorded price", vi: "Giá đã ghi nhận" },
+  // Sprint 5 C1 — the coherent branch card
+  bPrice: { en: "Price here", vi: "Giá ở quán này" }, bToday: { en: "Today", vi: "Hôm nay" }, bChecked: { en: "Checked", vi: "Kiểm tra" },
+  bNoPrice: { en: "Not recorded at this branch", vi: "Chưa ghi nhận ở quán này" }, bNoHours: { en: "Hours not recorded — check before you go", vi: "Chưa có giờ mở cửa — hãy kiểm tra trước" },
+  bClosed: { en: "Closed today", vi: "Hôm nay đóng cửa" }, bOpenNow: { en: "open now", vi: "đang mở" }, bClosedNow: { en: "closed now", vi: "đang đóng" },
+  bApprox: { en: "approximate pin", vi: "vị trí gần đúng" },
+  bDirections: { en: "Directions (Google Maps)", vi: "Chỉ đường (Google Maps)" }, bSearch: { en: "Find on Google Maps", vi: "Tìm trên Google Maps" },
+  bOthers: { en: "+{n} other places", vi: "+{n} quán khác" },
   emptyTitle: { en: "No dish matches all of these filters", vi: "Không có món nào khớp tất cả bộ lọc" },
   emptyBody: { en: "These filters are restricting the results. Nothing is relaxed automatically — choose what to change:", vi: "Các bộ lọc sau đang giới hạn kết quả. Không có gì tự động nới lỏng — bạn chọn điều chỉnh:" },
   turnOffSaved: { en: "Switch off {x} for this meal", vi: "Tắt {x} cho bữa này" }, remove: { en: "Remove {x}", vi: "Bỏ {x}" }, gives: { en: "{n} dishes", vi: "{n} món" }, givesOne: { en: "1 dish", vi: "1 món" },
@@ -415,8 +423,9 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
   const tried = useUser((s) => Boolean(s.tried[d.id]));
   const toggleSaved = useUser((s) => s.toggleSaved);
   const toggleTried = useUser((s) => s.toggleTried);
-  const nearest = rec.venues[0];
-  const priced = rec.venues.find((v) => v.priceVnd);
+  // C1: every fact below comes from ONE branch (never a price from one place next to another place's name).
+  const branch = pickBranch(rec.venues);
+  const facts = branch ? branchFacts(branch, new Date()) : null;
   const tags = [
     ...d.mealTimes.slice(0, 3).map((m) => lbl(MEAL_LABELS, m, l)),
     ...(d.dietary.includes("vegan") ? [lbl(DIET_LABELS, "vegan", l)] : d.dietary.includes("vegetarian") ? [l === "vi" ? "Chay" : "Vegetarian"] : d.dietary.includes("vegetarian-version-common") ? [l === "vi" ? "Có bản chay" : "Veg version common"] : []),
@@ -438,20 +447,49 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
         </p>
       )}
       {rec.cautions.length > 0 && <ul className="mt-1.5 space-y-0.5 text-[11.5px] text-[#8a5a12]" data-testid="wte-cautions" aria-label={t("note", l)}>{rec.cautions.slice(0, 3).map((x) => <li key={x.en}>! {x[l]}</li>)}</ul>}
-      {priced?.priceVnd && <p className="mt-1.5 text-xs text-charcoal" data-testid="wte-price">{t("price", l)}: {vnd(priced.priceVnd.min)}{priced.priceVnd.max !== priced.priceVnd.min ? `–${vnd(priced.priceVnd.max)}` : ""} · {priced.restaurant.name}</p>}
-      <p className="mt-2 text-xs text-muted" data-testid="wte-nearest">
-        <MapPin className="mr-1 inline size-3.5" />
-        {nearest
-          ? <>{t("places", l, { n: rec.venues.length })}: <Link href={`/places/${nearest.restaurant.id}/`} className="underline hover:text-forest">{nearest.restaurant.name}</Link> · {nearest.km.toFixed(1)} km</>
-          : <span data-testid="wte-no-place">{t("noPlace", l)}</span>}
-      </p>
+      {facts
+        ? <BranchBlock facts={facts} others={rec.venues.length - 1} dishId={d.id} l={l} />
+        : <p className="mt-2 text-xs text-muted" data-testid="wte-nearest"><MapPin className="mr-1 inline size-3.5" /><span data-testid="wte-no-place">{t("noPlace", l)}</span></p>}
       <div className="mt-auto flex flex-wrap gap-1.5 pt-3">
         <Button size="sm" asChild><Link href={`/dishes/${d.id}/`} data-testid="wte-details">{t("details", l)}</Link></Button>
-        {nearest && <Button size="sm" variant="outline" asChild><Link href={`/dishes/${d.id}/#hcmc-block`} data-testid="wte-places"><MapPin /> {t("nearby", l)}</Link></Button>}
+        {facts && <Button size="sm" variant="outline" asChild><Link href={`/dishes/${d.id}/#hcmc-block`} data-testid="wte-places"><MapPin /> {t("nearby", l)}</Link></Button>}
         <Button size="sm" variant={saved ? "primary" : "outline"} onClick={() => toggleSaved(d.id)} aria-pressed={saved} data-testid="wte-save"><Bookmark /> {saved ? t("savedBtn", l) : t("save", l)}</Button>
         <Button size="sm" variant={tried ? "primary" : "outline"} onClick={() => toggleTried(d.id)} aria-pressed={tried} data-testid="wte-eaten"><Check /> {t("eaten", l)}</Button>
         <Button size="sm" variant="ghost" onClick={onNotInterested} data-testid="wte-not-interested"><ThumbsDown /> {t("notToday", l)}</Button>
       </div>
     </article>
+  );
+}
+
+/** Sprint 5 C1: one exact branch — its name, distance, own price + unit, today's hours, checked date and Maps link. */
+function BranchBlock({ facts, others, dishId, l }: { facts: BranchFacts; others: number; dishId: string; l: Lc }) {
+  const r = facts.restaurant;
+  const p = facts.price;
+  const hours = facts.hoursToday === null ? t("bNoHours", l)
+    : facts.hoursToday.length === 0 ? t("bClosed", l)
+    : facts.hoursToday.map(([o, c]) => `${o}–${c}`).join(", ") + (facts.openNow === null ? "" : ` · ${facts.openNow ? t("bOpenNow", l) : t("bClosedNow", l)}`);
+  return (
+    <div className="mt-2 rounded-2xl bg-sage-soft/40 p-2.5 text-xs" data-testid="wte-branch" data-restaurant-id={r.id}>
+      <p className="text-charcoal" data-testid="wte-nearest">
+        <MapPin className="mr-1 inline size-3.5 text-forest" />
+        <Link href={`/places/${r.id}/`} className="font-medium underline hover:text-forest" data-testid="wte-branch-name">{r.name}</Link>
+        <span className="text-muted"> · {facts.km.toFixed(1)} km{facts.precision === "street" ? ` (${t("bApprox", l)})` : ""}</span>
+      </p>
+      <dl className="mt-1 grid grid-cols-[auto_minmax(0,1fr)] gap-x-2 gap-y-0.5">
+        <dt className="text-muted">{t("bPrice", l)}</dt>
+        <dd data-testid="wte-branch-price" data-known={Boolean(p)} className={p ? "text-charcoal" : "text-[#8a5a12]"}>
+          {p ? `${vnd(p.min)}${p.max !== p.min ? `–${vnd(p.max)}` : ""}${p.unit ? ` / ${p.unit}` : ""}` : t("bNoPrice", l)}
+        </dd>
+        <dt className="text-muted">{t("bToday", l)}</dt>
+        <dd data-testid="wte-branch-hours" data-known={facts.hoursToday !== null} className={facts.hoursToday === null ? "text-[#8a5a12]" : "text-charcoal"}>{hours}</dd>
+        {facts.checkedOn && <><dt className="text-muted">{t("bChecked", l)}</dt><dd data-testid="wte-branch-checked" className="text-charcoal">{facts.checkedOn}</dd></>}
+      </dl>
+      <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
+        <a href={facts.maps.url} target="_blank" rel="noopener noreferrer" className="font-medium text-forest underline" data-testid="wte-branch-maps" data-exact={facts.maps.exact}>
+          {facts.maps.exact ? t("bDirections", l) : t("bSearch", l)}
+        </a>
+        {others > 0 && <Link href={`/dishes/${dishId}/#hcmc-block`} className="text-muted underline hover:text-forest" data-testid="wte-more-branches">{t("bOthers", l, { n: others })}</Link>}
+      </div>
+    </div>
   );
 }

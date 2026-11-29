@@ -110,7 +110,8 @@ export interface WteContext {
   dishById: Map<string, Dish>;
 }
 
-export interface VenueMatch { restaurant: Restaurant; km: number; status: string; priceVnd?: { min: number; max: number } }
+/** One branch serving the dish, with THIS branch's own link facts (price, unit, checked date) — never another branch's. */
+export interface VenueMatch { restaurant: Restaurant; km: number; status: string; priceVnd?: { min: number; max: number }; priceUnit?: string; lastVerified?: string }
 export interface Recommendation {
   dish: Dish;
   score: number;
@@ -151,7 +152,7 @@ function venuesFor(d: Dish, f: WhatToEatFilters, ctx: WteContext, cautions: L[])
       if (open === null) unknownHours = true;
     }
     if (f.service === "delivery" && !rest.deliveryLinks.length) unknownDelivery = true;
-    out.push({ restaurant: rest, km, status: l.status, ...(l.priceVnd ? { priceVnd: l.priceVnd } : {}) });
+    out.push({ restaurant: rest, km, status: l.status, ...(l.priceVnd ? { priceVnd: l.priceVnd, ...(l.priceUnit ? { priceUnit: l.priceUnit } : {}) } : {}), ...(l.lastVerified ? { lastVerified: l.lastVerified } : {}) });
   }
   if (unknownPrice) cautions.push(r("Price not confirmed — not counted as within your budget", "Chưa xác nhận giá — chưa tính là trong ngân sách"));
   if (unknownHours) cautions.push(r("Opening hours not confirmed — check before you go", "Chưa xác nhận giờ mở cửa — hãy kiểm tra trước"));
