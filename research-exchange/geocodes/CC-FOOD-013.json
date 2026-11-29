@@ -1,0 +1,333 @@
+{
+  "at": "2026-11-29T16:51:10.083Z",
+  "pins": {
+    "Cơm Gà Xối Mỡ Chị Tống|99 Nguyễn Công Trứ|Bình Thạnh": {
+      "lon": 106.70425,
+      "lat": 10.770161,
+      "precision": "street",
+      "ward": "Phường Sài Gòn",
+      "displayName": "Nguyễn Công Trứ, Khu phố 9, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Dứa • Cơm Gà|74 Nguyễn Gia Trí|Bình Thạnh": {
+      "lon": 106.71721,
+      "lat": 10.810211,
+      "precision": "street",
+      "ward": "Phường Thạnh Mỹ Tây",
+      "displayName": "Nguyễn Gia Trí, Khu phố 49, Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh, 72331, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Gà Xối Mỡ Ánh Vy|123 Bà Hạt|Quận 10": {
+      "lon": 106.671282,
+      "lat": 10.7665,
+      "precision": "exact",
+      "ward": "Phường Vườn Lài",
+      "displayName": "123, Hẻm 123 Bà Hạt, Khu phố 23, Phường Vườn Lài, Thành phố Hồ Chí Minh, 72712, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Gà Cô Ba J|98 Nguyễn Văn Nghi|Gò Vấp": {
+      "lon": 106.683604,
+      "lat": 10.826145,
+      "precision": "street",
+      "ward": "Phường Hạnh Thông",
+      "displayName": "Nguyễn Văn Nghi, Khu phố 11, Phường Hạnh Thông, Thành phố Hồ Chí Minh, 71423, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Gà Xối Mỡ Tư Kiều|29 Đồng Đen|Tân Bình": {
+      "lon": 106.645274,
+      "lat": 10.795236,
+      "precision": "street",
+      "ward": "Phường Bảy Hiền",
+      "displayName": "Đồng Đen, Khu phố 21, Phường Bảy Hiền, Thành phố Hồ Chí Minh, 72124, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Gà Xối Mỡ Thanh Được|7 Bạch Đằng|Bình Thạnh": {
+      "lon": 106.677397,
+      "lat": 10.814708,
+      "precision": "street",
+      "ward": "Phường Hạnh Thông",
+      "displayName": "Bạch Đằng, Khu phố 23, Phường Hạnh Thông, Thành phố Hồ Chí Minh, 71423, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Cơm Gà Xối Mỡ Sáng Ký|82 Nguyễn Công Trứ|Bình Thạnh": {
+      "lon": 106.70425,
+      "lat": 10.770161,
+      "precision": "street",
+      "ward": "Phường Sài Gòn",
+      "displayName": "Nguyễn Công Trứ, Khu phố 9, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Gà Bà Luận Tam Kỳ|82/1 Chu Văn An|Bình Thạnh": {
+      "lon": 106.702862,
+      "lat": 10.811002,
+      "precision": "street",
+      "ward": "Phường Bình Thạnh",
+      "displayName": "Chu Văn An, Khu phố 26, Phường Bình Thạnh, Thành phố Hồ Chí Minh, 72326, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Flan Hoài Thương|10 Cô Giang|Phú Nhuận": {
+      "lon": 106.694085,
+      "lat": 10.762408,
+      "precision": "street",
+      "ward": "Phường Cầu Ông Lãnh",
+      "displayName": "Cô Giang, Khu phố 17, Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh, 71011, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh Flan Ngọc Nga|63 Số 20|Quận 4": {
+      "lon": 106.715098,
+      "lat": 10.73689,
+      "precision": "street",
+      "ward": "Phường Tân Mỹ",
+      "displayName": "Số 20, Phường Tân Mỹ, Thành phố Hồ Chí Minh, 72916, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh Flan Bình Thuận|2 Vũ Huy Tấn|Bình Thạnh": {
+      "lon": 106.695109,
+      "lat": 10.795779,
+      "precision": "street",
+      "ward": "Phường Gia Định",
+      "displayName": "Vũ Huy Tấn, Khu phố 23, Phường Gia Định, Thành phố Hồ Chí Minh, 72330, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh Flan - Hòa Hảo|88 Ngô Quyền|Quận 10": {
+      "lon": 106.665212,
+      "lat": 10.761188,
+      "precision": "exact",
+      "ward": "Phường Diên Hồng",
+      "displayName": "88, Ngô Quyền, Khu phố 18, Phường Diên Hồng, Thành phố Hồ Chí Minh, 72521, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh Flan Dì Chi|35/8B Số 8|Quận 7": {
+      "lon": 106.695635,
+      "lat": 10.721541,
+      "precision": "street",
+      "ward": "Xã Nhà Bè",
+      "displayName": "Đường số 8, Ấp 29, Xã Nhà Bè, Thành phố Hồ Chí Minh, 73206, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh Flan Mận Nguyễn|92 Ba Tháng Hai|Quận 10": {
+      "lon": 106.660369,
+      "lat": 10.764106,
+      "precision": "street",
+      "ward": "Phường Diên Hồng",
+      "displayName": "Ba Tháng Hai, Khu phố 8, Phường Diên Hồng, Thành phố Hồ Chí Minh, 72521, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quân Bánh Flan Quen Mà Lạ|210 Lê Quang Sung|Quận 6": {
+      "lon": 106.645211,
+      "lat": 10.751577,
+      "precision": "street",
+      "ward": "Phường Bình Tây",
+      "displayName": "Lê Quang Sung, Khu phố 9, Phường Bình Tây, Thành phố Hồ Chí Minh, 73121, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh tằm bì Đồng Tháp|352 Nguyễn Trãi|Quận 5": {
+      "lon": 106.673559,
+      "lat": 10.755492,
+      "precision": "exact",
+      "ward": "Phường An Đông",
+      "displayName": "Bánh Tằm Bì Đồng Tháp, 352, Nguyễn Trãi, Khu phố 18, Phường An Đông, Thành phố Hồ Chí Minh, 72721, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Trung - Bánh Tằm Bì, Há Cảo & Xôi Gà|5 Hoàng Thiều Hoa|Tân Phú": {
+      "lon": 106.629128,
+      "lat": 10.774302,
+      "precision": "street",
+      "ward": "Phường Phú Thạnh",
+      "displayName": "Hoàng Thiều Hoa, Khu phố 24, Phường Phú Thạnh, Thành phố Hồ Chí Minh, 72013, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh Tằm Bì Cô Bảy Cần Thơ|436/29 CMT8|Quận 3": {
+      "lon": 106.658113,
+      "lat": 10.791038,
+      "precision": "street",
+      "ward": "Phường Tân Sơn Nhất",
+      "displayName": "Câu lạc bộ Văn hóa -Thể dục thể thao CMT8, 1034, Hẻm 1014/13 Cách mạng tháng 8, Khu phố 18, Phường Tân Sơn Nhất, Thành phố Hồ Chí Minh, 72121, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh Tằm Bì Bà Bảy|273 Nguyễn Văn Khối|Gò Vấp": {
+      "lon": 106.649063,
+      "lat": 10.843629,
+      "precision": "street",
+      "ward": "Phường Thông Tây Hội",
+      "displayName": "Nguyễn Văn Khối, Khu phố 25, Phường Thông Tây Hội, Thành phố Hồ Chí Minh, 71426, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bếp Nhà Bao Tiểu Thư - Cơm & Bánh Tằm Bì|43 Đào Cam Mộc|Quận 8": {
+      "lon": 106.671597,
+      "lat": 10.742711,
+      "precision": "street",
+      "ward": "Phường Chánh Hưng",
+      "displayName": "Đường Đào Cam Mộc, Khu phố 39, Phường Chánh Hưng, Thành phố Hồ Chí Minh, 73023, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh Canh Hẹ Chả Cá Phú Yên - Út Quyên|437 Trần Xuân Soạn|Quận 7": {
+      "lon": 106.708285,
+      "lat": 10.751758,
+      "precision": "exact",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Bánh Canh Hẹ Chả Cá Phú Yên Út Quyên, 437, Trần Xuân Soạn, Khu phố 2, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hẹ Quán|113 Cao Thắng|Quận 10": {
+      "lon": 106.682039,
+      "lat": 10.793096,
+      "precision": "exact",
+      "ward": "Phường Phú Nhuận",
+      "displayName": "113, Cao Thắng, Khu phố 22, Phường Phú Nhuận, Thành phố Hồ Chí Minh, 72221, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh canh hẹ Cô Thủy|7 Chung Cư A2|Phú Nhuận": {
+      "failed": true,
+      "reason": "not found"
+    },
+    "Bánh canh hẹ - Bún chả cá - Ẩm Thực PHÚ YÊN|111 Diệp Minh Châu|Tân Phú": {
+      "lon": 106.632897,
+      "lat": 10.79662,
+      "precision": "street",
+      "ward": "Phường Tân Sơn Nhì",
+      "displayName": "Diệp Minh Châu, Khu phố 46, Phường Tân Sơn Nhì, Thành phố Hồ Chí Minh, 72008, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh mì xíu mại 79 Đà Lạt - Thành Thái|3/71/10 Thành Thái|Quận 10": {
+      "lon": 106.665094,
+      "lat": 10.772598,
+      "precision": "street",
+      "ward": "Phường Diên Hồng",
+      "displayName": "Thành Thái, Khu phố 1, Phường Diên Hồng, Thành phố Hồ Chí Minh, 72521, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh mì xíu mại chấm Đà Lạt KL|525 Hẻm 525 Sư Vạn Hạnh|Quận 10": {
+      "lon": 106.667492,
+      "lat": 10.77421,
+      "precision": "street",
+      "ward": "Phường Hòa Hưng",
+      "displayName": "Hẻm 525 Sư Vạn Hạnh, Khu phố 19, Phường Hòa Hưng, Thành phố Hồ Chí Minh, 72523, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh mì xíu mại cô Phương|137 Trang Tử|Quận 6": {
+      "lon": 106.653563,
+      "lat": 10.751393,
+      "precision": "street",
+      "ward": "Phường Chợ Lớn",
+      "displayName": "Trang Tử, Khu phố 23, Phường Chợ Lớn, Thành phố Hồ Chí Minh, 72723, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Tiệm bánh mì xíu mại trứng muối cô Lành|6 Hồ Xuân Hương|Bình Thạnh": {
+      "lon": 106.68754,
+      "lat": 10.77653,
+      "precision": "street",
+      "ward": "Phường Xuân Hòa",
+      "displayName": "Hồ Xuân Hương, Khu phố 1, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh mì xíu mại Đà Lạt ngon Bình Thạnh|07 Hoàng Hoa Thám|Bình Thạnh": {
+      "lon": 106.690569,
+      "lat": 10.806036,
+      "precision": "street",
+      "ward": "Phường Gia Định",
+      "displayName": "Hoàng Hoa Thám, Khu phố 10, Phường Gia Định, Thành phố Hồ Chí Minh, 72330, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán bánh mướt Nghệ An - Tuấn Hoa|201/30 Nguyễn Xí|Bình Thạnh": {
+      "lon": 106.703711,
+      "lat": 10.821447,
+      "precision": "street",
+      "ward": "Phường Bình Lợi Trung",
+      "displayName": "Nguyễn Xí, Khu phố 31, Phường Bình Lợi Trung, Thành phố Hồ Chí Minh, 72329, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bánh Mướt Nghệ An Kiên Loan|75/5 Nguyễn Tư Giản|Gò Vấp": {
+      "lon": 106.638646,
+      "lat": 10.832645,
+      "precision": "street",
+      "ward": "Phường An Hội Tây",
+      "displayName": "Nguyễn Tư Giản, Khu phố 17, Phường An Hội Tây, Thành phố Hồ Chí Minh, 71427, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hoài - Bánh Mướt Xáo Lòng Nghệ An|48/11 Trương Phước Phan|Bình Tân": {
+      "lon": 106.614107,
+      "lat": 10.772865,
+      "precision": "street",
+      "ward": "Phường Bình Trị Đông",
+      "displayName": "Trương Phước Phan, Khu phố 9, Phường Bình Trị Đông, Thành phố Hồ Chí Minh, 72031, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Đồng Mọ 37 - Cháo Lươn & Bánh Mướt|144/25 Phạm Văn Hân|Bình Thạnh": {
+      "failed": true,
+      "reason": "not found"
+    },
+    "Bánh Mì Chảo Anh Mập|93 Mạc Thị Bưởi|Quận 1": {
+      "lon": 106.704927,
+      "lat": 10.775518,
+      "precision": "street",
+      "ward": "Phường Sài Gòn",
+      "displayName": "Mạc Thị Bưởi, Khu phố 9, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Điểm Tâm 134|144 Ký Con|Quận 1": {
+      "lon": 106.697436,
+      "lat": 10.768267,
+      "precision": "street",
+      "ward": "Phường Bến Thành",
+      "displayName": "Ký Con, Khu phố 15, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bò Kho Ti Ti|353/37 Phạm Ngũ Lão|Quận 1": {
+      "lon": 106.695446,
+      "lat": 10.769522,
+      "precision": "street",
+      "ward": "Phường Bến Thành",
+      "displayName": "Phạm Ngũ Lão, Khu phố 3, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bò Kho Ông Bà Già|84/34 Bùi Viện|Quận 1": {
+      "lon": 106.693031,
+      "lat": 10.767417,
+      "precision": "exact",
+      "ward": "Phường Bến Thành",
+      "displayName": "LaCa Hostel, 84/34, Hẻm 84 Bùi Viện, Khu phố 12, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hủ Tiếu Mì Bò Viên, Bò Kho 158 Nguyễn Công Trứ|158 Nguyễn Công Trứ|Quận 1": {
+      "lon": 106.701343,
+      "lat": 10.768619,
+      "precision": "street",
+      "ward": "Phường Bến Thành",
+      "displayName": "Nguyễn Công Trứ, Khu phố 17, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán mì cá - bò kho Nguyễn Tiểu La|272/42 Nguyễn Tiểu La|Quận 10": {
+      "lon": 106.666244,
+      "lat": 10.764046,
+      "precision": "street",
+      "ward": "Phường Diên Hồng",
+      "displayName": "Nguyễn Tiểu La, Khu phố 24, Phường Diên Hồng, Thành phố Hồ Chí Minh, 72521, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Hủ Tiếu Bò Kho Trần Nhân Tôn|162 Trần Nhân Tôn|Quận 10": {
+      "lon": 106.6753,
+      "lat": 10.760078,
+      "precision": "street",
+      "ward": "Phường An Đông",
+      "displayName": "Trần Nhân Tôn, Khu phố 23, Phường An Đông, Thành phố Hồ Chí Minh, 72721, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hủ Tiếu Mì Sườn Kho Ngô Quyền|192 Ngô Quyền|Quận 10": {
+      "lon": 106.665148,
+      "lat": 10.761126,
+      "precision": "street",
+      "ward": "Phường Diên Hồng",
+      "displayName": "Ngô Quyền, Khu phố 18, Phường Diên Hồng, Thành phố Hồ Chí Minh, 72521, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bò Kho Gánh Sài Gòn|029 Lô H|Quận 10": {
+      "lon": 106.628712,
+      "lat": 10.754065,
+      "precision": "street",
+      "ward": "Phường Phú Lâm",
+      "displayName": "Lô H-I Cư xá Phú Lâm B, Khu phố 12, Phường Phú Lâm, Thành phố Hồ Chí Minh, 73123, Việt Nam",
+      "origin": "geocoder"
+    }
+  }
+}
