@@ -33,7 +33,7 @@ describe("Supabase row mapping round-trips without loss", () => {
   });
 });
 
-describe("priceUnit (D93) on dish ↔ establishment links", () => {
+describe("priceUnit (D94) on dish ↔ establishment links", () => {
   it("round-trips through the row mapping and is omitted when absent", async () => {
     const { DishRestaurantLinkSchema } = await import("@/lib/data/schema");
     const base = realLinks.find((l) => l.priceVnd)!;

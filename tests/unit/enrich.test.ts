@@ -90,7 +90,7 @@ describe("enrichment — merge into an existing record", () => {
     expect(DishRestaurantLinkSchema.safeParse({ dishId: "pho-sai-gon", restaurantId: r.id, status: "source-listed", isSample: false, menuEvidence: { type: "published-source", note: dishes[0].evidence, url: dishes[0].url }, priceVnd: dishes[0].priceVnd, lastVerified: "2026-11-28" }).success).toBe(true);
   });
 
-  it("D93: a price unit travels with its price; a new price without a unit drops the old unit", () => {
+  it("D94: a price unit travels with its price; a new price without a unit drops the old unit", () => {
     const r = record();
     applyEnrichment(r, { sources: ["https://listing.vn/a"], dishes: [{ dishId: "pho-sai-gon", url: "https://listing.vn/a", priceVnd: { min: 55000, max: 55000 }, priceUnit: "bowl" }] }, "2026-11-29");
     expect(r.dishes[0]).toMatchObject({ priceVnd: { min: 55000, max: 55000 }, priceUnit: "bowl" });
@@ -99,7 +99,7 @@ describe("enrichment — merge into an existing record", () => {
     expect(r.dishes[0].priceVnd).toEqual({ min: 60000, max: 60000 });
     expect(r.dishes[0].priceUnit).toBeUndefined();
   });
-  it("D93: research batches accept priceUnit only with priceVnd", () => {
+  it("D94: research batches accept priceUnit only with priceVnd", () => {
     const dish = (d: object) => BatchDishSchema.safeParse(d).success;
     expect(dish({ dishId: "pho-sai-gon", url: "https://x.vn/a", priceVnd: { min: 50000, max: 50000 }, priceUnit: "bowl" })).toBe(true);
     expect(dish({ dishId: "pho-sai-gon", url: "https://x.vn/a", priceUnit: "bowl" })).toBe(false);

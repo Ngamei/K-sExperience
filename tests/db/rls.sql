@@ -762,21 +762,21 @@ insert into results select 'KEX-01: my_member_tier()/my_member_limit() answer fo
   and (select v from r18 where k = 'my-limit') is not distinct from member_limit('00000000-0000-0000-0000-000000000030', 'saved_references')::text;
 insert into results select 'KEX-01: guests cannot call my_member_tier()', v = 'denied' from r18 where k = 'anon-my-tier';
 -- end 0018 ------------------------------------------------------------------------------------------------
--- 0019 D93: link price unit --------------------------------------------------------------------------------
+-- 0019 D94: link price unit --------------------------------------------------------------------------------
 reset role;
 do $$ begin
   update dish_restaurant_links set price_unit = 'bowl' where price_min_vnd is null and dish_id = (select dish_id from dish_restaurant_links where price_min_vnd is null limit 1)
     and restaurant_id = (select restaurant_id from dish_restaurant_links where price_min_vnd is null limit 1);
-  insert into results values ('D93: a price unit without a price is rejected', false);
-exception when check_violation then insert into results values ('D93: a price unit without a price is rejected', true); end $$;
+  insert into results values ('D94: a price unit without a price is rejected', false);
+exception when check_violation then insert into results values ('D94: a price unit without a price is rejected', true); end $$;
 do $$ declare d text; r text; begin
   select dish_id, restaurant_id into d, r from dish_restaurant_links where price_min_vnd is not null limit 1;
   update dish_restaurant_links set price_unit = 'bowl' where dish_id = d and restaurant_id = r;
-  insert into results select 'D93: a price unit with a price is stored', price_unit = 'bowl' from dish_restaurant_links where dish_id = d and restaurant_id = r;
+  insert into results select 'D94: a price unit with a price is stored', price_unit = 'bowl' from dish_restaurant_links where dish_id = d and restaurant_id = r;
   update dish_restaurant_links set price_unit = null where dish_id = d and restaurant_id = r;
 end $$;
 set role anon;
-insert into results select 'D93: anon can read price_unit', count(price_unit) >= 0 from dish_restaurant_links;
+insert into results select 'D94: anon can read price_unit', count(price_unit) >= 0 from dish_restaurant_links;
 reset role;
 -- end 0019 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;

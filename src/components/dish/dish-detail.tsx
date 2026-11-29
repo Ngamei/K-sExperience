@@ -20,6 +20,7 @@ import { CategoryBadge } from "@/components/food/badges";
 import { DishCard } from "@/components/food/dish-card";
 import { useFoodData } from "@/components/food/food-data";
 import type { Dish, DishRestaurantLink, Restaurant } from "@/lib/data/schema";
+import { mapsSearchTerm } from "@/lib/food/maps-search";
 
 const Block = DetailBlock;
 
@@ -174,7 +175,7 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
           status={realStatus}
           noneFoundBody={t("status.noneFoundBody")}
           note={t("dish.hcmcNote")}
-          mapsQuery={d.nameVi}
+          mapsQuery={mapsSearchTerm(d)}
         >
           <div className="mt-2.5 flex flex-wrap gap-2">
             <button

@@ -12,7 +12,7 @@ export const HCMC_CENTER: LngLat = [106.6983, 10.7725];
 /**
  * Reference points for "distance from …" (Sprint 5 C3). The first entry is the default everywhere: Bến Thành, the
  * District 1 pilot anchor area, so no one needs GPS to see distances. Thảo Điền is the centre of its PO-approved search
- * area (data/neighbourhoods/neighbourhoods.json). The named pilot anchors themselves await PO approval (D90).
+ * area (data/neighbourhoods/neighbourhoods.json). The named pilot anchors themselves await PO approval (D91).
  */
 export const HCMC_NEIGHBOURHOODS: { id: string; name: string; center: LngLat }[] = [
   { id: "ben-thanh", name: "Bến Thành", center: HCMC_CENTER },

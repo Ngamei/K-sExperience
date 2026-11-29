@@ -1,42 +1,23 @@
 # Master catalogue import report
 
-_Generated 2026-11-28 from `../../../tmp/intake-f4Uz5h/dishes.json`._
+_Generated 2026-11-29 from `../../../tmp/intake-9frQ5M/dishes.json`._
 
 | | Count |
 | --- | ---: |
-| Rows in file | 20 |
+| Rows in file | 2 |
 | Rejected rows (errors) | 0 |
-| Matched existing dishes | 0 (by id 0, by name 0) |
-| New dishes added | 20 |
-| Existing dishes kept (not in file) | 160 |
+| Matched existing dishes | 1 (by id 1, by name 0) |
+| New dishes added | 1 |
+| Existing dishes kept (not in file) | 179 |
 | "verified" without sources → pending-review | 0 |
-| Total after merge | 180 |
+| Total after merge | 181 |
 | Restaurant links pointing to missing dishes | 0 (must be 0) |
 
 ## Matched (fields changed)
-none
+- `banh-troi-banh-chay` (id): nameVi, nameEn, origins, ingredients, description
 
 ## Added
-- `bun-bo-nam-bo`
-- `mien-ga`
-- `mien-luon-tron`
-- `mi-van-than`
-- `banh-goi`
-- `ca-com-sua-rim-dau-phong`
-- `canh-chua-dau-ca-dieu-hong-nau-dau-rong`
-- `ca-trich-kho-ca-chua`
-- `canh-rau-san-nau-ca`
-- `chan-ga-tron-xi-dau`
-- `bo-tai-chanh`
-- `oc-om-chuoi-dau`
-- `tom-rang-thit-ba-chi`
-- `muc-nhoi-thit-sot-ca-chua`
-- `ba-chi-rang-chay-canh`
-- `ca-loc-kho-tieu`
-- `ca-chim-sot-nam-linh-chi`
-- `canh-bo-nau-khe`
-- `nham-tram`
-- `goi-ca-dang`
+- `banh-troi`
 
 ## Kept, not in import (review)
 - `pho-bo-ha-noi`
@@ -56,7 +37,6 @@ none
 - `xoi-xeo`
 - `banh-tom-ho-tay`
 - `com-lang-vong`
-- `banh-troi-banh-chay`
 - `o-mai-hang-duong`
 - `banh-khuc`
 - `banh-da-cua-hai-phong`
@@ -199,6 +179,26 @@ none
 - `hu-tieu-bo-kho`
 - `pho-chien-phong`
 - `muop-xao-long-ga`
+- `bun-bo-nam-bo`
+- `mien-ga`
+- `mien-luon-tron`
+- `mi-van-than`
+- `banh-goi`
+- `ca-com-sua-rim-dau-phong`
+- `canh-chua-dau-ca-dieu-hong-nau-dau-rong`
+- `ca-trich-kho-ca-chua`
+- `canh-rau-san-nau-ca`
+- `chan-ga-tron-xi-dau`
+- `bo-tai-chanh`
+- `oc-om-chuoi-dau`
+- `tom-rang-thit-ba-chi`
+- `muc-nhoi-thit-sot-ca-chua`
+- `ba-chi-rang-chay-canh`
+- `ca-loc-kho-tieu`
+- `ca-chim-sot-nam-linh-chi`
+- `canh-bo-nau-khe`
+- `nham-tram`
+- `goi-ca-dang`
 
 ## Issues
-- warning row 20 (Gỏi cà đắng): No primary origin; dish will be placed at its first associated origin
+none

@@ -72,3 +72,11 @@ test("sample venues are opt-in, always labelled, and never verified-real", async
   await expect(page.getByTestId("sample-warning")).toBeVisible();
   await expect(page.getByRole("button", { name: /Directions/ })).toBeDisabled();
 });
+
+test("Google Maps search uses the shorter search term when a dish has one (PO 2026-11-29)", async ({ page }) => {
+  await page.goto("/dishes/ba-khia-muoi-rach-goc/");
+  const link = page.getByTestId("hcmc-block").getByTestId("google-maps-search");
+  await expect(link).toHaveAttribute("href", `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Ba khía, Hồ Chí Minh")}`);
+  await page.goto("/dishes/bun-bo-hue/");
+  await expect(page.getByTestId("hcmc-block").getByTestId("google-maps-search")).toHaveAttribute("href", `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Bún bò Huế, Hồ Chí Minh")}`);
+});

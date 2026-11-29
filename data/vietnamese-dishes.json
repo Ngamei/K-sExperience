@@ -2,10 +2,10 @@
   "metadata": {
     "dataset": "mixed",
     "label": "Master catalogue merged with remaining seed dishes",
-    "generatedAt": "2026-11-28",
-    "sourceFile": "../../../tmp/intake-f4Uz5h/dishes.json",
-    "recordCount": 180,
-    "seedCount": 138
+    "generatedAt": "2026-11-29",
+    "sourceFile": "../../../tmp/intake-9frQ5M/dishes.json",
+    "recordCount": 181,
+    "seedCount": 137
   },
   "dishes": [
     {
@@ -943,8 +943,8 @@
     },
     {
       "id": "banh-troi-banh-chay",
-      "nameVi": "Bánh trôi bánh chay",
-      "nameEn": "Floating rice dumplings",
+      "nameVi": "Bánh chay",
+      "nameEn": "Mung bean rice dumplings in syrup",
       "altNames": [],
       "category": "sweet",
       "dishType": "dessert",
@@ -953,10 +953,6 @@
           "provinceId": "ha-noi",
           "regionId": "mien-bac",
           "role": "primary"
-        },
-        {
-          "regionId": "mien-bac",
-          "role": "associated"
         }
       ],
       "regionIds": [
@@ -964,7 +960,6 @@
       ],
       "ingredients": [
         "glutinous rice",
-        "palm sugar",
         "mung bean",
         "sesame"
       ],
@@ -980,8 +975,8 @@
         "afternoon"
       ],
       "description": {
-        "vi": "Bánh trôi nhân đường phên và bánh chay nhân đỗ xanh trong dịp Tết Hàn Thực.",
-        "en": "Glutinous rice balls filled with palm sugar or mung bean, made for the Hàn Thực festival."
+        "en": "Glutinous rice dumplings filled with mung bean, made for the Hàn Thực festival.",
+        "vi": "Bánh chay nhân đỗ xanh, ăn trong dịp Tết Hàn Thực."
       },
       "photos": [
         {
@@ -995,7 +990,7 @@
       "verification": {
         "status": "seed-unverified"
       },
-      "dataset": "seed",
+      "dataset": "master",
       "prominence": 3
     },
     {
@@ -8968,6 +8963,51 @@
       ],
       "verification": {
         "status": "pending-review"
+      },
+      "dataset": "master",
+      "prominence": 3
+    },
+    {
+      "id": "banh-troi",
+      "nameVi": "Bánh trôi",
+      "nameEn": "Floating rice balls",
+      "altNames": [],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "provinceId": "ha-noi",
+          "regionId": "mien-bac",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "mien-bac"
+      ],
+      "ingredients": [
+        "glutinous rice",
+        "palm sugar",
+        "sesame"
+      ],
+      "taste": [
+        "sweet",
+        "chewy"
+      ],
+      "spiceLevel": 0,
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "vi": "Bánh trôi nhân đường phên, làm trong dịp Tết Hàn Thực.",
+        "en": "Glutinous rice balls filled with palm sugar, made for the Hàn Thực festival."
+      },
+      "photos": [],
+      "sources": [],
+      "verification": {
+        "status": "seed-unverified"
       },
       "dataset": "master",
       "prominence": 3

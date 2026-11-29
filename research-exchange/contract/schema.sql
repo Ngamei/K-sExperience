@@ -1228,7 +1228,7 @@ grant execute on function my_member_limit(text) to authenticated;
 
 
 -- ===== 0019_link_price_unit.sql =====
--- 0019 · Food dish ↔ establishment links record what the price buys (Sprint 5 C1, D93).
+-- 0019 · Food dish ↔ establishment links record what the price buys (Sprint 5 C1, D94).
 --
 -- price_unit: the unit as the source states it ("bowl", "plate", "portion", "piece", "set", "person" …), so a branch card
 -- can show "45,000 ₫ / bowl". Optional and never guessed: existing prices keep a null unit until research records one.

@@ -28,9 +28,9 @@ New e2e: `C2: the first screen shows actionable options` — phone: the first tw
 
 | # | Command | Result |
 | --- | --- | --- |
-| 1 | `npm run qa` after `priceUnit` (D93, 0019) | ✅ typecheck · lint (1 pre-existing warning) · 230 unit/integration · build · e2e 129 + 1 skipped · auth e2e 62 · modules e2e 64 |
-| 2 | `npm run test:db` (0019) | ✅ ALL DB TESTS PASSED, incl. 3 new D93 checks (unit without price rejected, unit with price stored, anon reads the column); seed regenerated, parity ✅ |
-| 3 | `npm run qa` after the branch card (D94) | ✅ typecheck · lint (1 pre-existing warning) · **234** unit/integration · build · e2e **131** + 1 skipped · auth e2e 62 · modules e2e 64 |
+| 1 | `npm run qa` after `priceUnit` (D94, 0019) | ✅ typecheck · lint (1 pre-existing warning) · 230 unit/integration · build · e2e 129 + 1 skipped · auth e2e 62 · modules e2e 64 |
+| 2 | `npm run test:db` (0019) | ✅ ALL DB TESTS PASSED, incl. 3 new D94 checks (unit without price rejected, unit with price stored, anon reads the column); seed regenerated, parity ✅ |
+| 3 | `npm run qa` after the branch card (D95) | ✅ typecheck · lint (1 pre-existing warning) · **234** unit/integration · build · e2e **131** + 1 skipped · auth e2e 62 · modules e2e 64 |
 | 4 | Visual check, Pixel 7, What-to-eat at Fri 12:00 | ✅ bánh mì Sài Gòn → Bánh Mì Huỳnh Hoa 0.6 km, 38.000–78.000₫, 06:00–22:00 · open now, checked 2026-11-27, "+18 other places"; a branch without a price reads "Not recorded at this branch" |
 
 New tests: `tests/unit/branch.test.ts` (bánh mì regression; every fact on every card belongs to the picked branch; walking-band choice; unknown stays unknown), `tests/unit/db-rows.test.ts` + `tests/unit/enrich.test.ts` (priceUnit round-trip, unit needs price, unit travels with its price, batch schema), `tests/db/rls.sql` (0019), `e2e/what-to-eat.spec.ts` (each card's price/hours/Maps link match that branch's data).
@@ -38,7 +38,7 @@ New tests: `tests/unit/branch.test.ts` (bánh mì regression; every fact on ever
 
 ## Sprint 5 stream A — trust and privacy fixes (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
-Scope: QA findings KEX-01 (migration 0018, D91), KEX-03 (D92), KEX-08, KEX-10, KEX-11, KEX-13 from the 29 Nov production QA; base `main` @ `a5903fd` (unchanged at PR time). Environment: Linux cloud container, headless Chromium (Playwright 1.63), local PostgreSQL 16 + PostGIS 3.
+Scope: QA findings KEX-01 (migration 0018, D92), KEX-03 (D93), KEX-08, KEX-10, KEX-11, KEX-13 from the 29 Nov production QA; base `main` @ `a5903fd` (unchanged at PR time). Environment: Linux cloud container, headless Chromium (Playwright 1.63), local PostgreSQL 16 + PostGIS 3.
 
 | # | Command | Result |
 | --- | --- | --- |
@@ -161,6 +161,12 @@ Screenshots: `docs/screenshots/settings-admin/after-membership-*.png`, `after-ad
 
 _Run date: 2026-11-28 (re-run after PO decisions D55–D58: mobile nav, soft meal time, pastel themes, research exchange) · Branch `claude/trusting-clarke-44sf7b` · Environment: Linux cloud container, Node 22.23.5, npm 10.9.9,
 headless Chromium (Playwright 1.63) with SwiftShader WebGL._ The exact commit is the branch head that contains this file.
+
+## 2026-11-29 · D90: bánh trôi / bánh chay split + Google Maps search terms
+
+- CC-CAT-001 intake dry run + `--apply`: matched `banh-troi-banh-chay` by id (renamed Bánh chay; photo kept), added `banh-troi` → 181 dishes, no orphan links.
+- New `tests/unit/maps-search.test.ts` (every term belongs to a dish and is shorter than its name; fallback to the Vietnamese name) and e2e `priority-journey.spec.ts` › "Google Maps search uses the shorter search term" (href for ba-khia-muoi-rach-goc = "Ba khía, Hồ Chí Minh"; bún bò Huế unchanged).
+- `npm run qa` → **exit 0**: vitest 30 files / 223 tests, e2e 127, e2e-auth 62, e2e-modules 62. `npm run test:db` → ALL DB TESTS PASSED (parity 181 dishes).
 
 ## 2026-11-29 · PO-GMAPS-002 (Google Maps venues for 24 dishes)
 
