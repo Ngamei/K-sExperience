@@ -45,6 +45,7 @@ test("guest reports a Food place without a photo; the report is new, unattribute
     await expect(p.getByTestId("report-photo-field")).toHaveAttribute("data-enabled", "false");
     await expect(p.getByTestId("report-photo-unavailable")).toContainText("Sign in to attach a photograph");
     await p.getByTestId("report-evidence-url").fill("https://example.com/notice");
+    await expect(p.getByTestId("report-email-hint")).not.toContainText("linked to your account");
     await p.getByTestId("report-email").fill("guest@example.com");
   });
   const r = (await reports()).find((x) => x.details.includes(t))!;
@@ -81,6 +82,7 @@ test("signed-in customer reports a Sport venue with a photo; staff triage it in 
   const uid = (await users()).find((u) => u.email === email)!.id;
   await fileReport(page, "/sport/nearby/?id=pickoland-thao-dien", "incorrect-photo", `Header photo is another venue (${t})`, async (p) => {
     await expect(p.getByTestId("report-photo-field")).toHaveAttribute("data-enabled", "true");
+    await expect(p.getByTestId("report-email-hint")).toContainText("this report is linked to your account"); // KEX-13
     await p.getByTestId("report-photo").setInputFiles({ name: "evidence.png", mimeType: "image/png", buffer: PNG });
   });
   const r = (await reports()).find((x) => x.details.includes(t))!;

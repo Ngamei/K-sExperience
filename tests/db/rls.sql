@@ -719,5 +719,65 @@ insert into results select 'info_reports trigger functions not executable by API
   and not has_function_privilege('anon', 'audit_info_report()', 'execute') and not has_function_privilege('anon', 'info_report_before_update()', 'execute');
 -- end 0017 info reports -----------------------------------------------------------------------------------
 
+-- 0018 KEX-01: membership lookups bound to the caller -----------------------------------------------------
+reset role;
+insert into results select 'KEX-01: uid-taking membership lookups not executable by API roles',
+  not has_function_privilege('authenticated', 'member_tier(uuid)', 'execute') and not has_function_privilege('anon', 'member_tier(uuid)', 'execute')
+  and not has_function_privilege('authenticated', 'member_limit(uuid, text)', 'execute') and not has_function_privilege('anon', 'member_limit(uuid, text)', 'execute')
+  and not has_function_privilege('authenticated', 'member_stored_tier(uuid)', 'execute') and not has_function_privilege('anon', 'member_stored_tier(uuid)', 'execute');
+insert into results select 'KEX-01: no SECURITY DEFINER function taking a uuid is executable by API roles',
+  not exists (select 1 from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+              where n.nspname = 'public' and p.prosecdef and 'uuid'::regtype = any (p.proargtypes::regtype[])
+                and (has_function_privilege('authenticated', p.oid, 'execute') or has_function_privilege('anon', p.oid, 'execute')));
+create temp table r18 (k text, v text);
+grant all on r18 to anon, authenticated;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000030';
+do $$ begin
+  perform member_tier('00000000-0000-0000-0000-000000000006');
+  insert into r18 values ('other-tier', 'leaked');
+exception when insufficient_privilege then insert into r18 values ('other-tier', 'denied'); end $$;
+do $$ begin
+  perform member_limit('00000000-0000-0000-0000-000000000006', 'saved_references');
+  insert into r18 values ('other-limit', 'leaked');
+exception when insufficient_privilege then insert into r18 values ('other-limit', 'denied'); end $$;
+do $$ begin
+  perform member_stored_tier('00000000-0000-0000-0000-000000000006');
+  insert into r18 values ('other-stored', 'leaked');
+exception when insufficient_privilege then insert into r18 values ('other-stored', 'denied'); end $$;
+insert into r18 select 'my-tier', my_member_tier();
+insert into r18 select 'my-limit', my_member_limit('saved_references')::text;
+reset role;
+set role anon;
+set request.jwt.claim.sub = '';
+do $$ begin
+  perform my_member_tier();
+  insert into r18 values ('anon-my-tier', 'allowed');
+exception when others then insert into r18 values ('anon-my-tier', 'denied'); end $$;
+reset role;
+insert into results select 'KEX-01: member cannot look up another member''s tier, limit or stored tier',
+  (select count(*) from r18 where k in ('other-tier', 'other-limit', 'other-stored') and v = 'denied') = 3;
+insert into results select 'KEX-01: my_member_tier()/my_member_limit() answer for the caller',
+  (select v from r18 where k = 'my-tier') = member_tier('00000000-0000-0000-0000-000000000030')
+  and (select v from r18 where k = 'my-limit') is not distinct from member_limit('00000000-0000-0000-0000-000000000030', 'saved_references')::text;
+insert into results select 'KEX-01: guests cannot call my_member_tier()', v = 'denied' from r18 where k = 'anon-my-tier';
+-- end 0018 ------------------------------------------------------------------------------------------------
+-- 0019 D94: link price unit --------------------------------------------------------------------------------
+reset role;
+do $$ begin
+  update dish_restaurant_links set price_unit = 'bowl' where price_min_vnd is null and dish_id = (select dish_id from dish_restaurant_links where price_min_vnd is null limit 1)
+    and restaurant_id = (select restaurant_id from dish_restaurant_links where price_min_vnd is null limit 1);
+  insert into results values ('D94: a price unit without a price is rejected', false);
+exception when check_violation then insert into results values ('D94: a price unit without a price is rejected', true); end $$;
+do $$ declare d text; r text; begin
+  select dish_id, restaurant_id into d, r from dish_restaurant_links where price_min_vnd is not null limit 1;
+  update dish_restaurant_links set price_unit = 'bowl' where dish_id = d and restaurant_id = r;
+  insert into results select 'D94: a price unit with a price is stored', price_unit = 'bowl' from dish_restaurant_links where dish_id = d and restaurant_id = r;
+  update dish_restaurant_links set price_unit = null where dish_id = d and restaurant_id = r;
+end $$;
+set role anon;
+insert into results select 'D94: anon can read price_unit', count(price_unit) >= 0 from dish_restaurant_links;
+reset role;
+-- end 0019 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;

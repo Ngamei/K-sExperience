@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { applyEnrichment, enrichProblems, type EnrichableRecord } from "@/lib/data/enrich";
-import { BatchSchema, validateVenues, type Batch } from "@/lib/data/exchange";
+import { BatchDishSchema, BatchSchema, validateVenues, type Batch } from "@/lib/data/exchange";
 import { DishRestaurantLinkSchema, RestaurantSchema } from "@/lib/data/schema";
 
 const read = (p: string) => JSON.parse(readFileSync(p, "utf8"));
@@ -88,6 +88,21 @@ describe("enrichment — merge into an existing record", () => {
     const { dishes, ...venue } = r;
     expect(RestaurantSchema.safeParse({ ...venue, address: "1 Lê Lợi", neighbourhood: "Bến Thành", coordinates: [106.7, 10.77], isSample: false, venueType: "eatery", deliveryLinks: [] }).success).toBe(true);
     expect(DishRestaurantLinkSchema.safeParse({ dishId: "pho-sai-gon", restaurantId: r.id, status: "source-listed", isSample: false, menuEvidence: { type: "published-source", note: dishes[0].evidence, url: dishes[0].url }, priceVnd: dishes[0].priceVnd, lastVerified: "2026-11-28" }).success).toBe(true);
+  });
+
+  it("D94: a price unit travels with its price; a new price without a unit drops the old unit", () => {
+    const r = record();
+    applyEnrichment(r, { sources: ["https://listing.vn/a"], dishes: [{ dishId: "pho-sai-gon", url: "https://listing.vn/a", priceVnd: { min: 55000, max: 55000 }, priceUnit: "bowl" }] }, "2026-11-29");
+    expect(r.dishes[0]).toMatchObject({ priceVnd: { min: 55000, max: 55000 }, priceUnit: "bowl" });
+    expect(r.dishes[0].evidence).toMatch(/Price 55\.000 VND \/ bowl per listing\.vn/);
+    applyEnrichment(r, { sources: ["https://listing.vn/b"], dishes: [{ dishId: "pho-sai-gon", url: "https://listing.vn/b", priceVnd: { min: 60000, max: 60000 } }] }, "2026-11-30");
+    expect(r.dishes[0].priceVnd).toEqual({ min: 60000, max: 60000 });
+    expect(r.dishes[0].priceUnit).toBeUndefined();
+  });
+  it("D94: research batches accept priceUnit only with priceVnd", () => {
+    const dish = (d: object) => BatchDishSchema.safeParse(d).success;
+    expect(dish({ dishId: "pho-sai-gon", url: "https://x.vn/a", priceVnd: { min: 50000, max: 50000 }, priceUnit: "bowl" })).toBe(true);
+    expect(dish({ dishId: "pho-sai-gon", url: "https://x.vn/a", priceUnit: "bowl" })).toBe(false);
   });
 
   it("is idempotent and keeps existing contact keys", () => {

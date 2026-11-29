@@ -127,3 +127,43 @@ test("an empty module dataset shows honest empty states", async ({ page }) => {
   await page.goto("/coffee/");
   await expect(page.getByTestId("module-empty")).toContainText("No cafés in Ho Chi Minh City have been verified yet");
 });
+
+test("C4 + KEX-08: no chip for an unrecorded feature; a too-narrow combination says so, never 'none in HCMC'", async ({ page }) => {
+  // Wi-Fi is recorded for none of the cafés → no Wi-Fi chip (filtering on it could only return nothing)
+  await page.goto("/coffee/nearby/");
+  await page.getByTestId("establishment-card").first().waitFor();
+  await expect(page.getByTestId("est-chip-cafeTypes-working")).toBeVisible();
+  await expect(page.getByTestId("est-chip-wifi-yes")).toHaveCount(0);
+  await expect(page.getByTestId("est-chip-powerSockets-yes")).toHaveCount(0);
+  // Bars: the only venue with a recorded atmosphere has no recorded bar type → together they match nothing
+  await page.goto("/bars/nearby/");
+  await page.getByTestId("establishment-card").first().waitFor();
+  const total = await page.getByTestId("establishment-card").count();
+  await page.getByTestId("est-chip-barTypes-craft-beer").click();
+  await page.getByTestId("est-chip-atmosphere-lively").click();
+  await expect(page.getByTestId("establishment-count")).toHaveText(`0/${total}`);
+  const empty = page.getByTestId("establishment-empty");
+  await expect(empty).toHaveAttribute("data-kind", "too-narrow");
+  await expect(empty).toContainText(`None of the ${total}`);
+  await expect(empty).not.toContainText("Ho Chi Minh City");
+  await page.getByTestId("establishment-clear-filters").click();
+  await expect(page.getByTestId("establishment-card")).toHaveCount(total);
+});
+
+test("C6 (KEX-06): venues sharing a map pin are chosen from a picker — both PickoLand and Bang Bang are reachable", async ({ page }) => {
+  for (const id of ["pickoland-thao-dien", "bang-bang-pickleball-club"]) {
+    await page.goto("/sport/nearby/");
+    const group = page.locator('[data-testid="venue-marker-group"][data-count="2"]').filter({ has: page.locator("span") });
+    await expect.poll(() => group.count()).toBeGreaterThan(0);
+    let opened = false;
+    for (const g of await group.all()) {
+      await g.click();
+      const option = page.locator(`[data-testid="pin-picker-option"][data-id="${id}"]`);
+      if (await option.count()) { await option.click(); opened = true; break; }
+      await page.getByTestId("pin-picker-close").click();
+    }
+    expect(opened, `${id} offered in a shared-pin picker`).toBe(true);
+    await expect(page).toHaveURL(new RegExp(`id=${id}`));
+    await expect(page.getByTestId("establishment-detail")).toBeVisible();
+  }
+});

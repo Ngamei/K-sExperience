@@ -2,8 +2,10 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import { X } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useReturnFocus } from "./use-return-focus";
 
 export function Sheet({ open, onOpenChange, title, children, side = "bottom" }: { open: boolean; onOpenChange: (o: boolean) => void; title: string; children: React.ReactNode; side?: "bottom" | "right" }) {
+  const onCloseAutoFocus = useReturnFocus(open);
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>
@@ -14,6 +16,7 @@ export function Sheet({ open, onOpenChange, title, children, side = "bottom" }: 
             side === "bottom" ? "inset-x-0 bottom-0 max-h-[88dvh] rounded-t-3xl" : "inset-y-0 right-0 w-full max-w-md",
           )}
           aria-describedby={undefined}
+          onCloseAutoFocus={onCloseAutoFocus}
         >
           <div className="flex items-center justify-between border-b border-line px-5 py-3">
             <Dialog.Title className="font-display text-lg">{title}</Dialog.Title>

@@ -5,7 +5,9 @@ test("restaurant profile: shared components, unknown contact shown honestly, onl
   await page.goto("/places/banh-mi-huynh-hoa/");
   const p = page.getByTestId("place-detail");
   await expect(p).toHaveAttribute("data-business-type", "restaurant");
-  await expect(page.getByTestId("hero-illustrative-label")).toHaveClass(/sr-only/); // PO: no visible label; screen readers only
+  await expect(page.getByTestId("hero-illustrative-label")).toHaveClass(/sr-only/); // full sentence for screen readers
+  await expect(page.getByTestId("hero-reference-caption")).toBeVisible(); // C7 / D96: small visible caption
+  await expect(page.getByTestId("hero-reference-caption")).toHaveText("Reference image");
   await expect(page.getByTestId("hero-media")).toHaveAttribute("data-default", "image");
   await expect(page.getByTestId("hero-default-image")).toHaveAttribute("src", "/images/business-defaults/restaurant.webp");
   expect(await page.getByTestId("hero-default-image").evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth)).toBeGreaterThan(0);

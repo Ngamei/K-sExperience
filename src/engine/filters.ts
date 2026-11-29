@@ -67,3 +67,40 @@ export function filterItems(
 /** Establishments matching the establishment-attribute filters (map / Nearby). */
 export const filterEstablishments = (es: Establishment[], f: ModuleFilters) =>
   es.filter((e) => Object.entries(f.est).every(([k, acc]) => valueMatches(e.attributes?.[k], acc)));
+
+/**
+ * KEX-08: why an establishment list is empty — never "none in HCMC" when venues exist but the filters hide them.
+ *  · "no-venues"      — the experience lists no establishments at all.
+ *  · "no-evidence"    — an active filter's feature is recorded for NONE of the listed establishments (unknown ≠ no);
+ *                       `attributes` names those filters.
+ *  · "too-narrow"     — establishments record the features, but none matches every active filter together.
+ * Returns null when the filtered list is not empty.
+ */
+export type EmptyEstablishments = { kind: "no-venues" } | { kind: "no-evidence"; attributes: string[] } | { kind: "too-narrow" };
+export function establishmentsEmptyState(es: Establishment[], f: ModuleFilters): EmptyEstablishments | null {
+  if (!es.length) return { kind: "no-venues" };
+  if (filterEstablishments(es, f).length) return null;
+  const active = Object.entries(f.est).filter(([, acc]) => acc.length).map(([k]) => k);
+  const unrecorded = active.filter((k) => es.every((e) => e.attributes?.[k] === undefined));
+  return unrecorded.length ? { kind: "no-evidence", attributes: unrecorded } : { kind: "too-narrow" };
+}
+
+/**
+ * Sprint 5 C4 — hide unsupported chips. An option is offered only when at least one record carries that value
+ * ("yes" for a boolean recorded as true); a feature nobody has recorded (e.g. Wi-Fi today) offers no chip at all,
+ * because filtering on it could only ever return nothing. Values the user already selected always stay visible
+ * so they can be switched off.
+ */
+export function suppliedValues(values: Val[]): Set<string> {
+  const out = new Set<string>();
+  for (const v of values) {
+    if (v === undefined) continue;
+    if (typeof v === "boolean") { if (v) out.add("yes"); continue; }
+    for (const x of Array.isArray(v) ? v : [String(v)]) out.add(x);
+  }
+  return out;
+}
+export const keepSupplied = <O extends { value: string }>(options: O[], values: Val[], selected: string[] = []): O[] => {
+  const have = suppliedValues(values);
+  return options.filter((o) => have.has(o.value) || selected.includes(o.value));
+};

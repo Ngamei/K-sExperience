@@ -11,6 +11,10 @@ export const COPY = {
   pilotBanner: { en: "Pilot — every entry cites a published source; most are not yet independently verified. Nothing here is invented.", vi: "Thí điểm — mọi thông tin đều có nguồn công bố; phần lớn chưa được xác minh độc lập. Không có dữ liệu bịa." },
   emptyItems: { en: "No {items} have been researched yet.", vi: "Chưa có {items} nào được nghiên cứu." },
   emptyEstablishments: { en: "No {establishments} in Ho Chi Minh City have been verified yet.", vi: "Chưa có {establishments} nào tại TP.HCM được xác minh." },
+  // KEX-08: the three empty cases are worded differently; only "no venues" talks about the city.
+  emptyTooNarrow: { en: "None of the {n} {establishments} we list matches all of these filters. Remove a filter to see more.", vi: "Không có {establishments} nào trong {n} địa điểm chúng tôi liệt kê khớp tất cả bộ lọc này. Bỏ bớt bộ lọc để xem thêm." },
+  emptyNoEvidence: { en: "We have not recorded “{features}” for any of the {n} {establishments} we list yet. That does not mean none offer it — remove the filter to see all of them.", vi: "Chúng tôi chưa ghi nhận “{features}” cho {establishments} nào trong {n} địa điểm đã liệt kê. Điều đó không có nghĩa là không nơi nào có — bỏ bộ lọc để xem tất cả." },
+  clearFilters: { en: "Clear filters", vi: "Xóa bộ lọc" },
   search: { en: "Search {items}", vi: "Tìm {items}" },
   all: { en: "All", vi: "Tất cả" },
   results: { en: "{n} {items}", vi: "{n} {items}" },

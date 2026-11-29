@@ -32,3 +32,26 @@ describe("Supabase row mapping round-trips without loss", () => {
     expect(back.links).toEqual(realLinks);
   });
 });
+
+describe("priceUnit (D94) on dish ↔ establishment links", () => {
+  it("round-trips through the row mapping and is omitted when absent", async () => {
+    const { DishRestaurantLinkSchema } = await import("@/lib/data/schema");
+    const base = realLinks.find((l) => l.priceVnd)!;
+    const withUnit = { ...base, priceUnit: "bowl" };
+    expect(DishRestaurantLinkSchema.safeParse(withUnit).success).toBe(true);
+    expect(toLinkRow(withUnit).price_unit).toBe("bowl");
+    const back = fromRows({ regions: [], provinces: [], dishes: [], origins: [], photos: [], dishSources: [], restaurants: [], restaurantSources: [], links: [toLinkRow(withUnit)] });
+    expect(back.links[0]).toEqual(withUnit);
+    const { priceUnit: _u, ...noUnit } = withUnit; void _u;
+    expect(toLinkRow(noUnit).price_unit).toBeNull();
+  });
+  it("a unit without a price is rejected (never a unit on its own)", async () => {
+    const { DishRestaurantLinkSchema } = await import("@/lib/data/schema");
+    const { priceVnd: _p, ...unpriced } = realLinks.find((l) => l.priceVnd)!; void _p;
+    const r = DishRestaurantLinkSchema.safeParse({ ...unpriced, priceUnit: "bowl" });
+    expect(r.success).toBe(false);
+  });
+  it("no existing link carries a unit yet — none was invented for the 27 recorded prices", () => {
+    expect(realLinks.filter((l) => l.priceUnit)).toEqual([]);
+  });
+});

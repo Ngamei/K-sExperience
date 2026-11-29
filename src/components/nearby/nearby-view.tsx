@@ -7,7 +7,7 @@ import { useT } from "@/lib/i18n/use-t";
 import { useShowSamples, useUser } from "@/lib/store/user";
 import { DEV_DATA } from "@/lib/env";
 import { useFilters } from "@/lib/store/filters";
-import { HCMC_NEIGHBOURHOODS } from "@/lib/food/hcmc";
+import { OriginSelect } from "@/components/food/origin-select";
 import { haversineKm } from "@/lib/geo/geo";
 import { isOpenAt } from "@/lib/food/hours";
 import { restaurantMatches, toggleIn } from "@/lib/food/filters";
@@ -29,9 +29,7 @@ export function NearbyView() {
   const setShowSamples = useUser((s) => s.setShowSamples);
   const filters = useFilters((s) => s.filters);
   const set = useFilters((s) => s.set);
-  const originId = useFilters((s) => s.originId);
   const origin = useFilters((s) => s.originCoords);
-  const setOrigin = useFilters((s) => s.setOrigin);
   const [selected, setSelected] = useState<string | null>(null);
   const now = useMemo(() => new Date(), []);
 
@@ -52,11 +50,7 @@ export function NearbyView() {
         <p className="mt-1 text-sm text-muted">{t("nearby.subtitle")}</p>
         <div className="mt-4 space-y-2">
           <div className="flex flex-wrap items-center gap-2">
-            <select className="h-8 rounded-full border border-line bg-paper px-3 text-xs" value={originId} aria-label={t("nearby.from")}
-              onChange={(e) => e.target.value === "me" && navigator.geolocation ? navigator.geolocation.getCurrentPosition((p) => setOrigin("me", [p.coords.longitude, p.coords.latitude])) : setOrigin(e.target.value)}>
-              <option value="me">{t("nearby.myLocation")}</option>
-              {HCMC_NEIGHBOURHOODS.map((n) => <option key={n.id} value={n.id}>{t("nearby.from")}: {n.name}</option>)}
-            </select>
+            <OriginSelect testid="nearby-origin" />
             {[1, 3, 5].map((km) => <Chip key={km} active={filters.maxDistanceKm === km} onClick={() => set({ maxDistanceKm: filters.maxDistanceKm === km ? null : km })}>≤ {km} km</Chip>)}
             <Chip active={filters.openNow} onClick={() => set({ openNow: !filters.openNow })}>{t("filters.openNow")}</Chip>
           </div>
@@ -66,8 +60,16 @@ export function NearbyView() {
           </div>
         </div>
 
-        {venues.length === 0 ? (
-          <div className="mt-6 rounded-3xl border border-dashed border-line bg-paper p-6 text-center" data-testid="nearby-empty">
+        {venues.length === 0 && availability.restaurants.size > 0 ? (
+          // KEX-08: places exist but the filters hide them — never "no verified establishments".
+          <div className="mt-6 rounded-3xl border border-dashed border-line bg-paper p-6 text-center" data-testid="nearby-empty" data-kind="too-narrow">
+            <Store className="mx-auto size-8 text-muted" />
+            <h2 className="mt-2 font-display text-xl">{t("nearby.emptyFiltered")}</h2>
+            <p className="mx-auto mt-1 max-w-sm text-sm text-muted">{t("nearby.emptyFilteredBody", { n: availability.restaurants.size })}</p>
+            <Button className="mt-4" variant="outline" onClick={() => set({ maxDistanceKm: null, openNow: false, budget: [], venueTypes: [] })} data-testid="nearby-clear-filters">{t("nearby.clearFilters")}</Button>
+          </div>
+        ) : venues.length === 0 ? (
+          <div className="mt-6 rounded-3xl border border-dashed border-line bg-paper p-6 text-center" data-testid="nearby-empty" data-kind="no-venues">
             <Store className="mx-auto size-8 text-muted" />
             <h2 className="mt-2 font-display text-xl">{t("nearby.empty")}</h2>
             <p className="mx-auto mt-1 max-w-sm text-sm text-muted">{t("nearby.emptyBody")}</p>

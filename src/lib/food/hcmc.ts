@@ -6,7 +6,17 @@ import type { LngLat } from "../geo/geo";
  * are kept as neighbourhood labels because they remain how residents describe the city.
  * Coordinates are APPROXIMATE centre points used only for distance sorting.
  */
+/** Default map centre: Bến Thành area. */
+export const HCMC_CENTER: LngLat = [106.6983, 10.7725];
+
+/**
+ * Reference points for "distance from …" (Sprint 5 C3). The first entry is the default everywhere: Bến Thành, the
+ * District 1 pilot anchor area, so no one needs GPS to see distances. Thảo Điền is the centre of its PO-approved search
+ * area (data/neighbourhoods/neighbourhoods.json). The named pilot anchors themselves await PO approval (D91).
+ */
 export const HCMC_NEIGHBOURHOODS: { id: string; name: string; center: LngLat }[] = [
+  { id: "ben-thanh", name: "Bến Thành", center: HCMC_CENTER },
+  { id: "thao-dien", name: "Thảo Điền", center: [106.735, 10.809] },
   { id: "quan-1", name: "Quận 1", center: [106.7009, 10.7769] },
   { id: "quan-3", name: "Quận 3", center: [106.6842, 10.7838] },
   { id: "quan-4", name: "Quận 4", center: [106.7040, 10.7590] },
@@ -19,6 +29,3 @@ export const HCMC_NEIGHBOURHOODS: { id: string; name: string; center: LngLat }[]
   { id: "go-vap", name: "Gò Vấp", center: [106.6650, 10.8380] },
   { id: "thu-duc", name: "Thủ Đức", center: [106.7620, 10.8500] },
 ];
-
-/** Default map centre: Bến Thành area. */
-export const HCMC_CENTER: LngLat = [106.6983, 10.7725];

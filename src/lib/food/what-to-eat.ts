@@ -19,6 +19,7 @@ import { eatingProfile } from "./eating";
 import { isOpenAt } from "./hours";
 import { haversineKm, type LngLat } from "../geo/geo";
 import { normalizeVi } from "../search/normalize";
+import { PROTEIN_LABELS, TASTE_LABELS, lbl } from "../i18n/labels";
 
 export interface L { en: string; vi: string }
 export type Meal = "any" | "breakfast" | "lunch" | "dinner" | "snack" | "late-night";
@@ -109,7 +110,8 @@ export interface WteContext {
   dishById: Map<string, Dish>;
 }
 
-export interface VenueMatch { restaurant: Restaurant; km: number; status: string; priceVnd?: { min: number; max: number } }
+/** One branch serving the dish, with THIS branch's own link facts (price, unit, checked date) — never another branch's. */
+export interface VenueMatch { restaurant: Restaurant; km: number; status: string; priceVnd?: { min: number; max: number }; priceUnit?: string; lastVerified?: string }
 export interface Recommendation {
   dish: Dish;
   score: number;
@@ -117,9 +119,16 @@ export interface Recommendation {
   cautions: L[];
   /** Real HCMC establishments that satisfy the constraints, nearest first (may be empty — see cautions). */
   venues: VenueMatch[];
+  /**
+   * KEX-03: allergens the user is avoiding. The dish is not KNOWN to contain them, but no venue records its allergen
+   * status, so each is "unknown — confirm first" on the card — never "fits" or "safe". Empty when none are avoided.
+   */
+  allergenUnknown: string[];
 }
 
 const r = (en: string, vi: string): L => ({ en, vi });
+/** About the Atlas description, not the meal decision — the phone card leaves it to the dish page (C2). */
+export const UNVERIFIED_DESCRIPTION: L = r("Dish description not yet verified", "Mô tả món chưa được xác minh");
 const daysAgo = (iso: string, now: Date) => (now.getTime() - new Date(iso).getTime()) / 86_400_000;
 const MEAL_VI = { breakfast: "bữa sáng", lunch: "bữa trưa", dinner: "bữa tối", snack: "ăn vặt", "late-night": "ăn khuya" } as const;
 const QUICK_TYPES = ["bread", "rolls", "banh", "rice", "noodles", "porridge"];
@@ -145,7 +154,7 @@ function venuesFor(d: Dish, f: WhatToEatFilters, ctx: WteContext, cautions: L[])
       if (open === null) unknownHours = true;
     }
     if (f.service === "delivery" && !rest.deliveryLinks.length) unknownDelivery = true;
-    out.push({ restaurant: rest, km, status: l.status, ...(l.priceVnd ? { priceVnd: l.priceVnd } : {}) });
+    out.push({ restaurant: rest, km, status: l.status, ...(l.priceVnd ? { priceVnd: l.priceVnd, ...(l.priceUnit ? { priceUnit: l.priceUnit } : {}) } : {}), ...(l.lastVerified ? { lastVerified: l.lastVerified } : {}) });
   }
   if (unknownPrice) cautions.push(r("Price not confirmed — not counted as within your budget", "Chưa xác nhận giá — chưa tính là trong ngân sách"));
   if (unknownHours) cautions.push(r("Opening hours not confirmed — check before you go", "Chưa xác nhận giờ mở cửa — hãy kiểm tra trước"));
@@ -153,10 +162,22 @@ function venuesFor(d: Dish, f: WhatToEatFilters, ctx: WteContext, cautions: L[])
   return out.sort((a, b) => a.km - b.km);
 }
 
+/**
+ * Diet preferences that are really allergen avoidance (KEX-03). "No peanuts" and the "peanut" allergen chip are one
+ * control: both exclude dishes KNOWN to contain peanut (tag or sourced allergen list) and neither ever reads as "fits".
+ */
+export const ALLERGEN_DIETS: Partial<Record<DietPref, string>> = { "no-peanut": "peanut" };
+/** Every allergen the user is avoiding, from the allergen chips and from allergen-type diet preferences. */
+export const avoidedAllergens = (f: Pick<WhatToEatFilters, "allergens" | "diet">): string[] =>
+  [...new Set([...f.allergens, ...f.diet.flatMap((p) => (ALLERGEN_DIETS[p] ? [ALLERGEN_DIETS[p]!] : []))])];
+
 /** Hard constraints on the dish itself (not on places). Returns the id of the first failing constraint, or null. */
 export function dishBlocker(d: Dish, f: WhatToEatFilters, ctx: WteContext): string | null {
   if (f.strictMeal && !mealFits(d, f.meal)) return "meal";
-  for (const p of f.diet) if (!dishMatchesDiet(d, [p])) return `diet:${p}`;
+  for (const p of f.diet) {
+    const allergen = ALLERGEN_DIETS[p];
+    if (allergen ? !dishMatchesDiet(d, [p]) || (eatingProfile(d).allergens.value ?? []).includes(allergen) : !dishMatchesDiet(d, [p])) return `diet:${p}`;
+  }
   if (!spiceWithin(d, f.maxSpice)) return "maxSpice"; // unknown spice never passes a limit (KEX-IMPORT-01)
   if (f.regions.length && !d.regionIds.some((x) => f.regions.includes(x))) return "regions";
   if (ctx.history.notInterested.has(d.id)) return "notInterested";
@@ -192,11 +213,11 @@ export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recomme
     else { s -= 1.5; cautions.push(r(`Usually eaten at: ${d.mealTimes.join(", ")}`, `Thường ăn vào: ${d.mealTimes.map((m) => ({ breakfast: "bữa sáng", lunch: "bữa trưa", afternoon: "buổi chiều", dinner: "bữa tối", "late-night": "ăn khuya" } as Record<string, string>)[m] ?? m).join(", ")}`)); }
   }
   const tasteHits = f.tastes.filter((t) => d.taste.includes(t));
-  if (tasteHits.length) { s += 0.8 * tasteHits.length; reasons.push(r(`Matches your taste: ${tasteHits.join(", ")}`, `Đúng khẩu vị: ${tasteHits.join(", ")}`)); }
+  if (tasteHits.length) { s += 0.8 * tasteHits.length; reasons.push(r(`Matches your taste: ${tasteHits.map((x) => lbl(TASTE_LABELS, x, "en").toLowerCase()).join(", ")}`, `Đúng khẩu vị: ${tasteHits.map((x) => lbl(TASTE_LABELS, x, "vi").toLowerCase()).join(", ")}`)); }
   const prot = prof.proteins.value ?? [];
   const hasTofu = d.ingredients.some((i) => /đậu phụ|đậu hũ|tofu/i.test(i));
   const protHits = f.proteins.filter((p) => prot.includes(p) || (p === "tofu" && hasTofu));
-  if (protHits.length) { s += 1; reasons.push(r(`Protein you chose: ${protHits.join(", ")}`, `Có đạm bạn chọn: ${protHits.join(", ")}`)); }
+  if (protHits.length) { s += 1; reasons.push(r(`Protein you chose: ${protHits.map((x) => lbl(PROTEIN_LABELS, x, "en")).join(", ")}`, `Có đạm bạn chọn: ${protHits.map((x) => lbl(PROTEIN_LABELS, x, "vi")).join(", ")}`)); }
   const cooking = prof.cookingMethods.value ?? [];
   if (f.cooking.length && cooking.some((c) => f.cooking.includes(c))) { s += 1; reasons.push(r("Cooking style you like", "Cách nấu bạn thích")); }
   if (f.portion) {
@@ -218,18 +239,22 @@ export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recomme
     if (fried || d.category === "sweet") s -= 1.5;
   }
   if (f.goals.includes("protein")) {
-    if (prot.length || hasTofu) { s += 1.5; reasons.push(r(`Protein from ${[...prot, ...(hasTofu && !prot.includes("tofu") ? ["tofu"] : [])].join(", ")} (by ingredients)`, `Có đạm từ ${[...prot, ...(hasTofu && !prot.includes("tofu") ? ["tofu"] : [])].join(", ")} (theo thành phần)`)); }
+    const from = [...prot, ...(hasTofu && !prot.includes("tofu") ? ["tofu"] : [])];
+    if (prot.length || hasTofu) { s += 1.5; reasons.push(r(`Protein from ${from.map((x) => lbl(PROTEIN_LABELS, x, "en")).join(", ")} (by ingredients)`, `Có đạm từ ${from.map((x) => lbl(PROTEIN_LABELS, x, "vi")).join(", ")} (theo thành phần)`)); }
     else s -= 1;
   }
   if (f.goals.includes("budget") && (EVERYDAY_TYPES.includes(d.dishType) || d.category === "snack")) { s += 1; reasons.push(r("Everyday street-food style dish", "Món bình dân, đường phố")); }
   if (f.goals.includes("quick") && (QUICK_TYPES.includes(d.dishType) || prof.portion.value === "light")) { s += 1; reasons.push(r("Quick to eat", "Ăn nhanh, gọn")); }
 
-  if (f.diet.length) {
+  // KEX-03: allergen avoidance never reads as "fits". No venue records how a dish is prepared, so a dish not KNOWN to
+  // contain the allergen is "unknown — confirm first", shown as its own status on the card (allergenUnknown).
+  const allergenUnknown = avoidedAllergens(f);
+  const lifestyleDiets = f.diet.filter((p) => !ALLERGEN_DIETS[p]);
+  if (lifestyleDiets.length) {
     reasons.push(r("Fits your dietary choice (by ingredient tags)", "Hợp chế độ ăn bạn chọn (theo thành phần)"));
     if ((f.diet.includes("vegetarian") || f.diet.includes("vegan")) && !d.dietary.includes("vegan") && !d.dietary.includes("vegetarian") && d.dietary.includes("vegetarian-version-common"))
       cautions.push(r("Usually made with meat — ask for the vegetarian version", "Thường có thịt — hãy hỏi phiên bản chay"));
   }
-  if (f.allergens.length && !prof.allergens.complete) cautions.push(r("Allergen information is incomplete — always confirm with the venue", "Thông tin dị ứng chưa đầy đủ — luôn hỏi lại quán"));
 
   // history & variety
   if (ctx.history.saved.includes(d.id)) { s += 1; reasons.push(r("On your saved list", "Có trong danh sách đã lưu")); }
@@ -267,9 +292,9 @@ export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recomme
     if (f.meal === "any" && d.mealTimes.includes("dinner")) s += 1;
   }
   if ((f.occasion === "family" || f.people >= 4) && SHARE_TYPES.includes(d.dishType)) { s += 1; reasons.push(r("Good for sharing", "Hợp ăn chung")); }
-  if (d.verification.status !== "verified") cautions.push(r("Dish description not yet verified", "Mô tả món chưa được xác minh"));
+  if (d.verification.status !== "verified") cautions.push(UNVERIFIED_DESCRIPTION);
   s += (4 - d.prominence) * 0.2;
-  return { dish: d, score: s, reasons: reasons.slice(0, 4), cautions, venues };
+  return { dish: d, score: s, reasons: reasons.slice(0, 4), cautions, venues, allergenUnknown };
 }
 
 /** Diverse top-N: at most 2 per dish type and 1 per regional family. */

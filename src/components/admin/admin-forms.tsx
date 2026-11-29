@@ -312,6 +312,7 @@ export function EvidenceEditor({ onSave, canPersist }: { onSave: Saver; canPersi
     dishId: f.dishId ?? "", restaurantId: f.restaurantId ?? "", status: f.status as LinkStatus, isSample: false,
     menuEvidence: { type: f.type as EvidenceType, note: f.note ?? "", ...(f.url ? { url: f.url } : {}) },
     ...(f.priceMin && f.priceMax ? { priceVnd: { min: Number(f.priceMin), max: Number(f.priceMax) } } : {}),
+    ...(f.priceUnit?.trim() ? { priceUnit: f.priceUnit.trim() } : {}),
     ...(f.lastVerified ? { lastVerified: f.lastVerified } : {}),
     // Dish-at-place photo: only when entered; otherwise keep the link's existing photo (saving must not drop it).
     ...(f.photoUrl
@@ -337,9 +338,10 @@ export function EvidenceEditor({ onSave, canPersist }: { onSave: Saver; canPersi
         <div className="md:col-span-2"><span className={label}>Evidence note</span><input className={field} value={f.note ?? ""} onChange={set("note")} data-testid="evidence-note" /></div>
         <div><span className={label}>Evidence URL</span><input className={field} value={f.url ?? ""} onChange={set("url")} /></div>
         <div><span className={label}>Last checked</span><input type="date" className={field} value={f.lastVerified ?? ""} onChange={set("lastVerified")} /></div>
-        <div className="grid grid-cols-2 gap-2">
+        <div className="grid grid-cols-3 gap-2">
           <div><span className={label}>Price min ₫</span><input className={field} value={f.priceMin ?? ""} onChange={set("priceMin")} /></div>
           <div><span className={label}>Price max ₫</span><input className={field} value={f.priceMax ?? ""} onChange={set("priceMax")} /></div>
+          <div><span className={label}>Per (as the source says)</span><input className={field} value={f.priceUnit ?? ""} onChange={set("priceUnit")} placeholder="bowl" data-testid="evidence-price-unit" /></div>
         </div>
         <fieldset className="grid gap-3 rounded-xl border border-line p-3 md:col-span-2 md:grid-cols-2" data-testid="link-photo-fields">
           <legend className="px-1 text-xs text-muted">Photo of this dish at this venue (optional — must show this exact dish; licence or written permission required)</legend>

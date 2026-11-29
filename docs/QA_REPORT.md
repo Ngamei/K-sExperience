@@ -1,5 +1,70 @@
 # QA report
 
+## Sprint 5 C4–C7 — Confirm first, entry points, shared-pin picker, reference caption (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+| # | Command | Result |
+| --- | --- | --- |
+| 1 | `npm run qa` at the final commit | ✅ typecheck · lint (1 pre-existing warning) · **245** unit/integration · build · e2e **139** + 1 skipped · auth e2e 62 · modules e2e **66** |
+| 2 | `npm run test:db` | ✅ ALL DB TESTS PASSED (PostgreSQL had stopped in the container once; restarted, not a test failure) |
+| 3 | C4 on a Pixel 7 | the first "Confirm first" box pushed card 2's Maps link 27 px below the nav — **caught by the C2 e2e guard**; made it one compact line + tighter phone spacing → ✅ two full options still on the first screen |
+| 4 | Merge with `main` @ `8a59d3d` (#23) | `main` took **D90** → this branch's decisions renumbered D91–D96 (only lines not on `main`); seed + exports regenerated |
+
+New tests: `tests/unit/branch.test.ts` (Confirm first), `tests/unit/engine.test.ts` (unsupported chips hidden; selected value stays), `tests/unit/pin-groups.test.ts` (KEX-06 regression on real Sport data; every Food venue in exactly one group), e2e C4 (Confirm first vs branch facts per card), C5 (both doors), modules e2e C4/KEX-08 (no Wi-Fi chip; Bars too-narrow case), C6 (PickoLand + Bang Bang both reachable from the shared pin), business-profile C7 (visible caption).
+
+
+## Sprint 5 C3 — "Distance from Bến Thành", no GPS (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+| # | Command | Result |
+| --- | --- | --- |
+| 1 | `npx vitest run` | ✅ 30+1 files — new `tests/unit/origin.test.ts` (default = Bến Thành in list + shared store; unique ids, no "me"; Thảo Điền = centre of its approved search area) |
+| 2 | `npm run build:e2e` + `npx playwright test` | ✅ 135 passed + 1 skipped — new C3 e2e: origin text visible with Bến Thành selected, changing it changes distances and carries to Nearby, and no geolocation request is made on load |
+| 3 | typecheck, lint (1 pre-existing warning), 237 unit/integration, build, auth e2e, modules e2e | ✅ · ✅ · ✅ 237 · ✅ · ✅ 62 · ✅ 64 |
+| 4 | Visual check, Pixel 7 | ✅ "Distance from [Bến Thành ▾]" above the results; C2's two options still fit the first screen (e2e asserts) |
+
+
+## Sprint 5 C2 — actionable results on the first phone screen (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+| # | Command | Result |
+| --- | --- | --- |
+| 1 | `npm run qa` | typecheck ✅ · lint ✅ (1 pre-existing warning) · 234 unit/integration ✅ · build ✅ · e2e **1 failed**, 132 passed: KEX-10 on desktop timed out pressing Enter on `/places/pho-hoa-pasteur/` under full-suite load (unrelated to C2: that page is unchanged) |
+| 2 | `npx playwright test -g "KEX-10" --repeat-each 5` | ✅ 10/10 — flaky timing, not a defect; test now waits for the page to settle (`networkidle`, results/fact visible) before using the keyboard |
+| 3 | `npx playwright test` (all e2e) | ✅ 133 passed + 1 skipped |
+| 4 | `build:auth-test` + `test:e2e-auth`, `build:modules-test` + `test:e2e-modules` | ✅ 62 · ✅ 64 |
+| 5 | Visual check, Pixel 7 at Fri 12:00 | ✅ before: 0 results on the first screen (results began at 788 px of 839); after: 2 full options with branch, price / "Not recorded at this branch", today's hours, Maps link, above the bottom nav |
+| 6 | Visual check, 1280 × 860 | ✅ controls left (one card), results right; an intermediate build left a gap between the two control cards — fixed (`grid-rows-[auto_1fr]`) and now asserted in e2e |
+
+New e2e: `C2: the first screen shows actionable options` — phone: the first two cards' Maps links sit above the bottom nav without scrolling, and the "Occasion, budget, diet & more" link reaches the other controls; desktop: controls in the left column as one card, results to the right.
+
+
+## Sprint 5 C1 — coherent branch card + link `priceUnit` (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+| # | Command | Result |
+| --- | --- | --- |
+| 1 | `npm run qa` after `priceUnit` (D94, 0019) | ✅ typecheck · lint (1 pre-existing warning) · 230 unit/integration · build · e2e 129 + 1 skipped · auth e2e 62 · modules e2e 64 |
+| 2 | `npm run test:db` (0019) | ✅ ALL DB TESTS PASSED, incl. 3 new D94 checks (unit without price rejected, unit with price stored, anon reads the column); seed regenerated, parity ✅ |
+| 3 | `npm run qa` after the branch card (D95) | ✅ typecheck · lint (1 pre-existing warning) · **234** unit/integration · build · e2e **131** + 1 skipped · auth e2e 62 · modules e2e 64 |
+| 4 | Visual check, Pixel 7, What-to-eat at Fri 12:00 | ✅ bánh mì Sài Gòn → Bánh Mì Huỳnh Hoa 0.6 km, 38.000–78.000₫, 06:00–22:00 · open now, checked 2026-11-27, "+18 other places"; a branch without a price reads "Not recorded at this branch" |
+
+New tests: `tests/unit/branch.test.ts` (bánh mì regression; every fact on every card belongs to the picked branch; walking-band choice; unknown stays unknown), `tests/unit/db-rows.test.ts` + `tests/unit/enrich.test.ts` (priceUnit round-trip, unit needs price, unit travels with its price, batch schema), `tests/db/rls.sql` (0019), `e2e/what-to-eat.spec.ts` (each card's price/hours/Maps link match that branch's data).
+
+
+## Sprint 5 stream A — trust and privacy fixes (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+Scope: QA findings KEX-01 (migration 0018, D92), KEX-03 (D93), KEX-08, KEX-10, KEX-11, KEX-13 from the 29 Nov production QA; base `main` @ `a5903fd` (unchanged at PR time). Environment: Linux cloud container, headless Chromium (Playwright 1.63), local PostgreSQL 16 + PostGIS 3.
+
+| # | Command | Result |
+| --- | --- | --- |
+| 1 | `npm run qa` | typecheck ✅ · lint ✅ (1 pre-existing warning) · 225 unit/integration ✅ · build ✅ · e2e 129 passed + 1 skipped ✅ · auth e2e 62 ✅ · modules e2e **62 passed, 2 failed** — the new KEX-08 Coffee test counted cards before the data loaded (test bug, not app) |
+| 2 | fixed the test (wait for the first card), `npx playwright test -c playwright.modules.config.ts` | ✅ 64 passed (desktop + mobile) |
+| 3 | `npm run test:db` | ✅ ALL DB TESTS PASSED, incl. 5 new KEX-01 checks |
+| 4 | KEX-01 negative control: `test:db` with 0018 removed | ✅ fails (`my_member_tier()` missing) — the tests detect the leak |
+
+New tests: `tests/db/rls.sql` (0018: uid-taking lookups not executable by API roles; no uuid-taking SECURITY DEFINER function executable; member cannot read another member's tier/limit/stored tier; caller-bound functions answer for the caller; guests denied) · `tests/unit/info-report.test.ts` (no anonymity promise EN/VI) · `tests/unit/what-to-eat.test.ts` (KEX-03 one peanut semantic, no "fits", status on every card; KEX-11 VI reasons) · `tests/unit/engine.test.ts` (KEX-08 three empty cases on real Coffee data) · `e2e/what-to-eat.spec.ts` (KEX-03 cards, KEX-10 focus return for filter sheet + report dialog, KEX-11 VI chips + Passport) · `e2e-auth/info-reports.spec.ts` (guest vs signed-in hint) · `e2e-modules/coffee.spec.ts` (Wi-Fi 0/9 → "not recorded", clear filters).
+
+Local harness change: `supabase/local/grants.sql` no longer runs `grant execute on all functions … to authenticated` after the migrations (it silently undid their REVOKEs); `supabase-stubs.sql` sets Supabase's default function privileges before the migrations instead. The full DB suite still passes under the stricter harness.
+
+Not verified here: 0018 on hosted Supabase (applies on merge to `main`; runbook check in `docs/STAGING_RUNBOOK.md`); KEX-01 retest by Codex in the role matrix (S5-B4).
+
 ## D89 follow-up — 2 held dish photos added after PO licence check (2026-11-29, branch `claude/dish-photos-held-2`)
 
 Thịt kho trứng (Flickr, CC BY 2.0, Huyzee Vu) and bánh flan (Pexels License, Võ Văn Tiến): PO opened both source pages and confirmed licence + style. `npm run data:dish-photos` → 2 added (87/180). `tests/integration/data-integrity.test.ts` photo guard is now an explicit allow-list (CC/PD from Commons or Flickr; Pexels License only for pexels.com). `npm run qa` ✅ (221 unit/integration · e2e 125 + 1 skipped · auth 62 · modules 62); `npm run test:db` ✅ ALL DB TESTS PASSED.

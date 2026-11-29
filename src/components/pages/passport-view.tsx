@@ -33,10 +33,10 @@ export function PassportView() {
           <div><dt className="text-xs text-forest/70">{t("passport.regionsDone")}</dt><dd className="font-display text-4xl">{p.regionsCompleted}<span className="text-lg text-forest/70">/6</span></dd></div>
         </dl>
         <dl className="mt-4 grid grid-cols-2 gap-4 border-t border-forest/15 pt-4 text-sm sm:grid-cols-4" data-testid="passport-more-stats">
-          <div><dt className="text-xs text-forest/70">Regions explored</dt><dd className="font-display text-2xl" data-testid="passport-regions-explored">{p.regionsExplored}/6</dd></div>
-          <div><dt className="text-xs text-forest/70">Venues visited</dt><dd className="font-display text-2xl" data-testid="passport-visited">{Object.keys(visited).length}</dd></div>
-          <div><dt className="text-xs text-forest/70">Saved</dt><dd className="font-display text-2xl">{savedCount}</dd></div>
-          <div><dt className="text-xs text-forest/70">Tasting notes</dt><dd className="font-display text-2xl" data-testid="passport-notes">{Object.keys(notes).length}</dd></div>
+          <div><dt className="text-xs text-forest/70">{t("passport.regionsExplored")}</dt><dd className="font-display text-2xl" data-testid="passport-regions-explored">{p.regionsExplored}/6</dd></div>
+          <div><dt className="text-xs text-forest/70">{t("passport.venuesVisited")}</dt><dd className="font-display text-2xl" data-testid="passport-visited">{Object.keys(visited).length}</dd></div>
+          <div><dt className="text-xs text-forest/70">{t("passport.saved")}</dt><dd className="font-display text-2xl">{savedCount}</dd></div>
+          <div><dt className="text-xs text-forest/70">{t("passport.notes")}</dt><dd className="font-display text-2xl" data-testid="passport-notes">{Object.keys(notes).length}</dd></div>
         </dl>
       </div>
 
@@ -58,7 +58,7 @@ export function PassportView() {
         })}
       </div>
 
-      <h2 className="mt-10 font-display text-2xl text-forest">Stamps</h2>
+      <h2 className="mt-10 font-display text-2xl text-forest">{t("passport.stamps")}</h2>
       {stamps.length === 0 ? (
         <p className="mt-3 rounded-3xl border border-dashed border-line p-8 text-center text-muted">{t("passport.empty")}</p>
       ) : (

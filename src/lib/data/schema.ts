@@ -256,6 +256,11 @@ export const DishRestaurantLinkSchema = z.object({
   isSample: z.boolean(),
   menuEvidence: z.object({ type: z.enum(EVIDENCE_TYPES), note: z.string(), url: z.url().optional() }).optional(),
   priceVnd: z.object({ min: z.number(), max: z.number() }).optional(),
+  /**
+   * What the recorded price buys at this branch, as the source states it (e.g. "bowl", "plate", "portion", "piece",
+   * "set", "person"). Only with `priceVnd`; never guessed — omitted when the source does not say. DB: price_unit.
+   */
+  priceUnit: z.string().trim().min(1).max(40).optional(),
   /** Date the evidence was last checked (shown as "Last checked"). */
   lastVerified: z.string().optional(),
   /** Photo of this exact dish for this venue (see LinkPhotoSchema). */
@@ -263,6 +268,7 @@ export const DishRestaurantLinkSchema = z.object({
 }).superRefine((l, ctx) => {
   const problem = evidenceProblem(l.status, l.menuEvidence?.type, l.isSample);
   if (problem) ctx.addIssue({ code: "custom", message: problem, path: ["menuEvidence"] });
+  if (l.priceUnit && !l.priceVnd) ctx.addIssue({ code: "custom", message: "priceUnit needs priceVnd (a unit without a price)", path: ["priceUnit"] });
   if (l.status !== "candidate" && !l.isSample && !l.lastVerified) ctx.addIssue({ code: "custom", message: "lastVerified (last-checked date) is required", path: ["lastVerified"] });
 });
 export type DishRestaurantLink = z.infer<typeof DishRestaurantLinkSchema>;

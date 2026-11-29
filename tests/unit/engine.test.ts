@@ -74,3 +74,32 @@ describe("one account, one passport per experience", () => {
     expect(merged.food.tried).toEqual({ "pho-sai-gon": "2026-11-01" });
   });
 });
+
+describe("KEX-08: establishment empty states are split into three honest cases", () => {
+  // imported lazily so this block stays self-contained
+  it("no venues / no evidence recorded / filters too narrow / not empty", async () => {
+    const { establishmentsEmptyState } = await import("@/engine/filters");
+    const coffee = ExperienceDataSchema.parse(JSON.parse(readFileSync("data/experiences/coffee.json", "utf8")));
+    const es = coffee.establishments;
+    const f = (est: Record<string, string[]>) => ({ query: "", categories: [], item: {}, est, availableOnly: false, tried: "any" as const, savedOnly: false });
+    expect(establishmentsEmptyState([], f({}))).toEqual({ kind: "no-venues" });
+    expect(establishmentsEmptyState(es, f({}))).toBeNull();
+    // Wi-Fi is recorded for none of the listed cafés: unknown, not "none in HCMC"
+    expect(es.every((e) => e.attributes?.wifi === undefined)).toBe(true);
+    expect(establishmentsEmptyState(es, f({ wifi: ["yes"] }))).toEqual({ kind: "no-evidence", attributes: ["wifi"] });
+    // a recorded feature with a value nobody has → filters too narrow
+    expect(establishmentsEmptyState(es, f({ cafeTypes: ["no-such-type"] }))).toEqual({ kind: "too-narrow" });
+  });
+});
+
+describe("C4: unsupported chips are hidden", () => {
+  it("offers only values some record carries; a selected value stays so it can be switched off", async () => {
+    const { keepSupplied, suppliedValues } = await import("@/engine/filters");
+    expect([...suppliedValues([true, false, undefined, ["a", "b"], "c"])].sort()).toEqual(["a", "b", "c", "yes"]);
+    const opts = [{ value: "yes" }, { value: "a" }, { value: "z" }];
+    expect(keepSupplied(opts, [undefined, ["a"]])).toEqual([{ value: "a" }]);
+    expect(keepSupplied(opts, [undefined, ["a"]], ["z"])).toEqual([{ value: "a" }, { value: "z" }]);
+    const coffee = ExperienceDataSchema.parse(JSON.parse(readFileSync("data/experiences/coffee.json", "utf8")));
+    expect(keepSupplied([{ value: "yes" }], coffee.establishments.map((e) => e.attributes?.wifi))).toEqual([]); // no Wi-Fi chip today
+  });
+});

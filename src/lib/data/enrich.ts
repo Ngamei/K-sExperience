@@ -12,7 +12,7 @@ export const ENRICH_FIELDS = ["phone", "website", "social", "openingHours", "pri
 export type EnrichField = (typeof ENRICH_FIELDS)[number];
 
 type Source = { title: string; url?: string; accessed?: string; note?: string };
-type DishEntry = { dishId: string; evidence?: string; url?: string; priceVnd?: { min: number; max: number }; [k: string]: unknown };
+type DishEntry = { dishId: string; evidence?: string; url?: string; priceVnd?: { min: number; max: number }; priceUnit?: string; [k: string]: unknown };
 export type EnrichableRecord = {
   id: string;
   contact?: { phone?: string; website?: string; social?: string };
@@ -61,9 +61,11 @@ export function applyEnrichment(rec: EnrichableRecord, v: EnrichVenue, checkedOn
       changes.push(`link:${entry.dishId}`); cite(entry.url ?? v.sources[0], `dish ${entry.dishId}`);
       continue;
     }
-    if (entry.priceVnd && (cur.priceVnd?.min !== entry.priceVnd.min || cur.priceVnd?.max !== entry.priceVnd.max)) {
+    if (entry.priceVnd && (cur.priceVnd?.min !== entry.priceVnd.min || cur.priceVnd?.max !== entry.priceVnd.max || (entry.priceUnit ?? null) !== (cur.priceUnit ?? null))) {
       cur.priceVnd = entry.priceVnd;
-      const p = entry.priceVnd.min === entry.priceVnd.max ? `${fmt(entry.priceVnd.min)} VND` : `${fmt(entry.priceVnd.min)}–${fmt(entry.priceVnd.max)} VND`;
+      // The unit travels with the price it was read with: a new price without a unit drops the old unit (never kept stale).
+      if (entry.priceUnit) cur.priceUnit = entry.priceUnit; else delete cur.priceUnit;
+      const p = (entry.priceVnd.min === entry.priceVnd.max ? `${fmt(entry.priceVnd.min)} VND` : `${fmt(entry.priceVnd.min)}–${fmt(entry.priceVnd.max)} VND`) + (entry.priceUnit ? ` / ${entry.priceUnit}` : "");
       cur.evidence = `${cur.evidence ?? ""} Price ${p} per ${host(entry.url ?? v.sources[0])} (checked ${checkedOn}).`.trim();
       changes.push(`price:${entry.dishId}`); cite(entry.url ?? v.sources[0], `price of ${entry.dishId}`);
     }

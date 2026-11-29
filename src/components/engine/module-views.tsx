@@ -24,7 +24,7 @@ import { Chip } from "@/components/ui/chip";
 import { moduleStats } from "@/lib/data/platform-stats";
 import { ActiveFilterBar, CatalogueLayout, FilterDrawer, type ActiveChip, type FilterDef } from "./filter-drawer";
 import { DetailBlock, OfferingsSection } from "./detail";
-import { filterEstablishments, filterItems, type ModuleFilters } from "@/engine/filters";
+import { establishmentsEmptyState, filterEstablishments, filterItems, keepSupplied, type ModuleFilters } from "@/engine/filters";
 import { useModuleFilters, useModuleFilterState } from "@/lib/store/module-filters";
 import { StatusDot } from "@/components/food/badges";
 import { NAV_ICONS } from "@/components/shell/icons";
@@ -62,16 +62,18 @@ function useModuleFilterDefs(d: ModuleData): { defs: FilterDef[]; chips: ActiveC
       : (a.options ?? [...new Set(values.flatMap((v) => (Array.isArray(v) ? v : v === undefined ? [] : [String(v)])))].map((x) => ({ id: x, label: { en: x, vi: x } })))
           .map((o) => ({ value: o.id, label: loc(o.label, locale) }));
   const ests = [...d.index.establishments.values()];
+  // C4: categories with no researched item offer no chip (e.g. Spa "Nail treatments" today).
+  const suppliedCats = new Set(d.items.map((i) => i.category));
   const defs: FilterDef[] = [
-    { kind: "chips", id: "category", title: loc(COPY.categories, locale), options: m.categories.map((c) => ({ value: c.id, label: loc(c.name, locale), testid: `filter-cat-${c.id}`, icon: <ItemArt moduleId={m.id} category={c.id} accent={m.accent} size={20} className="-ml-1" /> })), selected: f.categories, onToggle: (v) => set({ categories: toggle(f.categories, v) }) },
+    { kind: "chips", id: "category", title: loc(COPY.categories, locale), options: m.categories.filter((c) => suppliedCats.has(c.id) || f.categories.includes(c.id)).map((c) => ({ value: c.id, label: loc(c.name, locale), testid: `filter-cat-${c.id}`, icon: <ItemArt moduleId={m.id} category={c.id} accent={m.accent} size={20} className="-ml-1" /> })), selected: f.categories, onToggle: (v) => set({ categories: toggle(f.categories, v) }) },
     ...m.attributes.filter((a) => a.filterable).map((a): FilterDef => ({
-      kind: "chips", id: `item-${a.id}`, title: loc(a.label, locale), options: optionsOf(a, d.items.map((i) => i.attributes[a.id])),
+      kind: "chips", id: `item-${a.id}`, title: loc(a.label, locale), options: keepSupplied(optionsOf(a, d.items.map((i) => i.attributes[a.id])), d.items.map((i) => i.attributes[a.id]), f.item[a.id]),
       selected: f.item[a.id] ?? [], onToggle: (v) => set({ item: { ...f.item, [a.id]: toggle(f.item[a.id] ?? [], v) } }),
     })),
     { kind: "heading", id: "hcmc", title: cap(fill(loc(COPY.inHcmc, locale), { establishments: loc(m.terms.establishments, locale) })), note: loc(COPY.estFilterNote, locale) },
     { kind: "chips", id: "available", title: loc(COPY.availability, locale), options: [{ value: "yes", label: loc(COPY.availableOnly, locale), testid: "filter-available" }], selected: f.availableOnly ? ["yes"] : [], onToggle: () => set({ availableOnly: !f.availableOnly }) },
     ...m.establishmentAttributes.filter((a) => a.filterable).map((a): FilterDef => ({
-      kind: "chips", id: `est-${a.id}`, title: loc(a.label, locale), options: optionsOf(a, ests.map((e) => e.attributes?.[a.id])).map((o) => ({ ...o, testid: `filter-est-${a.id}-${o.value}` })),
+      kind: "chips", id: `est-${a.id}`, title: loc(a.label, locale), options: keepSupplied(optionsOf(a, ests.map((e) => e.attributes?.[a.id])), ests.map((e) => e.attributes?.[a.id]), f.est[a.id]).map((o) => ({ ...o, testid: `filter-est-${a.id}-${o.value}` })),
       selected: f.est[a.id] ?? [], onToggle: (v) => set({ est: { ...f.est, [a.id]: toggle(f.est[a.id] ?? [], v) } }),
     })),
     { kind: "heading", id: "personal", title: loc(COPY.personal, locale) },
@@ -214,7 +216,7 @@ export function ItemCatalogue({ d }: { d: ModuleData }) {
       search={<input type="search" value={f.query} onChange={(e) => set({ query: e.target.value })} placeholder={fill(loc(COPY.search, locale), { items: items_ })} className="h-11 w-full rounded-full border border-line bg-paper px-4 text-sm outline-none focus:border-forest/50" data-testid="item-search" aria-label={fill(loc(COPY.search, locale), { items: items_ })} />}
       chipsRow={
         <div className="flex gap-2" data-testid="item-categories">
-          {m.categories.map((c) => <Chip key={c.id} active={f.categories.includes(c.id)} onClick={() => set({ categories: f.categories.includes(c.id) ? f.categories.filter((x) => x !== c.id) : [...f.categories, c.id] })} data-testid={`item-cat-${c.id}`}><ItemArt moduleId={m.id} category={c.id} accent={m.accent} size={20} className="-ml-1" />{loc(c.name, locale)}</Chip>)}
+          {m.categories.filter((c) => d.items.some((i) => i.category === c.id) || f.categories.includes(c.id)).map((c) => <Chip key={c.id} active={f.categories.includes(c.id)} onClick={() => set({ categories: f.categories.includes(c.id) ? f.categories.filter((x) => x !== c.id) : [...f.categories, c.id] })} data-testid={`item-cat-${c.id}`}><ItemArt moduleId={m.id} category={c.id} accent={m.accent} size={20} className="-ml-1" />{loc(c.name, locale)}</Chip>)}
         </div>
       }
       activeBar={<ActiveFilterBar countTestId="item-count" countLabel={(items.length < d.items.length ? `${items.length}/` : "") + fill(loc(COPY.results, locale), { n: items.length < d.items.length ? d.items.length : items.length, items: items.length === 1 && items.length === d.items.length ? loc(m.terms.item, locale) : items_ })} chips={chips} onClear={clear} clearLabel={loc(COPY.clearAll, locale)} />}
@@ -353,13 +355,28 @@ export function EstablishmentsView({ d, title }: { d: ModuleData; title: L }) {
         <p className="mb-3 text-sm text-muted">{loc(m.name, locale)} · <span data-testid="establishment-count">{list.length < d.index.establishments.size ? `${list.length}/${d.index.establishments.size}` : list.length}</span> {loc(m.terms.establishments, locale).toLowerCase()}</p>
         {estFilters.length > 0 && d.index.establishments.size > 0 && (
           <div className="no-scrollbar mb-3 flex gap-2 overflow-x-auto" data-testid="establishment-filters">
-            {estFilters.flatMap((a) => (a.kind === "boolean" ? [{ v: "yes", l: loc(a.label, locale) }] : (a.options ?? []).map((o) => ({ v: o.id, l: loc(o.label, locale) }))).map(({ v, l }) => {
+            {estFilters.flatMap((a) => keepSupplied((a.kind === "boolean" ? [{ value: "yes", l: loc(a.label, locale) }] : (a.options ?? []).map((o) => ({ value: o.id, l: loc(o.label, locale) }))),
+              [...d.index.establishments.values()].map((e) => e.attributes?.[a.id]), f.est[a.id]).map(({ value: v, l }) => {
               const on = (f.est[a.id] ?? []).includes(v);
               return <Chip key={`${a.id}-${v}`} active={on} onClick={() => set({ est: { ...f.est, [a.id]: on ? (f.est[a.id] ?? []).filter((x) => x !== v) : [...(f.est[a.id] ?? []), v] } })} data-testid={`est-chip-${a.id}-${v}`}>{l}</Chip>;
             }))}
           </div>
         )}
-        {list.length === 0 ? <Empty text={fill(loc(COPY.emptyEstablishments, locale), { establishments: loc(m.terms.establishments, locale) })} art={<ItemArt moduleId={m.id} category={m.categories[0]?.id ?? ""} accent={m.accent} size={72} />} /> : (
+        {list.length === 0 ? (() => {
+          const all = [...d.index.establishments.values()];
+          const empty = establishmentsEmptyState(all, f) ?? { kind: "no-venues" as const };
+          const est = loc(m.terms.establishments, locale).toLowerCase();
+          const text = empty.kind === "no-venues" ? fill(loc(COPY.emptyEstablishments, locale), { establishments: loc(m.terms.establishments, locale) })
+            : empty.kind === "no-evidence" ? fill(loc(COPY.emptyNoEvidence, locale), { n: all.length, establishments: est,
+              features: empty.attributes.map((k) => { const a = m.establishmentAttributes.find((x) => x.id === k); return a ? loc(a.label, locale) : k; }).join(", ") })
+            : fill(loc(COPY.emptyTooNarrow, locale), { n: all.length, establishments: est });
+          return (
+            <div data-testid="establishment-empty" data-kind={empty.kind}>
+              <Empty text={text} art={<ItemArt moduleId={m.id} category={m.categories[0]?.id ?? ""} accent={m.accent} size={72} />} />
+              {empty.kind !== "no-venues" && <div className="mt-3 flex justify-center"><Button variant="outline" size="sm" onClick={() => set({ est: {} })} data-testid="establishment-clear-filters">{loc(COPY.clearFilters, locale)}</Button></div>}
+            </div>
+          );
+        })() : (
           <div className="grid gap-2" data-testid="establishment-list">
             {list.map(({ e, km }) => (
               <Link key={e.id} href={`${m.routes.establishment}?id=${e.id}`} className="flex items-center gap-3 rounded-2xl border border-line/80 bg-paper p-3 hover:border-forest/30" data-testid="establishment-card">
@@ -395,7 +412,7 @@ export function ModuleDiscover({ d }: { d: ModuleData }) {
       <Button onClick={surprise} disabled={!d.items.length} data-testid="module-surprise"><Shuffle /> {loc(COPY.surprise, locale)}</Button>
       <h2 className="mt-8 font-display text-2xl text-forest">{loc(COPY.categories, locale)}</h2>
       <div className="mt-3 grid gap-3 sm:grid-cols-3">
-        {m.categories.map((c) => (
+        {m.categories.filter((c) => d.items.some((i) => i.category === c.id)).map((c) => ( // C4: no empty categories
           <Link key={c.id} href={m.routes.catalogue} onClick={() => useModuleFilters.getState().set(m.id, { categories: [c.id] })}
             className="flex items-center gap-3 rounded-3xl border border-line/80 bg-paper p-4 font-display text-lg transition-all hover:-translate-y-0.5 hover:border-forest/40" data-testid={`discover-cat-${c.id}`}>
             <ItemArt moduleId={m.id} category={c.id} accent={m.accent} size={56} className="bg-ivory" />

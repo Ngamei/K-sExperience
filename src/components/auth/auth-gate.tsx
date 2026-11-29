@@ -5,6 +5,7 @@
  * Desktop: centred modal · Mobile: bottom sheet. Reuses AuthPanel + AuthProvider (guest merge on sign-in).
  */
 import * as Dialog from "@radix-ui/react-dialog";
+import { useReturnFocus } from "@/components/ui/use-return-focus";
 import { Lock, X } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
@@ -21,6 +22,7 @@ export function AuthDialog({ open, onOpenChange, initialMode = "login", next, on
 }) {
   const { locale } = useT();
   const a = authDict(locale);
+  const onCloseAutoFocus = useReturnFocus(open);
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>
@@ -31,6 +33,7 @@ export function AuthDialog({ open, onOpenChange, initialMode = "login", next, on
           // Start focus on the dialog itself, not its first button: otherwise the ✕ shows the focus ring on open,
           // which reads as selected/an error. Focus stays trapped inside; Tab reaches ✕, Google and the form.
           onOpenAutoFocus={(e) => { e.preventDefault(); (e.currentTarget as HTMLElement).focus(); }}
+          onCloseAutoFocus={onCloseAutoFocus}
           tabIndex={-1}
           style={{ outline: "none" }} // the global :focus-visible rule is unlayered and would outrank the outline-none class
           data-testid="auth-dialog"

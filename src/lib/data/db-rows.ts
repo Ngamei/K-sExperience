@@ -26,7 +26,7 @@ export interface RestaurantRow {
 }
 export interface LinkRow {
   dish_id: string; restaurant_id: string; status: LinkStatus; menu_evidence: { type: EvidenceType; note: string; url?: string } | null;
-  price_min_vnd: number | null; price_max_vnd: number | null; last_verified: string | null;
+  price_min_vnd: number | null; price_max_vnd: number | null; price_unit: string | null; last_verified: string | null;
   primary_photo_url?: string | null; photo_kind?: LinkPhoto["kind"] | null; photo_source_url?: string | null;
   photo_attribution?: string | null; photo_license?: string | null; photo_last_checked_at?: string | null;
 }
@@ -64,7 +64,7 @@ export const toRestaurantSourceRows = (r: Restaurant): SourceRow[] =>
   r.sources.map((s) => ({ restaurant_id: r.id, title: s.title, url: nn(s.url), accessed: nn(s.accessed), note: nn(s.note) }));
 export const toLinkRow = (l: DishRestaurantLink): LinkRow => ({
   dish_id: l.dishId, restaurant_id: l.restaurantId, status: l.status, menu_evidence: nn(l.menuEvidence) as LinkRow["menu_evidence"],
-  price_min_vnd: nn(l.priceVnd?.min), price_max_vnd: nn(l.priceVnd?.max), last_verified: nn(l.lastVerified),
+  price_min_vnd: nn(l.priceVnd?.min), price_max_vnd: nn(l.priceVnd?.max), price_unit: nn(l.priceUnit), last_verified: nn(l.lastVerified),
   primary_photo_url: nn(l.photo?.url), photo_kind: nn(l.photo?.kind), photo_source_url: nn(l.photo?.sourceUrl),
   photo_attribution: nn(l.photo?.attribution), photo_license: nn(l.photo?.license), photo_last_checked_at: nn(l.photo?.lastCheckedAt),
 });
@@ -127,6 +127,7 @@ export function fromRows(rows: {
     dishId: l.dish_id, restaurantId: l.restaurant_id, status: l.status, isSample: false,
     ...(l.menu_evidence ? { menuEvidence: l.menu_evidence } : {}),
     ...(l.price_min_vnd !== null && l.price_max_vnd !== null ? { priceVnd: { min: l.price_min_vnd, max: l.price_max_vnd } } : {}),
+    ...(l.price_unit ? { priceUnit: l.price_unit } : {}),
     ...(l.last_verified ? { lastVerified: l.last_verified } : {}),
     ...(l.primary_photo_url && l.photo_kind && l.photo_source_url && l.photo_attribution && l.photo_license && l.photo_last_checked_at
       ? { photo: { url: l.primary_photo_url, kind: l.photo_kind, sourceUrl: l.photo_source_url, attribution: l.photo_attribution, license: l.photo_license, lastCheckedAt: l.photo_last_checked_at } }
