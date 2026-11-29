@@ -109,6 +109,12 @@ Screenshots: `docs/screenshots/settings-admin/after-membership-*.png`, `after-ad
 _Run date: 2026-11-28 (re-run after PO decisions D55–D58: mobile nav, soft meal time, pastel themes, research exchange) · Branch `claude/trusting-clarke-44sf7b` · Environment: Linux cloud container, Node 22.23.5, npm 10.9.9,
 headless Chromium (Playwright 1.63) with SwiftShader WebGL._ The exact commit is the branch head that contains this file.
 
+## 2026-11-29 · D90: bánh trôi / bánh chay split + Google Maps search terms
+
+- CC-CAT-001 intake dry run + `--apply`: matched `banh-troi-banh-chay` by id (renamed Bánh chay; photo kept), added `banh-troi` → 181 dishes, no orphan links.
+- New `tests/unit/maps-search.test.ts` (every term belongs to a dish and is shorter than its name; fallback to the Vietnamese name) and e2e `priority-journey.spec.ts` › "Google Maps search uses the shorter search term" (href for ba-khia-muoi-rach-goc = "Ba khía, Hồ Chí Minh"; bún bò Huế unchanged).
+- `npm run qa` → **exit 0**: vitest 30 files / 223 tests, e2e 127, e2e-auth 62, e2e-modules 62. `npm run test:db` → ALL DB TESTS PASSED (parity 181 dishes).
+
 ## 2026-11-29 · PO-GMAPS-002 (Google Maps venues for 24 dishes)
 
 - Input: `ks-google-maps-24-dishes-venues.csv` (150 rows, PO upload). 150/150 share links resolved (name + exact pin); names match; all pins in HCMC. Imported source-listed rows only: 92 (skipped 1 temporarily closed, 12 without a house number; 45 review-only candidates not imported). 4 same-alley neighbours of existing venues marked `confirmDistinct`.

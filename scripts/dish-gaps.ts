@@ -34,7 +34,9 @@ const groups = new Map<string, Dish[]>();
 for (const d of both) groups.set(groupOf(d), [...(groups.get(groupOf(d)) ?? []), d]);
 const order = ["New everyday dishes (master catalogue)", ...regions.map((r) => `${r.nameVi} · ${r.nameEn}`), "Other"];
 
-const box = (d: Dish, extra = "") => `- [ ] ${d.nameVi} \`${d.id}\`${extra}`;
+const terms: Record<string, string> = read("data/maps-search-terms.json").terms;
+const search = (d: Dish) => (terms[d.id] ? ` — search Maps for “${terms[d.id]}”` : "");
+const box = (d: Dish, extra = "") => `- [ ] ${d.nameVi} \`${d.id}\`${extra}${search(d)}`;
 const L: string[] = [
   "# Dish gaps — venues and photos still needed",
   "",
