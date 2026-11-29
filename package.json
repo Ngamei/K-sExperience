@@ -33,6 +33,7 @@
     "data:food-coverage": "tsx scripts/food-coverage.ts",
     "data:gaps": "tsx scripts/dish-gaps.ts",
     "data:profile-completeness": "tsx scripts/profile-completeness.ts",
+    "data:dish-photos": "tsx scripts/apply-dish-photos.ts",
     "data:maps-share-list": "tsx scripts/maps-share-list.ts",
     "hub:snapshot": "tsx scripts/hub-snapshot.ts",
     "exchange:export": "tsx scripts/exchange-export.ts",

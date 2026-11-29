@@ -313,7 +313,14 @@
         "vi": "Sợi phở nhỏ dai trộn thịt băm, ăn kèm một bát nước dùng riêng — “phở hai tô”.",
         "en": "Thin, chewy noodles tossed with minced pork and served with a separate bowl of broth."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pho-kho-gia-lai.webp",
+          "credit": "Phương Huy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "Public domain (author release)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%9F_kh%C3%B4_Gia_Lai_%E1%BB%9F_T%C3%A2n_Ph%C3%BA,_ph%E1%BA%A7n_n%E1%BA%A1m_b%C3%B2_(5).jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -365,7 +372,14 @@
         "vi": "Phở kiểu miền Nam: nước dùng ngọt hơn, ăn kèm giá, húng quế và tương đen.",
         "en": "The southern interpretation: a slightly sweeter broth served with a plate of fresh herbs, sprouts and sauces."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pho-sai-gon.webp",
+          "credit": "Jael / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pho_in_Ho_Chi_Minh_City_by_joshua.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -808,7 +822,14 @@
         "vi": "Xôi nếp vàng nghệ phủ đỗ xanh thái mỏng và hành phi giòn.",
         "en": "Golden turmeric sticky rice under shaved mung bean and crisp fried shallots."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/xoi-xeo.webp",
+          "credit": "Viethavvh / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:X%C3%B4i_x%C3%A9o.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -905,7 +926,14 @@
         "vi": "Cốm làm từ lúa nếp non làng Vòng, gói trong lá sen vào mùa thu.",
         "en": "Flattened young sticky rice from Vòng village, sold wrapped in lotus leaves each autumn."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-lang-vong.webp",
+          "credit": "D.Thiên / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Com-lang-vong.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1326,7 +1354,14 @@
         "vi": "Chả mực giã tay Hạ Long, dai giòn, rán vàng.",
         "en": "Hand-pounded squid patties from Hạ Long Bay, springy and golden-fried."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/cha-muc-ha-long.webp",
+          "credit": "Quyentruongrohgf / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%E1%BA%A3_m%E1%BB%B1c_H%E1%BA%A1_Long,_Qu%E1%BA%A3ng_Ninh,_Vi%E1%BB%87t_Nam.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1664,7 +1699,14 @@
         "vi": "Cơm cháy giòn rưới sốt thịt, thường ăn cùng thịt dê.",
         "en": "Puffed crispy rice topped with a savoury sauce, often with mountain goat."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-chay-ninh-binh.webp",
+          "credit": "Nguyễn Thanh Quang / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_ch%C3%A1y_Ninh_B%C3%ACnh.JPG"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1863,7 +1905,14 @@
         "vi": "Món hầm của người H'Mông với thịt, nội tạng và thảo quả, ăn ở chợ phiên vùng cao.",
         "en": "A Hmong stew of meat and offal simmered with highland spices, eaten at mountain markets."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/thang-co.webp",
+          "credit": "Alpha / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%E1%BA%AFng_c%E1%BB%91.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2049,7 +2098,14 @@
         "vi": "Thịt ba chỉ hấp với khoai môn và ngũ vị, món của người Tày – Nùng.",
         "en": "Tày–Nùng steamed pork belly with taro, slow-cooked until meltingly soft."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/khau-nhuc.webp",
+          "credit": "Leduong5004864 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thit_Khau_Nhuc_ANSa_Hanoi.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2103,7 +2159,14 @@
         "vi": "Xôi nhuộm năm màu từ lá cây, hoa, món của người Tày và nhiều dân tộc.",
         "en": "Sticky rice dyed five colours with leaves and flowers, made by Tày and other communities."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/xoi-ngu-sac.webp",
+          "credit": "Khương Việt Hà / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "Public domain (author release)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:X%C3%B4i_ng%C5%A9_s%E1%BA%AFc.JPG"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2798,7 +2861,14 @@
         "vi": "Bánh mướt mềm mịn ăn sáng với thịt hoặc lươn.",
         "en": "Silky steamed rice sheets eaten with pork or eel in the morning."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-muot-nghe-an.webp",
+          "credit": "Hoangkid / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%BAp_l%C6%B0%C6%A1n_&_b%C3%A1nh_m%C6%B0%E1%BB%9Bt.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2994,7 +3064,14 @@
         "vi": "Khoai lang hấp, thái lát, phơi khô dẻo ngọt.",
         "en": "Sweet potatoes steamed, sliced and sun-dried into chewy strips."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/khoai-deo.webp",
+          "credit": "Review Quang Binh / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%B7c_S%E1%BA%A3n_Khoai_Deo_Qu%E1%BA%A3ng_B%C3%ACnh.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3146,7 +3223,14 @@
         "vi": "Cơm nguội trộn hến, tóp mỡ, đậu phộng, rau thơm.",
         "en": "Room-temperature rice with baby clams, crunchy crackling, peanuts and herbs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-hen.webp",
+          "credit": "Trinhthunga09 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Com-hen-hue.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3247,7 +3331,14 @@
         "vi": "Bánh khoái giòn ăn với nước lèo đậu phộng gan heo.",
         "en": "Huế's crisp pancake served with a thick peanut and liver dipping sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-khoai.webp",
+          "credit": "Aterux at Vietnamese Wikipedia / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_khoai.JPG"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3492,7 +3583,14 @@
         "vi": "Bánh canh nước sệt màu cam với tôm cua, đặc sản làng Nam Phổ.",
         "en": "A thick, orange-hued broth with shrimp and crab, from Nam Phổ village."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-canh-nam-pho.webp",
+          "credit": "Christopher Crouzet / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_Canh_Nam_Ph%E1%BB%95%2C_Da_Nang%2C_Vietnam.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3792,7 +3890,14 @@
         "vi": "Thịt heo luộc, rau sống cuốn bánh tráng, chấm mắm nêm.",
         "en": "Boiled pork, herbs and greens rolled in rice paper with fermented anchovy sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-trang-cuon-thit-heo.webp",
+          "credit": "Lê Huỳnh Bộ / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_tr%C3%A1ng_cu%E1%BB%91n_th%E1%BB%8Bt_heo_(18521).jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3840,7 +3945,14 @@
         "vi": "Bún chả cá với nước dùng ngọt từ bí đỏ, cà chua.",
         "en": "Fish cakes in a sweet broth with pumpkin and tomato."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-cha-ca-da-nang.webp",
+          "credit": "Everyday English / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_cha_ca.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4811,7 +4923,14 @@
         "vi": "Bún đỏ dai với cua, trứng cút và chả.",
         "en": "Chewy red noodles with crab, egg and fish cake."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-do-buon-ma-thuot.webp",
+          "credit": "Nlam.94 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%9AN_%C4%90%E1%BB%8E_%C4%90%E1%BA%AEK_L%E1%BA%AEK.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5450,7 +5569,14 @@
         "vi": "Chè nhiều lớp đậu đỏ, đậu xanh, thạch lá dứa và nước cốt dừa.",
         "en": "Layers of beans, pandan jelly and coconut milk over ice."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/che-ba-mau.webp",
+          "credit": "BeauGiles / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnamese_Rainbow_drink.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6176,7 +6302,14 @@
         "vi": "Cá kho tộ với nước màu, nước mắm, tiêu, đậm đà.",
         "en": "Fish braised in a clay pot with caramel and pepper until sticky and dark."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ca-kho-to.webp",
+          "credit": "Phương Huy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ph%C3%BA_Qu%E1%BB%91c_2022_(c%C3%A1_kho_t%E1%BB%99)_(2).jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6281,7 +6414,14 @@
         "vi": "Bún nước lèo gốc Khmer nấu từ mắm bò hóc với cá lóc, bắp chuối.",
         "en": "A Khmer-rooted broth of fermented fish paste with snakehead fish and banana blossom."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-nuoc-leo-soc-trang.webp",
+          "credit": "Ngohaison1201 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_nuoc_leo_SocTrang.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6818,7 +6958,14 @@
         "vi": "Cá tai tượng chiên xù vảy giòn, cuốn bánh tráng.",
         "en": "Whole giant gourami fried until its scales stand up crisp."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ca-tai-tuong-chien-xu.webp",
+          "credit": "Vietcuongdao / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A1_Tai_T%C6%B0%E1%BB%A3ng_chi%C3%AAn_x%C3%B9.jpg"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -7078,7 +7225,14 @@
         "vi": "Bún với riêu đậu nành, cà chua và nước dùng rau củ. Món được ghi nhận trong dịp Vu Lan và có tên trong một bài giới thiệu quán chay tại TP.HCM.",
         "en": "Rice vermicelli and soy curds in a tomato and vegetable broth. The preparation is documented for Vu Lan and is listed at a vegetarian restaurant in Ho Chi Minh City."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-rieu-chay.webp",
+          "credit": "Mx. Granger / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnamese_vegetarian_crab_noodle_soup.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress Cooking — Cách làm bún riêu chay cho mùa Vu Lan",
@@ -7139,7 +7293,14 @@
         "vi": "Cuốn bánh tráng với rau, thịt và tôm.",
         "en": "Rice paper rolls with herbs, pork and shrimp."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/goi-cuon.webp",
+          "credit": "Tran Hai Duong / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%E1%BB%8Fi_cu%E1%BB%91n.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/vi/things-to-do/21-must-try-vietnamese-dishes/",
@@ -7225,7 +7386,14 @@
         "vi": "Gỏi hoa chuối trộn rau thơm; nhân và nước trộn thay đổi.",
         "en": "Banana blossom salad with herbs; toppings and dressing vary."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nom-hoa-chuoi.webp",
+          "credit": "Jicara Foodie Traveller / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%E1%BB%99m_hoa_chu%E1%BB%91i.png"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/vi/things-to-do/21-must-try-vietnamese-dishes/",
@@ -7264,7 +7432,14 @@
         "vi": "Xôi với các loại nhân mặn tùy quán.",
         "en": "Sticky rice with assorted savory toppings."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/xoi-man.webp",
+          "credit": "Souradeep.Dasgupta / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:X%C3%B4i_G%C3%A0_Tr%E1%BB%A9ng_Non_L%E1%BA%A1p_X%C6%B0%E1%BB%9Bng_%28Sticky_rice_with_chicken_and_eggs%2C_and_chinese_sausages%29.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/vi/things-to-do/21-must-try-vietnamese-dishes/",
@@ -7307,7 +7482,14 @@
         "vi": "Đậu hũ rim cà chua, gia vị tùy công thức.",
         "en": "Tofu simmered in tomato sauce; seasonings vary."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/dau-hu-sot-ca-chua.webp",
+          "credit": "Phương Huy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%E1%BB%AFa_c%C6%A1m_gia_%C4%91%C3%ACnh_ng6th4n2021_(t%C3%B4_%C4%91%E1%BA%ADu_h%C5%A9_s%E1%BB%91t_c%C3%A0)_(1).jpg"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/vi/things-to-do/vietnamese-home-recipes/",
@@ -7347,7 +7529,14 @@
         "vi": "Rau muống xào tỏi, món ăn kèm cơm.",
         "en": "Water spinach stir-fried with garlic."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/rau-muong-xao-toi.webp",
+          "credit": "Andy Wright / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rau_mu%E1%BB%91ng_x%C3%A0o_t%E1%BB%8Fi.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/vi/things-to-do/vietnamese-home-recipes/",
@@ -7430,7 +7619,14 @@
         "vi": "Phở phiên bản chay; nước dùng tùy quán.",
         "en": "Vegetarian phở; broth varies."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pho-chay.webp",
+          "credit": "Andy Li / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tofu_noodle_soup_(Ph%E1%BB%9F_chay)_-_Pho_Hanoi_Authentic_2024-12-01.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/things-to-do/vegetarian-guide-vietnam/",
@@ -7512,7 +7708,14 @@
         "vi": "Bò hầm gia vị, thường ăn với bánh mì hoặc hủ tiếu.",
         "en": "Spiced beef stew, often paired with bread or noodles."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bo-kho.webp",
+          "credit": "Kham Tran / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bo-Kho-2011.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/doi-song/cooking/mon-ngon-cho-cuoi-tuan-25533-p11",
@@ -7554,7 +7757,14 @@
         "vi": "Bún ăn cùng thịt heo nướng.",
         "en": "Rice vermicelli with grilled pork."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-thit-nuong.webp",
+          "credit": "HungryHuy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnamese_grilled_pork_with_rice_noodles_and_fish_sauce.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/doi-song/cooking/mon-ngon-cho-cuoi-tuan-25533-p11",
@@ -7844,7 +8054,14 @@
         "vi": "Hủ tiếu ăn với bò kho.",
         "en": "Rice noodles served with beef stew."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hu-tieu-bo-kho.webp",
+          "credit": "Tonbi ko / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_b%C3%B2_kho.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/chu-de/mon-ngon-am-thuc-sai-gon-3514-p5",
@@ -7967,7 +8184,14 @@
         "vi": "Bún khô ăn cùng bò xào và nước trộn.",
         "en": "Dry vermicelli with stir-fried beef and dressing."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-bo-nam-bo.webp",
+          "credit": "01x07x2022000 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_Bo_Nam_Bo_20230106_111344.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "Vietnam Tourism culinary guide",
@@ -8005,7 +8229,14 @@
         "vi": "Miến nước với thịt gà.",
         "en": "Glass noodles in chicken soup."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mien-ga.webp",
+          "credit": "Phương Huy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%B9ng_C%C3%B9a_%E1%BB%9F_Cam_L%E1%BB%99_th5n2023-Ph%C6%B0%C6%A1ng_Gia_Trang_%28t%C3%B4_mi%E1%BA%BFn_g%C3%A0%29_%282%29.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "Vietnam Tourism culinary guide",
@@ -8081,7 +8312,14 @@
         "vi": "Mì nước ăn cùng hoành thánh.",
         "en": "Noodle soup with wontons."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mi-van-than.webp",
+          "credit": "Hoangkid / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%AC_v%E1%BA%B1n_th%E1%BA%AFn.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "Vietnam Tourism culinary guide",
@@ -8119,7 +8357,14 @@
         "vi": "Bánh chiên nhân thịt và nấm.",
         "en": "Fried pastry filled with meat and mushrooms."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-goi.webp",
+          "credit": "Binh Giang / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "Public domain (author release)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_goi_03.JPG"
+        }
+      ],
       "sources": [
         {
           "title": "Vietnam Tourism culinary guide",
@@ -8386,7 +8631,14 @@
         "vi": "Ốc om với chuối xanh và đậu phụ.",
         "en": "Snails stewed with green banana and tofu."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/oc-om-chuoi-dau.webp",
+          "credit": "Thang Nguyen / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chu%E1%BB%91i_%E1%BB%91c_%C4%91%E1%BA%ADu.jpg"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",

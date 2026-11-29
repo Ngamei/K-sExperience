@@ -70,7 +70,7 @@ ${regions.map((r) => { const rd = d.filter((x) => x.regionIds.includes(r.id as n
 ## Photography (\`data/source/dish-photos.json\`)
 - Licensed Wikimedia Commons photos attached: ${d.filter((x) => x.photos.length).length}. Licences: ${[...new Set(d.flatMap((x) => x.photos.map((p) => p.license)))].join(", ")}.
 - Candidates rejected as not showing the named dish: ${Object.keys(photosMeta.rejected ?? {}).length} (${Object.entries(photosMeta.rejected ?? {}).map(([k, v]) => `${k}: ${v}`).join("; ")}).
-- Photos are hot-linked from Commons; rendering is not verifiable from the build sandbox (Wikimedia bot policy) — needs a check in a normal browser.
+- Self-hosted under \`public/images/dishes/\`: ${d.filter((x) => x.photos.some((p) => p.url.startsWith("/"))).length}; hot-linked from Commons: ${d.filter((x) => x.photos.some((p) => !p.url.startsWith("/"))).length} (hot-linked rendering is not verifiable from the build sandbox — needs a check in a normal browser).
 
 ## HCMC establishments
 | Metric | Actual | Sprint-2 target |
