@@ -26,7 +26,7 @@ const errors: string[] = [];
 
 // ---- Merge research batches (data/source/venue-research/batch-*.json) -------------------------
 /** A dish entry is a dish id (generic evidence) or an object with its own evidence, price and photo (research exchange format). */
-type BatchDish = string | { dishId: string; evidence?: string; url?: string; priceVnd?: { min: number; max: number }; photo?: unknown; status?: string; evidenceType?: string };
+type BatchDish = string | { dishId: string; evidence?: string; url?: string; priceVnd?: { min: number; max: number }; priceUnit?: string; photo?: unknown; status?: string; evidenceType?: string };
 type BatchVenue = { id?: string; name: string; address: string; district?: string; dishes: BatchDish[]; sources: string[]; note?: string; styleNote?: boolean; excluded?: string;
   venueType?: string; priceRange?: string; openingHours?: unknown; contact?: unknown; highlights?: string[]; googleMapsUrl?: string; closure?: unknown; enrich?: boolean };
 const geocoded = read("data/source/venue-research/geocoded.json") as Record<string, { failed?: boolean; reason?: string; lon: number; lat: number; precision: "exact" | "building" | "street"; ward: string | null }>;
@@ -113,6 +113,7 @@ for (const r of src.restaurants) {
       isSample: false,
       menuEvidence: { type: d.evidenceType ?? "published-source", note: d.evidence, url: d.url },
       priceVnd: d.priceVnd,
+      ...(d.priceVnd && d.priceUnit ? { priceUnit: d.priceUnit } : {}),
       lastVerified: date,
       // Optional dish-at-place photo (LinkPhotoSchema): must show this exact dish; licence + source required.
       ...((d as { photo?: unknown }).photo ? { photo: (d as { photo?: unknown }).photo } : {}),

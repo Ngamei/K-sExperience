@@ -14,7 +14,7 @@ export const READ_COLUMNS = {
   dish_sources: "dish_id,title,url,accessed,note",
   restaurants: "id,name,is_sample,address,neighbourhood,lon,lat,coordinate_precision,google_maps_url,closure,highlights,venue_type,price_range,opening_hours,contact,delivery_links,last_verified,attributes,dining",
   restaurant_sources: "restaurant_id,title,url,accessed,note",
-  dish_restaurant_links: "dish_id,restaurant_id,status,menu_evidence,price_min_vnd,price_max_vnd,last_verified,primary_photo_url,photo_kind,photo_source_url,photo_attribution,photo_license,photo_last_checked_at",
+  dish_restaurant_links: "dish_id,restaurant_id,status,menu_evidence,price_min_vnd,price_max_vnd,price_unit,last_verified,primary_photo_url,photo_kind,photo_source_url,photo_attribution,photo_license,photo_last_checked_at",
   establishment_experiences: "establishment_id,experience_id",
   experience_items: "id,experience_id,name_vi,name_en,alt_names,category,attributes,description_vi,description_en,photos,sources,verification_status,dataset",
   offerings: "item_id,establishment_id,status,menu_evidence,price_min_vnd,price_max_vnd,price_unit,last_verified,primary_photo_url,photo_kind,photo_source_url,photo_attribution,photo_license,photo_last_checked_at",

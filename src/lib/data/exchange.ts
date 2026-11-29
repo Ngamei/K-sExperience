@@ -18,7 +18,8 @@ const Price = z.object({ min: z.number().int().min(1000).max(10_000_000), max: z
 
 export const BatchDishSchema = z.union([
   z.string(),
-  z.object({ dishId: z.string(), evidence: z.string().min(10).optional(), url: Https.optional(), priceVnd: Price.optional(), photo: z.unknown().optional() }),
+  z.object({ dishId: z.string(), evidence: z.string().min(10).optional(), url: Https.optional(), priceVnd: Price.optional(), priceUnit: z.string().trim().min(1).max(40).optional(), photo: z.unknown().optional() })
+    .refine((d) => !d.priceUnit || d.priceVnd, { message: "priceUnit needs priceVnd", path: ["priceUnit"] }),
 ]);
 export const BatchOfferingSchema = z.object({
   item: z.string(), evidence: z.string().min(10), url: Https,

@@ -161,7 +161,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 
 | ID | QA | Owner | Item | Status |
 | --- | --- | --- | --- | --- |
-| S5-C1 | — | CC | Coherent branch card: one exact branch per option with *that* branch's price, unit, hours, source date, Maps share link (fixes Huỳnh Hoa price next to Như Lan) | ⬜ |
+| S5-C1 | — | CC | Coherent branch card: one exact branch per option with *that* branch's price, unit, hours, source date, Maps share link (fixes Huỳnh Hoa price next to Như Lan) | 🔄 `priceUnit` on links (D93, migration 0019) ✅ · card ⬜ · units themselves need research (S5-D1) |
 | S5-C2 | — | CC | 2–3 actionable results on the first mobile screen; advanced filters collapsed | ⬜ |
 | S5-C3 | — | CC | Default area as text ("distance from Bến Thành"), no GPS required | ⬜ |
 | S5-C4 | KEX-04 | CC | "Confirm first" group for unknowns; hide unsupported chips (Wi-Fi, nail …) where supply is empty | ⬜ (A4 already words the empty state honestly) |

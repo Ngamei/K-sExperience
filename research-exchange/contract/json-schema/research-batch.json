@@ -113,6 +113,11 @@
                         "max"
                       ]
                     },
+                    "priceUnit": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 40
+                    },
                     "photo": {}
                   },
                   "required": [
