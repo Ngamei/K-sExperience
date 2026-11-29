@@ -5518,7 +5518,14 @@
         "vi": "Bánh flan gốc Pháp, ăn với đá bào và chút cà phê.",
         "en": "A French-rooted caramel custard, often served over ice with a drizzle of coffee."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-flan.webp",
+          "credit": "Võ Văn Tiến / Pexels (cropped to 4:3, converted to WebP)",
+          "license": "Pexels License",
+          "sourceUrl": "https://www.pexels.com/photo/delicious-vietnamese-flan-with-caramel-sauce-29819833/"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -7807,7 +7814,14 @@
         "vi": "Thịt kho cùng trứng, ăn với cơm.",
         "en": "Pork and eggs braised together."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/thit-kho-trung.webp",
+          "credit": "Huyzee Vu / Flickr (cropped to 4:3, converted to WebP)",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://www.flickr.com/photos/142284085@N06/40779385193/"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/doi-song/cooking/mon-an/thit-kho-trung-27183",
