@@ -46,3 +46,5 @@
 {"at":"2026-11-29T04:39:48.283Z","batchId":"PO-GMAPS-003","action":"dry-run","result":"ok","accepted":13,"rejected":0,"warnings":1,"file":"research-exchange/inbox/PO-GMAPS-003.json"}
 {"at":"2026-11-29T04:39:59.784Z","batchId":"PO-GMAPS-003","action":"apply","result":"ok","accepted":13,"rejected":0,"warnings":1,"file":"research-exchange/inbox/PO-GMAPS-003.json"}
 {"at":"2026-11-29T16:51:10.095Z","batchId":"CC-FOOD-013","action":"dry-run","result":"ok","accepted":28,"rejected":128,"warnings":2,"file":"research-exchange/inbox/CC-FOOD-013.json"}
+{"at":"2026-11-29T16:56:01.558Z","batchId":"CC-FOOD-013","action":"dry-run","result":"ok","accepted":109,"rejected":47,"warnings":0,"file":"research-exchange/inbox/CC-FOOD-013.json"}
+{"at":"2026-11-29T16:56:13.603Z","batchId":"CC-FOOD-013","action":"apply","result":"ok","accepted":109,"rejected":47,"warnings":1,"file":"research-exchange/inbox/CC-FOOD-013.json"}

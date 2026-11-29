@@ -1182,7 +1182,7 @@
       "kind": "venues",
       "scope": "toplist.vn HCMC dish lists (robots.txt allows crawling; <= 1 request / 1.5 s) for dishes with no HCMC venue, found via t",
       "assignedTo": "claude-code",
-      "status": "validated",
+      "status": "imported",
       "sources": [
         "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm",
         "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm",
@@ -1212,12 +1212,12 @@
         "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm",
         "https://toplist.vn/top-list/quan-mat-ca-ngu-dai-duong-hcm-ngon-dong-khach-67236.htm"
       ],
-      "importStatus": "dry run only",
+      "importStatus": "imported 2026-11-29 (109 venues)",
       "validation": {
         "at": "2026-11-29",
-        "accepted": 28,
-        "rejected": 128,
-        "warnings": 2,
+        "accepted": 109,
+        "rejected": 47,
+        "warnings": 1,
         "report": "research-exchange/reports/CC-FOOD-013.md"
       },
       "updatedAt": "2026-11-29"

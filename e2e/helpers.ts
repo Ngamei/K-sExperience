@@ -21,6 +21,13 @@ export function dishWithoutVenue(regionId: string, category: string) {
   const prov = provinces.find((p) => p.id === (d.origins.find((o) => o.role === "primary") ?? d.origins[0])?.provinceId);
   return { id: d.id, nameVi: d.nameVi, provinceVi: prov?.nameVi };
 }
+const sampleLinks = readData("samples/dish-restaurant-mapping.sample.json").links as { dishId: string }[];
+/** A dish whose only venue is a fictional sample (no real venue yet) — data-driven, so imports do not break tests. */
+export function sampleOnlyDish() {
+  const d = (catalogue.dishes as unknown as CatDish[]).find((x) => !dishesWithVenue.has(x.id) && sampleLinks.some((l) => l.dishId === x.id));
+  if (!d) throw new Error("no dish left whose only venue is a sample");
+  return { id: d.id, nameVi: d.nameVi };
+}
 /** Provinces no dish names as an origin (Admin → Quality → Review). */
 export const PROVINCES_WITHOUT_DISHES = provinces.filter((p) => !usedProvinces.has(p.id)).map((p) => p.nameVi);
 
