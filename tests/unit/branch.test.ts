@@ -2,7 +2,7 @@
 import { describe, expect, it } from "vitest";
 import { getFoodData } from "@/lib/data/catalogue";
 import { buildAvailabilityIndex } from "@/lib/food/availability";
-import { NEARBY_BAND_KM, actionability, branchFacts, pickBranch, type BranchCandidate } from "@/lib/food/branch";
+import { NEARBY_BAND_KM, actionability, branchFacts, confirmFirst, pickBranch, type BranchCandidate } from "@/lib/food/branch";
 import { HCMC_CENTER } from "@/lib/food/hcmc";
 import { DEFAULT_WTE, evaluate, type WteContext } from "@/lib/food/what-to-eat";
 import { isGoogleMapsPlaceUrl } from "@/lib/geo/maps-link";
@@ -59,5 +59,21 @@ describe("coherent branch card (C1)", () => {
     expect(f.hoursToday).toBeNull();
     expect(f.openNow).toBeNull();
     expect(branchFacts({ restaurant: r, km: 1, status: "source-listed", priceVnd: { min: 45000, max: 45000 }, priceUnit: "bowl" }, NOW).price).toEqual({ min: 45000, max: 45000, unit: "bowl" });
+  });
+});
+
+describe("Confirm first (C4)", () => {
+  const known = data.restaurants.find((r) => !r.isSample && r.openingHours && r.coordinatePrecision === "exact")!;
+  it("lists allergen status first, then only this branch's unknowns — never a known fact", () => {
+    const full = branchFacts({ restaurant: known, km: 1, status: "source-listed", priceVnd: { min: 40000, max: 40000 } }, NOW);
+    expect(confirmFirst(full, [])).toEqual([]);
+    expect(confirmFirst(full, ["peanut"])).toEqual([{ kind: "allergen", allergens: ["peanut"] }]);
+    const bare = branchFacts({ restaurant: { ...known, openingHours: undefined, coordinatePrecision: "street", googleMapsUrl: undefined }, km: 1, status: "source-listed" }, NOW);
+    expect(confirmFirst(bare, ["peanut"]).map((i) => i.kind)).toEqual(["allergen", "price", "hours", "location"]);
+    expect(confirmFirst(null, [])).toEqual([]);
+  });
+  it("an approximate pin with a researched place link is not an unknown location", () => {
+    const f = branchFacts({ restaurant: { ...known, coordinatePrecision: "street", googleMapsUrl: "https://maps.app.goo.gl/abc" }, km: 1, status: "source-listed", priceVnd: { min: 1000, max: 1000 } }, NOW);
+    expect(confirmFirst(f, []).map((i) => i.kind)).not.toContain("location");
   });
 });

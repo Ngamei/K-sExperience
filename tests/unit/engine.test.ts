@@ -91,3 +91,15 @@ describe("KEX-08: establishment empty states are split into three honest cases",
     expect(establishmentsEmptyState(es, f({ cafeTypes: ["no-such-type"] }))).toEqual({ kind: "too-narrow" });
   });
 });
+
+describe("C4: unsupported chips are hidden", () => {
+  it("offers only values some record carries; a selected value stays so it can be switched off", async () => {
+    const { keepSupplied, suppliedValues } = await import("@/engine/filters");
+    expect([...suppliedValues([true, false, undefined, ["a", "b"], "c"])].sort()).toEqual(["a", "b", "c", "yes"]);
+    const opts = [{ value: "yes" }, { value: "a" }, { value: "z" }];
+    expect(keepSupplied(opts, [undefined, ["a"]])).toEqual([{ value: "a" }]);
+    expect(keepSupplied(opts, [undefined, ["a"]], ["z"])).toEqual([{ value: "a" }, { value: "z" }]);
+    const coffee = ExperienceDataSchema.parse(JSON.parse(readFileSync("data/experiences/coffee.json", "utf8")));
+    expect(keepSupplied([{ value: "yes" }], coffee.establishments.map((e) => e.attributes?.wifi))).toEqual([]); // no Wi-Fi chip today
+  });
+});

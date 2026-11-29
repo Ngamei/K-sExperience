@@ -196,10 +196,17 @@ test.describe("Hôm nay ăn gì?", () => {
       await expect(branch.getByTestId("wte-branch-name")).toHaveAttribute("href", `/places/${id}/`);
       const link = linkOf(dish, id);
       expect(link, `${dish} @ ${id}`).toBeTruthy();
-      const price = branch.getByTestId("wte-branch-price");
-      if (link.priceVnd) await expect(price).toContainText(link.priceVnd.min.toLocaleString("vi-VN"));
-      else await expect(price).toHaveText("Not recorded at this branch");
-      await expect(branch.getByTestId("wte-branch-hours")).not.toBeEmpty();
+      // C4: a known fact is in the branch block; an unknown one is listed once under "Confirm first"
+      const rest = food.restaurants.find((r: { id: string }) => r.id === id);
+      if (link.priceVnd) {
+        await expect(branch.getByTestId("wte-branch-price")).toContainText(link.priceVnd.min.toLocaleString("vi-VN"));
+        await expect(card.getByTestId("wte-confirm-price")).toHaveCount(0);
+      } else {
+        await expect(branch.getByTestId("wte-branch-price")).toHaveCount(0);
+        await expect(card.getByTestId("wte-confirm-price")).toHaveText("price here");
+      }
+      if (rest.openingHours) await expect(branch.getByTestId("wte-branch-hours")).not.toBeEmpty();
+      else await expect(card.getByTestId("wte-confirm-hours")).toBeVisible();
       const maps = branch.getByTestId("wte-branch-maps");
       await expect(maps).toHaveAttribute("href", /^https:\/\//);
       await expect(maps).toHaveAttribute("target", "_blank");

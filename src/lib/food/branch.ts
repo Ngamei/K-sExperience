@@ -72,3 +72,23 @@ export function branchFacts(c: BranchCandidate, now: Date): BranchFacts {
     precision: r.coordinatePrecision,
   };
 }
+
+/**
+ * Sprint 5 C4 — "Confirm first": everything a person must check before relying on this option, in one place.
+ * Allergen status first (safety), then this branch's own unknowns. Known facts never appear here; nothing is guessed.
+ */
+export type ConfirmItem =
+  | { kind: "allergen"; allergens: string[] }
+  | { kind: "price" }
+  | { kind: "hours" }
+  | { kind: "location" };
+export function confirmFirst(facts: BranchFacts | null, allergenUnknown: string[]): ConfirmItem[] {
+  const out: ConfirmItem[] = [];
+  if (allergenUnknown.length) out.push({ kind: "allergen", allergens: allergenUnknown });
+  if (facts) {
+    if (!facts.price) out.push({ kind: "price" });
+    if (facts.hoursToday === null) out.push({ kind: "hours" });
+    if (facts.precision === "street" && !facts.maps.exact) out.push({ kind: "location" });
+  }
+  return out;
+}

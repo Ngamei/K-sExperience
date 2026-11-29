@@ -40,6 +40,7 @@ export function FilterDrawer({ defs, testid = "filter-panel" }: { defs: FilterDe
               {d.note && <p className="mb-2 text-[11.5px] text-muted">{d.note}</p>}
             </div>
           );
+        if (d.kind === "chips" && d.options.length === 0) return null; // C4: a group with no supplied option is not offered
         return (
           <FilterSection key={d.id} id={d.id} title={d.title} note={d.note}>
             {d.kind === "chips" && d.options.map((o) => (

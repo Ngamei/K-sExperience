@@ -128,16 +128,23 @@ test("an empty module dataset shows honest empty states", async ({ page }) => {
   await expect(page.getByTestId("module-empty")).toContainText("No cafés in Ho Chi Minh City have been verified yet");
 });
 
-test("KEX-08: a filter with no recorded evidence is not reported as 'none in Ho Chi Minh City'", async ({ page }) => {
+test("C4 + KEX-08: no chip for an unrecorded feature; a too-narrow combination says so, never 'none in HCMC'", async ({ page }) => {
+  // Wi-Fi is recorded for none of the cafés → no Wi-Fi chip (filtering on it could only return nothing)
   await page.goto("/coffee/nearby/");
-  await page.getByTestId("establishment-card").first().waitFor(); // count() does not wait for the data to load
+  await page.getByTestId("establishment-card").first().waitFor();
+  await expect(page.getByTestId("est-chip-cafeTypes-working")).toBeVisible();
+  await expect(page.getByTestId("est-chip-wifi-yes")).toHaveCount(0);
+  await expect(page.getByTestId("est-chip-powerSockets-yes")).toHaveCount(0);
+  // Bars: the only venue with a recorded atmosphere has no recorded bar type → together they match nothing
+  await page.goto("/bars/nearby/");
+  await page.getByTestId("establishment-card").first().waitFor();
   const total = await page.getByTestId("establishment-card").count();
-  expect(total).toBeGreaterThan(0);
-  await page.getByTestId("est-chip-wifi-yes").click();
+  await page.getByTestId("est-chip-barTypes-craft-beer").click();
+  await page.getByTestId("est-chip-atmosphere-lively").click();
   await expect(page.getByTestId("establishment-count")).toHaveText(`0/${total}`);
   const empty = page.getByTestId("establishment-empty");
-  await expect(empty).toHaveAttribute("data-kind", "no-evidence");
-  await expect(empty).toContainText(`We have not recorded “Wi-Fi” for any of the ${total} cafés we list yet`);
+  await expect(empty).toHaveAttribute("data-kind", "too-narrow");
+  await expect(empty).toContainText(`None of the ${total}`);
   await expect(empty).not.toContainText("Ho Chi Minh City");
   await page.getByTestId("establishment-clear-filters").click();
   await expect(page.getByTestId("establishment-card")).toHaveCount(total);
