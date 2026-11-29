@@ -155,7 +155,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | S5-B4 | CX | Role matrix: guest, two members on different tiers, reviewer, editor, admin; cross-account isolation + admin denial; **KEX-01 retest** | ⬜ |
 | S5-B5 | CC + PO | Backup restore drill into an isolated target; record recovery time + owner | ⬜ |
 | S5-B6 | CX | One synthetic correction report walked through staff triage to resolution | ⬜ |
-| S5-B7 | CC | Test runners: fix the `tsx` IPC error; Playwright Chromium in CI; e2e on every PR | ⬜ (all suites ran green locally in this container on 2026-11-29 — see QA_REPORT) |
+| S5-B7 | CC | Test runners: fix the `tsx` IPC error; Playwright Chromium in CI; e2e on every PR | ✅ `scripts/ts.mjs` replaces the `tsx` CLI in every npm and shell script (the CLI hangs when the temp dir is not writable — reproduced; the launcher uses `node --import tsx` and turns tsx's cache off only then). New `.github/workflows/ci.yml`: typecheck · lint · unit · build + e2e main / auth / modules (Playwright Chromium installed) on every PR and push to main (D97) |
 
 ### C · Lunch shortlist UI (days 3–8, engineering) — gates the first test session
 
