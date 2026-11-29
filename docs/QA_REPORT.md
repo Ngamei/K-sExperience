@@ -1,5 +1,15 @@
 # QA report
 
+## Sprint 5 C3 — "Distance from Bến Thành", no GPS (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+| # | Command | Result |
+| --- | --- | --- |
+| 1 | `npx vitest run` | ✅ 30+1 files — new `tests/unit/origin.test.ts` (default = Bến Thành in list + shared store; unique ids, no "me"; Thảo Điền = centre of its approved search area) |
+| 2 | `npm run build:e2e` + `npx playwright test` | ✅ 135 passed + 1 skipped — new C3 e2e: origin text visible with Bến Thành selected, changing it changes distances and carries to Nearby, and no geolocation request is made on load |
+| 3 | typecheck, lint (1 pre-existing warning), 237 unit/integration, build, auth e2e, modules e2e | ✅ · ✅ · ✅ 237 · ✅ · ✅ 62 · ✅ 64 |
+| 4 | Visual check, Pixel 7 | ✅ "Distance from [Bến Thành ▾]" above the results; C2's two options still fit the first screen (e2e asserts) |
+
+
 ## Sprint 5 C2 — actionable results on the first phone screen (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
 | # | Command | Result |

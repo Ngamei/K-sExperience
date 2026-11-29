@@ -3,7 +3,7 @@ import { Search } from "lucide-react";
 import { useMemo } from "react";
 import { CATEGORIES, DISH_TYPES, MEAL_TIMES, PRICE_RANGES, TASTES, VENUE_TYPES, type AvailabilityStatus } from "@/lib/data/schema";
 import { activeChips, DIET_PREFS, type DietPref, type DishFilters, removeChip, toggleIn } from "@/lib/food/filters";
-import { HCMC_NEIGHBOURHOODS } from "@/lib/food/hcmc";
+import { OriginSelect } from "./origin-select";
 import { DIET_LABELS, DISH_TYPE_LABELS, lbl, MEAL_LABELS, SPICE_LABELS, TASTE_LABELS, VENUE_LABELS } from "@/lib/i18n/labels";
 import { useT } from "@/lib/i18n/use-t";
 import { useFilters } from "@/lib/store/filters";
@@ -130,8 +130,6 @@ export function FilterPanel() {
   const { regions, provinces } = useFoodData();
   const f = useFilters((s) => s.filters);
   const set = useFilters((s) => s.set);
-  const originId = useFilters((s) => s.originId);
-  const setOrigin = useFilters((s) => s.setOrigin);
   const availability = useBrowseAvailability();
   /** Neighbourhoods come from the venues themselves (current wards since the 2025 reform), most venues first. */
   const neighbourhoods = useMemo(() => {
@@ -185,14 +183,7 @@ export function FilterPanel() {
       kind: "custom", id: "distance", title: t("filters.distance"),
       render: (
         <>
-          <select className="h-8 rounded-full border border-line bg-paper px-3 text-xs" value={originId} aria-label={t("nearby.from")}
-            onChange={(e) => {
-              if (e.target.value === "me" && navigator.geolocation) navigator.geolocation.getCurrentPosition((p) => setOrigin("me", [p.coords.longitude, p.coords.latitude]));
-              else setOrigin(e.target.value);
-            }}>
-            <option value="me">{t("nearby.myLocation")}</option>
-            {HCMC_NEIGHBOURHOODS.map((n) => <option key={n.id} value={n.id}>{t("nearby.from")}: {n.name}</option>)}
-          </select>
+          <OriginSelect testid="filter-origin" />
           {[1, 3, 5, 10].map((km) => <Chip key={km} active={f.maxDistanceKm === km} onClick={() => set({ maxDistanceKm: f.maxDistanceKm === km ? null : km })}>≤ {km} km</Chip>)}
         </>
       ),

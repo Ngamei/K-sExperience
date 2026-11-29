@@ -231,6 +231,29 @@ test.describe("Hôm nay ăn gì?", () => {
     }
   });
 
+  test("C3: distances say where they are measured from — Bến Thành by default, no GPS prompt; one shared origin", async ({ page, context }) => {
+    let asked = false;
+    await context.exposeFunction("__gpsAsked", () => { asked = true; });
+    await context.addInitScript(() => {
+      const g = navigator.geolocation;
+      if (g) g.getCurrentPosition = () => { (window as unknown as { __gpsAsked: () => void }).__gpsAsked(); };
+    });
+    await page.goto("/what-to-eat/");
+    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor();
+    const origin = page.getByTestId("wte-origin");
+    await expect(origin).toBeVisible();
+    await expect(origin).toContainText("Distance from");
+    await expect(page.getByTestId("wte-origin-input").locator("option:checked")).toHaveText("Bến Thành");
+    // choosing another area changes the distances and is the same origin on Nearby
+    const km = async () => (await page.getByTestId("wte-results").getByTestId("wte-card").first().getByTestId("wte-nearest").textContent())!;
+    const before = await km();
+    await page.getByTestId("wte-origin-input").selectOption("thao-dien");
+    await expect.poll(km).not.toBe(before);
+    await page.getByRole("link", { name: /Nearby/ }).first().click();
+    await expect(page.getByTestId("nearby-origin-input").locator("option:checked")).toHaveText("Thảo Điền");
+    expect(asked, "no GPS request without choosing My location").toBe(false);
+  });
+
   test("marking as eaten with skip-recent removes the dish", async ({ page }) => {
     await page.goto("/what-to-eat/");
     const card = page.getByTestId("wte-card").first();

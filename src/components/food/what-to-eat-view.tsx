@@ -17,7 +17,8 @@ import {
   type Goal, type L as LT, type Meal, type Recommendation, type WhatToEatFilters,
 } from "@/lib/food/what-to-eat";
 import { COLLECTIONS, GOAL_L, MODES, OCCASION_L, applyPreset, type Preset } from "@/lib/food/what-to-eat-presets";
-import { HCMC_CENTER, HCMC_NEIGHBOURHOODS } from "@/lib/food/hcmc";
+import { OriginSelect } from "./origin-select";
+import { useFilters } from "@/lib/store/filters";
 import { branchFacts, pickBranch, type BranchFacts } from "@/lib/food/branch";
 import { DIET_LABELS, MEAL_LABELS, lbl, SPICE_LABELS, TASTE_LABELS } from "@/lib/i18n/labels";
 import { useT } from "@/lib/i18n/use-t";
@@ -136,9 +137,9 @@ export function WhatToEatView() {
   const st = useWte();
   const { f, set, setUi } = st;
   const [open, setOpen] = useState(false);
-  const [originId, setOriginId] = useState("ben-thanh");
   const resultsRef = useRef<HTMLElement>(null);
-  const origin = HCMC_NEIGHBOURHOODS.find((n) => n.id === originId)?.center ?? HCMC_CENTER;
+  // C3: one shared origin (Bến Thành by default, no GPS) — the same one Nearby and the Catalogue use.
+  const origin = useFilters((s) => s.originCoords);
 
   const { savedOff, spiceOff, budgetId, budgetMode, customBudget } = st;
   const filters: WhatToEatFilters = useMemo(() => {
@@ -211,7 +212,7 @@ export function WhatToEatView() {
     { kind: "heading", id: "hcmc", title: l === "vi" ? "Ở TP.HCM" : "In Ho Chi Minh City" },
     { kind: "custom", id: "distance", title: l === "vi" ? "Khoảng cách" : "Distance", render: (
       <>
-        <select value={originId} onChange={(e) => setOriginId(e.target.value)} className="h-8 rounded-full border border-line bg-paper px-3 text-xs">{HCMC_NEIGHBOURHOODS.map((n) => <option key={n.id} value={n.id}>{n.name}</option>)}</select>
+        <OriginSelect testid="wte-origin-drawer" />
         {[2, 5, 10].map((km) => <Chip key={km} active={f.maxDistanceKm === km} onClick={() => set({ maxDistanceKm: f.maxDistanceKm === km ? null : km })} data-testid={`wte-km-${km}`}>≤ {km} km</Chip>)}
       </>
     ) },
@@ -329,7 +330,8 @@ export function WhatToEatView() {
                 dataNote={dietNote ? t("dataNote", l, { n: dietCoverage(dishes, dietNote), t: dishes.length, x: lbl(DIET_LABELS, dietNote, l) }) : null} />
             ) : (
               <>
-                {!picked && <h3 className="mt-1 text-[11px] sm:mt-4 font-semibold uppercase tracking-[0.14em] text-forest" data-testid="wte-placed-heading">{t("withPlaces", l)} · {res.withVenue}</h3>}
+                {!picked && <OriginSelect testid="wte-origin" className="mt-1 sm:mt-3" />}
+                {!picked && <h3 className="mt-1 text-[11px] sm:mt-2 font-semibold uppercase tracking-[0.14em] text-forest" data-testid="wte-placed-heading">{t("withPlaces", l)} · {res.withVenue}</h3>}
                 {shown.length === 0
                   ? <p className="mt-2 rounded-2xl border border-dashed border-line bg-paper p-4 text-sm text-muted" data-testid="wte-no-placed">{t("noPlacedMatch", l)}</p>
                   : <div className="mt-2 grid gap-3 sm:grid-cols-2" data-testid="wte-results">
