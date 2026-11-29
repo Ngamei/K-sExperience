@@ -174,6 +174,13 @@ Screenshots: `docs/screenshots/settings-admin/after-membership-*.png`, `after-ad
 _Run date: 2026-11-28 (re-run after PO decisions D55–D58: mobile nav, soft meal time, pastel themes, research exchange) · Branch `claude/trusting-clarke-44sf7b` · Environment: Linux cloud container, Node 22.23.5, npm 10.9.9,
 headless Chromium (Playwright 1.63) with SwiftShader WebGL._ The exact commit is the branch head that contains this file.
 
+## 2026-11-29 · Merge PO-GMAPS-003; foodStats closure fix
+
+- Merged `origin/po-gmaps-003` (13 venues, exact pins; one temporarily closed record). Conflicts only in generated files/logs: logs kept both sides, queue entries combined, generated reports and seed rebuilt → 181 dishes, 544 restaurants, 549 links.
+- `tests/unit/what-to-eat-report.test.ts` failed (61 vs 62): pa pỉnh tộp's only venue is temporarily closed; the What-to-eat report excluded it, `foodStats` did not. Fix: `foodStats` excludes closed venues (D67, same as the availability index); test counts open venues only.
+- `npm run qa` → **exit 0**: vitest 33 files / 245 tests, e2e 139, e2e-auth 62, e2e-modules 66. `npm run test:db` → ALL DB TESTS PASSED (parity 181 / 596 / 549).
+- `scripts/research/gmaps-import.py` smoke-tested on the 24-dish CSV (cached link resolutions): 90 venues, duplicates of already-imported venues flagged.
+
 ## 2026-11-29 · D90: bánh trôi / bánh chay split + Google Maps search terms
 
 - CC-CAT-001 intake dry run + `--apply`: matched `banh-troi-banh-chay` by id (renamed Bánh chay; photo kept), added `banh-troi` → 181 dishes, no orphan links.
