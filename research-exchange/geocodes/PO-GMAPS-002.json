@@ -1,0 +1,833 @@
+{
+  "at": "2026-11-29T03:43:12.122Z",
+  "pins": {
+    "Phở Gà Hà Nội|120 Bàu Cát 1|": {
+      "lon": 106.645116,
+      "lat": 10.7932939,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i/@10.7747993,106.5561368,12z/data=!4m7!3m6!1s0x317529547ebfbe49:0xedcc7df256433166!8m2!3d10.7932939!4d106.645116!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEEZGVsaZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyczBNV0ZyVVhobFJUbFJVMWhqZW1OclkzcGlSbGw0VTJwcmRFeFZSUkFC4AEA-gEECAAQNg!16s%2Fg%2F11zy8dtqrh",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i/@10.7747993,106.5561368,12z/data=!4m7!3m6!1s0x317529547ebfbe49:0xedcc7df256433166!8m2!3d10.7932939!4d106.645116!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEEZGVsaZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyczBNV0ZyVVhobFJUbFJVMWhqZW1OclkzcGlSbGw0VTJwcmRFeFZSUkFC4AEA-gEECAAQNg!16s%2Fg%2F11zy8dtqrh"
+    },
+    "Phở Gà Ta Số 1 Hoàn Kiếm Hà Nội | Phở Ngon Hà Huy Giáp Quận 12|53 Hà Huy Giáp|": {
+      "lon": 106.67675,
+      "lat": 10.8716944,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ph%E1%BB%9F+G%C3%A0+Ta+S%E1%BB%91+1+Ho%C3%A0n+Ki%E1%BA%BFm+H%C3%A0+N%E1%BB%99i+%7C+Ph%E1%BB%9F+Ngon+H%C3%A0+Huy+Gi%C3%A1p+Qu%E1%BA%ADn+12/@10.7747993,106.5561368,12z/data=!4m7!3m6!1s0x317529006d1d2871:0x73a3692089ec9f!8m2!3d10.8716944!4d106.67675!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEKcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VSMmQyWTJRVzVCUlJBQuABAPoBBAgAECc!16s%2Fg%2F11wwf__yzj",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ph%E1%BB%9F+G%C3%A0+Ta+S%E1%BB%91+1+Ho%C3%A0n+Ki%E1%BA%BFm+H%C3%A0+N%E1%BB%99i+%7C+Ph%E1%BB%9F+Ngon+H%C3%A0+Huy+Gi%C3%A1p+Qu%E1%BA%ADn+12/@10.7747993,106.5561368,12z/data=!4m7!3m6!1s0x317529006d1d2871:0x73a3692089ec9f!8m2!3d10.8716944!4d106.67675!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEKcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VSMmQyWTJRVzVCUlJBQuABAPoBBAgAECc!16s%2Fg%2F11wwf__yzj"
+    },
+    "Phở gà Hà Nội - Hoàng|81 Trần Minh Quyền|": {
+      "lon": 106.6744579,
+      "lat": 10.7706199,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ph%E1%BB%9F+g%C3%A0+H%C3%A0+N%E1%BB%99i+-+Ho%C3%A0ng/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x31752edfbba0a47d:0xf1f5bac310550a8c!8m2!3d10.7706199!4d106.6744579!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVUnNaMDB6TWtaUkVBReABAPoBBAgAEDM!16s%2Fg%2F11btrrjstr",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ph%E1%BB%9F+g%C3%A0+H%C3%A0+N%E1%BB%99i+-+Ho%C3%A0ng/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x31752edfbba0a47d:0xf1f5bac310550a8c!8m2!3d10.7706199!4d106.6744579!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVUnNaMDB6TWtaUkVBReABAPoBBAgAEDM!16s%2Fg%2F11btrrjstr"
+    },
+    "PHỞ GÀ PHỐ CỔ HÀ NỘI|120 Phạm Văn Bạch|": {
+      "lon": 106.6390662,
+      "lat": 10.8212343,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/PH%E1%BB%9E+G%C3%80+PH%E1%BB%90+C%E1%BB%94+H%C3%80+N%E1%BB%98I/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x317529003e4d6cb5:0xd020b38d95b83781!8m2!3d10.8212343!4d106.6390662!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaASNDaFpEU1VoTk1HOW5TMFZKUTBGblRVTnZPWFo2WjFKUkVBReABAPoBBAgAEEg!16s%2Fg%2F11x858thbq",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/PH%E1%BB%9E+G%C3%80+PH%E1%BB%90+C%E1%BB%94+H%C3%80+N%E1%BB%98I/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x317529003e4d6cb5:0xd020b38d95b83781!8m2!3d10.8212343!4d106.6390662!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaASNDaFpEU1VoTk1HOW5TMFZKUTBGblRVTnZPWFo2WjFKUkVBReABAPoBBAgAEEg!16s%2Fg%2F11x858thbq"
+    },
+    "Phở Gà Hà Nội - T3 Thảo Điền|40/2 D10|": {
+      "lon": 106.741191,
+      "lat": 10.803814,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i+-+T3+Th%E1%BA%A3o+%C4%90i%E1%BB%81n/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x317527000b8bf7cf:0xe1efd2c629c3babb!8m2!3d10.803814!4d106.741191!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZOV0U5elRucDRNVFYxU205blJSQULgAQD6AQQIABBH!16s%2Fg%2F11xcq0zxp0",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i+-+T3+Th%E1%BA%A3o+%C4%90i%E1%BB%81n/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x317527000b8bf7cf:0xe1efd2c629c3babb!8m2!3d10.803814!4d106.741191!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZOV0U5elRucDRNVFYxU205blJSQULgAQD6AQQIABBH!16s%2Fg%2F11xcq0zxp0"
+    },
+    "Bếp Kinh Kỳ - Phở Gà Bún Thang Hà Nội|63/5 Pasteur|": {
+      "lon": 106.7003324,
+      "lat": 10.7747993,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%E1%BA%BFp+Kinh+K%E1%BB%B3+-+Ph%E1%BB%9F+G%C3%A0+B%C3%BAn+Thang+H%C3%A0+N%E1%BB%99i/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x31752fdfa17614f3:0x4fe5f6efc9c0d48a!8m2!3d10.7747993!4d106.7003324!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnBXVUU1SVRsQlVWMmhyV0ROT01tTnNXbXBQVmxaNlpHdG5NbFl4UlJBQuABAPoBBAhYEDs!16s%2Fg%2F11y0y_wmqd",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%E1%BA%BFp+Kinh+K%E1%BB%B3+-+Ph%E1%BB%9F+G%C3%A0+B%C3%BAn+Thang+H%C3%A0+N%E1%BB%99i/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x31752fdfa17614f3:0x4fe5f6efc9c0d48a!8m2!3d10.7747993!4d106.7003324!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnBXVUU1SVRsQlVWMmhyV0ROT01tTnNXbXBQVmxaNlpHdG5NbFl4UlJBQuABAPoBBAhYEDs!16s%2Fg%2F11y0y_wmqd"
+    },
+    "Phở Gà Dung Hà Nội | Phở Gà Ngon Tân Bình|04 Cửu Long|": {
+      "lon": 106.6651109,
+      "lat": 10.8094121,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ph%E1%BB%9F+G%C3%A0+Dung+H%C3%A0+N%E1%BB%99i+%7C+Ph%E1%BB%9F+G%C3%A0+Ngon+T%C3%A2n+B%C3%ACnh/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x31752903ad151c05:0x875ca97bf6a0797d!8m2!3d10.8094121!4d106.6651109!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjFrUWxNd1NsSmtNakExWTJ0Sk5HUXdiSEJQUms1SlZHNWtOR0pzUlJBQuABAPoBBAgAECg!16s%2Fg%2F11srylqg0h",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ph%E1%BB%9F+G%C3%A0+Dung+H%C3%A0+N%E1%BB%99i+%7C+Ph%E1%BB%9F+G%C3%A0+Ngon+T%C3%A2n+B%C3%ACnh/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x31752903ad151c05:0x875ca97bf6a0797d!8m2!3d10.8094121!4d106.6651109!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjFrUWxNd1NsSmtNakExWTJ0Sk5HUXdiSEJQUms1SlZHNWtOR0pzUlJBQuABAPoBBAgAECg!16s%2Fg%2F11srylqg0h"
+    },
+    "Phở Kê - Phở Gà Hà Nội Quận 1|102/30 Cống Quỳnh|": {
+      "lon": 106.6912229,
+      "lat": 10.7648759,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ph%E1%BB%9F+K%C3%AA+-+Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i+Qu%E1%BA%ADn+1/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x31752fffc22dd8ad:0x21893366fc507602!8m2!3d10.7648759!4d106.6912229!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjVrY1U1SGNFbGliSEJwV0RObmVtSnJjREppZWxaV1VUQmtNMlJJWXhBQuABAPoBBAgAECE!16s%2Fg%2F11z_lvmwqq",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ph%E1%BB%9F+K%C3%AA+-+Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i+Qu%E1%BA%ADn+1/@10.8716944,106.5325544,12z/data=!4m7!3m6!1s0x31752fffc22dd8ad:0x21893366fc507602!8m2!3d10.7648759!4d106.6912229!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjVrY1U1SGNFbGliSEJwV0RObmVtSnJjREppZWxaV1VUQmtNMlJJWXhBQuABAPoBBAgAECE!16s%2Fg%2F11z_lvmwqq"
+    },
+    "Quán Phở Gà Hà Nội - Đức Hiền|2 Thích Minh Nguyệt|": {
+      "lon": 106.667009,
+      "lat": 10.806172,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Qu%C3%A1n+Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i+-+%C4%90%E1%BB%A9c+Hi%E1%BB%81n/@10.7648759,106.5470273,12z/data=!4m7!3m6!1s0x317529248c611d27:0x6f2892d4d0d3007f!8m2!3d10.806172!4d106.667009!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTXphaTF5YldKQkVBReABAPoBBAgAEDQ!16s%2Fg%2F11fswltnw8",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Qu%C3%A1n+Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i+-+%C4%90%E1%BB%A9c+Hi%E1%BB%81n/@10.7648759,106.5470273,12z/data=!4m7!3m6!1s0x317529248c611d27:0x6f2892d4d0d3007f!8m2!3d10.806172!4d106.667009!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTXphaTF5YldKQkVBReABAPoBBAgAEDQ!16s%2Fg%2F11fswltnw8"
+    },
+    "Phở gà Hà Nội 35K - Thảo Điền|1 Đường số 49B|": {
+      "lon": 106.7282079,
+      "lat": 10.8021566,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ph%E1%BB%9F+g%C3%A0+H%C3%A0+N%E1%BB%99i+35K+-+Th%E1%BA%A3o+%C4%90i%E1%BB%81n/@10.7648759,106.5470273,12z/data=!4m7!3m6!1s0x317527001834c11b:0x216700c6ce811dc2!8m2!3d10.8021566!4d106.7282079!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEMaGF3a2VyX3N0YWxsmgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVJ1TW5OcFJqaEJSUkFC4AEA-gEECAAQPw!16s%2Fg%2F11y5h9vjwh",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ph%E1%BB%9F+g%C3%A0+H%C3%A0+N%E1%BB%99i+35K+-+Th%E1%BA%A3o+%C4%90i%E1%BB%81n/@10.7648759,106.5470273,12z/data=!4m7!3m6!1s0x317527001834c11b:0x216700c6ce811dc2!8m2!3d10.8021566!4d106.7282079!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEMaGF3a2VyX3N0YWxsmgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVJ1TW5OcFJqaEJSUkFC4AEA-gEECAAQPw!16s%2Fg%2F11y5h9vjwh"
+    },
+    "Phở Kê - Phở Gà Hà Nội CN An Phú|100 Số 51|": {
+      "lon": 106.7471602,
+      "lat": 10.7844252,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ph%E1%BB%9F+K%C3%AA+-+Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i+CN+An+Ph%C3%BA/@10.7648759,106.5470273,12z/data=!4m7!3m6!1s0x3175250028fea7c7:0xc83853999f77271f!8m2!3d10.7844252!4d106.7471602!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhuZEZKSVJqVmxSRTVNVkROT2QyVkdVVFJSYTFwc1RqSndSbUpzUlJBQuABAPoBBAgAEEA!16s%2Fg%2F11x5hnz9k2",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ph%E1%BB%9F+K%C3%AA+-+Ph%E1%BB%9F+G%C3%A0+H%C3%A0+N%E1%BB%99i+CN+An+Ph%C3%BA/@10.7648759,106.5470273,12z/data=!4m7!3m6!1s0x3175250028fea7c7:0xc83853999f77271f!8m2!3d10.7844252!4d106.7471602!15sCiNQaOG7nyBnw6AgSMOgIE7hu5lpLCBI4buTIENow60gTWluaFokIiJwaOG7nyBnw6AgaMOgIG7hu5lpIGjhu5MgY2jDrSBtaW5okgEOcGhvX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhuZEZKSVJqVmxSRTVNVkROT2QyVkdVVFJSYTFwc1RqSndSbUpzUlJBQuABAPoBBAgAEEA!16s%2Fg%2F11x5hnz9k2"
+    },
+    "Chả Cá Lã Vọng|7 Hồ Xuân Hương|": {
+      "lon": 106.6890299,
+      "lat": 10.7778434,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%E1%BA%A3+C%C3%A1+L%C3%A3+V%E1%BB%8Dng/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752f3abb042887:0x98a546e0f4ed6359!8m2!3d10.7778434!4d106.6890299!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnRPWms0eFVUTmlibEpPVTFNeGFXSXdNVE5UVms1VFZqRk9jVk15WXhBQuABAPoBBAgAEEM!16s%2Fg%2F1tjgxw4q",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%E1%BA%A3+C%C3%A1+L%C3%A3+V%E1%BB%8Dng/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752f3abb042887:0x98a546e0f4ed6359!8m2!3d10.7778434!4d106.6890299!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnRPWms0eFVUTmlibEpPVTFNeGFXSXdNVE5UVms1VFZqRk9jVk15WXhBQuABAPoBBAgAEEM!16s%2Fg%2F1tjgxw4q"
+    },
+    "Lã Vọng Quán - Tinh Hoa Chả Cá Hà Thành|240 Phạm Văn Đồng|": {
+      "lon": 106.7220569,
+      "lat": 10.8280133,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/L%C3%A3+V%E1%BB%8Dng+Qu%C3%A1n+-+Tinh+Hoa+Ch%E1%BA%A3+C%C3%A1+H%C3%A0+Th%C3%A0nh/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752954700bafe5:0xb9bfacad0ff8cdfa!8m2!3d10.8280133!4d106.7220569!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjAwZDJGWVNrbFhWR2Q0WTFSc1NXVkdSbWxQVmtwMVVrWkdlVmR0WXhBQuABAPoBBAgAEEQ!16s%2Fg%2F11m6rhz999",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/L%C3%A3+V%E1%BB%8Dng+Qu%C3%A1n+-+Tinh+Hoa+Ch%E1%BA%A3+C%C3%A1+H%C3%A0+Th%C3%A0nh/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752954700bafe5:0xb9bfacad0ff8cdfa!8m2!3d10.8280133!4d106.7220569!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjAwZDJGWVNrbFhWR2Q0WTFSc1NXVkdSbWxQVmtwMVVrWkdlVmR0WXhBQuABAPoBBAgAEEQ!16s%2Fg%2F11m6rhz999"
+    },
+    "Chả Cá Lã Vọng|131 Phạm Thái Bường|": {
+      "lon": 106.7067004,
+      "lat": 10.7271565,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%E1%BA%A3+C%C3%A1+L%C3%A3+V%E1%BB%8Dng/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752f915c09d8bd:0x6b8bc7f505039946!8m2!3d10.7271565!4d106.7067004!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTkthWFJNU3kxM1JSQULgAQD6AQQIABBE!16s%2Fg%2F11c4jk3cfq",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%E1%BA%A3+C%C3%A1+L%C3%A3+V%E1%BB%8Dng/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752f915c09d8bd:0x6b8bc7f505039946!8m2!3d10.7271565!4d106.7067004!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTkthWFJNU3kxM1JSQULgAQD6AQQIABBE!16s%2Fg%2F11c4jk3cfq"
+    },
+    "Nón Quê - Bún Đậu & Bún Chả Hà Nội - Chả Cá Lã Vọng| Món Bắc Ngon|3 Nguyễn Sơn|": {
+      "lon": 106.6336408,
+      "lat": 10.7807259,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/N%C3%B3n+Qu%C3%AA+-+B%C3%BAn+%C4%90%E1%BA%ADu+%26+B%C3%BAn+Ch%E1%BA%A3+H%C3%A0+N%E1%BB%99i+-+Ch%E1%BA%A3+C%C3%A1+L%C3%A3+V%E1%BB%8Dng%7C+M%C3%B3n+B%E1%BA%AFc+Ngon/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752f0063d9e425:0x993a5a7635d4b12c!8m2!3d10.7807259!4d106.6336408!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aASRDaGREU1VoTk1HOW5TMFZKUTBGblRVTnZjQzFRUlhKM1JSQULgAQD6AQQIABAv!16s%2Fg%2F11lv62jcg2",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/N%C3%B3n+Qu%C3%AA+-+B%C3%BAn+%C4%90%E1%BA%ADu+%26+B%C3%BAn+Ch%E1%BA%A3+H%C3%A0+N%E1%BB%99i+-+Ch%E1%BA%A3+C%C3%A1+L%C3%A3+V%E1%BB%8Dng%7C+M%C3%B3n+B%E1%BA%AFc+Ngon/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752f0063d9e425:0x993a5a7635d4b12c!8m2!3d10.7807259!4d106.6336408!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aASRDaGREU1VoTk1HOW5TMFZKUTBGblRVTnZjQzFRUlhKM1JSQULgAQD6AQQIABAv!16s%2Fg%2F11lv62jcg2"
+    },
+    "Vua Chả Cá - Số 42-44-46 Trần Hưng Đạo, Q.1, TP. HCM|42 Trần Hưng Đạo|": {
+      "lon": 106.6940213,
+      "lat": 10.7667391,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Vua+Ch%E1%BA%A3+C%C3%A1+-+S%E1%BB%91+42-44-46+Tr%E1%BA%A7n+H%C6%B0ng+%C4%90%E1%BA%A1o,+Q.1,+TP.+HCM/@10.7885557,106.6346848,12z/data=!4m7!3m6!1s0x31752f10f0046feb:0x990f3fef401006af!8m2!3d10.7667391!4d106.6940213!15sCiRDaOG6oyBjw6EgSMOgIHRow6BuaCwgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGjDoCB0aMOgbmggaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11s34zv3pv",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Vua+Ch%E1%BA%A3+C%C3%A1+-+S%E1%BB%91+42-44-46+Tr%E1%BA%A7n+H%C6%B0ng+%C4%90%E1%BA%A1o,+Q.1,+TP.+HCM/@10.7885557,106.6346848,12z/data=!4m7!3m6!1s0x31752f10f0046feb:0x990f3fef401006af!8m2!3d10.7667391!4d106.6940213!15sCiRDaOG6oyBjw6EgSMOgIHRow6BuaCwgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGjDoCB0aMOgbmggaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11s34zv3pv"
+    },
+    "Chả Cá Hà Nội Phố|33 số 10|": {
+      "lon": 106.7251042,
+      "lat": 10.7290037,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Cha%CC%89+Ca%CC%81+Ha%CC%80+N%C3%B4%CC%A3i+Ph%C3%B4%CC%81/@10.7667391,106.5498257,12z/data=!4m7!3m6!1s0x31752f90f6ee68c1:0x248b589bc4e175ef!8m2!3d10.7290037!4d106.7251042!15sCiRDaOG6oyBjw6EgSMOgIHRow6BuaCwgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGjDoCB0aMOgbmggaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTTFjVFZwYzNGUlJSQULgAQD6AQUIqgIQQA!16s%2Fg%2F11bbygq477",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Cha%CC%89+Ca%CC%81+Ha%CC%80+N%C3%B4%CC%A3i+Ph%C3%B4%CC%81/@10.7667391,106.5498257,12z/data=!4m7!3m6!1s0x31752f90f6ee68c1:0x248b589bc4e175ef!8m2!3d10.7290037!4d106.7251042!15sCiRDaOG6oyBjw6EgSMOgIHRow6BuaCwgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGjDoCB0aMOgbmggaOG7kyBjaMOtIG1pbmiSARV2aWV0bmFtZXNlX3Jlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTTFjVFZwYzNGUlJSQULgAQD6AQUIqgIQQA!16s%2Fg%2F11bbygq477"
+    },
+    "Chả cá Lã Vọng Cô Xuyến|549/85 Nguyễn Đình Chiểu|": {
+      "lon": 106.6818367,
+      "lat": 10.7671573,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%E1%BA%A3+c%C3%A1+L%C3%A3+V%E1%BB%8Dng+C%C3%B4+Xuy%E1%BA%BFn/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752f0012ed1557:0xb05ac8c13291660d!8m2!3d10.7671573!4d106.6818367!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm_gAQA!16s%2Fg%2F11x8v51g51",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%E1%BA%A3+c%C3%A1+L%C3%A3+V%E1%BB%8Dng+C%C3%B4+Xuy%E1%BA%BFn/@15.8245933,100.9649361,6z/data=!4m7!3m6!1s0x31752f0012ed1557:0xb05ac8c13291660d!8m2!3d10.7671573!4d106.6818367!15sCiRDaOG6oyBjw6EgTMOjIFbhu41uZywgSOG7kyBDaMOtIE1pbmhaJSIjY2jhuqMgY8OhIGzDoyB24buNbmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm_gAQA!16s%2Fg%2F11x8v51g51"
+    },
+    "Ô Mai (Xí Muội) Gia Lợi - Ô mai Hà Nội|950/61 Nguyễn Kiệm|": {
+      "lon": 106.6803822,
+      "lat": 10.8243803,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/%C3%94+Mai+(X%C3%AD+Mu%E1%BB%99i)+Gia+L%E1%BB%A3i+-+%C3%94+mai+H%C3%A0+N%E1%BB%99i/@10.8682383,106.4907534,12z/data=!4m7!3m6!1s0x317529db7affd663:0xccdd5c0774738a1e!8m2!3d10.8243803!4d106.6803822!15sCibDlCBtYWkgSMOgbmcgxJDGsOG7nW5nLCBI4buTIENow60gTWluaFonIiXDtCBtYWkgaMOgbmcgxJHGsOG7nW5nIGjhu5MgY2jDrSBtaW5okgEJZ2lmdF9zaG9w4AEA!16s%2Fg%2F11q9ryv8k_",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/%C3%94+Mai+(X%C3%AD+Mu%E1%BB%99i)+Gia+L%E1%BB%A3i+-+%C3%94+mai+H%C3%A0+N%E1%BB%99i/@10.8682383,106.4907534,12z/data=!4m7!3m6!1s0x317529db7affd663:0xccdd5c0774738a1e!8m2!3d10.8243803!4d106.6803822!15sCibDlCBtYWkgSMOgbmcgxJDGsOG7nW5nLCBI4buTIENow60gTWluaFonIiXDtCBtYWkgaMOgbmcgxJHGsOG7nW5nIGjhu5MgY2jDrSBtaW5okgEJZ2lmdF9zaG9w4AEA!16s%2Fg%2F11q9ryv8k_"
+    },
+    "Ô mai (xí muội) Hồng Lam Lê Văn Sỹ|393 Lê Văn Sỹ|": {
+      "lon": 106.6637858,
+      "lat": 10.7974815,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/%C3%94+mai+(x%C3%AD+mu%E1%BB%99i)+H%E1%BB%93ng+Lam+L%C3%AA+V%C4%83n+S%E1%BB%B9/@10.8682383,106.4907534,12z/data=!4m7!3m6!1s0x31752931bbd1fa39:0x90a0415da6a677aa!8m2!3d10.7974815!4d106.6637858!15sCibDlCBtYWkgSMOgbmcgxJDGsOG7nW5nLCBI4buTIENow60gTWluaFonIiXDtCBtYWkgaMOgbmcgxJHGsOG7nW5nIGjhu5MgY2jDrSBtaW5okgEJZ2lmdF9zaG9w4AEA!16s%2Fg%2F11f_d82tlg",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/%C3%94+mai+(x%C3%AD+mu%E1%BB%99i)+H%E1%BB%93ng+Lam+L%C3%AA+V%C4%83n+S%E1%BB%B9/@10.8682383,106.4907534,12z/data=!4m7!3m6!1s0x31752931bbd1fa39:0x90a0415da6a677aa!8m2!3d10.7974815!4d106.6637858!15sCibDlCBtYWkgSMOgbmcgxJDGsOG7nW5nLCBI4buTIENow60gTWluaFonIiXDtCBtYWkgaMOgbmcgxJHGsOG7nW5nIGjhu5MgY2jDrSBtaW5okgEJZ2lmdF9zaG9w4AEA!16s%2Fg%2F11f_d82tlg"
+    },
+    "Ô mai Hồng Lam 21 Quang Trung - Gò Vấp HCM|21 Quang Trung|": {
+      "lon": 106.6785443,
+      "lat": 10.8268358,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/%C3%94+mai+H%E1%BB%93ng+Lam+21+Quang+Trung+-+G%C3%B2+V%E1%BA%A5p+HCM/@10.808376,106.5355684,12z/data=!4m7!3m6!1s0x3175290015de226b:0xf0940af8aceb8d16!8m2!3d10.8268358!4d106.6785443!15sCibDlCBtYWkgSMOgbmcgxJDGsOG7nW5nLCBI4buTIENow60gTWluaFonIiXDtCBtYWkgaMOgbmcgxJHGsOG7nW5nIGjhu5MgY2jDrSBtaW5okgEJZ2lmdF9zaG9wmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJwR1FsWnVTblpUVjJSWllqQm9kazlWTldGT1dHY3hVVmRPYzA1RlJSQULgAQD6AQQIABAw!16s%2Fg%2F11y4q4bjkl",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/%C3%94+mai+H%E1%BB%93ng+Lam+21+Quang+Trung+-+G%C3%B2+V%E1%BA%A5p+HCM/@10.808376,106.5355684,12z/data=!4m7!3m6!1s0x3175290015de226b:0xf0940af8aceb8d16!8m2!3d10.8268358!4d106.6785443!15sCibDlCBtYWkgSMOgbmcgxJDGsOG7nW5nLCBI4buTIENow60gTWluaFonIiXDtCBtYWkgaMOgbmcgxJHGsOG7nW5nIGjhu5MgY2jDrSBtaW5okgEJZ2lmdF9zaG9wmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJwR1FsWnVTblpUVjJSWllqQm9kazlWTldGT1dHY3hVVmRPYzA1RlJSQULgAQD6AQQIABAw!16s%2Fg%2F11y4q4bjkl"
+    },
+    "Ô mai (xí muội) Hồng Lam|286 Hai Bà Trưng|": {
+      "lon": 106.6906647,
+      "lat": 10.789146,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/%C3%94+mai+(x%C3%AD+mu%E1%BB%99i)+H%E1%BB%93ng+Lam/@10.789146,106.5464691,12z/data=!4m7!3m6!1s0x31752ffeda0b50c1:0x1ef690139fdfddd2!8m2!3d10.789146!4d106.6906647!15sCibDlCBtYWkgSMOgbmcgxJDGsOG7nW5nLCBI4buTIENow60gTWluaFonIiXDtCBtYWkgaMOgbmcgxJHGsOG7nW5nIGjhu5MgY2jDrSBtaW5okgEJZ2lmdF9zaG9wmgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVE1YkV4bFRHMW5SUkFC4AEA-gEECDUQMg!16s%2Fg%2F11v3jpbdn3",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/%C3%94+mai+(x%C3%AD+mu%E1%BB%99i)+H%E1%BB%93ng+Lam/@10.789146,106.5464691,12z/data=!4m7!3m6!1s0x31752ffeda0b50c1:0x1ef690139fdfddd2!8m2!3d10.789146!4d106.6906647!15sCibDlCBtYWkgSMOgbmcgxJDGsOG7nW5nLCBI4buTIENow60gTWluaFonIiXDtCBtYWkgaMOgbmcgxJHGsOG7nW5nIGjhu5MgY2jDrSBtaW5okgEJZ2lmdF9zaG9wmgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVE1YkV4bFRHMW5SUkFC4AEA-gEECDUQMg!16s%2Fg%2F11v3jpbdn3"
+    },
+    "Xôi Khúc Hà Nội|42 Hẻm 94 Lưu Chí Hiếu|": {
+      "lon": 106.6251942,
+      "lat": 10.8117824,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/X%C3%B4i+Kh%C3%BAc+H%C3%A0+N%E1%BB%99i/@15.8598905,100.958074,6z/data=!4m7!3m6!1s0x31752bd881e1fa45:0x24c9b7087f2f4b51!8m2!3d10.8117824!4d106.6251942!15sChtCw6FuaCBraMO6YywgSOG7kyBDaMOtIE1pbmhaHCIaYsOhbmgga2jDumMgaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW504AEA!16s%2Fg%2F11scs5f970",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/X%C3%B4i+Kh%C3%BAc+H%C3%A0+N%E1%BB%99i/@15.8598905,100.958074,6z/data=!4m7!3m6!1s0x31752bd881e1fa45:0x24c9b7087f2f4b51!8m2!3d10.8117824!4d106.6251942!15sChtCw6FuaCBraMO6YywgSOG7kyBDaMOtIE1pbmhaHCIaYsOhbmgga2jDumMgaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW504AEA!16s%2Fg%2F11scs5f970"
+    },
+    "Xôi khúc bắc cô Lợi|56 Số 23|": {
+      "lon": 106.7102182,
+      "lat": 10.7439997,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/X%C3%B4i+kh%C3%BAc+b%E1%BA%AFc+c%C3%B4+L%E1%BB%A3i/@10.811222,106.424132,11z/data=!4m7!3m6!1s0x31752f0071c33d07:0x2c4a794dc134a374!8m2!3d10.7439997!4d106.7102182!15sChpYw7RpIGtow7pjLCBI4buTIENow60gTWluaFobIhl4w7RpIGtow7pjIGjhu5MgY2jDrSBtaW5okgEGYmFrZXJ54AEA!16s%2Fg%2F11vylxbh6x",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/X%C3%B4i+kh%C3%BAc+b%E1%BA%AFc+c%C3%B4+L%E1%BB%A3i/@10.811222,106.424132,11z/data=!4m7!3m6!1s0x31752f0071c33d07:0x2c4a794dc134a374!8m2!3d10.7439997!4d106.7102182!15sChpYw7RpIGtow7pjLCBI4buTIENow60gTWluaFobIhl4w7RpIGtow7pjIGjhu5MgY2jDrSBtaW5okgEGYmFrZXJ54AEA!16s%2Fg%2F11vylxbh6x"
+    },
+    "Bánh đậu xanh rồng vàng Hưng Long chi nhánh HCM|156 Thích Quảng Đức|": {
+      "lon": 106.6796578,
+      "lat": 10.8076764,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+%C4%91%E1%BA%ADu+xanh+r%E1%BB%93ng+v%C3%A0ng+H%C6%B0ng+Long+chi+nh%C3%A1nh+HCM/@10.8076764,106.3912667,11z/data=!4m7!3m6!1s0x3175299e924815f5:0xbc95469bf2e0521f!8m2!3d10.8076764!4d106.6796578!15sCi9Cw6FuaCDEkeG6rXUgeGFuaCBI4bqjaSBExrDGoW5nLCBI4buTIENow60gTWluaFowIi5iw6FuaCDEkeG6rXUgeGFuaCBo4bqjaSBkxrDGoW5nIGjhu5MgY2jDrSBtaW5okgEJY2FrZV9zaG9wmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJDZHpoeExVVm5FQUXgAQD6AQUIhAEQSQ!16s%2Fg%2F11sdz6w5xh",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+%C4%91%E1%BA%ADu+xanh+r%E1%BB%93ng+v%C3%A0ng+H%C6%B0ng+Long+chi+nh%C3%A1nh+HCM/@10.8076764,106.3912667,11z/data=!4m7!3m6!1s0x3175299e924815f5:0xbc95469bf2e0521f!8m2!3d10.8076764!4d106.6796578!15sCi9Cw6FuaCDEkeG6rXUgeGFuaCBI4bqjaSBExrDGoW5nLCBI4buTIENow60gTWluaFowIi5iw6FuaCDEkeG6rXUgeGFuaCBo4bqjaSBkxrDGoW5nIGjhu5MgY2jDrSBtaW5okgEJY2FrZV9zaG9wmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJDZHpoeExVVm5FQUXgAQD6AQUIhAEQSQ!16s%2Fg%2F11sdz6w5xh"
+    },
+    "Bánh đậu xanh Nguyên Hương|152a Nguyễn Văn Trỗi|": {
+      "lon": 106.6703272,
+      "lat": 10.7988998,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+%C4%91%E1%BA%ADu+xanh+Nguy%C3%AAn+H%C6%B0%C6%A1ng/@10.8508222,106.3718342,11z/data=!4m7!3m6!1s0x317529e1b91584a5:0x9062bc58b0b087b0!8m2!3d10.7988998!4d106.6703272!15sCi9Cw6FuaCDEkeG6rXUgeGFuaCBI4bqjaSBExrDGoW5nLCBI4buTIENow60gTWluaFowIi5iw6FuaCDEkeG6rXUgeGFuaCBo4bqjaSBkxrDGoW5nIGjhu5MgY2jDrSBtaW5okgEGYmFrZXJ5mgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVJZZFV0aFgyeG5SUkFC4AEA-gEECAAQMw!16s%2Fg%2F11ks20y_82",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+%C4%91%E1%BA%ADu+xanh+Nguy%C3%AAn+H%C6%B0%C6%A1ng/@10.8508222,106.3718342,11z/data=!4m7!3m6!1s0x317529e1b91584a5:0x9062bc58b0b087b0!8m2!3d10.7988998!4d106.6703272!15sCi9Cw6FuaCDEkeG6rXUgeGFuaCBI4bqjaSBExrDGoW5nLCBI4buTIENow60gTWluaFowIi5iw6FuaCDEkeG6rXUgeGFuaCBo4bqjaSBkxrDGoW5nIGjhu5MgY2jDrSBtaW5okgEGYmFrZXJ5mgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVVJZZFV0aFgyeG5SUkFC4AEA-gEECAAQMw!16s%2Fg%2F11ks20y_82"
+    },
+    "Trâu Heo Gác Bếp Tây Bắc|94B Bạch Đằng|": {
+      "lon": 106.6693517,
+      "lat": 10.8157231,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Tr%C3%A2u+Heo+G%C3%A1c+B%E1%BA%BFp+T%C3%A2y+B%E1%BA%AFc/@10.8651085,106.5000592,11z/data=!4m7!3m6!1s0x317529fe4d9af137:0xe00328e178fef9dd!8m2!3d10.8157231!4d106.6693517!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEVZ291cm1ldF9ncm9jZXJ5X3N0b3Jl4AEA!16s%2Fg%2F11tjrwsh6m",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Tr%C3%A2u+Heo+G%C3%A1c+B%E1%BA%BFp+T%C3%A2y+B%E1%BA%AFc/@10.8651085,106.5000592,11z/data=!4m7!3m6!1s0x317529fe4d9af137:0xe00328e178fef9dd!8m2!3d10.8157231!4d106.6693517!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEVZ291cm1ldF9ncm9jZXJ5X3N0b3Jl4AEA!16s%2Fg%2F11tjrwsh6m"
+    },
+    "MẨY TÂY BẮC - Trâu gác bếp, heo gác bếp, chẩm chéo, rượu Hoẵng, rượu|103 Tân Vĩnh|": {
+      "lon": 106.6999052,
+      "lat": 10.7598033,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/M%E1%BA%A8Y+T%C3%82Y+B%E1%BA%AEC+-+Tr%C3%A2u+g%C3%A1c+b%E1%BA%BFp,+heo+g%C3%A1c+b%E1%BA%BFp,+ch%E1%BA%A9m+ch%C3%A9o,+r%C6%B0%E1%BB%A3u+Ho%E1%BA%B5ng,+r%C6%B0%E1%BB%A3u/@10.8651085,106.5000592,11z/data=!4m7!3m6!1s0x31752f1d330c7d73:0x8ad850a079235f68!8m2!3d10.7598033!4d106.6999052!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEVZ291cm1ldF9ncm9jZXJ5X3N0b3Jl4AEA!16s%2Fg%2F11wn49x9kz",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/M%E1%BA%A8Y+T%C3%82Y+B%E1%BA%AEC+-+Tr%C3%A2u+g%C3%A1c+b%E1%BA%BFp,+heo+g%C3%A1c+b%E1%BA%BFp,+ch%E1%BA%A9m+ch%C3%A9o,+r%C6%B0%E1%BB%A3u+Ho%E1%BA%B5ng,+r%C6%B0%E1%BB%A3u/@10.8651085,106.5000592,11z/data=!4m7!3m6!1s0x31752f1d330c7d73:0x8ad850a079235f68!8m2!3d10.7598033!4d106.6999052!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEVZ291cm1ldF9ncm9jZXJ5X3N0b3Jl4AEA!16s%2Fg%2F11wn49x9kz"
+    },
+    "Thịt trâu gác bếp Hùng Bò|26 Bia Truyền Thống|": {
+      "lon": 106.5971229,
+      "lat": 10.7579269,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Th%E1%BB%8Bt+tr%C3%A2u+g%C3%A1c+b%E1%BA%BFp+H%C3%B9ng+B%C3%B2/@10.8343762,106.3468724,11z/data=!4m7!3m6!1s0x31752dbfa9c9f16d:0xc5685e37e57fddec!8m2!3d10.7579269!4d106.5971229!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEPY3VyZWRfaGFtX3N0b3JlmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJhY0dSUFdWQjNFQUXgAQD6AQQIABA5!16s%2Fg%2F11vbwdkxbd",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Th%E1%BB%8Bt+tr%C3%A2u+g%C3%A1c+b%E1%BA%BFp+H%C3%B9ng+B%C3%B2/@10.8343762,106.3468724,11z/data=!4m7!3m6!1s0x31752dbfa9c9f16d:0xc5685e37e57fddec!8m2!3d10.7579269!4d106.5971229!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEPY3VyZWRfaGFtX3N0b3JlmgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVVJhY0dSUFdWQjNFQUXgAQD6AQQIABA5!16s%2Fg%2F11vbwdkxbd"
+    },
+    "THỊT TRÂU GÁC BẾP|54D Lê Thị Trung|": {
+      "lon": 106.7326305,
+      "lat": 10.9601786,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/TH%E1%BB%8AT+TR%C3%82U+G%C3%81C+B%E1%BA%BEP/@10.8343762,106.3468724,11z/data=!4m7!3m6!1s0x3174d97507e69495:0x5c86de8832bb97f1!8m2!3d10.9601786!4d106.7326305!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgERYnVmZmV0X3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11fjbk_3vj",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/TH%E1%BB%8AT+TR%C3%82U+G%C3%81C+B%E1%BA%BEP/@10.8343762,106.3468724,11z/data=!4m7!3m6!1s0x3174d97507e69495:0x5c86de8832bb97f1!8m2!3d10.9601786!4d106.7326305!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgERYnVmZmV0X3Jlc3RhdXJhbnTgAQA!16s%2Fg%2F11fjbk_3vj"
+    },
+    "THỊT TRÂU GÁC BẾP - ĐẶC SẢN TÂY BẮC|198/5 Đường 30 Tháng 4|": {
+      "lon": 106.6708546,
+      "lat": 10.9717035,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/TH%E1%BB%8AT+TR%C3%82U+G%C3%81C+B%E1%BA%BEP+-+%C4%90%E1%BA%B6C+S%E1%BA%A2N+T%C3%82Y+B%E1%BA%AEC/@10.8343762,106.3468724,11z/data=!4m7!3m6!1s0x3174d1fc7171d387:0xc92d7615adbfad4!8m2!3d10.9717035!4d106.6708546!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEKcmVzdGF1cmFudOABAA!16s%2Fg%2F11rb9hbgg0",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/TH%E1%BB%8AT+TR%C3%82U+G%C3%81C+B%E1%BA%BEP+-+%C4%90%E1%BA%B6C+S%E1%BA%A2N+T%C3%82Y+B%E1%BA%AEC/@10.8343762,106.3468724,11z/data=!4m7!3m6!1s0x3174d1fc7171d387:0xc92d7615adbfad4!8m2!3d10.9717035!4d106.6708546!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEKcmVzdGF1cmFudOABAA!16s%2Fg%2F11rb9hbgg0"
+    },
+    "Thịt Trâu Gác Bếp|7 Nguyễn Tư Giản|": {
+      "lon": 106.6352635,
+      "lat": 10.8343762,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Th%E1%BB%8Bt+Tr%C3%A2u+G%C3%A1c+B%E1%BA%BFp/@10.8651085,106.5000592,11z/data=!4m7!3m6!1s0x31752933dbce7001:0xc9d8641424fadc5d!8m2!3d10.8343762!4d106.6352635!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEKcmVzdGF1cmFudOABAA!16s%2Fg%2F11q1s6jdn9",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Th%E1%BB%8Bt+Tr%C3%A2u+G%C3%A1c+B%E1%BA%BFp/@10.8651085,106.5000592,11z/data=!4m7!3m6!1s0x31752933dbce7001:0xc9d8641424fadc5d!8m2!3d10.8343762!4d106.6352635!15sCiBUcsOidSBnw6FjIGLhur9wLCBI4buTIENow60gTWluaFohIh90csOidSBnw6FjIGLhur9wIGjhu5MgY2jDrSBtaW5okgEKcmVzdGF1cmFudOABAA!16s%2Fg%2F11q1s6jdn9"
+    },
+    "Bánh chưng cô Mai|300/3 Nguyễn Thái Sơn|": {
+      "lon": 106.6852005,
+      "lat": 10.8220848,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+ch%C6%B0ng+c%C3%B4+Mai/@10.7775559,106.6115392,12z/data=!4m7!3m6!1s0x31752926319ab6ad:0xf762f3a78444eb49!8m2!3d10.8220848!4d106.6852005!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VOa2NFdFVSMUIzRUFF4AEA-gEECAAQOQ!16s%2Fg%2F11cmb8bzbz",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+ch%C6%B0ng+c%C3%B4+Mai/@10.7775559,106.6115392,12z/data=!4m7!3m6!1s0x31752926319ab6ad:0xf762f3a78444eb49!8m2!3d10.8220848!4d106.6852005!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VOa2NFdFVSMUIzRUFF4AEA-gEECAAQOQ!16s%2Fg%2F11cmb8bzbz"
+    },
+    "Bánh chưng, Bánh giò TRƯỜNG ANH|394 Nguyễn Tri Phương|": {
+      "lon": 106.7576071,
+      "lat": 10.884903,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+ch%C6%B0ng,+B%C3%A1nh+gi%C3%B2+TR%C6%AF%E1%BB%9CNG+ANH/@10.7775559,106.6115392,12z/data=!4m7!3m6!1s0x3174d9006f51853f:0xdf0d66017121c6b!8m2!3d10.884903!4d106.7576071!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQydzRNRm93TVVwbFJHeEdVMnh3V0ZaRmFGSlpWWGMxVGxWd1IxTXhSUkFC4AEA-gEECAAQQA!16s%2Fg%2F11ytq1xsjg",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+ch%C6%B0ng,+B%C3%A1nh+gi%C3%B2+TR%C6%AF%E1%BB%9CNG+ANH/@10.7775559,106.6115392,12z/data=!4m7!3m6!1s0x3174d9006f51853f:0xdf0d66017121c6b!8m2!3d10.884903!4d106.7576071!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQydzRNRm93TVVwbFJHeEdVMnh3V0ZaRmFGSlpWWGMxVGxWd1IxTXhSUkFC4AEA-gEECAAQQA!16s%2Fg%2F11ytq1xsjg"
+    },
+    "Bánh Chưng Nguyễn Gia _ Sỉ Lẻ Bánh Chưng HCM|108/22 Cộng Hòa|": {
+      "lon": 106.6582309,
+      "lat": 10.8021823,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+Ch%C6%B0ng+Nguy%E1%BB%85n+Gia+_+S%E1%BB%89+L%E1%BA%BB+B%C3%A1nh+Ch%C6%B0ng+HCM/@10.884903,106.6134115,12z/data=!4m7!3m6!1s0x317529ff484f6e69:0xe9f5095e5dceff37!8m2!3d10.8021823!4d106.6582309!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBCnJlc3RhdXJhbnTgAQA!16s%2Fg%2F11hk0gr44b",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+Ch%C6%B0ng+Nguy%E1%BB%85n+Gia+_+S%E1%BB%89+L%E1%BA%BB+B%C3%A1nh+Ch%C6%B0ng+HCM/@10.884903,106.6134115,12z/data=!4m7!3m6!1s0x317529ff484f6e69:0xe9f5095e5dceff37!8m2!3d10.8021823!4d106.6582309!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBCnJlc3RhdXJhbnTgAQA!16s%2Fg%2F11hk0gr44b"
+    },
+    "BÁNH CHƯNG BẮC|300/27 Phú Lợi|": {
+      "lon": 106.6777108,
+      "lat": 10.9822567,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%81NH+CH%C6%AFNG+B%E1%BA%AEC/@10.8021823,106.5140353,12z/data=!4m7!3m6!1s0x3174d1005a002a8d:0xeebc8fd606528aa1!8m2!3d10.9822567!4d106.6777108!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQydEdiV1F5Y0hKUFJUUXhaVlJzVlZGWWNEWlZNbHBoVjJ0b1ExcElZeEFC4AEA-gEECAAQKQ!16s%2Fg%2F11nqm298v0",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%81NH+CH%C6%AFNG+B%E1%BA%AEC/@10.8021823,106.5140353,12z/data=!4m7!3m6!1s0x3174d1005a002a8d:0xeebc8fd606528aa1!8m2!3d10.9822567!4d106.6777108!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQydEdiV1F5Y0hKUFJUUXhaVlJzVlZGWWNEWlZNbHBoVjJ0b1ExcElZeEFC4AEA-gEECAAQKQ!16s%2Fg%2F11nqm298v0"
+    },
+    "Bánh Chưng Gia Truyền Yên Phượng|49 DB 8|": {
+      "lon": 106.6087203,
+      "lat": 11.1411923,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+Ch%C6%B0ng+Gia+Truy%E1%BB%81n+Y%C3%AAn+Ph%C6%B0%E1%BB%A3ng/@10.9822567,106.5335152,12z/data=!4m7!3m6!1s0x3174cd005605e101:0xe8f73a0f54efd9ff!8m2!3d11.1411923!4d106.6087203!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQydEdTV1JIWkdsWk1qZ3paV3BrYTFneWJ6Rk9NSGhGVTBaS1NtTnRZeEFC4AEA-gEECAAQIA!16s%2Fg%2F11yxsg4pw0",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+Ch%C6%B0ng+Gia+Truy%E1%BB%81n+Y%C3%AAn+Ph%C6%B0%E1%BB%A3ng/@10.9822567,106.5335152,12z/data=!4m7!3m6!1s0x3174cd005605e101:0xe8f73a0f54efd9ff!8m2!3d11.1411923!4d106.6087203!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQydEdTV1JIWkdsWk1qZ3paV3BrYTFneWJ6Rk9NSGhGVTBaS1NtTnRZeEFC4AEA-gEECAAQIA!16s%2Fg%2F11yxsg4pw0"
+    },
+    "Bánh Chưng Đất Tổ - CN Sài Gòn|4S Riverside Garden|": {
+      "lon": 106.7178768,
+      "lat": 10.8221329,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+Ch%C6%B0ng+%C4%90%E1%BA%A5t+T%E1%BB%95+-+CN+S%C3%A0i+G%C3%B2n/@10.8221329,106.5736812,12z/data=!4m7!3m6!1s0x3175292a9656cfcd:0x11a9bace8a17b8b4!8m2!3d10.8221329!4d106.7178768!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5okgERZm9vZF9tYW51ZmFjdHVyZXLgAQA!16s%2Fg%2F11r_tm51mw",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+Ch%C6%B0ng+%C4%90%E1%BA%A5t+T%E1%BB%95+-+CN+S%C3%A0i+G%C3%B2n/@10.8221329,106.5736812,12z/data=!4m7!3m6!1s0x3175292a9656cfcd:0x11a9bace8a17b8b4!8m2!3d10.8221329!4d106.7178768!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5okgERZm9vZF9tYW51ZmFjdHVyZXLgAQA!16s%2Fg%2F11r_tm51mw"
+    },
+    "Bánh chưng bánh tét Hai Lực|75/13 Dương Đình Hội|": {
+      "lon": 106.7773615,
+      "lat": 10.8196602,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+ch%C6%B0ng+b%C3%A1nh+t%C3%A9t+Hai+L%E1%BB%B1c/@10.8221329,106.5736812,12z/data=!4m7!3m6!1s0x317527daa9868aeb:0x6bc2ee56307e1c4f!8m2!3d10.8196602!4d106.7773615!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBEHdob2xlc2FsZV9iYWtlcnmaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnRrVDJKSWJIUmpiVXBZVVRKT1YwNHhSbFprUjJSYVpWVlNSR1F3UlJBQuABAPoBBAgAEBI!16s%2Fg%2F11fnvj864n",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+ch%C6%B0ng+b%C3%A1nh+t%C3%A9t+Hai+L%E1%BB%B1c/@10.8221329,106.5736812,12z/data=!4m7!3m6!1s0x317527daa9868aeb:0x6bc2ee56307e1c4f!8m2!3d10.8196602!4d106.7773615!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBEHdob2xlc2FsZV9iYWtlcnmaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnRrVDJKSWJIUmpiVXBZVVRKT1YwNHhSbFprUjJSYVpWVlNSR1F3UlJBQuABAPoBBAgAEBI!16s%2Fg%2F11fnvj864n"
+    },
+    "BÁNH CHƯNG BẮC|54 Nguyễn Thị Tràng|": {
+      "lon": 106.6396164,
+      "lat": 10.8739818,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%81NH+CH%C6%AFNG+B%E1%BA%AEC/@10.800635,106.6636614,12z/data=!4m7!3m6!1s0x3175290055724071:0x3121674bc122f6e5!8m2!3d10.8739818!4d106.6396164!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5okgEGYmFrZXJ54AEA!16s%2Fg%2F11lcncm9cs",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%81NH+CH%C6%AFNG+B%E1%BA%AEC/@10.800635,106.6636614,12z/data=!4m7!3m6!1s0x3175290055724071:0x3121674bc122f6e5!8m2!3d10.8739818!4d106.6396164!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5okgEGYmFrZXJ54AEA!16s%2Fg%2F11lcncm9cs"
+    },
+    "Bánh Chưng-Bánh Tét gốc Huế.Heo Quay|45/25 Số 3|": {
+      "lon": 106.807857,
+      "lat": 10.800635,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+Ch%C6%B0ng-B%C3%A1nh+T%C3%A9t+g%E1%BB%91c+Hu%E1%BA%BF.Heo+Quay/@10.8221329,106.5736812,12z/data=!4m7!3m6!1s0x3175270076837015:0x67d36fef4d72ba2d!8m2!3d10.800635!4d106.807857!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VRek5tSm1ibUZSRUFF4AEA-gEECAAQQg!16s%2Fg%2F11y8nfmqcr",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+Ch%C6%B0ng-B%C3%A1nh+T%C3%A9t+g%E1%BB%91c+Hu%E1%BA%BF.Heo+Quay/@10.8221329,106.5736812,12z/data=!4m7!3m6!1s0x3175270076837015:0x67d36fef4d72ba2d!8m2!3d10.800635!4d106.807857!15sChxCw6FuaCBjaMawbmcsIEjhu5MgQ2jDrSBNaW5oWh0iG2LDoW5oIGNoxrBuZyBo4buTIGNow60gbWluaJIBBmJha2VyeZoBI0NoWkRTVWhOTUc5blMwVkpRMEZuU1VRek5tSm1ibUZSRUFF4AEA-gEECAAQQg!16s%2Fg%2F11y8nfmqcr"
+    },
+    "Kẹo Cu Đơ | Bánh Cu Đơ Hà Tĩnh|294/59 Đường Số 8|": {
+      "lon": 106.6597892,
+      "lat": 10.8465103,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/K%E1%BA%B9o+Cu+%C4%90%C6%A1+%7C+B%C3%A1nh+Cu+%C4%90%C6%A1+H%C3%A0+T%C4%A9nh/@10.843382,106.5308532,12z/data=!4m7!3m6!1s0x317529a016d60863:0xa03b759dffb2dce8!8m2!3d10.8465103!4d106.6597892!15sCh1L4bq5byBjdSDEkcahLCBI4buTIENow60gTWluaFoeIhxr4bq5byBjdSDEkcahIGjhu5MgY2jDrSBtaW5okgELY2FuZHlfc3RvcmWaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhTUmxkRlJteGhSR2h4VkVaa2VHRnROSGxhYTJScFdrWmFZVTFZWXhBQuABAPoBBAgAECo!16s%2Fg%2F11tccdl5zf",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/K%E1%BA%B9o+Cu+%C4%90%C6%A1+%7C+B%C3%A1nh+Cu+%C4%90%C6%A1+H%C3%A0+T%C4%A9nh/@10.843382,106.5308532,12z/data=!4m7!3m6!1s0x317529a016d60863:0xa03b759dffb2dce8!8m2!3d10.8465103!4d106.6597892!15sCh1L4bq5byBjdSDEkcahLCBI4buTIENow60gTWluaFoeIhxr4bq5byBjdSDEkcahIGjhu5MgY2jDrSBtaW5okgELY2FuZHlfc3RvcmWaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnhTUmxkRlJteGhSR2h4VkVaa2VHRnROSGxhYTJScFdrWmFZVTFZWXhBQuABAPoBBAgAECo!16s%2Fg%2F11tccdl5zf"
+    },
+    "Kẹo cu đơ Hà Tĩnh|163/2/5 Đặng Văn Bi|": {
+      "lon": 106.7614007,
+      "lat": 10.845423,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/K%E1%BA%B9o+cu+%C4%91%C6%A1+H%C3%A0+T%C4%A9nh/@10.7775559,106.6115392,12z/data=!4m7!3m6!1s0x3175294547bfd5d3:0x649ba6240d0056ae!8m2!3d10.845423!4d106.7614007!15sCh1L4bq5byBjdSDEkcahLCBI4buTIENow60gTWluaFoeIhxr4bq5byBjdSDEkcahIGjhu5MgY2jDrSBtaW5okgELY2FuZHlfc3RvcmXgAQA!16s%2Fg%2F11g8g42yzz",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/K%E1%BA%B9o+cu+%C4%91%C6%A1+H%C3%A0+T%C4%A9nh/@10.7775559,106.6115392,12z/data=!4m7!3m6!1s0x3175294547bfd5d3:0x649ba6240d0056ae!8m2!3d10.845423!4d106.7614007!15sCh1L4bq5byBjdSDEkcahLCBI4buTIENow60gTWluaFoeIhxr4bq5byBjdSDEkcahIGjhu5MgY2jDrSBtaW5okgELY2FuZHlfc3RvcmXgAQA!16s%2Fg%2F11g8g42yzz"
+    },
+    "Kẹo Cu Đơ Hà Tĩnh Tại TP. HCM|160/9 Hẻm 514 Lê Đức Thọ|": {
+      "lon": 106.6750488,
+      "lat": 10.843382,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/K%E1%BA%B9o+Cu+%C4%90%C6%A1+H%C3%A0+T%C4%A9nh+T%E1%BA%A1i+TP.+HCM/@10.7775559,106.6115392,12z/data=!4m7!3m6!1s0x317529ad3e96e81f:0xec5ec21e30f8441f!8m2!3d10.843382!4d106.6750488!15sCh1L4bq5byBjdSDEkcahLCBI4buTIENow60gTWluaJIBC2NhbmR5X3N0b3Jl4AEA!16s%2Fg%2F11p2_674n4",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/K%E1%BA%B9o+Cu+%C4%90%C6%A1+H%C3%A0+T%C4%A9nh+T%E1%BA%A1i+TP.+HCM/@10.7775559,106.6115392,12z/data=!4m7!3m6!1s0x317529ad3e96e81f:0xec5ec21e30f8441f!8m2!3d10.843382!4d106.6750488!15sCh1L4bq5byBjdSDEkcahLCBI4buTIENow60gTWluaJIBC2NhbmR5X3N0b3Jl4AEA!16s%2Fg%2F11p2_674n4"
+    },
+    "Chương Quán - Bánh Bột Lọc Huế|386 Đoàn Văn Bơ|": {
+      "lon": 106.7077515,
+      "lat": 10.7609271,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%C6%B0%C6%A1ng+Qu%C3%A1n+-+B%C3%A1nh+B%E1%BB%99t+L%E1%BB%8Dc+Hu%E1%BA%BF/@10.7609271,106.6717026,14z/data=!4m7!3m6!1s0x31752f000a41d5af:0x85a06c16c8a7ab95!8m2!3d10.7609271!4d106.7077515!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSARBhc2lhbl9yZXN0YXVyYW504AEA!16s%2Fg%2F11w7l5pw18",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%C6%B0%C6%A1ng+Qu%C3%A1n+-+B%C3%A1nh+B%E1%BB%99t+L%E1%BB%8Dc+Hu%E1%BA%BF/@10.7609271,106.6717026,14z/data=!4m7!3m6!1s0x31752f000a41d5af:0x85a06c16c8a7ab95!8m2!3d10.7609271!4d106.7077515!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSARBhc2lhbl9yZXN0YXVyYW504AEA!16s%2Fg%2F11w7l5pw18"
+    },
+    "Bánh Bột Lọc Huế O Sang - Phú Nhuận|32A Đỗ Tấn Phong|": {
+      "lon": 106.6775636,
+      "lat": 10.8004608,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+B%E1%BB%99t+L%E1%BB%8Dc+Hu%E1%BA%BF+O+Sang+-+Ph%C3%BA+Nhu%E1%BA%ADn/@10.7609271,106.6717026,14z/data=!4m7!3m6!1s0x317529e0c2048529:0xff432d6c9cfe87e0!8m2!3d10.8004608!4d106.6775636!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW50mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ0U2RGWXhVbXRXVkZKc1lUSndhazV0WTNSU1JYQktWbFUxVWxKSVl4QULgAQD6AQQIPxAz!16s%2Fg%2F11n9px9dw9",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+B%E1%BB%99t+L%E1%BB%8Dc+Hu%E1%BA%BF+O+Sang+-+Ph%C3%BA+Nhu%E1%BA%ADn/@10.7609271,106.6717026,14z/data=!4m7!3m6!1s0x317529e0c2048529:0xff432d6c9cfe87e0!8m2!3d10.8004608!4d106.6775636!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW50mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ0U2RGWXhVbXRXVkZKc1lUSndhazV0WTNSU1JYQktWbFUxVWxKSVl4QULgAQD6AQQIPxAz!16s%2Fg%2F11n9px9dw9"
+    },
+    "Bánh canh cá lóc, bánh bột lọc Huế, Mì quảng|154/3 Hồ Bá Kiện|": {
+      "lon": 106.6667706,
+      "lat": 10.7830427,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+canh+c%C3%A1+l%C3%B3c,+b%C3%A1nh+b%E1%BB%99t+l%E1%BB%8Dc+Hu%E1%BA%BF,+M%C3%AC+qu%E1%BA%A3ng/@10.8004608,106.6415147,14z/data=!4m7!3m6!1s0x31752ed1b278affd:0x90343d6efbcca3d2!8m2!3d10.7830427!4d106.6667706!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSARFmYW1pbHlfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOTGFqWklRbmxSUlJBQuABAPoBBQjNARA_!16s%2Fg%2F11g6j8qh87",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+canh+c%C3%A1+l%C3%B3c,+b%C3%A1nh+b%E1%BB%99t+l%E1%BB%8Dc+Hu%E1%BA%BF,+M%C3%AC+qu%E1%BA%A3ng/@10.8004608,106.6415147,14z/data=!4m7!3m6!1s0x31752ed1b278affd:0x90343d6efbcca3d2!8m2!3d10.7830427!4d106.6667706!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSARFmYW1pbHlfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOTGFqWklRbmxSUlJBQuABAPoBBQjNARA_!16s%2Fg%2F11g6j8qh87"
+    },
+    "bánh bột lọc Huế củ chi|699 Tỉnh Lộ 15|": {
+      "lon": 106.5830041,
+      "lat": 10.9752313,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/b%C3%A1nh+b%E1%BB%99t+l%E1%BB%8Dc+Hu%E1%BA%BF+c%E1%BB%A7+chi/@10.9752313,106.5469552,14z/data=!4m7!3m6!1s0x3174d300277cfaab:0xc06c1488cd034d19!8m2!3d10.9752313!4d106.5830041!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnmaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnBTVlZWcmJEQlhSbWhDWTFoS2RsSlhSbEJZTUhSdVducENVMWR1WXhBQuABAPoBBAgAECg!16s%2Fg%2F11p2ypp2_q",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/b%C3%A1nh+b%E1%BB%99t+l%E1%BB%8Dc+Hu%E1%BA%BF+c%E1%BB%A7+chi/@10.9752313,106.5469552,14z/data=!4m7!3m6!1s0x3174d300277cfaab:0xc06c1488cd034d19!8m2!3d10.9752313!4d106.5830041!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnmaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnBTVlZWcmJEQlhSbWhDWTFoS2RsSlhSbEJZTUhSdVducENVMWR1WXhBQuABAPoBBAgAECg!16s%2Fg%2F11p2ypp2_q"
+    },
+    "Bánh Bột Lọc Huế|467 Lê Đại Hành|": {
+      "lon": 106.6524221,
+      "lat": 10.7682803,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+B%E1%BB%99t+L%E1%BB%8Dc+Hu%E1%BA%BF/@10.8183497,106.5965407,14z/data=!4m7!3m6!1s0x31752e9533f4ffff:0x3b6720a65bf34e0e!8m2!3d10.7682803!4d106.6524221!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3DgAQA!16s%2Fg%2F11flt8w7rb",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+B%E1%BB%99t+L%E1%BB%8Dc+Hu%E1%BA%BF/@10.8183497,106.5965407,14z/data=!4m7!3m6!1s0x31752e9533f4ffff:0x3b6720a65bf34e0e!8m2!3d10.7682803!4d106.6524221!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3DgAQA!16s%2Fg%2F11flt8w7rb"
+    },
+    "Bánh bột lọc Huế|60 Đông Lân 10|": {
+      "lon": 106.6091133,
+      "lat": 10.8421087,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+b%E1%BB%99t+l%E1%BB%8Dc+Hu%E1%BA%BF/@10.7938428,106.636564,14z/data=!4m7!3m6!1s0x31752b0045befee9:0x2031a894ebd05a3b!8m2!3d10.8421087!4d106.6091133!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnmaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnRHWVZKSVFqRmtXRTVoVVRJMVRsRlVhRWhXUkU0elpVWndjbGRGUlJBQuABAPoBBAgAEBc!16s%2Fg%2F11wmn3p7p6",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+b%E1%BB%99t+l%E1%BB%8Dc+Hu%E1%BA%BF/@10.7938428,106.636564,14z/data=!4m7!3m6!1s0x31752b0045befee9:0x2031a894ebd05a3b!8m2!3d10.8421087!4d106.6091133!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnmaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnRHWVZKSVFqRmtXRTVoVVRJMVRsRlVhRWhXUkU0elpVWndjbGRGUlJBQuABAPoBBAgAEBc!16s%2Fg%2F11wmn3p7p6"
+    },
+    "Bánh bột lọc Huế - Lê Thúc Hoạch|127/2/76 Lê Thúc Hoạch|": {
+      "lon": 106.6188805,
+      "lat": 10.7878458,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+b%E1%BB%99t+l%E1%BB%8Dc+Hu%E1%BA%BF+-+L%C3%AA+Th%C3%BAc+Ho%E1%BA%A1ch/@10.8421087,106.5730644,14z/data=!4m7!3m6!1s0x31752dc4994ad4eb:0x5b300ae650b87996!8m2!3d10.7878458!4d106.6188805!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVUllkbEJZV0ZabkVBReABAPoBBAgzECk!16s%2Fg%2F11j48g6b9n",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+b%E1%BB%99t+l%E1%BB%8Dc+Hu%E1%BA%BF+-+L%C3%AA+Th%C3%BAc+Ho%E1%BA%A1ch/@10.8421087,106.5730644,14z/data=!4m7!3m6!1s0x31752dc4994ad4eb:0x5b300ae650b87996!8m2!3d10.7878458!4d106.6188805!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVUllkbEJZV0ZabkVBReABAPoBBAgzECk!16s%2Fg%2F11j48g6b9n"
+    },
+    "Bánh Bột Lọc Huế - Bếp Pé La|124/34/11 Tổ 20 Kp2|": {
+      "lon": 106.6266623,
+      "lat": 10.8591647,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+B%E1%BB%99t+L%E1%BB%8Dc+Hu%E1%BA%BF+-+B%E1%BA%BFp+P%C3%A9+La/@10.7878458,106.5828316,14z/data=!4m7!3m6!1s0x31752b4a11bd6841:0xb67b20c6490e1968!8m2!3d10.8591647!4d106.6266623!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW50mgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVU5TTWxCRGVFeG5FQUXgAQD6AQQIABBC!16s%2Fg%2F11khx_nf8q",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+B%E1%BB%99t+L%E1%BB%8Dc+Hu%E1%BA%BF+-+B%E1%BA%BFp+P%C3%A9+La/@10.7878458,106.5828316,14z/data=!4m7!3m6!1s0x31752b4a11bd6841:0xb67b20c6490e1968!8m2!3d10.8591647!4d106.6266623!15sCidCw6FuaCBi4buZdCBs4buNYyBIdeG6vywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggYuG7mXQgbOG7jWMgaHXhur8gaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW50mgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVU5TTWxCRGVFeG5FQUXgAQD6AQQIABBC!16s%2Fg%2F11khx_nf8q"
+    },
+    "Cô Ba Ân - Cao lầu Hội An|387/12 Cách Mạng Tháng Tám|": {
+      "lon": 106.6761571,
+      "lat": 10.7804001,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/C%C3%B4+Ba+%C3%82n+-+Cao+l%E1%BA%A7u+H%E1%BB%99i+An/@10.7962297,106.5582875,13z/data=!4m7!3m6!1s0x31752ffd39fbbd01:0x79bb72f232d68080!8m2!3d10.7804001!4d106.6761571!15sCiJDYW8gbOG6p3UgSOG7mWkgQW4sIEjhu5MgQ2jDrSBNaW5oWiMiIWNhbyBs4bqndSBo4buZaSBhbiBo4buTIGNow60gbWluaJIBBmJpc3Ryb5oBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOMmVEaERRbWwzUlJBQuABAPoBBAgAEDo!16s%2Fg%2F11jyxq6fhc",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/C%C3%B4+Ba+%C3%82n+-+Cao+l%E1%BA%A7u+H%E1%BB%99i+An/@10.7962297,106.5582875,13z/data=!4m7!3m6!1s0x31752ffd39fbbd01:0x79bb72f232d68080!8m2!3d10.7804001!4d106.6761571!15sCiJDYW8gbOG6p3UgSOG7mWkgQW4sIEjhu5MgQ2jDrSBNaW5oWiMiIWNhbyBs4bqndSBo4buZaSBhbiBo4buTIGNow60gbWluaJIBBmJpc3Ryb5oBJENoZERTVWhOTUc5blMwVkpRMEZuU1VOMmVEaERRbWwzUlJBQuABAPoBBAgAEDo!16s%2Fg%2F11jyxq6fhc"
+    },
+    "Mì Quảng Cao Lầu Hội An|331 Tân Sơn Nhì|": {
+      "lon": 106.6303853,
+      "lat": 10.7962297,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/M%C3%AC+Qu%E1%BA%A3ng+Cao+L%E1%BA%A7u+H%E1%BB%99i+An/@10.7740969,106.6554497,13z/data=!4m7!3m6!1s0x31752968e89bc89b:0x2eadde1845e80178!8m2!3d10.7962297!4d106.6303853!15sCiJDYW8gbOG6p3UgSOG7mWkgQW4sIEjhu5MgQ2jDrSBNaW5oWiMiIWNhbyBs4bqndSBo4buZaSBhbiBo4buTIGNow60gbWluaJIBBmJpc3Ryb5oBJENoZERTVWhOTUc5blMwVkpRMEZuU1VSVU1uWnFlbkZSUlJBQuABAPoBBAgAEDY!16s%2Fg%2F11jv8kqkll",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/M%C3%AC+Qu%E1%BA%A3ng+Cao+L%E1%BA%A7u+H%E1%BB%99i+An/@10.7740969,106.6554497,13z/data=!4m7!3m6!1s0x31752968e89bc89b:0x2eadde1845e80178!8m2!3d10.7962297!4d106.6303853!15sCiJDYW8gbOG6p3UgSOG7mWkgQW4sIEjhu5MgQ2jDrSBNaW5oWiMiIWNhbyBs4bqndSBo4buZaSBhbiBo4buTIGNow60gbWluaJIBBmJpc3Ryb5oBJENoZERTVWhOTUc5blMwVkpRMEZuU1VSVU1uWnFlbkZSUlJBQuABAPoBBAgAEDY!16s%2Fg%2F11jv8kqkll"
+    },
+    "Mì Quảng, Cao Lầu Gánh Hội An|11/1B Tô Ký|": {
+      "lon": 106.6081101,
+      "lat": 10.8824564,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/M%C3%AC+Qu%E1%BA%A3ng,+Cao+L%E1%BA%A7u+G%C3%A1nh+H%E1%BB%99i+An/@10.7804001,106.6040593,13z/data=!4m7!3m6!1s0x31752bc587b1f3a7:0x63a4363e3c8e9908!8m2!3d10.8824564!4d106.6081101!15sCitRdcOhbiBjYW8gbOG6p3UgUXXhuqNuZyBOYW0sIEjhu5MgQ2jDrSBNaW5oWiwiKnF1w6FuIGNhbyBs4bqndSBxdeG6o25nIG5hbSBo4buTIGNow60gbWluaJIBCnJlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZKYW1rdExYcHZjblZ4Y2pCM1JSQULgAQD6AQQIKRAx!16s%2Fg%2F11kj5bz9v7",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/M%C3%AC+Qu%E1%BA%A3ng,+Cao+L%E1%BA%A7u+G%C3%A1nh+H%E1%BB%99i+An/@10.7804001,106.6040593,13z/data=!4m7!3m6!1s0x31752bc587b1f3a7:0x63a4363e3c8e9908!8m2!3d10.8824564!4d106.6081101!15sCitRdcOhbiBjYW8gbOG6p3UgUXXhuqNuZyBOYW0sIEjhu5MgQ2jDrSBNaW5oWiwiKnF1w6FuIGNhbyBs4bqndSBxdeG6o25nIG5hbSBo4buTIGNow60gbWluaJIBCnJlc3RhdXJhbnSaASRDaGREU1VoTk1HOW5TMFZKYW1rdExYcHZjblZ4Y2pCM1JSQULgAQD6AQQIKRAx!16s%2Fg%2F11kj5bz9v7"
+    },
+    "Mì Quảng - Cao Lầu phố Hội An|229 Đường Số 3|": {
+      "lon": 106.594143,
+      "lat": 10.815031,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/M%C3%AC+Qu%E1%BA%A3ng+-+Cao+L%E1%BA%A7u+ph%E1%BB%91+H%E1%BB%99i+An/@10.8824564,106.5360123,13z/data=!4m7!3m6!1s0x31752b0071640ee5:0x40a4c54a992e36e0!8m2!3d10.815031!4d106.594143!15sCitRdcOhbiBjYW8gbOG6p3UgUXXhuqNuZyBOYW0sIEjhu5MgQ2jDrSBNaW5oWiwiKnF1w6FuIGNhbyBs4bqndSBxdeG6o25nIG5hbSBo4buTIGNow60gbWluaJIBBmJpc3Ryb5oBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyMXZNRTVxUWtoYVJtaGFWVmhDTkZWdFpEVlhibVJMVWxad2JHRlhZeEFC4AEA-gEECAAQQQ!16s%2Fg%2F11y7fc4bqb",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/M%C3%AC+Qu%E1%BA%A3ng+-+Cao+L%E1%BA%A7u+ph%E1%BB%91+H%E1%BB%99i+An/@10.8824564,106.5360123,13z/data=!4m7!3m6!1s0x31752b0071640ee5:0x40a4c54a992e36e0!8m2!3d10.815031!4d106.594143!15sCitRdcOhbiBjYW8gbOG6p3UgUXXhuqNuZyBOYW0sIEjhu5MgQ2jDrSBNaW5oWiwiKnF1w6FuIGNhbyBs4bqndSBxdeG6o25nIG5hbSBo4buTIGNow60gbWluaJIBBmJpc3Ryb5oBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyMXZNRTVxUWtoYVJtaGFWVmhDTkZWdFpEVlhibVJMVWxad2JHRlhZeEFC4AEA-gEECAAQQQ!16s%2Fg%2F11y7fc4bqb"
+    },
+    "Giao - Cao Lầu|738/18a Trường Sa|": {
+      "lon": 106.6806446,
+      "lat": 10.7890114,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Giao+-+Cao+L%E1%BA%A7u/@10.7991351,106.5861827,13z/data=!4m7!3m6!1s0x31752f9fe5b4979b:0xfb43dc00aaa2614a!8m2!3d10.7890114!4d106.6806446!15sCitRdcOhbiBjYW8gbOG6p3UgUXXhuqNuZyBOYW0sIEjhu5MgQ2jDrSBNaW5oWiwiKnF1w6FuIGNhbyBs4bqndSBxdeG6o25nIG5hbSBo4buTIGNow60gbWluaJIBFXZpZXRuYW1lc2VfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuVFVSdk5VOXFOekZuUlJBQuABAPoBBAgAEC4!16s%2Fg%2F11tckcsx8h",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Giao+-+Cao+L%E1%BA%A7u/@10.7991351,106.5861827,13z/data=!4m7!3m6!1s0x31752f9fe5b4979b:0xfb43dc00aaa2614a!8m2!3d10.7890114!4d106.6806446!15sCitRdcOhbiBjYW8gbOG6p3UgUXXhuqNuZyBOYW0sIEjhu5MgQ2jDrSBNaW5oWiwiKnF1w6FuIGNhbyBs4bqndSBxdeG6o25nIG5hbSBo4buTIGNow60gbWluaJIBFXZpZXRuYW1lc2VfcmVzdGF1cmFudJoBJENoZERTVWhOTUc5blMwVkpRMEZuVFVSdk5VOXFOekZuUlJBQuABAPoBBAgAEC4!16s%2Fg%2F11tckcsx8h"
+    },
+    "Quán cao lầu Hội An|7C Võ Oanh|": {
+      "lon": 106.7192403,
+      "lat": 10.8032984,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Qu%C3%A1n+cao+l%E1%BA%A7u+H%E1%BB%99i+An/@10.7804001,106.6040593,13z/data=!4m7!3m6!1s0x317529004517942f:0xa9e17d18e1ace7c7!8m2!3d10.8032984!4d106.7192403!15sCiJDYW8gbOG6p3UgSOG7mWkgQW4sIEjhu5MgQ2jDrSBNaW5oWiMiIWNhbyBs4bqndSBo4buZaSBhbiBo4buTIGNow60gbWluaJIBFGZhc3RfZm9vZF9yZXN0YXVyYW504AEA!16s%2Fg%2F11lcfq39kz",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Qu%C3%A1n+cao+l%E1%BA%A7u+H%E1%BB%99i+An/@10.7804001,106.6040593,13z/data=!4m7!3m6!1s0x317529004517942f:0xa9e17d18e1ace7c7!8m2!3d10.8032984!4d106.7192403!15sCiJDYW8gbOG6p3UgSOG7mWkgQW4sIEjhu5MgQ2jDrSBNaW5oWiMiIWNhbyBs4bqndSBo4buZaSBhbiBo4buTIGNow60gbWluaJIBFGZhc3RfZm9vZF9yZXN0YXVyYW504AEA!16s%2Fg%2F11lcfq39kz"
+    },
+    "Quán bánh hỏi cháo lòng Bình Định Trúc Ly|96/42 Đặng Thuỳ Trâm|": {
+      "lon": 106.7040752,
+      "lat": 10.8295918,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Qu%C3%A1n+b%C3%A1nh+h%E1%BB%8Fi+ch%C3%A1o+l%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh+Tr%C3%BAc+Ly/@10.777079,106.6109258,12z/data=!4m7!3m6!1s0x3175288bc78bb069:0x792cbc8f89bcb58b!8m2!3d10.8295918!4d106.7040752!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTndPRFJxZVdsQlJSQULgAQD6AQQIABA7!16s%2Fg%2F11bzrptxg_",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Qu%C3%A1n+b%C3%A1nh+h%E1%BB%8Fi+ch%C3%A1o+l%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh+Tr%C3%BAc+Ly/@10.777079,106.6109258,12z/data=!4m7!3m6!1s0x3175288bc78bb069:0x792cbc8f89bcb58b!8m2!3d10.8295918!4d106.7040752!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTndPRFJxZVdsQlJSQULgAQD6AQQIABA7!16s%2Fg%2F11bzrptxg_"
+    },
+    "Cháo Lòng, Bánh Hỏi Lòng Heo Cô Thu|56/4 Đường Số 147|": {
+      "lon": 106.7709985,
+      "lat": 10.8314363,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%C3%A1o+L%C3%B2ng,+B%C3%A1nh+H%E1%BB%8Fi+L%C3%B2ng+Heo+C%C3%B4+Thu/@10.777079,106.6109258,12z/data=!4m7!3m6!1s0x3175273725503799:0xe4f63b66ede5488a!8m2!3d10.8314363!4d106.7709985!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjFhUmxaRk1XeGpiVGxxVlVjNGVGcFlRbXRoV0ZKc1dUSk9WazFYWXhBQuABAPoBBAgAEEE!16s%2Fg%2F11gzn8kn3_",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%C3%A1o+L%C3%B2ng,+B%C3%A1nh+H%E1%BB%8Fi+L%C3%B2ng+Heo+C%C3%B4+Thu/@10.777079,106.6109258,12z/data=!4m7!3m6!1s0x3175273725503799:0xe4f63b66ede5488a!8m2!3d10.8314363!4d106.7709985!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjFhUmxaRk1XeGpiVGxxVlVjNGVGcFlRbXRoV0ZKc1dUSk9WazFYWXhBQuABAPoBBAgAEEE!16s%2Fg%2F11gzn8kn3_"
+    },
+    "Bánh Hỏi - Cháo Lòng Bình Định|252a Thống Nhất|": {
+      "lon": 107.0885096,
+      "lat": 10.3556978,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+H%E1%BB%8Fi+-+Ch%C3%A1o+L%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh/@10.3556978,106.944314,12z/data=!4m7!3m6!1s0x31756f00378d3cff:0xce27ee6c81f24ad5!8m2!3d10.3556978!4d107.0885096!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjVhVjFaSVZtbE5SMVUwVVZWU2QxVnJNVnBrYlVaSlltdFZkMVJXUlJBQuABAPoBBAgAEEE!16s%2Fg%2F11p22x2p3y",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+H%E1%BB%8Fi+-+Ch%C3%A1o+L%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh/@10.3556978,106.944314,12z/data=!4m7!3m6!1s0x31756f00378d3cff:0xce27ee6c81f24ad5!8m2!3d10.3556978!4d107.0885096!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjVhVjFaSVZtbE5SMVUwVVZWU2QxVnJNVnBrYlVaSlltdFZkMVJXUlJBQuABAPoBBAgAEEE!16s%2Fg%2F11p22x2p3y"
+    },
+    "Cháo lòng bánh hỏi Kỳ Duyên (Bình Định)|80/3A Nguyễn Thị Nhỏ|": {
+      "lon": 106.6522265,
+      "lat": 10.7753726,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%C3%A1o+l%C3%B2ng+b%C3%A1nh+h%E1%BB%8Fi+K%E1%BB%B3+Duy%C3%AAn+(B%C3%ACnh+%C4%90%E1%BB%8Bnh)/@11.0506716,106.4870093,12z/data=!4m7!3m6!1s0x31752ebf533932cd:0x971a500b9f107e1!8m2!3d10.7753726!4d106.6522265!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTjROMjlJYldwQlJSQULgAQD6AQQIOBA3!16s%2Fg%2F11fy4vdqss",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%C3%A1o+l%C3%B2ng+b%C3%A1nh+h%E1%BB%8Fi+K%E1%BB%B3+Duy%C3%AAn+(B%C3%ACnh+%C4%90%E1%BB%8Bnh)/@11.0506716,106.4870093,12z/data=!4m7!3m6!1s0x31752ebf533932cd:0x971a500b9f107e1!8m2!3d10.7753726!4d106.6522265!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTjROMjlJYldwQlJSQULgAQD6AQQIOBA3!16s%2Fg%2F11fy4vdqss"
+    },
+    "Quán Cô Minh – Bánh Hỏi Cháo Lòng Bình Định|1147 Phạm Văn Bạch|": {
+      "lon": 106.6446094,
+      "lat": 10.8372457,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Qu%C3%A1n+C%C3%B4+Minh+%E2%80%93+B%C3%A1nh+H%E1%BB%8Fi+Ch%C3%A1o+L%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh/@10.7753726,106.5080309,12z/data=!4m7!3m6!1s0x3175290b70fb4159:0xc43eac347e009b2b!8m2!3d10.8372457!4d106.6446094!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQRkZWxpmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ0a2VtVkVWbVpSYmxFeFUyMHhNbHBYVW1oa1J6bHVVMnRLTUZFeVl4QULgAQD6AQQIABAd!16s%2Fg%2F11_1r6jnh6",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Qu%C3%A1n+C%C3%B4+Minh+%E2%80%93+B%C3%A1nh+H%E1%BB%8Fi+Ch%C3%A1o+L%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh/@10.7753726,106.5080309,12z/data=!4m7!3m6!1s0x3175290b70fb4159:0xc43eac347e009b2b!8m2!3d10.8372457!4d106.6446094!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQRkZWxpmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ0a2VtVkVWbVpSYmxFeFUyMHhNbHBYVW1oa1J6bHVVMnRLTUZFeVl4QULgAQD6AQQIABAd!16s%2Fg%2F11_1r6jnh6"
+    },
+    "Bánh hỏi, cháo lòng Bình Định|68 D. Lê Lợi|": {
+      "lon": 106.6865252,
+      "lat": 10.8203011,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+h%E1%BB%8Fi,+ch%C3%A1o+l%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh/@10.7753726,106.5080309,12z/data=!4m7!3m6!1s0x317529007e9671a3:0x36118182b96d5605!8m2!3d10.8203011!4d106.6865252!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTnVjRnBRWHpCblJSQULgAQD6AQQIABA0!16s%2Fg%2F11wh_ndfcv",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+h%E1%BB%8Fi,+ch%C3%A1o+l%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh/@10.7753726,106.5080309,12z/data=!4m7!3m6!1s0x317529007e9671a3:0x36118182b96d5605!8m2!3d10.8203011!4d106.6865252!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm-aASRDaGREU1VoTk1HOW5TMFZKUTBGblNVTnVjRnBRWHpCblJSQULgAQD6AQQIABA0!16s%2Fg%2F11wh_ndfcv"
+    },
+    "Bánh Hỏi Cháo Lòng - Má Thuỷ Quy Nhơn|998 Phạm Văn Đồng|": {
+      "lon": 106.732617,
+      "lat": 10.8369733,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+H%E1%BB%8Fi+Ch%C3%A1o+L%C3%B2ng+-+M%C3%A1+Thu%E1%BB%B7+Quy+Nh%C6%A1n/@10.7753726,106.5080309,12z/data=!4m7!3m6!1s0x317527089d078e75:0xa3acdb3ce3495bdb!8m2!3d10.8369733!4d106.732617!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQRkZWxpmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDIxT2ExTXhhRk5UUkVKSlZVUk5lRkpYV2pCaGJrNTZZakZCZDJWSFl4QULgAQD6AQQIABA1!16s%2Fg%2F11nw7svthr",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+H%E1%BB%8Fi+Ch%C3%A1o+L%C3%B2ng+-+M%C3%A1+Thu%E1%BB%B7+Quy+Nh%C6%A1n/@10.7753726,106.5080309,12z/data=!4m7!3m6!1s0x317527089d078e75:0xa3acdb3ce3495bdb!8m2!3d10.8369733!4d106.732617!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmhaKCImYsOhbmggaOG7j2kgY2jDoW8gbMOybmcgaOG7kyBjaMOtIG1pbmiSAQRkZWxpmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDIxT2ExTXhhRk5UUkVKSlZVUk5lRkpYV2pCaGJrNTZZakZCZDJWSFl4QULgAQD6AQQIABA1!16s%2Fg%2F11nw7svthr"
+    },
+    "Bánh hỏi cháo lòng Bình Định|435f Phạm Văn Đồng|": {
+      "lon": 106.6971863,
+      "lat": 10.821741,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+h%E1%BB%8Fi+ch%C3%A1o+l%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh/@10.7753726,106.5080309,12z/data=!4m7!3m6!1s0x3175290071e3c963:0x1bb07ab01dc5cdbc!8m2!3d10.821741!4d106.6971863!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmiSARRicmVha2Zhc3RfcmVzdGF1cmFudOABAA!16s%2Fg%2F11_0lpgrk_",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+h%E1%BB%8Fi+ch%C3%A1o+l%C3%B2ng+B%C3%ACnh+%C4%90%E1%BB%8Bnh/@10.7753726,106.5080309,12z/data=!4m7!3m6!1s0x3175290071e3c963:0x1bb07ab01dc5cdbc!8m2!3d10.821741!4d106.6971863!15sCidCw6FuaCBo4buPaSBjaMOhbyBsw7JuZywgSOG7kyBDaMOtIE1pbmiSARRicmVha2Zhc3RfcmVzdGF1cmFudOABAA!16s%2Fg%2F11_0lpgrk_"
+    },
+    "Chè Sâm bổ lượng 399|399/14 Nguyễn Đình Chiểu|": {
+      "lon": 106.6836512,
+      "lat": 10.7709283,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%C3%A8+S%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng+399/@10.7774396,106.6733425,14z/data=!4m7!3m6!1s0x31752f8643e97c49:0x3f7e0be2624c3fd6!8m2!3d10.7709283!4d106.6836512!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQxkZXNzZXJ0X3Nob3CaASRDaGREU1VoTk1HOW5TMFZKUTBGblRVTm5ORTl5ZHpCUlJSQULgAQD6AQQIThA-!16s%2Fg%2F11r2r3n5w1",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%C3%A8+S%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng+399/@10.7774396,106.6733425,14z/data=!4m7!3m6!1s0x31752f8643e97c49:0x3f7e0be2624c3fd6!8m2!3d10.7709283!4d106.6836512!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQxkZXNzZXJ0X3Nob3CaASRDaGREU1VoTk1HOW5TMFZKUTBGblRVTm5ORTl5ZHpCUlJSQULgAQD6AQQIThA-!16s%2Fg%2F11r2r3n5w1"
+    },
+    "Sâm bổ lượng A Má hẻm 62|62 Lý Chính Thắng|": {
+      "lon": 106.6861977,
+      "lat": 10.790213,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/S%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng+A+M%C3%A1+h%E1%BA%BBm+62/@10.790213,106.6501488,14z/data=!4m7!3m6!1s0x3175296b99e39515:0x43cad82e8102f53d!8m2!3d10.790213!4d106.6861977!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQRjYWZlmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDIwMGVtSXlWakpTVmtwUFlWVkdTazFzYkhsTlJrcHNWRVJXUkZJeVl4QULgAQD6AQQIABBD!16s%2Fg%2F11h8586vf9",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/S%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng+A+M%C3%A1+h%E1%BA%BBm+62/@10.790213,106.6501488,14z/data=!4m7!3m6!1s0x3175296b99e39515:0x43cad82e8102f53d!8m2!3d10.790213!4d106.6861977!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQRjYWZlmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDIwMGVtSXlWakpTVmtwUFlWVkdTazFzYkhsTlJrcHNWRVJXUkZJeVl4QULgAQD6AQQIABBD!16s%2Fg%2F11h8586vf9"
+    },
+    "Sâm Bổ Lượng Cô Giang|85 Cô Giang|": {
+      "lon": 106.695598,
+      "lat": 10.7634709,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/S%C3%A2m+B%E1%BB%95+L%C6%B0%E1%BB%A3ng+C%C3%B4+Giang/@10.7832379,106.589567,14z/data=!4m7!3m6!1s0x31752f1415306c6d:0xef1124f05251cbc5!8m2!3d10.7634709!4d106.695598!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQlzb3VwX3Nob3CaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVUjJiR1JQVmxGQkVBReABAPoBBAgAEEI!16s%2Fg%2F11f147tz6k",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/S%C3%A2m+B%E1%BB%95+L%C6%B0%E1%BB%A3ng+C%C3%B4+Giang/@10.7832379,106.589567,14z/data=!4m7!3m6!1s0x31752f1415306c6d:0xef1124f05251cbc5!8m2!3d10.7634709!4d106.695598!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQlzb3VwX3Nob3CaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVUjJiR1JQVmxGQkVBReABAPoBBAgAEEI!16s%2Fg%2F11f147tz6k"
+    },
+    "Chè Sâm Bổ Lượng Nguyễn Sơn|264 Nguyễn Sơn|": {
+      "lon": 106.6256159,
+      "lat": 10.7832379,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%C3%A8+S%C3%A2m+B%E1%BB%95+L%C6%B0%E1%BB%A3ng+Nguy%E1%BB%85n+S%C6%A1n/@10.76425,106.6695888,14z/data=!4m7!3m6!1s0x31752d8ed47a108f:0x460fdeb25c38d92d!8m2!3d10.7832379!4d106.6256159!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW50mgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVU5hZWt0UFNWbEJFQUXgAQD6AQQIABA8!16s%2Fg%2F11ghfq5khl",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%C3%A8+S%C3%A2m+B%E1%BB%95+L%C6%B0%E1%BB%A3ng+Nguy%E1%BB%85n+S%C6%A1n/@10.76425,106.6695888,14z/data=!4m7!3m6!1s0x31752d8ed47a108f:0x460fdeb25c38d92d!8m2!3d10.7832379!4d106.6256159!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW50mgEjQ2haRFNVaE5NRzluUzBWSlEwRm5TVU5hZWt0UFNWbEJFQUXgAQD6AQQIABA8!16s%2Fg%2F11ghfq5khl"
+    },
+    "Chè sâm bổ lượng số 1 Lê thạch q4|1 Lê Thạch|": {
+      "lon": 106.7056377,
+      "lat": 10.76425,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%C3%A8+s%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng+s%E1%BB%91+1+L%C3%AA+th%E1%BA%A1ch+q4/@10.7709283,106.6476023,14z/data=!4m7!3m6!1s0x31752fec5ddedd01:0x3bcfd103c099569f!8m2!3d10.76425!4d106.7056377!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm_gAQA!16s%2Fg%2F11yv9ds34n",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%C3%A8+s%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng+s%E1%BB%91+1+L%C3%AA+th%E1%BA%A1ch+q4/@10.7709283,106.6476023,14z/data=!4m7!3m6!1s0x31752fec5ddedd01:0x3bcfd103c099569f!8m2!3d10.76425!4d106.7056377!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQZiaXN0cm_gAQA!16s%2Fg%2F11yv9ds34n"
+    },
+    "Quyên - chè thập cẩm và sâm bổ lượng|168/25 đường|": {
+      "lon": 106.6887111,
+      "lat": 10.763889,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Quy%C3%AAn+-+ch%C3%A8+th%E1%BA%ADp+c%E1%BA%A9m+v%C3%A0+s%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng/@10.790213,106.6501488,14z/data=!4m7!3m6!1s0x31752ff2c8170769:0xf9c156e9b9ec6c83!8m2!3d10.763889!4d106.6887111!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQpmb29kX2NvdXJ0mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ0S1JFeFZkRzVXTUZaR1VqQm9iMVI2YTNoa2JVWk1WMnR3TTFOR1JSQULgAQD6AQQIABAO!16s%2Fg%2F11rb4kg26c",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Quy%C3%AAn+-+ch%C3%A8+th%E1%BA%ADp+c%E1%BA%A9m+v%C3%A0+s%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng/@10.790213,106.6501488,14z/data=!4m7!3m6!1s0x31752ff2c8170769:0xf9c156e9b9ec6c83!8m2!3d10.763889!4d106.6887111!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQpmb29kX2NvdXJ0mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ0S1JFeFZkRzVXTUZaR1VqQm9iMVI2YTNoa2JVWk1WMnR3TTFOR1JSQULgAQD6AQQIABAO!16s%2Fg%2F11rb4kg26c"
+    },
+    "Chè Sâm Bổ Lượng - Cẩm Nguyên|385 Tùng Thiện Vương|": {
+      "lon": 106.6584819,
+      "lat": 10.7454519,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%C3%A8+S%C3%A2m+B%E1%BB%95+L%C6%B0%E1%BB%A3ng+-+C%E1%BA%A9m+Nguy%C3%AAn/@10.7808998,106.6309428,14z/data=!4m7!3m6!1s0x31752fe73c5cffbb:0x5f17cae1af8c6319!8m2!3d10.7454519!4d106.6584819!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQxkZXNzZXJ0X3Nob3CaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjA1TUZJeWVFdGFia0o1VGpKT1NFMVZjR1pPVm14UVZWZHplV05ZWXhBQuABAPoBBAhzEDs!16s%2Fg%2F11gk8vqd7j",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%C3%A8+S%C3%A2m+B%E1%BB%95+L%C6%B0%E1%BB%A3ng+-+C%E1%BA%A9m+Nguy%C3%AAn/@10.7808998,106.6309428,14z/data=!4m7!3m6!1s0x31752fe73c5cffbb:0x5f17cae1af8c6319!8m2!3d10.7454519!4d106.6584819!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQxkZXNzZXJ0X3Nob3CaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjA1TUZJeWVFdGFia0o1VGpKT1NFMVZjR1pPVm14UVZWZHplV05ZWXhBQuABAPoBBAhzEDs!16s%2Fg%2F11gk8vqd7j"
+    },
+    "Trác Ký Sâm Bổ Lượng|131 Phó Cơ Điều|": {
+      "lon": 106.6567982,
+      "lat": 10.7602201,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Tr%C3%A1c+K%C3%BD+S%C3%A2m+B%E1%BB%95+L%C6%B0%E1%BB%A3ng/@10.7864185,106.6438485,14z/data=!4m7!3m6!1s0x31752ffd2e3eb6e1:0x9e9132d3c60fad9f!8m2!3d10.7602201!4d106.6567982!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW50mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDI1YVFsZEVSbkJhTUhCVVlsaEdSVm95Vm10T2JrNXdXVlpTYWs5VlJSQULgAQD6AQQIABBI!16s%2Fg%2F11vjggfc_j",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Tr%C3%A1c+K%C3%BD+S%C3%A2m+B%E1%BB%95+L%C6%B0%E1%BB%A3ng/@10.7864185,106.6438485,14z/data=!4m7!3m6!1s0x31752ffd2e3eb6e1:0x9e9132d3c60fad9f!8m2!3d10.7602201!4d106.6567982!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQpyZXN0YXVyYW50mgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDI1YVFsZEVSbkJhTUhCVVlsaEdSVm95Vm10T2JrNXdXVlpTYWs5VlJSQULgAQD6AQQIABBI!16s%2Fg%2F11vjggfc_j"
+    },
+    "Chè: sâm bổ lượng, trôi nước....|38/10 Hẻm 40 Nguyễn Giản Thanh|": {
+      "lon": 106.6669917,
+      "lat": 10.7808998,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ch%C3%A8:+s%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng,+tr%C3%B4i+n%C6%B0%E1%BB%9Bc..../@10.763889,106.6526622,14z/data=!4m7!3m6!1s0x31752f005c7d3a61:0x9f1d9c697ff99c74!8m2!3d10.7808998!4d106.6669917!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11nhczc222",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ch%C3%A8:+s%C3%A2m+b%E1%BB%95+l%C6%B0%E1%BB%A3ng,+tr%C3%B4i+n%C6%B0%E1%BB%9Bc..../@10.763889,106.6526622,14z/data=!4m7!3m6!1s0x31752f005c7d3a61:0x9f1d9c697ff99c74!8m2!3d10.7808998!4d106.6669917!15sCidDaMOoIHPDom0gYuG7lSBsxrDhu6NuZywgSOG7kyBDaMOtIE1pbmhaKCImY2jDqCBzw6JtIGLhu5UgbMaw4bujbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11nhczc222"
+    },
+    "Cửa Hàng Nem Lai Vung Út Thẳng|424 Bà Hạt|": {
+      "lon": 106.6665498,
+      "lat": 10.7655675,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/C%E1%BB%ADa+H%C3%A0ng+Nem+Lai+Vung+%C3%9At+Th%E1%BA%B3ng/@10.7894895,106.672991,14z/data=!4m7!3m6!1s0x31752ee6436139c1:0x4af227953a62c7af!8m2!3d10.7655675!4d106.6665498!15sChxOZW0gTGFpIFZ1bmcsIEjhu5MgQ2jDrSBNaW5oWh0iG25lbSBsYWkgdnVuZyBo4buTIGNow60gbWluaJIBBXN0b3JlmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ4b1psUlZNVmhQVjNCeVdsZDRUbUpGTkhwaFZWSllUMFpSZUV4WFl4QULgAQD6AQQIABA3!16s%2Fg%2F11c1t59sc2",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/C%E1%BB%ADa+H%C3%A0ng+Nem+Lai+Vung+%C3%9At+Th%E1%BA%B3ng/@10.7894895,106.672991,14z/data=!4m7!3m6!1s0x31752ee6436139c1:0x4af227953a62c7af!8m2!3d10.7655675!4d106.6665498!15sChxOZW0gTGFpIFZ1bmcsIEjhu5MgQ2jDrSBNaW5oWh0iG25lbSBsYWkgdnVuZyBo4buTIGNow60gbWluaJIBBXN0b3JlmgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ4b1psUlZNVmhQVjNCeVdsZDRUbUpGTkhwaFZWSllUMFpSZUV4WFl4QULgAQD6AQQIABA3!16s%2Fg%2F11c1t59sc2"
+    },
+    "Bánh Pía Sóc Trăng - Vietnam Snacks & Souvenirs - Hương Việt|95 Nguyễn Thái Bình|": {
+      "lon": 106.6995778,
+      "lat": 10.7689761,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng+-+Vietnam+Snacks+%26+Souvenirs+-+H%C6%B0%C6%A1ng+Vi%E1%BB%87t/@10.7861909,106.6567658,14z/data=!4m7!3m6!1s0x31752f6c945054a3:0x6d995fd50bf62055!8m2!3d10.7689761!4d106.6995778!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjVrY21GcVRrZGpTRTR5VjJ4cmVsUkhWblpWTUhoR1pERTVTVlpzUlJBQuABAPoBBAgAEEU!16s%2Fg%2F11bx9d7wv3",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng+-+Vietnam+Snacks+%26+Souvenirs+-+H%C6%B0%C6%A1ng+Vi%E1%BB%87t/@10.7861909,106.6567658,14z/data=!4m7!3m6!1s0x31752f6c945054a3:0x6d995fd50bf62055!8m2!3d10.7689761!4d106.6995778!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjVrY21GcVRrZGpTRTR5VjJ4cmVsUkhWblpWTUhoR1pERTVTVlpzUlJBQuABAPoBBAgAEEU!16s%2Fg%2F11bx9d7wv3"
+    },
+    "Bánh Pía Sóc Trăng Tân Bình - Hương Việt|236 Nguyễn Hồng Đào|": {
+      "lon": 106.6411052,
+      "lat": 10.7908026,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng+T%C3%A2n+B%C3%ACnh+-+H%C6%B0%C6%A1ng+Vi%E1%BB%87t/@10.7617516,106.5515419,14z/data=!4m7!3m6!1s0x31752f3ca208b741:0xf3534cb14d6ab8e3!8m2!3d10.7908026!4d106.6411052!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTnNjRWw2VFZCM0VBReABAPoBBAgAEDw!16s%2Fg%2F11l5tm5hqw",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng+T%C3%A2n+B%C3%ACnh+-+H%C6%B0%C6%A1ng+Vi%E1%BB%87t/@10.7617516,106.5515419,14z/data=!4m7!3m6!1s0x31752f3ca208b741:0xf3534cb14d6ab8e3!8m2!3d10.7908026!4d106.6411052!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVTnNjRWw2VFZCM0VBReABAPoBBAgAEDw!16s%2Fg%2F11l5tm5hqw"
+    },
+    "Bánh Pía Sóc Trăng|156 Thích Quảng Đức|": {
+      "lon": 106.6796661,
+      "lat": 10.8076728,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.7861909,106.6567658,14z/data=!4m7!3m6!1s0x317528d68e850d01:0xc505fbca39aef1f2!8m2!3d10.8076728!4d106.6796661!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUm9lWEZUU2poUlJSQULgAQD6AQQIABAn!16s%2Fg%2F11gbxbszpl",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.7861909,106.6567658,14z/data=!4m7!3m6!1s0x317528d68e850d01:0xc505fbca39aef1f2!8m2!3d10.8076728!4d106.6796661!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUm9lWEZUU2poUlJSQULgAQD6AQQIABAn!16s%2Fg%2F11gbxbszpl"
+    },
+    "Bánh Pía Sóc Trăng - Hương Việt Mart Phan Huy Ích|63 Phan Huy Ích|": {
+      "lon": 106.6317783,
+      "lat": 10.8273728,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng+-+H%C6%B0%C6%A1ng+Vi%E1%BB%87t+Mart+Phan+Huy+%C3%8Dch/@10.7861909,106.6567658,14z/data=!4m7!3m6!1s0x317529d72bae5e1b:0x9e364915fe0b4c66!8m2!3d10.8273728!4d106.6317783!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQtzdXBlcm1hcmtldJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyMVdObEZXV1RSWFZsSndZbXRKZVU5VlRUQk1XR3N3V1d0dmVtUkZSUkFC4AEA-gEECAAQPQ!16s%2Fg%2F11nb704bgc",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng+-+H%C6%B0%C6%A1ng+Vi%E1%BB%87t+Mart+Phan+Huy+%C3%8Dch/@10.7861909,106.6567658,14z/data=!4m7!3m6!1s0x317529d72bae5e1b:0x9e364915fe0b4c66!8m2!3d10.8273728!4d106.6317783!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQtzdXBlcm1hcmtldJoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQyMVdObEZXV1RSWFZsSndZbXRKZVU5VlRUQk1XR3N3V1d0dmVtUkZSUkFC4AEA-gEECAAQPQ!16s%2Fg%2F11nb704bgc"
+    },
+    "Bánh Pía Sóc Trăng|5 Bạch Đằng|": {
+      "lon": 106.6702466,
+      "lat": 10.8148651,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.7908026,106.6050563,14z/data=!4m7!3m6!1s0x31752970230d71cd:0x502e169b3abb40ca!8m2!3d10.8148651!4d106.6702466!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11hz9hsm4t",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.7908026,106.6050563,14z/data=!4m7!3m6!1s0x31752970230d71cd:0x502e169b3abb40ca!8m2!3d10.8148651!4d106.6702466!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11hz9hsm4t"
+    },
+    "Bánh Pía Sóc Trăng|528 Lũy Bán Bích|": {
+      "lon": 106.6361144,
+      "lat": 10.7816023,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.8148651,106.6341977,14z/data=!4m7!3m6!1s0x31752ea5f68db229:0xfbbe458831a368d0!8m2!3d10.7816023!4d106.6361144!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11c5svclng",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.8148651,106.6341977,14z/data=!4m7!3m6!1s0x31752ea5f68db229:0xfbbe458831a368d0!8m2!3d10.7816023!4d106.6361144!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11c5svclng"
+    },
+    "Bánh Pía Sóc Trăng - Hải Sơn|209 Nguyễn Thị Nhỏ|": {
+      "lon": 106.6509671,
+      "lat": 10.7561849,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng+-+H%E1%BA%A3i+S%C6%A1n/@10.7561849,106.6149182,14z/data=!4m7!3m6!1s0x31752e8c9c4f11f3:0xacdce10d57179b23!8m2!3d10.7561849!4d106.6509671!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11c2lg1gl6",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng+-+H%E1%BA%A3i+S%C6%A1n/@10.7561849,106.6149182,14z/data=!4m7!3m6!1s0x31752e8c9c4f11f3:0xacdce10d57179b23!8m2!3d10.7561849!4d106.6509671!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11c2lg1gl6"
+    },
+    "Quán Bánh Pía Sóc Trăng|186E Phan Văn Trị|": {
+      "lon": 106.6958866,
+      "lat": 10.8101645,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Qu%C3%A1n+B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.8101645,106.6598377,14z/data=!4m7!3m6!1s0x317528c1c41c3f49:0x5acdfe151b8a6b1b!8m2!3d10.8101645!4d106.6958866!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3DgAQA!16s%2Fg%2F1pzry7wwn",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Qu%C3%A1n+B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.8101645,106.6598377,14z/data=!4m7!3m6!1s0x317528c1c41c3f49:0x5acdfe151b8a6b1b!8m2!3d10.8101645!4d106.6958866!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3DgAQA!16s%2Fg%2F1pzry7wwn"
+    },
+    "Tiệm Bánh Pía Sóc Trăng|57/13 D17|": {
+      "lon": 106.7855754,
+      "lat": 10.9012687,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Ti%E1%BB%87m+B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.9012687,106.7495265,14z/data=!4m7!3m6!1s0x3174d8eeff1e9ae1:0xe4e942cd3d983750!8m2!3d10.9012687!4d106.7855754!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11dxf0z3h0",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Ti%E1%BB%87m+B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.9012687,106.7495265,14z/data=!4m7!3m6!1s0x3174d8eeff1e9ae1:0xe4e942cd3d983750!8m2!3d10.9012687!4d106.7855754!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11dxf0z3h0"
+    },
+    "Bánh Pía Sóc Trăng|36a Đường 100|": {
+      "lon": 106.8007578,
+      "lat": 10.863502,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.8101645,106.6598377,14z/data=!4m7!3m6!1s0x3175275b8e2f69b1:0x9bcb6b4c77fb5182!8m2!3d10.863502!4d106.8007578!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11hm46kvtf",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+P%C3%ADa+S%C3%B3c+Tr%C4%83ng/@10.8101645,106.6598377,14z/data=!4m7!3m6!1s0x3175275b8e2f69b1:0x9bcb6b4c77fb5182!8m2!3d10.863502!4d106.8007578!15sCiZCw6FuaCBww61hIFPDs2MgVHLEg25nLCBI4buTIENow60gTWluaCIDiAEBWiciJWLDoW5oIHDDrWEgc8OzYyB0csSDbmcgaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11hm46kvtf"
+    },
+    "Kẹo Dừa Bến Tre Bà Hai Tỏ (cửa hàng đại diện)|7 Nguyễn Thị Tần|": {
+      "lon": 106.68513,
+      "lat": 10.748495,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/K%E1%BA%B9o+D%E1%BB%ABa+B%E1%BA%BFn+Tre+B%C3%A0+Hai+T%E1%BB%8F+(c%E1%BB%ADa+h%C3%A0ng+%C4%91%E1%BA%A1i+di%E1%BB%87n)/@10.7779712,106.6707241,14z/data=!4m7!3m6!1s0x31752fb845705cdd:0x5144ce5a6f82e2f3!8m2!3d10.748495!4d106.68513!15sCiVL4bq5byBk4burYSBC4bq_biBUcmUsIEjhu5MgQ2jDrSBNaW5okgEYY29uZmVjdGlvbmVyeV93aG9sZXNhbGVy4AEA!16s%2Fg%2F11h5qntygl",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/K%E1%BA%B9o+D%E1%BB%ABa+B%E1%BA%BFn+Tre+B%C3%A0+Hai+T%E1%BB%8F+(c%E1%BB%ADa+h%C3%A0ng+%C4%91%E1%BA%A1i+di%E1%BB%87n)/@10.7779712,106.6707241,14z/data=!4m7!3m6!1s0x31752fb845705cdd:0x5144ce5a6f82e2f3!8m2!3d10.748495!4d106.68513!15sCiVL4bq5byBk4burYSBC4bq_biBUcmUsIEjhu5MgQ2jDrSBNaW5okgEYY29uZmVjdGlvbmVyeV93aG9sZXNhbGVy4AEA!16s%2Fg%2F11h5qntygl"
+    },
+    "Kẹo Dừa Bến Tre Sài Gòn|93 Nguyễn Thái Bình|": {
+      "lon": 106.6996579,
+      "lat": 10.76898,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/K%E1%BA%B9o+D%E1%BB%ABa+B%E1%BA%BFn+Tre+S%C3%A0i+G%C3%B2n/@10.748495,106.6490811,14z/data=!4m7!3m6!1s0x31752f3f91477a2d:0xcf1d247e9c8eb8f1!8m2!3d10.76898!4d106.6996579!15sCiVL4bq5byBk4burYSBC4bq_biBUcmUsIEjhu5MgQ2jDrSBNaW5oWiYiJGvhurlvIGThu6thIGLhur9uIHRyZSBo4buTIGNow60gbWluaJIBC2NhbmR5X3N0b3Jl4AEA!16s%2Fg%2F11hz7jszgp",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/K%E1%BA%B9o+D%E1%BB%ABa+B%E1%BA%BFn+Tre+S%C3%A0i+G%C3%B2n/@10.748495,106.6490811,14z/data=!4m7!3m6!1s0x31752f3f91477a2d:0xcf1d247e9c8eb8f1!8m2!3d10.76898!4d106.6996579!15sCiVL4bq5byBk4burYSBC4bq_biBUcmUsIEjhu5MgQ2jDrSBNaW5oWiYiJGvhurlvIGThu6thIGLhur9uIHRyZSBo4buTIGNow60gbWluaJIBC2NhbmR5X3N0b3Jl4AEA!16s%2Fg%2F11hz7jszgp"
+    },
+    "Bánh Da Lợn Út Vân|29 Số 4|": {
+      "lon": 106.6580166,
+      "lat": 10.8473271,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+Da+L%E1%BB%A3n+%C3%9At+V%C3%A2n/@10.7655545,106.5667247,12z/data=!4m7!3m6!1s0x317529bcc7bf3f0d:0x4190df7ed67a1b65!8m2!3d10.8473271!4d106.6580166!15sCh5Cw6FuaCBkYSBs4bujbiwgSOG7kyBDaMOtIE1pbmhaHyIdYsOhbmggZGEgbOG7o24gaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUTFhWEZIY0RkUlJSQULgAQD6AQQIABBE!16s%2Fg%2F11j4svy0bl",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+Da+L%E1%BB%A3n+%C3%9At+V%C3%A2n/@10.7655545,106.5667247,12z/data=!4m7!3m6!1s0x317529bcc7bf3f0d:0x4190df7ed67a1b65!8m2!3d10.8473271!4d106.6580166!15sCh5Cw6FuaCBkYSBs4bujbiwgSOG7kyBDaMOtIE1pbmhaHyIdYsOhbmggZGEgbOG7o24gaOG7kyBjaMOtIG1pbmiSAQljYWtlX3Nob3CaASRDaGREU1VoTk1HOW5TMFZKUTBGblNVUTFhWEZIY0RkUlJSQULgAQD6AQQIABBE!16s%2Fg%2F11j4svy0bl"
+    },
+    "Quán A Muỗi - Bánh Su Bánh Da Lợn|287/72 Nguyễn Đình Chiểu|": {
+      "lon": 106.685159,
+      "lat": 10.7731069,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/Qu%C3%A1n+A+Mu%E1%BB%97i+-+B%C3%A1nh+Su+B%C3%A1nh+Da+L%E1%BB%A3n/@10.7655545,106.5667247,12z/data=!4m7!3m6!1s0x31752f23131658a1:0xc6061e338928945b!8m2!3d10.7731069!4d106.685159!15sCh5Cw6FuaCBkYSBs4bujbiwgSOG7kyBDaMOtIE1pbmhaHyIdYsOhbmggZGEgbOG7o24gaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11c5sxfv92",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/Qu%C3%A1n+A+Mu%E1%BB%97i+-+B%C3%A1nh+Su+B%C3%A1nh+Da+L%E1%BB%A3n/@10.7655545,106.5667247,12z/data=!4m7!3m6!1s0x31752f23131658a1:0xc6061e338928945b!8m2!3d10.7731069!4d106.685159!15sCh5Cw6FuaCBkYSBs4bujbiwgSOG7kyBDaMOtIE1pbmhaHyIdYsOhbmggZGEgbOG7o24gaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnngAQA!16s%2Fg%2F11c5sxfv92"
+    },
+    "Bánh Da Lợn Bé Lan|341/99C Lạc Long Quân|": {
+      "lon": 106.6393625,
+      "lat": 10.7699601,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+Da+L%E1%BB%A3n+B%C3%A9+Lan/@10.7655545,106.5667247,12z/data=!4m7!3m6!1s0x31752f00013139b7:0x794b5703f025d0d7!8m2!3d10.7699601!4d106.6393625!15sCh5Cw6FuaCBkYSBs4bujbiwgSOG7kyBDaMOtIE1pbmhaHyIdYsOhbmggZGEgbOG7o24gaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnmaASNDaFpEU1VoTk1HOW5TMFZKUTBGblRVUlJkMlpsY0dGQkVBReABAPoBBAgAEDY!16s%2Fg%2F11x7dl6gfg",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+Da+L%E1%BB%A3n+B%C3%A9+Lan/@10.7655545,106.5667247,12z/data=!4m7!3m6!1s0x31752f00013139b7:0x794b5703f025d0d7!8m2!3d10.7699601!4d106.6393625!15sCh5Cw6FuaCBkYSBs4bujbiwgSOG7kyBDaMOtIE1pbmhaHyIdYsOhbmggZGEgbOG7o24gaOG7kyBjaMOtIG1pbmiSAQZiYWtlcnmaASNDaFpEU1VoTk1HOW5TMFZKUTBGblRVUlJkMlpsY0dGQkVBReABAPoBBAgAEDY!16s%2Fg%2F11x7dl6gfg"
+    },
+    "Bánh Da Lợn - Quán Ăn Dì Mười|49 Nguyễn Cửu Vân|": {
+      "lon": 106.7080373,
+      "lat": 10.7953435,
+      "precision": "exact",
+      "ward": null,
+      "displayName": "supplied (exact): https://www.google.com/maps/place/B%C3%A1nh+Da+L%E1%BB%A3n+-+Qu%C3%A1n+%C4%82n+D%C3%AC+M%C6%B0%E1%BB%9Di/@10.7655545,106.5667247,12z/data=!4m7!3m6!1s0x317529bb1378c88f:0x63ea6369cdfbe570!8m2!3d10.7953435!4d106.7080373!15sCh5Cw6FuaCBkYSBs4bujbiwgSOG7kyBDaMOtIE1pbmhaHyIdYsOhbmggZGEgbOG7o24gaOG7kyBjaMOtIG1pbmiSARBzdXNoaV9yZXN0YXVyYW504AEA!16s%2Fg%2F11pcsxffdd",
+      "origin": "supplied",
+      "sourceRef": "https://www.google.com/maps/place/B%C3%A1nh+Da+L%E1%BB%A3n+-+Qu%C3%A1n+%C4%82n+D%C3%AC+M%C6%B0%E1%BB%9Di/@10.7655545,106.5667247,12z/data=!4m7!3m6!1s0x317529bb1378c88f:0x63ea6369cdfbe570!8m2!3d10.7953435!4d106.7080373!15sCh5Cw6FuaCBkYSBs4bujbiwgSOG7kyBDaMOtIE1pbmhaHyIdYsOhbmggZGEgbOG7o24gaOG7kyBjaMOtIG1pbmiSARBzdXNoaV9yZXN0YXVyYW504AEA!16s%2Fg%2F11pcsxffdd"
+    }
+  }
+}

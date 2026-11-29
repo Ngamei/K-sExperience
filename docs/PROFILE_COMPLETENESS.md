@@ -1,26 +1,26 @@
 # Business profile completeness
 
-Generated 2026-11-28 by `npm run data:profile-completeness` from the canonical data. Do not edit by hand. Machine-readable: `docs/profile-completeness.json`.
+Generated 2026-11-29 by `npm run data:profile-completeness` from the canonical data. Do not edit by hand. Machine-readable: `docs/profile-completeness.json`.
 
 **Targets** are the PO's proposed launch quality standard (2026-11-28) — target coverage, not measured coverage. **Current** is measured from the records; a field counts only if the record carries it. Real records only (no samples). ✅ meets target · 🟡 at least half way · 🔴 below half.
 
-**491 real establishments** (Food 439 · Coffee 9 · Bars 30 · Spa 6 · Sport 7). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 0; checked in the last 90 days: 100 %.
+**583 real establishments** (Food 531 · Coffee 9 · Bars 30 · Spa 6 · Sport 7). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 1; checked in the last 90 days: 100 %.
 
 ## Overall vs launch standard
 
 | Field | Target | Current | Count | |
 | --- | --- | --- | --- | --- |
-| Business name & category | 100 % | 100 % | 491/491 | ✅ |
-| Verified address | 100 % | 100 % | 491/491 | ✅ |
-| Validated location | 100 % | 19.6 % | 96/491 | 🔴 |
-| Operating status | 90 % | 40.9 % | 201/491 | 🔴 |
-| Phone or contact channel | 85 % | 3.7 % | 18/491 | 🔴 |
-| Opening hours | 80 % | 39.5 % | 194/491 | 🔴 |
-| Menu or service list | 80 % | 0 % | 0/491 | 🔴 |
-| Published prices | 70 % | 5.5 % | 27/491 | 🔴 |
-| Actual business photography | 50 % | 0.2 % | 1/491 | 🔴 |
-| ↳ of which phone number | — | 3.7 % | 18/491 | |
-| Source freshness (≤ 90 days) | — | 100 % | 491/491 | |
+| Business name & category | 100 % | 100 % | 583/583 | ✅ |
+| Verified address | 100 % | 100 % | 583/583 | ✅ |
+| Validated location | 100 % | 32.2 % | 188/583 | 🔴 |
+| Operating status | 90 % | 34.5 % | 201/583 | 🔴 |
+| Phone or contact channel | 85 % | 3.1 % | 18/583 | 🔴 |
+| Opening hours | 80 % | 33.3 % | 194/583 | 🔴 |
+| Menu or service list | 80 % | 0 % | 0/583 | 🔴 |
+| Published prices | 70 % | 4.6 % | 27/583 | 🔴 |
+| Actual business photography | 50 % | 0.2 % | 1/583 | 🔴 |
+| ↳ of which phone number | — | 3.1 % | 18/583 | |
+| Source freshness (≤ 90 days) | — | 100 % | 583/583 | |
 
 ## By research area
 
@@ -28,13 +28,13 @@ Areas follow the PO's research split. An establishment is counted in the first a
 
 | Area | Owner | Profiles | Launch-ready | Name | Address | Pin | Status | Contact | Hours | Menu | Prices | Photo | Phone | ≤ 90 d |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Thảo Điền & An Phú | ChatGPT | 8 | 0 | 100 % | 100 % | 12.5 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| Thảo Điền & An Phú | ChatGPT | 10 | 0 | 100 % | 100 % | 30 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Sala & Thủ Thiêm | ChatGPT | 2 | 0 | 100 % | 100 % | 50 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| Q7 & Phú Mỹ Hưng | ChatGPT | 33 | 0 | 100 % | 100 % | 21.2 % | 33.3 % | 0 % | 33.3 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| Q7 & Phú Mỹ Hưng | ChatGPT | 35 | 0 | 100 % | 100 % | 25.7 % | 31.4 % | 0 % | 31.4 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Q1 & Q3 | Claude Code | 169 | 0 | 100 % | 100 % | 25.4 % | 44.4 % | 8.9 % | 41.4 % | 0 % | 13.6 % | 0.6 % | 8.9 % | 100 % |
 | Phú Nhuận & Bình Thạnh | Claude Code | 28 | 0 | 100 % | 100 % | 0 % | 50 % | 10.7 % | 42.9 % | 0 % | 14.3 % | 0 % | 10.7 % | 100 % |
 | Other districts | unassigned | 221 | 0 | 100 % | 100 % | 14.9 % | 45.7 % | 0 % | 45.7 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| District not in address | unassigned | 30 | 0 | 100 % | 100 % | 36.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| District not in address | unassigned | 118 | 0 | 100 % | 100 % | 83.9 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 
 Columns: Name = Business name & category (target 100 %) · Address = Verified address (target 100 %) · Pin = Validated location (target 100 %) · Status = Operating status (target 90 %) · Contact = Phone or contact channel (target 85 %) · Hours = Opening hours (target 80 %) · Menu = Menu or service list (target 80 %) · Prices = Published prices (target 70 %) · Photo = Actual business photography (target 50 %).
 
@@ -42,7 +42,7 @@ Columns: Name = Business name & category (target 100 %) · Address = Verified ad
 
 | Experience | Profiles | Launch-ready | Name | Address | Pin | Status | Contact | Hours | Menu | Prices | Photo |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| food | 439 | 0 | 100 % | 100 % | 17.5 % | 45.3 % | 4.1 % | 44.2 % | 0 % | 6.2 % | 0.2 % |
+| food | 531 | 0 | 100 % | 100 % | 31.8 % | 37.5 % | 3.4 % | 36.5 % | 0 % | 5.1 % | 0.2 % |
 | coffee | 9 | 0 | 100 % | 100 % | 33.3 % | 11.1 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | bars | 30 | 0 | 100 % | 100 % | 46.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | spa | 6 | 0 | 100 % | 100 % | 0 % | 16.7 % | 0 % | 0 % | 0 % | 0 % | 0 % |
@@ -66,7 +66,7 @@ Columns: Name = Business name & category (target 100 %) · Address = Verified ad
 
 Existing profiles first (PO: enrich before adding). Ordered by number of linked dishes/items, then most missing fields. Full lists in the JSON.
 
-### Thảo Điền & An Phú — ChatGPT (8 profiles missing fields)
+### Thảo Điền & An Phú — ChatGPT (10 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |
@@ -78,6 +78,8 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Tiệm Bia Gà – Thảo Điền (`tiem-bia-ga-thao-dien-26b-xuan-thuy`) | bars | 1 | location, status, contact, hours, menu, prices |
 | UFiTU Pilates+ (Thảo Điền) (`ufitu-pilates-thao-dien-3-38-quoc-huong`) | sport | 1 | location, status, contact, hours, menu, prices |
 | BiaCraft – Thảo Điền (`biacraft-thao-dien-90-xuan-thuy`) | bars | 1 | status, contact, hours, menu, prices |
+| Phở gà Hà Nội 35K - Thảo Điền (`pho-ga-ha-noi-35k-thao-dien-1-duong-so-49b`) | food | 1 | status, contact, hours, menu, prices |
+| Phở Gà Hà Nội - T3 Thảo Điền (`pho-ga-ha-noi-t3-thao-dien-40-2-d10`) | food | 1 | status, contact, hours, menu, prices |
 
 ### Sala & Thủ Thiêm — ChatGPT (2 profiles missing fields)
 
@@ -86,7 +88,7 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Pasteur Street Craft Beer – Metropole (`pasteur-street-craft-beer-metropole-20-nguyen-thien-thanh`) | bars | 1 | location, status, contact, hours, menu, prices |
 | Pasteur Street Craft Beer – Sala (`pasteur-street-craft-beer-sala-74-nguyen-co-thach`) | bars | 1 | status, contact, hours, menu, prices |
 
-### Q7 & Phú Mỹ Hưng — ChatGPT (33 profiles missing fields)
+### Q7 & Phú Mỹ Hưng — ChatGPT (35 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |

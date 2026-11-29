@@ -152,6 +152,13 @@ Screenshots: `docs/screenshots/settings-admin/after-membership-*.png`, `after-ad
 _Run date: 2026-11-28 (re-run after PO decisions D55–D58: mobile nav, soft meal time, pastel themes, research exchange) · Branch `claude/trusting-clarke-44sf7b` · Environment: Linux cloud container, Node 22.23.5, npm 10.9.9,
 headless Chromium (Playwright 1.63) with SwiftShader WebGL._ The exact commit is the branch head that contains this file.
 
+## 2026-11-29 · PO-GMAPS-002 (Google Maps venues for 24 dishes)
+
+- Input: `ks-google-maps-24-dishes-venues.csv` (150 rows, PO upload). 150/150 share links resolved (name + exact pin); names match; all pins in HCMC. Imported source-listed rows only: 92 (skipped 1 temporarily closed, 12 without a house number; 45 review-only candidates not imported). 4 same-alley neighbours of existing venues marked `confirmDistinct`.
+- `npm run intake` dry run 92 accepted / 0 rejected; `--apply` OK. Venues 439 → 531; links 444 → 536; dishes ≥ 5 venues 19 → 28.
+- Test fix: `e2e/priority-journey.spec.ts` used Kẹo cu đơ Hà Tĩnh as its "no HCMC venue" example; it now has 3 venues, so the test picks a no-venue dish from the data (`dishWithoutVenue` in `e2e/helpers.ts`).
+- `npm run qa` → **exit 0**: vitest 29 files / 221 tests, e2e 125, e2e-auth 62, e2e-modules 62. `npm run test:db` → ALL DB TESTS PASSED (parity 180 dishes / 583 establishments / 536 links).
+
 ## 2026-11-28 · Master catalogue +42 dishes (GPT-CAT-001/002/003), CC-FOOD-012
 
 - `npm run intake -- … --apply` for GPT-CAT-001 (2), 002 (20), 003 (20): matched 0, added 42, kept 138, orphan links 0 → 180 dishes. CC-FOOD-012: 2 accepted / 4 rejected (pins).

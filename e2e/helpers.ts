@@ -9,6 +9,18 @@ export const DISH_COUNT = catalogue.dishes.length;
 const provincesRaw = readData("provinces.json");
 const provinces = (Array.isArray(provincesRaw) ? provincesRaw : provincesRaw.provinces) as { id: string; nameVi: string }[];
 const usedProvinces = new Set(catalogue.dishes.flatMap((d) => d.origins.map((o) => o.provinceId)));
+type CatDish = { id: string; nameVi: string; category: string; regionIds: string[]; origins: { provinceId?: string; role?: string }[] };
+const restaurantsData = readData("hcmc-restaurants.json").restaurants as { id: string; isSample?: boolean }[];
+const realVenue = new Set(restaurantsData.filter((r) => !r.isSample).map((r) => r.id));
+const linksData = readData("dish-restaurant-mapping.json").links as { dishId: string; restaurantId: string; status: string }[];
+const dishesWithVenue = new Set(linksData.filter((l) => l.status !== "candidate" && realVenue.has(l.restaurantId)).map((l) => l.dishId));
+/** A dish of this region + category that has no real HCMC venue yet (data-driven, so venue imports do not break tests). */
+export function dishWithoutVenue(regionId: string, category: string) {
+  const d = (catalogue.dishes as unknown as CatDish[]).find((x) => x.regionIds.includes(regionId) && x.category === category && !dishesWithVenue.has(x.id));
+  if (!d) throw new Error(`no ${category} dish from ${regionId} without a venue — pick another region/category for this test`);
+  const prov = provinces.find((p) => p.id === (d.origins.find((o) => o.role === "primary") ?? d.origins[0])?.provinceId);
+  return { id: d.id, nameVi: d.nameVi, provinceVi: prov?.nameVi };
+}
 /** Provinces no dish names as an origin (Admin → Quality → Review). */
 export const PROVINCES_WITHOUT_DISHES = provinces.filter((p) => !usedProvinces.has(p.id)).map((p) => p.nameVi);
 
