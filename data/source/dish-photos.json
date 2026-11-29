@@ -7,7 +7,7 @@
       "nem-chua-thanh-hoa": "photo taken in Laos",
       "bun-nuoc-leo-soc-trang": "photo is a bún bò Huế variation — earlier candidate; replaced 2026-11-29 by a verified photo",
       "hu-tieu-my-tho": "photo content unclear — earlier candidate; replaced 2026-11-29 by a verified photo",
-      "banh-flan": "generic baked custard",
+      "banh-flan": "generic baked custard — earlier candidate; replaced 2026-11-29 by a verified photo",
       "thang-co": "uploader unsure of dish — earlier candidate; replaced 2026-11-29 by a verified photo",
       "banh-canh-ghe-vung-tau": "Commons photos show bánh canh cua (crab), not ghẹ Vũng Tàu",
       "bun-cha-ca-da-nang": "Commons bún chả cá photos name no city — earlier candidate; replaced 2026-11-29 by a verified photo",
@@ -17,7 +17,7 @@
       "banh-mi-hoi-an": "Commons photo shows the Bánh Mì Phượng shop, not the sandwich"
     },
     "added20261128": "2026-11-28: 4 photos (bánh mì que Hải Phòng, bánh tráng nướng Đà Lạt, hủ tiếu Mỹ Tho, phở gà Hà Nội) chosen from Commons dish categories because their title/description names the exact dish and place; licence/author from the Commons API. Visual check pending (image hosts blocked/rate-limited from the cloud sandbox) — PO to confirm on the live dish pages.",
-    "added20261129": "2026-11-29: 36 photos from the PO-commissioned package ks-vietnamese-food-photography-131 (38 accepted of 131). Self-hosted under public/images/dishes/ (cropped 4:3, sRGB WebP 1200×900; ShareAlike licences kept, modification stated in the credit). Licence and author of all 36 re-checked against the Commons API on 2026-11-29: 0 mismatches. Visually checked by Claude Code. Held: thit-kho-trung (Flickr page not reachable from the sandbox — CC BY 2.0 not independently verified); banh-flan (Pexels page not reachable from the sandbox — Pexels License not independently verified; earlier Commons candidate was rejected as generic baked custard)."
+    "added20261129": "2026-11-29: 36 photos from the PO-commissioned package ks-vietnamese-food-photography-131 (38 accepted of 131). Self-hosted under public/images/dishes/ (cropped 4:3, sRGB WebP 1200×900; ShareAlike licences kept, modification stated in the credit). Licence and author of all 36 re-checked against the Commons API on 2026-11-29: 0 mismatches. Visually checked by Claude Code. Held: thit-kho-trung (Flickr page not reachable from the sandbox — CC BY 2.0 not independently verified); banh-flan (Pexels page not reachable from the sandbox — Pexels License not independently verified; earlier Commons candidate was rejected as generic baked custard). Update 2026-11-29: the 2 held photos (thịt kho trứng — Flickr CC BY 2.0; bánh flan — Pexels License) were added after the PO checked both source pages in a browser and confirmed the licences and the bánh flan style."
   },
   "photos": {
     "pho-bo-ha-noi": [
@@ -698,6 +698,22 @@
         "credit": "Vietcuongdao / Wikimedia Commons (cropped to 4:3, converted to WebP)",
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A1_Tai_T%C6%B0%E1%BB%A3ng_chi%C3%AAn_x%C3%B9.jpg"
+      }
+    ],
+    "thit-kho-trung": [
+      {
+        "url": "/images/dishes/thit-kho-trung.webp",
+        "credit": "Huyzee Vu / Flickr (cropped to 4:3, converted to WebP)",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://www.flickr.com/photos/142284085@N06/40779385193/"
+      }
+    ],
+    "banh-flan": [
+      {
+        "url": "/images/dishes/banh-flan.webp",
+        "credit": "Võ Văn Tiến / Pexels (cropped to 4:3, converted to WebP)",
+        "license": "Pexels License",
+        "sourceUrl": "https://www.pexels.com/photo/delicious-vietnamese-flan-with-caramel-sauce-29819833/"
       }
     ]
   }
