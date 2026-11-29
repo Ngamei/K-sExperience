@@ -1,5 +1,17 @@
 # QA report
 
+## D89 — dish photos from PO package PHOTOS-131 (2026-11-29, branch `claude/dish-photos-131`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | Licence + author of all 36 Commons photos vs the Commons API (`extmetadata`) | ✅ 36/36 match |
+| 2 | Visual check of all 38 accepted images (contact sheet) | ✅ each shows the named dish; 2 held for licence verification (Flickr, Pexels unreachable) |
+| 3 | `npm run data:dish-photos` | ✅ 36 dishes gained a photo (85/180); diff = photo fields only |
+| 4 | `npm run qa` | ✅ typecheck, lint (1 pre-existing warning), 221 unit/integration tests, build, e2e 125 passed + 1 skipped, auth e2e 62, modules e2e 62 |
+| 5 | `npm run test:db` | ✅ ALL DB TESTS PASSED |
+
+New tests: `tests/unit/dish-photos.test.ts` (non-destructive attach), `tests/integration/dish-photos.test.ts` (every photo credited/licensed/sourced; self-hosted files exist, WebP, < 600 KB), `e2e/dish-photos.spec.ts` (photo loads on the dish page with credit + licence link). `e2e/venue-photos.spec.ts` fixture now clears bánh khoái's new dish photo so the icon-fallback path stays tested.
+
 ## Sprint 4 — launch readiness (2026-11-28, branch `claude/k-experience-priorities-iy63kn`)
 
 Scope: menu unlocks + default Plus + Founding Member (0016), report incorrect information (0017), CC-ENRICH-Q1Q3PNBT-001 (52 venues), profile completeness dashboard; merged with `origin/main` @ `cdb070a`. Environment: Linux cloud container, headless Chromium, local PostgreSQL 16 + PostGIS 3. Run step by step (equivalent to `npm run qa` + `npm run test:db`).

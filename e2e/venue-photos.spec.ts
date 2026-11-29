@@ -15,6 +15,8 @@ async function injectVenuePhoto(page: Page) {
   await page.route("**/data/food.json", async (route) => {
     const res = await route.fetch();
     const data = await res.json();
+    // Keep the "no generic dish photo → icon" path under test even after the catalogue gains a bánh khoái photo (D89).
+    for (const d of data.dishes) if (d.id === "banh-khoai") d.photos = [];
     for (const l of data.links) {
       if (l.dishId === "banh-khoai" && l.restaurantId === VENUE)
         l.photo = { url: VENUE_PHOTO, kind: "venue-specific", sourceUrl: "https://img.test/post", attribution: "Test fixture", license: "Test fixture", lastCheckedAt: "2026-11-27" };
@@ -36,7 +38,7 @@ test("venue-specific photo is shown on its own dish; other venues fall back to t
   await expect(own.getByTestId("venue-thumb")).toHaveAttribute("data-kind", "venue-specific");
   await expect(own.getByTestId("venue-thumb-img")).toHaveAttribute("src", VENUE_PHOTO);
   await expect(own.getByTestId("venue-photo-credit")).toContainText("Photo of this dish at this venue");
-  // Bánh khoái has no generic photo, so the other venues keep the icon.
+  // Bánh khoái's generic photo is removed by the fixture, so the other venues keep the icon.
   const others = page.locator(`[data-testid="venue-row"]:not([data-venue-id="${VENUE}"])`);
   expect(await others.count()).toBeGreaterThan(0);
   for (const r of await others.all()) {
