@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "targets": [
     {
       "key": "nameCategory",
@@ -70,31 +70,31 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 491,
+    "total": 583,
     "fields": {
       "nameCategory": {
-        "count": 491,
+        "count": 583,
         "pct": 100
       },
       "address": {
-        "count": 491,
+        "count": 583,
         "pct": 100
       },
       "location": {
-        "count": 96,
-        "pct": 19.6
+        "count": 188,
+        "pct": 32.2
       },
       "status": {
         "count": 201,
-        "pct": 40.9
+        "pct": 34.5
       },
       "contact": {
         "count": 18,
-        "pct": 3.7
+        "pct": 3.1
       },
       "hours": {
         "count": 194,
-        "pct": 39.5
+        "pct": 33.3
       },
       "menu": {
         "count": 0,
@@ -102,7 +102,7 @@
       },
       "prices": {
         "count": 27,
-        "pct": 5.5
+        "pct": 4.6
       },
       "photo": {
         "count": 1,
@@ -110,15 +110,15 @@
       },
       "phone": {
         "count": 18,
-        "pct": 3.7
+        "pct": 3.1
       },
       "fresh90": {
-        "count": 491,
+        "count": 583,
         "pct": 100
       }
     },
     "launchReady": 0,
-    "medianAgeDays": 0
+    "medianAgeDays": 1
   },
   "byArea": [
     {
@@ -126,19 +126,19 @@
       "label": "Thảo Điền & An Phú",
       "owner": "ChatGPT",
       "rule": "inside the Thảo Điền or An Phú – An Khánh polygon",
-      "total": 8,
+      "total": 10,
       "fields": {
         "nameCategory": {
-          "count": 8,
+          "count": 10,
           "pct": 100
         },
         "address": {
-          "count": 8,
+          "count": 10,
           "pct": 100
         },
         "location": {
-          "count": 1,
-          "pct": 12.5
+          "count": 3,
+          "pct": 30
         },
         "status": {
           "count": 0,
@@ -169,12 +169,12 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 8,
+          "count": 10,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     },
     {
       "id": "sala-thu-thiem",
@@ -229,30 +229,30 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     },
     {
       "id": "q7-phu-my-hung",
       "label": "Q7 & Phú Mỹ Hưng",
       "owner": "ChatGPT",
       "rule": "inside the Phú Mỹ Hưng polygon or address in former Quận 7",
-      "total": 33,
+      "total": 35,
       "fields": {
         "nameCategory": {
-          "count": 33,
+          "count": 35,
           "pct": 100
         },
         "address": {
-          "count": 33,
+          "count": 35,
           "pct": 100
         },
         "location": {
-          "count": 7,
-          "pct": 21.2
+          "count": 9,
+          "pct": 25.7
         },
         "status": {
           "count": 11,
-          "pct": 33.3
+          "pct": 31.4
         },
         "contact": {
           "count": 0,
@@ -260,7 +260,7 @@
         },
         "hours": {
           "count": 11,
-          "pct": 33.3
+          "pct": 31.4
         },
         "menu": {
           "count": 0,
@@ -279,12 +279,12 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 33,
+          "count": 35,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     },
     {
       "id": "q1-q3",
@@ -339,7 +339,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     },
     {
       "id": "phu-nhuan-binh-thanh",
@@ -394,7 +394,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     },
     {
       "id": "other",
@@ -449,26 +449,26 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     },
     {
       "id": "unknown",
       "label": "District not in address",
       "owner": "unassigned",
       "rule": "address omits the district (pin-only)",
-      "total": 30,
+      "total": 118,
       "fields": {
         "nameCategory": {
-          "count": 30,
+          "count": 118,
           "pct": 100
         },
         "address": {
-          "count": 30,
+          "count": 118,
           "pct": 100
         },
         "location": {
-          "count": 11,
-          "pct": 36.7
+          "count": 99,
+          "pct": 83.9
         },
         "status": {
           "count": 0,
@@ -499,7 +499,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 30,
+          "count": 118,
           "pct": 100
         }
       },
@@ -510,31 +510,31 @@
   "byExperience": [
     {
       "experience": "food",
-      "total": 439,
+      "total": 531,
       "fields": {
         "nameCategory": {
-          "count": 439,
+          "count": 531,
           "pct": 100
         },
         "address": {
-          "count": 439,
+          "count": 531,
           "pct": 100
         },
         "location": {
-          "count": 77,
-          "pct": 17.5
+          "count": 169,
+          "pct": 31.8
         },
         "status": {
           "count": 199,
-          "pct": 45.3
+          "pct": 37.5
         },
         "contact": {
           "count": 18,
-          "pct": 4.1
+          "pct": 3.4
         },
         "hours": {
           "count": 194,
-          "pct": 44.2
+          "pct": 36.5
         },
         "menu": {
           "count": 0,
@@ -542,7 +542,7 @@
         },
         "prices": {
           "count": 27,
-          "pct": 6.2
+          "pct": 5.1
         },
         "photo": {
           "count": 1,
@@ -550,15 +550,15 @@
         },
         "phone": {
           "count": 18,
-          "pct": 4.1
+          "pct": 3.4
         },
         "fresh90": {
-          "count": 439,
+          "count": 531,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     },
     {
       "experience": "coffee",
@@ -610,7 +610,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "experience": "bars",
@@ -662,7 +662,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     },
     {
       "experience": "spa",
@@ -714,7 +714,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "experience": "sport",
@@ -766,7 +766,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     }
   ],
   "worklist": [
@@ -876,6 +876,32 @@
           "id": "biacraft-thao-dien-90-xuan-thuy",
           "experience": "bars",
           "name": "BiaCraft – Thảo Điền",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pho-ga-ha-noi-35k-thao-dien-1-duong-so-49b",
+          "experience": "food",
+          "name": "Phở gà Hà Nội 35K - Thảo Điền",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pho-ga-ha-noi-t3-thao-dien-40-2-d10",
+          "experience": "food",
+          "name": "Phở Gà Hà Nội - T3 Thảo Điền",
           "links": 1,
           "missing": [
             "status",
@@ -1169,6 +1195,32 @@
           "links": 1,
           "missing": [
             "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "cha-ca-ha-noi-pho-33-so-10",
+          "experience": "food",
+          "name": "Chả Cá Hà Nội Phố",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "cha-ca-la-vong-131-pham-thai-buong",
+          "experience": "food",
+          "name": "Chả Cá Lã Vọng",
+          "links": 1,
+          "missing": [
             "status",
             "contact",
             "hours",

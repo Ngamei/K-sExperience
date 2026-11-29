@@ -38,3 +38,6 @@
 {"at":"2026-11-28T15:49:47.985Z","batchId":"GPT-CAT-003","action":"apply","result":"ok","accepted":20,"rejected":0,"warnings":0,"file":"research-exchange/inbox/GPT-CAT-003.json"}
 {"at":"2026-11-28T15:57:01.268Z","batchId":"CC-FOOD-012","action":"dry-run","result":"ok","accepted":2,"rejected":4,"warnings":1,"file":"research-exchange/inbox/CC-FOOD-012.json"}
 {"at":"2026-11-28T15:57:07.310Z","batchId":"CC-FOOD-012","action":"apply","result":"ok","accepted":2,"rejected":4,"warnings":1,"file":"research-exchange/inbox/CC-FOOD-012.json"}
+{"at":"2026-11-29T03:42:54.679Z","batchId":"PO-GMAPS-002","action":"dry-run","result":"ok","accepted":88,"rejected":4,"warnings":1,"file":"research-exchange/inbox/PO-GMAPS-002.json"}
+{"at":"2026-11-29T03:43:12.128Z","batchId":"PO-GMAPS-002","action":"dry-run","result":"ok","accepted":92,"rejected":0,"warnings":0,"file":"research-exchange/inbox/PO-GMAPS-002.json"}
+{"at":"2026-11-29T03:43:20.902Z","batchId":"PO-GMAPS-002","action":"apply","result":"ok","accepted":92,"rejected":0,"warnings":1,"file":"research-exchange/inbox/PO-GMAPS-002.json"}

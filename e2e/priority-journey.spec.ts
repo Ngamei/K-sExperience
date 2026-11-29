@@ -3,7 +3,7 @@
  * Explore Vietnam → filter by region and Savory/Sweet/Snack → dish detail → HCMC-only availability → Settings.
  */
 import { expect, test } from "@playwright/test";
-import { enableSamples, isMobile, visible, waitForIdle, waitForMap } from "./helpers";
+import { dishWithoutVenue, enableSamples, isMobile, visible, waitForIdle, waitForMap } from "./helpers";
 
 test("priority journey: explore → region + category → dish → HCMC availability → settings", async ({ page }) => {
   // The culinary map is the home page.
@@ -33,12 +33,13 @@ test("priority journey: explore → region + category → dish → HCMC availabi
   await expect(cards).toHaveCount(n);
   for (const c of await cards.all()) await expect(c).toContainText("Sweet");
 
-  // Open a dish from the filtered list
-  const target = cards.filter({ hasText: "Kẹo cu đơ Hà Tĩnh" });
+  // Open a dish from the filtered list — one that still has no real HCMC venue (picked from the data)
+  const pick = dishWithoutVenue("bac-trung-bo", "sweet");
+  const target = cards.filter({ hasText: pick.nameVi });
   await target.click();
-  await expect(page).toHaveURL(/\/dishes\/keo-cu-do-ha-tinh\/?$/);
-  await expect(page.getByTestId("dish-title")).toHaveText("Kẹo cu đơ Hà Tĩnh");
-  await expect(page.getByTestId("origin-block")).toContainText("Hà Tĩnh");
+  await expect(page).toHaveURL(new RegExp(`/dishes/${pick.id}/?$`));
+  await expect(page.getByTestId("dish-title")).toHaveText(pick.nameVi);
+  if (pick.provinceVi) await expect(page.getByTestId("origin-block")).toContainText(pick.provinceVi);
   await expect(page.getByTestId("verification-status")).toHaveText(/not yet verified/i);
 
   // HCMC-only availability: no real venues are verified → honest "none found", samples hidden by default
