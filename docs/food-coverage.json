@@ -10,8 +10,8 @@
   },
   "rules": "distinct non-sample venues inside the HCMC boundary with a public link (status ≠ candidate, ≠ temporarily-unavailable); buckets 0 · 1-4 · 5+",
   "reconciliation": {
-    "dishes": 180,
-    "bucketSum": 180,
+    "dishes": 181,
+    "bucketSum": 181,
     "dishesWithVenue": 60,
     "realVenues": 530,
     "realVenuesOutsideHcmc": 0,
@@ -23,7 +23,7 @@
     "ok": true
   },
   "buckets": {
-    "0": 120,
+    "0": 121,
     "1-4": 32,
     "5+": 28
   },
@@ -798,8 +798,8 @@
     },
     {
       "id": "banh-troi-banh-chay",
-      "nameVi": "Bánh trôi bánh chay",
-      "nameEn": "Floating rice dumplings",
+      "nameVi": "Bánh chay",
+      "nameEn": "Mung bean rice dumplings in syrup",
       "dishType": "dessert",
       "prominence": 3,
       "lunch": false,
@@ -3717,6 +3717,24 @@
       "nameVi": "Gỏi cà đắng",
       "nameEn": "Bitter eggplant salad",
       "dishType": "salad",
+      "prominence": 3,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "banh-troi",
+      "nameVi": "Bánh trôi",
+      "nameEn": "Floating rice balls",
+      "dishType": "dessert",
       "prominence": 3,
       "lunch": false,
       "venues": 0,

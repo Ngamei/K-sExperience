@@ -1125,6 +1125,24 @@
         "report": "research-exchange/reports/PO-GMAPS-002.md"
       },
       "updatedAt": "2026-11-29"
+    },
+    {
+      "batchId": "CC-CAT-001",
+      "experience": "food",
+      "kind": "catalogue",
+      "scope": "PO correction (2026-11-29): 'Bánh trôi bánh chay' is two dishes. The existing id banh-troi-banh-chay is kept (saved item",
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [],
+      "importStatus": "imported 2026-11-29 (2 venues)",
+      "validation": {
+        "at": "2026-11-29",
+        "accepted": 2,
+        "rejected": 0,
+        "warnings": 0,
+        "report": "research-exchange/reports/CC-CAT-001.md"
+      },
+      "updatedAt": "2026-11-29"
     }
   ]
 }

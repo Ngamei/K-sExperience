@@ -16,7 +16,7 @@ bun-oc-ha-noi,Bún ốc Hà Nội,Hanoi snail noodle soup,,,savory,noodle-soup,h
 xoi-xeo,Xôi xéo,Turmeric sticky rice with mung bean,,,savory,rice,ha-noi,breakfast,contains-egg|vegetarian-version-common,seed-unverified,seed
 banh-tom-ho-tay,Bánh tôm Hồ Tây,West Lake shrimp fritters,,,snack,fried,ha-noi,afternoon,contains-seafood,seed-unverified,seed
 com-lang-vong,Cốm làng Vòng,Vòng village green rice flakes,,,snack,confection,ha-noi,afternoon,vegan,seed-unverified,seed
-banh-troi-banh-chay,Bánh trôi bánh chay,Floating rice dumplings,,,sweet,dessert,ha-noi|region:mien-bac,afternoon,vegan,seed-unverified,seed
+banh-troi-banh-chay,Bánh chay,Mung bean rice dumplings in syrup,,,sweet,dessert,ha-noi,afternoon,vegan,seed-unverified,master
 o-mai-hang-duong,Ô mai Hàng Đường,Hanoi preserved fruits,,,snack,confection,ha-noi,afternoon,vegan,seed-unverified,seed
 banh-khuc,Bánh khúc,Cudweed sticky rice cake,,,snack,banh,ha-noi|region:mien-bac,breakfast|late-night,contains-pork,seed-unverified,seed
 banh-da-cua-hai-phong,Bánh đa cua Hải Phòng,Hải Phòng crab noodle soup,,,savory,noodle-soup,hai-phong,breakfast|lunch,contains-seafood|contains-pork,seed-unverified,seed
@@ -179,3 +179,4 @@ ca-chim-sot-nam-linh-chi,Cá chim sốt nấm linh chi,Pomfret with mushroom sau
 canh-bo-nau-khe,Canh bò nấu khế,Beef and starfruit soup,,,savory,soup,region:dong-nam-bo,,,pending-review,master
 nham-tram,Nham trám,Black olive salad,,,savory,salad,thai-nguyen,,,pending-review,master
 goi-ca-dang,Gỏi cà đắng,Bitter eggplant salad,,,savory,salad,dak-nong,,,pending-review,master
+banh-troi,Bánh trôi,Floating rice balls,,,sweet,dessert,ha-noi,afternoon,vegan,seed-unverified,master
