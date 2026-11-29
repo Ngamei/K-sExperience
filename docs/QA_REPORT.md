@@ -1,5 +1,22 @@
 # QA report
 
+## Sprint 5 stream A — trust and privacy fixes (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+Scope: QA findings KEX-01 (migration 0018, D91), KEX-03 (D92), KEX-08, KEX-10, KEX-11, KEX-13 from the 29 Nov production QA; base `main` @ `a5903fd` (unchanged at PR time). Environment: Linux cloud container, headless Chromium (Playwright 1.63), local PostgreSQL 16 + PostGIS 3.
+
+| # | Command | Result |
+| --- | --- | --- |
+| 1 | `npm run qa` | typecheck ✅ · lint ✅ (1 pre-existing warning) · 225 unit/integration ✅ · build ✅ · e2e 129 passed + 1 skipped ✅ · auth e2e 62 ✅ · modules e2e **62 passed, 2 failed** — the new KEX-08 Coffee test counted cards before the data loaded (test bug, not app) |
+| 2 | fixed the test (wait for the first card), `npx playwright test -c playwright.modules.config.ts` | ✅ 64 passed (desktop + mobile) |
+| 3 | `npm run test:db` | ✅ ALL DB TESTS PASSED, incl. 5 new KEX-01 checks |
+| 4 | KEX-01 negative control: `test:db` with 0018 removed | ✅ fails (`my_member_tier()` missing) — the tests detect the leak |
+
+New tests: `tests/db/rls.sql` (0018: uid-taking lookups not executable by API roles; no uuid-taking SECURITY DEFINER function executable; member cannot read another member's tier/limit/stored tier; caller-bound functions answer for the caller; guests denied) · `tests/unit/info-report.test.ts` (no anonymity promise EN/VI) · `tests/unit/what-to-eat.test.ts` (KEX-03 one peanut semantic, no "fits", status on every card; KEX-11 VI reasons) · `tests/unit/engine.test.ts` (KEX-08 three empty cases on real Coffee data) · `e2e/what-to-eat.spec.ts` (KEX-03 cards, KEX-10 focus return for filter sheet + report dialog, KEX-11 VI chips + Passport) · `e2e-auth/info-reports.spec.ts` (guest vs signed-in hint) · `e2e-modules/coffee.spec.ts` (Wi-Fi 0/9 → "not recorded", clear filters).
+
+Local harness change: `supabase/local/grants.sql` no longer runs `grant execute on all functions … to authenticated` after the migrations (it silently undid their REVOKEs); `supabase-stubs.sql` sets Supabase's default function privileges before the migrations instead. The full DB suite still passes under the stricter harness.
+
+Not verified here: 0018 on hosted Supabase (applies on merge to `main`; runbook check in `docs/STAGING_RUNBOOK.md`); KEX-01 retest by Codex in the role matrix (S5-B4).
+
 ## D89 — dish photos from PO package PHOTOS-131 (2026-11-29, branch `claude/dish-photos-131`)
 
 | # | Check | Result |

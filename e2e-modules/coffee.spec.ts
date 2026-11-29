@@ -130,6 +130,7 @@ test("an empty module dataset shows honest empty states", async ({ page }) => {
 
 test("KEX-08: a filter with no recorded evidence is not reported as 'none in Ho Chi Minh City'", async ({ page }) => {
   await page.goto("/coffee/nearby/");
+  await page.getByTestId("establishment-card").first().waitFor(); // count() does not wait for the data to load
   const total = await page.getByTestId("establishment-card").count();
   expect(total).toBeGreaterThan(0);
   await page.getByTestId("est-chip-wifi-yes").click();
