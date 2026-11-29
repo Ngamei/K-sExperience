@@ -3,20 +3,21 @@
     "note": "Freely-licensed dish photographs on Wikimedia Commons, curated by hand so each image shows the named dish (mismatches rejected). Licence and author retrieved from the Commons API on 2026-11-27. Images are loaded from Commons at runtime (Special:FilePath, 960px); the app falls back to the illustration if a photo cannot load.",
     "source": "https://commons.wikimedia.org",
     "rejected": {
-      "khau-nhuc": "photo is Hong Kong Hakka kau yuk",
+      "khau-nhuc": "photo is Hong Kong Hakka kau yuk — earlier candidate; replaced 2026-11-29 by a verified photo",
       "nem-chua-thanh-hoa": "photo taken in Laos",
-      "bun-nuoc-leo-soc-trang": "photo is a bún bò Huế variation",
-      "hu-tieu-my-tho": "photo content unclear",
+      "bun-nuoc-leo-soc-trang": "photo is a bún bò Huế variation — earlier candidate; replaced 2026-11-29 by a verified photo",
+      "hu-tieu-my-tho": "photo content unclear — earlier candidate; replaced 2026-11-29 by a verified photo",
       "banh-flan": "generic baked custard",
-      "thang-co": "uploader unsure of dish",
+      "thang-co": "uploader unsure of dish — earlier candidate; replaced 2026-11-29 by a verified photo",
       "banh-canh-ghe-vung-tau": "Commons photos show bánh canh cua (crab), not ghẹ Vũng Tàu",
-      "bun-cha-ca-da-nang": "Commons bún chả cá photos name no city",
+      "bun-cha-ca-da-nang": "Commons bún chả cá photos name no city — earlier candidate; replaced 2026-11-29 by a verified photo",
       "bun-cha-ca-quy-nhon": "Commons bún chả cá photos name no city",
       "com-lam-ga-nuong-tay-nguyen": "Commons photo is cơm lam with pork skewers",
       "banh-gai-ninh-giang": "Commons bánh gai photos are Nam Định / Tứ Trụ",
       "banh-mi-hoi-an": "Commons photo shows the Bánh Mì Phượng shop, not the sandwich"
     },
-    "added20261128": "2026-11-28: 4 photos (bánh mì que Hải Phòng, bánh tráng nướng Đà Lạt, hủ tiếu Mỹ Tho, phở gà Hà Nội) chosen from Commons dish categories because their title/description names the exact dish and place; licence/author from the Commons API. Visual check pending (image hosts blocked/rate-limited from the cloud sandbox) — PO to confirm on the live dish pages."
+    "added20261128": "2026-11-28: 4 photos (bánh mì que Hải Phòng, bánh tráng nướng Đà Lạt, hủ tiếu Mỹ Tho, phở gà Hà Nội) chosen from Commons dish categories because their title/description names the exact dish and place; licence/author from the Commons API. Visual check pending (image hosts blocked/rate-limited from the cloud sandbox) — PO to confirm on the live dish pages.",
+    "added20261129": "2026-11-29: 36 photos from the PO-commissioned package ks-vietnamese-food-photography-131 (38 accepted of 131). Self-hosted under public/images/dishes/ (cropped 4:3, sRGB WebP 1200×900; ShareAlike licences kept, modification stated in the credit). Licence and author of all 36 re-checked against the Commons API on 2026-11-29: 0 mismatches. Visually checked by Claude Code. Held: thit-kho-trung (Flickr page not reachable from the sandbox — CC BY 2.0 not independently verified); banh-flan (Pexels page not reachable from the sandbox — Pexels License not independently verified; earlier Commons candidate was rejected as generic baked custard)."
   },
   "photos": {
     "pho-bo-ha-noi": [
@@ -409,6 +410,294 @@
         "credit": "David McKelvey from Brisbane, Australia / Wikimedia Commons",
         "license": "CC BY 2.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup_(Pho_Ga),_T%C3%A2y_H%E1%BB%93_(7069116563).jpg"
+      }
+    ],
+    "pho-sai-gon": [
+      {
+        "url": "/images/dishes/pho-sai-gon.webp",
+        "credit": "Jael / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pho_in_Ho_Chi_Minh_City_by_joshua.jpg"
+      }
+    ],
+    "che-ba-mau": [
+      {
+        "url": "/images/dishes/che-ba-mau.webp",
+        "credit": "BeauGiles / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnamese_Rainbow_drink.jpg"
+      }
+    ],
+    "banh-khoai": [
+      {
+        "url": "/images/dishes/banh-khoai.webp",
+        "credit": "Aterux at Vietnamese Wikipedia / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_khoai.JPG"
+      }
+    ],
+    "xoi-xeo": [
+      {
+        "url": "/images/dishes/xoi-xeo.webp",
+        "credit": "Viethavvh / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:X%C3%B4i_x%C3%A9o.jpg"
+      }
+    ],
+    "com-hen": [
+      {
+        "url": "/images/dishes/com-hen.webp",
+        "credit": "Trinhthunga09 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Com-hen-hue.jpg"
+      }
+    ],
+    "bun-thit-nuong": [
+      {
+        "url": "/images/dishes/bun-thit-nuong.webp",
+        "credit": "HungryHuy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnamese_grilled_pork_with_rice_noodles_and_fish_sauce.jpg"
+      }
+    ],
+    "pho-kho-gia-lai": [
+      {
+        "url": "/images/dishes/pho-kho-gia-lai.webp",
+        "credit": "Phương Huy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "Public domain (author release)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%9F_kh%C3%B4_Gia_Lai_%E1%BB%9F_T%C3%A2n_Ph%C3%BA,_ph%E1%BA%A7n_n%E1%BA%A1m_b%C3%B2_(5).jpg"
+      }
+    ],
+    "bun-do-buon-ma-thuot": [
+      {
+        "url": "/images/dishes/bun-do-buon-ma-thuot.webp",
+        "credit": "Nlam.94 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%9AN_%C4%90%E1%BB%8E_%C4%90%E1%BA%AEK_L%E1%BA%AEK.jpg"
+      }
+    ],
+    "bun-nuoc-leo-soc-trang": [
+      {
+        "url": "/images/dishes/bun-nuoc-leo-soc-trang.webp",
+        "credit": "Ngohaison1201 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_nuoc_leo_SocTrang.jpg"
+      }
+    ],
+    "bun-rieu-chay": [
+      {
+        "url": "/images/dishes/bun-rieu-chay.webp",
+        "credit": "Mx. Granger / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnamese_vegetarian_crab_noodle_soup.jpg"
+      }
+    ],
+    "goi-cuon": [
+      {
+        "url": "/images/dishes/goi-cuon.webp",
+        "credit": "Tran Hai Duong / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%E1%BB%8Fi_cu%E1%BB%91n.jpg"
+      }
+    ],
+    "nom-hoa-chuoi": [
+      {
+        "url": "/images/dishes/nom-hoa-chuoi.webp",
+        "credit": "Jicara Foodie Traveller / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%E1%BB%99m_hoa_chu%E1%BB%91i.png"
+      }
+    ],
+    "xoi-man": [
+      {
+        "url": "/images/dishes/xoi-man.webp",
+        "credit": "Souradeep.Dasgupta / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:X%C3%B4i_G%C3%A0_Tr%E1%BB%A9ng_Non_L%E1%BA%A1p_X%C6%B0%E1%BB%9Bng_%28Sticky_rice_with_chicken_and_eggs%2C_and_chinese_sausages%29.jpg"
+      }
+    ],
+    "dau-hu-sot-ca-chua": [
+      {
+        "url": "/images/dishes/dau-hu-sot-ca-chua.webp",
+        "credit": "Phương Huy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%E1%BB%AFa_c%C6%A1m_gia_%C4%91%C3%ACnh_ng6th4n2021_(t%C3%B4_%C4%91%E1%BA%ADu_h%C5%A9_s%E1%BB%91t_c%C3%A0)_(1).jpg"
+      }
+    ],
+    "rau-muong-xao-toi": [
+      {
+        "url": "/images/dishes/rau-muong-xao-toi.webp",
+        "credit": "Andy Wright / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rau_mu%E1%BB%91ng_x%C3%A0o_t%E1%BB%8Fi.jpg"
+      }
+    ],
+    "pho-chay": [
+      {
+        "url": "/images/dishes/pho-chay.webp",
+        "credit": "Andy Li / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tofu_noodle_soup_(Ph%E1%BB%9F_chay)_-_Pho_Hanoi_Authentic_2024-12-01.jpg"
+      }
+    ],
+    "bo-kho": [
+      {
+        "url": "/images/dishes/bo-kho.webp",
+        "credit": "Kham Tran / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bo-Kho-2011.jpg"
+      }
+    ],
+    "hu-tieu-bo-kho": [
+      {
+        "url": "/images/dishes/hu-tieu-bo-kho.webp",
+        "credit": "Tonbi ko / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%A7_ti%E1%BA%BFu_b%C3%B2_kho.jpg"
+      }
+    ],
+    "bun-bo-nam-bo": [
+      {
+        "url": "/images/dishes/bun-bo-nam-bo.webp",
+        "credit": "01x07x2022000 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_Bo_Nam_Bo_20230106_111344.jpg"
+      }
+    ],
+    "mien-ga": [
+      {
+        "url": "/images/dishes/mien-ga.webp",
+        "credit": "Phương Huy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%B9ng_C%C3%B9a_%E1%BB%9F_Cam_L%E1%BB%99_th5n2023-Ph%C6%B0%C6%A1ng_Gia_Trang_%28t%C3%B4_mi%E1%BA%BFn_g%C3%A0%29_%282%29.jpg"
+      }
+    ],
+    "mi-van-than": [
+      {
+        "url": "/images/dishes/mi-van-than.webp",
+        "credit": "Hoangkid / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%AC_v%E1%BA%B1n_th%E1%BA%AFn.jpg"
+      }
+    ],
+    "banh-goi": [
+      {
+        "url": "/images/dishes/banh-goi.webp",
+        "credit": "Binh Giang / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "Public domain (author release)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_goi_03.JPG"
+      }
+    ],
+    "oc-om-chuoi-dau": [
+      {
+        "url": "/images/dishes/oc-om-chuoi-dau.webp",
+        "credit": "Thang Nguyen / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chu%E1%BB%91i_%E1%BB%91c_%C4%91%E1%BA%ADu.jpg"
+      }
+    ],
+    "com-lang-vong": [
+      {
+        "url": "/images/dishes/com-lang-vong.webp",
+        "credit": "D.Thiên / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Com-lang-vong.jpg"
+      }
+    ],
+    "cha-muc-ha-long": [
+      {
+        "url": "/images/dishes/cha-muc-ha-long.webp",
+        "credit": "Quyentruongrohgf / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%E1%BA%A3_m%E1%BB%B1c_H%E1%BA%A1_Long,_Qu%E1%BA%A3ng_Ninh,_Vi%E1%BB%87t_Nam.jpg"
+      }
+    ],
+    "com-chay-ninh-binh": [
+      {
+        "url": "/images/dishes/com-chay-ninh-binh.webp",
+        "credit": "Nguyễn Thanh Quang / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_ch%C3%A1y_Ninh_B%C3%ACnh.JPG"
+      }
+    ],
+    "thang-co": [
+      {
+        "url": "/images/dishes/thang-co.webp",
+        "credit": "Alpha / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%E1%BA%AFng_c%E1%BB%91.jpg"
+      }
+    ],
+    "khau-nhuc": [
+      {
+        "url": "/images/dishes/khau-nhuc.webp",
+        "credit": "Leduong5004864 / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thit_Khau_Nhuc_ANSa_Hanoi.jpg"
+      }
+    ],
+    "xoi-ngu-sac": [
+      {
+        "url": "/images/dishes/xoi-ngu-sac.webp",
+        "credit": "Khương Việt Hà / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "Public domain (author release)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:X%C3%B4i_ng%C5%A9_s%E1%BA%AFc.JPG"
+      }
+    ],
+    "banh-muot-nghe-an": [
+      {
+        "url": "/images/dishes/banh-muot-nghe-an.webp",
+        "credit": "Hoangkid / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%BAp_l%C6%B0%C6%A1n_&_b%C3%A1nh_m%C6%B0%E1%BB%9Bt.jpg"
+      }
+    ],
+    "khoai-deo": [
+      {
+        "url": "/images/dishes/khoai-deo.webp",
+        "credit": "Review Quang Binh / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%B7c_S%E1%BA%A3n_Khoai_Deo_Qu%E1%BA%A3ng_B%C3%ACnh.jpg"
+      }
+    ],
+    "banh-canh-nam-pho": [
+      {
+        "url": "/images/dishes/banh-canh-nam-pho.webp",
+        "credit": "Christopher Crouzet / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_Canh_Nam_Ph%E1%BB%95%2C_Da_Nang%2C_Vietnam.jpg"
+      }
+    ],
+    "banh-trang-cuon-thit-heo": [
+      {
+        "url": "/images/dishes/banh-trang-cuon-thit-heo.webp",
+        "credit": "Lê Huỳnh Bộ / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_tr%C3%A1ng_cu%E1%BB%91n_th%E1%BB%8Bt_heo_(18521).jpg"
+      }
+    ],
+    "bun-cha-ca-da-nang": [
+      {
+        "url": "/images/dishes/bun-cha-ca-da-nang.webp",
+        "credit": "Everyday English / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bun_cha_ca.jpg"
+      }
+    ],
+    "ca-kho-to": [
+      {
+        "url": "/images/dishes/ca-kho-to.webp",
+        "credit": "Phương Huy / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ph%C3%BA_Qu%E1%BB%91c_2022_(c%C3%A1_kho_t%E1%BB%99)_(2).jpg"
+      }
+    ],
+    "ca-tai-tuong-chien-xu": [
+      {
+        "url": "/images/dishes/ca-tai-tuong-chien-xu.webp",
+        "credit": "Vietcuongdao / Wikimedia Commons (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A1_Tai_T%C6%B0%E1%BB%A3ng_chi%C3%AAn_x%C3%B9.jpg"
       }
     ]
   }

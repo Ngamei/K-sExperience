@@ -126,4 +126,5 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | S4-MEM-03 | P0 | CC → PO | Plus is the default plan during development (D88); switch to Free at end of development (`DEFAULT_MEMBER_TIER` + `membership_settings.default_tier`) | unit + DB tests | ✅ default Plus · ⬜ PO switches to Free before launch |
 | S4-ENR-02 | P1 | CC | Enrichment for Coffee/Bars/Spa/Sport venues (intake rejects module enrich batches today) | importer + tests | ⬜ |
 | S4-DUP-01 | P1 | CC / CX | Review suspected duplicates flagged by CC-ENRICH-001 (Hồng Phát hủ tiếu ×2, Nhân Quán ×2, O Lê / Quán Xưa at 48 CMT8, `quan-269-de-tham` name) | decision per pair | ⬜ |
+| S4-PHOTO-01 | P1 | CC → PO | Integrate PO photo package PHOTOS-131 (D89) | licences re-checked, visual check, integrity test | ✅ 36 integrated (85/180 dishes now have a photo); 2 held (thịt kho trứng, bánh flan) until their Flickr/Pexels licences are verified in a normal browser; 93 dishes still without a photo (leads in `research-exchange/incoming/PHOTOS-131/missing-images.csv`) |
 | S4-ADS-01 | P3 | — | Advertising / sponsored placements | — | future |
