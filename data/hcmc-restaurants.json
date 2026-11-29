@@ -23889,6 +23889,375 @@
         }
       ],
       "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "cha-ca-la-vong-pho-cha-ca-14-pho-co-ha-noi",
+      "name": "Chả cá lã vọng",
+      "isSample": false,
+      "address": "Phố Chả Cá/14 Phố cổ Hà Nội, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.6964545,
+        10.720727
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/5PJXUgipGtD9YTvH8",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/5PJXUgipGtD9YTvH8",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bun-dau-banh-tom-ho-tay-no-trang-long",
+      "name": "Bún Đậu Bánh Tôm Hồ Tây",
+      "isSample": false,
+      "address": "Nơ Trang Long, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.6975796,
+        10.8141777
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/8B2DYmGFgZWtpzAUA",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/8B2DYmGFgZWtpzAUA",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "dac-san-tay-bac-xu-mu-86-ho-van-long",
+      "name": "ĐẶC SẢN TÂY BẮC XỨ MÙ",
+      "isSample": false,
+      "address": "86 Hồ Văn Long, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.6003172,
+        10.8206579
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8",
+      "closure": {
+        "status": "temporarily-closed",
+        "reportedOn": "2026-11-29",
+        "source": "Google Maps listing shows \"Temporarily closed\" (https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8); checked 2026-11-29"
+      },
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-chung-ba-khoa-vq9x-cp8",
+      "name": "BÁNH CHƯNG BÀ KHOA",
+      "isSample": false,
+      "address": "VQ9X+CP8, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.7993118,
+        10.8684152
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/mv35Tr59eTJN1u996",
+      "venueType": "market-stall",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/mv35Tr59eTJN1u996",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "dac-san-keo-cu-do-ha-tinh-tai-tp-ho-chi-minh-rp7j-m2",
+      "name": "Đặc Sản Kẹo Cu Đơ Hà Tĩnh Tại Tp. Hồ Chí Minh",
+      "isSample": false,
+      "address": "RP7J+M2, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.7300122,
+        10.8139905
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/36GAPNRUmvcuqNr49",
+      "venueType": "market-stall",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/36GAPNRUmvcuqNr49",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hoi-an-quan-308-d-hoang-van-thu",
+      "name": "Hội An Quán",
+      "isSample": false,
+      "address": "308 Đ. Hoàng Văn Thụ, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.6582805,
+        10.7991351
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/vVidCBqvN5B1zoz78",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/vVidCBqvN5B1zoz78",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-hoi-chao-long-binh-dinh-mr-tu-d-59",
+      "name": "Bánh Hỏi Cháo Lòng Bình Định - Mr. Tú",
+      "isSample": false,
+      "address": "Đ. 59, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.6531188,
+        10.8534089
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/tUAhDCxU5VhuNDV16",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/tUAhDCxU5VhuNDV16",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-hoi-chao-long-binh-dinh-duong-so-8",
+      "name": "Bánh hỏi cháo lòng Bình Định",
+      "isSample": false,
+      "address": "Đường số 8, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.7164322,
+        10.830876
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/9NfYSAFEbS5asAW17",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/9NfYSAFEbS5asAW17",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "sam-bo-luong-xua-lang-cho-d-nguyen-van-troi",
+      "name": "Sâm bổ lượng xúa láng",
+      "isSample": false,
+      "address": "Chợ Đ. Nguyễn Văn Trỗi, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.6798974,
+        10.7864185
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/HyTbnsqAEgcwMUdY7",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/HyTbnsqAEgcwMUdY7",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "nem-lai-vung-ut-thang-hcm-thanh-da",
+      "name": "Nem Lai Vung Út Thẳng HCM",
+      "isSample": false,
+      "address": "Thanh Đa, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.7206317,
+        10.8133286
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/1d6NHPNXLHvkwiKA8",
+      "venueType": "market-stall",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/1d6NHPNXLHvkwiKA8",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "dac-san-keo-dua-ben-tre-thanh-long-q24-nguyen-huu-hao",
+      "name": "Đặc Sản Kẹo Dừa Bến Tre Thanh Long",
+      "isSample": false,
+      "address": "Q24 Nguyễn Hữu Hào, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.7008975,
+        10.7619253
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/KQF5HWRyACc7HUZQ6",
+      "venueType": "market-stall",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/KQF5HWRyACc7HUZQ6",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ganh-muu-sinh-banh-da-lon-banh-khoai-mi-anh-tri-qmfm-6wq",
+      "name": "Gánh Mưu Sinh (Bánh da lợn & bánh khoai mì- anh Trí)",
+      "isSample": false,
+      "address": "QMFM+6WQ, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.6848606,
+        10.7730903
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/cDH1xHD16qySS4P27",
+      "venueType": "street-stall",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/cDH1xHD16qySS4P27",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-bo-banh-da-lon-qp64-fvx",
+      "name": "Bánh bò, bánh da lợn",
+      "isSample": false,
+      "address": "QP64+FVX, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.7072443,
+        10.7612292
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://maps.app.goo.gl/m8b7BNU4Gbr11S7v7",
+      "venueType": "street-stall",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "maps.app.goo.gl",
+          "url": "https://maps.app.goo.gl/m8b7BNU4Gbr11S7v7",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
     }
   ]
 }

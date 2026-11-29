@@ -1125,6 +1125,38 @@
         "report": "research-exchange/reports/PO-GMAPS-002.md"
       },
       "updatedAt": "2026-11-29"
+    },
+    {
+      "batchId": "PO-GMAPS-003",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "Follow-up to PO-GMAPS-002: the 13 source-listed Google Maps venues from the same 24-dish research that were held back be",
+      "assignedTo": "product-owner",
+      "status": "imported",
+      "sources": [
+        "https://maps.app.goo.gl/5PJXUgipGtD9YTvH8",
+        "https://maps.app.goo.gl/8B2DYmGFgZWtpzAUA",
+        "https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8",
+        "https://maps.app.goo.gl/mv35Tr59eTJN1u996",
+        "https://maps.app.goo.gl/36GAPNRUmvcuqNr49",
+        "https://maps.app.goo.gl/vVidCBqvN5B1zoz78",
+        "https://maps.app.goo.gl/tUAhDCxU5VhuNDV16",
+        "https://maps.app.goo.gl/9NfYSAFEbS5asAW17",
+        "https://maps.app.goo.gl/HyTbnsqAEgcwMUdY7",
+        "https://maps.app.goo.gl/1d6NHPNXLHvkwiKA8",
+        "https://maps.app.goo.gl/KQF5HWRyACc7HUZQ6",
+        "https://maps.app.goo.gl/cDH1xHD16qySS4P27",
+        "https://maps.app.goo.gl/m8b7BNU4Gbr11S7v7"
+      ],
+      "importStatus": "imported 2026-11-29 (13 venues)",
+      "validation": {
+        "at": "2026-11-29",
+        "accepted": 13,
+        "rejected": 0,
+        "warnings": 1,
+        "report": "research-exchange/reports/PO-GMAPS-003.md"
+      },
+      "updatedAt": "2026-11-29"
     }
   ]
 }
