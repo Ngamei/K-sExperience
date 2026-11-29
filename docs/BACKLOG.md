@@ -150,7 +150,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | ID | Owner | Item | Status |
 | --- | --- | --- | --- |
 | S5-B1 | CC + PO | Approved QA environment; one release record = commit + applied migration version + data revision; promotion gated on migration state (tech debt P0 #1) | ⬜ needs PO decision (D91) |
-| S5-B2 | CC | Guest adoption: session-scoped guard, serialised + retryable mutations incl. deletes (tech debt P0 #2) | ⬜ |
+| S5-B2 | CC | Guest adoption: session-scoped guard, serialised + retryable mutations incl. deletes (tech debt P0 #2) | ✅ `src/lib/passport/sync-queue.ts` (one request at a time, always diffed from the server-confirmed state, 3 retries with backoff, session-scoped) + generation guard in `AuthProvider` (a slow adoption, sync or profile load from a previous sign-in never writes into the current session; edits made during adoption are kept). **Real bug fixed:** signing out while the account was still loading put that account's Passport back on the device (reproduced on the old code: device owner = the signed-out account). Unit (fake backend) + 3 auth e2e with a slow/failing mock network |
 | S5-B3 | CX (+ PO inboxes) | Account matrix: email confirm, Google callback, recovery, logout, guest→account carryover ×2, second device add/remove, fast account switching, delete account | ⬜ needs QA environment |
 | S5-B4 | CX | Role matrix: guest, two members on different tiers, reviewer, editor, admin; cross-account isolation + admin denial; **KEX-01 retest** | ⬜ |
 | S5-B5 | CC + PO | Backup restore drill into an isolated target; record recovery time + owner | ⬜ |
