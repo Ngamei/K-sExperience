@@ -174,11 +174,23 @@ Screenshots: `docs/screenshots/settings-admin/after-membership-*.png`, `after-ad
 _Run date: 2026-11-28 (re-run after PO decisions D55–D58: mobile nav, soft meal time, pastel themes, research exchange) · Branch `claude/trusting-clarke-44sf7b` · Environment: Linux cloud container, Node 22.23.5, npm 10.9.9,
 headless Chromium (Playwright 1.63) with SwiftShader WebGL._ The exact commit is the branch head that contains this file.
 
+## 2026-11-29 · Merge PO-GMAPS-003; foodStats closure fix
+
+- Merged `origin/po-gmaps-003` (13 venues, exact pins; one temporarily closed record). Conflicts only in generated files/logs: logs kept both sides, queue entries combined, generated reports and seed rebuilt → 181 dishes, 544 restaurants, 549 links.
+- `tests/unit/what-to-eat-report.test.ts` failed (61 vs 62): pa pỉnh tộp's only venue is temporarily closed; the What-to-eat report excluded it, `foodStats` did not. Fix: `foodStats` excludes closed venues (D67, same as the availability index); test counts open venues only.
+- `npm run qa` → **exit 0**: vitest 33 files / 245 tests, e2e 139, e2e-auth 62, e2e-modules 66. `npm run test:db` → ALL DB TESTS PASSED (parity 181 / 596 / 549).
+- `scripts/research/gmaps-import.py` smoke-tested on the 24-dish CSV (cached link resolutions): 90 venues, duplicates of already-imported venues flagged.
+
 ## 2026-11-29 · D90: bánh trôi / bánh chay split + Google Maps search terms
 
 - CC-CAT-001 intake dry run + `--apply`: matched `banh-troi-banh-chay` by id (renamed Bánh chay; photo kept), added `banh-troi` → 181 dishes, no orphan links.
 - New `tests/unit/maps-search.test.ts` (every term belongs to a dish and is shorter than its name; fallback to the Vietnamese name) and e2e `priority-journey.spec.ts` › "Google Maps search uses the shorter search term" (href for ba-khia-muoi-rach-goc = "Ba khía, Hồ Chí Minh"; bún bò Huế unchanged).
 - `npm run qa` → **exit 0**: vitest 30 files / 223 tests, e2e 127, e2e-auth 62, e2e-modules 62. `npm run test:db` → ALL DB TESTS PASSED (parity 181 dishes).
+## 2026-11-29 · PO-GMAPS-003 (13 held-back Google Maps venues)
+
+- 13 source-listed rows from `ks-google-maps-24-dishes-venues.csv` that PO-GMAPS-002 skipped. Pins re-read from each Google Maps place page (name and address matched the research).
+- `npm run intake` dry run 13 accepted / 0 rejected; `--apply` OK. Regenerated: db:seed-sql (180 dishes / 544 restaurants / 549 links), data:report (0 possible duplicates), data:coverage, data:experiences, data:what-to-eat (61/180), data:food-coverage (0 = 119 · 1–4 = 32 · 5+ = 29), data:gaps, data:profile-completeness, data:neighbourhoods, exchange:export.
+- **Not run:** `npm run qa`, `data:validate`, `test:db` — the session had no npm registry access or Linux platform binaries (vitest/next/esbuild). Run `npm run qa` before merging.
 
 ## 2026-11-29 · PO-GMAPS-002 (Google Maps venues for 24 dishes)
 

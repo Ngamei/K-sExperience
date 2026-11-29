@@ -28,7 +28,8 @@ const placesMap = (pairs: { item: string; place: string }[]) => {
 };
 
 export function foodStats(d: { dishes: Dish[]; restaurants: Restaurant[]; links: DishRestaurantLink[]; provinces: Province[]; regions: Region[] }): CoverageStats {
-  const real = new Set(d.restaurants.filter((r) => !r.isSample).map((r) => r.id));
+  // D67: closed venues stay as records but are not counted (same rule as the availability index)
+  const real = new Set(d.restaurants.filter((r) => !r.isSample && !r.closure).map((r) => r.id));
   const links = d.links.filter((l) => !l.isSample && l.status !== "candidate" && real.has(l.restaurantId));
   const placesByItem = placesMap(links.map((l) => ({ item: l.dishId, place: l.restaurantId })));
   const provinceIds = new Set(d.dishes.flatMap((x) => x.origins.map((o) => o.provinceId)).filter(Boolean));
