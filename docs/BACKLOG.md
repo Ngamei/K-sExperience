@@ -162,7 +162,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | ID | QA | Owner | Item | Status |
 | --- | --- | --- | --- | --- |
 | S5-C1 | — | CC | Coherent branch card: one exact branch per option with *that* branch's price, unit, hours, source date, Maps share link (fixes Huỳnh Hoa price next to Như Lan) | ✅ card (D94: one branch, own price/unit/hours/checked date/Maps link; unit + e2e; bánh mì Sài Gòn regression) · `priceUnit` on links (D93, 0019) · units + share links still need research (S5-D1) |
-| S5-C2 | — | CC | 2–3 actionable results on the first mobile screen; advanced filters collapsed | ⬜ |
+| S5-C2 | — | CC | 2–3 actionable results on the first mobile screen; advanced filters collapsed | ✅ Pixel 7: 2 full options (branch, price or "not recorded", today's hours, Maps link) above the nav — e2e asserts it. Phones: meal row → results → other controls ("Occasion, budget, diet & more" jump link); compact card (1 reason, allergen status always shown, icon-only secondary actions); advanced filters stay in their sheet. Desktop: same two columns (controls no longer sticky) |
 | S5-C3 | — | CC | Default area as text ("distance from Bến Thành"), no GPS required | ⬜ |
 | S5-C4 | KEX-04 | CC | "Confirm first" group for unknowns; hide unsupported chips (Wi-Fi, nail …) where supply is empty | ⬜ (A4 already words the empty state honestly) |
 | S5-C5 | — | CC | Separate entry points: "Where does this dish come from" (Atlas) vs "Find food near me" | ⬜ |

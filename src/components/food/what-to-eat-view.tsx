@@ -13,7 +13,7 @@ import { create } from "zustand";
 import { TASTES, type Taste } from "@/lib/data/schema";
 import { DIET_PREFS, type DietPref } from "@/lib/food/filters";
 import {
-  BUDGET_PRESETS, DEFAULT_WTE, GOALS, OCCASIONS, dietCoverage, explainEmpty, recommend, surprise,
+  BUDGET_PRESETS, DEFAULT_WTE, GOALS, OCCASIONS, UNVERIFIED_DESCRIPTION, dietCoverage, explainEmpty, recommend, surprise,
   type Goal, type L as LT, type Meal, type Recommendation, type WhatToEatFilters,
 } from "@/lib/food/what-to-eat";
 import { COLLECTIONS, GOAL_L, MODES, OCCASION_L, applyPreset, type Preset } from "@/lib/food/what-to-eat-presets";
@@ -52,6 +52,7 @@ const T = {
   eaten: { en: "Ate this", vi: "Đã ăn" }, notToday: { en: "Not today", vi: "Không thích" },
   noPlace: { en: "No HCMC place listed yet", vi: "Chưa có quán ở TP.HCM trong dữ liệu" }, places: { en: "{n} HCMC places · nearest", vi: "{n} quán ở TP.HCM · gần nhất" },
   price: { en: "Recorded price", vi: "Giá đã ghi nhận" },
+  moreChoices: { en: "Occasion, budget, diet & more", vi: "Dịp, ngân sách, chế độ ăn & thêm" },
   // Sprint 5 C1 — the coherent branch card
   bPrice: { en: "Price here", vi: "Giá ở quán này" }, bToday: { en: "Today", vi: "Hôm nay" }, bChecked: { en: "Checked", vi: "Kiểm tra" },
   bNoPrice: { en: "Not recorded at this branch", vi: "Chưa ghi nhận ở quán này" }, bNoHours: { en: "Hours not recorded — check before you go", vi: "Chưa có giờ mở cửa — hãy kiểm tra trước" },
@@ -114,10 +115,10 @@ function Pill({ active, onClick, children, testid, title, className }: { active:
     </button>
   );
 }
-function Row({ label, children, scroll = true }: { label: string; children: React.ReactNode; scroll?: boolean }) {
+function Row({ label, children, scroll = true, labelClassName }: { label: string; children: React.ReactNode; scroll?: boolean; labelClassName?: string }) {
   return (
     <div role="group" aria-label={label}>
-      <p className="mb-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">{label}</p>
+      <p className={cn("mb-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-muted", labelClassName)}>{label}</p>
       <div className={cn("flex gap-1.5", scroll ? "no-scrollbar -mx-4 overflow-x-auto px-4 pb-0.5 md:mx-0 md:flex-wrap md:overflow-visible md:px-0" : "flex-wrap")}>{children}</div>
     </div>
   );
@@ -172,6 +173,7 @@ export function WhatToEatView() {
     if (prefs.diet.includes(d)) setUi({ savedOff: toggle(st.savedOff, d), showAlt: false, picked: null });
     else set({ diet: toggle(f.diet, d) });
   };
+  const activeBasic = [f.occasion !== "everyday" ? 1 : 0, st.budgetId !== "any" ? 1 : 0, f.goals.length, filters.diet.length].reduce((a, b) => a + b, 0);
   const advancedCount = [filters.allergens.length, f.excludeIngredients.trim() ? 1 : 0, f.tastes.length, f.proteins.length, f.cooking.length, f.portion ? 1 : 0, f.moreVeg ? 1 : 0, f.maxSpice < 3 ? 1 : 0,
     f.maxDistanceKm ? 1 : 0, f.openNow ? 1 : 0, f.service !== "any" ? 1 : 0, f.atmosphere.length, f.excludeRecentDays ? 1 : 0, f.newOnly ? 1 : 0, f.savedOnly ? 1 : 0, f.people > 1 ? 1 : 0].reduce((a, b) => a + b, 0);
 
@@ -225,16 +227,19 @@ export function WhatToEatView() {
   return (
     <div className="min-h-full bg-sage-soft/40" data-testid="what-to-eat">
       <div className="mx-auto max-w-6xl px-4 pb-10 pt-5 md:px-6 md:pt-8">
-        <header className="mb-4">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-forest/70">{l === "vi" ? "Ẩm thực Việt · TP.HCM" : "Vietnamese Food · Ho Chi Minh City"}</p>
+        <header className="mb-3 lg:mb-4">
+          <p className="hidden text-[11px] font-semibold uppercase tracking-[0.2em] text-forest/70 sm:block">{l === "vi" ? "Ẩm thực Việt · TP.HCM" : "Vietnamese Food · Ho Chi Minh City"}</p>
           <h1 className="font-display text-3xl text-forest md:text-4xl">Hôm nay ăn gì?</h1>
-          <p className="mt-1 text-sm text-charcoal/70">{t("sub", l)}</p>
+          <p className="mt-1 hidden text-sm text-charcoal/70 sm:block">{t("sub", l)}</p>
         </header>
 
-        <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[400px_minmax(0,1fr)] lg:items-start">
-          {/* ---- controls */}
-          <section className="min-w-0 space-y-4 rounded-3xl border border-line/80 bg-paper p-4 shadow-sm lg:sticky lg:top-24" data-testid="wte-controls">
-            <Row label={t("meal", l)}>
+        {/* C2 (Sprint 5): on phones the meal row comes first, then the results, then the other controls — so 2–3
+            actionable options are on the first screen. On desktop the controls stay in the left column. CSS order only:
+            every control is rendered once. */}
+        <div className="grid grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-3 lg:grid-cols-[400px_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-y-0">
+          {/* ---- controls A: meal */}
+          <section className="order-1 min-w-0 rounded-3xl border border-line/80 bg-paper p-3 shadow-sm lg:col-start-1 lg:row-start-1 lg:rounded-b-none lg:border-b-0 lg:p-4 lg:pb-2 lg:shadow-none" data-testid="wte-controls">
+            <Row label={t("meal", l)} labelClassName="hidden lg:block">
               {MEALS.map((m) => <Pill key={m} active={f.meal === m} onClick={() => set({ meal: f.meal === m ? "any" : m })} testid={`wte-meal-${m}`}>{MEAL_L[m][l]}</Pill>)}
               {f.meal !== "any" && (
                 <button type="button" onClick={() => set({ strictMeal: !f.strictMeal })} aria-pressed={f.strictMeal} data-testid="wte-strict-meal"
@@ -243,6 +248,12 @@ export function WhatToEatView() {
                 </button>
               )}
             </Row>
+            <a href="#wte-filters" className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-forest underline lg:hidden" data-testid="wte-jump-filters">
+              <SlidersHorizontal className="size-3.5" /> {t("moreChoices", l)}{activeBasic + advancedCount > 0 ? ` (${activeBasic + advancedCount})` : ""}
+            </a>
+          </section>
+          {/* ---- controls B: occasion, budget, goals, dietary, actions (below the results on phones) */}
+          <section id="wte-filters" className="order-3 min-w-0 scroll-mt-20 space-y-4 rounded-3xl border border-line/80 bg-paper p-4 shadow-sm lg:col-start-1 lg:row-start-2 lg:rounded-t-none lg:border-t-0 lg:pt-2" data-testid="wte-controls-more">
             <Row label={t("occasion", l)}>
               {OCCASIONS.map((o) => <Pill key={o} active={f.occasion === o} onClick={() => set({ occasion: o, ...(o === "date" && f.people < 2 ? { people: 2 } : {}), ...(o === "family" && f.people < 3 ? { people: 4 } : {}) })} testid={`wte-occasion-${o}`}>{OCCASION_L[o][l]}</Pill>)}
             </Row>
@@ -302,11 +313,11 @@ export function WhatToEatView() {
           </section>
 
           {/* ---- results */}
-          <section ref={resultsRef} className="min-w-0 scroll-mt-20" aria-live="polite" data-testid="wte-results-section">
+          <section ref={resultsRef} className="order-2 min-w-0 scroll-mt-20 lg:col-start-2 lg:row-span-2 lg:row-start-1" aria-live="polite" data-testid="wte-results-section">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="font-display text-2xl text-forest">{picked ? t("surprisePick", l) : t("results", l)}</h2>
+              <h2 className={cn("font-display text-2xl text-forest", !picked && "hidden sm:block")}>{picked ? t("surprisePick", l) : t("results", l)}</h2>
             </div>
-            <dl className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted" data-testid="wte-counts">
+            <dl className="mt-1 hidden flex-wrap gap-x-4 gap-y-1 text-xs text-muted sm:flex" data-testid="wte-counts">
               <div><dt className="inline">{l === "vi" ? "Món phù hợp" : "Eligible dishes"}: </dt><dd className="inline font-semibold text-charcoal" data-testid="wte-count-eligible">{res.eligible}</dd></div>
               <div><dt className="inline">{l === "vi" ? "Có quán" : "With HCMC places"}: </dt><dd className="inline font-semibold text-charcoal" data-testid="wte-count-placed">{res.withVenue}</dd></div>
               <div><dt className="inline">{l === "vi" ? "Quán phù hợp" : "Matching places"}: </dt><dd className="inline font-semibold text-charcoal" data-testid="wte-count-places">{res.establishments}</dd></div>
@@ -318,7 +329,7 @@ export function WhatToEatView() {
                 dataNote={dietNote ? t("dataNote", l, { n: dietCoverage(dishes, dietNote), t: dishes.length, x: lbl(DIET_LABELS, dietNote, l) }) : null} />
             ) : (
               <>
-                {!picked && <h3 className="mt-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-forest" data-testid="wte-placed-heading">{t("withPlaces", l)} · {res.withVenue}</h3>}
+                {!picked && <h3 className="mt-1 text-[11px] sm:mt-4 font-semibold uppercase tracking-[0.14em] text-forest" data-testid="wte-placed-heading">{t("withPlaces", l)} · {res.withVenue}</h3>}
                 {shown.length === 0
                   ? <p className="mt-2 rounded-2xl border border-dashed border-line bg-paper p-4 text-sm text-muted" data-testid="wte-no-placed">{t("noPlacedMatch", l)}</p>
                   : <div className="mt-2 grid gap-3 sm:grid-cols-2" data-testid="wte-results">
@@ -431,31 +442,34 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
     ...(d.dietary.includes("vegan") ? [lbl(DIET_LABELS, "vegan", l)] : d.dietary.includes("vegetarian") ? [l === "vi" ? "Chay" : "Vegetarian"] : d.dietary.includes("vegetarian-version-common") ? [l === "vi" ? "Có bản chay" : "Veg version common"] : []),
   ];
   return (
-    <article className="flex flex-col rounded-3xl border border-line/80 bg-paper p-4 shadow-sm" data-testid="wte-card" data-dish-id={d.id}>
-      <div className="flex gap-3">
-        <DishThumb dish={d} size={72} className="bg-ivory" />
+    // C2: compact on phones (one reason, one caution, icon-only secondary actions); the allergen status and the branch
+    // block are never trimmed. Hidden lines stay in the DOM for screen readers' context and wider screens.
+    <article className="flex flex-col rounded-3xl border border-line/80 bg-paper p-3 shadow-sm sm:p-4" data-testid="wte-card" data-dish-id={d.id}>
+      <div className="flex items-center gap-3 sm:items-start">
+        <DishThumb dish={d} size={56} className="bg-ivory sm:hidden" />
+        <DishThumb dish={d} size={72} className="hidden bg-ivory sm:block" />
         <div className="min-w-0">
           <Link href={`/dishes/${d.id}/`} className="block font-display text-lg leading-tight hover:text-forest" data-testid="wte-name">{d.nameVi}</Link>
           <span className="block truncate text-xs text-muted">{d.nameEn}</span>
-          <div className="mt-1 flex flex-wrap gap-1" data-testid="wte-tags">{tags.map((x) => <span key={x} className="rounded-full bg-sage-soft/70 px-2 py-0.5 text-[10.5px] text-forest">{x}</span>)}</div>
+          <div className="mt-1 hidden flex-wrap gap-1 sm:flex" data-testid="wte-tags">{tags.map((x) => <span key={x} className="rounded-full bg-sage-soft/70 px-2 py-0.5 text-[10.5px] text-forest">{x}</span>)}</div>
         </div>
       </div>
-      <ul className="mt-3 space-y-0.5 text-[12.5px] text-forest" data-testid="wte-reasons" aria-label={t("why", l)}>{rec.reasons.slice(0, 3).map((x) => <li key={x.en}>✓ {x[l]}</li>)}</ul>
+      <ul className="mt-2 space-y-0.5 text-[12.5px] text-forest sm:mt-3" data-testid="wte-reasons" aria-label={t("why", l)}>{rec.reasons.slice(0, 3).map((x, i) => <li key={x.en} className={i > 0 ? "hidden sm:list-item" : undefined}>✓ {x[l]}</li>)}</ul>
       {rec.allergenUnknown.length > 0 && (
         <p className="mt-1.5 rounded-xl bg-[#fff1c2] px-2 py-1 text-[11.5px] font-medium text-[#5f4a0f] ring-1 ring-[#e4c35a]" data-testid="wte-allergen-unknown" data-allergens={rec.allergenUnknown.join(" ")}>
           {rec.allergenUnknown.map((a) => ALLERGEN_L[a]?.[l] ?? a).join(", ")}: {l === "vi" ? "chưa rõ — hãy hỏi quán trước" : "unknown — confirm first"}
         </p>
       )}
-      {rec.cautions.length > 0 && <ul className="mt-1.5 space-y-0.5 text-[11.5px] text-[#8a5a12]" data-testid="wte-cautions" aria-label={t("note", l)}>{rec.cautions.slice(0, 3).map((x) => <li key={x.en}>! {x[l]}</li>)}</ul>}
+      {rec.cautions.length > 0 && <ul className={cn("mt-1.5 space-y-0.5 text-[11.5px] text-[#8a5a12]", rec.cautions.every((x) => x === UNVERIFIED_DESCRIPTION) && "hidden sm:block")} data-testid="wte-cautions" aria-label={t("note", l)}>{rec.cautions.slice(0, 3).map((x, i) => <li key={x.en} className={i > 0 || x === UNVERIFIED_DESCRIPTION ? "hidden sm:list-item" : undefined}>! {x[l]}</li>)}</ul>}
       {facts
         ? <BranchBlock facts={facts} others={rec.venues.length - 1} dishId={d.id} l={l} />
         : <p className="mt-2 text-xs text-muted" data-testid="wte-nearest"><MapPin className="mr-1 inline size-3.5" /><span data-testid="wte-no-place">{t("noPlace", l)}</span></p>}
-      <div className="mt-auto flex flex-wrap gap-1.5 pt-3">
+      <div className="mt-auto flex flex-wrap gap-1.5 pt-2 sm:pt-3">
         <Button size="sm" asChild><Link href={`/dishes/${d.id}/`} data-testid="wte-details">{t("details", l)}</Link></Button>
-        {facts && <Button size="sm" variant="outline" asChild><Link href={`/dishes/${d.id}/#hcmc-block`} data-testid="wte-places"><MapPin /> {t("nearby", l)}</Link></Button>}
-        <Button size="sm" variant={saved ? "primary" : "outline"} onClick={() => toggleSaved(d.id)} aria-pressed={saved} data-testid="wte-save"><Bookmark /> {saved ? t("savedBtn", l) : t("save", l)}</Button>
-        <Button size="sm" variant={tried ? "primary" : "outline"} onClick={() => toggleTried(d.id)} aria-pressed={tried} data-testid="wte-eaten"><Check /> {t("eaten", l)}</Button>
-        <Button size="sm" variant="ghost" onClick={onNotInterested} data-testid="wte-not-interested"><ThumbsDown /> {t("notToday", l)}</Button>
+        {facts && <Button size="sm" variant="outline" asChild><Link href={`/dishes/${d.id}/#hcmc-block`} data-testid="wte-places"><MapPin /> <span className="sr-only sm:not-sr-only">{t("nearby", l)}</span></Link></Button>}
+        <Button size="sm" variant={saved ? "primary" : "outline"} onClick={() => toggleSaved(d.id)} aria-pressed={saved} data-testid="wte-save"><Bookmark /> <span className="sr-only sm:not-sr-only">{saved ? t("savedBtn", l) : t("save", l)}</span></Button>
+        <Button size="sm" variant={tried ? "primary" : "outline"} onClick={() => toggleTried(d.id)} aria-pressed={tried} data-testid="wte-eaten"><Check /> <span className="sr-only sm:not-sr-only">{t("eaten", l)}</span></Button>
+        <Button size="sm" variant="ghost" onClick={onNotInterested} data-testid="wte-not-interested"><ThumbsDown /> <span className="sr-only sm:not-sr-only">{t("notToday", l)}</span></Button>
       </div>
     </article>
   );
@@ -482,12 +496,12 @@ function BranchBlock({ facts, others, dishId, l }: { facts: BranchFacts; others:
         </dd>
         <dt className="text-muted">{t("bToday", l)}</dt>
         <dd data-testid="wte-branch-hours" data-known={facts.hoursToday !== null} className={facts.hoursToday === null ? "text-[#8a5a12]" : "text-charcoal"}>{hours}</dd>
-        {facts.checkedOn && <><dt className="text-muted">{t("bChecked", l)}</dt><dd data-testid="wte-branch-checked" className="text-charcoal">{facts.checkedOn}</dd></>}
       </dl>
       <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
         <a href={facts.maps.url} target="_blank" rel="noopener noreferrer" className="font-medium text-forest underline" data-testid="wte-branch-maps" data-exact={facts.maps.exact}>
           {facts.maps.exact ? t("bDirections", l) : t("bSearch", l)}
         </a>
+        {facts.checkedOn && <span className="text-muted" data-testid="wte-branch-checked">{t("bChecked", l)} {facts.checkedOn}</span>}
         {others > 0 && <Link href={`/dishes/${dishId}/#hcmc-block`} className="text-muted underline hover:text-forest" data-testid="wte-more-branches">{t("bOthers", l, { n: others })}</Link>}
       </div>
     </div>

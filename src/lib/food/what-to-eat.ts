@@ -127,6 +127,8 @@ export interface Recommendation {
 }
 
 const r = (en: string, vi: string): L => ({ en, vi });
+/** About the Atlas description, not the meal decision — the phone card leaves it to the dish page (C2). */
+export const UNVERIFIED_DESCRIPTION: L = r("Dish description not yet verified", "Mô tả món chưa được xác minh");
 const daysAgo = (iso: string, now: Date) => (now.getTime() - new Date(iso).getTime()) / 86_400_000;
 const MEAL_VI = { breakfast: "bữa sáng", lunch: "bữa trưa", dinner: "bữa tối", snack: "ăn vặt", "late-night": "ăn khuya" } as const;
 const QUICK_TYPES = ["bread", "rolls", "banh", "rice", "noodles", "porridge"];
@@ -290,7 +292,7 @@ export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recomme
     if (f.meal === "any" && d.mealTimes.includes("dinner")) s += 1;
   }
   if ((f.occasion === "family" || f.people >= 4) && SHARE_TYPES.includes(d.dishType)) { s += 1; reasons.push(r("Good for sharing", "Hợp ăn chung")); }
-  if (d.verification.status !== "verified") cautions.push(r("Dish description not yet verified", "Mô tả món chưa được xác minh"));
+  if (d.verification.status !== "verified") cautions.push(UNVERIFIED_DESCRIPTION);
   s += (4 - d.prominence) * 0.2;
   return { dish: d, score: s, reasons: reasons.slice(0, 4), cautions, venues, allergenUnknown };
 }

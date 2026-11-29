@@ -1,5 +1,19 @@
 # QA report
 
+## Sprint 5 C2 — actionable results on the first phone screen (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+| # | Command | Result |
+| --- | --- | --- |
+| 1 | `npm run qa` | typecheck ✅ · lint ✅ (1 pre-existing warning) · 234 unit/integration ✅ · build ✅ · e2e **1 failed**, 132 passed: KEX-10 on desktop timed out pressing Enter on `/places/pho-hoa-pasteur/` under full-suite load (unrelated to C2: that page is unchanged) |
+| 2 | `npx playwright test -g "KEX-10" --repeat-each 5` | ✅ 10/10 — flaky timing, not a defect; test now waits for the page to settle (`networkidle`, results/fact visible) before using the keyboard |
+| 3 | `npx playwright test` (all e2e) | ✅ 133 passed + 1 skipped |
+| 4 | `build:auth-test` + `test:e2e-auth`, `build:modules-test` + `test:e2e-modules` | ✅ 62 · ✅ 64 |
+| 5 | Visual check, Pixel 7 at Fri 12:00 | ✅ before: 0 results on the first screen (results began at 788 px of 839); after: 2 full options with branch, price / "Not recorded at this branch", today's hours, Maps link, above the bottom nav |
+| 6 | Visual check, 1280 × 860 | ✅ controls left (one card), results right; an intermediate build left a gap between the two control cards — fixed (`grid-rows-[auto_1fr]`) and now asserted in e2e |
+
+New e2e: `C2: the first screen shows actionable options` — phone: the first two cards' Maps links sit above the bottom nav without scrolling, and the "Occasion, budget, diet & more" link reaches the other controls; desktop: controls in the left column as one card, results to the right.
+
+
 ## Sprint 5 C1 — coherent branch card + link `priceUnit` (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
 | # | Command | Result |

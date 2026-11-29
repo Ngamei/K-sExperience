@@ -164,6 +164,7 @@ test.describe("Hôm nay ăn gì?", () => {
 
   test("KEX-10: closing a dialog with Escape returns focus to the control that opened it", async ({ page }) => {
     await page.goto("/what-to-eat/");
+    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor();
     await page.getByTestId("wte-more").focus();
     await page.keyboard.press("Enter");
     await expect(page.getByTestId("wte-filter-panel")).toBeVisible();
@@ -172,6 +173,8 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("wte-more")).toBeFocused();
     // the business report dialog behaves the same way
     await page.goto("/places/pho-hoa-pasteur/");
+    await page.waitForLoadState("networkidle"); // keyboard input before hydration is lost under load
+    await expect(page.getByTestId("fact-address")).toBeVisible();
     await page.getByTestId("action-report").focus();
     await page.keyboard.press("Enter");
     await expect(page.getByTestId("report-dialog")).toBeVisible();
@@ -200,6 +203,31 @@ test.describe("Hôm nay ăn gì?", () => {
       const maps = branch.getByTestId("wte-branch-maps");
       await expect(maps).toHaveAttribute("href", /^https:\/\//);
       await expect(maps).toHaveAttribute("target", "_blank");
+    }
+  });
+
+  test("C2: the first screen shows actionable options — 2 on a phone, controls beside results on desktop", async ({ page, isMobile }) => {
+    await page.goto("/what-to-eat/");
+    const cards = page.getByTestId("wte-results").getByTestId("wte-card");
+    await cards.first().waitFor();
+    if (isMobile) {
+      // without scrolling: the first two options' Maps links sit above the bottom navigation
+      const navTop = (await page.getByRole("navigation", { name: "Main mobile" }).boundingBox())!.y;
+      for (const i of [0, 1]) {
+        const maps = (await cards.nth(i).getByTestId("wte-branch-maps").boundingBox())!;
+        expect(maps.y + maps.height, `card ${i + 1} Maps link above the nav`).toBeLessThanOrEqual(navTop);
+      }
+      // the other controls are one tap away and still work
+      await page.getByTestId("wte-jump-filters").click();
+      await expect(page.getByTestId("wte-occasion-office-lunch")).toBeInViewport();
+    } else {
+      const controls = (await page.getByTestId("wte-controls").boundingBox())!;
+      const more = (await page.getByTestId("wte-controls-more").boundingBox())!;
+      const results = (await page.getByTestId("wte-results-section").boundingBox())!;
+      expect(results.x).toBeGreaterThan(controls.x + controls.width - 1); // results to the right
+      expect(Math.abs(more.x - controls.x)).toBeLessThan(1); // both control cards in the left column
+      expect(Math.abs(more.y - (controls.y + controls.height)), "the two control cards read as one (no gap)").toBeLessThan(2);
+      await expect(page.getByTestId("wte-jump-filters")).toBeHidden();
     }
   });
 
