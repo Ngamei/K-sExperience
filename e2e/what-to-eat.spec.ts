@@ -398,8 +398,10 @@ test.describe("live data counts", () => {
     await expect(page.getByTestId("settings")).toBeVisible();
     await expect(page.getByTestId("stat-food-items")).toHaveCount(0);
     await page.goto("/admin/");
+    await page.getByTestId("admin-mode-food").click(); // D111: Admin opens on All experiences
     await expect(page.getByTestId("kpi-dishes")).toContainText(String(DISH_COUNT));
     await expect(page.getByTestId("kpi-provinces")).toContainText(/\d+\/63/);
+    await page.getByTestId("admin-mode-all").click();
     await expect(page.getByTestId("kpi-unique-places")).toContainText(/\d+/);
     await expect(page.getByTestId("coverage-coffee")).toContainText(/\d+\/\d+/);
     await expect(page.getByTestId("admin-coverage").getByTestId("stat-food-items")).toHaveText(String(DISH_COUNT));

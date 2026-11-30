@@ -116,9 +116,16 @@ test.describe("Admin Portal (local mode)", () => {
     page.on("pageerror", (e) => errors.push(e.message));
     await page.goto("/admin/");
     await expect(page.getByTestId("admin-restricted")).toBeVisible();
+    // D111: Admin opens on All experiences — one tile per experience, each opens that experience
+    for (const id of ["food", "bars", "coffee", "spa", "beauty", "shopping", "sport"]) await expect(page.getByTestId(`coverage-${id}`)).toContainText(/\d+\/\d+/);
+    await expect(page.getByTestId("admin-context")).toHaveText("All experiences › Overview");
+    await page.getByTestId("coverage-beauty").click();
+    await expect(page.getByTestId("admin-context")).toHaveText("Nail & beauty › Overview");
+    await expect(page.getByTestId("admin-next-empty")).toBeVisible();
+    await expect(page.getByTestId("admin-section-nutrition")).toBeDisabled();
+    await page.getByTestId("admin-mode-food").click();
     await expect(page.getByTestId("kpi-provinces")).toContainText(/\d+\/63/);
     await expect(page.getByTestId("kpi-dishes-with-places")).toContainText(/\d+(\.\d)?%/);
-    for (const id of ["food", "bars", "coffee", "spa", "sport"]) await expect(page.getByTestId(`coverage-${id}`)).toContainText(/\d+\/\d+/);
     const expected: Record<string, string> = { business: "restaurant-name", catalogue: "dish-editor-select", menus: "evidence-status", nutrition: "admin-nutrition", research: "import-tool", quality: "admin-review", reports: "admin-reports-local", users: "admin-users", billing: "admin-billing", system: "admin-system", audit: "admin" };
     for (const [s, id] of Object.entries(expected)) {
       await page.getByTestId(`admin-section-${s}`).click();
@@ -129,6 +136,7 @@ test.describe("Admin Portal (local mode)", () => {
     await page.getByTestId("admin-section-catalogue").click();
     await page.getByTestId("admin-mode-coffee").click();
     await expect(page.getByTestId("module-admin")).toHaveAttribute("data-experience", "coffee");
+    await expect(page.getByTestId("admin-context")).toHaveText("Coffee › Catalogue Management");
     await page.goto("/admin/#billing");
     await expect(page.getByTestId("proj-mrr")).toHaveText("$2,789.00");
     await expect(page.getByTestId("proj-arr")).toHaveText("$33,468.00");
