@@ -1,21 +1,22 @@
 "use client";
 /**
- * Partner page editor (D99) — Flow 2 steps 3–9 and Flow 4 steps 1–14 (boards P12, P5, P7, F1, C1, P6) plus the
- * ownership transfer account action (P8). Owners edit a private draft, preview what changed and publish directly.
+ * Partner page editor (D99, layout D101) — reached from Settings → Your business. One private draft per branch, shown
+ * in the public page's layout; Preview as customer, then Publish directly. Ownership transfer (owners) at the end.
  * The page-complete check mirrors partner_page_missing(); the database re-checks everything on publish.
  */
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { ExternalLink, Plus, Trash2 } from "lucide-react";
+import { Eye, Plus, Trash2 } from "lucide-react";
 import { getSupabase } from "@/lib/supabase/client";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
-  cancelTransfer, getDraft, getListing, getPublication, listingTransfers, myListings, publicPageHref, publish, requestTransfer, saveDraft, type Publication,
+  cancelTransfer, getDraft, getListing, getTeam, inviteManager, removeManager, revokeManagerInvite, getPublication, listingTransfers, myListings, publicPageHref, publish, requestTransfer, saveDraft, type Draft, type Publication,
 } from "@/lib/partner/api";
 import { changedFields, cleanContent, DAYS, nameOrAddressChanged, OFFER_KINDS, pageMissing, PartnerContentSchema, type Day, type PartnerContent, type PartnerOffer } from "@/lib/partner/content";
+import { fill } from "@/lib/i18n/partner-dict";
 import { card, errorText, field, label, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
 
 const DAY_LABEL: Record<Day, string> = { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" };
@@ -42,7 +43,7 @@ export function PartnerEditor() {
   const s = usePartnerStrings();
   const id = useSearchParams().get("id") ?? "";
   return (
-    <PartnerShell title={s.editTitle} back={{ href: "/partner/", label: s.dashboard }}>
+    <PartnerShell title={s.editTitle} back={{ href: "/settings/#your-business", label: s.settings }}>
       <PartnerGate next={`/partner/edit/?id=${encodeURIComponent(id)}`}>{(user) => <Editor id={id} userId={user.id} />}</PartnerGate>
     </PartnerShell>
   );
@@ -59,20 +60,36 @@ function Editor({ id, userId }: { id: string; userId: string }) {
   if (!id) return <p className={card} role="alert">{s.errors.unknown_listing}</p>;
   if (listings.isLoading || listing.isLoading || draft.isLoading || pub.isLoading) return <p className="text-sm text-muted">…</p>;
   if (!mine || !listing.data) return <p className={card} role="alert" data-testid="partner-editor-denied">{s.errors.not_partner}</p>;
-  const start: PartnerContent = draft.data ?? pub.data?.content ?? {
+  const start: PartnerContent = draft.data?.content ?? pub.data?.content ?? {
     ...(listing.data.contact?.phone ? { phone: listing.data.contact.phone } : {}),
     ...(listing.data.contact?.website ? { website: listing.data.contact.website } : {}),
   };
-  return <EditorForm key={id} id={id} role={mine.role} listing={listing.data} published={pub.data ?? null} initial={start} />;
+  // Remount when a newer draft is loaded (e.g. "Load theirs"), so the form starts from it.
+  return <EditorForm key={`${id}:${draft.data?.updated_at ?? "none"}`} id={id} userId={userId} role={mine.role} listing={listing.data} published={pub.data ?? null}
+    initial={start} draftAt={draft.data?.updated_at ?? null} />;
 }
 
+const hhmm = (iso: string) => new Date(iso).toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
+const withFlag = (href: string, flag: string) => href + (href.includes("?") ? "&" : "?") + flag;
+const small = "text-[11px] uppercase tracking-[0.08em] text-muted";
+
 type ListingData = NonNullable<Awaited<ReturnType<typeof getListing>>>;
-function EditorForm({ id, role, listing: base, published, initial }: { id: string; role: "owner" | "manager"; listing: ListingData; published: Publication | null; initial: PartnerContent }) {
+/**
+ * D101: the editor uses the public page's own layout (header, facts, "From the business", hours) with every field
+ * editable in place; business info and page content are one page and one draft per branch. Ownership sits at the end.
+ */
+function EditorForm({ id, userId, role, listing: base, published, initial, draftAt }: {
+  id: string; userId: string; role: "owner" | "manager"; listing: ListingData; published: Publication | null; initial: PartnerContent; draftAt: string | null;
+}) {
   const s = usePartnerStrings();
   const sb = getSupabase()!;
   const qc = useQueryClient();
+  const router = useRouter();
   const [c, setC] = useState<PartnerContent>(initial);
   const [hours, setHours] = useState<HoursText>(() => hoursToText(initial.hours ?? (base.opening_hours as PartnerContent["hours"]) ?? undefined));
+  const [savedAt, setSavedAt] = useState<string | null>(draftAt);
+  const [dirty, setDirty] = useState(false);
+  const [conflict, setConflict] = useState<Draft | null>(null);
   const [msg, setMsg] = useState<{ tone: "ok" | "err"; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const parsedHours = textToHours(hours);
@@ -80,92 +97,145 @@ function EditorForm({ id, role, listing: base, published, initial }: { id: strin
   const missing = pageMissing(candidate, { address: base.address, hasHours: Boolean(base.opening_hours), sport: base.sport });
   const changed = changedFields(published?.content ?? null, candidate);
   const valid = PartnerContentSchema.safeParse(candidate);
+  const href = publicPageHref(id, base.experiences);
+  const ok = !busy && valid.success && parsedHours !== "invalid";
 
-  const set = <K extends keyof PartnerContent>(k: K, v: PartnerContent[K]) => setC((x) => ({ ...x, [k]: v }));
+  const set = <K extends keyof PartnerContent>(k: K, v: PartnerContent[K]) => { setDirty(true); setC((x) => ({ ...x, [k]: v })); };
   const setOffer = (i: number, patch: Partial<PartnerOffer>) => set("offers", (c.offers ?? []).map((o, j) => (j === i ? { ...o, ...patch } : o)));
-  const run = async (fn: () => Promise<string>) => {
-    setBusy(true); setMsg(null);
-    try { const ok = await fn(); setMsg({ tone: "ok", text: ok }); await qc.invalidateQueries(); } catch (e) { setMsg({ tone: "err", text: errorText(s, e) }); } finally { setBusy(false); }
+  /** One draft per branch: if another manager saved after we loaded, ask before overwriting (unless forced). */
+  const store = async (force = false): Promise<boolean> => {
+    if (!force) {
+      const remote = await getDraft(sb, id);
+      if (remote && remote.updated_at !== savedAt && remote.updated_by !== userId) { setConflict(remote); return false; }
+    }
+    await saveDraft(sb, id, candidate);
+    const fresh = await getDraft(sb, id);
+    setSavedAt(fresh?.updated_at ?? new Date().toISOString()); setDirty(false); setConflict(null);
+    return true;
   };
-  const save = () => run(async () => { await saveDraft(sb, id, candidate); return s.saved; });
-  const doPublish = () => run(async () => { await saveDraft(sb, id, candidate); await publish(sb, id); return s.published; });
-  const text = (k: "name" | "address" | "phone" | "website" | "booking_url" | "description", lbl: string, placeholder?: string) => (
-    <div><label className={label} htmlFor={`pe-${k}`}>{lbl}</label>
-      {k === "description"
-        ? <textarea id={`pe-${k}`} className={field + " h-24 py-2"} value={c[k] ?? ""} onChange={(e) => set(k, e.target.value)} />
-        : <input id={`pe-${k}`} className={field} value={c[k] ?? ""} placeholder={placeholder} onChange={(e) => set(k, e.target.value)} data-testid={`pe-${k}`} />}
-    </div>
+  const run = async (fn: () => Promise<void>) => {
+    setBusy(true); setMsg(null);
+    try { await fn(); } catch (e) { setMsg({ tone: "err", text: errorText(s, e) }); } finally { setBusy(false); }
+  };
+  const save = (force = false) => run(async () => { if (await store(force)) { setMsg({ tone: "ok", text: s.saved }); await qc.invalidateQueries({ queryKey: ["partner-listings"] }); } });
+  const preview = () => run(async () => { if (await store()) router.push(withFlag(href, "preview=draft")); });
+  const doPublish = () => run(async () => {
+    if (!(await store())) return;
+    await publish(sb, id);
+    await qc.invalidateQueries();
+    router.push(withFlag(href, "published=1"));
+  });
+  const input = (k: "name" | "address" | "phone" | "website" | "booking_url", lbl: string, placeholder?: string, cls = "") => (
+    <div className={cls}><label className={small} htmlFor={`pe-${k}`}>{lbl}</label>
+      <input id={`pe-${k}`} className={field + " mt-1"} value={c[k] ?? ""} placeholder={placeholder} onChange={(e) => set(k, e.target.value)} data-testid={`pe-${k}`} /></div>
   );
 
   return (
-    <div className="space-y-5">
-      <section className={card}>
-        <div className="flex flex-wrap items-center gap-2">
-          <p className="font-medium">{base.name}</p>
-          {published ? (published.hidden ? <Badge tone="warn">{s.hidden}</Badge> : <Badge tone="forest">{s.live}</Badge>) : <Badge tone="ochre">{s.draft}</Badge>}
-          <Button asChild size="sm" variant="outline" className="ml-auto"><Link href={publicPageHref(id, base.experiences)}><ExternalLink /> {s.viewPage}</Link></Button>
+    <div className="space-y-5 pb-48 lg:pb-28" data-testid="partner-editor-page">
+      <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-forest px-4 py-2.5 text-sm text-paper" data-testid="partner-edit-bar">
+        <span>{fill(s.editing, { name: base.name })} · {savedAt ? fill(s.draftLoaded, { time: hhmm(savedAt) }) : s.noDraftYet}</span>
+        <span className="flex items-center gap-2">
+          {published ? (published.hidden ? <Badge tone="warn">{s.hidden}</Badge> : <Badge tone="forest">{s.live}</Badge>) : <Badge tone="ochre">{s.notPublishedYet}</Badge>}
+          <Button asChild size="sm" variant="outline" className="bg-paper text-forest"><Link href="/settings/#your-business">{s.close}</Link></Button>
+        </span>
+      </div>
+
+      {conflict && (
+        <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-[#fff1c2] p-3 text-sm text-[#5f4a0f]" role="alert" data-testid="partner-conflict">
+          <span className="flex-1">{fill(s.conflict, { time: hhmm(conflict.updated_at) })}</span>
+          <Button size="sm" variant="outline" onClick={() => qc.invalidateQueries({ queryKey: ["partner-draft", id] })} data-testid="partner-load-theirs">{s.loadTheirs}</Button>
+          <Button size="sm" onClick={() => save(true)} data-testid="partner-overwrite">{s.overwrite}</Button>
         </div>
-        <p className="mt-1 text-sm text-muted">{s.editBody}</p>
+      )}
+
+      <section className="space-y-4 rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="partner-editor">
+        <div className="flex h-28 items-end justify-end rounded-2xl bg-gradient-to-br from-[#6d5236] via-[#c99a5b] to-forest-soft p-2 md:h-36" aria-hidden>
+          <span className="rounded-full bg-paper/90 px-2 py-0.5 text-[11px] text-muted">{s.photosLater}</span>
+        </div>
+        <div>
+          <label className={small} htmlFor="pe-name">{s.name}</label>
+          <input id="pe-name" className={field + " mt-1 h-auto py-1.5 font-display text-2xl text-forest md:text-3xl"} value={c.name ?? ""} placeholder={base.name} onChange={(e) => set("name", e.target.value)} data-testid="pe-name" />
+          <p className="mt-1 text-sm text-muted">{base.neighbourhood}</p>
+        </div>
+        <div className="grid gap-3 border-t border-line/70 pt-4 sm:grid-cols-2">
+          {input("address", s.address, base.address)}
+          {input("phone", s.phone)}
+          {input("website", s.website, "https://")}
+          {input("booking_url", s.booking, "https://")}
+        </div>
+        <details className="text-sm">
+          <summary className="cursor-pointer text-forest">{s.adjustPin}</summary>
+          <div className="mt-2 grid gap-3 sm:grid-cols-2">
+            <div><label className={small} htmlFor="pe-lat">{s.lat}</label><input id="pe-lat" className={field + " mt-1"} inputMode="decimal" value={c.lat ?? ""} onChange={(e) => set("lat", e.target.value === "" ? undefined : Number(e.target.value))} /></div>
+            <div><label className={small} htmlFor="pe-lon">{s.lon}</label><input id="pe-lon" className={field + " mt-1"} inputMode="decimal" value={c.lon ?? ""} onChange={(e) => set("lon", e.target.value === "" ? undefined : Number(e.target.value))} /></div>
+          </div>
+          <p className="mt-1 text-xs text-muted">{s.pinHint}</p>
+        </details>
       </section>
 
-      <section className={card + " grid gap-4 md:grid-cols-2"} data-testid="partner-editor">
-        {text("name", s.name, base.name)}
-        {text("address", s.address, base.address)}
-        <div><label className={label} htmlFor="pe-lat">{s.lat}</label><input id="pe-lat" className={field} inputMode="decimal" value={c.lat ?? ""} onChange={(e) => set("lat", e.target.value === "" ? undefined : Number(e.target.value))} /></div>
-        <div><label className={label} htmlFor="pe-lon">{s.lon}</label><input id="pe-lon" className={field} inputMode="decimal" value={c.lon ?? ""} onChange={(e) => set("lon", e.target.value === "" ? undefined : Number(e.target.value))} />
-          <p className="mt-1 text-xs text-muted">{s.pinHint}</p></div>
-        {text("phone", s.phone)}
-        {text("website", s.website, "https://")}
-        {text("booking_url", s.booking, "https://")}
-        <div className="md:col-span-2">{text("description", s.description)}</div>
-        <fieldset className="md:col-span-2">
-          <legend className={label}>{s.hours}</legend>
-          <p className="mb-2 text-xs text-muted">{s.hoursHint}</p>
-          <div className="grid gap-2 sm:grid-cols-2">
-            {DAYS.map((d) => <label key={d} className="flex items-center gap-2 text-sm"><span className="w-8 text-muted">{DAY_LABEL[d]}</span>
-              <input className={field} value={hours[d]} placeholder={s.closed} onChange={(e) => setHours((h) => ({ ...h, [d]: e.target.value }))} data-testid={`pe-hours-${d}`} /></label>)}
-          </div>
-          {parsedHours === "invalid" && <p className="mt-1 text-xs text-[#8a3f26]" role="alert">{s.errors.invalid_content}</p>}
-        </fieldset>
-        <fieldset className="md:col-span-2" data-testid="partner-offers">
-          <legend className={label}>{s.offers}</legend>
+      <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_300px]">
+        <section className="space-y-3 rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="partner-offers">
+          <p className={small}>{s.fromBusiness}</p>
+          <div><label className={small} htmlFor="pe-description">{s.description}</label>
+            <textarea id="pe-description" className={field + " mt-1 h-24 py-2"} value={c.description ?? ""} onChange={(e) => set("description", e.target.value)} data-testid="pe-description" /></div>
+          <p className={small}>{s.offers}</p>
           <ul className="space-y-3">
             {(c.offers ?? []).map((o, i) => (
               <li key={i} className="grid gap-2 rounded-2xl border border-line/70 p-3 sm:grid-cols-6" data-testid="partner-offer">
-                <select aria-label={s.kind} className={field + " sm:col-span-1"} value={o.kind} onChange={(e) => setOffer(i, { kind: e.target.value as PartnerOffer["kind"] })}>
+                <select aria-label={s.kind} className={field + " sm:col-span-2"} value={o.kind} onChange={(e) => setOffer(i, { kind: e.target.value as PartnerOffer["kind"] })}>
                   {OFFER_KINDS.map((k) => <option key={k} value={k}>{s.kinds[k]}</option>)}
                 </select>
-                <input aria-label={s.title} placeholder={s.title} className={field + " sm:col-span-3"} value={o.title} onChange={(e) => setOffer(i, { title: e.target.value })} />
+                <input aria-label={s.title} placeholder={s.title} className={field + " sm:col-span-4"} value={o.title} onChange={(e) => setOffer(i, { title: e.target.value })} />
                 <input aria-label={s.price} placeholder={s.price} inputMode="numeric" className={field + " sm:col-span-2"} value={o.price_vnd ?? ""} onChange={(e) => setOffer(i, { price_vnd: e.target.value === "" ? undefined : Math.round(Number(e.target.value.replace(/\D/g, ""))) })} />
-                <input aria-label={s.schedule} placeholder={s.schedule} className={field + " sm:col-span-3"} value={o.schedule ?? ""} onChange={(e) => setOffer(i, { schedule: e.target.value || undefined })} />
+                <input aria-label={s.schedule} placeholder={s.schedule} className={field + " sm:col-span-2"} value={o.schedule ?? ""} onChange={(e) => setOffer(i, { schedule: e.target.value || undefined })} />
                 <input aria-label={s.booking} placeholder="https://" className={field + " sm:col-span-2"} value={o.booking_url ?? ""} onChange={(e) => setOffer(i, { booking_url: e.target.value || undefined })} />
-                <Button variant="ghost" size="sm" onClick={() => set("offers", (c.offers ?? []).filter((_, j) => j !== i))} aria-label={s.removeOffer}><Trash2 /></Button>
+                <Button variant="ghost" size="sm" className="sm:col-span-6 sm:justify-self-end" onClick={() => set("offers", (c.offers ?? []).filter((_, j) => j !== i))} aria-label={s.removeOffer}><Trash2 /> {s.removeOffer}</Button>
               </li>
             ))}
           </ul>
-          <Button variant="outline" size="sm" className="mt-3" onClick={() => set("offers", [...(c.offers ?? []), { kind: base.sport ? "trial" : "dish", title: "" }])} data-testid="partner-add-offer"><Plus /> {s.addOffer}</Button>
-        </fieldset>
+          <Button variant="outline" size="sm" onClick={() => set("offers", [...(c.offers ?? []), { kind: base.sport ? "trial" : "dish", title: "" }])} data-testid="partner-add-offer"><Plus /> {s.addOffer}</Button>
+        </section>
+        <aside className="space-y-4">
+          <fieldset className="rounded-3xl border border-line/80 bg-paper p-4">
+            <legend className="px-1 font-display text-lg text-forest">{s.hours}</legend>
+            <p className="mb-2 text-xs text-muted">{s.hoursHint}</p>
+            <div className="grid gap-1.5">
+              {DAYS.map((d) => <label key={d} className="flex items-center gap-2 text-sm"><span className="w-8 text-muted">{DAY_LABEL[d]}</span>
+                <input className={field + " h-9"} value={hours[d]} placeholder={s.closed} onChange={(e) => { setDirty(true); setHours((h) => ({ ...h, [d]: e.target.value })); }} data-testid={`pe-hours-${d}`} /></label>)}
+            </div>
+            {parsedHours === "invalid" && <p className="mt-1 text-xs text-[#8a3f26]" role="alert">{s.errors.invalid_content}</p>}
+          </fieldset>
+          {missing.length > 0 && (
+            <div className="rounded-2xl bg-[#fde8e4] p-3 text-sm text-[#7a2e1f]" data-testid="partner-missing">
+              <p className="font-medium">{s.missingTitle}</p>
+              <ul className="mt-1 list-disc pl-5">{missing.map((m) => <li key={m} data-missing={m}>{s.missing[m]}</li>)}</ul>
+            </div>
+          )}
+        </aside>
+      </div>
+
+      <section className={card} data-testid="partner-ownership">
+        <h2 className="font-display text-xl text-forest">{s.ownership}</h2>
+        <p className="mt-1 text-sm">{fill(s.youAre, { role: role === "owner" ? s.owner : s.manager })}</p>
+        <TeamSection id={id} isOwner={role === "owner"} />
+        {role === "owner" && <TransferSection id={id} />}
       </section>
 
-      <section className={card} data-testid="partner-preview">
-        <h2 className="font-display text-xl">{s.preview}</h2>
-        {changed.length ? <p className="mt-1 text-sm">{s.changed}: <span data-testid="partner-changed">{changed.map((k) => s[k as keyof typeof s] && typeof s[k as keyof typeof s] === "string" ? (s[k as keyof typeof s] as string) : k).join(", ")}</span></p> : <p className="mt-1 text-sm text-muted">{s.nothingChanged}</p>}
-        {published && nameOrAddressChanged(published.content, candidate) && <p className="mt-2 text-xs text-[#8a6420]" data-testid="partner-name-change-note">{s.nameChangedNote}</p>}
-        {missing.length > 0 && (
-          <div className="mt-3 rounded-2xl bg-[#fde8e4] p-3 text-sm text-[#7a2e1f]" data-testid="partner-missing">
-            <p className="font-medium">{s.missingTitle}</p>
-            <ul className="mt-1 list-disc pl-5">{missing.map((m) => <li key={m} data-missing={m}>{s.missing[m]}</li>)}</ul>
+      <div className="fixed inset-x-0 bottom-[calc(60px+env(safe-area-inset-bottom))] z-30 border-t border-line bg-paper/95 px-4 pb-3 pt-3 backdrop-blur md:px-6 lg:bottom-0 lg:pb-[max(12px,env(safe-area-inset-bottom))]" data-testid="partner-preview">
+        <div className="mx-auto flex max-w-4xl flex-wrap items-center gap-2">
+          <div className="min-w-0 flex-1 text-xs">
+            <p className={dirty ? "text-[#8a6420]" : "text-forest"} data-testid="partner-draft-status">{dirty ? s.unsavedChanges : savedAt ? "✓ " + fill(s.draftSavedAt, { time: hhmm(savedAt) }) : s.noDraftYet}</p>
+            {changed.length ? <p className="truncate text-muted">{s.changed}: <span data-testid="partner-changed">{changed.map((k) => s[k as keyof typeof s] && typeof s[k as keyof typeof s] === "string" ? (s[k as keyof typeof s] as string) : k).join(", ")}</span></p>
+              : <p className="text-muted">{s.nothingChanged}</p>}
+            {published && nameOrAddressChanged(published.content, candidate) && <p className="text-[#8a6420]" data-testid="partner-name-change-note">{s.nameChangedNote}</p>}
+            {!valid.success && <p className="text-[#8a3f26]" role="alert" data-testid="partner-invalid">{s.errors.invalid_content}</p>}
+            {msg && <p className={msg.tone === "ok" ? "text-forest" : "text-[#8a3f26]"} role={msg.tone === "err" ? "alert" : "status"} data-testid="partner-editor-msg">{msg.text}</p>}
           </div>
-        )}
-        {!valid.success && <p className="mt-2 text-sm text-[#8a3f26]" role="alert" data-testid="partner-invalid">{s.errors.invalid_content}</p>}
-        <div className="mt-4 flex flex-wrap gap-2">
-          <Button variant="outline" onClick={save} disabled={busy || !valid.success || parsedHours === "invalid"} data-testid="partner-save">{s.saveDraft}</Button>
-          <Button onClick={doPublish} disabled={busy || !valid.success || parsedHours === "invalid" || missing.length > 0} data-testid="partner-publish">{s.publish}</Button>
+          <Button variant="outline" size="sm" onClick={() => save()} disabled={!ok} data-testid="partner-save">{s.saveDraft}</Button>
+          <Button variant="outline" size="sm" onClick={preview} disabled={!ok} data-testid="partner-preview-customer"><Eye /> {s.previewCustomer}</Button>
+          <Button size="sm" onClick={doPublish} disabled={!ok || missing.length > 0} data-testid="partner-publish">{s.publish}</Button>
         </div>
-        {msg && <p className={"mt-2 text-sm " + (msg.tone === "ok" ? "text-forest" : "text-[#8a3f26]")} role={msg.tone === "err" ? "alert" : "status"} data-testid="partner-editor-msg">{msg.text}</p>}
-      </section>
-
-      {role === "owner" && <TransferSection id={id} />}
+      </div>
     </div>
   );
 }
@@ -182,8 +252,8 @@ function TransferSection({ id }: { id: string }) {
   const last = transfers.data?.[0];
   const run = async (fn: () => Promise<unknown>) => { setMsg(""); try { await fn(); await qc.invalidateQueries({ queryKey: ["partner-transfers", id] }); } catch (e) { setMsg(errorText(s, e)); } };
   return (
-    <section className={card} data-testid="partner-transfer">
-      <h2 className="font-display text-xl">{s.transferTitle}</h2>
+    <section className="mt-3 border-t border-line/70 pt-3" data-testid="partner-transfer">
+      <h3 className="font-medium">{s.transferTitle}</h3>
       <p className="mt-1 text-sm text-muted">{s.transferBody}</p>
       {open ? (
         <div className="mt-3 text-sm" data-testid="partner-transfer-open" data-status={open.status}>
@@ -198,6 +268,69 @@ function TransferSection({ id }: { id: string }) {
           <div className="md:col-span-2"><Button variant="outline" disabled={!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)} onClick={() => run(() => requestTransfer(sb, id, email, reason))} data-testid="partner-send-transfer">{s.sendTransfer}</Button></div>
         </div>
       )}
+      {msg && <p className="mt-2 text-sm text-[#8a3f26]" role="alert">{msg}</p>}
+    </section>
+  );
+}
+
+/** D102: who manages this branch. Owners invite managers (one-time link, no K's review), remove them, cancel invites. */
+function TeamSection({ id, isOwner }: { id: string; isOwner: boolean }) {
+  const s = usePartnerStrings();
+  const sb = getSupabase()!;
+  const qc = useQueryClient();
+  const team = useQuery({ queryKey: ["partner-team", id], queryFn: () => getTeam(sb, id) });
+  const [email, setEmail] = useState("");
+  const [link, setLink] = useState<{ email: string; url: string } | null>(null);
+  const [copied, setCopied] = useState(false);
+  const [confirm, setConfirm] = useState<string | null>(null);
+  const [msg, setMsg] = useState("");
+  const date = (iso: string) => new Date(iso).toLocaleDateString("vi-VN");
+  const run = async (fn: () => Promise<unknown>) => { setMsg(""); try { await fn(); await qc.invalidateQueries({ queryKey: ["partner-team", id] }); } catch (e) { setMsg(errorText(s, e)); } };
+  const invite = () => run(async () => {
+    const tok = await inviteManager(sb, id, email);
+    setLink({ email: email.trim().toLowerCase(), url: `${window.location.origin}/partner/invite/?token=${tok}` }); setEmail(""); setCopied(false);
+  });
+  return (
+    <section className="mt-3 border-t border-line/70 pt-3" data-testid="partner-team">
+      <h3 className="font-medium">{s.team}</h3>
+      <p className="text-xs text-muted">{s.teamBody}</p>
+      <ul className="mt-2 divide-y divide-line/60 text-sm">
+        {team.data?.members.map((m) => (
+          <li key={m.user_id} className="flex flex-wrap items-center gap-2 py-2" data-testid="partner-team-member" data-role={m.role}>
+            <span className="min-w-0 flex-1 truncate">{m.email}{m.is_me ? ` (${s.you})` : ""}</span>
+            <Badge tone={m.role === "owner" ? "forest" : "outline"}>{m.role === "owner" ? s.owner : s.manager}</Badge>
+            {isOwner && m.role === "manager" && (confirm === m.user_id
+              ? <span className="flex items-center gap-2 text-xs"><span>{fill(s.confirmRemove, { email: m.email })}</span>
+                  <Button size="sm" onClick={() => run(async () => { await removeManager(sb, id, m.user_id); setConfirm(null); })} data-testid="partner-team-remove-yes">{s.removeMember}</Button>
+                  <Button size="sm" variant="ghost" onClick={() => setConfirm(null)}>{s.cancel}</Button></span>
+              : <Button size="sm" variant="ghost" onClick={() => setConfirm(m.user_id)} data-testid="partner-team-remove">{s.removeMember}</Button>)}
+          </li>
+        ))}
+        {team.data?.invites.map((i) => (
+          <li key={i.id} className="flex flex-wrap items-center gap-2 py-2 text-muted" data-testid="partner-team-invite">
+            <span className="min-w-0 flex-1 truncate">{i.email}</span>
+            <span className="text-xs">{fill(s.pendingInvite, { date: date(i.expires_at) })}</span>
+            {isOwner && <Button size="sm" variant="ghost" onClick={() => run(() => revokeManagerInvite(sb, i.id))} data-testid="partner-team-cancel-invite">{s.cancelInvite}</Button>}
+          </li>
+        ))}
+      </ul>
+      {isOwner && (link ? (
+        <div className="mt-2 space-y-2 rounded-2xl bg-ivory-deep p-3 text-sm" data-testid="partner-team-link">
+          <p className="font-medium">{fill(s.inviteLinkTitle, { email: link.email })}</p>
+          <input readOnly className={field + " font-mono text-xs"} value={link.url} onFocus={(e) => e.target.select()} data-testid="partner-team-link-url" />
+          <p className="text-xs text-muted">{fill(s.inviteLinkBody, { email: link.email })}</p>
+          <div className="flex gap-2">
+            <Button size="sm" onClick={async () => { await navigator.clipboard?.writeText(link.url).catch(() => {}); setCopied(true); }}>{copied ? s.copied : s.copyLink}</Button>
+            <Button size="sm" variant="outline" onClick={() => setLink(null)}>{s.done}</Button>
+          </div>
+        </div>
+      ) : (
+        <div className="mt-2 flex flex-wrap items-end gap-2">
+          <div className="min-w-0 flex-1"><label className={label} htmlFor="pt-manager">{s.managerEmail}</label>
+            <input id="pt-manager" type="email" className={field} value={email} onChange={(e) => setEmail(e.target.value)} data-testid="partner-team-email" /></div>
+          <Button variant="outline" disabled={!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.trim())} onClick={invite} data-testid="partner-team-invite-btn">{s.createInviteLink}</Button>
+        </div>
+      ))}
       {msg && <p className="mt-2 text-sm text-[#8a3f26]" role="alert">{msg}</p>}
     </section>
   );

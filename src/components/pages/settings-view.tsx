@@ -15,9 +15,10 @@ import { cn } from "@/lib/utils";
 import { ItemArt } from "@/components/engine/item-art";
 import { LOWEST_PAID_MONTHLY, PLANS, usd } from "@/lib/membership/plans";
 import { SettingsBlock, SettingsRow, SettingsSection } from "@/components/settings/settings-ui";
+import { YourBusinessSettings } from "@/components/partner/your-business-settings";
 
 /**
- * Customer Settings (KEX-SET-01): Account → Membership → Your experience → App preferences → Help & information.
+ * Customer Settings (KEX-SET-01): Account → Membership → Your business (owners only, D101) → Your experience → App preferences → Help & information.
  * Nothing here exposes infrastructure, data-completeness or administration — those live in the restricted Admin Portal.
  */
 export function SettingsView() {
@@ -36,6 +37,8 @@ export function SettingsView() {
 
       <AccountCard />
       <MembershipCard />
+      {/* D101: owners edit their branches here; the public page stays view-only. */}
+      <YourBusinessSettings />
 
       <SettingsSection title={s.yourExperience} id="your-experience">
         <SettingsBlock id="experience-mode">

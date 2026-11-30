@@ -6,7 +6,7 @@
  */
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft, BadgeCheck, Bookmark, Images, Check, Clock, ExternalLink, Globe, Lock, MapPin, Navigation, Phone, Share2, Store, TriangleAlert } from "lucide-react";
+import { ArrowLeft, BadgeCheck, Bookmark, Images, Check, Clock, ExternalLink, Globe, Lock, MapPin, Navigation, Phone, Store, TriangleAlert } from "lucide-react";
 import { loc, themeVars } from "@/experiences/registry";
 import { BUSINESS_TYPE_DEFS, formatVnd, priceAccess, type BusinessProfileModel, type BusinessTypeDef, type ProfileOffering } from "@/lib/business/profile";
 import { businessDict, type BusinessStrings } from "@/lib/i18n/business-dict";
@@ -15,6 +15,7 @@ import { useT } from "@/lib/i18n/use-t";
 import { COPY } from "@/engine/copy";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ShareButton } from "@/components/ui/share-button";
 import { SampleBadge, StatusDot } from "@/components/food/badges";
 import { useAuth } from "@/components/shell/auth-provider";
 import { useVenuePhotos } from "./venue-photos";
@@ -23,7 +24,8 @@ import { infoState } from "@/lib/membership/plans";
 import { ReportButton } from "./report-dialog";
 import { cn } from "@/lib/utils";
 import { supabaseEnabled } from "@/lib/supabase/client";
-import { applyPartnerOverlay, usePartnerPublication } from "@/lib/partner/overlay";
+import { applyPartnerOverlay, useManagesListing, usePageFlags, usePartnerDraftOverlay, usePartnerPublication } from "@/lib/partner/overlay";
+import { fill, partnerDict } from "@/lib/i18n/partner-dict";
 
 const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
 
@@ -172,22 +174,37 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
   const { locale } = useT();
   const s = businessDict(locale);
   // D99: the business's own published update (Partner Portal), overlaid and labelled separately. Never on samples.
-  const overlay = usePartnerPublication(researched.isSample ? null : researched.id);
+  const published = usePartnerPublication(researched.isSample ? null : researched.id);
+  // D101: view-only for everyone. Owners only get one-time notices and, from the editor, a preview of their draft.
+  const { user } = useAuth();
+  const flags = usePageFlags();
+  const manages = useManagesListing(researched.isSample ? null : researched.id, Boolean(user));
+  const draft = usePartnerDraftOverlay(flags.preview && manages ? researched.id : null);
+  const previewing = flags.preview && manages;
+  const overlay = previewing ? draft : published;
+  const [dismissed, setDismissed] = useState(false);
+  const dismiss = () => { setDismissed(true); window.history.replaceState(null, "", window.location.pathname + window.location.search.replace(/[?&](welcome|published)=[^&]*/g, "").replace(/^&/, "?")); };
+  const ps = partnerDict(locale);
   const m = applyPartnerOverlay(researched, overlay);
   const def = BUSINESS_TYPE_DEFS[m.type];
-  const [shared, setShared] = useState(false);
   const open = isOpenAt(m.hours, new Date());
-  const share = async () => {
-    const url = window.location.href;
-    try {
-      if (navigator.share) await navigator.share({ title: m.name, url });
-      else { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2500); }
-    } catch { /* user cancelled */ }
-  };
   const action = "h-11 justify-center rounded-xl";
   return (
     <article className="mx-auto max-w-4xl space-y-5 px-4 py-6 md:px-6 md:py-10" style={themeVars(def.experience) as React.CSSProperties} data-testid={testid} data-business-type={m.type}>
       <Link href={back.href} className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-forest"><ArrowLeft className="size-4" /> {back.label}</Link>
+      {previewing && (
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-forest px-4 py-2.5 text-sm text-paper" data-testid="owner-preview-bar">
+          <span>{ps.previewBar}</span>
+          <Button asChild size="sm" variant="outline" className="bg-paper text-forest"><Link href={`/partner/edit/?id=${encodeURIComponent(m.id)}`}>{ps.backToEditing}</Link></Button>
+        </div>
+      )}
+      {!previewing && manages && !dismissed && (flags.welcome || flags.published) && (
+        <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-charcoal px-4 py-2.5 text-sm text-paper" role="status" data-testid="owner-toast">
+          <span className="flex-1">{flags.published ? ps.publishedToast : fill(ps.welcomeToast, { name: m.name })}</span>
+          {flags.welcome && <Link href="/settings/#your-business" className="underline">{ps.toSettings}</Link>}
+          <button type="button" className="underline" onClick={dismiss}>{ps.dismiss}</button>
+        </div>
+      )}
       {m.isSample && (
         <div className="flex gap-2 rounded-2xl bg-[#fff1c2] p-3 text-sm text-[#5f4a0f] ring-1 ring-[#e4c35a]" data-testid="sample-warning"><TriangleAlert className="size-5 shrink-0" /> {locale === "vi" ? "Đây là quán mẫu hư cấu dùng để minh họa giao diện. Đừng tìm đến — nơi này không tồn tại." : "This is a fictional sample venue used to demonstrate the interface. Do not visit — it does not exist."}</div>
       )}
@@ -233,7 +250,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
           {m.isSample ? <Button variant="subtle" className={action} disabled><Navigation /> {s.directions}</Button>
             : <Button asChild variant="subtle" className={action}><a href={m.mapsUrl} target="_blank" rel="noreferrer" data-testid={actions.mapsTestId ?? "action-directions"}><Navigation /> {s.directions}</a></Button>}
           <Button variant={actions.saved ? "primary" : "subtle"} className={action} onClick={actions.onSave} aria-pressed={actions.saved} disabled={m.isSample} data-testid={actions.saveTestId}><Bookmark className={actions.saved ? "fill-current" : ""} /> {actions.saved ? s.saved : s.save}</Button>
-          <Button variant="subtle" className={action} onClick={share} data-testid="action-share"><Share2 /> {shared ? s.copied : s.share}</Button>
+          <ShareButton title={m.name} variant="subtle" className={action} />
         </div>
         {m.links && m.links.length > 0 && (
           <div className="flex flex-wrap gap-2" data-testid="profile-links">{m.links.map((l) => <Button key={l.url} asChild variant="outline" size="sm"><a href={l.url} target="_blank" rel="noreferrer"><ExternalLink /> {l.label}</a></Button>)}</div>
@@ -277,8 +294,8 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
           <div className="space-y-2 rounded-3xl border border-line/80 bg-paper p-5 text-sm" data-testid="profile-footer-actions">
             {/* Fictional sample venues have nothing real to correct. */}
             <ReportButton target={{ establishmentId: m.id, establishmentName: m.name, experience: def.experience }} disabled={m.isSample} />
-            {/* D99: only a listing with no published owner shows the claim link; owned pages use "Report" (Flow 5). */}
-            {m.partner ? null : supabaseEnabled && !m.isSample
+            {/* D99/D101: no claim link on a page with a published owner, or for the account that already manages it. */}
+            {m.partner || manages ? null : supabaseEnabled && !m.isSample
               ? <Link href={`/partner/join/?id=${encodeURIComponent(m.id)}`} className="flex items-center justify-between gap-2 font-medium text-forest" data-testid="action-claim"><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><span aria-hidden>›</span></Link>
               : <div className="flex items-center justify-between gap-2 opacity-70" data-testid="action-claim" aria-disabled><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><Badge tone="outline">{s.soon}</Badge></div>}
           </div>

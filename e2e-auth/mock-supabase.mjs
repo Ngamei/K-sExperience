@@ -155,6 +155,8 @@ createServer(async (req, res) => {
   }
   // ---- 0020 Partner Portal (D99). Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -------
   if (p === "/__partner") return send(res, 200, db.partner);
+  // D101 test hook: another manager of the branch saves its one draft (simulates a concurrent edit).
+  if (p === "/__other-draft") { const est = url.searchParams.get("est"); const P = db.partner; P.drafts[est] = { content: { ...(P.drafts[est]?.content ?? {}), phone: "028 0000 0000" }, updated_at: new Date(Date.now() + 1000).toISOString(), updated_by: "00000000-0000-0000-0000-0000000000ff" }; return send(res, 200, { ok: true }); }
   {
     const P = db.partner, sub = subOf(req), staffP = isStaff(sub);
     const me = db.users.find((u) => u.id === sub);
@@ -169,7 +171,7 @@ createServer(async (req, res) => {
     const rows = (list) => one(list.filter((r) => match(r, filters(url))));
     function one(list) { return (req.headers.accept ?? "").includes("vnd.pgrst.object") ? (list.length === 1 ? send(res, 200, list[0]) : list.length === 0 ? send(res, 200, null) : send(res, 406, { code: "PGRST116" })) : send(res, 200, list); }
     if (p.startsWith("/rest/v1/rpc/") && ["my_contact_status", "listing_has_owner", "request_partner_invitation", "set_partner_request_checks", "peek_partner_invitation", "accept_partner_invitation", "my_partner_listings", "publish_partner_page",
-      "create_partner_invitation", "decline_partner_invitation_request", "staff_user_emails", "remove_partner_update", "set_partner_page_hidden", "open_partner_dispute", "decide_partner_dispute", "request_partner_transfer", "decide_partner_transfer", "revoke_partner_invitation", "cancel_partner_transfer", "add_partner_dispute_evidence"].includes(p.slice(13))) {
+      "create_partner_invitation", "decline_partner_invitation_request", "staff_user_emails", "remove_partner_update", "set_partner_page_hidden", "open_partner_dispute", "decide_partner_dispute", "request_partner_transfer", "decide_partner_transfer", "revoke_partner_invitation", "cancel_partner_transfer", "add_partner_dispute_evidence", "invite_partner_manager", "partner_team", "remove_partner_manager", "revoke_partner_manager_invite"].includes(p.slice(13))) {
       const fn = p.slice(13), a = await readBody(req);
       const verified = Boolean(me?.email);
       if (fn === "my_contact_status") return me ? send(res, 200, { email_confirmed: verified, phone_confirmed: Boolean(me.phone), phone_required: false, verified }) : send(res, 401, { message: "not_authenticated" });
@@ -227,7 +229,39 @@ createServer(async (req, res) => {
         if (!isPartner(i.establishment_id)) P.access.push({ id: randomUUID(), establishment_id: i.establishment_id, user_id: sub, role: i.role, source: i.transfer_id ? "transfer" : "invitation", created_at: new Date().toISOString(), revoked_at: null });
         return send(res, 200, i.establishment_id);
       }
-      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: ["food"] })));
+      // 0023 (D102) team: the owner invites managers; managers edit but cannot run the team.
+      const ownerOf = (est) => P.access.some((x) => x.establishment_id === est && x.user_id === sub && x.role === "owner" && !x.revoked_at);
+      if (fn === "invite_partner_manager") {
+        if (!ownerOf(a.est)) return denied("not_owner");
+        const em = String(a.invite_email ?? "").trim().toLowerCase();
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return refuse("bad_email");
+        if (active(a.est).some((x) => db.users.find((u) => u.id === x.user_id)?.email === em)) return refuse("already_member");
+        P.invitations.filter((x) => x.establishment_id === a.est && x.email === em && x.role === "manager" && !x.accepted_at && !x.revoked_at).forEach((x) => (x.revoked_at = new Date().toISOString()));
+        const token = randomBytes(24).toString("hex");
+        P.invitations.push({ id: randomUUID(), establishment_id: a.est, email: em, role: "manager", token_hash: hash(token), request_id: null, transfer_id: null, created_at: new Date().toISOString(), expires_at: new Date(Date.now() + 7 * 86400e3).toISOString(), accepted_at: null, revoked_at: null });
+        return send(res, 200, token);
+      }
+      if (fn === "partner_team") {
+        if (!isPartner(a.est) && !staffP) return denied("not_partner");
+        return send(res, 200, {
+          members: active(a.est).map((x) => ({ user_id: x.user_id, email: db.users.find((u) => u.id === x.user_id)?.email, role: x.role, since: x.created_at, is_me: x.user_id === sub })),
+          invites: P.invitations.filter((x) => x.establishment_id === a.est && x.role === "manager" && !x.accepted_at && !x.revoked_at).map((x) => ({ id: x.id, email: x.email, created_at: x.created_at, expires_at: x.expires_at })),
+        });
+      }
+      if (fn === "remove_partner_manager") {
+        if (!ownerOf(a.est)) return denied("not_owner");
+        const x = P.access.find((y) => y.establishment_id === a.est && y.user_id === a.member && y.role === "manager" && !y.revoked_at);
+        if (!x) return refuse("not_a_manager");
+        x.revoked_at = new Date().toISOString(); notify(a.est, x.user_id, "manager-removed");
+        return send(res, 200, null);
+      }
+      if (fn === "revoke_partner_manager_invite") {
+        const i = P.invitations.find((x) => x.id === a.inv && x.role === "manager");
+        if (!i || !ownerOf(i.establishment_id)) return denied("not_owner");
+        if (!i.accepted_at) i.revoked_at = i.revoked_at ?? new Date().toISOString();
+        return send(res, 200, null);
+      }
+      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: ["food"], draft_updated_at: P.drafts[x.establishment_id]?.updated_at ?? null, draft_by_me: P.drafts[x.establishment_id]?.updated_by === sub })));
       if (fn === "publish_partner_page") {
         if (!isPartner(a.est)) return denied("not_partner");
         const d = P.drafts[a.est]?.content; if (!d) return refuse("no_draft");

@@ -20,6 +20,7 @@ import { useUser } from "@/lib/store/user";
 import { EMPTY_PASSPORT } from "@/lib/passport/model";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ShareButton } from "@/components/ui/share-button";
 import { Chip } from "@/components/ui/chip";
 import { moduleStats } from "@/lib/data/platform-stats";
 import { ActiveFilterBar, CatalogueLayout, FilterDrawer, type ActiveChip, type FilterDef } from "./filter-drawer";
@@ -256,6 +257,7 @@ export function ItemDetail({ d }: { d: ModuleData }) {
       <div className="flex flex-wrap items-center gap-2">
         <Button variant={p.saved.includes(item.id) ? "primary" : "outline"} size="sm" onClick={() => toggleSaved(item.id)} data-testid="item-save"><Bookmark /> {loc(p.saved.includes(item.id) ? COPY.saved : COPY.save, locale)}</Button>
         <Button variant={p.tried[item.id] ? "primary" : "outline"} size="sm" onClick={() => toggleTried(item.id)} data-testid="item-tried"><Check /> {loc(m.terms.completed, locale)}</Button>
+        <ShareButton title={`${item.nameVi} · ${item.nameEn}`} size="sm" testid="item-share" />
       </div>
       {m.detailSections.map((sec) =>
         sec.id === "offerings" ? (

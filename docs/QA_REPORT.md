@@ -9,6 +9,47 @@
 | 3 | `npm run research:score` (empty `data/`) | "no sessions yet" — the committed `docs/RESEARCH_RESULTS.md` |
 | 4 | `git check-ignore research/sessions/data/x.csv` | ignored — filled sheets cannot be committed |
 | 5 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning) · **262** unit/integration · build · e2e 139 + 1 skipped · auth e2e 68 · modules e2e 66 |
+| 6 | `npm run qa` after merging `main` @ `19a2138` (PRs #33–#36) | typecheck ✅ · lint ✅ · 268 unit/integration ✅ · build ✅ · auth e2e ✅ · modules e2e ✅ · e2e **1 failed** (KEX-03 on desktop: "Advanced filters" clicked before hydration under full-suite load; 20/20 alone; no change to the screen or test since it last passed) |
+| 7 | Fix: the two What-to-eat tests that open the filter sheet right after load now wait for the first result card first (same root cause and fix as KEX-10) → `npx playwright test` | ✅ 141 passed + 1 skipped |
+
+## Nail & beauty split — D103, migration 0024 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `4ae4818`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0024; seed regenerated) | ✅ ALL DB TESTS PASSED — seven experience modules, `beauty` coming-soon, Sport still last |
+| 2 | Unit: registry order + names; nail-salon page type → `beauty` | ✅ 262 |
+| 3 | e2e `experiences.spec.ts`: Settings lists 7 modes; Nail & beauty disabled "Coming soon" / "Làm móng & làm đẹp"; Spa reads "Spa & wellness"; 7 passports | ✅ (in `npm run qa`) |
+| 4 | `npm run qa` | ✅ typecheck · lint · **262** unit/integration · build · e2e **141** + 1 skipped · auth e2e **78** · modules e2e **66** (re-run after merging PR #34) |
+
+## Share button on dish and item pages (2026-11-30, branch `ccr-79d2c7bf-evvxht` from `main` @ `216f7dd`, re-merged with `main` @ `20b71f6`)
+
+PO request: dish pages had Save and Mark as tried but no Share. One shared `ShareButton` (`src/components/ui/share-button.tsx`) now serves the business profile (unchanged behaviour, same `action-share` test id), dish pages (`share-dish`) and the item page of every module — Bars, Coffee, Spa, Sport (`item-share`). Device share sheet where available, otherwise the link is copied and the button says "Link copied" / "Đã sao chép liên kết".
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run typecheck` · `eslint` (changed files) · `npm test` | ✅ · ✅ · **262** passed |
+| 2 | `e2e/catalogue.spec.ts` new test (desktop + mobile): dish Share copies the link; Share visible on bars, coffee, spa, sport item pages | ✅ |
+| 3 | `npm run build:e2e` + `npx playwright test` (full default suite) | ✅ **141** passed, 1 skipped |
+| 4 | Browser check: `/dishes/banh-da-cua-hai-phong/` (desktop) and `/spa/item/?id=goi-dau-duong-sinh` (iPhone 13) | ✅ Share sits after Save / Mark as tried; fits on one row on mobile |
+| 5 | `npm run qa` after merging `main` @ `af0a697` | ✅ typecheck · lint · **262** unit/integration · build · e2e **141** + 1 skipped · auth e2e **76** · modules e2e **66** |
+| 6 | `npm run qa` after re-merging `main` @ `20b71f6` (final PR #34 head `8c8ce32`) | ✅ typecheck · lint · **262** unit/integration · build · e2e **141** + 1 skipped · auth e2e **78** · modules e2e **66** |
+| 7 | GitHub CI on `main` after merging PR #34 (`4ae4818`) | ✅ typecheck · lint · unit · build · e2e (main) · e2e (auth) · e2e (modules) · Supabase Preview |
+## Team — D102, migration 0023 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `af0a697`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0023) | ✅ ALL DB TESTS PASSED — 11 new `T:` checks: owner sees pending invite; existing member cannot be re-invited; non-owner cannot invite or read the team; invited manager gets manager access and sees the team; manager cannot invite, remove the owner or transfer; owner cancels an invite; removed manager loses access and is notified |
+| 2 | `e2e-auth/partner-portal.spec.ts` (desktop + mobile) | ✅ 10 — new: owner creates a manager link → manager accepts, edits and saves, has no team or transfer controls → owner removes them (two-step) → manager denied and notified |
+| 3 | `npm run qa` | ✅ typecheck · lint · **262** unit/integration · build · e2e **139** + 1 skipped · auth e2e **78** · modules e2e **66** |
+
+## Owner view — D101, migration 0022 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `216f7dd`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0022) | ✅ ALL DB TESTS PASSED — new: listing shows the draft save time |
+| 2 | `e2e-auth/partner-portal.spec.ts` (desktop + mobile) | ✅ 8 — accept lands on the public page with the one-time note and no claim link; Settings → Your business row status unpublished → draft → live; editor in page layout ("Unsaved changes" → "Draft saved"); Preview as customer shows the draft only to the manager (guest with `?preview=draft` sees the normal page); Publish returns to the page with "Published"; another manager's newer save → Load theirs / Overwrite; rest of the journey unchanged |
+| 3 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning) · **262** unit/integration · build · e2e **139** + 1 skipped · auth e2e **76** · modules e2e **66** |
+| 4 | Independent test script | `docs/handover/PARTNER-PORTAL-TEST-PROMPT.md` (10 scenario groups + known gaps) — not yet run |
 
 ## Partner invitation request form — D100, migration 0021 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `fe8a428`)
 

@@ -10,6 +10,7 @@ import { useShowSamples, useUser } from "@/lib/store/user";
 import { buildAvailabilityIndex, statusOf } from "@/lib/food/availability";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ShareButton } from "@/components/ui/share-button";
 import { DishArt } from "@/components/food/dish-art";
 import { DishHeroPhoto } from "@/components/food/dish-image";
 import { OfferingRow } from "@/components/engine/offering-row";
@@ -122,6 +123,7 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
             <Button variant={tried ? "primary" : "outline"} onClick={() => toggleTried(id)} data-testid="tried-dish" aria-pressed={Boolean(tried)}>
               <Check /> {tried ? `${t("dish.tried")} · ${tried}` : t("dish.markTried")}
             </Button>
+            <ShareButton title={`${d.nameVi} · ${d.nameEn}`} testid="share-dish" />
             {collections.length > 0 && (
               <div className="relative">
                 <Button variant="ghost" onClick={() => setColOpen((o) => !o)}><FolderPlus /> {t("dish.addToCollection")}</Button>

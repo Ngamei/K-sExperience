@@ -155,6 +155,7 @@ function Invitations() {
   const rows = q.data ?? [];
   const look = useLookups([], rows.map((r) => r.establishment_id));
   const [est, setEst] = useState("");
+  const [role, setRole] = useState<"owner" | "manager">("owner");
   const [email, setEmail] = useState("");
   const [note, setNote] = useState("");
   const [token, setToken] = useState<string | null>(null);
@@ -164,13 +165,15 @@ function Invitations() {
     <div className="grid gap-4 lg:grid-cols-2">
       <section className={box + " space-y-3"} data-testid="admin-invite-form">
         <h3 className="font-display text-lg">Invite partner</h3>
-        <p className="text-xs text-muted">The owner gets access to this one listing only. It never includes Admin.</p>
+        <p className="text-xs text-muted">Access to this one listing only. It never includes Admin. Owners can also invite their own managers from the editor (D102).</p>
         {token ? <InviteLink token={token} onDone={() => { setToken(null); setEst(""); setEmail(""); setNote(""); }} /> : (
           <>
             <div><label className={label} htmlFor="ai-est">Listing id</label><input id="ai-est" className={field} value={est} onChange={(e) => setEst(e.target.value.trim())} placeholder="e.g. pho-hoa-pasteur" /></div>
-            <div><label className={label} htmlFor="ai-email">Owner email</label><input id="ai-email" type="email" className={field} value={email} onChange={(e) => setEmail(e.target.value)} /></div>
+            <div><label className={label} htmlFor="ai-role">Role</label>
+              <select id="ai-role" className={field} value={role} onChange={(e) => setRole(e.target.value as "owner" | "manager")}><option value="owner">Owner (listing must have no owner)</option><option value="manager">Manager (edits and publishes; no transfer, no team)</option></select></div>
+            <div><label className={label} htmlFor="ai-email">Email</label><input id="ai-email" type="email" className={field} value={email} onChange={(e) => setEmail(e.target.value)} /></div>
             <div><label className={label} htmlFor="ai-note">How you verified ownership (Admin only)</label><textarea id="ai-note" className={field + " h-20 py-2"} value={note} onChange={(e) => setNote(e.target.value)} /></div>
-            <Button disabled={!est || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || note.trim().length < 5} onClick={() => act(async () => setToken(await createInvitation(sb, { establishmentId: est, email, note })))} data-testid="admin-create-invite">Create invite</Button>
+            <Button disabled={!est || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || note.trim().length < 5} onClick={() => act(async () => setToken(await createInvitation(sb, { establishmentId: est, email, note, role })))} data-testid="admin-create-invite">Create invite</Button>
           </>
         )}
         {msg && <p className="text-sm text-[#8a3f26]" role="alert">{msg}</p>}
