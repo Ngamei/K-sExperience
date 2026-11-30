@@ -226,6 +226,61 @@ test("one draft per branch: saving over another manager's newer save asks first 
   expect(dump.drafts["pho-hoa-pasteur"].content.website).toBe("https://phohoa.example.com");
 });
 
+test("the owner invites a manager; the manager edits but cannot run the team; the owner removes them (D102)", async ({ browser }) => {
+  const ownerEmail = unique("owner");
+  const owner = await signedIn(browser, ownerEmail);
+  const adminEmail = unique("admin");
+  const admin = await signedIn(browser, adminEmail);
+  await mock(`/__role?email=${encodeURIComponent(adminEmail)}&role=admin`);
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-invitations").click();
+  await admin.locator("#ai-est").fill("pho-hoa-pasteur");
+  await admin.locator("#ai-email").fill(ownerEmail);
+  await admin.locator("#ai-note").fill("Met the owner at the shop on 4 Dec.");
+  await admin.getByTestId("admin-create-invite").click();
+  const ownerInvite = new URL(await admin.getByTestId("admin-invite-url").inputValue());
+  await owner.goto(ownerInvite.pathname + ownerInvite.search);
+  await owner.getByTestId("partner-terms").check();
+  await owner.getByTestId("partner-accept").click();
+  await expect(owner).toHaveURL(/welcome=owner/);
+
+  // Owner: editor → Ownership → Team → invite a manager (one-time link)
+  const managerEmail = unique("manager");
+  await owner.goto("/partner/edit/?id=pho-hoa-pasteur");
+  await expect(owner.getByTestId("partner-team-member")).toHaveCount(1);
+  await owner.getByTestId("partner-team-email").fill(managerEmail);
+  await owner.getByTestId("partner-team-invite-btn").click();
+  const link = new URL(await owner.getByTestId("partner-team-link-url").inputValue());
+  expect(link.pathname + link.search).toMatch(/^\/partner\/invite\/\?token=[0-9a-f]{48}$/);
+  await owner.getByRole("button", { name: "Done" }).click();
+  await expect(owner.getByTestId("partner-team-invite")).toContainText(managerEmail);
+
+  // Manager accepts, lands on the page; can edit; sees the team but no invite, remove or transfer controls
+  const manager = await signedIn(browser, managerEmail);
+  await manager.goto(link.pathname + link.search);
+  await manager.getByTestId("partner-terms").check();
+  await manager.getByTestId("partner-accept").click();
+  await expect(manager).toHaveURL(/welcome=owner/);
+  await manager.goto("/partner/edit/?id=pho-hoa-pasteur");
+  await expect(manager.getByTestId("partner-team-member")).toHaveCount(2);
+  await expect(manager.getByTestId("partner-team-email")).toHaveCount(0);
+  await expect(manager.getByTestId("partner-team-remove")).toHaveCount(0);
+  await expect(manager.getByTestId("partner-transfer")).toHaveCount(0);
+  await manager.getByTestId("pe-phone").fill("028 3829 7943");
+  await manager.getByTestId("partner-save").click();
+  await expect(manager.getByTestId("partner-draft-status")).toContainText("Draft saved");
+
+  // Owner removes the manager (two-step); the manager loses access and is told
+  await owner.reload();
+  await owner.locator('[data-testid="partner-team-member"][data-role="manager"]').getByTestId("partner-team-remove").click();
+  await owner.getByTestId("partner-team-remove-yes").click();
+  await expect(owner.getByTestId("partner-team-member")).toHaveCount(1);
+  await manager.goto("/partner/edit/?id=pho-hoa-pasteur");
+  await expect(manager.getByTestId("partner-editor-denied")).toBeVisible();
+  await manager.goto("/partner/");
+  await expect(manager.getByTestId("partner-notification").filter({ hasText: "removed you" })).toBeVisible();
+});
+
 test("signed-out visitors are asked to sign in; the partner workspace never shows partner data to guests", async ({ page }) => {
   await page.goto("/partner/");
   await expect(page.getByTestId("partner-signin")).toBeVisible();

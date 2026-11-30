@@ -956,6 +956,43 @@ update partner_settings set require_phone_verification = false;
 insert into results select 'P: access changes are audited', count(*) >= 3 from content_audit where table_name = 'partner_access';
 insert into results select 'P: partner trigger functions not executable by API roles', not has_function_privilege('authenticated', 'audit_partner_row()', 'execute')
   and not has_function_privilege('authenticated', 'partner_require_contact()', 'execute') and not has_function_privilege('anon', 'partner_notify(text, uuid, text, jsonb)', 'execute');
+-- 0023 D102: team — the owner (now 104 on pho-hoa-pasteur) invites a manager; managers edit but cannot run the team
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+insert into ptok select 'mgr', invite_partner_manager('pho-hoa-pasteur', 'Owner@Example.com');
+insert into results select 'T: owner sees the pending manager invite', count(*) = 1 from jsonb_array_elements(partner_team('pho-hoa-pasteur')->'invites') i where i->>'email' = 'owner@example.com';
+do $$ begin
+  begin perform invite_partner_manager('pho-hoa-pasteur', 'newowner@example.com'); insert into results values ('T: cannot invite an existing member', false);
+  exception when others then insert into results values ('T: cannot invite an existing member', sqlerrm like '%already_member%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
+do $$ begin
+  begin perform invite_partner_manager('pho-hoa-pasteur', 'x@example.com'); insert into results values ('T: non-owner cannot invite', false);
+  exception when others then insert into results values ('T: non-owner cannot invite', true); end;
+  begin perform partner_team('pho-hoa-pasteur'); insert into results values ('T: outsiders cannot read the team', false);
+  exception when others then insert into results values ('T: outsiders cannot read the team', true); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
+select accept_partner_invitation((select v from ptok where k = 'mgr'));
+insert into results select 'T: invited manager gets manager access', count(*) = 1 from partner_access where establishment_id = 'pho-hoa-pasteur' and user_id = '00000000-0000-0000-0000-000000000101' and role = 'manager' and revoked_at is null;
+insert into results select 'T: manager sees the team', jsonb_array_length(partner_team('pho-hoa-pasteur')->'members') = 2;
+do $$ begin
+  begin perform invite_partner_manager('pho-hoa-pasteur', 'y@example.com'); insert into results values ('T: manager cannot invite', false);
+  exception when others then insert into results values ('T: manager cannot invite', sqlerrm like '%not_owner%'); end;
+  begin perform remove_partner_manager('pho-hoa-pasteur', '00000000-0000-0000-0000-000000000104'); insert into results values ('T: manager cannot remove the owner', false);
+  exception when others then insert into results values ('T: manager cannot remove the owner', true); end;
+  begin perform request_partner_transfer('pho-hoa-pasteur', 'z@example.com', 'x'); insert into results values ('T: manager cannot transfer ownership', false);
+  exception when others then insert into results values ('T: manager cannot transfer ownership', true); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+insert into ptok select 'mgr2', invite_partner_manager('pho-hoa-pasteur', 'later@example.com');
+select revoke_partner_manager_invite((select (i->>'id') from jsonb_array_elements(partner_team('pho-hoa-pasteur')->'invites') i where i->>'email' = 'later@example.com'));
+insert into results select 'T: owner cancels a pending invite', peek_partner_invitation((select v from ptok where k = 'mgr2'))->>'status' = 'revoked';
+select remove_partner_manager('pho-hoa-pasteur', '00000000-0000-0000-0000-000000000101');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
+insert into results select 'T: removed manager loses access and is told', not is_partner_of('pho-hoa-pasteur')
+  and exists (select 1 from partner_notifications where kind = 'manager-removed');
+reset role;
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;

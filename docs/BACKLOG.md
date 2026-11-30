@@ -132,6 +132,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | PARTNER-08 | P1 | CC | **Invitation request form** (D100, migration 0021): contact details + Admin call-back checklist; no uploads | `test:db` (9 new P: checks) + auth e2e | 🟡 PR open |
 | PARTNER-09 | P1 | CC | **Owner view** (D101, migration 0022): view-only page, Settings → Your business, editor in page layout, Preview as customer, one draft per branch + conflict check | `test:db` + auth e2e (8) | 🟡 PR open |
 | PARTNER-10 | P3 | PO→CC | Brand grouping of branches (shared menu/About, "apply to all branches") — deferred by PO 2026-11-30 | — | ⬜ |
+| PARTNER-11 | P1 | CC | **Team:** owner invites/removes managers; Admin invite role choice (D102, migration 0023) | `test:db` (11 T: checks) + auth e2e (10) | 🟡 PR open |
 | S4-MEM-03 | P0 | CC → PO | Plus is the default plan during development (D88); switch to Free at end of development (`DEFAULT_MEMBER_TIER` + `membership_settings.default_tier`) | unit + DB tests | ✅ default Plus · ⬜ PO switches to Free before launch |
 | S4-ENR-02 | P1 | CC | Enrichment for Coffee/Bars/Spa/Sport venues (intake rejects module enrich batches today) | importer + tests | ⬜ |
 | S4-DUP-01 | P1 | CC / CX | Review suspected duplicates flagged by CC-ENRICH-001 (Hồng Phát hủ tiếu ×2, Nhân Quán ×2, O Lê / Quán Xưa at 48 CMT8, `quan-269-de-tham` name) | decision per pair | ⬜ |
