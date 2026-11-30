@@ -97,7 +97,7 @@ Status: ✅ done · 🔄 in progress · ⬜ todo · ⛔ blocked (reason).
 | KEX-AUTH-01 | P0 | PO/CX | Verify real account creation + cross-device Passport on hosted Supabase (needs test inboxes + independent browser profiles) | 2 real accounts, 2 devices, Passport persists | ⛔ test inboxes/profiles unavailable |
 | KEX-MEM-02 | P1 | PO/CC | Subscription payments (provider choice; webhook → `user_memberships.source='billing'` via service role) | PO approval of provider | ⬜ |
 | KEX-SET-02 | P1 | PO/CC | Help Centre, feedback, report-incorrect-information, Terms of Service, notifications, appearance, Home & Workplace (currently Coming soon) | content/owners supplied | ⬜ |
-| KEX-BIZ-01 | P2 | CC | Business Portal: owner permissions scoped to verified business records (third permission system) | design + RLS tests | ⬜ |
+| KEX-BIZ-01 | P2 | CC | Business Portal: owner permissions scoped to verified business records (third permission system) | design + RLS tests | 🟡 phase 1 built (D99, migration 0020, `/partner`): 42 RLS tests; phase 2 items below |
 
 ## Sprint 4 — Launch readiness: data quality, retention, launch (PO 2026-11-28, D81)
 
@@ -122,7 +122,13 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | S4-UX-02 | P1 | CX / PO | Visual fidelity review vs PO mockups (390 px + 1280 px) | deviation list | ⬜ |
 | S4-UAT-01 | P1 | PO | Human UAT plan for pilot customers (Founding Members) | survey + interview guide | ⬜ after D83 approval |
 | S4-PAY-01 | P2 | CC (later) | Payment integration — provider eligibility for the Vietnamese entity first; **no live payments** | PO approval | ⬜ deferred |
-| S4-BIZ-01 | P2 | CC | Merchant portal architecture only (claiming via reports, scoped owner permissions); listings + self-management free (D86) | design note + RLS sketch | ⬜ |
+| S4-BIZ-01 | P2 | CC | Merchant portal architecture only (claiming via reports, scoped owner permissions); listings + self-management free (D86) | design note + RLS sketch | ✅ superseded by D99 (built, not just designed) |
+| PARTNER-02 | P1 | PO | Approve an **SMS provider** for Supabase phone auth, then turn on `partner_settings.require_phone_verification` (D99) | PO decision + provider configured | ⬜ |
+| PARTNER-03 | P1 | PO→CC | Approve an **email provider**; send `partner_notifications` (name/address change, removals, disputes, transfers) by email (D99) | emails sent from the outbox, tested | ⬜ |
+| PARTNER-04 | P2 | CC | **New business** registration (Flow 1 steps 12–15): draft listing outside K's researched data, HCMC + duplicate checks, public page for ids not in the static build | design + RLS tests | ⬜ |
+| PARTNER-05 | P2 | PO→CC | **K's Partner** (Flow 3): MST + bank-name automatic check (KYB), paid plan, badge — needs PO approval for the lookup provider and payments | PO approvals | ⬜ |
+| PARTNER-06 | P2 | CC | Photo uploads for owners and evidence files for disputes (private bucket, like `report-evidence`) | RLS + storage tests | ⬜ |
+| PARTNER-07 | P1 | PO | Partner terms text (legal copy) behind the terms checkbox; add `/partner/**` to Supabase redirect URLs before enabling in production | PO | ⬜ |
 | S4-MEM-03 | P0 | CC → PO | Plus is the default plan during development (D88); switch to Free at end of development (`DEFAULT_MEMBER_TIER` + `membership_settings.default_tier`) | unit + DB tests | ✅ default Plus · ⬜ PO switches to Free before launch |
 | S4-ENR-02 | P1 | CC | Enrichment for Coffee/Bars/Spa/Sport venues (intake rejects module enrich batches today) | importer + tests | ⬜ |
 | S4-DUP-01 | P1 | CC / CX | Review suspected duplicates flagged by CC-ENRICH-001 (Hồng Phát hủ tiếu ×2, Nhân Quán ×2, O Lê / Quán Xưa at 48 CMT8, `quan-269-de-tham` name) | decision per pair | ⬜ |
