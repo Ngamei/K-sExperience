@@ -15,6 +15,10 @@ alter table storage.objects enable row level security;
 -- storage.foldername stand-in (Supabase built-in)
 create or replace function storage.foldername(name text) returns text[] language sql immutable as $$ select (string_to_array(name, '/'))[1:array_length(string_to_array(name, '/'), 1) - 1] $$;
 alter table auth.users add column if not exists email text;
+-- 0020: confirmation stamps used by my_contact_status() (Supabase GoTrue columns).
+alter table auth.users add column if not exists email_confirmed_at timestamptz;
+alter table auth.users add column if not exists phone text;
+alter table auth.users add column if not exists phone_confirmed_at timestamptz;
 -- Like Supabase: functions created in public are executable by the API roles by default (default privileges apply
 -- at create time, so a migration's later REVOKE sticks — the same order of events as a real Supabase project).
 alter default privileges in schema public grant execute on functions to anon, authenticated;

@@ -779,5 +779,162 @@ set role anon;
 insert into results select 'D94: anon can read price_unit', count(price_unit) >= 0 from dish_restaurant_links;
 reset role;
 -- end 0019 ------------------------------------------------------------------------------------------------
+-- 0020 D99: Partner Portal --------------------------------------------------------------------------------------
+reset role;
+insert into auth.users (id, email, email_confirmed_at) values
+  ('00000000-0000-0000-0000-000000000101', 'owner@example.com', now()),
+  ('00000000-0000-0000-0000-000000000102', 'claimant@example.com', now()),
+  ('00000000-0000-0000-0000-000000000103', 'unverified@example.com', null),
+  ('00000000-0000-0000-0000-000000000104', 'newowner@example.com', now()),
+  ('00000000-0000-0000-0000-000000000105', 'partneradmin@example.com', now());
+insert into user_roles values ('00000000-0000-0000-0000-000000000105', 'admin');
+create temp table ptok (k text primary key, v text);
+grant all on ptok to anon, authenticated;
+-- (a) anon: nothing private is readable; an unknown token is just "invalid"
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'P: anon cannot read partner access', count(*) = 0 from partner_access;
+insert into results select 'P: anon cannot read invitations', count(*) = 0 from partner_invitations;
+insert into results select 'P: unknown invitation token is invalid', peek_partner_invitation('nope')->>'status' = 'invalid';
+do $$ begin
+  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner'); insert into results values ('P: anon cannot request an invitation', false);
+  exception when others then insert into results values ('P: anon cannot request an invitation', true); end;
+end $$;
+reset role;
+-- (b) Flow 1: an unverified account is refused; a verified owner asks for an invitation
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000103';
+do $$ begin
+  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner'); insert into results values ('P: unverified contact cannot request', false);
+  exception when others then insert into results values ('P: unverified contact cannot request', sqlerrm like '%contact_not_verified%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
+insert into ptok select 'req', request_partner_invitation('pho-hoa-pasteur', 'owner')::text;
+insert into results select 'P: owner sees own request', count(*) = 1 from partner_invitation_requests;
+do $$ begin
+  begin insert into partner_access (establishment_id, user_id, source) values ('pho-hoa-pasteur', '00000000-0000-0000-0000-000000000101', 'invitation');
+    insert into results values ('P: partner cannot grant themselves access', false);
+  exception when others then insert into results values ('P: partner cannot grant themselves access', true); end;
+end $$;
+do $$ begin
+  begin perform create_partner_invitation('pho-hoa-pasteur', 'owner@example.com', 'self-invite attempt'); insert into results values ('P: non-staff cannot create invitations', false);
+  exception when others then insert into results values ('P: non-staff cannot create invitations', true); end;
+end $$;
+-- (c) Admin verifies and invites from the request; the token works once, only for the invited email
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'P: staff see the request queue', count(*) = 1 from partner_invitation_requests where status = 'new';
+insert into ptok select 'tok', create_partner_invitation('pho-hoa-pasteur', 'Owner@Example.com', 'Called the published number on 4 Dec.', 'owner', (select v from ptok where k = 'req'));
+insert into results select 'P: request marked invited', status = 'invited' from partner_invitation_requests where id = (select v::uuid from ptok where k = 'req');
+insert into results select 'P: only the token hash is stored', count(*) = 1 from partner_invitations where token_hash <> (select v from ptok where k = 'tok') and char_length(token_hash) = 64;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
+insert into results select 'P: peek shows a valid invite but not the email', (peek_partner_invitation((select v from ptok where k = 'tok'))->>'status') = 'valid'
+  and (peek_partner_invitation((select v from ptok where k = 'tok'))->>'email_matches')::boolean = false
+  and peek_partner_invitation((select v from ptok where k = 'tok'))->>'email_hint' = 'o•••@example.com';
+do $$ begin
+  begin perform accept_partner_invitation((select v from ptok where k = 'tok')); insert into results values ('P: another account cannot accept', false);
+  exception when others then insert into results values ('P: another account cannot accept', sqlerrm like '%email_mismatch%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
+insert into results select 'P: invited owner accepts', accept_partner_invitation((select v from ptok where k = 'tok')) = 'pho-hoa-pasteur';
+insert into results select 'P: owner is now a partner', is_partner_of('pho-hoa-pasteur') and not is_partner_of('banh-mi-huynh-hoa');
+do $$ begin
+  begin perform accept_partner_invitation((select v from ptok where k = 'tok')); insert into results values ('P: invitation works once', false);
+  exception when others then insert into results values ('P: invitation works once', true); end;
+end $$;
+insert into results select 'P: owner lists own listing', count(*) = 1 from my_partner_listings();
+-- (d) Flow 2: draft (validated), page-complete check, publish directly, notification on name change
+do $$ begin
+  begin insert into partner_drafts (establishment_id, content) values ('pho-hoa-pasteur', '{"menu_secret":"x"}'); insert into results values ('P: unknown draft keys rejected', false);
+  exception when check_violation then insert into results values ('P: unknown draft keys rejected', true); end;
+end $$;
+insert into partner_drafts (establishment_id, content) values ('pho-hoa-pasteur', '{"name":"Phở Hòa Pasteur (test)","phone":"028 3829 7943","hours":{"mon":[["06:00","22:00"]]}}');
+insert into results select 'P: draft stamped with the editor', updated_by = '00000000-0000-0000-0000-000000000101' from partner_drafts where establishment_id = 'pho-hoa-pasteur';
+insert into results select 'P: publish succeeds', (publish_partner_page('pho-hoa-pasteur')->>'name_or_address_changed')::boolean;
+insert into results select 'P: name change emails every partner (outbox)', count(*) = 1 from partner_notifications where kind = 'name-address-changed';
+update partner_drafts set content = '{"name":"Phở Hòa Pasteur (test)","phone":"028 3829 7943","hours":{"mon":[["06:00","23:00"]]},"lat":21.03,"lon":105.85}' where establishment_id = 'pho-hoa-pasteur';
+do $$ begin
+  begin perform publish_partner_page('pho-hoa-pasteur'); insert into results values ('P: a pin outside HCMC is refused', false);
+  exception when others then insert into results values ('P: a pin outside HCMC is refused', sqlerrm like '%outside_hcmc%'); end;
+end $$;
+update partner_drafts set content = '{"name":"Phở Hòa Pasteur (test)","phone":"028 3829 7943","hours":{"mon":[["06:00","23:00"]]}}' where establishment_id = 'pho-hoa-pasteur';
+insert into results select 'P: second publish without name change sends no email', not (publish_partner_page('pho-hoa-pasteur')->>'name_or_address_changed')::boolean
+  and (select count(*) from partner_notifications where kind = 'name-address-changed') = 1;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000103';
+do $$ begin
+  begin update partner_drafts set content = '{}' where establishment_id = 'pho-hoa-pasteur'; exception when others then null; end;
+  begin perform publish_partner_page('pho-hoa-pasteur'); insert into results values ('P: non-partner cannot publish', false);
+  exception when others then insert into results values ('P: non-partner cannot publish', true); end;
+end $$;
+insert into results select 'P: non-partner cannot read the draft', count(*) = 0 from partner_drafts;
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'P: anon reads the published overlay', content->'hours'->'mon'->0->>1 = '23:00' from partner_publications where establishment_id = 'pho-hoa-pasteur';
+insert into results select 'P: anon cannot read publication history', count(*) = 0 from partner_publication_history;
+reset role;
+-- (e) Admin removes the latest update (previous version back), hides and unhides; partners are told why
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select remove_partner_update('pho-hoa-pasteur', 'Hours do not match the venue sign.');
+insert into results select 'P: removing an update restores the previous version', content->'hours'->'mon'->0->>1 = '22:00' from partner_publications where establishment_id = 'pho-hoa-pasteur';
+select set_partner_page_hidden('pho-hoa-pasteur', true, 'Reported closed; checking.');
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'P: hidden overlay is not public', count(*) = 0 from partner_publications where establishment_id = 'pho-hoa-pasteur';
+reset role;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
+insert into results select 'P: owner still sees own hidden page', count(*) = 1 from partner_publications;
+insert into results select 'P: owner told about removal and hiding', count(*) = 2 from partner_notifications where kind in ('update-removed', 'page-hidden');
+do $$ begin
+  begin perform set_partner_page_hidden('pho-hoa-pasteur', false, ''); insert into results values ('P: partner cannot unhide', false);
+  exception when others then insert into results values ('P: partner cannot unhide', true); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select set_partner_page_hidden('pho-hoa-pasteur', false, null);
+-- (f) Flow 5: a listing with an owner cannot be requested; the claimant opens a dispute; Admin moves access
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
+do $$ begin
+  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner'); insert into results values ('P: owned listing goes to dispute, not request', false);
+  exception when others then insert into results values ('P: owned listing goes to dispute, not request', sqlerrm like '%listing_has_owner%'); end;
+end $$;
+insert into ptok select 'disp', open_partner_dispute('pho-hoa-pasteur', 'owner', 'I opened this restaurant in 1968; licence attached.')::text;
+insert into results select 'P: claimant reads own dispute only', count(*) = 1 from partner_disputes;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
+insert into results select 'P: current owner cannot read the dispute evidence', count(*) = 0 from partner_disputes;
+insert into results select 'P: current owner notified of the dispute', count(*) = 1 from partner_notifications where kind = 'dispute-opened';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select decide_partner_dispute((select v from ptok where k = 'disp'), 'claimant', 'Licence and phone call confirm the claimant.');
+insert into results select 'P: dispute moves access to the claimant', (select count(*) from partner_access where establishment_id = 'pho-hoa-pasteur' and revoked_at is null) = 1
+  and (select user_id from partner_access where establishment_id = 'pho-hoa-pasteur' and revoked_at is null) = '00000000-0000-0000-0000-000000000102';
+-- (g) Flow 4 transfer: owner asks, Admin approves (invite), new owner accepts, old access ends
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
+do $$ begin
+  begin perform request_partner_transfer('pho-hoa-pasteur', 'newowner@example.com', 'sold'); insert into results values ('P: former owner cannot transfer', false);
+  exception when others then insert into results values ('P: former owner cannot transfer', true); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
+insert into ptok select 'tr', request_partner_transfer('pho-hoa-pasteur', 'NewOwner@example.com', 'Selling the shop.')::text;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into ptok select 'trtok', decide_partner_transfer((select v from ptok where k = 'tr'), true, 'Called both owners; sale confirmed.');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+select accept_partner_invitation((select v from ptok where k = 'trtok'));
+insert into results select 'P: transfer completes on acceptance', (select status from partner_transfers where id = (select v::uuid from ptok where k = 'tr')) = 'completed'
+  and (select user_id from partner_access where establishment_id = 'pho-hoa-pasteur' and revoked_at is null) = '00000000-0000-0000-0000-000000000104'
+  and (select count(*) from partner_access where establishment_id = 'pho-hoa-pasteur' and revoked_at is null) = 1;
+-- (h) phone verification switch (off until an SMS provider is approved)
+reset role;
+update partner_settings set require_phone_verification = true;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
+do $$ begin
+  begin perform request_partner_invitation('banh-mi-huynh-hoa', 'owner'); insert into results values ('P: phone required when the setting is on', false);
+  exception when others then insert into results values ('P: phone required when the setting is on', sqlerrm like '%contact_not_verified%'); end;
+end $$;
+reset role;
+update partner_settings set require_phone_verification = false;
+insert into results select 'P: access changes are audited', count(*) >= 3 from content_audit where table_name = 'partner_access';
+insert into results select 'P: partner trigger functions not executable by API roles', not has_function_privilege('authenticated', 'audit_partner_row()', 'execute')
+  and not has_function_privilege('authenticated', 'partner_require_contact()', 'execute') and not has_function_privilege('anon', 'partner_notify(text, uuid, text, jsonb)', 'execute');
+-- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;

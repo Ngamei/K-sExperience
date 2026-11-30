@@ -1,7 +1,8 @@
 // Minimal in-memory stand-in for Supabase Auth (GoTrue) + PostgREST, for end-to-end tests of the
 // account flows only. Real security (RLS) is tested against PostgreSQL in `npm run test:db`.
 import { createServer } from "node:http";
-import { randomUUID } from "node:crypto";
+import { createHash, randomBytes, randomUUID } from "node:crypto";
+import { readFileSync } from "node:fs";
 
 const PORT = Number(process.argv[2] ?? 54321);
 const PK = {
@@ -10,8 +11,11 @@ const PK = {
   tasting_notes: ["user_id", "experience_id", "item_type", "item_id"],
   user_profiles: ["user_id"],
 };
+// 0020: real listings from the bundled data (the partner screens read the shared establishment table).
+const RESTAURANTS = JSON.parse(readFileSync(new URL("../data/hcmc-restaurants.json", import.meta.url), "utf8")).restaurants
+  .map((r) => ({ id: r.id, name: r.name, address: r.address, neighbourhood: r.neighbourhood, venue_type: r.venueType, is_sample: Boolean(r.isSample), opening_hours: r.openingHours ?? null, contact: r.contact ?? null }));
 let db;
-const reset = () => { db = { users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
+const reset = () => { db = { partner: { access: [], invitations: [], requests: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
 reset();
 
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
@@ -148,6 +152,135 @@ createServer(async (req, res) => {
       return send(res, 204);
     }
     return send(res, 403, { code: "42501", message: "permission denied" }); // no delete
+  }
+  // ---- 0020 Partner Portal (D99). Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -------
+  if (p === "/__partner") return send(res, 200, db.partner);
+  {
+    const P = db.partner, sub = subOf(req), staffP = isStaff(sub);
+    const me = db.users.find((u) => u.id === sub);
+    const refuse = (code) => send(res, 400, { code: "P0001", message: `partner_refused:${code}`, details: null, hint: null });
+    const denied = (m) => send(res, 403, { code: "42501", message: m });
+    const hash = (t) => createHash("sha256").update(t ?? "").digest("hex");
+    const active = (est) => P.access.filter((a) => a.establishment_id === est && !a.revoked_at);
+    const isPartner = (est) => active(est).some((a) => a.user_id === sub);
+    const listing = (id) => RESTAURANTS.find((r) => r.id === id);
+    const notifyAll = (est, kind, payload = {}) => active(est).forEach((a) => P.notes.push({ id: randomUUID(), recipient_id: a.user_id, establishment_id: est, kind, payload, created_at: new Date().toISOString(), read_at: null }));
+    const notify = (est, uid, kind, payload = {}) => P.notes.push({ id: randomUUID(), recipient_id: uid, establishment_id: est, kind, payload, created_at: new Date().toISOString(), read_at: null });
+    const rows = (list) => one(list.filter((r) => match(r, filters(url))));
+    function one(list) { return (req.headers.accept ?? "").includes("vnd.pgrst.object") ? (list.length === 1 ? send(res, 200, list[0]) : list.length === 0 ? send(res, 200, null) : send(res, 406, { code: "PGRST116" })) : send(res, 200, list); }
+    if (p.startsWith("/rest/v1/rpc/") && ["my_contact_status", "listing_has_owner", "request_partner_invitation", "peek_partner_invitation", "accept_partner_invitation", "my_partner_listings", "publish_partner_page",
+      "create_partner_invitation", "decline_partner_invitation_request", "staff_user_emails", "remove_partner_update", "set_partner_page_hidden", "open_partner_dispute", "decide_partner_dispute", "request_partner_transfer", "decide_partner_transfer", "revoke_partner_invitation", "cancel_partner_transfer", "add_partner_dispute_evidence"].includes(p.slice(13))) {
+      const fn = p.slice(13), a = await readBody(req);
+      const verified = Boolean(me?.email);
+      if (fn === "my_contact_status") return me ? send(res, 200, { email_confirmed: verified, phone_confirmed: Boolean(me.phone), phone_required: false, verified }) : send(res, 401, { message: "not_authenticated" });
+      if (fn === "listing_has_owner") return send(res, 200, active(a.est).length > 0);
+      if (fn === "peek_partner_invitation") {
+        const i = P.invitations.find((x) => x.token_hash === hash(a.token));
+        if (!i) return send(res, 200, { status: "invalid" });
+        return send(res, 200, { status: i.revoked_at ? "revoked" : i.accepted_at ? "used" : "valid", establishment_id: i.establishment_id, establishment_name: listing(i.establishment_id)?.name, role: i.role, expires_at: i.expires_at, email_matches: me?.email === i.email, email_hint: i.email.replace(/^(.).*(@.*)$/, "$1•••$2") });
+      }
+      if (fn === "staff_user_emails") return staffP ? send(res, 200, db.users.filter((u) => a.ids.includes(u.id)).map((u) => ({ id: u.id, email: u.email }))) : denied("not_staff");
+      if (!sub) return send(res, 401, { message: "not_authenticated" });
+      const staffOnly = ["create_partner_invitation", "decline_partner_invitation_request", "remove_partner_update", "set_partner_page_hidden", "decide_partner_dispute", "decide_partner_transfer", "revoke_partner_invitation"];
+      if (staffOnly.includes(fn) && !staffP) return denied("not_staff");
+      if (!staffOnly.includes(fn) && fn !== "my_partner_listings" && !verified) return refuse("contact_not_verified");
+      if (fn === "request_partner_invitation") {
+        if (!listing(a.est)) return refuse("unknown_listing");
+        if (active(a.est).length) return refuse("listing_has_owner");
+        let r = P.requests.find((x) => x.establishment_id === a.est && x.requester_id === sub && x.status === "new");
+        if (!r) { r = { id: randomUUID(), establishment_id: a.est, requester_id: sub, role: a.req_role ?? "owner", status: "new", decline_reason: null, created_at: new Date().toISOString(), decided_at: null }; P.requests.push(r); }
+        return send(res, 200, r.id);
+      }
+      if (fn === "create_partner_invitation") {
+        if (!listing(a.est)) return refuse("unknown_listing");
+        if (!a.from_transfer && active(a.est).length && (a.inv_role ?? "owner") === "owner") return refuse("listing_has_owner");
+        const token = randomBytes(24).toString("hex");
+        P.invitations.push({ id: randomUUID(), establishment_id: a.est, email: String(a.invite_email).toLowerCase().trim(), role: a.inv_role ?? "owner", token_hash: hash(token), request_id: a.from_request ?? null, transfer_id: a.from_transfer ?? null, created_at: new Date().toISOString(), expires_at: new Date(Date.now() + 7 * 86400e3).toISOString(), accepted_at: null, revoked_at: null });
+        const r = P.requests.find((x) => x.id === a.from_request); if (r) { r.status = "invited"; r.decided_at = new Date().toISOString(); }
+        return send(res, 200, token);
+      }
+      if (fn === "decline_partner_invitation_request") { const r = P.requests.find((x) => x.id === a.req && x.status === "new"); if (!r) return refuse("request_not_open"); Object.assign(r, { status: "declined", decline_reason: a.reason, decided_at: new Date().toISOString() }); notify(r.establishment_id, r.requester_id, "invitation-request-declined", { reason: a.reason }); return send(res, 204); }
+      if (fn === "revoke_partner_invitation") { const i = P.invitations.find((x) => x.id === a.inv); if (i && !i.accepted_at) i.revoked_at = new Date().toISOString(); return send(res, 204); }
+      if (fn === "accept_partner_invitation") {
+        const i = P.invitations.find((x) => x.token_hash === hash(a.token));
+        if (!i) return refuse("invalid_invitation");
+        if (i.revoked_at || i.accepted_at) return refuse("invitation_not_valid");
+        if (me.email !== i.email) return refuse("email_mismatch");
+        i.accepted_at = new Date().toISOString();
+        if (i.transfer_id) { const t = P.transfers.find((x) => x.id === i.transfer_id); P.access.filter((x) => x.establishment_id === i.establishment_id && x.user_id === t.from_user && !x.revoked_at).forEach((x) => (x.revoked_at = new Date().toISOString())); t.status = "completed"; notify(i.establishment_id, t.from_user, "transfer-completed"); }
+        if (!isPartner(i.establishment_id)) P.access.push({ id: randomUUID(), establishment_id: i.establishment_id, user_id: sub, role: i.role, source: i.transfer_id ? "transfer" : "invitation", created_at: new Date().toISOString(), revoked_at: null });
+        return send(res, 200, i.establishment_id);
+      }
+      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: ["food"] })));
+      if (fn === "publish_partner_page") {
+        if (!isPartner(a.est)) return denied("not_partner");
+        const d = P.drafts[a.est]?.content; if (!d) return refuse("no_draft");
+        const base = listing(a.est), hours = d.hours ?? base?.opening_hours;
+        if (!hours || !Object.values(hours).some((x) => x.length)) return refuse("page_incomplete:hours");
+        const prev = P.pubs[a.est]?.content ?? {};
+        const changed = (d.name ?? base.name) !== (prev.name ?? base.name) || (d.address ?? base.address) !== (prev.address ?? base.address);
+        P.pubs[a.est] = { establishment_id: a.est, content: d, published_at: new Date().toISOString(), hidden: false };
+        P.history.push({ id: randomUUID(), establishment_id: a.est, action: "publish", content: d, actor: sub, reason: null, created_at: new Date().toISOString() });
+        if (changed) notifyAll(a.est, "name-address-changed", { by: sub });
+        return send(res, 200, { published_at: P.pubs[a.est].published_at, name_or_address_changed: changed });
+      }
+      if (fn === "remove_partner_update") { const pubs = P.history.filter((h) => h.establishment_id === a.est && h.action === "publish"); const prev = pubs[pubs.length - 2]; if (prev) P.pubs[a.est].content = prev.content; else delete P.pubs[a.est]; notifyAll(a.est, "update-removed", { reason: a.reason }); return send(res, 204); }
+      if (fn === "set_partner_page_hidden") { if (!P.pubs[a.est]) return refuse("nothing_published"); P.pubs[a.est].hidden = a.hide; notifyAll(a.est, a.hide ? "page-hidden" : "page-unhidden", { reason: a.reason }); return send(res, 204); }
+      if (fn === "open_partner_dispute") {
+        if (!active(a.est).length) return refuse("listing_has_no_owner");
+        if (isPartner(a.est)) return refuse("already_partner");
+        const d = { id: randomUUID(), establishment_id: a.est, claimant_id: sub, role: a.claim_role ?? "owner", evidence: a.evidence_text, status: "open", decision_reason: null, created_at: new Date().toISOString() };
+        P.disputes.push(d); notifyAll(a.est, "dispute-opened"); return send(res, 200, d.id);
+      }
+      if (fn === "decide_partner_dispute") {
+        const d = P.disputes.find((x) => x.id === a.did && x.status === "open"); if (!d) return refuse("dispute_not_open");
+        Object.assign(d, { status: a.outcome, decision_reason: a.reason });
+        if (a.outcome === "claimant") { notifyAll(d.establishment_id, "dispute-access-moved", { reason: a.reason }); active(d.establishment_id).forEach((x) => (x.revoked_at = new Date().toISOString())); P.access.push({ id: randomUUID(), establishment_id: d.establishment_id, user_id: d.claimant_id, role: d.role, source: "dispute", created_at: new Date().toISOString(), revoked_at: null }); notify(d.establishment_id, d.claimant_id, "access-granted", { reason: a.reason }); }
+        else notify(d.establishment_id, d.claimant_id, a.outcome === "more-evidence" ? "dispute-more-evidence" : "dispute-owner-kept", { reason: a.reason });
+        return send(res, 204);
+      }
+      if (fn === "add_partner_dispute_evidence") { const d = P.disputes.find((x) => x.id === a.did && x.claimant_id === sub && x.status === "more-evidence"); if (!d) return refuse("evidence_not_requested"); d.evidence += `\n---\n${a.evidence_text}`; d.status = "open"; return send(res, 204); }
+      if (fn === "request_partner_transfer") {
+        if (!active(a.est).some((x) => x.user_id === sub && x.role === "owner")) return denied("not_owner");
+        if (P.transfers.some((t) => t.establishment_id === a.est && ["pending", "invited"].includes(t.status))) return refuse("transfer_already_open");
+        const t = { id: randomUUID(), establishment_id: a.est, from_user: sub, new_owner_email: String(a.new_email).toLowerCase(), reason: a.why || null, status: "pending", decision_reason: null, created_at: new Date().toISOString() };
+        P.transfers.push(t); return send(res, 200, t.id);
+      }
+      if (fn === "cancel_partner_transfer") { const t = P.transfers.find((x) => x.id === a.tid && x.from_user === sub && x.status === "pending"); if (!t) return refuse("transfer_not_pending"); t.status = "cancelled"; return send(res, 204); }
+      if (fn === "decide_partner_transfer") {
+        const t = P.transfers.find((x) => x.id === a.tid && x.status === "pending"); if (!t) return refuse("transfer_not_pending");
+        if (!a.approve) { Object.assign(t, { status: "declined", decision_reason: a.note }); notify(t.establishment_id, t.from_user, "transfer-declined", { reason: a.note }); return send(res, 200, null); }
+        const token = randomBytes(24).toString("hex");
+        P.invitations.push({ id: randomUUID(), establishment_id: t.establishment_id, email: t.new_owner_email, role: "owner", token_hash: hash(token), request_id: null, transfer_id: t.id, created_at: new Date().toISOString(), expires_at: new Date(Date.now() + 7 * 86400e3).toISOString(), accepted_at: null, revoked_at: null });
+        t.status = "invited"; return send(res, 200, token);
+      }
+    }
+    const t = p.replace("/rest/v1/", "");
+    if (t === "restaurants" && req.method === "GET") {
+      let list = RESTAURANTS;
+      const or = url.searchParams.get("or"), inIds = url.searchParams.get("id")?.startsWith("in.") ? url.searchParams.get("id").slice(4, -1).split(",").map((x) => x.replace(/"/g, "")) : null;
+      if (or) { const term = (or.match(/ilike\.%(.*?)%/) ?? [])[1]?.toLowerCase() ?? ""; list = list.filter((r) => r.name.toLowerCase().includes(term) || r.address.toLowerCase().includes(term)); }
+      if (inIds) list = list.filter((r) => inIds.includes(r.id));
+      const fs = filters(url).filter(([k, v]) => k !== "or" && !(k === "id" && v.startsWith("in.")));
+      return one(list.filter((r) => match(r, fs)).slice(0, Number(url.searchParams.get("limit") ?? 50)));
+    }
+    if (t === "establishment_experiences" && req.method === "GET") return send(res, 200, [{ experience_id: "food" }]);
+    if (t === "partner_publications" && req.method === "GET") return rows(Object.values(P.pubs).filter((x) => !x.hidden || isPartner(x.establishment_id) || staffP));
+    if (t === "partner_drafts") {
+      if (req.method === "GET") return rows(Object.entries(P.drafts).filter(([k]) => isPartner(k) || staffP).map(([k, v]) => ({ establishment_id: k, ...v })));
+      if (req.method === "POST") { const b = await readBody(req); if (!isPartner(b.establishment_id)) return denied("new row violates row-level security policy for table \"partner_drafts\""); P.drafts[b.establishment_id] = { content: b.content, updated_at: new Date().toISOString(), updated_by: sub }; return send(res, 201); }
+    }
+    if (t === "partner_notifications") {
+      if (req.method === "GET") return rows(P.notes.filter((n) => n.recipient_id === sub || staffP).sort((x, y) => y.created_at.localeCompare(x.created_at)));
+      if (req.method === "PATCH") { const b = await readBody(req); P.notes.filter((n) => n.recipient_id === sub && match(n, filters(url))).forEach((n) => (n.read_at = b.read_at)); return send(res, 204); }
+    }
+    if (t === "partner_invitation_requests" && req.method === "GET") return rows(P.requests.filter((r) => r.requester_id === sub || staffP));
+    if (t === "partner_invitations" && req.method === "GET") return rows(staffP ? P.invitations : []);
+    if (t === "partner_access" && req.method === "GET") return rows(P.access.filter((x) => (x.user_id === sub || staffP) && !x.revoked_at));
+    if (t === "partner_transfers" && req.method === "GET") return rows(P.transfers.filter((x) => x.from_user === sub || isPartner(x.establishment_id) || staffP));
+    if (t === "partner_disputes" && req.method === "GET") return rows(P.disputes.filter((x) => x.claimant_id === sub || staffP));
+    if (t === "partner_publication_history" && req.method === "GET") return rows(P.history.filter((x) => isPartner(x.establishment_id) || staffP));
+    if (t.startsWith("partner_") && req.method !== "GET") return denied(`new row violates row-level security policy for table "${t}"`);
   }
   // ---- rest ---------------------------------------------------------------------------------
   if (p === "/rest/v1/rpc/delete_my_account") {

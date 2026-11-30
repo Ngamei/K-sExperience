@@ -88,3 +88,13 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - ✅ Stream C (lunch shortlist UI) — ✅ C1 coherent branch card (D94 `priceUnit`, D95 branch choice) · ✅ C2 first-screen results on phones · ✅ C3 "Distance from Bến Thành", no GPS · ✅ C4 "Confirm first" + no empty-supply chips · ✅ C5 separate entry points · ✅ C6 shared-pin picker · ✅ C7 visible "Reference image" caption (D96). Stream C complete entry points, C6 shared-pin picker.
 - 🔄 Stream D (data) — ✅ D5 pilot readiness report (`npm run data:pilot`) · ✅ D4 PR #16 dry run (recommendation in `docs/handover/PR16-DRY-RUN.md`) · 🔄 D3 brief out to research; D1/D2 need the pilot anchors (D91).
 - 🔄 Stream E (people research) — ✅ session kit (`research/sessions/`: consent draft, screener, moderator script, observation sheet) + `npm run research:score`; ⬜ consent approval, anchors and recruiting (PO).
+
+## Partner Portal — phase 1 (D99, branch `claude/charming-feynman-4m4432`)
+- [x] Migration 0020 + 42 RLS tests (`npm run test:db`): access, invitations, requests, drafts/publications/history, transfers, disputes, notifications, settings
+- [x] `/partner` dashboard, find/claim, request invitation, ownership dispute, accept invitation, page editor (preview, page-complete check, publish), ownership transfer
+- [x] Public business page overlay ("From the business", Contact verified badge, two source dates); claim link live in Supabase mode
+- [x] Admin → Partners: invitation requests, invitations, branches, studio updates (remove/hide), transfers, disputes
+- [x] e2e (auth suite, mock emulates 0020): claim → invite → accept → publish → public page → Admin removes; dispute; guest gate
+- [ ] Blocked on PO (rule 8): SMS provider (PARTNER-02), email provider (PARTNER-03), K's Partner KYB + payments (PARTNER-05), partner terms copy (PARTNER-07)
+- [ ] Next build items: new-business registration (PARTNER-04), owner photo + dispute evidence uploads (PARTNER-06)
+- [x] PO approved the merge 2026-11-30; 0020 applies via `supabase-deploy.yml` (no new Auth redirect URL needed: sign-in returns via `/auth/callback/`)

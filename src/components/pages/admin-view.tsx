@@ -1,5 +1,5 @@
 "use client";
-import { Activity, BookOpen, Building2, ClipboardList, CreditCard, Download, FileUp, Flag, FlaskConical, LayoutDashboard, LogOut, Salad, ShieldAlert, ShieldCheck, Tags, Users } from "lucide-react";
+import { Activity, BookOpen, Handshake, Building2, ClipboardList, CreditCard, Download, FileUp, Flag, FlaskConical, LayoutDashboard, LogOut, Salad, ShieldAlert, ShieldCheck, Tags, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
@@ -21,6 +21,7 @@ import { PlatformSummary, usePlatformStats } from "@/components/engine/platform-
 import { DishEditor, EvidenceEditor, RestaurantEditor, field, label, type Saver } from "@/components/admin/admin-forms";
 import { ModuleAdmin, type ModuleTab } from "@/components/admin/module-admin";
 import { ReportsQueue } from "@/components/admin/reports-queue";
+import { PartnersAdmin, type PartnersTab } from "@/components/admin/partners-admin";
 import { EXPERIENCES, isSelectable, loc, type ExperienceId } from "@/experiences/registry";
 import { adminAllowed, adminGate, canEdit, canManageMembers, localAdminAllowed, STAFF_ROLE_LABELS, STAFF_ROLES, type AdminGate, type StaffRole } from "@/lib/admin/access";
 import { annualSavingsPct, B2B_PLANS, LIMITS, PLANS, projectRevenue, TIERS, usd, type Tier } from "@/lib/membership/plans";
@@ -39,10 +40,11 @@ function download(name: string, data: unknown) {
  * Admin Portal (KEX-ADM-01): the existing Admin tools organised into operations modules. One admin system —
  * Food uses the dish/venue editors, other experiences reuse ModuleAdmin. Restricted: see src/lib/admin/access.ts.
  */
-type SectionId = "overview" | "business" | "catalogue" | "menus" | "nutrition" | "research" | "quality" | "reports" | "users" | "billing" | "system" | "audit";
+type SectionId = "overview" | "business" | "partners" | "catalogue" | "menus" | "nutrition" | "research" | "quality" | "reports" | "users" | "billing" | "system" | "audit";
 const SECTIONS: { id: SectionId; label: string; icon: LucideIcon; tabs?: { id: string; label: string }[]; module?: ModuleTab }[] = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
   { id: "business", label: "Business Directory", icon: Building2, tabs: [{ id: "establishments", label: "Establishments" }], module: "Establishments" },
+  { id: "partners", label: "Partners", icon: Handshake, tabs: [{ id: "requests", label: "Invitation requests" }, { id: "invitations", label: "Invitations" }, { id: "owners", label: "Branches" }, { id: "updates", label: "Studio updates" }, { id: "transfers", label: "Ownership transfers" }, { id: "disputes", label: "Ownership disputes" }] },
   { id: "catalogue", label: "Catalogue Management", icon: BookOpen, tabs: [{ id: "dishes", label: "Dishes" }, { id: "photos", label: "Photos" }], module: "Items" },
   { id: "menus", label: "Menus & Pricing", icon: Tags, tabs: [{ id: "evidence", label: "Dish–venue evidence" }], module: "Offerings" },
   { id: "nutrition", label: "Nutrition Database", icon: Salad },
@@ -209,6 +211,7 @@ export function AdminView() {
             {tab === "review" && <Review />}
             {tab === "coverage" && <section className="rounded-2xl border border-line/80 bg-paper p-4"><h3 className="mb-2 font-display text-lg">Data coverage by experience</h3><PlatformSummary detailed /></section>}
             {tab === "recommendations" && <RecommendationCoverage />}
+            {section === "partners" && <PartnersAdmin enabled={Boolean(sb && role)} tab={(tab ?? "requests") as PartnersTab} />}
             {section === "reports" && <ReportsQueue enabled={Boolean(sb && role)} />}
             {section === "users" && <UsersMemberships role={role} user={user} />}
             {section === "billing" && <Billing />}

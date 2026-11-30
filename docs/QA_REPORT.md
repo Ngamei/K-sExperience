@@ -11,6 +11,17 @@
 | 5 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning) · **262** unit/integration · build · e2e 139 + 1 skipped · auth e2e 68 · modules e2e 66 |
 
 
+## Partner Portal phase 1 — D99, migration 0020 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `1446646`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS, all migrations incl. 0020) | ✅ ALL DB TESTS PASSED — 42 new `P:` checks: anon reads nothing private; unverified contact refused; self-grant / self-invite refused; token stored only as hash, single use, email-bound; drafts validated + editor-stamped; publish checks page-complete + HCMC pin; name change notifies partners; remove-update restores previous; hide removes from anon; owned listing → dispute; dispute moves access; transfer completes on acceptance; phone switch enforced; audit + function grants. KEX-01 (no uuid-taking SECURITY DEFINER callable) still holds |
+| 2 | `tests/unit/partner-content.test.ts` | ✅ 6 — content schema, cleanContent, page-complete per type, changed fields / name-address change, error codes, public overlay |
+| 3 | `e2e-auth/partner-portal.spec.ts` (desktop + mobile) | ✅ 6 — claim → Admin invites → stranger refused → owner accepts → edit + publish → public page shows "From the business", Contact verified, business date, no claim link → Admin removes update → owner notified; partner cannot open Admin; owned listing → dispute → Admin decision → claimant notified; guests see sign-in only. Found and fixed a real bug: the invite screen showed "already used" right after a successful accept |
+| 4 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning, unrelated) · **262** unit/integration · build · e2e **139** + 1 skipped · auth e2e **74** (68 + 6 partner) · modules e2e **66** |
+
+Known limits (by design, PO approval needed): phone verification off (no SMS provider); notifications in-app only (no email provider); new-business registration, K's Partner (KYB + plan) and uploads not built (BACKLOG PARTNER-02…07). The auth e2e uses an in-memory mock of the 0020 rules; the real rules are covered by `test:db`.
+
 ## Sprint 5 stream D — D5 pilot readiness, D4 PR #16 dry run, D3 brief (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `50f4e26`)
 
 | # | Check | Result |
