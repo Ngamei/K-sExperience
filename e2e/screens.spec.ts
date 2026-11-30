@@ -154,6 +154,11 @@ test.describe("Admin CMS (local mode)", () => {
     await expect(issues).toContainText("neighbourhood");
     await page.getByTestId("restaurant-neighbourhood").fill("Phường Bến Thành");
     await expect(issues).toHaveCount(0);
+    // D109: an exact Google Maps place link can be pasted; anything else is refused with a hint.
+    await page.getByTestId("restaurant-maps-url").fill("https://example.org/not-maps");
+    await expect(issues).toContainText("Google Maps link");
+    await page.getByTestId("restaurant-maps-url").fill("https://maps.app.goo.gl/AbCdEf123");
+    await expect(issues).toHaveCount(0);
   });
 
   test("evidence editor only offers evidence types that can justify the chosen level", async ({ page }) => {

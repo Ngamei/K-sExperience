@@ -57,6 +57,7 @@ The repository and the canonical docs below are the source of truth between agen
 - Run `npm run qa` (typecheck, lint, unit+integration, build, e2e) before declaring work done; record results in `docs/QA_REPORT.md`.
 - Do not mark a feature complete from code inspection alone — it needs a passing test or browser evidence.
 - Data changes go through the importer (`npm run data:import`) and validators, never hand-edited canonical files.
+- **Admin hub first (D109):** before any PR that touches `data/`, run `npm run db:pull` so work done in `/admin` is in Git; otherwise the deploy guard stops the merge's database deploy.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

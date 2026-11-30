@@ -14,6 +14,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { importCatalogue, parseCsv } from "../src/lib/data/importer";
 import { mergeCatalogues, rebuildSeedKeepingMaster } from "../src/lib/data/merge";
+import { AdminHubOverlaySchema, applyOverlay } from "../src/lib/data/admin-hub";
 import type { Dish } from "../src/lib/data/schema";
 import type { Province, Region } from "../src/lib/data/schema";
 
@@ -47,6 +48,10 @@ if (dataset === "seed") {
   // CC-PHOTO-01: a seed rebuild must never drop master-catalogue dishes (or overwrite them with seed rows).
   const existing = (JSON.parse(readFileSync(path.join(root, "data/vietnamese-dishes.json"), "utf8")) as { dishes: Dish[] }).dishes;
   finalDishes = rebuildSeedKeepingMaster(existing, result.dishes);
+  // D109: dishes added or edited in the admin hub (data/source/admin-hub.json) are re-applied after a rebuild.
+  const overlay = AdminHubOverlaySchema.parse(JSON.parse(readFileSync(path.join(root, "data/source/admin-hub.json"), "utf8")));
+  finalDishes = applyOverlay({ dishes: finalDishes, restaurants: [], links: [] }, { ...overlay, restaurants: [], links: [], removedLinks: [] }).dishes;
+  if (overlay.dishes.length) console.log(`seed rebuild: re-applied ${overlay.dishes.length} admin-hub dishes`);
   const kept = finalDishes.filter((d) => d.dataset !== "seed").length;
   if (kept) { finalDataset = "mixed"; console.log(`seed rebuild: kept ${kept} master-catalogue dishes unchanged`); }
 }

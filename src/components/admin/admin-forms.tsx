@@ -1,5 +1,5 @@
 "use client";
-import { googleMapsLink } from "@/lib/geo/maps-link";
+import { googleMapsLink, isGoogleMapsPlaceUrl } from "@/lib/geo/maps-link";
 import { useState } from "react";
 import { ALLERGENS, COOKING_METHODS, OCCASIONS, PROTEINS, SERVICE_STYLES, DishEatingSchema, type DishEating, CATEGORIES, DIETARY, DISH_TYPES, MEAL_TIMES, PRICE_RANGES, TASTES, VENUE_TYPES, DishRestaurantLinkSchema, DishSchema, LINK_PHOTO_KINDS, type LinkPhotoKind, RestaurantSchema, type Dish, type DishRestaurantLink, type Restaurant } from "@/lib/data/schema";
 import { ALLOWED_EVIDENCE, LINK_STATUSES, type EvidenceType, type LinkStatus } from "@/lib/data/evidence";
@@ -222,7 +222,7 @@ export function RestaurantEditor({ onSave, canPersist, inHcmc }: { onSave: Saver
     setF(r ? {
       name: r.name, address: r.address, neighbourhood: r.neighbourhood, lon: String(r.coordinates[0]), lat: String(r.coordinates[1]), precision: r.coordinatePrecision ?? "exact",
       venueType: r.venueType, priceRange: r.priceRange ?? "", highlights: (r.highlights ?? []).join("\n"), sources: r.sources.map((s) => [s.title, s.url ?? ""].join(" | ")).join("\n"),
-      lastVerified: r.lastVerified ?? "",
+      lastVerified: r.lastVerified ?? "", mapsUrl: isGoogleMapsPlaceUrl(r.googleMapsUrl) ? r.googleMapsUrl : "",
       dinAtmosphere: (r.dining?.atmosphere ?? []).join(", "), dinService: (r.dining?.serviceStyles ?? []).join(", "), dinOccasions: (r.dining?.occasions ?? []).join(", "),
       dinGroup: r.dining?.maxGroupSize ? String(r.dining.maxGroupSize) : "", dinSourceTitle: r.dining?.source.title ?? "", dinSourceUrl: r.dining?.source.url ?? "",
     } : { venueType: "eatery", precision: "exact", lastVerified: new Date().toISOString().slice(0, 10) });
@@ -235,7 +235,8 @@ export function RestaurantEditor({ onSave, canPersist, inHcmc }: { onSave: Saver
       id: base?.id ?? slugify(`${name} ${(f.address ?? "").split(",")[0]}`),
       name, isSample: false, address: f.address ?? "", neighbourhood: f.neighbourhood ?? "",
       coordinates: [Number(f.lon), Number(f.lat)] as [number, number], coordinatePrecision: f.precision as "exact" | "building" | "street",
-      googleMapsUrl: googleMapsLink(name, f.address ?? "", { placeUrl: base?.googleMapsUrl }),
+      // Exact place link (Google Maps → Share) when given; otherwise a search link built from name + address.
+      googleMapsUrl: googleMapsLink(name, f.address ?? "", { placeUrl: f.mapsUrl?.trim() || null }),
       venueType: f.venueType as Restaurant["venueType"], ...(f.priceRange ? { priceRange: f.priceRange as Restaurant["priceRange"] } : { priceRange: undefined }),
       highlights: list(f.highlights ?? "").length ? (f.highlights ?? "").split("\n").map((x) => x.trim()).filter(Boolean) : undefined,
       sources: (f.sources ?? "").split("\n").map((x) => x.trim()).filter(Boolean).map((line) => { const [title, url] = line.split("|").map((x) => x.trim()); return url ? { title: title || url, url } : { title }; }),
@@ -249,6 +250,7 @@ export function RestaurantEditor({ onSave, canPersist, inHcmc }: { onSave: Saver
     ...(!record.sources.length ? ["sources: at least one source is required"] : []),
     ...(!record.lastVerified ? ["lastVerified: last-checked date is required"] : []),
     ...(inside === false ? ["coordinates: outside Ho Chi Minh City (2025 boundary)"] : []),
+    ...(f.mapsUrl?.trim() && !isGoogleMapsPlaceUrl(f.mapsUrl.trim()) ? ["Google Maps link: paste the place link from Google Maps → Share (maps.app.goo.gl/… or google.com/maps/place/…)"] : []),
     ...(record.dining && !record.dining.source.title ? ["dining.source: dining attributes need a source"] : []),
   ];
   const set = (k: string) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => setF((x) => ({ ...x, [k]: e.target.value }));
@@ -271,6 +273,7 @@ export function RestaurantEditor({ onSave, canPersist, inHcmc }: { onSave: Saver
               <div><span className={label}>Latitude</span><input className={field} value={f.lat ?? ""} onChange={set("lat")} data-testid="restaurant-lat" /></div>
               <div><span className={label}>Pin</span><select className={field} value={f.precision} onChange={set("precision")}><option>exact</option><option>building</option><option>street</option></select></div>
             </div>
+            <div className="md:col-span-2"><span className={label}>Google Maps link (Share → Copy link; optional)</span><input className={field} value={f.mapsUrl ?? ""} onChange={set("mapsUrl")} placeholder="https://maps.app.goo.gl/…" data-testid="restaurant-maps-url" /></div>
             <div><span className={label}>Venue type</span><select className={field} value={f.venueType} onChange={set("venueType")}>{VENUE_TYPES.map((v) => <option key={v}>{v}</option>)}</select></div>
             <div><span className={label}>Price range</span><select className={field} value={f.priceRange ?? ""} onChange={set("priceRange")}><option value="">unknown</option>{PRICE_RANGES.map((v) => <option key={v}>{v}</option>)}</select></div>
             <div><span className={label}>Highlights (one per line, attributed)</span><textarea className={field + " h-20 py-2"} value={f.highlights ?? ""} onChange={set("highlights")} /></div>

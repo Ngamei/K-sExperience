@@ -14,6 +14,7 @@ import { DishRestaurantLinkSchema, RestaurantSchema, type DishRestaurantLink, ty
 import { pointInGeometry, type GeoJsonGeometry } from "../src/lib/geo/geo";
 import { googleMapsLink, isGoogleMapsPlaceUrl } from "../src/lib/geo/maps-link";
 import { applyEnrichment, type EnrichableRecord, type EnrichVenue } from "../src/lib/data/enrich";
+import { AdminHubOverlaySchema, applyOverlay } from "../src/lib/data/admin-hub";
 
 const root = path.resolve(__dirname, "..");
 const read = (p: string) => JSON.parse(readFileSync(path.join(root, p), "utf8"));
@@ -121,6 +122,24 @@ for (const r of src.restaurants) {
     if (!link.success) { errors.push(`${r.id}/${d.dishId}: ${link.error.message}`); continue; }
     links.push(link.data);
   }
+}
+
+// ---- D109: admin-hub overlay (data/source/admin-hub.json, written by `npm run db:pull`) is applied last --------
+{
+  const overlay = AdminHubOverlaySchema.parse(read("data/source/admin-hub.json"));
+  const merged = applyOverlay({ dishes: [], restaurants, links }, { ...overlay, dishes: [] });
+  for (const r of overlay.restaurants) {
+    if (!hcmc.some((g: GeoJsonGeometry) => pointInGeometry(r.coordinates, g))) errors.push(`admin-hub ${r.id}: coordinates outside Ho Chi Minh City`);
+    if (!r.sources.some((s) => s.url)) errors.push(`admin-hub ${r.id}: needs at least one source URL`);
+  }
+  const venueIds = new Set(merged.restaurants.map((r) => r.id));
+  for (const l of overlay.links) {
+    if (!dishIds.has(l.dishId)) errors.push(`admin-hub link ${l.dishId}@${l.restaurantId}: unknown dish`);
+    if (!venueIds.has(l.restaurantId)) errors.push(`admin-hub link ${l.dishId}@${l.restaurantId}: unknown establishment`);
+  }
+  restaurants.splice(0, restaurants.length, ...merged.restaurants);
+  links.splice(0, links.length, ...merged.links);
+  if (overlay.restaurants.length || overlay.links.length || overlay.removedLinks.length) console.log(`+ admin hub: ${overlay.restaurants.length} establishments, ${overlay.links.length} links, ${overlay.removedLinks.length} removed links`);
 }
 
 skipped.forEach((e) => console.log("· skipped", e));
