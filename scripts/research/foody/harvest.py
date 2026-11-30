@@ -51,7 +51,7 @@ RULES = {
     "goi-ga-mang-cut-lai-thieu": [["goi ga mang cut"]],
     "hat-dieu-rang-muoi-binh-phuoc": [["hat dieu", "binh phuoc"]],
     "ba-khia-muoi-rach-goc": [["ba khia", "rach goc"]],
-    "bun-ken-phu-quoc": [["bun ken"]],
+    "bun-ken-phu-quoc": [["bun ken", "phu quoc"]],  # bún kèn is also Khmer / Nam Vang style
     "keo-guong-quang-ngai": [["keo guong"]],
     "banh-it-la-gai-binh-dinh": [["banh it la gai", "binh dinh"]],
     "canh-chua-dau-ca-dieu-hong-nau-dau-rong": [["canh chua dau ca", "dieu hong"]],
@@ -61,8 +61,30 @@ RULES = {
     "muc-nhoi-thit-sot-ca-chua": [["muc nhoi thit"]],
 }
 # accent-sensitive vetoes / requirements (checked on the lower-cased NFC name)
-MUST = {"banh-cay-thai-binh": ["bánh cáy"], "mien-ga": ["miến gà"], "khoai-deo": ["khoai deo"]}
+MUST = {"banh-cay-thai-binh": ["bánh cáy"], "mien-ga": ["miến gà"], "khoai-deo": ["khoai deo"], "banh-da-ke": ["đa kế"], "banh-mi-trung": ["mì trứng"]}
 VETO = {"khoai-deo": ["dẻo"]}
+
+# Claude Code review 2026-11-30 ("<dishId> <Foody name>" → reason): listings whose name matched but that are not this dish.
+REVIEW = {
+    **{f"khau-nhuc {n}": "Hoa (Hakka) khâu nhục rice/xôi shop, not the Lạng Sơn dish" for n in [
+        "Cơm Nhà Bà Mũi - Cơm Khâu Nhục - Trần Văn Quang", "HẢI VÂN Quán - Súp & Cơm Khâu Nhục", "Xôi Khâu Nhục - Nguyễn Du",
+        "Tày Ký - Khâu Nhục Cơm Gà", "A Nhì - Cơm Chiên & Mì Xào Khâu Nhục - Gò Dầu", "Xôi Khâu Nhục - 627 Điện Biên Phủ"]},
+    **{f"chao-canh-quang-binh {n}": "Nghệ An cháo canh, not the Quảng Bình dish" for n in [
+        "Bánh Canh Xương Tiểu Cường - Bánh Canh & Cháo Canh Xứ Nghệ - Ni Sư Huỳnh Liên", "Cháo Canh Hầm Nghệ An & Xôi Vinh - Gò Vấp"]},
+    **{f"banh-trang-phoi-suong-trang-bang {n}": "bánh tráng phơi sương snack (trộn / mỡ hành / bơ), not the Trảng Bàng rolled dish" for n in [
+        "Ăn Vặt Trinh Nguyễn - Bánh Tráng Phơi Sương, Cá Viên Chiên & Trà Sữa", "Bánh Tráng Tư Dung - Bánh Tráng Phơi Sương Muối Nhuyễn & Bánh Tráng Bơ",
+        "Bánh Tráng Đào Đào - Bánh Tráng Phơi Sương Trộn Mỡ Hành Tóp Mỡ - Kênh 19/5", "Tiệm Trà Sữa & Bánh Tráng Phơi Sương - Mẹ Bun",
+        "Khô Ngon, Bánh Tráng Phơi Sương & Ăn Vặt Sạch - Tuyền Minh CN2", "Ăn Vặt Sương Sương - Bánh Tráng Phơi Sương Mỡ Hành - Tỉnh Lộ 15",
+        "8 Ghiền - Bánh Tráng Phơi Sương, Combo Bơ & Combo Me - Trần Hữu Trang", "Uyên Bánh Tráng Phơi Sương - Bánh Tráng Abi & Ăn Vặt - Đường 47",
+        "Ghiền Ăn Vặt - Bánh Tráng Phơi Sương Trộn & Trái Cây Cắt Sẵn", "8 Ghiền - Bánh Tráng Phơi Sương Tây Ninh, Bánh Tráng Hành Phi Cuốn Bơ - Nguyễn Công Trứ",
+        "Ăn Vặt & Bánh Tráng Phơi Sương Trộn - Cô Thanh - Đường Số 10"]},
+    "hu-tieu-sa-dec Quán Chay - Hủ Tiếu Sa Đéc & Bún Riêu": "vegetarian version, not the Sa Đéc dish",
+    "banh-chuoi-nuong Bếp Nhà Dì Út - Chè Bánh & Chuối Nướng - Nơ Trang Long": "chè chuối nướng, not bánh chuối nướng",
+    "hu-tieu-ho Phở Hương Giang - Bún Bò, Bò Kho & Hủ Tiếu - Hồ Học Lãm": "'Hồ' is the street (Hồ Học Lãm), not hủ tiếu hồ",
+    "hu-tieu-bo-kho Vinh Ký - Hủ Tiếu & Bò Kho": "sells hủ tiếu and bò kho; hủ tiếu bò kho not named",
+    "ca-com-sua-rim-dau-phong Cá Cơm Rim Trang Của Chang - Nguyễn Công Hoan": "cá cơm rim, not cá cơm sữa rim đậu phộng",
+    "nem-cho-huyen Nem Chợ Huyện Ôlala - Phước Lộc": "same address as Quán Nem Chợ Huyện - Đặc Sản Bình Định (100A Bạch Đằng)",
+}
 
 
 def norm(s: str) -> str:
@@ -164,15 +186,22 @@ def km(a, b):
 
 def build(work: str, batch_id: str):
     cand = json.load(open(os.path.join(work, "candidates.json")))
-    rejected = json.load(open(os.path.join(work, "reject.json"))) if os.path.exists(os.path.join(work, "reject.json")) else {}
+    rejected = {**REVIEW, **(json.load(open(os.path.join(work, "reject.json"))) if os.path.exists(os.path.join(work, "reject.json")) else {})}
     existing = json.load(open(os.path.join(ROOT, "data/hcmc-restaurants.json")))["restaurants"]
     by_url, venues, dropped = {}, [], []
     for dish_id, c in cand.items():
-        kept = 0
+        kept, brands, addresses = 0, {}, set()
         for h in sorted(c["hits"], key=lambda r: -r["reviews"]):
             if kept >= 5:
                 break
-            why = rejected.get(h["url"]) or rejected.get(f"{dish_id} {h['url']}")
+            brand = norm(h["name"].split(" - ")[0])
+            why = rejected.get(f"{dish_id} {h['name']}") or rejected.get(h["name"])
+            if not why and "Shop Online" in h.get("categories", []):
+                why = "online shop (no place to eat)"
+            if not why and norm(h["address"].split(",")[0]) in addresses:
+                why = "same address as a venue already kept for this dish"
+            if not why and brands.get(brand, 0) >= 2:
+                why = "third branch of the same brand for this dish (max 2)"
             if why:
                 dropped.append({**h, "dishId": dish_id, "reason": why}); continue
             f = page_file(work, h["url"])
@@ -190,12 +219,13 @@ def build(work: str, batch_id: str):
                 v = by_url[h["url"]]
                 if dish_id not in {x["dishId"] for x in v["dishes"]}:
                     v["dishes"].append(ev)
-                kept += 1; continue
+                kept += 1; brands[brand] = brands.get(brand, 0) + 1; addresses.add(norm(h["address"].split(",")[0])); continue
             district = re.sub(r"^(Quận|Huyện)\s+", "", facts["locality"] or h["district"]).replace("Tp. Thủ Đức", "Thủ Đức")
             full = ", ".join([facts["street"], facts["locality"] or h["district"], "TP. HCM"])
             v = {"name": facts["name"] or h["name"], "address": street, "district": district, "venueType": venue_type(h["name"], h.get("categories", [])),
                  "sources": [h["url"]], "dishes": [ev], "note": f"Foody.vn address: {full}" + (f" · Foody category: {', '.join(h['categories'])}" if h.get("categories") else "")}
             by_url[h["url"]] = v; venues.append(v); kept += 1
+            brands[brand] = brands.get(brand, 0) + 1; addresses.add(norm(h["address"].split(",")[0]))
     batch = {"batchId": batch_id, "experience": "food", "kind": "venues", "agent": "claude-code", "researchedOn": CHECKED,
              "method": "Foody.vn HCMC place search (<= 1 request / 1.6 s) for dishes with no HCMC venue, by the dish's Vietnamese name and its Google Maps search term. A listing is kept only when its Foody name contains the dish (accent-insensitive, whole words); regional dishes also need the place name unless the dish name is unique to that place (scripts/research/foody/harvest.py RULES). Each listing's own Foody page was opened and listings marked closed or paused were dropped. Up to 5 per dish, most-reviewed first (selection only). Name and address (house number + street; ward and district in the note) from the Foody page; pins by geocoding. No ratings, review counts, phones, hours, prices or photos. Status: source-listed — not yet verified on site. Reviewed by Claude Code (off-dish listings dropped, listed in the intake report).",
              "venues": venues}
