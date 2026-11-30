@@ -15,7 +15,7 @@ grant select on seeded to anon, authenticated;
 -- 1. anonymous read: catalogue visible, candidate hidden, writes refused
 set role anon;
 insert into results select 'anon reads every seeded dish', count(*) = (select dishes from seeded) and count(*) >= 138 from dishes;
-insert into results select 'six experience modules, sport pilot-planned last', (select count(*) from experience_modules) = 6 and (select status from experience_modules where id = 'sport') = 'pilot-planned' and (select max(sort_order) from experience_modules) = (select sort_order from experience_modules where id = 'sport');
+insert into results select 'seven experience modules (D103 beauty coming soon), sport pilot-planned last', (select count(*) from experience_modules) = 7 and (select status from experience_modules where id = 'beauty') = 'coming-soon' and (select status from experience_modules where id = 'sport') = 'pilot-planned' and (select max(sort_order) from experience_modules) = (select sort_order from experience_modules where id = 'sport');
 insert into results select 'every establishment has an experience tag', not exists (select 1 from restaurants r where not exists (select 1 from establishment_experiences e where e.establishment_id = r.id));
 insert into results select 'anon cannot see candidate links', count(*) = 0 from dish_restaurant_links where status = 'candidate';
 do $$ begin
