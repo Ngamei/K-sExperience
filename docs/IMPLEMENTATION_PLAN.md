@@ -96,4 +96,4 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] e2e (auth suite, mock emulates 0020): claim → invite → accept → publish → public page → Admin removes; dispute; guest gate
 - [ ] Blocked on PO (rule 8): SMS provider (PARTNER-02), email provider (PARTNER-03), K's Partner KYB + payments (PARTNER-05), partner terms copy (PARTNER-07)
 - [ ] Next build items: new-business registration (PARTNER-04), owner photo + dispute evidence uploads (PARTNER-06)
-- [ ] Before production: PO approval to merge; apply 0020 on staging (STAGING_RUNBOOK); add `/partner/**` redirect URL
+- [x] PO approved the merge 2026-11-30; 0020 applies via `supabase-deploy.yml` (no new Auth redirect URL needed: sign-in returns via `/auth/callback/`)

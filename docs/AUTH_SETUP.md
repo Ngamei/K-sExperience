@@ -15,7 +15,7 @@ shown. Supabase project: `aibainipwgqbluhnqepu` (production, D65). Live site: `h
 
 Authentication → URL Configuration:
 - **Site URL:** `https://k-s-experience.vercel.app`
-- **Redirect URLs:** `https://k-s-experience.vercel.app/auth/callback/**`, `https://k-s-experience.vercel.app/reset-password/**`, `https://k-s-experience.vercel.app/admin/**`, `https://k-s-experience.vercel.app/partner/**` (Partner Portal, D99), plus the same four for Vercel previews (`https://*-<your-team>.vercel.app/...`) and `http://localhost:3000/...` for local testing.
+- **Redirect URLs:** `https://k-s-experience.vercel.app/auth/callback/**`, `https://k-s-experience.vercel.app/reset-password/**`, `https://k-s-experience.vercel.app/admin/**`, plus the same three for Vercel previews (`https://*-<your-team>.vercel.app/...`) and `http://localhost:3000/...` for local testing.
 
 Authentication → Sign In / Providers → **Email**: enabled, "Confirm email" on.
 

@@ -128,7 +128,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | PARTNER-04 | P2 | CC | **New business** registration (Flow 1 steps 12–15): draft listing outside K's researched data, HCMC + duplicate checks, public page for ids not in the static build | design + RLS tests | ⬜ |
 | PARTNER-05 | P2 | PO→CC | **K's Partner** (Flow 3): MST + bank-name automatic check (KYB), paid plan, badge — needs PO approval for the lookup provider and payments | PO approvals | ⬜ |
 | PARTNER-06 | P2 | CC | Photo uploads for owners and evidence files for disputes (private bucket, like `report-evidence`) | RLS + storage tests | ⬜ |
-| PARTNER-07 | P1 | PO | Partner terms text (legal copy) behind the terms checkbox; add `/partner/**` to Supabase redirect URLs before enabling in production | PO | ⬜ |
+| PARTNER-07 | P1 | PO | Partner terms text (legal copy) behind the terms checkbox (no new Supabase redirect URL needed: sign-in returns via `/auth/callback/`) | PO | ⬜ |
 | S4-MEM-03 | P0 | CC → PO | Plus is the default plan during development (D88); switch to Free at end of development (`DEFAULT_MEMBER_TIER` + `membership_settings.default_tier`) | unit + DB tests | ✅ default Plus · ⬜ PO switches to Free before launch |
 | S4-ENR-02 | P1 | CC | Enrichment for Coffee/Bars/Spa/Sport venues (intake rejects module enrich batches today) | importer + tests | ⬜ |
 | S4-DUP-01 | P1 | CC / CX | Review suspected duplicates flagged by CC-ENRICH-001 (Hồng Phát hủ tiếu ×2, Nhân Quán ×2, O Lê / Quán Xưa at 48 CMT8, `quan-269-de-tham` name) | decision per pair | ⬜ |
