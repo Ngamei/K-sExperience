@@ -1,0 +1,64 @@
+"use client";
+/**
+ * Settings → Your business (D101). Shown only to signed-in accounts that manage a business or have a pending
+ * invitation request. One row per branch with its own draft status (one draft per branch); each opens the editor.
+ * The public page itself stays view-only.
+ */
+import { useQuery } from "@tanstack/react-query";
+import { Bell, Plus, Store } from "lucide-react";
+import { getSupabase, supabaseEnabled } from "@/lib/supabase/client";
+import { useAuth } from "@/components/shell/auth-provider";
+import { Badge } from "@/components/ui/badge";
+import { SettingsRow, SettingsSection } from "@/components/settings/settings-ui";
+import { hasUnpublished, myListings, myNotifications, myRequests, type PartnerListing } from "@/lib/partner/api";
+import { fill, type PartnerStrings } from "@/lib/i18n/partner-dict";
+import { usePartnerStrings } from "./partner-common";
+
+const hhmm = (iso: string) => {
+  const d = new Date(iso);
+  const sameDay = d.toDateString() === new Date().toDateString();
+  return sameDay ? d.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" }) : d.toLocaleDateString("vi-VN");
+};
+
+export function branchStatus(l: PartnerListing, s: PartnerStrings): { text: string; tone: "forest" | "ochre" | "warn" | "outline"; key: string } {
+  if (l.hidden) return { text: s.hiddenRow, tone: "warn", key: "hidden" };
+  if (hasUnpublished(l)) return { text: fill(l.draft_by_me ? s.draftSavedRow : s.draftSavedOtherRow, { time: hhmm(l.draft_updated_at!) }), tone: "ochre", key: "draft" };
+  if (l.published_at) return { text: s.liveNoChanges, tone: "forest", key: "live" };
+  return { text: s.notPublishedYet, tone: "outline", key: "unpublished" };
+}
+
+export function YourBusinessSettings() {
+  const { user } = useAuth();
+  if (!supabaseEnabled || !user) return null;
+  return <Section userId={user.id} />;
+}
+
+function Section({ userId }: { userId: string }) {
+  const s = usePartnerStrings();
+  const sb = getSupabase()!;
+  const listings = useQuery({ queryKey: ["partner-listings", userId], queryFn: () => myListings(sb), retry: false });
+  const requests = useQuery({ queryKey: ["partner-requests", userId], queryFn: () => myRequests(sb, userId), retry: false });
+  const notes = useQuery({ queryKey: ["partner-notes", userId], queryFn: () => myNotifications(sb), retry: false, enabled: Boolean(listings.data?.length || requests.data?.length) });
+  const rows = listings.data ?? [];
+  const pending = (requests.data ?? []).filter((r) => r.status === "new").length;
+  if (rows.length === 0 && (requests.data?.length ?? 0) === 0) return null;
+  const unread = (notes.data ?? []).filter((n) => !n.read_at).length;
+  return (
+    <div id="your-business" className="scroll-mt-20">
+      <SettingsSection title={s.yourBusiness} id="settings-your-business">
+        {rows.map((l) => {
+          const st = branchStatus(l, s);
+          return (
+            <div key={l.establishment_id} data-branch={l.establishment_id} data-status={st.key} className="contents">
+              <SettingsRow icon={Store} title={l.name} subtitle={st.text} href={`/partner/edit/?id=${encodeURIComponent(l.establishment_id)}`} testId="settings-branch" />
+            </div>
+          );
+        })}
+        <SettingsRow icon={Bell} title={s.notesRequests} subtitle={s.notesRequestsSub} href="/partner/" testId="settings-business-notes"
+          value={unread + pending > 0 ? <Badge tone="ochre">{unread + pending}</Badge> : undefined} />
+        <SettingsRow icon={Plus} title={s.manageAnother} subtitle={s.manageAnotherSub} href="/partner/join/" testId="settings-manage-another" />
+      </SettingsSection>
+      <p className="mt-1.5 px-1 text-xs text-muted">{s.yourBusinessHint}</p>
+    </div>
+  );
+}
