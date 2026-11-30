@@ -21203,6 +21203,5290 @@
       "lastVerified": "2026-11-28"
     },
     {
+      "id": "dua-com-ga-74-nguyen-gia-tri",
+      "name": "Dứa • Cơm Gà",
+      "isSample": false,
+      "address": "74 Nguyễn Gia Trí, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Thạnh Mỹ Tây",
+      "coordinates": [
+        106.71721,
+        10.810211
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=D%E1%BB%A9a%20%E2%80%A2%20C%C6%A1m%20G%C3%A0%2C%2074%20Nguy%E1%BB%85n%20Gia%20Tr%C3%AD%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "com-ga-xoi-mo-anh-vy-123-ba-hat",
+      "name": "Cơm Gà Xối Mỡ Ánh Vy",
+      "isSample": false,
+      "address": "123 Bà Hạt, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Vườn Lài",
+      "coordinates": [
+        106.671282,
+        10.7665
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20G%C3%A0%20X%E1%BB%91i%20M%E1%BB%A1%20%C3%81nh%20Vy%2C%20123%20B%C3%A0%20H%E1%BA%A1t%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        "tue": [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        "wed": [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        "thu": [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        "fri": [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        "sat": [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        "sun": [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "com-ga-co-ba-j-98-nguyen-van-nghi",
+      "name": "Cơm Gà Cô Ba J",
+      "isSample": false,
+      "address": "98 Nguyễn Văn Nghi, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Hạnh Thông",
+      "coordinates": [
+        106.683604,
+        10.826145
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20G%C3%A0%20C%C3%B4%20Ba%20J%2C%2098%20Nguy%E1%BB%85n%20V%C4%83n%20Nghi%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "com-ga-xoi-mo-tu-kieu-29-dong-den",
+      "name": "Cơm Gà Xối Mỡ Tư Kiều",
+      "isSample": false,
+      "address": "29 Đồng Đen, Tân Bình, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bảy Hiền",
+      "coordinates": [
+        106.645274,
+        10.795236
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20G%C3%A0%20X%E1%BB%91i%20M%E1%BB%A1%20T%C6%B0%20Ki%E1%BB%81u%2C%2029%20%C4%90%E1%BB%93ng%20%C4%90en%2C%20T%C3%A2n%20B%C3%ACnh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "com-ga-ba-luan-tam-ky-82-1-chu-van-an",
+      "name": "Cơm Gà Bà Luận Tam Kỳ",
+      "isSample": false,
+      "address": "82/1 Chu Văn An, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Thạnh",
+      "coordinates": [
+        106.702862,
+        10.811002
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20G%C3%A0%20B%C3%A0%20Lu%E1%BA%ADn%20Tam%20K%E1%BB%B3%2C%2082%2F1%20Chu%20V%C4%83n%20An%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "09:00",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "21:30"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "21:30"
+          ]
+        ],
+        "sun": [
+          [
+            "09:00",
+            "21:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-flan-binh-thuan-2-vu-huy-tan",
+      "name": "Bánh Flan Bình Thuận",
+      "isSample": false,
+      "address": "2 Vũ Huy Tấn, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Gia Định",
+      "coordinates": [
+        106.695109,
+        10.795779
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Flan%20B%C3%ACnh%20Thu%E1%BA%ADn%2C%202%20V%C5%A9%20Huy%20T%E1%BA%A5n%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-flan-hoa-hao-88-ngo-quyen",
+      "name": "Bánh Flan - Hòa Hảo",
+      "isSample": false,
+      "address": "88 Ngô Quyền, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Diên Hồng",
+      "coordinates": [
+        106.665212,
+        10.761188
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Flan%20-%20H%C3%B2a%20H%E1%BA%A3o%2C%2088%20Ng%C3%B4%20Quy%E1%BB%81n%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "openingHours": {
+        "mon": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-flan-di-chi-35-8b-so-8",
+      "name": "Bánh Flan Dì Chi",
+      "isSample": false,
+      "address": "35/8B Số 8, Quận 7, TP. Hồ Chí Minh",
+      "neighbourhood": "Xã Nhà Bè",
+      "coordinates": [
+        106.695635,
+        10.721541
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Flan%20D%C3%AC%20Chi%2C%2035%2F8B%20S%E1%BB%91%208%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "openingHours": {
+        "mon": [
+          [
+            "15:30",
+            "23:00"
+          ]
+        ],
+        "tue": [
+          [
+            "15:30",
+            "23:00"
+          ]
+        ],
+        "wed": [
+          [
+            "15:30",
+            "23:00"
+          ]
+        ],
+        "thu": [
+          [
+            "15:30",
+            "23:00"
+          ]
+        ],
+        "fri": [
+          [
+            "15:30",
+            "23:00"
+          ]
+        ],
+        "sat": [
+          [
+            "15:30",
+            "23:00"
+          ]
+        ],
+        "sun": [
+          [
+            "15:30",
+            "23:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-flan-man-nguyen-92-ba-thang-hai",
+      "name": "Bánh Flan Mận Nguyễn",
+      "isSample": false,
+      "address": "92 Ba Tháng Hai, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Diên Hồng",
+      "coordinates": [
+        106.660369,
+        10.764106
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Flan%20M%E1%BA%ADn%20Nguy%E1%BB%85n%2C%2092%20Ba%20Th%C3%A1ng%20Hai%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "openingHours": {
+        "mon": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-banh-flan-quen-ma-la-210-le-quang-sung",
+      "name": "Quân Bánh Flan Quen Mà Lạ",
+      "isSample": false,
+      "address": "210 Lê Quang Sung, Quận 6, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Tây",
+      "coordinates": [
+        106.645211,
+        10.751577
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A2n%20B%C3%A1nh%20Flan%20Quen%20M%C3%A0%20L%E1%BA%A1%2C%20210%20L%C3%AA%20Quang%20Sung%2C%20Qu%E1%BA%ADn%206%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "openingHours": {
+        "mon": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-tam-bi-dong-thap-352-nguyen-trai",
+      "name": "Bánh tằm bì Đồng Tháp",
+      "isSample": false,
+      "address": "352 Nguyễn Trãi, Quận 5, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Đông",
+      "coordinates": [
+        106.673559,
+        10.755492
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20t%E1%BA%B1m%20b%C3%AC%20%C4%90%E1%BB%93ng%20Th%C3%A1p%2C%20352%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%205%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/dia-chi-ban-banh-tam-bi-ngon-nhat-tai-tphcm-18220.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "trung-banh-tam-bi-ha-cao-xoi-ga-5-hoang-thieu-hoa",
+      "name": "Trung - Bánh Tằm Bì, Há Cảo & Xôi Gà",
+      "isSample": false,
+      "address": "5 Hoàng Thiều Hoa, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Thạnh",
+      "coordinates": [
+        106.629128,
+        10.774302
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Trung%20-%20B%C3%A1nh%20T%E1%BA%B1m%20B%C3%AC%2C%20H%C3%A1%20C%E1%BA%A3o%20%26%20X%C3%B4i%20G%C3%A0%2C%205%20Ho%C3%A0ng%20Thi%E1%BB%81u%20Hoa%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/dia-chi-ban-banh-tam-bi-ngon-nhat-tai-tphcm-18220.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-tam-bi-ba-bay-273-nguyen-van-khoi",
+      "name": "Bánh Tằm Bì Bà Bảy",
+      "isSample": false,
+      "address": "273 Nguyễn Văn Khối, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Thông Tây Hội",
+      "coordinates": [
+        106.649063,
+        10.843629
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20T%E1%BA%B1m%20B%C3%AC%20B%C3%A0%20B%E1%BA%A3y%2C%20273%20Nguy%E1%BB%85n%20V%C4%83n%20Kh%E1%BB%91i%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/dia-chi-ban-banh-tam-bi-ngon-nhat-tai-tphcm-18220.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bep-nha-bao-tieu-thu-com-banh-tam-bi-43-dao-cam-moc",
+      "name": "Bếp Nhà Bao Tiểu Thư - Cơm & Bánh Tằm Bì",
+      "isSample": false,
+      "address": "43 Đào Cam Mộc, Quận 8, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Chánh Hưng",
+      "coordinates": [
+        106.671597,
+        10.742711
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20Nh%C3%A0%20Bao%20Ti%E1%BB%83u%20Th%C6%B0%20-%20C%C6%A1m%20%26%20B%C3%A1nh%20T%E1%BA%B1m%20B%C3%AC%2C%2043%20%C4%90%C3%A0o%20Cam%20M%E1%BB%99c%2C%20Qu%E1%BA%ADn%208%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "08:29",
+            "19:59"
+          ]
+        ],
+        "tue": [
+          [
+            "08:29",
+            "19:59"
+          ]
+        ],
+        "wed": [
+          [
+            "08:29",
+            "19:59"
+          ]
+        ],
+        "thu": [
+          [
+            "08:29",
+            "19:59"
+          ]
+        ],
+        "fri": [
+          [
+            "08:29",
+            "19:59"
+          ]
+        ],
+        "sat": [
+          [
+            "08:29",
+            "19:59"
+          ]
+        ],
+        "sun": [
+          [
+            "08:29",
+            "19:59"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/dia-chi-ban-banh-tam-bi-ngon-nhat-tai-tphcm-18220.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-canh-he-cha-ca-phu-yen-ut-quyen-437-tran-xuan-soan",
+      "name": "Bánh Canh Hẹ Chả Cá Phú Yên - Út Quyên",
+      "isSample": false,
+      "address": "437 Trần Xuân Soạn, Quận 7, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Hưng",
+      "coordinates": [
+        106.708285,
+        10.751758
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Canh%20H%E1%BA%B9%20Ch%E1%BA%A3%20C%C3%A1%20Ph%C3%BA%20Y%C3%AAn%20-%20%C3%9At%20Quy%C3%AAn%2C%20437%20Tr%E1%BA%A7n%20Xu%C3%A2n%20So%E1%BA%A1n%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-he-tai-tphcm-ngon-dong-khach-nhat-66754.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "he-quan-113-cao-thang",
+      "name": "Hẹ Quán",
+      "isSample": false,
+      "address": "113 Cao Thắng, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.682039,
+        10.793096
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BA%B9%20Qu%C3%A1n%2C%20113%20Cao%20Th%E1%BA%AFng%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-he-tai-tphcm-ngon-dong-khach-nhat-66754.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-canh-he-bun-cha-ca-am-thuc-phu-yen-111-diep-minh-chau",
+      "name": "Bánh canh hẹ - Bún chả cá - Ẩm Thực PHÚ YÊN",
+      "isSample": false,
+      "address": "111 Diệp Minh Châu, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Sơn Nhì",
+      "coordinates": [
+        106.632897,
+        10.79662
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20canh%20h%E1%BA%B9%20-%20B%C3%BAn%20ch%E1%BA%A3%20c%C3%A1%20-%20%E1%BA%A8m%20Th%E1%BB%B1c%20PH%C3%9A%20Y%C3%8AN%2C%20111%20Di%E1%BB%87p%20Minh%20Ch%C3%A2u%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-he-tai-tphcm-ngon-dong-khach-nhat-66754.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-mi-xiu-mai-79-da-lat-thanh-thai-3-71-10-thanh-thai",
+      "name": "Bánh mì xíu mại 79 Đà Lạt - Thành Thái",
+      "isSample": false,
+      "address": "3/71/10 Thành Thái, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Diên Hồng",
+      "coordinates": [
+        106.665094,
+        10.772598
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%2079%20%C4%90%C3%A0%20L%E1%BA%A1t%20-%20Th%C3%A0nh%20Th%C3%A1i%2C%203%2F71%2F10%20Th%C3%A0nh%20Th%C3%A1i%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-banh-mi-xiu-mai-ngon-nhat-tp-hcm-57627.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-mi-xiu-mai-cham-da-lat-kl-525-hem-525-su-van-hanh",
+      "name": "Bánh mì xíu mại chấm Đà Lạt KL",
+      "isSample": false,
+      "address": "525 Hẻm 525 Sư Vạn Hạnh, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Hòa Hưng",
+      "coordinates": [
+        106.667492,
+        10.77421
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20m%C3%AC%20x%C3%ADu%20m%E1%BA%A1i%20ch%E1%BA%A5m%20%C4%90%C3%A0%20L%E1%BA%A1t%20KL%2C%20525%20H%E1%BA%BBm%20525%20S%C6%B0%20V%E1%BA%A1n%20H%E1%BA%A1nh%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-banh-mi-xiu-mai-ngon-nhat-tp-hcm-57627.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-banh-muot-nghe-an-tuan-hoa-201-30-nguyen-xi",
+      "name": "Quán bánh mướt Nghệ An - Tuấn Hoa",
+      "isSample": false,
+      "address": "201/30 Nguyễn Xí, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Lợi Trung",
+      "coordinates": [
+        106.703711,
+        10.821447
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20b%C3%A1nh%20m%C6%B0%E1%BB%9Bt%20Ngh%E1%BB%87%20An%20-%20Tu%E1%BA%A5n%20Hoa%2C%20201%2F30%20Nguy%E1%BB%85n%20X%C3%AD%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-banh-muot-nghe-an-ngon-nhat-tphcm-66287.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-muot-nghe-an-kien-loan-75-5-nguyen-tu-gian",
+      "name": "Bánh Mướt Nghệ An Kiên Loan",
+      "isSample": false,
+      "address": "75/5 Nguyễn Tư Giản, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Hội Tây",
+      "coordinates": [
+        106.638646,
+        10.832645
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20M%C6%B0%E1%BB%9Bt%20Ngh%E1%BB%87%20An%20Ki%C3%AAn%20Loan%2C%2075%2F5%20Nguy%E1%BB%85n%20T%C6%B0%20Gi%E1%BA%A3n%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-banh-muot-nghe-an-ngon-nhat-tphcm-66287.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hoai-banh-muot-xao-long-nghe-an-48-11-truong-phuoc-phan",
+      "name": "Hoài - Bánh Mướt Xáo Lòng Nghệ An",
+      "isSample": false,
+      "address": "48/11 Trương Phước Phan, Bình Tân, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Trị Đông",
+      "coordinates": [
+        106.614107,
+        10.772865
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ho%C3%A0i%20-%20B%C3%A1nh%20M%C6%B0%E1%BB%9Bt%20X%C3%A1o%20L%C3%B2ng%20Ngh%E1%BB%87%20An%2C%2048%2F11%20Tr%C6%B0%C6%A1ng%20Ph%C6%B0%E1%BB%9Bc%20Phan%2C%20B%C3%ACnh%20T%C3%A2n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-banh-muot-nghe-an-ngon-nhat-tphcm-66287.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-mi-chao-anh-map-93-mac-thi-buoi",
+      "name": "Bánh Mì Chảo Anh Mập",
+      "isSample": false,
+      "address": "93 Mạc Thị Bưởi, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.704927,
+        10.775518
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20M%C3%AC%20Ch%E1%BA%A3o%20Anh%20M%E1%BA%ADp%2C%2093%20M%E1%BA%A1c%20Th%E1%BB%8B%20B%C6%B0%E1%BB%9Fi%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "diem-tam-134-144-ky-con",
+      "name": "Điểm Tâm 134",
+      "isSample": false,
+      "address": "144 Ký Con, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.697436,
+        10.768267
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%C4%90i%E1%BB%83m%20T%C3%A2m%20134%2C%20144%20K%C3%BD%20Con%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bo-kho-ti-ti-353-37-pham-ngu-lao",
+      "name": "Bò Kho Ti Ti",
+      "isSample": false,
+      "address": "353/37 Phạm Ngũ Lão, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.695446,
+        10.769522
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%B2%20Kho%20Ti%20Ti%2C%20353%2F37%20Ph%E1%BA%A1m%20Ng%C5%A9%20L%C3%A3o%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bo-kho-ong-ba-gia-84-34-bui-vien",
+      "name": "Bò Kho Ông Bà Già",
+      "isSample": false,
+      "address": "84/34 Bùi Viện, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.693031,
+        10.767417
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%B2%20Kho%20%C3%94ng%20B%C3%A0%20Gi%C3%A0%2C%2084%2F34%20B%C3%B9i%20Vi%E1%BB%87n%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru",
+      "name": "Hủ Tiếu Mì Bò Viên, Bò Kho 158 Nguyễn Công Trứ",
+      "isSample": false,
+      "address": "158 Nguyễn Công Trứ, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.701343,
+        10.768619
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BB%A7%20Ti%E1%BA%BFu%20M%C3%AC%20B%C3%B2%20Vi%C3%AAn%2C%20B%C3%B2%20Kho%20158%20Nguy%E1%BB%85n%20C%C3%B4ng%20Tr%E1%BB%A9%2C%20158%20Nguy%E1%BB%85n%20C%C3%B4ng%20Tr%E1%BB%A9%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-mi-ca-bo-kho-nguyen-tieu-la-272-42-nguyen-tieu-la",
+      "name": "Quán mì cá - bò kho Nguyễn Tiểu La",
+      "isSample": false,
+      "address": "272/42 Nguyễn Tiểu La, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Diên Hồng",
+      "coordinates": [
+        106.666244,
+        10.764046
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20m%C3%AC%20c%C3%A1%20-%20b%C3%B2%20kho%20Nguy%E1%BB%85n%20Ti%E1%BB%83u%20La%2C%20272%2F42%20Nguy%E1%BB%85n%20Ti%E1%BB%83u%20La%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "09:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "09:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "09:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "09:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "09:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "09:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "09:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-10-tphcm-40129.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bo-kho-di-ut-an-do-5-194-vo-van-tan",
+      "name": "Bò kho Dì Út Ấn Độ",
+      "isSample": false,
+      "address": "5/194 Võ Văn Tần, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bàn Cờ",
+      "coordinates": [
+        106.685605,
+        10.771487
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%B2%20kho%20D%C3%AC%20%C3%9At%20%E1%BA%A4n%20%C4%90%E1%BB%99%2C%205%2F194%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "15:00",
+            "18:30"
+          ]
+        ],
+        "tue": [
+          [
+            "15:00",
+            "18:30"
+          ]
+        ],
+        "wed": [
+          [
+            "15:00",
+            "18:30"
+          ]
+        ],
+        "thu": [
+          [
+            "15:00",
+            "18:30"
+          ]
+        ],
+        "fri": [
+          [
+            "15:00",
+            "18:30"
+          ]
+        ],
+        "sat": [
+          [
+            "15:00",
+            "18:30"
+          ]
+        ],
+        "sun": [
+          [
+            "15:00",
+            "18:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-3-tphcm-40126.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "chi-le-bun-bo-mi-quang-bo-kho-108-rach-bung-binh",
+      "name": "Chị Lệ - Bún Bò, Mì Quảng & Bò Kho",
+      "isSample": false,
+      "address": "108 Rạch Bùng Binh, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Nhiêu Lộc",
+      "coordinates": [
+        106.680108,
+        10.781636
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ch%E1%BB%8B%20L%E1%BB%87%20-%20B%C3%BAn%20B%C3%B2%2C%20M%C3%AC%20Qu%E1%BA%A3ng%20%26%20B%C3%B2%20Kho%2C%20108%20R%E1%BA%A1ch%20B%C3%B9ng%20Binh%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "05:00",
+            "12:00"
+          ]
+        ],
+        "tue": [
+          [
+            "05:00",
+            "12:00"
+          ]
+        ],
+        "wed": [
+          [
+            "05:00",
+            "12:00"
+          ]
+        ],
+        "thu": [
+          [
+            "05:00",
+            "12:00"
+          ]
+        ],
+        "fri": [
+          [
+            "05:00",
+            "12:00"
+          ]
+        ],
+        "sat": [
+          [
+            "05:00",
+            "12:00"
+          ]
+        ],
+        "sun": [
+          [
+            "05:00",
+            "12:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-3-tphcm-40126.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "pho-bo-kho-nam-ky-khoi-nghia-384-22-nam-ky-khoi-nghia",
+      "name": "Phở & Bò Kho - Nam Kỳ Khởi Nghĩa",
+      "isSample": false,
+      "address": "384/22 Nam Kỳ Khởi Nghĩa, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Xuân Hòa",
+      "coordinates": [
+        106.691863,
+        10.782463
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20%26%20B%C3%B2%20Kho%20-%20Nam%20K%E1%BB%B3%20Kh%E1%BB%9Fi%20Ngh%C4%A9a%2C%20384%2F22%20Nam%20K%E1%BB%B3%20Kh%E1%BB%9Fi%20Ngh%C4%A9a%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "06:30",
+            "10:30"
+          ]
+        ],
+        "tue": [
+          [
+            "06:30",
+            "10:30"
+          ]
+        ],
+        "wed": [
+          [
+            "06:30",
+            "10:30"
+          ]
+        ],
+        "thu": [
+          [
+            "06:30",
+            "10:30"
+          ]
+        ],
+        "fri": [
+          [
+            "06:30",
+            "10:30"
+          ]
+        ],
+        "sat": [
+          [
+            "06:30",
+            "10:30"
+          ]
+        ],
+        "sun": [
+          [
+            "06:30",
+            "10:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-3-tphcm-40126.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "lau-bo-kho-campuchia-vuon-chuoi-128-vuon-chuoi",
+      "name": "Lẩu Bò Kho Campuchia - Vườn Chuối",
+      "isSample": false,
+      "address": "128 Vườn Chuối, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bàn Cờ",
+      "coordinates": [
+        106.682624,
+        10.774704
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BA%A9u%20B%C3%B2%20Kho%20Campuchia%20-%20V%C6%B0%E1%BB%9Dn%20Chu%E1%BB%91i%2C%20128%20V%C6%B0%E1%BB%9Dn%20Chu%E1%BB%91i%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-3-tphcm-40126.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "thanh-tam-ky-bo-kho-hu-tieu-mi-51-tran-huu-trang",
+      "name": "Thanh Tâm Ký - Bò Kho & Hủ Tiếu Mì",
+      "isSample": false,
+      "address": "51 Trần Hữu Trang, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.675166,
+        10.7936
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Thanh%20T%C3%A2m%20K%C3%BD%20-%20B%C3%B2%20Kho%20%26%20H%E1%BB%A7%20Ti%E1%BA%BFu%20M%C3%AC%2C%2051%20Tr%E1%BA%A7n%20H%E1%BB%AFu%20Trang%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "05:30",
+            "13:30"
+          ]
+        ],
+        "tue": [
+          [
+            "05:30",
+            "13:30"
+          ]
+        ],
+        "wed": [
+          [
+            "05:30",
+            "13:30"
+          ]
+        ],
+        "thu": [
+          [
+            "05:30",
+            "13:30"
+          ]
+        ],
+        "fri": [
+          [
+            "05:30",
+            "13:30"
+          ]
+        ],
+        "sat": [
+          [
+            "05:30",
+            "13:30"
+          ]
+        ],
+        "sun": [
+          [
+            "05:30",
+            "13:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "phung-ky-mi-gia-224-huynh-van-banh-224-huynh-van-banh",
+      "name": "Phụng Ký Mì Gia 224 - Huỳnh Văn Bánh",
+      "isSample": false,
+      "address": "224 Huỳnh Văn Bánh, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Cầu Kiệu",
+      "coordinates": [
+        106.680956,
+        10.794188
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%A5ng%20K%C3%BD%20M%C3%AC%20Gia%20224%20-%20Hu%E1%BB%B3nh%20V%C4%83n%20B%C3%A1nh%2C%20224%20Hu%E1%BB%B3nh%20V%C4%83n%20B%C3%A1nh%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "pho-86-pho-bo-bo-kho-5-thich-quang-duc",
+      "name": "Phở 86 - Phở Bò & Bò Kho",
+      "isSample": false,
+      "address": "5 Thích Quảng Đức, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Đức Nhuận",
+      "coordinates": [
+        106.682952,
+        10.804816
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%2086%20-%20Ph%E1%BB%9F%20B%C3%B2%20%26%20B%C3%B2%20Kho%2C%205%20Th%C3%ADch%20Qu%E1%BA%A3ng%20%C4%90%E1%BB%A9c%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "22:30"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "22:30"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "22:30"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "22:30"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "22:30"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "22:30"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "22:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "moc-quan-bo-kho-bun-moc-18-ho-bieu-chanh",
+      "name": "Mộc Quán - Bò Kho & Bún Mọc",
+      "isSample": false,
+      "address": "18 Hồ Biểu Chánh, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.676542,
+        10.793172
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=M%E1%BB%99c%20Qu%C3%A1n%20-%20B%C3%B2%20Kho%20%26%20B%C3%BAn%20M%E1%BB%8Dc%2C%2018%20H%E1%BB%93%20Bi%E1%BB%83u%20Ch%C3%A1nh%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "tue": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "wed": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "thu": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "fri": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "sat": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "sun": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "mi-quang-bo-kho-67-dang-van-ngu-67-dang-van-ngu",
+      "name": "Mì Quảng & Bò Kho 67 - Đặng Văn Ngữ",
+      "isSample": false,
+      "address": "67 Đặng Văn Ngữ, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.667854,
+        10.792175
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=M%C3%AC%20Qu%E1%BA%A3ng%20%26%20B%C3%B2%20Kho%2067%20-%20%C4%90%E1%BA%B7ng%20V%C4%83n%20Ng%E1%BB%AF%2C%2067%20%C4%90%E1%BA%B7ng%20V%C4%83n%20Ng%E1%BB%AF%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hu-tiu-bo-kho-525-2-huynh-van-banh",
+      "name": "Hủ Tíu Bò Kho",
+      "isSample": false,
+      "address": "525/2 Huỳnh Văn Bánh, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Cầu Kiệu",
+      "coordinates": [
+        106.680956,
+        10.794188
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BB%A7%20T%C3%ADu%20B%C3%B2%20Kho%2C%20525%2F2%20Hu%E1%BB%B3nh%20V%C4%83n%20B%C3%A1nh%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hu-tieu-bo-vien-phuoc-ky-91-10-9-nguyen-trong-tuyen",
+      "name": "Hủ Tiếu Bò Viên Phước Ký",
+      "isSample": false,
+      "address": "91/10/9 Nguyễn Trọng Tuyển, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.674336,
+        10.797713
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BB%A7%20Ti%E1%BA%BFu%20B%C3%B2%20Vi%C3%AAn%20Ph%C6%B0%E1%BB%9Bc%20K%C3%BD%2C%2091%2F10%2F9%20Nguy%E1%BB%85n%20Tr%E1%BB%8Dng%20Tuy%E1%BB%83n%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bun-bo-hue-song-huong-bun-bo-ngon-phu-nhuan-225-nguyen-trong-tuyen",
+      "name": "Bún Bò Huế Sông Hương | Bún Bò Ngon Phú Nhuận",
+      "isSample": false,
+      "address": "225 Nguyễn Trọng Tuyển, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.674336,
+        10.797713
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20B%C3%B2%20Hu%E1%BA%BF%20S%C3%B4ng%20H%C6%B0%C6%A1ng%20%7C%20B%C3%BAn%20B%C3%B2%20Ngon%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20225%20Nguy%E1%BB%85n%20Tr%E1%BB%8Dng%20Tuy%E1%BB%83n%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hu-tieu-bo-vien-a-kem-474b-huynh-van-banh",
+      "name": "Hủ Tiếu Bò Viên A Kẽm",
+      "isSample": false,
+      "address": "474B Huỳnh Văn Bánh, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.671671,
+        10.791859
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BB%A7%20Ti%E1%BA%BFu%20B%C3%B2%20Vi%C3%AAn%20A%20K%E1%BA%BDm%2C%20474B%20Hu%E1%BB%B3nh%20V%C4%83n%20B%C3%A1nh%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bun-bo-bo-kho-co-sen-204-22-bui-thi-xuan",
+      "name": "Bún Bò & Bò Kho Cô Sen",
+      "isSample": false,
+      "address": "204/22 Bùi Thị Xuân, Tân Bình, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Sơn Hòa",
+      "coordinates": [
+        106.665437,
+        10.792243
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20B%C3%B2%20%26%20B%C3%B2%20Kho%20C%C3%B4%20Sen%2C%20204%2F22%20B%C3%B9i%20Th%E1%BB%8B%20Xu%C3%A2n%2C%20T%C3%A2n%20B%C3%ACnh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-tan-binh-tphcm-40131.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bo-bit-tet-pho-bo-kho-83-bau-cat-2",
+      "name": "Bò Bít Tết Phố Bò Kho",
+      "isSample": false,
+      "address": "83 Bàu Cát 2, Tân Bình, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Bình",
+      "coordinates": [
+        106.643167,
+        10.793419
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%B2%20B%C3%ADt%20T%E1%BA%BFt%20Ph%E1%BB%91%20B%C3%B2%20Kho%2C%2083%20B%C3%A0u%20C%C3%A1t%202%2C%20T%C3%A2n%20B%C3%ACnh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-tan-binh-tphcm-40131.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bun-bo-bo-kho-dong-den-31-dong-den",
+      "name": "Bún Bò & Bò Kho Đồng Đen",
+      "isSample": false,
+      "address": "31 Đồng Đen, Tân Bình, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bảy Hiền",
+      "coordinates": [
+        106.645274,
+        10.795236
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20B%C3%B2%20%26%20B%C3%B2%20Kho%20%C4%90%E1%BB%93ng%20%C4%90en%2C%2031%20%C4%90%E1%BB%93ng%20%C4%90en%2C%20T%C3%A2n%20B%C3%ACnh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "20:00",
+            "23:59"
+          ]
+        ],
+        "tue": [
+          [
+            "20:00",
+            "23:59"
+          ]
+        ],
+        "wed": [
+          [
+            "20:00",
+            "23:59"
+          ]
+        ],
+        "thu": [
+          [
+            "20:00",
+            "23:59"
+          ]
+        ],
+        "fri": [
+          [
+            "20:00",
+            "23:59"
+          ]
+        ],
+        "sat": [
+          [
+            "20:00",
+            "23:59"
+          ]
+        ],
+        "sun": [
+          [
+            "20:00",
+            "23:59"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-tan-binh-tphcm-40131.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ca-loc-nuong-tu-map-33-hem-440-thong-nhat",
+      "name": "Cá lóc nướng Tư Mâp",
+      "isSample": false,
+      "address": "33 Hẻm 440 Thống Nhất, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Hội Đông",
+      "coordinates": [
+        106.666346,
+        10.84428
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ca%CC%81%20lo%CC%81c%20n%C6%B0%C6%A1%CC%81ng%20T%C6%B0%20M%C3%A2p%2C%2033%20H%E1%BA%BBm%20440%20Th%E1%BB%91ng%20Nh%E1%BA%A5t%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-ca-loc-nuong-ngon-nhat-tp-hcm-57978.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ca-loc-nuong-467-8-le-dai-hanh",
+      "name": "Cá Lóc Nướng 467",
+      "isSample": false,
+      "address": "8 Lê Đại Hành, Quận 11, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Minh Phụng",
+      "coordinates": [
+        106.659171,
+        10.758909
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%A1%20L%C3%B3c%20N%C6%B0%E1%BB%9Bng%20467%2C%208%20L%C3%AA%20%C4%90%E1%BA%A1i%20H%C3%A0nh%2C%20Qu%E1%BA%ADn%2011%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-ca-loc-nuong-ngon-nhat-tp-hcm-57978.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-tai-map-ca-loc-nuong-15-nguyen-van-khoi",
+      "name": "Quán Tài Mập Cá lóc nướng",
+      "isSample": false,
+      "address": "15 Nguyễn Văn Khối, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Thông Tây Hội",
+      "coordinates": [
+        106.655876,
+        10.842551
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20T%C3%A0i%20M%E1%BA%ADp%20C%C3%A1%20l%C3%B3c%20n%C6%B0%E1%BB%9Bng%2C%2015%20Nguy%E1%BB%85n%20V%C4%83n%20Kh%E1%BB%91i%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-ca-loc-nuong-ngon-nhat-tp-hcm-57978.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ca-loc-nuong-tay-nam-3-71-4-thanh-thai",
+      "name": "Cá Lóc Nướng Tây Nam",
+      "isSample": false,
+      "address": "3/71/4 Thành Thái, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Diên Hồng",
+      "coordinates": [
+        106.665094,
+        10.772598
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%A1%20L%C3%B3c%20N%C6%B0%E1%BB%9Bng%20T%C3%A2y%20Nam%2C%203%2F71%2F4%20Th%C3%A0nh%20Th%C3%A1i%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-ca-loc-nuong-ngon-nhat-tp-hcm-57978.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "chao-luon-tri-nhan-73-nguyen-minh-hoang",
+      "name": "Cháo lươn Trí Nhân",
+      "isSample": false,
+      "address": "73 Nguyễn Minh Hoàng, Tân Bình, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bảy Hiền",
+      "coordinates": [
+        106.650248,
+        10.800106
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20l%C6%B0%C6%A1n%20Tr%C3%AD%20Nh%C3%A2n%2C%2073%20Nguy%E1%BB%85n%20Minh%20Ho%C3%A0ng%2C%20T%C3%A2n%20B%C3%ACnh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "chao-luon-xu-nghe-quan-hao-rau-214-man-thien",
+      "name": "Cháo lươn xứ nghệ - Quán Hảo Râu",
+      "isSample": false,
+      "address": "214 Man Thiện, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tăng Nhơn Phú",
+      "coordinates": [
+        106.794787,
+        10.851518
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ch%C3%A1o%20l%C6%B0%C6%A1n%20x%E1%BB%A9%20ngh%E1%BB%87%20-%20Qu%C3%A1n%20H%E1%BA%A3o%20R%C3%A2u%2C%20214%20Man%20Thi%E1%BB%87n%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "cay-sung-quan-16-thong-nhat",
+      "name": "Cây Sung Quán",
+      "isSample": false,
+      "address": "16 Thống Nhất, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Thủ Đức",
+      "coordinates": [
+        106.7708,
+        10.847139
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%A2y%20Sung%20Qu%C3%A1n%2C%2016%20Th%E1%BB%91ng%20Nh%E1%BA%A5t%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ruong-quan-luon-dong-xu-nghe-3-5-duong-duc-hien",
+      "name": "Ruộng Quán - Lươn đồng Xứ Nghệ",
+      "isSample": false,
+      "address": "3-5 Dương Đức Hiền, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tây Thạnh",
+      "coordinates": [
+        106.627123,
+        10.808805
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ru%E1%BB%99ng%20Qu%C3%A1n%20-%20L%C6%B0%C6%A1n%20%C4%91%E1%BB%93ng%20X%E1%BB%A9%20Ngh%E1%BB%87%2C%203-5%20D%C6%B0%C6%A1ng%20%C4%90%E1%BB%A9c%20Hi%E1%BB%81n%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "luon-cay-thang-troc-27-nguyen-van-mai",
+      "name": "Lươn cay Thắng Trọc",
+      "isSample": false,
+      "address": "27 Nguyễn Văn Mại, Tân Bình, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Sơn Nhất",
+      "coordinates": [
+        106.663539,
+        10.806071
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=L%C6%B0%C6%A1n%20cay%20Th%E1%BA%AFng%20Tr%E1%BB%8Dc%2C%2027%20Nguy%E1%BB%85n%20V%C4%83n%20M%E1%BA%A1i%2C%20T%C3%A2n%20B%C3%ACnh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-dac-san-luon-xu-nghe-co-ha-215-hung-vuong",
+      "name": "Quán Đặc Sản Lươn Xứ Nghệ - Cô Hà",
+      "isSample": false,
+      "address": "215 Hùng Vương, Quận 5, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Đông",
+      "coordinates": [
+        106.672113,
+        10.759369
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20%C4%90%E1%BA%B7c%20S%E1%BA%A3n%20L%C6%B0%C6%A1n%20X%E1%BB%A9%20Ngh%E1%BB%87%20-%20C%C3%B4%20H%C3%A0%2C%20215%20H%C3%B9ng%20V%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%205%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ga-nuong-com-lam-sai-gon-234-55-61-le-duc-tho",
+      "name": "Gà nướng cơm lam Sài Gòn",
+      "isSample": false,
+      "address": "234/55/61 Lê Đức Thọ, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Gò Vấp",
+      "coordinates": [
+        106.681746,
+        10.834325
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20n%C6%B0%E1%BB%9Bng%20c%C6%A1m%20lam%20S%C3%A0i%20G%C3%B2n%2C%20234%2F55%2F61%20L%C3%AA%20%C4%90%E1%BB%A9c%20Th%E1%BB%8D%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ga-kung-fu-117-5-33-tran-van-khe",
+      "name": "Gà Kung Fu",
+      "isSample": false,
+      "address": "117/5/33 Trần Văn Khê, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Gia Định",
+      "coordinates": [
+        106.705662,
+        10.794677
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20Kung%20Fu%2C%20117%2F5%2F33%20Tr%E1%BA%A7n%20V%C4%83n%20Kh%C3%AA%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ga-nuong-bao-linh-sai-gon-1091-hau-giang",
+      "name": "Gà Nướng Bảo Linh Sài Gòn",
+      "isSample": false,
+      "address": "1091 Hậu Giang, Quận 6, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Tây",
+      "coordinates": [
+        106.645073,
+        10.749685
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20N%C6%B0%E1%BB%9Bng%20B%E1%BA%A3o%20Linh%20S%C3%A0i%20G%C3%B2n%2C%201091%20H%E1%BA%ADu%20Giang%2C%20Qu%E1%BA%ADn%206%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ga-nuong-com-lam-tay-nguyen-133-nguyen-sy-sach",
+      "name": "Gà nướng, cơm lam - Tây Nguyên",
+      "isSample": false,
+      "address": "133 Nguyễn Sỹ Sách, Tân Bình, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Sơn",
+      "coordinates": [
+        106.634629,
+        10.819346
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20n%C6%B0%E1%BB%9Bng%2C%20c%C6%A1m%20lam%20-%20T%C3%A2y%20Nguy%C3%AAn%2C%20133%20Nguy%E1%BB%85n%20S%E1%BB%B9%20S%C3%A1ch%2C%20T%C3%A2n%20B%C3%ACnh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "ga-baby-139-19-dang-van-bi",
+      "name": "Gà Baby",
+      "isSample": false,
+      "address": "139/19 Đặng Văn Bi, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Thủ Đức",
+      "coordinates": [
+        106.761325,
+        10.846111
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%A0%20Baby%2C%20139%2F19%20%C4%90%E1%BA%B7ng%20V%C4%83n%20Bi%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "16:00",
+            "22:30"
+          ]
+        ],
+        "tue": [
+          [
+            "16:00",
+            "22:30"
+          ]
+        ],
+        "wed": [
+          [
+            "16:00",
+            "22:30"
+          ]
+        ],
+        "thu": [
+          [
+            "16:00",
+            "22:30"
+          ]
+        ],
+        "fri": [
+          [
+            "16:00",
+            "22:30"
+          ]
+        ],
+        "sat": [
+          [
+            "16:00",
+            "22:30"
+          ]
+        ],
+        "sun": [
+          [
+            "16:00",
+            "22:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-ca-trich-phu-quoc-hcm-139-10b-phan-dang-luu",
+      "name": "Gỏi Cá Trích Phú Quốc HCM",
+      "isSample": false,
+      "address": "139/10B Phan Đăng Lưu, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Đức Nhuận",
+      "coordinates": [
+        106.682479,
+        10.801319
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20C%C3%A1%20Tr%C3%ADch%20Ph%C3%BA%20Qu%E1%BB%91c%20HCM%2C%20139%2F10B%20Phan%20%C4%90%C4%83ng%20L%C6%B0u%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-ca-trich-phu-quoc-79-35-1-le-hoang-phai",
+      "name": "Gỏi cá trích Phú Quốc",
+      "isSample": false,
+      "address": "79/35/1 Lê Hoàng Phái, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Gò Vấp",
+      "coordinates": [
+        106.675354,
+        10.841008
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20c%C3%A1%20tr%C3%ADch%20Ph%C3%BA%20Qu%E1%BB%91c%2C%2079%2F35%2F1%20L%C3%AA%20Ho%C3%A0ng%20Ph%C3%A1i%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-goi-ca-anh-khoi-sai-gon-178-2-so-8",
+      "name": "Quán Gỏi Cá Anh Khôi Sài Gòn",
+      "isSample": false,
+      "address": "178/2 Số 8, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Thông Tây Hội",
+      "coordinates": [
+        106.65928,
+        10.845529
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20G%E1%BB%8Fi%20C%C3%A1%20Anh%20Kh%C3%B4i%20S%C3%A0i%20G%C3%B2n%2C%20178%2F2%20S%E1%BB%91%208%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-ca-trich-phu-quoc-quan-qui-qui-20-24-bo-bao-1",
+      "name": "Gỏi Cá Trích Phú Quốc (Quán Quí Quí)",
+      "isSample": false,
+      "address": "20/24 Bờ Bao 1, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Sơn Nhì",
+      "coordinates": [
+        106.619568,
+        10.80701
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20C%C3%A1%20Tr%C3%ADch%20Ph%C3%BA%20Qu%E1%BB%91c%2C%2020%2F24%20B%E1%BB%9D%20Bao%201%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-ca-trich-trinh-dang-36-tay-thanh",
+      "name": "Gỏi cá trích Trinh Đặng",
+      "isSample": false,
+      "address": "36 Tây Thạnh, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tây Thạnh",
+      "coordinates": [
+        106.619096,
+        10.809352
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20c%C3%A1%20tr%C3%ADch%20Trinh%20%C4%90%E1%BA%B7ng%2C%2036%20T%C3%A2y%20Th%E1%BA%A1nh%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-minh-84-32-bui-vien",
+      "name": "Gỏi Cuốn Minh",
+      "isSample": false,
+      "address": "84/32 Bùi Viện, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.693082,
+        10.767408
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20Minh%2C%2084%2F32%20B%C3%B9i%20Vi%E1%BB%87n%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-1-tp-hcm-56105.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-lien-78-nguyen-cong-tru",
+      "name": "Gỏi Cuốn Liên",
+      "isSample": false,
+      "address": "78 Nguyễn Công Trứ, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.701343,
+        10.768619
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20Li%C3%AAn%2C%2078%20Nguy%E1%BB%85n%20C%C3%B4ng%20Tr%E1%BB%A9%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-1-tp-hcm-56105.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-chay-thien-truc-140a-binh-thoi",
+      "name": "Quán chay Thiên Trúc",
+      "isSample": false,
+      "address": "140A Bình Thới, Quận 11, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Hòa Bình",
+      "coordinates": [
+        106.649058,
+        10.767024
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20chay%20Thi%C3%AAn%20Tr%C3%BAc%2C%20140A%20B%C3%ACnh%20Th%E1%BB%9Bi%2C%20Qu%E1%BA%ADn%2011%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "am-thuc-chay-hue-phat-330-lanh-binh-thang",
+      "name": "Ẩm Thực Chay Huệ Phát",
+      "isSample": false,
+      "address": "330 Lãnh Binh Thăng, Quận 11, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Thọ",
+      "coordinates": [
+        106.646714,
+        10.76522
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E1%BA%A8m%20Th%E1%BB%B1c%20Chay%20Hu%E1%BB%87%20Ph%C3%A1t%2C%20330%20L%C3%A3nh%20Binh%20Th%C4%83ng%2C%20Qu%E1%BA%ADn%2011%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-co-loan-57-3-doi-cung",
+      "name": "Gỏi cuốn Cô Loan",
+      "isSample": false,
+      "address": "57/3 Đội Cung, Quận 11, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Thọ",
+      "coordinates": [
+        106.6502,
+        10.767089
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20cu%E1%BB%91n%20C%C3%B4%20Loan%2C%2057%2F3%20%C4%90%E1%BB%99i%20Cung%2C%20Qu%E1%BA%ADn%2011%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "co-tuyet-hu-tieu-goi-cuon-chay-333a-han-hai-nguyen",
+      "name": "Cô Tuyết - Hủ tiếu & Gỏi cuốn chay",
+      "isSample": false,
+      "address": "333A Hàn Hải Nguyên, Quận 11, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Thới",
+      "coordinates": [
+        106.645765,
+        10.759805
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%B4%20Tuy%E1%BA%BFt%20-%20H%E1%BB%A7%20ti%E1%BA%BFu%20%26%20G%E1%BB%8Fi%20cu%E1%BB%91n%20chay%2C%20333A%20H%C3%A0n%20H%E1%BA%A3i%20Nguy%C3%AAn%2C%20Qu%E1%BA%ADn%2011%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-co-hue-hoa-binh-94-6-hoa-binh",
+      "name": "Gỏi cuốn Cô Huệ - Hòa Bình",
+      "isSample": false,
+      "address": "94/6 Hòa Bình, Quận 11, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Thới",
+      "coordinates": [
+        106.638876,
+        10.768511
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20cu%E1%BB%91n%20C%C3%B4%20Hu%E1%BB%87%20-%20H%C3%B2a%20B%C3%ACnh%2C%2094%2F6%20H%C3%B2a%20B%C3%ACnh%2C%20Qu%E1%BA%ADn%2011%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-chay-the-rice-44k-nguyen-thi-dang",
+      "name": "Quán Chay The Rice",
+      "isSample": false,
+      "address": "44K Nguyễn Thị Đặng, Quận 12, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Thới Hiệp",
+      "coordinates": [
+        106.644726,
+        10.872898
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20Chay%20The%20Rice%2C%2044K%20Nguy%E1%BB%85n%20Th%E1%BB%8B%20%C4%90%E1%BA%B7ng%2C%20Qu%E1%BA%ADn%2012%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-12-tp-hcm-56121.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bep-cuon-sai-gon-76-vo-van-tan",
+      "name": "Bếp Cuốn Sài Gòn",
+      "isSample": false,
+      "address": "76 Võ Văn Tần, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bàn Cờ",
+      "coordinates": [
+        106.685605,
+        10.771487
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20Cu%E1%BB%91n%20S%C3%A0i%20G%C3%B2n%2C%2076%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-le-van-sy-359-le-van-sy",
+      "name": "Gỏi Cuốn Lê Văn Sỹ",
+      "isSample": false,
+      "address": "359 Lê Văn Sỹ, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Sơn Hòa",
+      "coordinates": [
+        106.664929,
+        10.796679
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%20359%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "14:00",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "14:00",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "14:00",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "14:00",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "14:00",
+            "21:30"
+          ]
+        ],
+        "sat": [
+          [
+            "14:00",
+            "21:30"
+          ]
+        ],
+        "sun": [
+          [
+            "14:00",
+            "21:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-ma-toi-221-19-vo-van-tan",
+      "name": "Gỏi cuốn Mạ Tôi",
+      "isSample": false,
+      "address": "221/19 Võ Văn Tần, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bàn Cờ",
+      "coordinates": [
+        106.685605,
+        10.771487
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20cu%E1%BB%91n%20M%E1%BA%A1%20T%C3%B4i%2C%20221%2F19%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-1102-truong-sa-1102-truong-sa",
+      "name": "Gỏi Cuốn 1102 Trường Sa",
+      "isSample": false,
+      "address": "1102 Trường Sa, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.683873,
+        10.79276
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%201102%20Tr%C6%B0%E1%BB%9Dng%20Sa%2C%201102%20Tr%C6%B0%E1%BB%9Dng%20Sa%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "13:30",
+            "20:30"
+          ]
+        ],
+        "tue": [
+          [
+            "13:30",
+            "20:30"
+          ]
+        ],
+        "wed": [
+          [
+            "13:30",
+            "20:30"
+          ]
+        ],
+        "thu": [
+          [
+            "13:30",
+            "20:30"
+          ]
+        ],
+        "fri": [
+          [
+            "13:30",
+            "20:30"
+          ]
+        ],
+        "sat": [
+          [
+            "13:30",
+            "20:30"
+          ]
+        ],
+        "sun": [
+          [
+            "13:30",
+            "20:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-bep-nha-258-tran-van-dang",
+      "name": "Gỏi Cuốn Bếp Nhà",
+      "isSample": false,
+      "address": "258 Trần Văn Đang, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Nhiêu Lộc",
+      "coordinates": [
+        106.674696,
+        10.783561
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20B%E1%BA%BFp%20Nh%C3%A0%2C%20258%20Tr%E1%BA%A7n%20V%C4%83n%20%C4%90ang%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-com-bo-ca-vien-2-chi-em-1013-hoang-sa",
+      "name": "Gỏi cuốn cơm bò cá viên 2 Chị Em",
+      "isSample": false,
+      "address": "1013 Hoàng Sa, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Nhiêu Lộc",
+      "coordinates": [
+        106.681046,
+        10.784817
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20cu%E1%BB%91n%20c%C6%A1m%20b%C3%B2%20c%C3%A1%20vi%C3%AAn%202%20Ch%E1%BB%8B%20Em%2C%201013%20Ho%C3%A0ng%20Sa%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-ca-trich-cuon-co-tu-dac-san-phu-quoc-236-238-ton-dan",
+      "name": "Gỏi Cá Trích Cuốn - Cô Tư Đặc Sản Phú Quốc",
+      "isSample": false,
+      "address": "236-238 Tôn Đản, Quận 4, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Xóm Chiếu",
+      "coordinates": [
+        106.70789,
+        10.761795
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20C%C3%A1%20Tr%C3%ADch%20Cu%E1%BB%91n%20-%20C%C3%B4%20T%C6%B0%20%C4%90%E1%BA%B7c%20S%E1%BA%A3n%20Ph%C3%BA%20Qu%E1%BB%91c%2C%20236-238%20T%C3%B4n%20%C4%90%E1%BA%A3n%2C%20Qu%E1%BA%ADn%204%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-4-tp-hcm-56111.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "nem-nuong-nha-trang-co-diep-khanh-hoi-216-khanh-hoi",
+      "name": "Nem Nướng Nha Trang Cô Điệp Khánh Hội",
+      "isSample": false,
+      "address": "216 Khánh Hội, Quận 4, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Vĩnh Hội",
+      "coordinates": [
+        106.70052,
+        10.756881
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nem%20N%C6%B0%E1%BB%9Bng%20Nha%20Trang%20C%C3%B4%20%C4%90i%E1%BB%87p%20Kh%C3%A1nh%20H%E1%BB%99i%2C%20216%20Kh%C3%A1nh%20H%E1%BB%99i%2C%20Qu%E1%BA%ADn%204%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-4-tp-hcm-56111.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "thien-an-goi-cuon-bo-bia-5-3a-pham-hung",
+      "name": "Thiên Ân - Gỏi Cuốn & Bò Bía",
+      "isSample": false,
+      "address": "5/3A Phạm Hùng, Quận 8, TP. Hồ Chí Minh",
+      "neighbourhood": "Quận 8",
+      "coordinates": [
+        106.683137,
+        10.720429
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Thi%C3%AAn%20%C3%82n%20-%20G%E1%BB%8Fi%20Cu%E1%BB%91n%20%26%20B%C3%B2%20B%C3%ADa%2C%205%2F3A%20Ph%E1%BA%A1m%20H%C3%B9ng%2C%20Qu%E1%BA%ADn%208%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-8-tp-hcm-56155.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-chay-di-bay-lo-do-3a-bui-minh-truc",
+      "name": "Quán Chay Dì Bảy Lộ Đỏ",
+      "isSample": false,
+      "address": "3A Bùi Minh Trực, Quận 8, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Đông",
+      "coordinates": [
+        106.652778,
+        10.736136
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20Chay%20D%C3%AC%20B%E1%BA%A3y%20L%E1%BB%99%20%C4%90%E1%BB%8F%2C%203A%20B%C3%B9i%20Minh%20Tr%E1%BB%B1c%2C%20Qu%E1%BA%ADn%208%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-8-tp-hcm-56155.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-chi-linh-22-nguyen-che-nghia",
+      "name": "Gỏi Cuốn Chị Linh",
+      "isSample": false,
+      "address": "22 Nguyễn Chế Nghĩa, Quận 8, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Định",
+      "coordinates": [
+        106.653922,
+        10.742328
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20Ch%E1%BB%8B%20Linh%2C%2022%20Nguy%E1%BB%85n%20Ch%E1%BA%BF%20Ngh%C4%A9a%2C%20Qu%E1%BA%ADn%208%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-8-tp-hcm-56155.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-long-hoang-ky-416-nguyen-xi",
+      "name": "Gỏi Cuốn Long Hoàng Ký",
+      "isSample": false,
+      "address": "416 Nguyễn Xí, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Thạnh",
+      "coordinates": [
+        106.707957,
+        10.815041
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20Long%20Ho%C3%A0ng%20K%C3%BD%2C%20416%20Nguy%E1%BB%85n%20X%C3%AD%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-binh-thanh-tp-hcm-56110.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-nhi-137-quoc-lo-13",
+      "name": "Gỏi Cuốn Nhi",
+      "isSample": false,
+      "address": "137 Quốc Lộ 13, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Hiệp Bình",
+      "coordinates": [
+        106.713737,
+        10.831337
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20Nhi%2C%20137%20Qu%E1%BB%91c%20L%E1%BB%99%2013%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-binh-thanh-tp-hcm-56110.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-chi-thu-183-1-no-trang-long",
+      "name": "Gỏi Cuốn Chị Thư",
+      "isSample": false,
+      "address": "183/1 Nơ Trang Long, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Gia Định",
+      "coordinates": [
+        106.695054,
+        10.806601
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20Ch%E1%BB%8B%20Th%C6%B0%2C%20183%2F1%20N%C6%A1%20Trang%20Long%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "11:45",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "11:45",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "11:45",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "11:45",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "11:45",
+            "21:30"
+          ]
+        ],
+        "sat": [
+          [
+            "11:45",
+            "21:30"
+          ]
+        ],
+        "sun": [
+          [
+            "11:45",
+            "21:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-binh-thanh-tp-hcm-56110.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-co-chi-148-le-quang-dinh",
+      "name": "Gỏi Cuốn Cô Chi",
+      "isSample": false,
+      "address": "148 Lê Quang Định, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Thạnh",
+      "coordinates": [
+        106.696525,
+        10.807031
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20C%C3%B4%20Chi%2C%20148%20L%C3%AA%20Quang%20%C4%90%E1%BB%8Bnh%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-binh-thanh-tp-hcm-56110.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "an-vat-bo-bia-hai-ngan-1414-6-le-duc-tho",
+      "name": "Ăn Vặt Bò Bía Hai Ngàn",
+      "isSample": false,
+      "address": "1414/6 Lê Đức Thọ, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Hội Đông",
+      "coordinates": [
+        106.660261,
+        10.852636
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%C4%82n%20V%E1%BA%B7t%20B%C3%B2%20B%C3%ADa%20Hai%20Ng%C3%A0n%2C%201414%2F6%20L%C3%AA%20%C4%90%E1%BB%A9c%20Th%E1%BB%8D%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hu-tiu-chay-cay-de-quang-trung-449-quang-trung",
+      "name": "Hủ Tíu Chay Cây Đề Quang Trung",
+      "isSample": false,
+      "address": "449 Quang Trung, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Thông Tây Hội",
+      "coordinates": [
+        106.66401,
+        10.834817
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BB%A7%20T%C3%ADu%20Chay%20C%C3%A2y%20%C4%90%E1%BB%81%20Quang%20Trung%2C%20449%20Quang%20Trung%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "06:30",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "06:30",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "06:30",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "06:30",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "06:30",
+            "21:30"
+          ]
+        ],
+        "sat": [
+          [
+            "06:30",
+            "21:30"
+          ]
+        ],
+        "sun": [
+          [
+            "06:30",
+            "21:30"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "bun-thit-nuong-goi-cuon-bi-cuon-91-nguyen-van-nghi",
+      "name": "Bún Thịt Nướng, Gỏi Cuốn, Bì Cuốn",
+      "isSample": false,
+      "address": "91 Nguyễn Văn Nghi, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Hạnh Thông",
+      "coordinates": [
+        106.683604,
+        10.826145
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20Th%E1%BB%8Bt%20N%C6%B0%E1%BB%9Bng%2C%20G%E1%BB%8Fi%20Cu%E1%BB%91n%2C%20B%C3%AC%20Cu%E1%BB%91n%2C%2091%20Nguy%E1%BB%85n%20V%C4%83n%20Nghi%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-chi-lien-67-bui-quang-la",
+      "name": "Gỏi Cuốn Chị Liên",
+      "isSample": false,
+      "address": "67 Bùi Quang Là, Gò Vấp, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Hội Tây",
+      "coordinates": [
+        106.639498,
+        10.83515
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20Ch%E1%BB%8B%20Li%C3%AAn%2C%2067%20B%C3%B9i%20Quang%20L%C3%A0%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-xeo-banh-khot-goi-cuon-y-lan-88-88-y-lan",
+      "name": "Bánh Xèo - Bánh Khọt - Gỏi Cuốn Ỷ Lan 88",
+      "isSample": false,
+      "address": "88 Ỷ Lan, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Thạnh",
+      "coordinates": [
+        106.630873,
+        10.775899
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20X%C3%A8o%20-%20B%C3%A1nh%20Kh%E1%BB%8Dt%20-%20G%E1%BB%8Fi%20Cu%E1%BB%91n%20%E1%BB%B6%20Lan%2088%2C%2088%20%E1%BB%B6%20Lan%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "banh-xeo-goi-cuon-khuong-viet-91-khuong-viet",
+      "name": "Bánh xèo, gỏi cuốn Khuông Việt",
+      "isSample": false,
+      "address": "91 Khuông Việt, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Phú",
+      "coordinates": [
+        106.640867,
+        10.776885
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20x%C3%A8o%2C%20g%E1%BB%8Fi%20cu%E1%BB%91n%20Khu%C3%B4ng%20Vi%E1%BB%87t%2C%2091%20Khu%C3%B4ng%20Vi%E1%BB%87t%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "hu-tieu-chay-cay-de-01-diep-minh-chau",
+      "name": "Hủ tiếu chay Cây Đề",
+      "isSample": false,
+      "address": "01 Diệp Minh Châu, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Sơn Nhì",
+      "coordinates": [
+        106.632897,
+        10.79662
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BB%A7%20ti%E1%BA%BFu%20chay%20C%C3%A2y%20%C4%90%E1%BB%81%2C%2001%20Di%E1%BB%87p%20Minh%20Ch%C3%A2u%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-hong-89-duong-khue",
+      "name": "Quán Hồng",
+      "isSample": false,
+      "address": "89 Dương Khuê, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Thạnh",
+      "coordinates": [
+        106.630609,
+        10.775506
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20H%E1%BB%93ng%2C%2089%20D%C6%B0%C6%A1ng%20Khu%C3%AA%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-bibo-34-nguyen-thai-hoc",
+      "name": "Quán Bibo",
+      "isSample": false,
+      "address": "34 Nguyễn Thái Học, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Thọ Hòa",
+      "coordinates": [
+        106.63735,
+        10.792308
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20Bibo%2C%2034%20Nguy%E1%BB%85n%20Th%C3%A1i%20H%E1%BB%8Dc%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-thanh-thao-147-147-hiep-binh",
+      "name": "Gỏi Cuốn Thanh Thảo 147",
+      "isSample": false,
+      "address": "147 Hiệp Bình, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Hiệp Bình",
+      "coordinates": [
+        106.73135,
+        10.841564
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20Thanh%20Th%E1%BA%A3o%20147%2C%20147%20Hi%E1%BB%87p%20B%C3%ACnh%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-co-lieu-16-duong-so-8",
+      "name": "Gỏi cuốn Cô Liễu",
+      "isSample": false,
+      "address": "16 Đường số 8, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Linh Xuân",
+      "coordinates": [
+        106.771675,
+        10.855655
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20cu%E1%BB%91n%20C%C3%B4%20Li%E1%BB%85u%2C%2016%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%208%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "08:30",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:30",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:30",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:30",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:30",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:30",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:30",
+            "21:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-nguyen-huu-huan-32-chu-manh-trinh",
+      "name": "Gỏi cuốn Nguyễn Hữu Huân",
+      "isSample": false,
+      "address": "32 Chu Mạnh Trinh, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Thủ Đức",
+      "coordinates": [
+        106.769645,
+        10.847481
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20cu%E1%BB%91n%20Nguy%E1%BB%85n%20H%E1%BB%AFu%20Hu%C3%A2n%2C%2032%20Chu%20M%E1%BA%A1nh%20Trinh%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ],
+        "sun": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-kim-ngan-31-1b-so-9",
+      "name": "Gỏi Cuốn Kim Ngân",
+      "isSample": false,
+      "address": "31/1B Số 9, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Linh Xuân",
+      "coordinates": [
+        106.754016,
+        10.864651
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20Cu%E1%BB%91n%20Kim%20Ng%C3%A2n%2C%2031%2F1B%20S%E1%BB%91%209%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "goi-cuon-bun-bo-19-truong-van-ngu",
+      "name": "Gỏi cuốn - Bún bò",
+      "isSample": false,
+      "address": "19 Trương Văn Ngư, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Linh Xuân",
+      "coordinates": [
+        106.753476,
+        10.850264
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%E1%BB%8Fi%20cu%E1%BB%91n%20-%20B%C3%BAn%20b%C3%B2%2C%2019%20Tr%C6%B0%C6%A1ng%20V%C4%83n%20Ng%C6%B0%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-an-binh-dinh-140-linh-dong",
+      "name": "Quán ăn Bình Định",
+      "isSample": false,
+      "address": "140 Linh Đông, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Hiệp Bình",
+      "coordinates": [
+        106.746927,
+        10.84844
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20%C4%83n%20B%C3%ACnh%20%C4%90%E1%BB%8Bnh%2C%20140%20Linh%20%C4%90%C3%B4ng%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "tiem-cafe-che-kem-bo-nha-cam-33-quang-trung",
+      "name": "Tiệm Cafe - Chè - Kem Bơ Nhà Cam",
+      "isSample": false,
+      "address": "33 Quang Trung, Thủ Đức, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tăng Nhơn Phú",
+      "coordinates": [
+        106.772714,
+        10.840275
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ti%E1%BB%87m%20Cafe%20-%20Ch%C3%A8%20-%20Kem%20B%C6%A1%20Nh%C3%A0%20Cam%2C%2033%20Quang%20Trung%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "openingHours": {
+        "mon": [
+          [
+            "06:30",
+            "23:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:30",
+            "23:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:30",
+            "23:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:30",
+            "23:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:30",
+            "23:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:30",
+            "23:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:30",
+            "23:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "kem-bo-nang-zoe-92a-truong-sa",
+      "name": "Kem Bơ Nàng Zoe",
+      "isSample": false,
+      "address": "92A Trương Sa, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Gia Định",
+      "coordinates": [
+        106.701645,
+        10.793566
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20B%C6%A1%20N%C3%A0ng%20Zoe%2C%2092A%20Tr%C6%B0%C6%A1ng%20Sa%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ]
+      },
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "kem-bo-sau-rieng-bi-do-tho-ngoc-xinh-xinh-56-nguyen-duc-canh",
+      "name": "Kem Bơ Sầu Riêng Bí Đỏ Thỏ Ngọc Xinh Xinh",
+      "isSample": false,
+      "address": "56 Nguyễn Đức Cảnh, Quận 7, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Hưng",
+      "coordinates": [
+        106.712183,
+        10.721646
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20B%C6%A1%20S%E1%BA%A7u%20Ri%C3%AAng%20B%C3%AD%20%C4%90%E1%BB%8F%20Th%E1%BB%8F%20Ng%E1%BB%8Dc%20Xinh%20Xinh%2C%2056%20Nguy%E1%BB%85n%20%C4%90%E1%BB%A9c%20C%E1%BA%A3nh%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "kem-bo-sau-rieng-5-duong-so-10",
+      "name": "Kem Bơ Sầu Riêng",
+      "isSample": false,
+      "address": "5 Đường số 10, Quận 6, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bình Phú",
+      "coordinates": [
+        106.630289,
+        10.744205
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kem%20B%C6%A1%20S%E1%BA%A7u%20Ri%C3%AAng%2C%205%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2010%2C%20Qu%E1%BA%ADn%206%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
+      "id": "quan-xu-nau-78-117-tay-thanh",
+      "name": "Quán Xứ Nẫu 78",
+      "isSample": false,
+      "address": "117 Tây Thạnh, Tân Phú, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tây Thạnh",
+      "coordinates": [
+        106.621419,
+        10.811744
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20X%E1%BB%A9%20N%E1%BA%ABu%2078%2C%20117%20T%C3%A2y%20Th%E1%BA%A1nh%2C%20T%C3%A2n%20Ph%C3%BA%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-mat-ca-ngu-dai-duong-hcm-ngon-dong-khach-67236.htm",
+          "accessed": "2026-11-29"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-29"
+        }
+      ],
+      "lastVerified": "2026-11-29"
+    },
+    {
       "id": "banh-mi-que-pate-gia-truyen-quan-mau-hai-phong-154-duong-so-2",
       "name": "Bánh mì que - Pate gia truyền Quán Mau Hải Phòng",
       "isSample": false,

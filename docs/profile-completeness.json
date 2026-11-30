@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "targets": [
     {
       "key": "nameCategory",
@@ -70,31 +70,31 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 596,
+    "total": 703,
     "fields": {
       "nameCategory": {
-        "count": 596,
+        "count": 703,
         "pct": 100
       },
       "address": {
-        "count": 593,
-        "pct": 99.5
+        "count": 700,
+        "pct": 99.6
       },
       "location": {
-        "count": 201,
-        "pct": 33.7
+        "count": 211,
+        "pct": 30
       },
       "status": {
-        "count": 202,
-        "pct": 33.9
+        "count": 254,
+        "pct": 36.1
       },
       "contact": {
         "count": 18,
-        "pct": 3
+        "pct": 2.6
       },
       "hours": {
-        "count": 194,
-        "pct": 32.6
+        "count": 246,
+        "pct": 35
       },
       "menu": {
         "count": 0,
@@ -102,23 +102,23 @@
       },
       "prices": {
         "count": 27,
-        "pct": 4.5
+        "pct": 3.8
       },
       "photo": {
         "count": 1,
-        "pct": 0.2
+        "pct": 0.1
       },
       "phone": {
         "count": 18,
-        "pct": 3
+        "pct": 2.6
       },
       "fresh90": {
-        "count": 596,
+        "count": 703,
         "pct": 100
       }
     },
     "launchReady": 0,
-    "medianAgeDays": 1
+    "medianAgeDays": 2
   },
   "byArea": [
     {
@@ -174,7 +174,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "sala-thu-thiem",
@@ -229,38 +229,38 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "q7-phu-my-hung",
       "label": "Q7 & Phú Mỹ Hưng",
       "owner": "ChatGPT",
       "rule": "inside the Phú Mỹ Hưng polygon or address in former Quận 7",
-      "total": 35,
+      "total": 38,
       "fields": {
         "nameCategory": {
-          "count": 35,
+          "count": 38,
           "pct": 100
         },
         "address": {
-          "count": 35,
+          "count": 38,
           "pct": 100
         },
         "location": {
-          "count": 9,
-          "pct": 25.7
+          "count": 10,
+          "pct": 26.3
         },
         "status": {
-          "count": 11,
-          "pct": 31.4
+          "count": 12,
+          "pct": 31.6
         },
         "contact": {
           "count": 0,
           "pct": 0
         },
         "hours": {
-          "count": 11,
-          "pct": 31.4
+          "count": 12,
+          "pct": 31.6
         },
         "menu": {
           "count": 0,
@@ -279,43 +279,43 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 35,
+          "count": 38,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "q1-q3",
       "label": "Q1 & Q3",
       "owner": "Claude Code",
       "rule": "address in former Quận 1 or Quận 3",
-      "total": 169,
+      "total": 186,
       "fields": {
         "nameCategory": {
-          "count": 169,
+          "count": 186,
           "pct": 100
         },
         "address": {
-          "count": 169,
+          "count": 186,
           "pct": 100
         },
         "location": {
-          "count": 43,
-          "pct": 25.4
+          "count": 46,
+          "pct": 24.7
         },
         "status": {
-          "count": 75,
-          "pct": 44.4
+          "count": 84,
+          "pct": 45.2
         },
         "contact": {
           "count": 15,
-          "pct": 8.9
+          "pct": 8.1
         },
         "hours": {
-          "count": 70,
-          "pct": 41.4
+          "count": 79,
+          "pct": 42.5
         },
         "menu": {
           "count": 0,
@@ -323,54 +323,54 @@
         },
         "prices": {
           "count": 23,
-          "pct": 13.6
+          "pct": 12.4
         },
         "photo": {
           "count": 1,
-          "pct": 0.6
+          "pct": 0.5
         },
         "phone": {
           "count": 15,
-          "pct": 8.9
+          "pct": 8.1
         },
         "fresh90": {
-          "count": 169,
+          "count": 186,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "phu-nhuan-binh-thanh",
       "label": "Phú Nhuận & Bình Thạnh",
       "owner": "Claude Code",
       "rule": "address in former Phú Nhuận or Bình Thạnh",
-      "total": 28,
+      "total": 48,
       "fields": {
         "nameCategory": {
-          "count": 28,
+          "count": 48,
           "pct": 100
         },
         "address": {
-          "count": 28,
+          "count": 48,
           "pct": 100
         },
         "location": {
-          "count": 0,
-          "pct": 0
+          "count": 2,
+          "pct": 4.2
         },
         "status": {
-          "count": 14,
+          "count": 24,
           "pct": 50
         },
         "contact": {
           "count": 3,
-          "pct": 10.7
+          "pct": 6.3
         },
         "hours": {
-          "count": 12,
-          "pct": 42.9
+          "count": 22,
+          "pct": 45.8
         },
         "menu": {
           "count": 0,
@@ -378,7 +378,7 @@
         },
         "prices": {
           "count": 4,
-          "pct": 14.3
+          "pct": 8.3
         },
         "photo": {
           "count": 0,
@@ -386,46 +386,46 @@
         },
         "phone": {
           "count": 3,
-          "pct": 10.7
+          "pct": 6.3
         },
         "fresh90": {
-          "count": 28,
+          "count": 48,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "other",
       "label": "Other districts",
       "owner": "unassigned",
       "rule": "address names another former district",
-      "total": 221,
+      "total": 288,
       "fields": {
         "nameCategory": {
-          "count": 221,
+          "count": 288,
           "pct": 100
         },
         "address": {
-          "count": 221,
+          "count": 288,
           "pct": 100
         },
         "location": {
-          "count": 33,
-          "pct": 14.9
+          "count": 37,
+          "pct": 12.8
         },
         "status": {
-          "count": 101,
-          "pct": 45.7
+          "count": 133,
+          "pct": 46.2
         },
         "contact": {
           "count": 0,
           "pct": 0
         },
         "hours": {
-          "count": 101,
-          "pct": 45.7
+          "count": 133,
+          "pct": 46.2
         },
         "menu": {
           "count": 0,
@@ -444,12 +444,12 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 221,
+          "count": 288,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "unknown",
@@ -504,37 +504,37 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     }
   ],
   "byExperience": [
     {
       "experience": "food",
-      "total": 544,
+      "total": 651,
       "fields": {
         "nameCategory": {
-          "count": 544,
+          "count": 651,
           "pct": 100
         },
         "address": {
-          "count": 541,
-          "pct": 99.4
+          "count": 648,
+          "pct": 99.5
         },
         "location": {
-          "count": 182,
-          "pct": 33.5
+          "count": 192,
+          "pct": 29.5
         },
         "status": {
-          "count": 200,
-          "pct": 36.8
+          "count": 252,
+          "pct": 38.7
         },
         "contact": {
           "count": 18,
-          "pct": 3.3
+          "pct": 2.8
         },
         "hours": {
-          "count": 194,
-          "pct": 35.7
+          "count": 246,
+          "pct": 37.8
         },
         "menu": {
           "count": 0,
@@ -542,7 +542,7 @@
         },
         "prices": {
           "count": 27,
-          "pct": 5
+          "pct": 4.1
         },
         "photo": {
           "count": 1,
@@ -550,15 +550,15 @@
         },
         "phone": {
           "count": 18,
-          "pct": 3.3
+          "pct": 2.8
         },
         "fresh90": {
-          "count": 544,
+          "count": 651,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "experience": "coffee",
@@ -610,7 +610,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 2
+      "medianAgeDays": 3
     },
     {
       "experience": "bars",
@@ -662,7 +662,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "experience": "spa",
@@ -714,7 +714,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 2
+      "medianAgeDays": 3
     },
     {
       "experience": "sport",
@@ -766,7 +766,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 2
+      "medianAgeDays": 3
     }
   ],
   "worklist": [
@@ -1034,6 +1034,20 @@
           ]
         },
         {
+          "id": "kem-bo-sau-rieng-bi-do-tho-ngoc-xinh-xinh-56-nguyen-duc-canh",
+          "experience": "food",
+          "name": "Kem Bơ Sầu Riêng Bí Đỏ Thỏ Ngọc Xinh Xinh",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "lau-mam-ba-du-436-nguyen-thi-thap",
           "experience": "food",
           "name": "Lẩu Mắm Bà Dú",
@@ -1216,6 +1230,19 @@
           ]
         },
         {
+          "id": "banh-canh-he-cha-ca-phu-yen-ut-quyen-437-tran-xuan-soan",
+          "experience": "food",
+          "name": "Bánh Canh Hẹ Chả Cá Phú Yên - Út Quyên",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "cha-ca-ha-noi-pho-33-so-10",
           "experience": "food",
           "name": "Chả Cá Hà Nội Phố",
@@ -1289,6 +1316,18 @@
             "status",
             "contact",
             "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "banh-flan-di-chi-35-8b-so-8",
+          "experience": "food",
+          "name": "Bánh Flan Dì Chi",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
             "menu",
             "prices"
           ]
@@ -1620,6 +1659,20 @@
           ]
         },
         {
+          "id": "banh-mi-chao-anh-map-93-mac-thi-buoi",
+          "experience": "food",
+          "name": "Bánh Mì Chảo Anh Mập",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "banh-mi-chim-chay-147d-nguyen-thi-minh-khai",
           "experience": "food",
           "name": "Bánh Mì Chim Chạy",
@@ -1732,9 +1785,37 @@
           ]
         },
         {
+          "id": "bep-cuon-sai-gon-76-vo-van-tan",
+          "experience": "food",
+          "name": "Bếp Cuốn Sài Gòn",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "bia-saigon-73-bui-vien",
           "experience": "bars",
           "name": "Bia Saigon 73",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "bo-kho-ti-ti-353-37-pham-ngu-lao",
+          "experience": "food",
+          "name": "Bò Kho Ti Ti",
           "links": 1,
           "missing": [
             "location",
@@ -2040,6 +2121,20 @@
           ]
         },
         {
+          "id": "diem-tam-134-144-ky-con",
+          "experience": "food",
+          "name": "Điểm Tâm 134",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "duong-sinh-co-ba-nguyen-binh-khiem",
           "experience": "spa",
           "name": "Dưỡng Sinh Cô Ba (Nguyễn Bỉnh Khiêm)",
@@ -2057,6 +2152,34 @@
           "id": "goc-ha-noi-nguyen-van-thu",
           "experience": "coffee",
           "name": "Góc Hà Nội",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goi-cuon-com-bo-ca-vien-2-chi-em-1013-hoang-sa",
+          "experience": "food",
+          "name": "Gỏi cuốn cơm bò cá viên 2 Chị Em",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goi-cuon-lien-78-nguyen-cong-tru",
+          "experience": "food",
+          "name": "Gỏi Cuốn Liên",
           "links": 1,
           "missing": [
             "location",
@@ -2113,6 +2236,20 @@
           "id": "japanit-matcha-tran-hung-dao",
           "experience": "coffee",
           "name": "Japanit Matcha & Coffee (Trần Hưng Đạo)",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "lau-bo-kho-campuchia-vuon-chuoi-128-vuon-chuoi",
+          "experience": "food",
+          "name": "Lẩu Bò Kho Campuchia - Vườn Chuối",
           "links": 1,
           "missing": [
             "location",
@@ -2455,6 +2592,19 @@
           ]
         },
         {
+          "id": "bo-kho-ong-ba-gia-84-34-bui-vien",
+          "experience": "food",
+          "name": "Bò Kho Ông Bà Già",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "bun-bo-hue-kim-huong-rach-bung-binh-17-rach-bung-binh",
           "experience": "food",
           "name": "Bún Bò Huế Kim Hương – Rạch Bùng Binh",
@@ -2779,6 +2929,18 @@
           ]
         },
         {
+          "id": "bo-kho-di-ut-an-do-5-194-vo-van-tan",
+          "experience": "food",
+          "name": "Bò kho Dì Út Ấn Độ",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "bun-bo-hem-314-11-ly-chinh-thang",
           "experience": "food",
           "name": "Bún bò Hẻm",
@@ -2911,6 +3073,18 @@
           ]
         },
         {
+          "id": "chi-le-bun-bo-mi-quang-bo-kho-108-rach-bung-binh",
+          "experience": "food",
+          "name": "Chị Lệ - Bún Bò, Mì Quảng & Bò Kho",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "com-ga-hoi-an-me-vui-29-tran-quoc-toan",
           "experience": "food",
           "name": "Cơm gà Hội An Mệ Vui",
@@ -2959,9 +3133,57 @@
           ]
         },
         {
+          "id": "goi-cuon-1102-truong-sa-1102-truong-sa",
+          "experience": "food",
+          "name": "Gỏi Cuốn 1102 Trường Sa",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goi-cuon-bep-nha-258-tran-van-dang",
+          "experience": "food",
+          "name": "Gỏi Cuốn Bếp Nhà",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goi-cuon-ma-toi-221-19-vo-van-tan",
+          "experience": "food",
+          "name": "Gỏi cuốn Mạ Tôi",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "hem-dau-140e-ly-chinh-thang",
           "experience": "food",
           "name": "Hẻm Đậu",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru",
+          "experience": "food",
+          "name": "Hủ Tiếu Mì Bò Viên, Bò Kho 158 Nguyễn Công Trứ",
           "links": 1,
           "missing": [
             "location",
@@ -3034,6 +3256,18 @@
           "id": "pho-anh-08-ky-dong",
           "experience": "food",
           "name": "Phở Anh",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pho-bo-kho-nam-ky-khoi-nghia-384-22-nam-ky-khoi-nghia",
+          "experience": "food",
+          "name": "Phở & Bò Kho - Nam Kỳ Khởi Nghĩa",
           "links": 1,
           "missing": [
             "location",
@@ -3248,6 +3482,28 @@
             "location",
             "contact",
             "menu"
+          ]
+        },
+        {
+          "id": "goi-cuon-le-van-sy-359-le-van-sy",
+          "experience": "food",
+          "name": "Gỏi Cuốn Lê Văn Sỹ",
+          "links": 1,
+          "missing": [
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goi-cuon-minh-84-32-bui-vien",
+          "experience": "food",
+          "name": "Gỏi Cuốn Minh",
+          "links": 1,
+          "missing": [
+            "contact",
+            "menu",
+            "prices"
           ]
         },
         {
@@ -3575,9 +3831,37 @@
       "owner": "Claude Code",
       "venues": [
         {
+          "id": "banh-flan-binh-thuan-2-vu-huy-tan",
+          "experience": "food",
+          "name": "Bánh Flan Bình Thuận",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "bot-chien-51-51-nguyen-van-lac",
           "experience": "food",
           "name": "Bột Chiên 51",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "bun-bo-hue-song-huong-bun-bo-ngon-phu-nhuan-225-nguyen-trong-tuyen",
+          "experience": "food",
+          "name": "Bún Bò Huế Sông Hương | Bún Bò Ngon Phú Nhuận",
           "links": 1,
           "missing": [
             "location",
@@ -3715,9 +3999,93 @@
           ]
         },
         {
+          "id": "dua-com-ga-74-nguyen-gia-tri",
+          "experience": "food",
+          "name": "Dứa • Cơm Gà",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goi-ca-trich-phu-quoc-hcm-139-10b-phan-dang-luu",
+          "experience": "food",
+          "name": "Gỏi Cá Trích Phú Quốc HCM",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goi-cuon-co-chi-148-le-quang-dinh",
+          "experience": "food",
+          "name": "Gỏi Cuốn Cô Chi",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "hu-tieu-bo-vien-a-kem-474b-huynh-van-banh",
+          "experience": "food",
+          "name": "Hủ Tiếu Bò Viên A Kẽm",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "hu-tieu-bo-vien-phuoc-ky-91-10-9-nguyen-trong-tuyen",
+          "experience": "food",
+          "name": "Hủ Tiếu Bò Viên Phước Ký",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "hu-tieu-nam-vang-hong-thinh-39-nguyen-van-dau",
           "experience": "food",
           "name": "Hủ tiếu Nam Vang Hồng Thịnh",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "hu-tiu-bo-kho-525-2-huynh-van-banh",
+          "experience": "food",
+          "name": "Hủ Tíu Bò Kho",
           "links": 1,
           "missing": [
             "location",
@@ -3746,6 +4114,34 @@
           "id": "mi-quang-ech-233-nguyen-trong-tuyen",
           "experience": "food",
           "name": "Mì Quảng Ếch",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "phung-ky-mi-gia-224-huynh-van-banh-224-huynh-van-banh",
+          "experience": "food",
+          "name": "Phụng Ký Mì Gia 224 - Huỳnh Văn Bánh",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "quan-banh-muot-nghe-an-tuan-hoa-201-30-nguyen-xi",
+          "experience": "food",
+          "name": "Quán bánh mướt Nghệ An - Tuấn Hoa",
           "links": 1,
           "missing": [
             "location",
@@ -3807,6 +4203,18 @@
           ]
         },
         {
+          "id": "com-ga-ba-luan-tam-ky-82-1-chu-van-an",
+          "experience": "food",
+          "name": "Cơm Gà Bà Luận Tam Kỳ",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "com-tam-ba-ghien",
           "experience": "food",
           "name": "Cơm Tấm Ba Ghiền",
@@ -3843,6 +4251,42 @@
           ]
         },
         {
+          "id": "ga-kung-fu-117-5-33-tran-van-khe",
+          "experience": "food",
+          "name": "Gà Kung Fu",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goi-cuon-chi-thu-183-1-no-trang-long",
+          "experience": "food",
+          "name": "Gỏi Cuốn Chị Thư",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goi-cuon-long-hoang-ky-416-nguyen-xi",
+          "experience": "food",
+          "name": "Gỏi Cuốn Long Hoàng Ký",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "lau-mam-140-140-13-tran-huy-lieu",
           "experience": "food",
           "name": "Lẩu mắm 140",
@@ -3855,9 +4299,57 @@
           ]
         },
         {
+          "id": "mi-quang-bo-kho-67-dang-van-ngu-67-dang-van-ngu",
+          "experience": "food",
+          "name": "Mì Quảng & Bò Kho 67 - Đặng Văn Ngữ",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "moc-quan-bo-kho-bun-moc-18-ho-bieu-chanh",
+          "experience": "food",
+          "name": "Mộc Quán - Bò Kho & Bún Mọc",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pho-86-pho-bo-bo-kho-5-thich-quang-duc",
+          "experience": "food",
+          "name": "Phở 86 - Phở Bò & Bò Kho",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "quan-oc-thao-295-nguyen-xi",
           "experience": "food",
           "name": "Quán ốc Thảo",
+          "links": 1,
+          "missing": [
+            "location",
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "thanh-tam-ky-bo-kho-hu-tieu-mi-51-tran-huu-trang",
+          "experience": "food",
+          "name": "Thanh Tâm Ký - Bò Kho & Hủ Tiếu Mì",
           "links": 1,
           "missing": [
             "location",
@@ -3909,6 +4401,28 @@
             "location",
             "contact",
             "menu"
+          ]
+        },
+        {
+          "id": "goi-cuon-nhi-137-quoc-lo-13",
+          "experience": "food",
+          "name": "Gỏi Cuốn Nhi",
+          "links": 1,
+          "missing": [
+            "contact",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "kem-bo-nang-zoe-92a-truong-sa",
+          "experience": "food",
+          "name": "Kem Bơ Nàng Zoe",
+          "links": 1,
+          "missing": [
+            "contact",
+            "menu",
+            "prices"
           ]
         },
         {

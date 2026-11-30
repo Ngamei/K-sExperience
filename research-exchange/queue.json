@@ -1175,6 +1175,52 @@
         "report": "research-exchange/reports/PO-GMAPS-003.md"
       },
       "updatedAt": "2026-11-29"
+    },
+    {
+      "batchId": "CC-FOOD-013",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "toplist.vn HCMC dish lists (robots.txt allows crawling; <= 1 request / 1.5 s) for dishes with no HCMC venue, found via t",
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm",
+        "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm",
+        "https://toplist.vn/top-list/dia-chi-ban-banh-tam-bi-ngon-nhat-tai-tphcm-18220.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-he-tai-tphcm-ngon-dong-khach-nhat-66754.htm",
+        "https://toplist.vn/top-list/quan-banh-mi-xiu-mai-ngon-nhat-tp-hcm-57627.htm",
+        "https://toplist.vn/top-list/quan-banh-muot-nghe-an-ngon-nhat-tphcm-66287.htm",
+        "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm",
+        "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-10-tphcm-40129.htm",
+        "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-3-tphcm-40126.htm",
+        "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm",
+        "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-tan-binh-tphcm-40131.htm",
+        "https://toplist.vn/top-list/quan-ca-loc-nuong-ngon-nhat-tp-hcm-57978.htm",
+        "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm",
+        "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm",
+        "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-1-tp-hcm-56105.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-12-tp-hcm-56121.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-4-tp-hcm-56111.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-8-tp-hcm-56155.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-binh-thanh-tp-hcm-56110.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm",
+        "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm",
+        "https://toplist.vn/top-list/quan-mat-ca-ngu-dai-duong-hcm-ngon-dong-khach-67236.htm"
+      ],
+      "importStatus": "imported 2026-11-29 (109 venues)",
+      "validation": {
+        "at": "2026-11-29",
+        "accepted": 109,
+        "rejected": 47,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-FOOD-013.md"
+      },
+      "updatedAt": "2026-11-29"
     }
   ]
 }
