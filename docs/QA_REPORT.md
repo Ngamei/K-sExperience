@@ -1,5 +1,14 @@
 # QA report
 
+## Owner view — D101, migration 0022 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `216f7dd`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0022) | ✅ ALL DB TESTS PASSED — new: listing shows the draft save time |
+| 2 | `e2e-auth/partner-portal.spec.ts` (desktop + mobile) | ✅ 8 — accept lands on the public page with the one-time note and no claim link; Settings → Your business row status unpublished → draft → live; editor in page layout ("Unsaved changes" → "Draft saved"); Preview as customer shows the draft only to the manager (guest with `?preview=draft` sees the normal page); Publish returns to the page with "Published"; another manager's newer save → Load theirs / Overwrite; rest of the journey unchanged |
+| 3 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning) · **262** unit/integration · build · e2e **139** + 1 skipped · auth e2e **76** · modules e2e **66** |
+| 4 | Independent test script | `docs/handover/PARTNER-PORTAL-TEST-PROMPT.md` (10 scenario groups + known gaps) — not yet run |
+
 ## Partner invitation request form — D100, migration 0021 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `fe8a428`)
 
 | # | Check | Result |

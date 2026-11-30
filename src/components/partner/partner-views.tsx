@@ -1,19 +1,19 @@
 "use client";
 /**
- * Partner Portal pages (D99): dashboard (P11), find/claim a business (P2), request an invitation (Flow 1 step 11),
+ * Partner Portal pages (D99): notifications & requests (was the P11 dashboard; branches moved to Settings in D101), find/claim a business (P2), request an invitation (Flow 1 step 11),
  * ownership dispute (P14, Flow 5) and accepting an invitation (P1). Static-export friendly: ids come from ?id= / ?token=.
  */
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { Bell, CheckCircle2, ExternalLink, Pencil, Search } from "lucide-react";
+import { Bell, CheckCircle2, Search } from "lucide-react";
 import { getSupabase } from "@/lib/supabase/client";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { fill } from "@/lib/i18n/partner-dict";
 import {
-  acceptInvitation, addDisputeEvidence, getListing, listingHasOwner, markNotificationRead, myDisputes, myListings, myNotifications,
+  acceptInvitation, addDisputeEvidence, getListing, listingHasOwner, listingNames, markNotificationRead, myDisputes, myNotifications,
   myRequests, openDispute, peekInvitation, publicPageHref, requestInvitation, searchListings, type InvitationRequest, type RequestDetails,
 } from "@/lib/partner/api";
 import { card, errorText, field, label, PartnerGate, PartnerShell, Terms, usePartnerStrings } from "./partner-common";
@@ -24,7 +24,7 @@ const date = (iso?: string | null) => (iso ? new Date(iso).toLocaleDateString("v
 export function PartnerDashboard() {
   const s = usePartnerStrings();
   return (
-    <PartnerShell title={s.welcome}>
+    <PartnerShell title={s.notesRequests} back={{ href: "/settings/#your-business", label: s.settings }}>
       <PartnerGate next="/partner/">{(user) => <Dashboard userId={user.id} />}</PartnerGate>
     </PartnerShell>
   );
@@ -34,33 +34,22 @@ function Dashboard({ userId }: { userId: string }) {
   const s = usePartnerStrings();
   const sb = getSupabase()!;
   const qc = useQueryClient();
-  const listings = useQuery({ queryKey: ["partner-listings", userId], queryFn: () => myListings(sb) });
   const notes = useQuery({ queryKey: ["partner-notes", userId], queryFn: () => myNotifications(sb) });
   const requests = useQuery({ queryKey: ["partner-requests", userId], queryFn: () => myRequests(sb, userId) });
   const disputes = useQuery({ queryKey: ["partner-disputes", userId], queryFn: () => myDisputes(sb, userId) });
+  const ids = [...(requests.data ?? []).map((r) => r.establishment_id), ...(disputes.data ?? []).map((d) => d.establishment_id)];
+  const names = useQuery({ queryKey: ["partner-names", [...new Set(ids)].sort().join(",")], queryFn: () => listingNames(sb, ids), enabled: ids.length > 0 });
+  const name = (id: string) => names.data?.get(id) ?? id;
   const read = async (id: string) => { await markNotificationRead(sb, id); qc.invalidateQueries({ queryKey: ["partner-notes"] }); };
   return (
     <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_320px]">
       <section className={card} data-testid="partner-listings">
         <h2 className="font-display text-2xl text-forest">{s.myBusinesses}</h2>
-        {listings.data?.length === 0 && <p className="mt-2 text-sm text-muted">{s.noBusinesses}</p>}
-        <ul className="mt-3 space-y-3">
-          {listings.data?.map((l) => (
-            <li key={l.establishment_id} className="rounded-2xl border border-line/70 p-4" data-testid="partner-listing" data-id={l.establishment_id}>
-              <p className="font-medium">{l.name}</p>
-              <p className="text-xs text-muted">{l.address}</p>
-              <div className="mt-2 flex flex-wrap items-center gap-2">
-                {l.hidden ? <Badge tone="warn">{s.hidden}</Badge> : l.published_at ? <Badge tone="forest" data-testid="listing-live">{s.live}</Badge> : <Badge tone="ochre">{s.draft}</Badge>}
-                {l.published_at && <span className="text-xs text-muted">{fill(s.lastPublished, { date: date(l.published_at) })}</span>}
-              </div>
-              <div className="mt-3 flex flex-wrap gap-2">
-                <Button asChild size="sm"><Link href={`/partner/edit/?id=${l.establishment_id}`} data-testid="partner-edit-link"><Pencil /> {s.editPage}</Link></Button>
-                <Button asChild size="sm" variant="outline"><Link href={publicPageHref(l.establishment_id, l.experiences)}><ExternalLink /> {s.viewPage}</Link></Button>
-              </div>
-            </li>
-          ))}
-        </ul>
-        <Button asChild variant="outline" className="mt-4"><Link href="/partner/join/" data-testid="partner-find-business"><Search /> {s.findBusiness}</Link></Button>
+        <p className="mt-1 text-sm text-muted">{s.yourBusinessHint}</p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <Button asChild size="sm"><Link href="/settings/#your-business" data-testid="partner-to-settings">{s.settings} → {s.yourBusiness}</Link></Button>
+          <Button asChild size="sm" variant="outline"><Link href="/partner/join/" data-testid="partner-find-business"><Search /> {s.findBusiness}</Link></Button>
+        </div>
       </section>
       <aside className="space-y-4">
         <section className={card} data-testid="partner-notifications">
@@ -79,13 +68,13 @@ function Dashboard({ userId }: { userId: string }) {
         {(requests.data?.length ?? 0) > 0 && (
           <section className={card} data-testid="partner-requests">
             <h2 className="font-display text-lg">{s.requests}</h2>
-            <ul className="mt-2 space-y-1.5 text-sm">{requests.data!.map((r) => <li key={r.id}>{r.establishment_id} · <Badge tone={r.status === "declined" ? "warn" : "outline"}>{r.status}</Badge>{r.decline_reason && <span className="block text-xs text-muted">{r.decline_reason}</span>}</li>)}</ul>
+            <ul className="mt-2 space-y-1.5 text-sm">{requests.data!.map((r) => <li key={r.id} data-testid="partner-request-row">{name(r.establishment_id)} · <Badge tone={r.status === "declined" ? "warn" : "outline"}>{r.status}</Badge>{r.decline_reason && <span className="block text-xs text-muted">{r.decline_reason}</span>}</li>)}</ul>
           </section>
         )}
         {(disputes.data?.length ?? 0) > 0 && (
           <section className={card} data-testid="partner-disputes">
             <h2 className="font-display text-lg">{s.disputes}</h2>
-            <ul className="mt-2 space-y-2 text-sm">{disputes.data!.map((d) => <li key={d.id}>{d.establishment_id} · <Badge tone="outline">{d.status}</Badge>{d.decision_reason && <span className="block text-xs text-muted">{d.decision_reason}</span>}
+            <ul className="mt-2 space-y-2 text-sm">{disputes.data!.map((d) => <li key={d.id}>{name(d.establishment_id)} · <Badge tone="outline">{d.status}</Badge>{d.decision_reason && <span className="block text-xs text-muted">{d.decision_reason}</span>}
               {d.status === "more-evidence" && <Link className="block text-xs underline" href={`/partner/join/?id=${d.establishment_id}`}>{s.addEvidence}</Link>}</li>)}</ul>
           </section>
         )}
@@ -103,7 +92,7 @@ export function PartnerJoin() {
   const s = usePartnerStrings();
   const id = useSearchParams().get("id");
   return (
-    <PartnerShell title={id ? s.findBusiness : s.joinTitle} back={{ href: "/partner/", label: s.dashboard }}>
+    <PartnerShell title={id ? s.findBusiness : s.joinTitle} back={{ href: "/settings/#your-business", label: s.settings }}>
       <PartnerGate next={id ? `/partner/join/?id=${encodeURIComponent(id)}` : "/partner/join/"}>{(user) => id ? <Claim id={id} userId={user.id} email={user.email ?? ""} /> : <Find />}</PartnerGate>
     </PartnerShell>
   );
@@ -252,6 +241,7 @@ export function PartnerInvite() {
 function Invite({ token }: { token: string }) {
   const s = usePartnerStrings();
   const sb = getSupabase()!;
+  const router = useRouter();
   const qc = useQueryClient();
   const inv = useQuery({ queryKey: ["partner-invite", token], queryFn: () => peekInvitation(sb, token), enabled: Boolean(token) });
   const [terms, setTerms] = useState(false);
@@ -261,7 +251,7 @@ function Invite({ token }: { token: string }) {
   if (done) return (
     <section className={card} data-testid="partner-invite-accepted">
       <h2 className="font-display text-2xl text-forest"><CheckCircle2 className="mr-1 inline size-5" /> {inv.data?.establishment_name}</h2>
-      <div className="mt-4 flex flex-wrap gap-2"><Button asChild><Link href={`/partner/edit/?id=${done}`}>{s.editPage}</Link></Button><Button asChild variant="outline"><Link href="/partner/">{s.dashboard}</Link></Button></div>
+      <div className="mt-4 flex flex-wrap gap-2"><Button asChild variant="outline"><Link href="/settings/#your-business">{s.settings}</Link></Button></div>
     </section>
   );
   if (inv.isLoading) return <p className="text-sm text-muted">…</p>;
@@ -272,7 +262,13 @@ function Invite({ token }: { token: string }) {
   }
   const accept = async () => {
     setMsg("");
-    try { const est = await acceptInvitation(sb, token); setDone(est); await qc.invalidateQueries(); } catch (e) { setMsg(errorText(s, e)); }
+    try {
+      const est = await acceptInvitation(sb, token); setDone(est); await qc.invalidateQueries();
+      // D101: land on the public page (view only) with a one-time note pointing to Settings → Your business.
+      const l = await getListing(sb, est).catch(() => null);
+      const href = publicPageHref(est, l?.experiences ?? ["food"]);
+      router.push(href + (href.includes("?") ? "&" : "?") + "welcome=owner");
+    } catch (e) { setMsg(errorText(s, e)); }
   };
   return (
     <section className={card} data-testid="partner-invite">

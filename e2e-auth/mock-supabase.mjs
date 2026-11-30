@@ -155,6 +155,8 @@ createServer(async (req, res) => {
   }
   // ---- 0020 Partner Portal (D99). Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -------
   if (p === "/__partner") return send(res, 200, db.partner);
+  // D101 test hook: another manager of the branch saves its one draft (simulates a concurrent edit).
+  if (p === "/__other-draft") { const est = url.searchParams.get("est"); const P = db.partner; P.drafts[est] = { content: { ...(P.drafts[est]?.content ?? {}), phone: "028 0000 0000" }, updated_at: new Date(Date.now() + 1000).toISOString(), updated_by: "00000000-0000-0000-0000-0000000000ff" }; return send(res, 200, { ok: true }); }
   {
     const P = db.partner, sub = subOf(req), staffP = isStaff(sub);
     const me = db.users.find((u) => u.id === sub);
@@ -227,7 +229,7 @@ createServer(async (req, res) => {
         if (!isPartner(i.establishment_id)) P.access.push({ id: randomUUID(), establishment_id: i.establishment_id, user_id: sub, role: i.role, source: i.transfer_id ? "transfer" : "invitation", created_at: new Date().toISOString(), revoked_at: null });
         return send(res, 200, i.establishment_id);
       }
-      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: ["food"] })));
+      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: ["food"], draft_updated_at: P.drafts[x.establishment_id]?.updated_at ?? null, draft_by_me: P.drafts[x.establishment_id]?.updated_by === sub })));
       if (fn === "publish_partner_page") {
         if (!isPartner(a.est)) return denied("not_partner");
         const d = P.drafts[a.est]?.content; if (!d) return refuse("no_draft");
