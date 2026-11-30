@@ -36,7 +36,7 @@ export const BUSINESS_TYPE_DEFS: Record<BusinessType, BusinessTypeDef> = {
   "head-spa": { id: "head-spa", experience: "spa", label: { en: "Head spa · gội đầu dưỡng sinh", vi: "Gội đầu dưỡng sinh" }, offeringsTitle: { en: "Service menu", vi: "Dịch vụ" }, defaultImage: "/images/business-defaults/head-spa.webp", art: "massage" },
   pilates: { id: "pilates", experience: "sport", label: { en: "Pilates studio", vi: "Studio Pilates" }, offeringsTitle: { en: "Classes & memberships", vi: "Lớp học & gói tập" }, defaultImage: "/images/business-defaults/pilates.webp", art: "pilates" },
   pickleball: { id: "pickleball", experience: "sport", label: { en: "Pickleball venue", vi: "Sân pickleball" }, offeringsTitle: { en: "Courts & services", vi: "Sân & dịch vụ" }, defaultImage: "/images/business-defaults/pickleball.webp", art: "court" },
-  boutique: { id: "boutique", experience: "shopping", label: { en: "Boutique", vi: "Cửa hàng" }, offeringsTitle: { en: "Product catalogue", vi: "Danh mục sản phẩm" }, defaultImage: "/images/business-defaults/boutique.webp", art: "bags", future: true },
+  boutique: { id: "boutique", experience: "shopping", label: { en: "Boutique", vi: "Cửa hàng" }, offeringsTitle: { en: "Product catalogue", vi: "Danh mục sản phẩm" }, defaultImage: "/images/business-defaults/boutique.webp", art: "bags" }, // D110: Shopping built (was future-only)
 };
 
 /**

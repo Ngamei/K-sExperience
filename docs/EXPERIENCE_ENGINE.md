@@ -73,7 +73,7 @@ Legend: ✅ shared now · 🔧 still Food-specific, generalise next · 🍜 Food
 | H. Independent QA before enabling | ⬜ Codex |
 
 ## 4. Guard rails
-- `isSelectable` requires `implemented` **and** (active **or** `enabledByDefault` **or** flag "1"). Bars, Coffee, Spa & wellness, Nail & beauty (D109) and Sport are open pilots (D47, "Pilot" badge); Shopping is not implemented and never selectable.
+- `isSelectable` requires `implemented` **and** (active **or** `enabledByDefault` **or** flag "1"). Bars, Coffee, Spa & wellness, Nail & beauty (D109), Shopping (D110) and Sport are open pilots (D47, "Pilot" badge). Every module is now implemented; a module with `implemented: false` would never be selectable.
 - Food filters and the Vietnam origin map never appear in other modules (unit + e2e).
 - Only HCMC establishments are recommended: the boundary is validated for every module file, and samples and candidates are excluded by the shared index.
 - An offering photo is shown only for its own item (unit + e2e in Food and Coffee).
@@ -86,3 +86,6 @@ Split from Spa & wellness on 2026-11-30. Registry id `beauty`, base path `/beaut
 Venue types: nail salon, hair salon, lashes & brows; categories nails, hair, lashes & brows. Business page type
 `nail-salon` → experience `beauty`; `hair-salon` and `lash-brow` page types wait for PO default images. Head spa stays
 in Spa & wellness. Spa's seed manicure/pedicure stay in Spa until the data owner retires them (BEAUTY-03).
+
+## Shopping (D110)
+Built 2026-11-30 as an open pilot (`implemented: true`, flag `NEXT_PUBLIC_FEATURE_SHOPPING`, on by default), theme "soft blush". Items are Vietnamese-made things to buy (attributes `productType`, `madeIn`), categories fashion · crafts · food-gifts; store types market · boutique · craft shop · speciality food. 8 sourced items, no stores yet.

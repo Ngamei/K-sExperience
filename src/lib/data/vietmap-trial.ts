@@ -2,7 +2,7 @@
  * VietMap trial (read-only): compare our street-level pins with VietMap's geocoding.
  * Pure helpers here (unit-tested); the network part is scripts/vietmap-trial.ts, run by
  * .github/workflows/vietmap-trial.yml with the VIETMAP_API_KEY secret.
- * Nothing VietMap returns is stored in our data: their terms on storing results are unconfirmed (D70).
+ * Nothing VietMap returns is stored in our data: their terms on storing results are unconfirmed (D111).
  */
 import { normalizeVi } from "../search/normalize";
 import { numberOf, streetOf } from "./exchange";

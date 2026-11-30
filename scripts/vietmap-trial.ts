@@ -1,5 +1,5 @@
 /**
- * VietMap trial — READ-ONLY comparison of our street-level pins with VietMap geocoding (D70).
+ * VietMap trial — READ-ONLY comparison of our street-level pins with VietMap geocoding (D111).
  *   VIETMAP_API_KEY=… npx tsx scripts/vietmap-trial.ts [--limit 150] [--offset 0] [--max-calls 1400]
  * Run by .github/workflows/vietmap-trial.yml (the key lives in the GitHub secret VIETMAP_API_KEY and is sent only in
  * VietMap's URL, as their API requires; it is never printed). Writes vietmap-trial-report.md (counts + per-venue
