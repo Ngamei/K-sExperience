@@ -118,7 +118,7 @@ and a list of confusing moments, worst first.
 | Gap | Status |
 | --- | --- |
 | Invitations and notifications are **not emailed**; Admin sends the link by hand | Needs an email provider (PARTNER-03) |
-| Phone (SMS) verification is off | Needs an SMS provider (PARTNER-02) |
+| Phone verification is off | Future channels: Zalo ZNS or WhatsApp (PARTNER-02, D105) — no SMS |
 | Photos and dispute evidence files | PARTNER-06 |
 | Registering a **new** business not on K's | PARTNER-04 |
 | K's Partner (MST + bank check, paid plan) | PARTNER-05 |
