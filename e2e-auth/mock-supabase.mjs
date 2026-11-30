@@ -168,7 +168,7 @@ createServer(async (req, res) => {
     const notify = (est, uid, kind, payload = {}) => P.notes.push({ id: randomUUID(), recipient_id: uid, establishment_id: est, kind, payload, created_at: new Date().toISOString(), read_at: null });
     const rows = (list) => one(list.filter((r) => match(r, filters(url))));
     function one(list) { return (req.headers.accept ?? "").includes("vnd.pgrst.object") ? (list.length === 1 ? send(res, 200, list[0]) : list.length === 0 ? send(res, 200, null) : send(res, 406, { code: "PGRST116" })) : send(res, 200, list); }
-    if (p.startsWith("/rest/v1/rpc/") && ["my_contact_status", "listing_has_owner", "request_partner_invitation", "peek_partner_invitation", "accept_partner_invitation", "my_partner_listings", "publish_partner_page",
+    if (p.startsWith("/rest/v1/rpc/") && ["my_contact_status", "listing_has_owner", "request_partner_invitation", "set_partner_request_checks", "peek_partner_invitation", "accept_partner_invitation", "my_partner_listings", "publish_partner_page",
       "create_partner_invitation", "decline_partner_invitation_request", "staff_user_emails", "remove_partner_update", "set_partner_page_hidden", "open_partner_dispute", "decide_partner_dispute", "request_partner_transfer", "decide_partner_transfer", "revoke_partner_invitation", "cancel_partner_transfer", "add_partner_dispute_evidence"].includes(p.slice(13))) {
       const fn = p.slice(13), a = await readBody(req);
       const verified = Boolean(me?.email);
@@ -181,15 +181,31 @@ createServer(async (req, res) => {
       }
       if (fn === "staff_user_emails") return staffP ? send(res, 200, db.users.filter((u) => a.ids.includes(u.id)).map((u) => ({ id: u.id, email: u.email }))) : denied("not_staff");
       if (!sub) return send(res, 401, { message: "not_authenticated" });
-      const staffOnly = ["create_partner_invitation", "decline_partner_invitation_request", "remove_partner_update", "set_partner_page_hidden", "decide_partner_dispute", "decide_partner_transfer", "revoke_partner_invitation"];
+      const staffOnly = ["set_partner_request_checks", "create_partner_invitation", "decline_partner_invitation_request", "remove_partner_update", "set_partner_page_hidden", "decide_partner_dispute", "decide_partner_transfer", "revoke_partner_invitation"];
       if (staffOnly.includes(fn) && !staffP) return denied("not_staff");
       if (!staffOnly.includes(fn) && fn !== "my_partner_listings" && !verified) return refuse("contact_not_verified");
       if (fn === "request_partner_invitation") {
         if (!listing(a.est)) return refuse("unknown_listing");
         if (active(a.est).length) return refuse("listing_has_owner");
+        // 0021 (D100): name + phone required; the optional fields follow the same format checks as the database.
+        const d = a.details ?? {};
+        const v = (k) => (typeof d[k] === "string" && d[k].trim() ? d[k].trim() : null);
+        const det = { full_name: v("full_name"), contact_phone: v("contact_phone"), contact_email: v("contact_email")?.toLowerCase() ?? null, call_time: v("call_time"),
+          mst: v("mst")?.replace(/\s/g, "") ?? null, licence_name: v("licence_name"), shop_link: v("shop_link"), note: v("note") };
+        if (!det.full_name || !det.contact_phone) return refuse("contact_required");
+        if (!/^\+?[0-9][0-9 .()-]{7,19}$/.test(det.contact_phone) || (det.mst && !/^[0-9]{10}(-[0-9]{3})?$/.test(det.mst))
+          || (det.contact_email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(det.contact_email)) || (det.shop_link && !/^https?:\/\//.test(det.shop_link))) return refuse("bad_details");
         let r = P.requests.find((x) => x.establishment_id === a.est && x.requester_id === sub && x.status === "new");
-        if (!r) { r = { id: randomUUID(), establishment_id: a.est, requester_id: sub, role: a.req_role ?? "owner", status: "new", decline_reason: null, created_at: new Date().toISOString(), decided_at: null }; P.requests.push(r); }
+        if (!r) { r = { id: randomUUID(), establishment_id: a.est, requester_id: sub, status: "new", decline_reason: null, created_at: new Date().toISOString(), decided_at: null, checks: [] }; P.requests.push(r); }
+        Object.assign(r, det, { role: a.req_role ?? "owner" });
         return send(res, 200, r.id);
+      }
+      if (fn === "set_partner_request_checks") {
+        const r = P.requests.find((x) => x.id === a.req && x.status === "new");
+        if (!r) return refuse("request_not_open");
+        if (!(a.done ?? []).every((c) => ["contacted", "mst_match", "own_channel", "name_match"].includes(c))) return refuse("bad_checks");
+        r.checks = [...(a.done ?? [])];
+        return send(res, 200, null);
       }
       if (fn === "create_partner_invitation") {
         if (!listing(a.est)) return refuse("unknown_listing");

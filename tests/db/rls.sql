@@ -797,7 +797,7 @@ insert into results select 'P: anon cannot read partner access', count(*) = 0 fr
 insert into results select 'P: anon cannot read invitations', count(*) = 0 from partner_invitations;
 insert into results select 'P: unknown invitation token is invalid', peek_partner_invitation('nope')->>'status' = 'invalid';
 do $$ begin
-  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner'); insert into results values ('P: anon cannot request an invitation', false);
+  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner', '{"full_name":"Nguyễn Văn A","contact_phone":"0901 234 567"}'::jsonb); insert into results values ('P: anon cannot request an invitation', false);
   exception when others then insert into results values ('P: anon cannot request an invitation', true); end;
 end $$;
 reset role;
@@ -805,12 +805,26 @@ reset role;
 set role authenticated;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000103';
 do $$ begin
-  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner'); insert into results values ('P: unverified contact cannot request', false);
+  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner', '{"full_name":"Nguyễn Văn A","contact_phone":"0901 234 567"}'::jsonb); insert into results values ('P: unverified contact cannot request', false);
   exception when others then insert into results values ('P: unverified contact cannot request', sqlerrm like '%contact_not_verified%'); end;
 end $$;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
-insert into ptok select 'req', request_partner_invitation('pho-hoa-pasteur', 'owner')::text;
+insert into ptok select 'req', request_partner_invitation('pho-hoa-pasteur', 'owner', '{"full_name":"Nguyễn Văn A","contact_phone":"0901 234 567"}'::jsonb)::text;
 insert into results select 'P: owner sees own request', count(*) = 1 from partner_invitation_requests;
+insert into results select 'P: request keeps the contact details', contact_phone = '0901 234 567' and full_name = 'Nguyễn Văn A' and checks = '{}' from partner_invitation_requests;
+do $$ begin
+  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner', '{"full_name":"Nguyễn Văn A"}'::jsonb); insert into results values ('P: a contact phone is required', false);
+  exception when others then insert into results values ('P: a contact phone is required', sqlerrm like '%contact_required%'); end;
+  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner', '{"full_name":"Nguyễn Văn A","contact_phone":"0901 234 567","mst":"12AB"}'::jsonb); insert into results values ('P: a malformed MST is refused', false);
+  exception when others then insert into results values ('P: a malformed MST is refused', sqlerrm like '%bad_details%'); end;
+  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner', '{"full_name":"Nguyễn Văn A","contact_phone":"0901 234 567","shop_link":"javascript:alert(1)"}'::jsonb); insert into results values ('P: a non-http shop link is refused', false);
+  exception when others then insert into results values ('P: a non-http shop link is refused', sqlerrm like '%bad_details%'); end;
+  begin perform set_partner_request_checks((select v from ptok where k = 'req'), array['contacted']); insert into results values ('P: non-staff cannot tick request checks', false);
+  exception when others then insert into results values ('P: non-staff cannot tick request checks', true); end;
+end $$;
+insert into results select 'P: sending again fills in the open request', request_partner_invitation('pho-hoa-pasteur', 'owner',
+  '{"full_name":"Nguyễn Văn A","contact_phone":"0901 234 567","mst":"0312345678","contact_email":"Shop@Example.com"}'::jsonb)::text = (select v from ptok where k = 'req');
+insert into results select 'P: details updated, one open request', count(*) = 1 and bool_and(mst = '0312345678' and contact_email = 'shop@example.com') from partner_invitation_requests where status = 'new';
 do $$ begin
   begin insert into partner_access (establishment_id, user_id, source) values ('pho-hoa-pasteur', '00000000-0000-0000-0000-000000000101', 'invitation');
     insert into results values ('P: partner cannot grant themselves access', false);
@@ -823,6 +837,12 @@ end $$;
 -- (c) Admin verifies and invites from the request; the token works once, only for the invited email
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
 insert into results select 'P: staff see the request queue', count(*) = 1 from partner_invitation_requests where status = 'new';
+select set_partner_request_checks((select v from ptok where k = 'req'), array['contacted', 'own_channel']);
+insert into results select 'P: staff record the checks done', checks = array['contacted', 'own_channel'] from partner_invitation_requests where id = (select v::uuid from ptok where k = 'req');
+do $$ begin
+  begin perform set_partner_request_checks((select v from ptok where k = 'req'), array['made_up']); insert into results values ('P: unknown check names are refused', false);
+  exception when others then insert into results values ('P: unknown check names are refused', sqlerrm like '%bad_checks%'); end;
+end $$;
 insert into ptok select 'tok', create_partner_invitation('pho-hoa-pasteur', 'Owner@Example.com', 'Called the published number on 4 Dec.', 'owner', (select v from ptok where k = 'req'));
 insert into results select 'P: request marked invited', status = 'invited' from partner_invitation_requests where id = (select v::uuid from ptok where k = 'req');
 insert into results select 'P: only the token hash is stored', count(*) = 1 from partner_invitations where token_hash <> (select v from ptok where k = 'tok') and char_length(token_hash) = 64;
@@ -894,7 +914,7 @@ select set_partner_page_hidden('pho-hoa-pasteur', false, null);
 -- (f) Flow 5: a listing with an owner cannot be requested; the claimant opens a dispute; Admin moves access
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
 do $$ begin
-  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner'); insert into results values ('P: owned listing goes to dispute, not request', false);
+  begin perform request_partner_invitation('pho-hoa-pasteur', 'owner', '{"full_name":"Nguyễn Văn A","contact_phone":"0901 234 567"}'::jsonb); insert into results values ('P: owned listing goes to dispute, not request', false);
   exception when others then insert into results values ('P: owned listing goes to dispute, not request', sqlerrm like '%listing_has_owner%'); end;
 end $$;
 insert into ptok select 'disp', open_partner_dispute('pho-hoa-pasteur', 'owner', 'I opened this restaurant in 1968; licence attached.')::text;
@@ -927,7 +947,7 @@ update partner_settings set require_phone_verification = true;
 set role authenticated;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
 do $$ begin
-  begin perform request_partner_invitation('banh-mi-huynh-hoa', 'owner'); insert into results values ('P: phone required when the setting is on', false);
+  begin perform request_partner_invitation('banh-mi-huynh-hoa', 'owner', '{"full_name":"Nguyễn Văn A","contact_phone":"0901 234 567"}'::jsonb); insert into results values ('P: phone required when the setting is on', false);
   exception when others then insert into results values ('P: phone required when the setting is on', sqlerrm like '%contact_not_verified%'); end;
 end $$;
 reset role;
