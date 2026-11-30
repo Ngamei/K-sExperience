@@ -159,7 +159,10 @@ def page_facts(page: str) -> dict:
     locality = m(r'itemprop="addressLocality">(.*?)</span>')
     # closure markers in the listing's own text: title, name and the status area (not the generic opening-hours template)
     head = " ".join([name, m(r"<title>(.*?)</title>"), m(r'class="micro-status-label">(.*?)</div>')])
-    return {"name": name, "street": street, "locality": locality, "closed": bool(CLOSED.search(head)) or '"IsClosed":true' in page}
+    status = re.findall(r'"RestaurantStatus":(\d+)', page)  # 2 on every open listing seen; anything else is treated as closed
+    label = m(r'class="micro-status-label">(.*?)</div>')  # Foody's closed / paused stamp under the name
+    return {"name": name, "street": street, "locality": locality,
+            "closed": bool(CLOSED.search(head)) or bool(label) or not status or any(x != "2" for x in status)}
 
 
 VENUE_TYPES = [(r"\bnhà hàng\b|\brestaurant\b", "restaurant"), (r"\bchè\b|\bcafe\b|\bcà phê\b|\bcoffee\b|\btrà sữa\b", "cafe-dessert"),
