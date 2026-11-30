@@ -217,3 +217,17 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 
 If District 1 passes and Thảo Điền's data does not, launch District 1 and give Thảo Điền until week 4. Don't widen either catchment.
 Later (weeks 3–12, "Not now" list and KEX-02 before any charging): see the plan; tracked in D91.
+
+## Sprint 6 — Audit 30 Nov: make one lunch decision dependable (audit at `a86cd57`)
+
+Keep discovery open; hold the broader launch. Someone near Bến Thành picks a branch, knows what they'll pay and gets there without another app for basic facts.
+
+| ID | Owner | Item | Status |
+| --- | --- | --- | --- |
+| S6-01 | CC | "Under 50k" actionable: a branch is within budget only when its own recorded price fits wholly; a range crossing the cap or no price → "Confirm first: price"; office lunch shows open at 12:00 (D114) | ✅ engine + card; regression for the 38,000–78,000 ₫ case (`tests/unit/budget-fit.test.ts`, e2e `S6-01`) |
+| S6-02 | GPT/R → CC import | District 1 first: close the 17-branch gap with a dated menu price + unit, lunch hours and an exact directions link (`docs/PILOT_READINESS.md` worklist); Thảo Điền (10) after | ⬜ needs research evidence (rule 1: nothing guessed) |
+| S6-03 | PO + R | Five first-time users near Bến Thành: 4 of 5 choose a suitable branch in 2 minutes; Maps only for directions after the choice (`research/sessions/`) | ⬜ after S6-02 + consent approval |
+| S6-04 | CC (+ PO) | Partner: "My business isn't listed" submission (duplicate check, ownership verification); Verified business as an endpoint, K's Partner optional; owner/manager/unrelated/staff role test on one controlled listing | ⬜ needs QA environment (S5-B1) for the role test |
+| S6-05 | CC + GPT | Photos: reviewed replacement import for Thịt kho trứng and Bánh flan; Ốc Sài Gòn photo; lunch-shortlist dishes first | ⬜ needs the reviewed photo package in `research-exchange/inbox/` |
+| S6-06 | CC | Shopping status: hub feed (`coming-soon`) and app (open) derived from one release state | ⬜ |
+| S6-07 | CX | Hosted account + Partner checks (S5-B3/B4) before widening access | ⬜ needs QA environment (S5-B1) |
