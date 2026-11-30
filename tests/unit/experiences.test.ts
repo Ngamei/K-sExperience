@@ -4,8 +4,8 @@ import { fromRows, toRows, EMPTY_PASSPORT, type HistoryRow, type SavedRow } from
 import { SportOfferingSchema } from "@/experiences/sport/schema";
 
 describe("experience registry", () => {
-  it("lists the six modes in Settings order with Sport last", () => {
-    expect(EXPERIENCES.map((e) => e.id)).toEqual(["food", "bars", "coffee", "spa", "shopping", "sport"]);
+  it("lists the seven modes in Settings order with Sport last (D103: Nail & beauty after Spa & wellness)", () => {
+    expect(EXPERIENCES.map((e) => e.id)).toEqual(["food", "bars", "coffee", "spa", "beauty", "shopping", "sport"]);
     expect([...EXPERIENCE_IDS]).toEqual(EXPERIENCES.map((e) => e.id));
   });
   it("Food is active; Bars, Coffee, Spa and Sport are open pilots (PO decision); Shopping stays locked; Sport lists Pickleball and Pilates", () => {
@@ -16,6 +16,9 @@ describe("experience registry", () => {
     expect(sport.name).toEqual({ en: "Sport", vi: "Thể thao" });
     expect(sport.pilots?.map((p) => p.id)).toEqual(["pickleball", "pilates"]);
     expect(EXPERIENCES.find((e) => e.id === "shopping")!.status).toBe("coming-soon");
+    const beauty = EXPERIENCES.find((e) => e.id === "beauty")!;
+    expect(beauty).toMatchObject({ status: "coming-soon", implemented: false, name: { en: "Nail & beauty", vi: "Làm móng & làm đẹp" } });
+    expect(EXPERIENCES.find((e) => e.id === "spa")!.name.en).toBe("Spa & wellness");
   });
   it("feature flags can never make an unimplemented module selectable", () => {
     const allOn = () => true;

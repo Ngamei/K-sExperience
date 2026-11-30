@@ -12,7 +12,7 @@
 import type { DictKey } from "@/lib/i18n/dict";
 import type { Locale } from "@/lib/i18n/dict";
 
-export const EXPERIENCE_IDS = ["food", "bars", "coffee", "spa", "shopping", "sport"] as const;
+export const EXPERIENCE_IDS = ["food", "bars", "coffee", "spa", "beauty", "shopping", "sport"] as const;
 export type ExperienceId = (typeof EXPERIENCE_IDS)[number];
 
 /** Bilingual text (EN default, VI). */
@@ -101,6 +101,7 @@ export const THEMES: Record<string, ExperienceTheme> = {
   food: { name: "sage green", accent: "#2F5A45", accentSoft: "#46705A", tint: "#F3F5EF", tintDeep: "#E8EDE2", soft: "#E0E9DA", mid: "#C3D2BC", line: "#DDE3D5" },
   bars: { name: "dusty lilac", accent: "#5E4B78", accentSoft: "#77639A", tint: "#F6F3F8", tintDeep: "#ECE6F1", soft: "#E8E1F0", mid: "#CFC3DD", line: "#E2DAEA" },
   coffee: { name: "warm milk-tea beige", accent: "#6E4F35", accentSoft: "#8A6A4E", tint: "#F8F3EC", tintDeep: "#EFE6DA", soft: "#EFE4D4", mid: "#DCCBB4", line: "#E6DACA" },
+  beauty: { name: "peach rose", accent: "#8C4A3C", accentSoft: "#A6644F", tint: "#FCF4F0", tintDeep: "#F6E6DF", soft: "#F7E2D9", mid: "#E8C2B2", line: "#EEDAD1" },
   spa: { name: "pastel aqua", accent: "#2E6664", accentSoft: "#47817E", tint: "#F1F8F7", tintDeep: "#E3F0EE", soft: "#DDF0EE", mid: "#B7DCD9", line: "#D3E6E3" },
   shopping: { name: "soft blush", accent: "#8A4954", accentSoft: "#A6636E", tint: "#FBF4F4", tintDeep: "#F4E8E8", soft: "#F7E6E7", mid: "#EBC9CD", line: "#EDDCDD" },
   sport: { name: "fresh mint-cyan", accent: "#22665A", accentSoft: "#3A8274", tint: "#F0F8F6", tintDeep: "#E1F1ED", soft: "#DDF3EE", mid: "#B3E3D8", line: "#D0E8E2" },
@@ -253,7 +254,7 @@ export const EXPERIENCES: ExperienceModule[] = [
     passport: { name: { en: "Coffee Passport", vi: "Hộ chiếu cà phê" }, summary: { en: "Coffees tried · cafés visited", vi: "Cà phê đã thử · quán đã ghé" } },
   },
   {
-    id: "spa", labelKey: "exp.spa", name: { en: "Spa", vi: "Spa & chăm sóc sức khỏe" }, status: "coming-soon", icon: "flower",
+    id: "spa", labelKey: "exp.spa", name: { en: "Spa & wellness", vi: "Spa & chăm sóc sức khỏe" }, status: "coming-soon", icon: "flower",
     implemented: true, featureFlag: "NEXT_PUBLIC_FEATURE_SPA", enabledByDefault: true, accent: "#2E6664", basePath: "/spa/",
     navLabels: nav({ en: "Spa Map", vi: "Bản đồ spa" }, { en: "Treatment Catalogue", vi: "Danh mục liệu trình" }, { en: "Wellness Passport", vi: "Hộ chiếu chăm sóc" }),
     navShort: SHORT,
@@ -265,7 +266,7 @@ export const EXPERIENCES: ExperienceModule[] = [
       { id: "focus", label: { en: "Focus", vi: "Tác dụng" }, kind: "list", filterable: true, options: [o("relaxation", "Relaxation", "Thư giãn"), o("pain-relief", "Muscle relief", "Giảm đau cơ"), o("skin", "Skin", "Da"), o("hair-scalp", "Hair & scalp", "Tóc & da đầu"), o("nails", "Nails", "Móng"), o("wellbeing", "Wellbeing", "Sức khỏe tổng thể")] },
     ],
     establishmentAttributes: [
-      { id: "spaTypes", label: { en: "Venue type", vi: "Loại cơ sở" }, kind: "list", filterable: true, options: [o("day-spa", "Day spa", "Day spa"), o("hotel-spa", "Hotel spa", "Spa khách sạn"), o("head-spa", "Head spa", "Gội đầu dưỡng sinh"), o("nail-salon", "Nail salon", "Tiệm nail"), o("hair-salon", "Hair salon", "Salon tóc"), o("wellness-centre", "Wellness centre", "Trung tâm chăm sóc sức khỏe")] },
+      { id: "spaTypes", label: { en: "Venue type", vi: "Loại cơ sở" }, kind: "list", filterable: true, options: [o("day-spa", "Day spa", "Day spa"), o("hotel-spa", "Hotel spa", "Spa khách sạn"), o("head-spa", "Head spa", "Gội đầu dưỡng sinh"), o("wellness-centre", "Wellness centre", "Trung tâm chăm sóc sức khỏe")] },
       { id: "privateRooms", label: { en: "Private rooms", vi: "Phòng riêng" }, kind: "boolean", filterable: true },
       { id: "couplesRoom", label: { en: "Couples' room", vi: "Phòng đôi" }, kind: "boolean", filterable: true },
       { id: "shower", label: { en: "Shower", vi: "Phòng tắm" }, kind: "boolean" },
@@ -289,6 +290,35 @@ export const EXPERIENCES: ExperienceModule[] = [
     filters: [...SHARED_FILTERS, "spa:treatment-type", "spa:duration", "spa:package"],
     pricingUnits: ["session", "package"],
     passport: { name: { en: "Wellness Passport", vi: "Hộ chiếu chăm sóc" }, summary: { en: "Treatments · spas visited", vi: "Liệu trình · spa đã ghé" } },
+  },
+  {
+    // D103 (PO 2026-11-30): nails, hair and lashes & brows split from Spa & wellness. Coming soon until research adds
+    // venues (no nail or beauty venues yet); its business types already work in the Partner Portal.
+    id: "beauty", labelKey: "exp.beauty", name: { en: "Nail & beauty", vi: "Làm móng & làm đẹp" }, status: "coming-soon", icon: "sparkles",
+    implemented: false, featureFlag: null, accent: "#8C4A3C", basePath: "/beauty/",
+    navLabels: nav({ en: "Beauty Map", vi: "Bản đồ làm đẹp" }, { en: "Service Catalogue", vi: "Danh mục dịch vụ" }, { en: "Beauty Passport", vi: "Hộ chiếu làm đẹp" }),
+    navShort: SHORT,
+    routes: routesFor("/beauty/"),
+    searchable: ["nameVi", "nameEn", "altNames", "description"],
+    attributes: [],
+    establishmentAttributes: [
+      { id: "beautyTypes", label: { en: "Venue type", vi: "Loại cơ sở" }, kind: "list", filterable: true, options: [o("nail-salon", "Nail salon", "Tiệm nail"), o("hair-salon", "Hair salon", "Salon tóc"), o("lash-brow", "Lashes & brows", "Nối mi & chân mày")] },
+      { id: "walkIn", label: { en: "Walk-ins welcome", vi: "Nhận khách vãng lai" }, kind: "boolean", filterable: true },
+    ],
+    catalogue: { cardAttributes: [], sorts: ["name"] },
+    detailSections: [OFFERINGS_SECTION({ en: "Where to get it in Ho Chi Minh City", vi: "Làm ở đâu tại TP.HCM" })],
+    offerings: [{ en: "Services", vi: "Dịch vụ" }],
+    terms: {
+      item: { en: "service", vi: "dịch vụ" }, items: { en: "services", vi: "dịch vụ" }, establishment: { en: "salon", vi: "tiệm" }, establishments: { en: "salons", vi: "tiệm" },
+      findIn: { en: "Where to get it in Ho Chi Minh City", vi: "Làm ở đâu tại TP.HCM" }, completed: { en: "Tried", vi: "Đã thử" }, note: { en: "Personal note", vi: "Ghi chú cá nhân" },
+    },
+    map: { layers: ["hcmc-establishments"] },
+    categories: [
+      { id: "nails", name: { en: "Nails", vi: "Làm móng" } }, { id: "hair", name: { en: "Hair", vi: "Làm tóc" } }, { id: "lash-brow", name: { en: "Lashes & brows", vi: "Mi & chân mày" } },
+    ],
+    filters: SHARED_FILTERS,
+    pricingUnits: ["session", "package"],
+    passport: { name: { en: "Beauty Passport", vi: "Hộ chiếu làm đẹp" }, summary: { en: "Services tried · salons visited", vi: "Dịch vụ đã thử · tiệm đã ghé" } },
   },
   {
     id: "shopping", labelKey: "exp.shopping", name: { en: "Shopping", vi: "Mua sắm" }, status: "coming-soon", icon: "bag",

@@ -1,5 +1,14 @@
 # QA report
 
+## Nail & beauty split — D103, migration 0024 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `4ae4818`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0024; seed regenerated) | ✅ ALL DB TESTS PASSED — seven experience modules, `beauty` coming-soon, Sport still last |
+| 2 | Unit: registry order + names; nail-salon page type → `beauty` | ✅ 262 |
+| 3 | e2e `experiences.spec.ts`: Settings lists 7 modes; Nail & beauty disabled "Coming soon" / "Làm móng & làm đẹp"; Spa reads "Spa & wellness"; 7 passports | ✅ (in `npm run qa`) |
+| 4 | `npm run qa` | ✅ typecheck · lint · **262** unit/integration · build · e2e **141** + 1 skipped · auth e2e **78** · modules e2e **66** (re-run after merging PR #34) |
+
 ## Share button on dish and item pages (2026-11-30, branch `ccr-79d2c7bf-evvxht` from `main` @ `216f7dd`, re-merged with `main` @ `20b71f6`)
 
 PO request: dish pages had Save and Mark as tried but no Share. One shared `ShareButton` (`src/components/ui/share-button.tsx`) now serves the business profile (unchanged behaviour, same `action-share` test id), dish pages (`share-dish`) and the item page of every module — Bars, Coffee, Spa, Sport (`item-share`). Device share sheet where available, otherwise the link is copied and the button says "Link copied" / "Đã sao chép liên kết".

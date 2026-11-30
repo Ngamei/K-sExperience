@@ -50,6 +50,7 @@ What they change: 0009 makes `dishes.spice_level` nullable (unknown ≠ 0; the 0
 - **0021** `0021_partner_request_details.sql` (D100): contact/business columns + `checks` on `partner_invitation_requests` (format checks: phone, email, MST `10` or `10-3` digits, http(s) link); replaces `request_partner_invitation(text, text)` with `(text, text, jsonb)` (name + phone required; re-sending updates the open request); staff-only `set_partner_request_checks(text, text[])`. Additive; requests made before 0021 keep null details and the owner is asked to add them.
 - **0022** `0022_partner_listing_draft_time.sql` (D101): recreates `my_partner_listings()` with two extra columns (`draft_updated_at`, `draft_by_me`) for the Settings branch status. Read-only; same caller-bound access.
 - **0023** `0023_partner_team.sql` (D102): owner-only `invite_partner_manager(text, text)` (returns the one-time token), members-only `partner_team(text)`, owner-only `remove_partner_manager(text, text)` and `revoke_partner_manager_invite(text)`; internal `partner_is_owner(text)` not executable by API roles; adds notification kind `manager-removed`. Additive.
+- **0024** `0024_beauty_module.sql` (D103): registers `beauty` (coming-soon) in `experience_modules` and re-orders sort_order to match the registry (Shopping 5, Sport 6). Additive; the seed (`npm run db:seed-sql`) matches.
 
 ## 3. Seed + parity
 

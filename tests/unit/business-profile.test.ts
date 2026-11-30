@@ -17,6 +17,7 @@ describe("Business Profile Engine — business types", () => {
     expect(BUSINESS_TYPES).toHaveLength(9);
     for (const t of BUSINESS_TYPES) expect(EXPERIENCES.some((e) => e.id === BUSINESS_TYPE_DEFS[t].experience)).toBe(true);
     expect(BUSINESS_TYPES.filter((t) => BUSINESS_TYPE_DEFS[t].future)).toEqual(["boutique"]);
+    expect(BUSINESS_TYPE_DEFS["nail-salon"].experience).toBe("beauty"); // D103: split from Spa & wellness
   });
   it("every business type has a default header image that exists in public/", async () => {
     const { existsSync } = await import("node:fs");
