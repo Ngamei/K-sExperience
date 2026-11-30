@@ -188,7 +188,7 @@ export function AdminView() {
           </p>
           {SECTIONS.map((x) => {
             const disabled = x.id === "nutrition" && mode !== "all" && mode !== "food";
-            const scope = x.module ? "" : x.id === "nutrition" ? "Food" : ["partners", "reports"].includes(x.id) ? "" : "shared";
+            const scope = x.id === "nutrition" ? "Food" : "";
             return (
               <button key={x.id} type="button" onClick={() => setSection(x.id)} disabled={disabled} aria-current={section === x.id ? "page" : undefined} data-testid={`admin-section-${x.id}`}
                 title={disabled ? "Vietnamese Food only" : undefined}
