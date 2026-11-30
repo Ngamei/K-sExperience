@@ -139,7 +139,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | BEAUTY-04 | P2 | CC | **Build Nail & beauty** as an open pilot: routes, 8 sourced services, empty venue state, nail public pages (D109) | modules e2e + auth e2e | 🟡 PR open |
 | SHOP-01 | P2 | CC | **Build Shopping** as an open pilot: routes, 8 sourced products, empty store state, Boutique page type active (D110) | modules e2e | 🟡 PR open |
 | SHOP-02 | P2 | Research→CX | Verified HCMC shops/markets for the 8 products (batch files under `data/source/experiences/shopping/`), same evidence rules | `data:validate` | ⬜ |
-| ADMIN-EXP-01 | P1 | CC | **Admin experience switch** (D111, option C): icon bar, section column with icons, breadcrumb + status, per-experience Overview | e2e (settings, what-to-eat) | 🟡 PR open |
+| ADMIN-EXP-01 | P1 | CC | **Admin experience switch** (D115, option C): icon bar, section column with icons, breadcrumb + status, per-experience Overview | e2e (settings, what-to-eat) | 🟡 PR open |
 | PARTNER-12 | P1 | CC | **Structured menus** (D106–D108, migration 0025): nail services menu + how to book + nail page rule; restaurant dish ↔ catalogue link | `test:db` (9 S: checks) + unit + auth e2e (12) | 🟡 PR open |
 | PARTNER-13 | P3 | PO→CC | Nail extras not in D107: first-visit offer, owner-stated salon facts, K's nail services catalogue (gel, extensions, nail art) | PO decision | ⬜ |
 | S4-MEM-03 | P0 | CC → PO | Plus is the default plan during development (D88); switch to Free at end of development (`DEFAULT_MEMBER_TIER` + `membership_settings.default_tier`) | unit + DB tests | ✅ default Plus · ⬜ PO switches to Free before launch |

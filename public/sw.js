@@ -16,6 +16,13 @@ self.addEventListener("activate", (e) => {
 });
 
 const cacheable = (r) => r && r.ok && !r.redirected && r.type === "basic";
+// Once a newer worker has activated (and deleted this cache), an outdated worker must not write: caches.open() would
+// silently re-create the old cache from responses still in flight. If it raced anyway, it removes its own cache again.
+const superseded = () => { const a = self.registration.active; return Boolean(a) && a.scriptURL !== self.location.href; };
+const store = (req, copy) => {
+  if (superseded()) return;
+  caches.open(CACHE).then((c) => c.put(req, copy)).then(() => { if (superseded()) return caches.delete(CACHE); }).catch(() => {});
+};
 
 self.addEventListener("fetch", (e) => {
   const req = e.request;
@@ -25,14 +32,14 @@ self.addEventListener("fetch", (e) => {
   if (req.mode === "navigate" || url.pathname.startsWith("/data/")) {
     e.respondWith(
       fetch(req)
-        .then((r) => { if (cacheable(r)) { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); } return r; })
+        .then((r) => { if (cacheable(r)) store(req, r.clone()); return r; })
         .catch(async () => (await caches.match(req)) || Response.error()),
     );
     return;
   }
   if (/^\/(_next\/static|geo|vendor)\//.test(url.pathname) || url.pathname === "/icon.svg") {
     e.respondWith(
-      caches.match(req).then((hit) => hit || fetch(req).then((r) => { if (cacheable(r)) { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); } return r; })),
+      caches.match(req).then((hit) => hit || fetch(req).then((r) => { if (cacheable(r)) store(req, r.clone()); return r; })),
     );
   }
 });

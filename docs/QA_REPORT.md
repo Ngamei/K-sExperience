@@ -1,5 +1,15 @@
 # QA report
 
+## Service worker: outdated worker could re-create a deleted cache (2026-11-30, PR #47)
+
+CI `e2e (modules)` on PR #47 failed `cache.spec.ts`: after a new build activated, the old cache `ksx-local-…` was still listed. Cause: the old worker stores responses fire-and-forget (`caches.open(CACHE).then(put)`); a response still in flight after the new worker deleted the old cache re-created it. Fix (`public/sw.js`): an outdated worker (no longer `registration.active`) does not store, and deletes its own cache if a store raced the switch. `main` CI was green; the failure did not reproduce locally (old worker 15/15, fixed 15/15 with `--repeat-each=15`), so it is a timing race on the slower CI runner, fixed at the cause.
+
+| Check | Result |
+| --- | --- |
+| `cache.spec.ts --repeat-each=15` (fixed worker) | ✅ 15/15 |
+| modules e2e | ✅ 70 passed |
+| `npm run qa` before this fix (merged with `main` @ `06f285f`) | ✅ typecheck · lint · 291 unit/integration · build · e2e 143 + 1 skipped · auth e2e 80 · modules e2e 70 |
+
 ## S6-01 budget shortlist actionable — D114 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `a86cd57`, merged with `main` @ `6312ed7`)
 
 Audit 30 Nov §1: the Bến Thành office-lunch shortlist under 50k showed Bánh mì Huỳnh Hoa at 38,000–78,000 ₫ as fitting.
@@ -14,7 +24,7 @@ Audit 30 Nov §1: the Bến Thành office-lunch shortlist under 50k showed Bánh
 | 6b | CI `e2e (auth)` [mobile] "delete their account" timed out: "DELETE" typed before hydration was lost, button stayed disabled (test race, not this change) | ✅ test now retypes until the button enables; 10/10 locally (`--repeat-each 5`, desktop + mobile) |
 | 6 | `npm run qa` | ✅ typecheck · lint · **291** unit/integration · build · e2e **143** + 1 skipped · auth e2e **80** · modules e2e **70** |
 
-## Admin experience switch — D111 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `6312ed7`)
+## Admin experience switch — D115 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `6312ed7`)
 
 | # | Check | Result |
 | --- | --- | --- |

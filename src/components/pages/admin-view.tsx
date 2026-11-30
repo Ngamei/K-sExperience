@@ -74,7 +74,7 @@ export function AdminView() {
   // The open module lives in the URL hash (#catalogue …): deep-linkable, back button works, prerender = Overview.
   const section = useSyncExternalStore(subscribeHash, sectionFromHash, () => "overview" as SectionId);
   const [tabs, setTabs] = useState<Partial<Record<SectionId, string>>>({});
-  // D111 (PO-approved option C): one experience choice for the whole Admin; "all" = cross-experience summary.
+  // D115 (PO-approved option C): one experience choice for the whole Admin; "all" = cross-experience summary.
   const [mode, setMode] = useState<ExperienceId | "all">("all");
   const [user, setUser] = useState<User | null>(null);
   const [role, setRole] = useState<StaffRole | null>(null);
@@ -240,7 +240,7 @@ export function AdminView() {
   );
 }
 
-/** D111 · Option C: the experience icon bar. Each icon shows its number of places (terracotta 0 = none yet). */
+/** D115 · Option C: the experience icon bar. Each icon shows its number of places (terracotta 0 = none yet). */
 function ExperienceBar({ mode, setMode }: { mode: ExperienceId | "all"; setMode: (m: ExperienceId | "all") => void }) {
   const { rows, unique } = usePlatformStats();
   const places = (id: string) => rows.find((r) => r.id === id)?.stats?.establishments;
