@@ -1,0 +1,542 @@
+[
+  {
+    "id": "q1-cbd",
+    "label": "District 1 – CBD",
+    "areaStatus": "approved",
+    "target": [
+      20,
+      25
+    ],
+    "venues": 43,
+    "ready": 3,
+    "fields": {
+      "pin": 16,
+      "hours": 17,
+      "price": 7,
+      "shareLink": 7,
+      "priceUnit": 0,
+      "contact": 3,
+      "sourceDate": 43
+    },
+    "worklist": [
+      {
+        "id": "pho-minh-63-6-pasteur",
+        "ready": false,
+        "missing": [
+          "pin",
+          "priceUnit"
+        ]
+      },
+      {
+        "id": "banh-mi-huynh-hoa",
+        "ready": true,
+        "missing": [
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-cha-ho-guom-82-ho-tung-mau",
+        "ready": true,
+        "missing": [
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "pho-hoa-pasteur",
+        "ready": false,
+        "missing": [
+          "price",
+          "shareLink",
+          "priceUnit"
+        ]
+      },
+      {
+        "id": "quan-269-de-tham",
+        "ready": true,
+        "missing": [
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "quan-oc-van-cho-ben-thanh-23-nguyen-an-ninh",
+        "ready": false,
+        "missing": [
+          "price",
+          "shareLink",
+          "priceUnit"
+        ]
+      },
+      {
+        "id": "banh-pia-soc-trang-vietnam-snacks-souvenirs-huong-viet-95-nguyen-thai-binh",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bep-kinh-ky-pho-ga-bun-thang-ha-noi-63-5-pasteur",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-cha-dong-xuan-323-ly-tu-trong",
+        "ready": false,
+        "missing": [
+          "pin",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "goi-cuon-minh-84-32-bui-vien",
+        "ready": false,
+        "missing": [
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "hu-tieu-nam-vang-quoc-ky-24-ky-con",
+        "ready": false,
+        "missing": [
+          "pin",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "keo-dua-ben-tre-sai-gon-93-nguyen-thai-binh",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "ngo-nho-pho-nho-158-pasteur",
+        "ready": false,
+        "missing": [
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "pho-phu-vuong-120-nguyen-thai-binh",
+        "ready": false,
+        "missing": [
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "quan-ngon-209-de-tham",
+        "ready": false,
+        "missing": [
+          "pin",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "vua-cha-ca-so-42-44-46-tran-hung-dao-q-1-tp-hcm-42-tran-hung-dao",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "goc-hue-nguyen-thai-binh-155-nguyen-thai-binh",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bao-tang-my-thuat-thanh-pho-ho-chi-minh-97a-pho-duc-chinh",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bo-kho-ong-ba-gia-84-34-bui-vien",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-cha-121-ly-tu-trong",
+        "ready": false,
+        "missing": [
+          "pin",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-dau-mam-tom-01-nguyen-van-trang",
+        "ready": false,
+        "missing": [
+          "pin",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-rieu-ganh-cho-ben-thanh-163-le-thanh-ton",
+        "ready": false,
+        "missing": [
+          "pin",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru",
+        "ready": false,
+        "missing": [
+          "pin",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "hu-tieu-nam-vang-kim-quan-28-pho-duc-chinh",
+        "ready": false,
+        "missing": [
+          "pin",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "nam-giao-136-15-le-thanh-ton",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "nam-giao-quan-242-de-tham",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "oc-chi-em-24-nguyen-thai-binh",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "banh-mi-chao-anh-map-93-mac-thi-buoi",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "banh-mi-nhu-lan-68-ham-nghi",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "banh-xeo-bep-me-in-74-7-hai-ba-trung",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bo-kho-ti-ti-353-37-pham-ngu-lao",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-cha-ha-noi-26-8a-9c2-thai-van-lung",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-dau-46-240-tran-hung-dao",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-dau-homemade-quan-1-1-nguyen-van-trang",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-rieu-cua-oc-phan-rang-66-nguyen-thai-binh",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bun-thang-thanh-thao-176-13-ly-tu-trong",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "diem-tam-134-144-ky-con",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "goi-cuon-lien-78-nguyen-cong-tru",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "hidden-house-55-3-le-thi-hong-gam",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "hu-tieu-my-tho-thanh-xuan-62-ton-that-thiep",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "hu-tieu-nam-vang-232-bui-vien",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "pho-ha-17-19-hai-trieu",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "quan-pho-hai-thien-14-bui-vien",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thao-dien",
+    "label": "Thảo Điền",
+    "areaStatus": "approved",
+    "target": [
+      10,
+      15
+    ],
+    "venues": 3,
+    "ready": 0,
+    "fields": {
+      "pin": 3,
+      "hours": 0,
+      "price": 0,
+      "shareLink": 3,
+      "priceUnit": 0,
+      "contact": 0,
+      "sourceDate": 3
+    },
+    "worklist": [
+      {
+        "id": "dac-san-keo-cu-do-ha-tinh-tai-tp-ho-chi-minh-rp7j-m2",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "pho-ga-ha-noi-35k-thao-dien-1-duong-so-49b",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "pho-ga-ha-noi-t3-thao-dien-40-2-d10",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "priceUnit",
+          "contact"
+        ]
+      }
+    ]
+  }
+]
