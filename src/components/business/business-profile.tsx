@@ -26,6 +26,7 @@ import { cn } from "@/lib/utils";
 import { supabaseEnabled } from "@/lib/supabase/client";
 import { applyPartnerOverlay, useManagesListing, usePageFlags, usePartnerDraftOverlay, usePartnerPublication } from "@/lib/partner/overlay";
 import { fill, partnerDict } from "@/lib/i18n/partner-dict";
+import { priceText, type PartnerOffer } from "@/lib/partner/content";
 
 const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
 
@@ -140,22 +141,44 @@ function OfferingList({ items, s, testid, thumb }: { items: ProfileOffering[]; s
 }
 
 /** D99: what the business published itself — kept apart from K's researched, evidence-labelled offerings. */
-function PartnerOffers({ p, s }: { p: NonNullable<BusinessProfileModel["partner"]>; s: BusinessStrings }) {
+/**
+ * The business's own menu (D99), kept separate from K's research. D107: service groups, duration, price types and
+ * add-ons under their main service; walk-in / Zalo. D108: a dish linked to K's catalogue shows its catalogue link
+ * and the shop's variant — it never changes the catalogue and is never "verified available".
+ */
+function PartnerOffers({ p, s, locale }: { p: NonNullable<BusinessProfileModel["partner"]>; s: BusinessStrings; locale: "vi" | "en" }) {
+  const mains = p.offers.filter((o) => !o.addon_of);
+  const addOns = (title: string) => p.offers.filter((o) => o.addon_of === title);
+  const groups = [...new Set(mains.map((o) => o.group ?? ""))];
+  const zaloHref = p.zalo ? (p.zalo.startsWith("http") ? p.zalo : `https://zalo.me/${p.zalo.replace(/[^0-9]/g, "")}`) : undefined;
+  const row = (o: PartnerOffer, i: number, addon = false) => (
+    <li key={`${o.title}-${i}`} className={"flex items-start gap-3 text-sm" + (addon ? " pl-4 text-[13px]" : "")} data-testid={addon ? "partner-addon-public" : "partner-offer-public"}>
+      <div className="min-w-0 flex-1">
+        <p className="font-medium">{addon && <span className="mr-1 text-xs text-muted">+ {s.addOn}:</span>}{o.title}{o.variant ? ` · ${o.variant}` : ""}</p>
+        {(o.duration_min || o.schedule) && <p className="text-xs text-muted">{[o.duration_min ? `${o.duration_min} ${s.min}` : null, o.schedule].filter(Boolean).join(" · ")}</p>}
+        {o.catalogue_id && <Link href={`/dishes/${o.catalogue_id}/`} className="text-xs font-medium underline" data-testid="partner-offer-catalogue">{s.inCatalogue} ›</Link>}
+        {(o.booking_url ?? p.bookingUrl) && o.kind !== "dish" && <a className="ml-2 text-xs font-medium underline" href={o.booking_url ?? p.bookingUrl} target="_blank" rel="noreferrer">{s.bookVia} ↗</a>}
+      </div>
+      {priceText(o, locale) && <span className="shrink-0 font-semibold text-forest" data-testid="partner-offer-price">{priceText(o, locale)}</span>}
+    </li>
+  );
   return (
     <div className="mb-4 rounded-2xl bg-ivory-deep/60 p-3" data-testid="partner-offers-public">
       <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-forest">{s.fromBusiness}</p>
-      <ul className="space-y-2.5">
-        {p.offers.map((o, i) => (
-          <li key={i} className="flex items-start gap-3 text-sm" data-testid="partner-offer-public">
-            <div className="min-w-0 flex-1">
-              <p className="font-medium">{o.title}</p>
-              {o.schedule && <p className="text-xs text-muted">{o.schedule}</p>}
-              {(o.booking_url ?? p.bookingUrl) && <a className="text-xs font-medium underline" href={o.booking_url ?? p.bookingUrl} target="_blank" rel="noreferrer">{s.bookVia} ↗</a>}
-            </div>
-            {o.price_vnd !== undefined && <span className="shrink-0 font-semibold text-forest">{o.price_vnd.toLocaleString("vi-VN")}₫{o.unit ? ` / ${o.unit}` : ""}</span>}
-          </li>
-        ))}
-      </ul>
+      {(p.walkIn || zaloHref) && (
+        <p className="mb-2 flex flex-wrap gap-2 text-xs" data-testid="partner-how-to-book-public">
+          {p.walkIn && <Badge tone="forest">{s.walkIn}</Badge>}
+          {zaloHref && <a href={zaloHref} target="_blank" rel="noreferrer" className="font-medium underline">{s.zaloBook} ↗</a>}
+        </p>
+      )}
+      {groups.map((g) => (
+        <div key={g || "_"} className="mt-2 first:mt-0" data-testid="partner-offer-group-public">
+          {g && <p className="mb-1 text-xs font-semibold text-muted">{g}</p>}
+          <ul className="space-y-2.5">
+            {mains.filter((o) => (o.group ?? "") === g).flatMap((o, i) => [row(o, i), ...addOns(o.title).map((a, k) => row(a, 1000 + i * 50 + k, true))])}
+          </ul>
+        </div>
+      ))}
     </div>
   );
 }
@@ -265,7 +288,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
       <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_280px]">
         <section className="rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="section-profile-offerings">
           <h2 className="mb-1 font-display text-2xl text-forest">{loc(def.offeringsTitle, locale)}</h2>
-          {m.partner && m.partner.offers.length > 0 && <PartnerOffers p={m.partner} s={s} />}
+          {m.partner && (m.partner.offers.length > 0 || m.partner.walkIn || m.partner.zalo) && <PartnerOffers p={m.partner} s={s} locale={locale} />}
           <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} />
         </section>
         <aside className="space-y-4">

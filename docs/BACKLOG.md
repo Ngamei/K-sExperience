@@ -136,6 +136,8 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | BEAUTY-01 | P2 | CC | Split **Nail & beauty** from **Spa & wellness** (D103, migration 0024): coming-soon module, nail-salon page type moved | unit + e2e | 🟡 PR open |
 | BEAUTY-02 | P2 | PO→CC | Default header images for **hair salon** and **lashes & brows**, then add their page types | images in `public/images/business-defaults/` | ⬜ |
 | BEAUTY-03 | P2 | Research→CX | ~20 verified nail / hair / lash venues in HCMC; move seed manicure + pedicure from Spa via the research pipeline; then open the module | `data:validate` | ⬜ |
+| PARTNER-12 | P1 | CC | **Structured menus** (D106–D108, migration 0025): nail services menu + how to book + nail page rule; restaurant dish ↔ catalogue link | `test:db` (9 S: checks) + unit + auth e2e (12) | 🟡 PR open |
+| PARTNER-13 | P3 | PO→CC | Nail extras not in D107: first-visit offer, owner-stated salon facts, K's nail services catalogue (gel, extensions, nail art) | PO decision | ⬜ |
 | S4-MEM-03 | P0 | CC → PO | Plus is the default plan during development (D88); switch to Free at end of development (`DEFAULT_MEMBER_TIER` + `membership_settings.default_tier`) | unit + DB tests | ✅ default Plus · ⬜ PO switches to Free before launch |
 | S4-ENR-02 | P1 | CC | Enrichment for Coffee/Bars/Spa/Sport venues (intake rejects module enrich batches today) | importer + tests | ⬜ |
 | S4-DUP-01 | P1 | CC / CX | Review suspected duplicates flagged by CC-ENRICH-001 (Hồng Phát hủ tiếu ×2, Nhân Quán ×2, O Lê / Quán Xưa at 48 CMT8, `quan-269-de-tham` name) | decision per pair | ⬜ |

@@ -102,3 +102,4 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D101 owner view (migration 0022): accept → public page (view only); Settings → Your business per branch; editor in page layout with Preview as customer; one draft per branch with conflict check; dashboard replaced
 - [x] D102 team (migration 0023): owner invites managers (one-time link), removes them, cancels invites; managers edit/publish only; Admin invite role choice
 - [x] D103 Nail & beauty split from Spa & wellness (coming soon; migration 0024); next: BEAUTY-02 images, BEAUTY-03 venues
+- [x] D106–D108 (migration 0025): editor speaks the business type; nail services menu (groups, duration, price types, add-ons, how to book, nail page rule); restaurant dishes link to K's catalogue with variants

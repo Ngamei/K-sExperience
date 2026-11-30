@@ -13,9 +13,9 @@ import { getSupabase } from "@/lib/supabase/client";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
-  cancelTransfer, getDraft, getListing, getTeam, inviteManager, removeManager, revokeManagerInvite, getPublication, listingTransfers, myListings, publicPageHref, publish, requestTransfer, saveDraft, type Draft, type Publication,
+  cancelTransfer, dishNames, getDraft, getListing, searchDishes, getTeam, inviteManager, removeManager, revokeManagerInvite, getPublication, hasPublicPage, listingTransfers, myListings, publicPageHref, publish, requestTransfer, saveDraft, type Draft, type Publication,
 } from "@/lib/partner/api";
-import { changedFields, cleanContent, DAYS, nameOrAddressChanged, OFFER_KINDS, pageMissing, PartnerContentSchema, type Day, type PartnerContent, type PartnerOffer } from "@/lib/partner/content";
+import { changedFields, cleanContent, DAYS, NAIL_GROUPS, nameOrAddressChanged, OFFER_KINDS, pageMissing, PartnerContentSchema, PRICE_TYPES, type Day, type PartnerContent, type PartnerOffer } from "@/lib/partner/content";
 import { fill } from "@/lib/i18n/partner-dict";
 import { useT } from "@/lib/i18n/use-t";
 import { BUSINESS_TYPE_DEFS } from "@/lib/business/profile";
@@ -55,6 +55,8 @@ export function PartnerEditor() {
 function Editor({ id, userId }: { id: string; userId: string }) {
   const s = usePartnerStrings();
   const sb = getSupabase()!;
+  const qc = useQueryClient();
+  const [gen, setGen] = useState(0);
   const listings = useQuery({ queryKey: ["partner-listings", userId], queryFn: () => myListings(sb) });
   const listing = useQuery({ queryKey: ["partner-listing", id], queryFn: () => getListing(sb, id), enabled: Boolean(id) });
   const draft = useQuery({ queryKey: ["partner-draft", id], queryFn: () => getDraft(sb, id), enabled: Boolean(id) });
@@ -68,8 +70,9 @@ function Editor({ id, userId }: { id: string; userId: string }) {
     ...(listing.data.contact?.website ? { website: listing.data.contact.website } : {}),
   };
   // Remount when a newer draft is loaded (e.g. "Load theirs"), so the form starts from it.
-  return <EditorForm key={`${id}:${draft.data?.updated_at ?? "none"}`} id={id} userId={userId} role={mine.role} listing={listing.data} published={pub.data ?? null}
-    initial={start} draftAt={draft.data?.updated_at ?? null} />;
+  // Remount only on an explicit reload ("Load theirs"), never on our own saves, so messages and focus survive.
+  return <EditorForm key={`${id}:${gen}`} id={id} userId={userId} role={mine.role} listing={listing.data} published={pub.data ?? null}
+    initial={start} draftAt={draft.data?.updated_at ?? null} onReload={async () => { await qc.refetchQueries({ queryKey: ["partner-draft", id] }); setGen((g) => g + 1); }} />;
 }
 
 const hhmm = (iso: string) => new Date(iso).toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
@@ -82,8 +85,8 @@ type ListingData = NonNullable<Awaited<ReturnType<typeof getListing>>>;
  * D101: the editor uses the public page's own layout (header, facts, "From the business", hours) with every field
  * editable in place; business info and page content are one page and one draft per branch. Ownership sits at the end.
  */
-function EditorForm({ id, userId, role, listing: base, published, initial, draftAt }: {
-  id: string; userId: string; role: "owner" | "manager"; listing: ListingData; published: Publication | null; initial: PartnerContent; draftAt: string | null;
+function EditorForm({ id, userId, role, listing: base, published, initial, draftAt, onReload }: {
+  id: string; userId: string; role: "owner" | "manager"; listing: ListingData; published: Publication | null; initial: PartnerContent; draftAt: string | null; onReload: () => void;
 }) {
   const s = usePartnerStrings();
   const sb = getSupabase()!;
@@ -98,13 +101,16 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
   const [busy, setBusy] = useState(false);
   const parsedHours = textToHours(hours);
   const candidate: PartnerContent = useMemo(() => cleanContent({ ...c, hours: parsedHours === "invalid" ? c.hours : parsedHours }), [c, parsedHours]);
-  const missing = pageMissing(candidate, { address: base.address, hasHours: Boolean(base.opening_hours), sport: base.sport });
-  const changed = changedFields(published?.content ?? null, candidate);
-  const valid = PartnerContentSchema.safeParse(candidate);
-  const href = publicPageHref(id, base.experiences);
   const { locale } = useT();
   const btype = editorBusinessType(base.experiences, base.venue_type);
   const bdef = BUSINESS_TYPE_DEFS[btype];
+  const serviceBiz = DEFAULT_OFFER[btype] === "service";
+  const missing = pageMissing(candidate, { address: base.address, hasHours: Boolean(base.opening_hours), sport: base.sport, nail: btype === "nail-salon", phone: base.contact?.phone });
+  const changed = changedFields(published?.content ?? null, candidate);
+  const valid = PartnerContentSchema.safeParse(candidate);
+  const href = publicPageHref(id, base.experiences);
+  const publicPage = hasPublicPage(base.experiences);
+
   const ok = !busy && valid.success && parsedHours !== "invalid";
 
   const set = <K extends keyof PartnerContent>(k: K, v: PartnerContent[K]) => { setDirty(true); setC((x) => ({ ...x, [k]: v })); };
@@ -130,7 +136,8 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
     if (!(await store())) return;
     await publish(sb, id);
     await qc.invalidateQueries();
-    router.push(withFlag(href, "published=1"));
+    if (publicPage) router.push(withFlag(href, "published=1"));
+    else setMsg({ tone: "ok", text: s.publishedNoPage });
   });
   const input = (k: "name" | "address" | "phone" | "website" | "booking_url", lbl: string, placeholder?: string, cls = "") => (
     <div className={cls}><label className={small} htmlFor={`pe-${k}`}>{lbl}</label>
@@ -150,7 +157,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
       {conflict && (
         <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-[#fff1c2] p-3 text-sm text-[#5f4a0f]" role="alert" data-testid="partner-conflict">
           <span className="flex-1">{fill(s.conflict, { time: hhmm(conflict.updated_at) })}</span>
-          <Button size="sm" variant="outline" onClick={() => qc.invalidateQueries({ queryKey: ["partner-draft", id] })} data-testid="partner-load-theirs">{s.loadTheirs}</Button>
+          <Button size="sm" variant="outline" onClick={onReload} data-testid="partner-load-theirs">{s.loadTheirs}</Button>
           <Button size="sm" onClick={() => save(true)} data-testid="partner-overwrite">{s.overwrite}</Button>
         </div>
       )}
@@ -188,16 +195,8 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
           <p className={small} data-testid="partner-offers-title">{bdef.offeringsTitle[locale]}</p>
           <ul className="space-y-3">
             {(c.offers ?? []).map((o, i) => (
-              <li key={i} className="grid gap-2 rounded-2xl border border-line/70 p-3 sm:grid-cols-6" data-testid="partner-offer">
-                <select aria-label={s.kind} className={field + " sm:col-span-2"} value={o.kind} onChange={(e) => setOffer(i, { kind: e.target.value as PartnerOffer["kind"] })}>
-                  {OFFER_KINDS.map((k) => <option key={k} value={k}>{s.kinds[k]}</option>)}
-                </select>
-                <input aria-label={s.title} placeholder={s.title} className={field + " sm:col-span-4"} value={o.title} onChange={(e) => setOffer(i, { title: e.target.value })} />
-                <input aria-label={s.price} placeholder={s.price} inputMode="numeric" className={field + " sm:col-span-2"} value={o.price_vnd ?? ""} onChange={(e) => setOffer(i, { price_vnd: e.target.value === "" ? undefined : Math.round(Number(e.target.value.replace(/\D/g, ""))) })} />
-                <input aria-label={s.schedule} placeholder={s.schedule} className={field + " sm:col-span-2"} value={o.schedule ?? ""} onChange={(e) => setOffer(i, { schedule: e.target.value || undefined })} />
-                <input aria-label={s.booking} placeholder="https://" className={field + " sm:col-span-2"} value={o.booking_url ?? ""} onChange={(e) => setOffer(i, { booking_url: e.target.value || undefined })} />
-                <Button variant="ghost" size="sm" className="sm:col-span-6 sm:justify-self-end" onClick={() => set("offers", (c.offers ?? []).filter((_, j) => j !== i))} aria-label={s.removeOffer}><Trash2 /> {s.removeOffer}</Button>
-              </li>
+              <OfferRow key={i} o={o} offers={c.offers ?? []} dishes={btype === "restaurant"} service={serviceBiz} nail={btype === "nail-salon"} sport={base.sport}
+                onChange={(patch) => setOffer(i, patch)} onRemove={() => set("offers", (c.offers ?? []).filter((_, j) => j !== i))} />
             ))}
           </ul>
           <Button variant="outline" size="sm" onClick={() => set("offers", [...(c.offers ?? []), { kind: base.sport ? "trial" : DEFAULT_OFFER[btype], title: "" }])} data-testid="partner-add-offer"><Plus /> {s.addOffer}</Button>
@@ -212,6 +211,16 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
             </div>
             {parsedHours === "invalid" && <p className="mt-1 text-xs text-[#8a3f26]" role="alert">{s.errors.invalid_content}</p>}
           </fieldset>
+          {serviceBiz && (
+            <fieldset className="rounded-3xl border border-line/80 bg-paper p-4" data-testid="partner-how-to-book">
+              <legend className="px-1 font-display text-lg text-forest">{s.howToBook}</legend>
+              <p className="mb-2 text-xs text-muted">{s.howToBookHint}</p>
+              <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={Boolean(c.walk_in)} onChange={(e) => set("walk_in", e.target.checked || undefined)} data-testid="pe-walk-in" /> {s.walkIn}</label>
+              <label className={small + " mt-3 block"} htmlFor="pe-zalo">{s.zalo}</label>
+              <input id="pe-zalo" className={field + " mt-1"} value={c.zalo ?? ""} onChange={(e) => set("zalo", e.target.value)} placeholder="0901 234 567" data-testid="pe-zalo" />
+              <p className="mt-2 text-xs text-muted">{s.phone} · {s.booking}: ↑</p>
+            </fieldset>
+          )}
           {missing.length > 0 && (
             <div className="rounded-2xl bg-[#fde8e4] p-3 text-sm text-[#7a2e1f]" data-testid="partner-missing">
               <p className="font-medium">{s.missingTitle}</p>
@@ -239,7 +248,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
             {msg && <p className={msg.tone === "ok" ? "text-forest" : "text-[#8a3f26]"} role={msg.tone === "err" ? "alert" : "status"} data-testid="partner-editor-msg">{msg.text}</p>}
           </div>
           <Button variant="outline" size="sm" onClick={() => save()} disabled={!ok} data-testid="partner-save">{s.saveDraft}</Button>
-          <Button variant="outline" size="sm" onClick={preview} disabled={!ok} data-testid="partner-preview-customer"><Eye /> {s.previewCustomer}</Button>
+          <Button variant="outline" size="sm" onClick={preview} disabled={!ok || !publicPage} title={publicPage ? undefined : s.noPublicPage} data-testid="partner-preview-customer"><Eye /> {s.previewCustomer}</Button>
           <Button size="sm" onClick={doPublish} disabled={!ok || missing.length > 0} data-testid="partner-publish">{s.publish}</Button>
         </div>
       </div>
@@ -340,5 +349,82 @@ function TeamSection({ id, isOwner }: { id: string; isOwner: boolean }) {
       ))}
       {msg && <p className="mt-2 text-sm text-[#8a3f26]" role="alert">{msg}</p>}
     </section>
+  );
+}
+
+const num = (v: string) => (v === "" ? undefined : Math.round(Number(v.replace(/\D/g, ""))));
+
+/**
+ * One menu item. D108: restaurants link a dish to K's catalogue (search) with their own variant, or keep it as the
+ * shop's own dish. D107: service businesses add group, duration, price type (fixed / from / range / per nail) and
+ * add-ons attached to a main service. Pilates keeps schedule + booking link per class.
+ */
+function OfferRow({ o, offers, dishes, service, nail, sport, onChange, onRemove }: {
+  o: PartnerOffer; offers: PartnerOffer[]; dishes: boolean; service: boolean; nail: boolean; sport: boolean;
+  onChange: (patch: Partial<PartnerOffer>) => void; onRemove: () => void;
+}) {
+  const s = usePartnerStrings();
+  const sb = getSupabase()!;
+  const [q, setQ] = useState("");
+  const hits = useQuery({ queryKey: ["dish-search", q], queryFn: () => searchDishes(sb, q), enabled: dishes && q.trim().length >= 2 });
+  const linked = useQuery({ queryKey: ["dish-names", o.catalogue_id], queryFn: () => dishNames(sb, [o.catalogue_id!]), enabled: Boolean(o.catalogue_id) });
+  const mains = offers.filter((x) => x !== o && x.kind === "service" && !x.addon_of && x.title.trim().length >= 2).map((x) => x.title);
+  return (
+    <li className="grid gap-2 rounded-2xl border border-line/70 p-3 sm:grid-cols-6" data-testid="partner-offer" data-kind={o.kind}>
+      <select aria-label={s.kind} className={field + " sm:col-span-2"} value={o.kind} onChange={(e) => onChange({ kind: e.target.value as PartnerOffer["kind"] })}>
+        {OFFER_KINDS.map((k) => <option key={k} value={k}>{s.kinds[k]}</option>)}
+      </select>
+      <input aria-label={s.title} placeholder={s.title} className={field + " sm:col-span-4"} value={o.title} onChange={(e) => onChange({ title: e.target.value })} />
+
+      {dishes && o.kind === "dish" && (
+        <div className="space-y-2 sm:col-span-6" data-testid="partner-dish-link">
+          {o.catalogue_id ? (
+            <div className="flex flex-wrap items-center gap-2 text-sm">
+              <span className="rounded-full bg-sage-soft px-2.5 py-0.5 text-forest" data-testid="partner-dish-linked" data-id={o.catalogue_id}>{fill(s.linkedTo, { name: linked.data?.get(o.catalogue_id) ?? o.catalogue_id })}</span>
+              <button type="button" className="text-xs underline" onClick={() => onChange({ catalogue_id: undefined, variant: undefined })}>{s.unlink}</button>
+              <input aria-label={s.variant} placeholder={s.variant} className={field + " h-9 max-w-56"} value={o.variant ?? ""} onChange={(e) => onChange({ variant: e.target.value || undefined })} data-testid="partner-dish-variant" />
+            </div>
+          ) : (
+            <div className="relative">
+              <input aria-label={s.findDish} placeholder={s.findDish} className={field} value={q} onChange={(e) => setQ(e.target.value)} data-testid="partner-dish-search" />
+              <p className="mt-1 text-xs text-muted">{s.findDishHint} · {s.ownDish}</p>
+              {hits.data && hits.data.length > 0 && (
+                <ul className="mt-1 divide-y divide-line/60 rounded-xl border border-line/70 bg-paper text-sm">
+                  {hits.data.map((d) => (
+                    <li key={d.id}><button type="button" className="w-full px-3 py-2 text-left hover:bg-ivory-deep" data-testid="partner-dish-hit"
+                      onClick={() => { onChange({ catalogue_id: d.id, title: o.title.trim() ? o.title : d.name_vi }); setQ(""); }}>
+                      {d.name_vi} <span className="text-xs text-muted">· {d.name_en}</span></button></li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
+        </div>
+      )}
+
+      {service && o.kind === "service" && (
+        <>
+          <input aria-label={s.group} placeholder={s.group} list={nail ? "nail-groups" : undefined} className={field + " sm:col-span-2"} value={o.group ?? ""} onChange={(e) => onChange({ group: e.target.value || undefined })} data-testid="partner-offer-group" />
+          {nail && <datalist id="nail-groups">{NAIL_GROUPS.map((g) => <option key={g} value={g} />)}</datalist>}
+          <input aria-label={s.duration} placeholder={s.duration} inputMode="numeric" className={field + " sm:col-span-2"} value={o.duration_min ?? ""} onChange={(e) => onChange({ duration_min: num(e.target.value) })} data-testid="partner-offer-duration" />
+          <select aria-label={s.addonOf} className={field + " sm:col-span-2"} value={o.addon_of ?? ""} onChange={(e) => onChange({ addon_of: e.target.value || undefined })} data-testid="partner-offer-addon">
+            <option value="">{s.mainService}</option>
+            {mains.map((m) => <option key={m} value={m}>{s.addonOf}: {m}</option>)}
+          </select>
+          <select aria-label={s.priceType} className={field + " sm:col-span-2"} value={o.price_type ?? "fixed"} onChange={(e) => onChange({ price_type: e.target.value === "fixed" ? undefined : (e.target.value as PartnerOffer["price_type"]), price_max_vnd: e.target.value === "range" ? o.price_max_vnd : undefined })} data-testid="partner-offer-price-type">
+            {PRICE_TYPES.map((t) => <option key={t} value={t}>{s.priceTypes[t]}</option>)}
+          </select>
+        </>
+      )}
+
+      <input aria-label={s.price} placeholder={s.price} inputMode="numeric" className={field + " sm:col-span-2"} value={o.price_vnd ?? ""} onChange={(e) => onChange({ price_vnd: num(e.target.value) })} />
+      {o.price_type === "range" && <input aria-label={s.priceMax} placeholder={s.priceMax} inputMode="numeric" className={field + " sm:col-span-2"} value={o.price_max_vnd ?? ""} onChange={(e) => onChange({ price_max_vnd: num(e.target.value) })} data-testid="partner-offer-price-max" />}
+      {!service && <input aria-label={s.unit} placeholder={s.unit} className={field + " sm:col-span-2"} value={o.unit ?? ""} onChange={(e) => onChange({ unit: e.target.value || undefined })} />}
+      {sport && <>
+        <input aria-label={s.schedule} placeholder={s.schedule} className={field + " sm:col-span-2"} value={o.schedule ?? ""} onChange={(e) => onChange({ schedule: e.target.value || undefined })} />
+        <input aria-label={s.booking} placeholder="https://" className={field + " sm:col-span-2"} value={o.booking_url ?? ""} onChange={(e) => onChange({ booking_url: e.target.value || undefined })} />
+      </>}
+      <Button variant="ghost" size="sm" className="sm:col-span-6 sm:justify-self-end" onClick={onRemove} aria-label={s.removeOffer}><Trash2 /> {s.removeOffer}</Button>
+    </li>
   );
 }

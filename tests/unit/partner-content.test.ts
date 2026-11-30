@@ -66,3 +66,29 @@ describe("D106: the editor speaks the business type", () => {
     expect(editorBusinessType([], "")).toBe("restaurant");
   });
 });
+
+import { priceText, pageMissing as pm, PartnerContentSchema as PCS } from "@/lib/partner/content";
+describe("D107 nail services + D108 dish links", () => {
+  it("price text per type", () => {
+    expect(priceText({ price_vnd: 150000, price_type: "from" })).toBe("từ 150.000₫");
+    expect(priceText({ price_vnd: 150000, price_max_vnd: 250000, price_type: "range" })).toBe("150.000–250.000₫");
+    expect(priceText({ price_vnd: 10000, price_type: "per_nail" }, "en")).toBe("10.000₫ / nail");
+    expect(priceText({ price_vnd: 65000, unit: "tô" })).toBe("65.000₫ / tô");
+    expect(priceText({})).toBeNull();
+  });
+  it("schema: range must go up; catalogue id format; zalo forms", () => {
+    expect(PCS.safeParse({ offers: [{ kind: "service", title: "Đắp gel", price_vnd: 300000, price_max_vnd: 200000, price_type: "range" }] }).success).toBe(false);
+    expect(PCS.safeParse({ offers: [{ kind: "dish", title: "Phở bò tái", catalogue_id: "pho-sai-gon", variant: "Tái" }] }).success).toBe(true);
+    expect(PCS.safeParse({ offers: [{ kind: "dish", title: "Phở", catalogue_id: "Pho Bo!" }] }).success).toBe(false);
+    expect(PCS.safeParse({ zalo: "0901 234 567" }).success).toBe(true);
+    expect(PCS.safeParse({ zalo: "https://zalo.me/0901234567" }).success).toBe(true);
+    expect(PCS.safeParse({ zalo: "javascript:alert(1)" }).success).toBe(false);
+  });
+  it("nail page rule: a main service with a duration and a way to book", () => {
+    const base = { address: "x", hasHours: true, sport: false, nail: true };
+    expect(pm({}, base).sort()).toEqual(["booking_method", "service_duration"]);
+    expect(pm({ offers: [{ kind: "service", title: "Đính đá", addon_of: "Sơn gel", duration_min: 10 }], walk_in: true }, base)).toEqual(["service_duration"]);
+    expect(pm({ offers: [{ kind: "service", title: "Sơn gel tay", duration_min: 45 }], zalo: "0901 234 567" }, base)).toEqual([]);
+    expect(pm({ offers: [{ kind: "service", title: "Sơn gel tay", duration_min: 45 }] }, { ...base, phone: "028 0000 0000" })).toEqual([]);
+  });
+});

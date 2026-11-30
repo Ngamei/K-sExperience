@@ -14,6 +14,9 @@ const PK = {
 // 0020: real listings from the bundled data (the partner screens read the shared establishment table).
 const RESTAURANTS = JSON.parse(readFileSync(new URL("../data/hcmc-restaurants.json", import.meta.url), "utf8")).restaurants
   .map((r) => ({ id: r.id, name: r.name, address: r.address, neighbourhood: r.neighbourhood, venue_type: r.venueType, is_sample: Boolean(r.isSample), opening_hours: r.openingHours ?? null, contact: r.contact ?? null }));
+// Test-only fixture (never shipped): a nail salon so the D107 services editor can be exercised; "beauty" has no venues yet.
+RESTAURANTS.push({ id: "test-nail-salon", name: "[TEST] Tiệm Nail Mẫu", address: "1 Đường Thử, Phường Bến Thành, TP. Hồ Chí Minh", neighbourhood: "Phường Bến Thành", venue_type: "nail salon", is_sample: false, opening_hours: { mon: [["09:00", "20:00"]], tue: [], wed: [], thu: [], fri: [], sat: [], sun: [] }, contact: null });
+const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
 const reset = () => { db = { partner: { access: [], invitations: [], requests: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
 reset();
@@ -267,6 +270,14 @@ createServer(async (req, res) => {
         const d = P.drafts[a.est]?.content; if (!d) return refuse("no_draft");
         const base = listing(a.est), hours = d.hours ?? base?.opening_hours;
         if (!hours || !Object.values(hours).some((x) => x.length)) return refuse("page_incomplete:hours");
+        // 0025 (D107/D108): nail rule + catalogue links must name a real dish
+        const miss = [];
+        if (/nail/i.test(base.venue_type ?? "")) {
+          if (!(d.offers ?? []).some((o) => o.kind === "service" && !o.addon_of && o.duration_min !== undefined)) miss.push("service_duration");
+          if (!(d.walk_in || d.phone || base.contact?.phone || d.zalo || d.booking_url)) miss.push("booking_method");
+        }
+        if ((d.offers ?? []).some((o) => o.catalogue_id && !DISHES.some((x) => x.id === o.catalogue_id))) miss.push("unknown_dish");
+        if (miss.length) return refuse("page_incomplete:" + miss.join(","));
         const prev = P.pubs[a.est]?.content ?? {};
         const changed = (d.name ?? base.name) !== (prev.name ?? base.name) || (d.address ?? base.address) !== (prev.address ?? base.address);
         P.pubs[a.est] = { establishment_id: a.est, content: d, published_at: new Date().toISOString(), hidden: false };
@@ -314,7 +325,14 @@ createServer(async (req, res) => {
       const fs = filters(url).filter(([k, v]) => k !== "or" && !(k === "id" && v.startsWith("in.")));
       return one(list.filter((r) => match(r, fs)).slice(0, Number(url.searchParams.get("limit") ?? 50)));
     }
-    if (t === "establishment_experiences" && req.method === "GET") return send(res, 200, [{ experience_id: "food" }]);
+    if (t === "establishment_experiences" && req.method === "GET") return send(res, 200, [{ experience_id: url.searchParams.get("establishment_id") === "eq.test-nail-salon" ? "beauty" : "food" }]);
+    if (t === "dishes" && req.method === "GET") {
+      let list = DISHES;
+      const or = url.searchParams.get("or"), idf = url.searchParams.get("id");
+      if (or) { const term = ((or.match(/ilike\.%(.*?)%/) ?? [])[1] ?? "").toLowerCase(); list = list.filter((d) => d.name_vi.toLowerCase().includes(term) || d.name_en.toLowerCase().includes(term)); }
+      if (idf?.startsWith("in.")) { const ids = idf.slice(4, -1).split(",").map((x) => x.replace(/"/g, "")); list = list.filter((d) => ids.includes(d.id)); }
+      return send(res, 200, list.slice(0, Number(url.searchParams.get("limit") ?? 50)));
+    }
     if (t === "partner_publications" && req.method === "GET") return rows(Object.values(P.pubs).filter((x) => !x.hidden || isPartner(x.establishment_id) || staffP));
     if (t === "partner_drafts") {
       if (req.method === "GET") return rows(Object.entries(P.drafts).filter(([k]) => isPartner(k) || staffP).map(([k, v]) => ({ establishment_id: k, ...v })));

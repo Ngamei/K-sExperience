@@ -71,6 +71,15 @@ their page. Report what works, what fails, and what is confusing. Do not fix cod
 8. Change the business **name** → the editor warns everyone who manages it is notified; after publish a notification
    appears in Notifications & requests.
 
+### 5b · Menus by business type (D106–D108)
+1. Restaurant editor: menu title "Menu / Thực đơn", a new item starts as Dish. Search "Phở Sài" → pick **Phở Sài Gòn**
+   (not Phở bò Hà Nội) → linked chip; add your version "Tái" → publish → the public page shows "Phở bò tái · Tái" and
+   "See the dish in the catalogue" → opens `/dishes/pho-sai-gon/`. K's dish page itself is unchanged.
+2. Nail salon (needs a nail listing; Nail & beauty is coming soon, so there is no public page): editor shows
+   "Nail salon / Tiệm nail" and "Dịch vụ & mẫu"; Publish is blocked until there is a main service with a duration and a
+   way to book. Add "Sơn gel tay" (group Tay, 45 min, Từ 150.000) + add-on "Đính đá" (per nail 10.000), tick walk-in →
+   Publish → "customers will see it when this section launches". Preview as customer is disabled.
+
 ### 6 · Admin moderation
 1. Admin → Studio updates → **Remove update** with a reason → public page goes back to K's data; A gets a
    notification with the reason; the Settings row status updates.

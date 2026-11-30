@@ -14,7 +14,7 @@ import { Button } from "@/components/ui/button";
 import { fill } from "@/lib/i18n/partner-dict";
 import {
   acceptInvitation, addDisputeEvidence, getListing, listingHasOwner, listingNames, markNotificationRead, myDisputes, myNotifications,
-  myRequests, openDispute, peekInvitation, publicPageHref, requestInvitation, searchListings, type InvitationRequest, type RequestDetails,
+  myRequests, openDispute, peekInvitation, publicPageHref, hasPublicPage, requestInvitation, searchListings, type InvitationRequest, type RequestDetails,
 } from "@/lib/partner/api";
 import { card, errorText, field, label, PartnerGate, PartnerShell, Terms, usePartnerStrings } from "./partner-common";
 
@@ -266,7 +266,9 @@ function Invite({ token }: { token: string }) {
       const est = await acceptInvitation(sb, token); setDone(est); await qc.invalidateQueries();
       // D101: land on the public page (view only) with a one-time note pointing to Settings → Your business.
       const l = await getListing(sb, est).catch(() => null);
-      const href = publicPageHref(est, l?.experiences ?? ["food"]);
+      const exps = l?.experiences ?? ["food"];
+      if (!hasPublicPage(exps)) { router.push(`/partner/edit/?id=${encodeURIComponent(est)}`); return; } // no public page yet (coming-soon module)
+      const href = publicPageHref(est, exps);
       router.push(href + (href.includes("?") ? "&" : "?") + "welcome=owner");
     } catch (e) { setMsg(errorText(s, e)); }
   };
