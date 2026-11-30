@@ -1,0 +1,52 @@
+import { describe, expect, it } from "vitest";
+import { changedFields, cleanContent, nameOrAddressChanged, pageMissing, partnerErrorCode, PartnerContentSchema } from "@/lib/partner/content";
+import { applyPartnerOverlay } from "@/lib/partner/overlay";
+import type { BusinessProfileModel } from "@/lib/business/profile";
+
+const week = (r: [string, string][]) => ({ mon: r, tue: r, wed: r, thu: r, fri: r, sat: r, sun: [] });
+
+describe("partner content (D99, mirrors migration 0020)", () => {
+  it("accepts a complete page and rejects unknown keys, bad links and half pins", () => {
+    expect(PartnerContentSchema.safeParse({ name: "UFiTU Pilates+", hours: week([["06:30", "20:30"]]), booking_url: "https://ufitu.example.com/book" }).success).toBe(true);
+    expect(PartnerContentSchema.safeParse({ secret: "x" }).success).toBe(false);
+    expect(PartnerContentSchema.safeParse({ website: "javascript:alert(1)" }).success).toBe(false);
+    expect(PartnerContentSchema.safeParse({ lat: 10.8 }).success).toBe(false);
+    expect(PartnerContentSchema.safeParse({ hours: week([["20:30", "06:30"]]) }).success).toBe(false);
+  });
+
+  it("cleanContent drops empty fields so optional values are really absent", () => {
+    expect(cleanContent({ name: "  ", phone: "028 3829 7943 ", offers: [] })).toEqual({ phone: "028 3829 7943" });
+  });
+
+  it("page complete: address + hours for everyone; schedule and booking for each sport class", () => {
+    expect(pageMissing({}, { address: "3/38 Quốc Hương", hasHours: true, sport: false })).toEqual([]);
+    expect(pageMissing({}, { address: "3/38 Quốc Hương", hasHours: false, sport: false })).toEqual(["hours"]);
+    const cls = { offers: [{ kind: "trial" as const, title: "Buổi tập thử · Reformer" }], hours: week([["06:30", "20:30"]]) };
+    expect(pageMissing(cls, { address: "x", hasHours: false, sport: true }).sort()).toEqual(["offer_booking", "offer_schedule"]);
+    expect(pageMissing({ ...cls, booking_url: "https://b.example.com", offers: [{ ...cls.offers[0], schedule: "T3, T5 18:00" }] }, { address: "x", hasHours: false, sport: true })).toEqual([]);
+    expect(pageMissing({ offers: [{ kind: "dish", title: "Phở" }] }, { address: "x", hasHours: true, sport: false })).toEqual([]);
+  });
+
+  it("detects changed fields and name/address changes (change-alert email)", () => {
+    expect(changedFields({ phone: "1" }, { phone: "2", website: "https://a.example.com" }).sort()).toEqual(["phone", "website"]);
+    expect(nameOrAddressChanged({ name: "A" }, { name: "A", phone: "1" })).toBe(false);
+    expect(nameOrAddressChanged({ name: "A" }, { name: "B" })).toBe(true);
+    expect(nameOrAddressChanged(null, { lat: 10.8, lon: 106.7 })).toBe(true);
+  });
+
+  it("maps database errors to stable codes", () => {
+    expect(partnerErrorCode("partner_refused:page_incomplete:hours,address")).toEqual({ code: "page_incomplete", detail: "hours,address" });
+    expect(partnerErrorCode("not_partner")).toEqual({ code: "not_partner" });
+    expect(partnerErrorCode('new row violates row-level security policy for table "partner_drafts"')).toEqual({ code: "not_allowed" });
+  });
+
+  it("overlay: owner facts replace researched ones, offers stay separate, no overlay leaves the page untouched", () => {
+    const m = { id: "x", type: "restaurant", name: "Old", address: "A", chips: [], mapsUrl: "", isSample: false, sources: [], offerings: [], management: "platform", phone: undefined } as unknown as BusinessProfileModel;
+    expect(applyPartnerOverlay(m, null)).toBe(m);
+    const o = applyPartnerOverlay(m, { publishedAt: "2026-12-05T07:00:00Z", content: { name: "New", phone: "028 1234 5678", offers: [{ kind: "dish", title: "Phở" }] } });
+    expect(o.name).toBe("New");
+    expect(o.phone).toBe("028 1234 5678");
+    expect(o.offerings).toEqual([]);
+    expect(o.partner).toMatchObject({ publishedAt: "2026-12-05", offers: [{ title: "Phở" }] });
+  });
+});

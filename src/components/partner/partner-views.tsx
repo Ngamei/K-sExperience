@@ -209,18 +209,18 @@ function Invite({ token }: { token: string }) {
   const [done, setDone] = useState<string | null>(null);
   const [msg, setMsg] = useState("");
   if (!token) return <p className={card} role="alert" data-testid="partner-invite-invalid">{s.inviteInvalid}</p>;
+  if (done) return (
+    <section className={card} data-testid="partner-invite-accepted">
+      <h2 className="font-display text-2xl text-forest"><CheckCircle2 className="mr-1 inline size-5" /> {inv.data?.establishment_name}</h2>
+      <div className="mt-4 flex flex-wrap gap-2"><Button asChild><Link href={`/partner/edit/?id=${done}`}>{s.editPage}</Link></Button><Button asChild variant="outline"><Link href="/partner/">{s.dashboard}</Link></Button></div>
+    </section>
+  );
   if (inv.isLoading) return <p className="text-sm text-muted">…</p>;
   const i = inv.data;
   if (!i || i.status !== "valid") {
     const text = !i || i.status === "invalid" ? s.inviteInvalid : i.status === "revoked" ? s.inviteRevoked : i.status === "used" ? s.inviteUsed : s.inviteExpired;
     return <p className={card} role="alert" data-testid="partner-invite-invalid" data-status={i?.status}>{text}</p>;
   }
-  if (done) return (
-    <section className={card} data-testid="partner-invite-accepted">
-      <h2 className="font-display text-2xl text-forest"><CheckCircle2 className="mr-1 inline size-5" /> {i.establishment_name}</h2>
-      <div className="mt-4 flex flex-wrap gap-2"><Button asChild><Link href={`/partner/edit/?id=${done}`}>{s.editPage}</Link></Button><Button asChild variant="outline"><Link href="/partner/">{s.dashboard}</Link></Button></div>
-    </section>
-  );
   const accept = async () => {
     setMsg("");
     try { const est = await acceptInvitation(sb, token); setDone(est); await qc.invalidateQueries(); } catch (e) { setMsg(errorText(s, e)); }
