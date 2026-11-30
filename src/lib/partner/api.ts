@@ -5,6 +5,7 @@
  */
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { cleanContent, PartnerContentSchema, type PartnerContent } from "./content";
+import { EXPERIENCES } from "@/experiences/registry";
 
 export class PartnerError extends Error {}
 const fail = (e: { message: string } | null) => { if (e) throw new PartnerError(e.message); };
@@ -57,6 +58,19 @@ export async function searchListings(sb: SupabaseClient, q: string): Promise<Lis
   const { data, error } = await sb.from("restaurants").select("id,name,address,neighbourhood,venue_type").eq("is_sample", false)
     .or(`name.ilike.%${term}%,address.ilike.%${term}%`).order("name").limit(12); fail(error);
   return (data ?? []) as ListingSummary[];
+}
+/** D108: K's dish catalogue (Food) — find a dish to link an owner's menu item to. Rejected dishes are hidden by RLS. */
+export interface DishHit { id: string; name_vi: string; name_en: string; family: string | null }
+export async function searchDishes(sb: SupabaseClient, q: string): Promise<DishHit[]> {
+  const term = q.trim().replace(/[%_,()]/g, " ");
+  if (term.length < 2) return [];
+  const { data, error } = await sb.from("dishes").select("id,name_vi,name_en,family").or(`name_vi.ilike.%${term}%,name_en.ilike.%${term}%`).order("name_vi").limit(10); fail(error);
+  return (data ?? []) as DishHit[];
+}
+export async function dishNames(sb: SupabaseClient, ids: string[]): Promise<Map<string, string>> {
+  if (!ids.length) return new Map();
+  const { data, error } = await sb.from("dishes").select("id,name_vi").in("id", [...new Set(ids)]); fail(error);
+  return new Map(((data ?? []) as { id: string; name_vi: string }[]).map((d) => [d.id, d.name_vi]));
 }
 export async function listingHasOwner(sb: SupabaseClient, id: string): Promise<boolean> {
   const { data, error } = await sb.rpc("listing_has_owner", { est: id }); fail(error);
@@ -212,3 +226,6 @@ export async function listingNames(sb: SupabaseClient, ids: string[]): Promise<M
 /** Public page of a listing: Food venues live at /places/<id>/, other modules at /<module>/nearby/?id=<id>. */
 export const publicPageHref = (id: string, experiences: string[]) =>
   experiences.length === 0 || experiences.includes("food") ? `/places/${id}/` : `/${experiences[0]}/nearby/?id=${encodeURIComponent(id)}`;
+/** D107: a listing only has a public page when one of its experiences is built (Nail & beauty is coming soon). */
+export const hasPublicPage = (experiences: string[]) =>
+  experiences.length === 0 || experiences.some((e) => EXPERIENCES.some((x) => x.id === e && x.implemented));

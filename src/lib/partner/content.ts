@@ -13,6 +13,9 @@ export const PartnerHoursSchema = z.object(Object.fromEntries(DAYS.map((d) => [d
 export type PartnerHours = z.infer<typeof PartnerHoursSchema>;
 
 export const OFFER_KINDS = ["trial", "class", "package", "dish", "drink", "service", "other"] as const;
+export const PRICE_TYPES = ["fixed", "from", "range", "per_nail"] as const;
+/** D107: default service groups for a nail salon menu (owners can type their own). */
+export const NAIL_GROUPS = ["Tay", "Chân", "Đắp & nối móng", "Vẽ móng", "Combo"] as const;
 export const PartnerOfferSchema = z.object({
   kind: z.enum(OFFER_KINDS),
   title: z.string().trim().min(2).max(120),
@@ -21,7 +24,16 @@ export const PartnerOfferSchema = z.object({
   schedule: z.string().max(300).optional(),
   booking_url: z.url().regex(/^https?:\/\//).max(500).optional(),
   note: z.string().max(300).optional(),
-});
+  // D108 · restaurants: link to K's dish catalogue (dishes.id) + the shop's variant (Tái, Chín…)
+  catalogue_id: z.string().regex(/^[a-z0-9][a-z0-9-]{1,119}$/).optional(),
+  variant: z.string().max(60).optional(),
+  // D107 · nail salons (any service business): group, duration, price type, add-ons
+  group: z.string().max(40).optional(),
+  duration_min: z.number().int().min(5).max(600).optional(),
+  price_type: z.enum(PRICE_TYPES).optional(),
+  price_max_vnd: z.number().int().min(0).max(100_000_000).optional(),
+  addon_of: z.string().max(120).optional(),
+}).refine((o) => o.price_max_vnd === undefined || (o.price_vnd !== undefined && o.price_max_vnd > o.price_vnd), { message: "range_goes_up", path: ["price_max_vnd"] });
 export type PartnerOffer = z.infer<typeof PartnerOfferSchema>;
 
 export const PartnerContentSchema = z.object({
@@ -34,7 +46,10 @@ export const PartnerContentSchema = z.object({
   booking_url: z.url().regex(/^https?:\/\//).max(500).optional(),
   description: z.string().max(2000).optional(),
   hours: PartnerHoursSchema.optional(),
-  offers: z.array(PartnerOfferSchema).max(50).optional(),
+  offers: z.array(PartnerOfferSchema).max(80).optional(),
+  // D107 · how to book: walk-in, and a Zalo number or zalo.me link (phone and booking_url above count too)
+  walk_in: z.boolean().optional(),
+  zalo: z.string().regex(/^(\+?[0-9 .-]{8,20}|https:\/\/(zalo\.me|oa\.zalo\.me)\/\S+)$/).max(200).optional(),
 }).strict().refine((c) => (c.lat === undefined) === (c.lon === undefined), { message: "pin_needs_both", path: ["lat"] });
 export type PartnerContent = z.infer<typeof PartnerContentSchema>;
 
@@ -51,8 +66,8 @@ export function cleanContent(c: PartnerContent): PartnerContent {
   return out as PartnerContent;
 }
 
-export type MissingItem = "address" | "hours" | "offer_schedule" | "offer_booking";
-export interface BaseListing { address?: string | null; hasHours: boolean; sport: boolean }
+export type MissingItem = "address" | "hours" | "offer_schedule" | "offer_booking" | "service_duration" | "booking_method" | "unknown_dish";
+export interface BaseListing { address?: string | null; hasHours: boolean; sport: boolean; nail?: boolean; phone?: string | null }
 
 /** Page complete for this business type (Flow 2 step 7 / Flow 4 step 6). Same rule as partner_page_missing(). */
 export function pageMissing(c: PartnerContent, base: BaseListing): MissingItem[] {
@@ -67,7 +82,21 @@ export function pageMissing(c: PartnerContent, base: BaseListing): MissingItem[]
       if (!(o.booking_url?.trim() || c.booking_url?.trim())) missing.add("offer_booking");
     }
   }
+  if (base.nail) {
+    if (!(c.offers ?? []).some((o) => o.kind === "service" && !o.addon_of && o.duration_min !== undefined)) missing.add("service_duration");
+    if (!(c.walk_in || c.phone?.trim() || base.phone?.trim() || c.zalo?.trim() || c.booking_url?.trim())) missing.add("booking_method");
+  }
   return [...missing];
+}
+
+/** D107: how a service price reads on the page — "150.000₫", "từ 150.000₫", "150.000–250.000₫", "10.000₫ / ngón". */
+export function priceText(o: Pick<PartnerOffer, "price_vnd" | "price_max_vnd" | "price_type" | "unit">, locale: "vi" | "en" = "vi"): string | null {
+  if (o.price_vnd === undefined) return null;
+  const v = (n: number) => n.toLocaleString("vi-VN");
+  if (o.price_type === "range" && o.price_max_vnd !== undefined) return `${v(o.price_vnd)}–${v(o.price_max_vnd)}₫`;
+  if (o.price_type === "from") return `${locale === "vi" ? "từ" : "from"} ${v(o.price_vnd)}₫`;
+  if (o.price_type === "per_nail") return `${v(o.price_vnd)}₫ / ${locale === "vi" ? "ngón" : "nail"}`;
+  return `${v(o.price_vnd)}₫${o.unit ? ` / ${o.unit}` : ""}`;
 }
 
 /** Fields that differ between the published version and the draft (preview "changed fields highlighted"). */

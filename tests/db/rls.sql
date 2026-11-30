@@ -993,6 +993,21 @@ set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000101';
 insert into results select 'T: removed manager loses access and is told', not is_partner_of('pho-hoa-pasteur')
   and exists (select 1 from partner_notifications where kind = 'manager-removed');
 reset role;
+-- 0025 D107/D108: structured menus (nail services, dish catalogue links)
+reset role;
+insert into results select 'S: content accepts nail service fields and booking methods', partner_content_valid('{"walk_in":true,"zalo":"0901 234 567","offers":[{"kind":"service","title":"Sơn gel tay","group":"Tay","duration_min":45,"price_type":"from","price_vnd":150000},{"kind":"service","title":"Đính đá","addon_of":"Sơn gel tay","price_type":"per_nail","price_vnd":10000}]}'::jsonb);
+insert into results select 'S: price range must go up', not partner_content_valid('{"offers":[{"kind":"service","title":"Đắp gel","price_type":"range","price_vnd":300000,"price_max_vnd":200000}]}'::jsonb);
+insert into results select 'S: odd Zalo values and walk_in types refused', not partner_content_valid('{"zalo":"javascript:alert(1)"}'::jsonb) and not partner_content_valid('{"walk_in":"yes"}'::jsonb);
+insert into results select 'S: bad catalogue id format refused', not partner_content_valid('{"offers":[{"kind":"dish","title":"Phở","catalogue_id":"Pho Bo!"}]}'::jsonb);
+update restaurants set venue_type = 'nail salon' where id = 'banh-mi-huynh-hoa';
+insert into results select 'S: nail page needs a main service with a duration', 'service_duration' = any(partner_page_missing('banh-mi-huynh-hoa', '{"walk_in":true}'::jsonb));
+insert into results select 'S: nail page complete with a timed service and walk-in', not ('service_duration' = any(m) or 'booking_method' = any(m))
+  from (select partner_page_missing('banh-mi-huynh-hoa', '{"walk_in":true,"offers":[{"kind":"service","title":"Sơn gel tay","duration_min":45}]}'::jsonb) m) x;
+insert into results select 'S: an add-on alone does not count as a service', 'service_duration' = any(partner_page_missing('banh-mi-huynh-hoa', '{"walk_in":true,"offers":[{"kind":"service","title":"Đính đá","addon_of":"Sơn gel","duration_min":10}]}'::jsonb));
+update restaurants set venue_type = 'restaurant' where id = 'banh-mi-huynh-hoa';
+insert into results select 'S: restaurant page has no nail rule', not ('service_duration' = any(partner_page_missing('banh-mi-huynh-hoa', '{}'::jsonb)));
+insert into results select 'S: dish link must name a real catalogue dish', 'unknown_dish' = any(partner_page_missing('banh-mi-huynh-hoa', '{"offers":[{"kind":"dish","title":"Phở","catalogue_id":"not-a-dish"}]}'::jsonb))
+  and not ('unknown_dish' = any(partner_page_missing('banh-mi-huynh-hoa', '{"offers":[{"kind":"dish","title":"Phở bò tái","catalogue_id":"pho-sai-gon","variant":"Tái"}]}'::jsonb)));
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;

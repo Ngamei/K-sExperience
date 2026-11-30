@@ -105,10 +105,19 @@ test("owner claims, Admin invites, owner publishes; the public page shows the up
   await branch.getByTestId("settings-branch").click();
   await expect(owner.getByTestId("partner-editor")).toBeVisible();
   await expect(owner.getByTestId("partner-edit-bar")).toContainText("no draft yet");
+  // D106: the editor speaks the business type (restaurant → "Menu", new items default to Dish)
+  await expect(owner.getByTestId("partner-business-type")).toHaveText("Vietnamese restaurant");
+  await expect(owner.getByTestId("partner-offers-title")).toHaveText("Menu");
   await owner.getByTestId("pe-phone").fill("028 3829 7943");
   await owner.getByTestId("partner-add-offer").click();
+  await expect(owner.getByTestId("partner-offer").getByLabel("Type")).toHaveValue("dish");
   await owner.getByTestId("partner-offer").getByPlaceholder("Name").fill("Phở bò tái");
   await owner.getByTestId("partner-offer").getByPlaceholder("Price (VND)").fill("95000");
+  // D108: link the dish to K's catalogue (regional variant = its own dish) and name the shop's version
+  await owner.getByTestId("partner-dish-search").fill("Phở Sài");
+  await owner.getByTestId("partner-dish-hit").filter({ hasText: "Phở Sài Gòn" }).first().click();
+  await expect(owner.getByTestId("partner-dish-linked")).toHaveAttribute("data-id", "pho-sai-gon");
+  await owner.getByTestId("partner-dish-variant").fill("Tái");
   await expect(owner.getByTestId("partner-draft-status")).toHaveText("Unsaved changes");
   await expect(owner.getByTestId("partner-changed")).toContainText("Public phone");
   await owner.getByTestId("partner-save").click();
@@ -144,6 +153,8 @@ test("owner claims, Admin invites, owner publishes; the public page shows the up
   await expect(guest.getByTestId("badge-contact-verified")).toBeVisible();
   await expect(guest.getByTestId("partner-offer-public")).toContainText("Phở bò tái");
   await expect(guest.getByTestId("partner-offer-public")).toContainText("95.000₫");
+  await expect(guest.getByTestId("partner-offer-public")).toContainText("Phở bò tái · Tái");
+  await expect(guest.getByTestId("partner-offer-catalogue")).toHaveAttribute("href", "/dishes/pho-sai-gon/");
   await expect(guest.getByTestId("fact-phone")).toContainText("028 3829 7943");
   await expect(guest.getByTestId("source-business-date")).toHaveText(/^\d{4}-\d{2}-\d{2}$/);
   await expect(guest.getByTestId("action-claim")).toHaveCount(0);
@@ -219,6 +230,14 @@ test("one draft per branch: saving over another manager's newer save asks first 
   await mock("/__other-draft?est=pho-hoa-pasteur");
   await owner.getByTestId("partner-save").click();
   await expect(owner.getByTestId("partner-conflict")).toBeVisible();
+  // "Load theirs" reloads the other manager's draft into the form
+  await owner.getByTestId("partner-load-theirs").click();
+  await expect(owner.getByTestId("pe-phone")).toHaveValue("028 0000 0000");
+  await expect(owner.getByTestId("partner-conflict")).toHaveCount(0);
+  await owner.getByTestId("pe-website").fill("https://phohoa.example.com");
+  await mock("/__other-draft?est=pho-hoa-pasteur");
+  await owner.getByTestId("partner-save").click();
+  await expect(owner.getByTestId("partner-conflict")).toBeVisible();
   await owner.getByTestId("partner-overwrite").click();
   await expect(owner.getByTestId("partner-conflict")).toHaveCount(0);
   await expect(owner.getByTestId("partner-draft-status")).toContainText("Draft saved");
@@ -279,6 +298,56 @@ test("the owner invites a manager; the manager edits but cannot run the team; th
   await expect(manager.getByTestId("partner-editor-denied")).toBeVisible();
   await manager.goto("/partner/");
   await expect(manager.getByTestId("partner-notification").filter({ hasText: "removed you" })).toBeVisible();
+});
+
+test("nail salon: services menu with groups, duration, price types, add-ons and how to book; page rule enforced (D107)", async ({ browser }) => {
+  const ownerEmail = unique("nail-owner");
+  const owner = await signedIn(browser, ownerEmail);
+  const adminEmail = unique("admin");
+  const admin = await signedIn(browser, adminEmail);
+  await mock(`/__role?email=${encodeURIComponent(adminEmail)}&role=admin`);
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-invitations").click();
+  await admin.locator("#ai-est").fill("test-nail-salon");
+  await admin.locator("#ai-email").fill(ownerEmail);
+  await admin.locator("#ai-note").fill("Called the salon's own number.");
+  await admin.getByTestId("admin-create-invite").click();
+  const inv = new URL(await admin.getByTestId("admin-invite-url").inputValue());
+  await owner.goto(inv.pathname + inv.search);
+  await owner.getByTestId("partner-terms").check();
+  await owner.getByTestId("partner-accept").click();
+  // Nail & beauty is coming soon, so there is no public page yet: the owner lands in the editor
+  await expect(owner).toHaveURL(/\/partner\/edit\/\?id=test-nail-salon/);
+  await expect(owner.getByTestId("partner-business-type")).toHaveText("Nail salon");
+  await expect(owner.getByTestId("partner-offers-title")).toHaveText("Services & portfolio");
+  await expect(owner.getByTestId("partner-preview-customer")).toBeDisabled();
+  await expect(owner.locator('[data-missing="service_duration"]')).toBeVisible();
+  await expect(owner.getByTestId("partner-publish")).toBeDisabled();
+
+  await owner.getByTestId("partner-add-offer").click();
+  const main = owner.getByTestId("partner-offer").nth(0);
+  await expect(main.getByLabel("Type")).toHaveValue("service");
+  await main.getByPlaceholder("Name").fill("Sơn gel tay");
+  await main.getByTestId("partner-offer-group").fill("Tay");
+  await main.getByTestId("partner-offer-duration").fill("45");
+  await main.getByTestId("partner-offer-price-type").selectOption("from");
+  await main.getByPlaceholder("Price (VND)").fill("150000");
+  await owner.getByTestId("partner-add-offer").click();
+  const addon = owner.getByTestId("partner-offer").nth(1);
+  await addon.getByPlaceholder("Name").fill("Đính đá");
+  await addon.getByTestId("partner-offer-addon").selectOption({ label: "Add-on to: Sơn gel tay" });
+  await addon.getByTestId("partner-offer-price-type").selectOption("per_nail");
+  await addon.getByPlaceholder("Price (VND)").fill("10000");
+  await expect(owner.locator('[data-missing="service_duration"]')).toHaveCount(0);
+  await expect(owner.locator('[data-missing="booking_method"]')).toBeVisible();
+  await owner.getByTestId("pe-walk-in").check();
+  await expect(owner.getByTestId("partner-missing")).toHaveCount(0);
+  await owner.getByTestId("partner-publish").click();
+  await expect(owner.getByTestId("partner-editor-msg")).toContainText("when this section launches");
+  const pub = (await (await mock("/__partner")).json()).pubs["test-nail-salon"].content;
+  expect(pub.walk_in).toBe(true);
+  expect(pub.offers[0]).toMatchObject({ kind: "service", title: "Sơn gel tay", group: "Tay", duration_min: 45, price_type: "from", price_vnd: 150000 });
+  expect(pub.offers[1]).toMatchObject({ addon_of: "Sơn gel tay", price_type: "per_nail", price_vnd: 10000 });
 });
 
 test("signed-out visitors are asked to sign in; the partner workspace never shows partner data to guests", async ({ page }) => {

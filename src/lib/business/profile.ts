@@ -107,7 +107,10 @@ export interface BusinessProfileModel {
     publishedAt: string;
     description?: string;
     bookingUrl?: string;
-    offers: { kind: string; title: string; price_vnd?: number; unit?: string; schedule?: string; booking_url?: string; note?: string }[];
+    offers: import("@/lib/partner/content").PartnerOffer[];
+    /** D107: how to book (walk-in, Zalo); phone and booking link are the main facts. */
+    walkIn?: boolean;
+    zalo?: string;
   };
 }
 
