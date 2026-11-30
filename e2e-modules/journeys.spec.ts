@@ -82,7 +82,7 @@ test("real Coffee data: sourced cafés per drink, establishment filters, no unve
   await expect(page.getByTestId("establishment-offering")).toHaveCount(1);
 });
 
-test("open pilots Bars, Spa and Sport render real sourced data; Shopping stays Coming soon", async ({ page }) => {
+test("open pilots Bars, Spa and Sport render real sourced data; Shopping is an open pilot (D110)", async ({ page }) => {
   for (const id of ["bars", "spa", "sport"]) {
     await page.goto(`/${id}/catalogue/`);
     await expect(page.getByTestId("module-unavailable")).toHaveCount(0);
@@ -91,8 +91,7 @@ test("open pilots Bars, Spa and Sport render real sourced data; Shopping stays C
   await page.goto("/sport/item/?id=pickleball-court-rental");
   await expect(page.getByTestId("section-offerings").getByTestId("venue-row").first()).toBeVisible();
   await page.goto("/settings/");
-  await expect(page.getByTestId("experience-shopping")).toBeDisabled();
-  await expect(page.getByTestId("experience-shopping")).toContainText("Coming soon");
+  await expect(page.getByTestId("experience-shopping")).toBeEnabled(); // D110
   await expect(page.getByTestId("pilots-sport")).toHaveText(/Pickleball.*Pilates/);
 });
 
@@ -105,6 +104,17 @@ test("Nail & beauty (D109): sourced service catalogue; no venues yet shows an ho
   await expect(page.getByTestId("establishment-empty")).toHaveAttribute("data-kind", "no-venues");
   await page.goto("/beauty/item/?id=nails-gel-polish");
   await expect(page.getByRole("link", { name: /Wikipedia — Gel nails/ })).toBeVisible();
+});
+
+test("Shopping (D110): sourced catalogue of Vietnamese-made things to buy; no stores yet shows an honest empty state", async ({ page }) => {
+  await page.goto("/shopping/catalogue/");
+  await expect(page.getByTestId("module-unavailable")).toHaveCount(0);
+  await expect(page.getByTestId("item-card")).toHaveCount(8);
+  await expect(page.getByTestId("item-card").filter({ hasText: "Áo dài" })).toHaveCount(1);
+  await page.goto("/shopping/nearby/");
+  await expect(page.getByTestId("establishment-empty")).toHaveAttribute("data-kind", "no-venues");
+  await page.goto("/shopping/item/?id=non-la");
+  await expect(page.getByRole("link", { name: /Wikipedia — Asian conical hat/ })).toBeVisible();
 });
 
 test("production-like build: no fictional venues, no sample toggle, no development banners", async ({ page, request }) => {

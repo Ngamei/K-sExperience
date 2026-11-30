@@ -1,0 +1,173 @@
+{
+  "note": "Shopping pilot catalogue (D110) — well-documented Vietnamese-made things to buy, each with a published reference; seed-unverified until reviewed. No researched stores yet.",
+  "items": [
+    {
+      "id": "ao-dai",
+      "nameVi": "Áo dài",
+      "nameEn": "Áo dài",
+      "altNames": [],
+      "category": "fashion",
+      "attributes": {
+        "productType": "Long tunic worn over trousers",
+        "madeIn": "Vietnam"
+      },
+      "description": {
+        "en": "Vietnam's national garment: a long, fitted tunic with side slits worn over trousers.",
+        "vi": "Trang phục truyền thống của Việt Nam: áo dài ôm, xẻ tà, mặc cùng quần."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Áo dài",
+          "url": "https://en.wikipedia.org/wiki/%C3%81o_d%C3%A0i"
+        }
+      ]
+    },
+    {
+      "id": "non-la",
+      "nameVi": "Nón lá",
+      "nameEn": "Conical leaf hat",
+      "altNames": [],
+      "category": "fashion",
+      "attributes": {
+        "productType": "Conical hat woven from palm leaves",
+        "madeIn": "Vietnam (e.g. Huế)"
+      },
+      "description": {
+        "en": "A conical hat made of leaves on a bamboo frame, worn against sun and rain.",
+        "vi": "Nón hình chóp làm bằng lá trên khung tre, che nắng che mưa."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Asian conical hat",
+          "url": "https://en.wikipedia.org/wiki/Asian_conical_hat"
+        }
+      ]
+    },
+    {
+      "id": "son-mai",
+      "nameVi": "Tranh sơn mài",
+      "nameEn": "Lacquer painting",
+      "altNames": [],
+      "category": "crafts",
+      "attributes": {
+        "productType": "Painting made with layers of lacquer",
+        "madeIn": "Vietnam"
+      },
+      "description": {
+        "en": "Vietnamese painting technique built up in many layers of lacquer, often with eggshell or gold leaf.",
+        "vi": "Kỹ thuật vẽ của Việt Nam với nhiều lớp sơn ta, thường dùng vỏ trứng hoặc vàng lá."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Sơn mài",
+          "url": "https://en.wikipedia.org/wiki/S%C6%A1n_m%C3%A0i"
+        }
+      ]
+    },
+    {
+      "id": "gom-viet-nam",
+      "nameVi": "Gốm Việt Nam",
+      "nameEn": "Vietnamese ceramics",
+      "altNames": [],
+      "category": "crafts",
+      "attributes": {
+        "productType": "Pottery and porcelain",
+        "madeIn": "Vietnam (e.g. Bát Tràng)"
+      },
+      "description": {
+        "en": "Vietnamese pottery and porcelain, with long-standing centres such as Bát Tràng.",
+        "vi": "Đồ gốm sứ Việt Nam, với các làng nghề lâu đời như Bát Tràng."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Vietnamese ceramics",
+          "url": "https://en.wikipedia.org/wiki/Vietnamese_ceramics"
+        }
+      ]
+    },
+    {
+      "id": "tranh-dong-ho",
+      "nameVi": "Tranh Đông Hồ",
+      "nameEn": "Đông Hồ painting",
+      "altNames": [],
+      "category": "crafts",
+      "attributes": {
+        "productType": "Woodblock folk print",
+        "madeIn": "Đông Hồ village, Bắc Ninh"
+      },
+      "description": {
+        "en": "Folk woodblock prints from Đông Hồ village, printed on dó paper with natural colours.",
+        "vi": "Tranh khắc gỗ dân gian làng Đông Hồ, in trên giấy dó bằng màu tự nhiên."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Đông Hồ painting",
+          "url": "https://en.wikipedia.org/wiki/%C4%90%C3%B4ng_H%E1%BB%93_painting"
+        }
+      ]
+    },
+    {
+      "id": "ca-phe-viet",
+      "nameVi": "Cà phê Việt",
+      "nameEn": "Vietnamese coffee",
+      "altNames": [],
+      "category": "food-gifts",
+      "attributes": {
+        "productType": "Coffee beans or ground coffee, often brewed with a phin",
+        "madeIn": "Vietnam (e.g. Central Highlands)"
+      },
+      "description": {
+        "en": "Vietnamese coffee, mostly robusta, traditionally brewed with a small metal drip filter (phin).",
+        "vi": "Cà phê Việt Nam, phần lớn là robusta, thường pha bằng phin."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Vietnamese coffee",
+          "url": "https://en.wikipedia.org/wiki/Vietnamese_coffee"
+        }
+      ]
+    },
+    {
+      "id": "tra-sen-lam-qua",
+      "nameVi": "Trà sen (làm quà)",
+      "nameEn": "Lotus tea (to take home)",
+      "altNames": [],
+      "category": "food-gifts",
+      "attributes": {
+        "productType": "Green tea scented with lotus",
+        "madeIn": "Vietnam"
+      },
+      "description": {
+        "en": "Green tea scented with lotus flowers, a traditional Vietnamese tea.",
+        "vi": "Trà xanh ướp hương sen, một loại trà truyền thống của Việt Nam."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Lotus tea",
+          "url": "https://en.wikipedia.org/wiki/Lotus_tea"
+        }
+      ]
+    },
+    {
+      "id": "nuoc-mam",
+      "nameVi": "Nước mắm",
+      "nameEn": "Fish sauce",
+      "altNames": [],
+      "category": "food-gifts",
+      "attributes": {
+        "productType": "Fermented fish sauce",
+        "madeIn": "Vietnam (e.g. Phú Quốc, Phan Thiết)"
+      },
+      "description": {
+        "en": "Liquid condiment made from fermented fish and salt, central to Vietnamese cooking.",
+        "vi": "Gia vị lỏng làm từ cá và muối lên men, không thể thiếu trong ẩm thực Việt."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Fish sauce",
+          "url": "https://en.wikipedia.org/wiki/Fish_sauce"
+        }
+      ]
+    }
+  ]
+}
