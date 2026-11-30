@@ -73,7 +73,7 @@ Legend: ✅ shared now · 🔧 still Food-specific, generalise next · 🍜 Food
 | H. Independent QA before enabling | ⬜ Codex |
 
 ## 4. Guard rails
-- `isSelectable` requires `implemented` **and** (active **or** `enabledByDefault` **or** flag "1"). Bars, Coffee, Spa & wellness and Sport are open pilots (D47, "Pilot" badge); Nail & beauty (D103) and Shopping are not implemented and never selectable.
+- `isSelectable` requires `implemented` **and** (active **or** `enabledByDefault` **or** flag "1"). Bars, Coffee, Spa & wellness, Nail & beauty (D109) and Sport are open pilots (D47, "Pilot" badge); Shopping is not implemented and never selectable.
 - Food filters and the Vietnam origin map never appear in other modules (unit + e2e).
 - Only HCMC establishments are recommended: the boundary is validated for every module file, and samples and candidates are excluded by the shared index.
 - An offering photo is shown only for its own item (unit + e2e in Food and Coffee).
@@ -82,7 +82,7 @@ Legend: ✅ shared now · 🔧 still Food-specific, generalise next · 🍜 Food
 
 ## Nail & beauty (D103)
 Split from Spa & wellness on 2026-11-30. Registry id `beauty`, base path `/beauty/`, theme "peach rose" (accent `#8C4A3C`,
-≥ 4.5:1 on its tint). Status `coming-soon`, `implemented: false` until research adds venues (target ≈ 20 verified).
+≥ 4.5:1 on its tint). D109: built and open as a pilot (`implemented: true`, flag `NEXT_PUBLIC_FEATURE_BEAUTY`, on by default) with an 8-service sourced catalogue and no venues yet (empty state; target ≈ 20 verified venues from research).
 Venue types: nail salon, hair salon, lashes & brows; categories nails, hair, lashes & brows. Business page type
 `nail-salon` → experience `beauty`; `hair-salon` and `lash-brow` page types wait for PO default images. Head spa stays
-in Spa & wellness. Seed items manicure/pedicure move with `npm run data:research` when the module opens.
+in Spa & wellness. Spa's seed manicure/pedicure stay in Spa until the data owner retires them (BEAUTY-03).

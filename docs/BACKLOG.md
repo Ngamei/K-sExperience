@@ -135,7 +135,8 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | PARTNER-11 | P1 | CC | **Team:** owner invites/removes managers; Admin invite role choice (D102, migration 0023) | `test:db` (11 T: checks) + auth e2e (10) | 🟡 PR open |
 | BEAUTY-01 | P2 | CC | Split **Nail & beauty** from **Spa & wellness** (D103, migration 0024): coming-soon module, nail-salon page type moved | unit + e2e | 🟡 PR open |
 | BEAUTY-02 | P2 | PO→CC | Default header images for **hair salon** and **lashes & brows**, then add their page types | images in `public/images/business-defaults/` | ⬜ |
-| BEAUTY-03 | P2 | Research→CX | ~20 verified nail / hair / lash venues in HCMC; move seed manicure + pedicure from Spa via the research pipeline; then open the module | `data:validate` | ⬜ |
+| BEAUTY-03 | P2 | Research→CX | ~20 verified nail / hair / lash venues in HCMC (batch files under `data/source/experiences/beauty/`); retire Spa's seed manicure + pedicure through the data owner's process | `data:validate` | ⬜ |
+| BEAUTY-04 | P2 | CC | **Build Nail & beauty** as an open pilot: routes, 8 sourced services, empty venue state, nail public pages (D109) | modules e2e + auth e2e | 🟡 PR open |
 | PARTNER-12 | P1 | CC | **Structured menus** (D106–D108, migration 0025): nail services menu + how to book + nail page rule; restaurant dish ↔ catalogue link | `test:db` (9 S: checks) + unit + auth e2e (12) | 🟡 PR open |
 | PARTNER-13 | P3 | PO→CC | Nail extras not in D107: first-visit offer, owner-stated salon facts, K's nail services catalogue (gel, extensions, nail art) | PO decision | ⬜ |
 | S4-MEM-03 | P0 | CC → PO | Plus is the default plan during development (D88); switch to Free at end of development (`DEFAULT_MEMBER_TIER` + `membership_settings.default_tier`) | unit + DB tests | ✅ default Plus · ⬜ PO switches to Free before launch |

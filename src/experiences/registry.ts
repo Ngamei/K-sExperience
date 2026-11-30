@@ -292,21 +292,26 @@ export const EXPERIENCES: ExperienceModule[] = [
     passport: { name: { en: "Wellness Passport", vi: "Hộ chiếu chăm sóc" }, summary: { en: "Treatments · spas visited", vi: "Liệu trình · spa đã ghé" } },
   },
   {
-    // D103 (PO 2026-11-30): nails, hair and lashes & brows split from Spa & wellness. Coming soon until research adds
-    // venues (no nail or beauty venues yet); its business types already work in the Partner Portal.
+    // D103 split from Spa & wellness; D109 (PO 2026-11-30 "build nail and beauty"): built as an open pilot like Spa —
+    // sourced service catalogue, no researched venues yet (empty map/nearby until research adds them; never invented).
     id: "beauty", labelKey: "exp.beauty", name: { en: "Nail & beauty", vi: "Làm móng & làm đẹp" }, status: "coming-soon", icon: "sparkles",
-    implemented: false, featureFlag: null, accent: "#8C4A3C", basePath: "/beauty/",
+    implemented: true, featureFlag: "NEXT_PUBLIC_FEATURE_BEAUTY", enabledByDefault: true, accent: "#8C4A3C", basePath: "/beauty/",
     navLabels: nav({ en: "Beauty Map", vi: "Bản đồ làm đẹp" }, { en: "Service Catalogue", vi: "Danh mục dịch vụ" }, { en: "Beauty Passport", vi: "Hộ chiếu làm đẹp" }),
     navShort: SHORT,
     routes: routesFor("/beauty/"),
     searchable: ["nameVi", "nameEn", "altNames", "description"],
-    attributes: [],
+    attributes: [
+      { id: "serviceType", label: { en: "Service", vi: "Dịch vụ" }, kind: "text" },
+    ],
     establishmentAttributes: [
       { id: "beautyTypes", label: { en: "Venue type", vi: "Loại cơ sở" }, kind: "list", filterable: true, options: [o("nail-salon", "Nail salon", "Tiệm nail"), o("hair-salon", "Hair salon", "Salon tóc"), o("lash-brow", "Lashes & brows", "Nối mi & chân mày")] },
       { id: "walkIn", label: { en: "Walk-ins welcome", vi: "Nhận khách vãng lai" }, kind: "boolean", filterable: true },
     ],
-    catalogue: { cardAttributes: [], sorts: ["name"] },
-    detailSections: [OFFERINGS_SECTION({ en: "Where to get it in Ho Chi Minh City", vi: "Làm ở đâu tại TP.HCM" })],
+    catalogue: { cardAttributes: ["serviceType"], sorts: ["name", "availability"] },
+    detailSections: [
+      { id: "service", title: { en: "Service", vi: "Dịch vụ" }, attributes: ["serviceType"] },
+      OFFERINGS_SECTION({ en: "Where to get it in Ho Chi Minh City", vi: "Làm ở đâu tại TP.HCM" }),
+    ],
     offerings: [{ en: "Services", vi: "Dịch vụ" }],
     terms: {
       item: { en: "service", vi: "dịch vụ" }, items: { en: "services", vi: "dịch vụ" }, establishment: { en: "salon", vi: "tiệm" }, establishments: { en: "salons", vi: "tiệm" },

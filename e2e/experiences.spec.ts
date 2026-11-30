@@ -10,7 +10,7 @@ test("Settings lists seven experience modes in order (D103 Nail & beauty); Sport
   await expect(page.getByTestId("experience-food")).toContainText("Ẩm thực Việt Nam");
   const sport = page.getByTestId("experience-sport");
   // PO decision: Bars, Coffee, Spa and Sport are open pilots, labelled "Pilot"; Shopping stays Coming soon.
-  for (const id of ["bars", "coffee", "spa", "sport"]) {
+  for (const id of ["bars", "coffee", "spa", "beauty", "sport"]) {
     await expect(page.getByTestId(`experience-${id}`)).toBeEnabled();
     await expect(page.getByTestId(`pilot-badge-${id}`)).toHaveText("Pilot");
   }
@@ -19,8 +19,7 @@ test("Settings lists seven experience modes in order (D103 Nail & beauty); Sport
   await expect(page.getByTestId("pilots-sport")).toHaveText(/Pickleball.*Pilates/);
   await expect(page.getByTestId("experience-shopping")).toBeDisabled();
   await expect(page.getByTestId("experience-shopping")).toContainText("Coming soon");
-  await expect(page.getByTestId("experience-beauty")).toBeDisabled();
-  await expect(page.getByTestId("experience-beauty")).toContainText("Coming soon");
+  await expect(page.getByTestId("experience-beauty")).toContainText("Nail & beauty");
   await expect(page.getByTestId("experience-spa")).toContainText("Spa & wellness");
 
   await page.getByTestId("locale-vi").click();

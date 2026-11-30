@@ -316,11 +316,11 @@ test("nail salon: services menu with groups, duration, price types, add-ons and 
   await owner.goto(inv.pathname + inv.search);
   await owner.getByTestId("partner-terms").check();
   await owner.getByTestId("partner-accept").click();
-  // Nail & beauty is coming soon, so there is no public page yet: the owner lands in the editor
-  await expect(owner).toHaveURL(/\/partner\/edit\/\?id=test-nail-salon/);
+  // D109: Nail & beauty is built, so the owner lands on the salon's public page (view only), like a restaurant
+  await expect(owner).toHaveURL(/\/beauty\/nearby\/\?id=test-nail-salon&welcome=owner/);
+  await owner.goto("/partner/edit/?id=test-nail-salon");
   await expect(owner.getByTestId("partner-business-type")).toHaveText("Nail salon");
   await expect(owner.getByTestId("partner-offers-title")).toHaveText("Services & portfolio");
-  await expect(owner.getByTestId("partner-preview-customer")).toBeDisabled();
   await expect(owner.locator('[data-missing="service_duration"]')).toBeVisible();
   await expect(owner.getByTestId("partner-publish")).toBeDisabled();
 
@@ -343,7 +343,11 @@ test("nail salon: services menu with groups, duration, price types, add-ons and 
   await owner.getByTestId("pe-walk-in").check();
   await expect(owner.getByTestId("partner-missing")).toHaveCount(0);
   await owner.getByTestId("partner-publish").click();
-  await expect(owner.getByTestId("partner-editor-msg")).toContainText("when this section launches");
+  await expect(owner).toHaveURL(/\/beauty\/nearby\/\?id=test-nail-salon&published=1/);
+  await expect(owner.getByTestId("partner-offer-public").first()).toContainText("Sơn gel tay", { timeout: 15000 });
+  await expect(owner.getByTestId("partner-offer-price").first()).toHaveText("from 150.000₫");
+  await expect(owner.getByTestId("partner-addon-public")).toContainText("Đính đá");
+  await expect(owner.getByTestId("partner-how-to-book-public")).toContainText("Walk-ins welcome");
   const pub = (await (await mock("/__partner")).json()).pubs["test-nail-salon"].content;
   expect(pub.walk_in).toBe(true);
   expect(pub.offers[0]).toMatchObject({ kind: "service", title: "Sơn gel tay", group: "Tay", duration_min: 45, price_type: "from", price_vnd: 150000 });

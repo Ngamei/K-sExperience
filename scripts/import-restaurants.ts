@@ -124,7 +124,7 @@ for (const r of src.restaurants) {
   }
 }
 
-// ---- D109: admin-hub overlay (data/source/admin-hub.json, written by `npm run db:pull`) is applied last --------
+// ---- D110: admin-hub overlay (data/source/admin-hub.json, written by `npm run db:pull`) is applied last --------
 {
   const overlay = AdminHubOverlaySchema.parse(read("data/source/admin-hub.json"));
   const merged = applyOverlay({ dishes: [], restaurants, links }, { ...overlay, dishes: [] });
