@@ -98,3 +98,4 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] Next build items: new-business registration (PARTNER-04), owner photo + dispute evidence uploads (PARTNER-06)
 - [x] PO approved the merge 2026-11-30; 0020 applies via `supabase-deploy.yml` (no new Auth redirect URL needed: sign-in returns via `/auth/callback/`)
 - [x] D100 request form (migration 0021): name + phone required, MST/licence/shop link/note optional; K's calls back within 2 working days; Admin checklist; copy no longer promises automatic email
+- [x] D101 owner view (migration 0022): accept → public page (view only); Settings → Your business per branch; editor in page layout with Preview as customer; one draft per branch with conflict check; dashboard replaced

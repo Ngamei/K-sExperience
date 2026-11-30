@@ -862,6 +862,7 @@ do $$ begin
   exception when others then insert into results values ('P: invitation works once', true); end;
 end $$;
 insert into results select 'P: owner lists own listing', count(*) = 1 from my_partner_listings();
+insert into results select 'P: listing shows the draft save time (0022)', count(*) = 1 from my_partner_listings() where (has_draft and draft_updated_at is not null) or (not has_draft and draft_updated_at is null);
 -- (d) Flow 2: draft (validated), page-complete check, publish directly, notification on name change
 do $$ begin
   begin insert into partner_drafts (establishment_id, content) values ('pho-hoa-pasteur', '{"menu_secret":"x"}'); insert into results values ('P: unknown draft keys rejected', false);

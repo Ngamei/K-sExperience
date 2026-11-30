@@ -1,6 +1,6 @@
 # QA report
 
-## Share button on dish and item pages (2026-11-30, branch `ccr-79d2c7bf-evvxht` from `main` @ `216f7dd`)
+## Share button on dish and item pages (2026-11-30, branch `ccr-79d2c7bf-evvxht` from `main` @ `216f7dd`, re-merged with `main` @ `af0a697`)
 
 PO request: dish pages had Save and Mark as tried but no Share. One shared `ShareButton` (`src/components/ui/share-button.tsx`) now serves the business profile (unchanged behaviour, same `action-share` test id), dish pages (`share-dish`) and the item page of every module — Bars, Coffee, Spa, Sport (`item-share`). Device share sheet where available, otherwise the link is copied and the button says "Link copied" / "Đã sao chép liên kết".
 
@@ -11,6 +11,14 @@ PO request: dish pages had Save and Mark as tried but no Share. One shared `Shar
 | 3 | `npm run build:e2e` + `npx playwright test` (full default suite) | ✅ **141** passed, 1 skipped |
 | 4 | Browser check: `/dishes/banh-da-cua-hai-phong/` (desktop) and `/spa/item/?id=goi-dau-duong-sinh` (iPhone 13) | ✅ Share sits after Save / Mark as tried; fits on one row on mobile |
 | — | Auth e2e and modules e2e builds | Not run for this change (no auth or flag-gated code touched) |
+## Owner view — D101, migration 0022 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `216f7dd`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0022) | ✅ ALL DB TESTS PASSED — new: listing shows the draft save time |
+| 2 | `e2e-auth/partner-portal.spec.ts` (desktop + mobile) | ✅ 8 — accept lands on the public page with the one-time note and no claim link; Settings → Your business row status unpublished → draft → live; editor in page layout ("Unsaved changes" → "Draft saved"); Preview as customer shows the draft only to the manager (guest with `?preview=draft` sees the normal page); Publish returns to the page with "Published"; another manager's newer save → Load theirs / Overwrite; rest of the journey unchanged |
+| 3 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning) · **262** unit/integration · build · e2e **139** + 1 skipped · auth e2e **76** · modules e2e **66** |
+| 4 | Independent test script | `docs/handover/PARTNER-PORTAL-TEST-PROMPT.md` (10 scenario groups + known gaps) — not yet run |
 
 ## Partner invitation request form — D100, migration 0021 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `fe8a428`)
 
