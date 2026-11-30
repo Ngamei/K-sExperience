@@ -42,3 +42,17 @@ test("saved dishes, tried dishes and passport progress", async ({ page }) => {
   await page.getByTestId("filter-panel").filter({ visible: true }).getByRole("button", { name: "Tried", exact: true }).click();
   await expect(visible(page, "result-count")).toHaveText(`1 of ${DISH_COUNT} dishes`);
 });
+
+test("dish pages and every module's item pages have a Share button that copies the link", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.addInitScript(() => { Object.defineProperty(navigator, "share", { value: undefined, configurable: true }); });
+  await page.goto("/dishes/mi-quang/");
+  const share = page.getByTestId("share-dish");
+  await expect(share).toBeVisible();
+  await share.click();
+  await expect(share).toContainText(/Link copied|Đã sao chép liên kết/);
+  for (const [m, id] of [["bars", "espresso-martini"], ["coffee", "ca-phe-sua-da"], ["spa", "goi-dau-duong-sinh"], ["sport", "pickleball-court-rental"]]) {
+    await page.goto(`/${m}/item/?id=${id}`);
+    await expect(page.getByTestId("item-share"), `${m} item page`).toBeVisible();
+  }
+});
