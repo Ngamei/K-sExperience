@@ -10,7 +10,7 @@ import { ExternalLink } from "lucide-react";
 import { getSupabase } from "@/lib/supabase/client";
 import {
   adminAccess, adminDisputes, adminInvitations, adminPublications, adminRequests, adminTransfers, createInvitation, decideDispute,
-  decideTransfer, declineRequest, listingNames, removeUpdate, revokeInvitation, setHidden, staffEmails,
+  decideTransfer, declineRequest, listingNames, REQUEST_CHECKS, setRequestChecks, type InvitationRequest, type RequestCheck, removeUpdate, revokeInvitation, setHidden, staffEmails,
 } from "@/lib/partner/api";
 import { partnerErrorCode } from "@/lib/partner/content";
 import { Badge } from "@/components/ui/badge";
@@ -47,6 +47,55 @@ function InviteLink({ token, onDone }: { token: string; onDone: () => void }) {
   );
 }
 
+const CHECK_LABEL: Record<RequestCheck, string> = {
+  contacted: "Called or emailed the requester back",
+  own_channel: "Confirmed through the shop's own channel (number on Google Maps / sign, registered phone or email, official page)",
+  mst_match: "MST looked up: business name and address match the listing",
+  name_match: "Requester's name matches the legal representative / licence",
+};
+
+/** What the requester filled in (D100). Tap to call or email; the shop link opens in a new tab. */
+function RequestContact({ r }: { r: InvitationRequest }) {
+  const rows: [string, React.ReactNode][] = [];
+  if (r.full_name) rows.push(["Name", r.full_name]);
+  if (r.contact_phone) rows.push(["Phone", <a key="p" className="underline" href={`tel:${r.contact_phone.replace(/[^0-9+]/g, "")}`} data-testid="admin-request-call">{r.contact_phone}</a>]);
+  if (r.contact_email) rows.push(["Contact email", <a key="e" className="underline" href={`mailto:${r.contact_email}`}>{r.contact_email}</a>]);
+  if (r.call_time) rows.push(["Best time", r.call_time]);
+  if (r.mst) rows.push(["MST", r.mst]);
+  if (r.licence_name) rows.push(["Licence name", r.licence_name]);
+  if (r.shop_link) rows.push(["Shop page", <a key="l" className="inline-flex items-center gap-1 underline" href={r.shop_link} target="_blank" rel="noopener noreferrer nofollow">{r.shop_link} <ExternalLink className="size-3" /></a>]);
+  if (r.note) rows.push(["Note", r.note]);
+  if (rows.length === 0) return <p className="text-sm text-muted" data-testid="admin-request-contact">No contact details yet (request sent before the form existed). The owner is asked to add them on their next visit.</p>;
+  return (
+    <dl className="grid grid-cols-[120px_1fr] gap-y-1 rounded-2xl bg-ivory-deep p-3 text-sm" data-testid="admin-request-contact">
+      {rows.map(([k, v]) => <div key={k} className="contents"><dt className="text-muted">{k}</dt><dd className="break-words">{v}</dd></div>)}
+    </dl>
+  );
+}
+
+/** The same checks for every admin, in order. Ticks are saved on the request and audited. */
+function RequestChecklist({ r }: { r: InvitationRequest }) {
+  const sb = getSupabase()!;
+  const qc = useQueryClient();
+  const [done, setDone] = useState<RequestCheck[]>(r.checks ?? []);
+  const [msg, setMsg] = useState("");
+  const toggle = async (c: RequestCheck) => {
+    const next = done.includes(c) ? done.filter((x) => x !== c) : [...done, c];
+    setDone(next); setMsg("");
+    try { await setRequestChecks(sb, r.id, next); await qc.invalidateQueries({ queryKey: ["admin-partner-requests"] }); } catch (e) { setDone(done); setMsg(errMsg(e)); }
+  };
+  return (
+    <fieldset className="space-y-1.5 text-sm" data-testid="admin-request-checks">
+      <legend className="mb-1 font-medium">Checks (contact the requester within 2 working days)</legend>
+      {REQUEST_CHECKS.map((c) => (
+        <label key={c} className="flex items-start gap-2"><input type="checkbox" className="mt-1" checked={done.includes(c)} onChange={() => toggle(c)} data-testid={`admin-check-${c}`} /> {CHECK_LABEL[c]}</label>
+      ))}
+      <p className="text-xs text-muted">A name or MST match alone is not proof: both are public. Send the invite once you have confirmed through a channel only the owner controls.</p>
+      {msg && <p className="text-[#8a3f26]" role="alert">{msg}</p>}
+    </fieldset>
+  );
+}
+
 function Requests() {
   const sb = getSupabase()!;
   const qc = useQueryClient();
@@ -69,7 +118,7 @@ function Requests() {
         <ul className="divide-y divide-line/70">
           {rows.map((r) => (
             <li key={r.id}><button type="button" className={"w-full py-2.5 text-left text-sm " + (open === r.id ? "font-medium" : "")} onClick={() => { setOpen(r.id); setToken(null); setMsg(""); }} data-testid="admin-request-row">
-              {look.name(r.establishment_id)} <span className="text-xs text-muted">· {look.email(r.requester_id)} · {r.role} · {when(r.created_at)}</span> <Badge tone={r.status === "new" ? "warn" : "outline"}>{r.status}</Badge>
+              {look.name(r.establishment_id)} <span className="text-xs text-muted">· {r.full_name ?? look.email(r.requester_id)}{r.contact_phone ? ` · ${r.contact_phone}` : ""} · {r.role} · {when(r.created_at)}</span> <Badge tone={r.status === "new" ? "warn" : "outline"}>{r.status}</Badge>
             </button></li>
           ))}
         </ul>
@@ -77,7 +126,9 @@ function Requests() {
       {sel && (
         <section className={box + " space-y-3"} data-testid="admin-request-detail">
           <h3 className="font-display text-lg">Invitation request · {look.name(sel.establishment_id)}</h3>
-          <dl className="grid grid-cols-[120px_1fr] gap-y-1 text-sm"><dt className="text-muted">Requested by</dt><dd>{look.email(sel.requester_id)} (email{` `}verified)</dd><dt className="text-muted">Role</dt><dd>{sel.role}</dd><dt className="text-muted">Status</dt><dd>{sel.status}</dd></dl>
+          <dl className="grid grid-cols-[120px_1fr] gap-y-1 text-sm"><dt className="text-muted">Account</dt><dd>{look.email(sel.requester_id)} (email{` `}verified · the invite goes here)</dd><dt className="text-muted">Role</dt><dd>{sel.role}</dd><dt className="text-muted">Status</dt><dd>{sel.status}</dd></dl>
+          <RequestContact r={sel} />
+          {sel.status === "new" && <RequestChecklist key={sel.id + (sel.checks ?? []).join()} r={sel} />}
           {token ? <InviteLink token={token} onDone={() => setToken(null)} /> : sel.status === "new" && (
             <>
               <div><label className={label} htmlFor="ar-note">How you verified the owner (Admin only; required — also the decline reason shown to them)</label>

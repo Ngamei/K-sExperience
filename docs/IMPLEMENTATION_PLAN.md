@@ -98,3 +98,4 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] Blocked on PO (rule 8): SMS provider (PARTNER-02), email provider (PARTNER-03), K's Partner KYB + payments (PARTNER-05), partner terms copy (PARTNER-07)
 - [ ] Next build items: new-business registration (PARTNER-04), owner photo + dispute evidence uploads (PARTNER-06)
 - [x] PO approved the merge 2026-11-30; 0020 applies via `supabase-deploy.yml` (no new Auth redirect URL needed: sign-in returns via `/auth/callback/`)
+- [x] D100 request form (migration 0021): name + phone required, MST/licence/shop link/note optional; K's calls back within 2 working days; Admin checklist; copy no longer promises automatic email

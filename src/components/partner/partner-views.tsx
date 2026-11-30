@@ -14,7 +14,7 @@ import { Button } from "@/components/ui/button";
 import { fill } from "@/lib/i18n/partner-dict";
 import {
   acceptInvitation, addDisputeEvidence, getListing, listingHasOwner, markNotificationRead, myDisputes, myListings, myNotifications,
-  myRequests, openDispute, peekInvitation, publicPageHref, requestInvitation, searchListings,
+  myRequests, openDispute, peekInvitation, publicPageHref, requestInvitation, searchListings, type InvitationRequest, type RequestDetails,
 } from "@/lib/partner/api";
 import { card, errorText, field, label, PartnerGate, PartnerShell, Terms, usePartnerStrings } from "./partner-common";
 
@@ -104,7 +104,7 @@ export function PartnerJoin() {
   const id = useSearchParams().get("id");
   return (
     <PartnerShell title={id ? s.findBusiness : s.joinTitle} back={{ href: "/partner/", label: s.dashboard }}>
-      <PartnerGate next={id ? `/partner/join/?id=${encodeURIComponent(id)}` : "/partner/join/"}>{(user) => id ? <Claim id={id} userId={user.id} /> : <Find />}</PartnerGate>
+      <PartnerGate next={id ? `/partner/join/?id=${encodeURIComponent(id)}` : "/partner/join/"}>{(user) => id ? <Claim id={id} userId={user.id} email={user.email ?? ""} /> : <Find />}</PartnerGate>
     </PartnerShell>
   );
 }
@@ -133,7 +133,7 @@ function Find() {
   );
 }
 
-function Claim({ id, userId }: { id: string; userId: string }) {
+function Claim({ id, userId, email }: { id: string; userId: string; email: string }) {
   const s = usePartnerStrings();
   const sb = getSupabase()!;
   const qc = useQueryClient();
@@ -142,7 +142,7 @@ function Claim({ id, userId }: { id: string; userId: string }) {
   const disputes = useQuery({ queryKey: ["partner-disputes", userId], queryFn: () => myDisputes(sb, userId) });
   const requests = useQuery({ queryKey: ["partner-requests", userId], queryFn: () => myRequests(sb, userId) });
   const [role, setRole] = useState<"owner" | "manager">("owner");
-  const [terms, setTerms] = useState(false);
+  const [editing, setEditing] = useState(false);
   const [evidence, setEvidence] = useState("");
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState("");
@@ -175,20 +175,69 @@ function Claim({ id, userId }: { id: string; userId: string }) {
       </section>
     );
   }
-  if (pending) return <section className={card} data-testid="partner-request-sent">{head}<h2 className="font-display text-xl text-forest"><CheckCircle2 className="mr-1 inline size-5" />{s.requestSent}</h2><p className="mt-1 text-sm text-muted">{s.requestSentBody}</p></section>;
+  const sent = () => { setEditing(false); };
+  if (pending && pending.contact_phone && !editing) return (
+    <section className={card} data-testid="partner-request-sent">{head}<h2 className="font-display text-xl text-forest"><CheckCircle2 className="mr-1 inline size-5" />{s.requestSent}</h2><p className="mt-1 text-sm text-muted">{s.requestSentBody}</p>
+      <p className="mt-2 text-sm" data-testid="partner-request-contact">{pending.full_name} · {pending.contact_phone}{pending.contact_email ? ` · ${pending.contact_email}` : ""}</p>
+      <Button variant="outline" size="sm" className="mt-3" onClick={() => setEditing(true)} data-testid="partner-request-edit">{s.editDetails}</Button></section>
+  );
   return (
     <section className={card} data-testid="partner-claim">
       {head}
-      <h2 className="font-display text-xl text-forest">{fill(s.claimTitle, { name: listing.data.name })}</h2>
-      <div className="mt-3"><label className={label} htmlFor="pc-role">{s.role}</label>
-        <select id="pc-role" className={field + " max-w-xs"} value={role} onChange={(e) => setRole(e.target.value as "owner" | "manager")}><option value="owner">{s.owner}</option><option value="manager">{s.manager}</option></select></div>
-      <div className="mt-3"><Terms checked={terms} onChange={setTerms} /></div>
-      <Button className="mt-4" disabled={busy || !terms} onClick={() => run(() => requestInvitation(sb, id, role))} data-testid="partner-request-invite">{s.requestInvite}</Button>
+      <h2 className="font-display text-xl text-forest">{pending ? s.addDetailsTitle : fill(s.claimTitle, { name: listing.data.name })}</h2>
+      <RequestForm key={pending?.id ?? "new"} initial={pending ?? null} email={email} onSubmit={(r, d) => run(async () => { await requestInvitation(sb, id, r, d); sent(); })} busy={busy} />
       {msg && <p className="mt-2 text-sm text-[#8a3f26]" role="alert">{msg}</p>}
     </section>
   );
 }
 
+const PHONE_RE = /^\+?[0-9][0-9 .()-]{7,19}$/;
+const MST_RE = /^[0-9]{10}(-[0-9]{3})?$/;
+const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+/** D100 request form: name + phone required, everything else optional. K's calls or emails back to verify. */
+function RequestForm({ initial, email, onSubmit, busy }: { initial: InvitationRequest | null; email: string; busy: boolean; onSubmit: (role: "owner" | "manager", d: RequestDetails) => void }) {
+  const s = usePartnerStrings();
+  const [role, setRole] = useState<"owner" | "manager">(initial?.role === "manager" ? "manager" : "owner");
+  const [d, setD] = useState<RequestDetails>({
+    full_name: initial?.full_name ?? "", contact_phone: initial?.contact_phone ?? "", contact_email: initial?.contact_email ?? email,
+    call_time: initial?.call_time ?? "", mst: initial?.mst ?? "", licence_name: initial?.licence_name ?? "", shop_link: initial?.shop_link ?? "", note: initial?.note ?? "",
+  });
+  const [terms, setTerms] = useState(Boolean(initial));
+  const set = (k: keyof RequestDetails) => (e: { target: { value: string } }) => setD((x) => ({ ...x, [k]: e.target.value }));
+  const ce = (d.contact_email ?? "").trim().toLowerCase();
+  const mst = (d.mst ?? "").replace(/\s/g, "");
+  const link = (d.shop_link ?? "").trim();
+  const ok = d.full_name.trim().length >= 2 && PHONE_RE.test(d.contact_phone.trim()) && (!ce || EMAIL_RE.test(ce)) && (!mst || MST_RE.test(mst)) && (!link || /^https?:\/\//.test(link));
+  const input = (k: keyof RequestDetails, labelText: string, opts: { type?: string; hint?: string; required?: boolean; inputMode?: "tel" | "numeric" | "email" | "url"; placeholder?: string } = {}) => (
+    <div><label className={label} htmlFor={`pr-${k}`}>{labelText}{opts.required ? " *" : ""}</label>
+      <input id={`pr-${k}`} className={field} type={opts.type ?? "text"} inputMode={opts.inputMode} value={d[k] ?? ""} onChange={set(k)} placeholder={opts.placeholder} required={opts.required} data-testid={`pr-${k}`} />
+      {opts.hint && <p className="mt-1 text-xs text-muted">{opts.hint}</p>}</div>
+  );
+  return (
+    <form className="mt-3 space-y-4" data-testid="partner-request-form" onSubmit={(e) => { e.preventDefault(); if (ok && terms) onSubmit(role, { ...d, mst, contact_email: ce, shop_link: link }); }}>
+      <p className="text-sm text-muted">{initial && !initial.contact_phone ? s.addDetailsBody : s.requestForm}</p>
+      <fieldset className="space-y-3"><legend className="mb-1 font-medium">{s.aboutYou}</legend>
+        {input("full_name", s.fullName, { required: true })}
+        <div><label className={label} htmlFor="pc-role">{s.role} *</label>
+          <select id="pc-role" className={field + " max-w-xs"} value={role} onChange={(e) => setRole(e.target.value as "owner" | "manager")}><option value="owner">{s.owner}</option><option value="manager">{s.manager}</option></select></div>
+        {input("contact_phone", s.contactPhone, { required: true, type: "tel", inputMode: "tel", placeholder: "0901 234 567" })}
+        {input("contact_email", s.contactEmail, { type: "email", inputMode: "email" })}
+        <p className="text-xs text-muted" data-testid="partner-request-email-note">{ce && ce !== email.toLowerCase() ? fill(s.otherEmailWarn, { email }) : fill(s.accountEmailNote, { email })}</p>
+        {input("call_time", s.callTime, { hint: s.callTimeHint })}
+      </fieldset>
+      <fieldset className="space-y-3"><legend className="mb-1 font-medium">{s.aboutBusiness}</legend>
+        {input("mst", s.mst, { inputMode: "numeric", hint: s.mstHint })}
+        {input("licence_name", s.licenceName)}
+        {input("shop_link", s.shopLink, { type: "url", inputMode: "url", hint: s.shopLinkHint, placeholder: "https://" })}
+        <div><label className={label} htmlFor="pr-note">{s.requestNote}</label>
+          <textarea id="pr-note" className={field + " h-20 py-2"} value={d.note ?? ""} onChange={set("note")} maxLength={1000} data-testid="pr-note" /></div>
+      </fieldset>
+      {!initial && <Terms checked={terms} onChange={setTerms} />}
+      <Button type="submit" disabled={busy || !terms || !ok} data-testid="partner-request-invite">{initial ? s.saveDetails : s.requestInvite}</Button>
+    </form>
+  );
+}
 // ------------------------------------------------------------------ invitation (P1)
 export function PartnerInvite() {
   const s = usePartnerStrings();
