@@ -11,6 +11,7 @@ Audit 30 Nov §1: the Bến Thành office-lunch shortlist under 50k showed Bánh
 | 3 | e2e budget presets (updated) | ✅ every option is in budget or flagged once (no duplicate price caution) |
 | 4 | Phone check (Pixel 7, 11:15 Monday, office lunch + Under 50k) | Hủ tiếu Quốc Ký 25.000–50.000₫ · ✓ within your budget · open at 12:00; Bánh Mì Huỳnh Hoa 38.000–78.000₫ and Cơm tấm 86 35.000–55.000₫ → Confirm first: price (range goes over your budget) |
 | 5 | Lint | ✅ 0 warnings (the audit's warning: unused `food` in `scripts/neighbourhood-coverage.ts`, removed) |
+| 6b | CI `e2e (auth)` [mobile] "delete their account" timed out: "DELETE" typed before hydration was lost, button stayed disabled (test race, not this change) | ✅ test now retypes until the button enables; 10/10 locally (`--repeat-each 5`, desktop + mobile) |
 | 6 | `npm run qa` | ✅ typecheck · lint · **291** unit/integration · build · e2e **143** + 1 skipped · auth e2e **80** · modules e2e **70** |
 
 ## Foody venue import CC-FOODY-001 — D113 (2026-11-30, branch `claude/loving-bohr-8an5xz` from `main` @ `a86cd57`)
