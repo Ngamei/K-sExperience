@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { PROVINCES_WITHOUT_DISHES, enableSamples, stubCommonsPhotos } from "./helpers";
+import { PROVINCES_WITHOUT_DISHES, dishWithoutVenueOrTerm, enableSamples, stubCommonsPhotos } from "./helpers";
 
 test("Vietnamese localisation", async ({ page }) => {
   await page.goto("/settings/");
@@ -29,9 +29,10 @@ test("a dish with researched venues lists at least 5, each with a Google Maps li
 });
 
 test("every dish offers a Google Maps search for HCMC, even without listed venues", async ({ page }) => {
-  await page.goto("/dishes/thang-co/");
+  const dish = dishWithoutVenueOrTerm(); // data-driven: dishes gain venues with every import
+  await page.goto(`/dishes/${dish.id}/`);
   await expect(page.getByTestId("none-found")).toBeVisible();
-  await expect(page.getByTestId("google-maps-search")).toHaveAttribute("href", /query=Th%E1%BA%AFng%20c%E1%BB%91%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh/);
+  await expect(page.getByTestId("google-maps-search")).toHaveAttribute("href", `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${dish.nameVi}, Hồ Chí Minh`)}`);
 });
 
 test("dish page: copy dish name and browse more dishes from its origin province", async ({ page, context }) => {
