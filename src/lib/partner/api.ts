@@ -13,7 +13,14 @@ export interface ContactStatus { email_confirmed: boolean; phone_confirmed: bool
 export interface PartnerListing { establishment_id: string; name: string; address: string; role: "owner" | "manager"; has_draft: boolean; published_at: string | null; hidden: boolean; experiences: string[] }
 export interface ListingSummary { id: string; name: string; address: string; neighbourhood: string; venue_type: string; is_sample?: boolean }
 export interface Invitation { status: "valid" | "invalid" | "revoked" | "used" | "expired"; establishment_id?: string; establishment_name?: string; role?: string; expires_at?: string; email_matches?: boolean; email_hint?: string }
-export interface InvitationRequest { id: string; establishment_id: string; requester_id: string; role: string; status: "new" | "invited" | "declined" | "cancelled"; decline_reason: string | null; created_at: string; decided_at: string | null }
+/** D100: what the requester filled in so K's can call or email them back. Name + phone are required; the rest optional. */
+export interface RequestDetails { full_name: string; contact_phone: string; contact_email?: string; call_time?: string; mst?: string; licence_name?: string; shop_link?: string; note?: string }
+export const REQUEST_CHECKS = ["contacted", "own_channel", "mst_match", "name_match"] as const;
+export type RequestCheck = (typeof REQUEST_CHECKS)[number];
+export interface InvitationRequest {
+  id: string; establishment_id: string; requester_id: string; role: string; status: "new" | "invited" | "declined" | "cancelled"; decline_reason: string | null; created_at: string; decided_at: string | null;
+  full_name: string | null; contact_phone: string | null; contact_email: string | null; call_time: string | null; mst: string | null; licence_name: string | null; shop_link: string | null; note: string | null; checks: RequestCheck[] | null;
+}
 export interface PartnerNotification { id: string; establishment_id: string | null; kind: string; payload: Record<string, unknown>; created_at: string; read_at: string | null }
 export interface Transfer { id: string; establishment_id: string; from_user: string; new_owner_email: string; reason: string | null; status: "pending" | "invited" | "declined" | "cancelled" | "completed"; decision_reason: string | null; created_at: string }
 export interface Dispute { id: string; establishment_id: string; claimant_id: string; role: string; evidence: string; status: "open" | "more-evidence" | "claimant" | "current-owner"; decision_reason: string | null; created_at: string }
@@ -49,8 +56,9 @@ export async function listingHasOwner(sb: SupabaseClient, id: string): Promise<b
   const { data, error } = await sb.rpc("listing_has_owner", { est: id }); fail(error);
   return Boolean(data);
 }
-export async function requestInvitation(sb: SupabaseClient, id: string, role: "owner" | "manager"): Promise<string> {
-  const { data, error } = await sb.rpc("request_partner_invitation", { est: id, req_role: role }); fail(error);
+export async function requestInvitation(sb: SupabaseClient, id: string, role: "owner" | "manager", details: RequestDetails): Promise<string> {
+  const clean = Object.fromEntries(Object.entries(details).map(([k, v]) => [k, typeof v === "string" ? v.trim() : v]).filter(([, v]) => v));
+  const { data, error } = await sb.rpc("request_partner_invitation", { est: id, req_role: role, details: clean }); fail(error);
   return data as string;
 }
 export async function myRequests(sb: SupabaseClient, userId: string): Promise<InvitationRequest[]> {
@@ -115,6 +123,9 @@ export async function myDisputes(sb: SupabaseClient, userId: string): Promise<Di
 export async function adminRequests(sb: SupabaseClient): Promise<InvitationRequest[]> {
   const { data, error } = await sb.from("partner_invitation_requests").select("*").order("created_at", { ascending: false }).limit(100); fail(error);
   return (data ?? []) as InvitationRequest[];
+}
+export async function setRequestChecks(sb: SupabaseClient, requestId: string, done: RequestCheck[]) {
+  const { error } = await sb.rpc("set_partner_request_checks", { req: requestId, done }); fail(error);
 }
 export async function declineRequest(sb: SupabaseClient, requestId: string, reason: string) {
   const { error } = await sb.rpc("decline_partner_invitation_request", { req: requestId, reason }); fail(error);

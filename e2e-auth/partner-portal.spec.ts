@@ -1,7 +1,7 @@
 /**
  * D99 — Partner Portal end to end, in Supabase mode against the mock (mock-supabase.mjs emulates the 0020 rules; the
  * real RLS + SECURITY DEFINER functions are tested in PostgreSQL by `npm run test:db`).
- * Flow 1: claim a K's-managed listing → Admin verifies and invites → owner accepts. Flow 2/4: edit, publish directly,
+ * Flow 1: claim a K's-managed listing with the D100 contact form → Admin calls back, ticks the checks, invites → owner accepts. Flow 2/4: edit, publish directly,
  * public page shows the owner's update separately. Admin removes the update; partner access never opens Admin.
  */
 import { expect, test, type Browser, type Page } from "@playwright/test";
@@ -34,9 +34,27 @@ test("owner claims, Admin invites, owner publishes; the public page shows the up
   await expect(owner.getByTestId("profile-management")).toHaveAttribute("data-management", "platform");
   await owner.getByTestId("action-claim").click();
   await expect(owner).toHaveURL(/\/partner\/join\/\?id=pho-hoa-pasteur/);
-  // Steps 7 → 11: role + partner terms, then ask for an invitation
-  await expect(owner.getByTestId("partner-request-invite")).toBeDisabled();
+  // Steps 7 → 11 (D100 form): name + phone required, the rest optional; partner terms; then ask for an invitation
+  await expect(owner.getByTestId("pr-contact_email")).toHaveValue(ownerEmail);
   await owner.getByTestId("partner-terms").check();
+  await expect(owner.getByTestId("partner-request-invite")).toBeDisabled();
+  await owner.getByTestId("pr-full_name").fill("Nguyễn Văn A");
+  await owner.getByTestId("pr-contact_phone").fill("0901 234 567");
+  await owner.getByTestId("pr-mst").fill("12AB");
+  await expect(owner.getByTestId("partner-request-invite")).toBeDisabled();
+  await owner.getByTestId("pr-mst").fill("0312345678");
+  await owner.getByTestId("pr-contact_email").fill("shop@example.com");
+  await expect(owner.getByTestId("partner-request-email-note")).toContainText(ownerEmail);
+  await owner.getByTestId("pr-call_time").fill("after 2 pm");
+  await owner.getByTestId("pr-shop_link").fill("https://facebook.com/phohoapasteur");
+  await owner.getByTestId("partner-request-invite").click();
+  await expect(owner.getByTestId("partner-request-sent")).toBeVisible();
+  await expect(owner.getByTestId("partner-request-sent")).toContainText("2 working days");
+  await expect(owner.getByTestId("partner-request-sent")).not.toContainText("to your email");
+  await expect(owner.getByTestId("partner-request-contact")).toContainText("0901 234 567");
+  // They can add more later; the same open request is updated
+  await owner.getByTestId("partner-request-edit").click();
+  await owner.getByTestId("pr-licence_name").fill("Hộ kinh doanh Phở Hòa");
   await owner.getByTestId("partner-request-invite").click();
   await expect(owner.getByTestId("partner-request-sent")).toBeVisible();
 
@@ -50,7 +68,16 @@ test("owner claims, Admin invites, owner publishes; the public page shows the up
   await mock(`/__role?email=${encodeURIComponent(adminEmail)}&role=admin`);
   await admin.goto("/admin/#partners");
   await expect(admin.getByTestId("admin-partners-requests")).toBeVisible();
+  await expect(admin.getByTestId("admin-request-row")).toHaveCount(1);
   await admin.getByTestId("admin-request-row").first().click();
+  const contact = admin.getByTestId("admin-request-contact");
+  await expect(contact).toContainText("Nguyễn Văn A");
+  await expect(contact).toContainText("0312345678");
+  await expect(contact).toContainText("Hộ kinh doanh Phở Hòa");
+  await expect(admin.getByTestId("admin-request-call")).toHaveAttribute("href", "tel:0901234567");
+  await admin.getByTestId("admin-check-contacted").check();
+  await admin.getByTestId("admin-check-own_channel").check();
+  await expect.poll(async () => (await (await mock("/__partner")).json()).requests[0].checks).toEqual(["contacted", "own_channel"]);
   await admin.locator("#ar-note").fill("Called the number on the venue's own sign on 4 Dec; owner confirmed this email.");
   await admin.getByTestId("admin-request-invite").click();
   const inviteUrl = await admin.getByTestId("admin-invite-url").inputValue();
