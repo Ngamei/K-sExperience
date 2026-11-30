@@ -32,3 +32,7 @@
 
 - The content is acceptable under D79. **Close PR #16** (it cannot merge: batch-id clash + stale generated files) and **re-import its two inbox files as new batches on current `main`** — `PO-GMAPS-004` (15 venues) and `PO-GMAPS-005` (7 venues): `npm run intake -- research-exchange/inbox/PO-GMAPS-004.json --apply`, same for 005, then the usual generators and `npm run qa`. Expected: +22 venues, +22 `source-listed` links, 0 prices, no pilot impact.
 - This is a data change to `main` (a production deploy), so it waits for the PO's go-ahead; it is not pilot work (that is `docs/PILOT_READINESS.md`).
+
+## Outcome (2026-11-30)
+
+PR #16 was closed automatically when #28 merged (its description said "close #16", which GitHub treats as a closing keyword — an unintended side effect). On the PO's go-ahead the two inbox files were re-imported on `main` @ `48f4508` as **PO-GMAPS-004** (15 records) and **PO-GMAPS-005** (7): 22/22 accepted → **18 new venues + 22 dish links**. Four records matched venues added to `main` since the dry run (toplist.vn import, #26): the importer added their dish links and left the venue records unchanged (verified field by field).

@@ -1003,8 +1003,6 @@
             "day-spa",
             "hotel-spa",
             "head-spa",
-            "nail-salon",
-            "hair-salon",
             "wellness-centre"
           ]
         },
@@ -1018,6 +1016,35 @@
         },
         {
           "id": "shower",
+          "kind": "boolean"
+        }
+      ]
+    },
+    "beauty": {
+      "implemented": false,
+      "categories": [
+        "nails",
+        "hair",
+        "lash-brow"
+      ],
+      "pricingUnits": [
+        "session",
+        "package"
+      ],
+      "itemIds": [],
+      "itemAttributes": [],
+      "establishmentAttributes": [
+        {
+          "id": "beautyTypes",
+          "kind": "list",
+          "options": [
+            "nail-salon",
+            "hair-salon",
+            "lash-brow"
+          ]
+        },
+        {
+          "id": "walkIn",
           "kind": "boolean"
         }
       ]
