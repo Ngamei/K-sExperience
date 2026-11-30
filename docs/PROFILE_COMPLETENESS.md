@@ -4,23 +4,23 @@ Generated 2026-11-30 by `npm run data:profile-completeness` from the canonical d
 
 **Targets** are the PO's proposed launch quality standard (2026-11-28) — target coverage, not measured coverage. **Current** is measured from the records; a field counts only if the record carries it. Real records only (no samples). ✅ meets target · 🟡 at least half way · 🔴 below half.
 
-**703 real establishments** (Food 651 · Coffee 9 · Bars 30 · Spa 6 · Sport 7). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 2; checked in the last 90 days: 100 %.
+**721 real establishments** (Food 669 · Coffee 9 · Bars 30 · Spa 6 · Sport 7). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 2; checked in the last 90 days: 100 %.
 
 ## Overall vs launch standard
 
 | Field | Target | Current | Count | |
 | --- | --- | --- | --- | --- |
-| Business name & category | 100 % | 100 % | 703/703 | ✅ |
-| Verified address | 100 % | 99.6 % | 700/703 | 🟡 |
-| Validated location | 100 % | 30 % | 211/703 | 🔴 |
-| Operating status | 90 % | 36.1 % | 254/703 | 🔴 |
-| Phone or contact channel | 85 % | 2.6 % | 18/703 | 🔴 |
-| Opening hours | 80 % | 35 % | 246/703 | 🔴 |
-| Menu or service list | 80 % | 0 % | 0/703 | 🔴 |
-| Published prices | 70 % | 3.8 % | 27/703 | 🔴 |
-| Actual business photography | 50 % | 0.1 % | 1/703 | 🔴 |
-| ↳ of which phone number | — | 2.6 % | 18/703 | |
-| Source freshness (≤ 90 days) | — | 100 % | 703/703 | |
+| Business name & category | 100 % | 100 % | 721/721 | ✅ |
+| Verified address | 100 % | 99.6 % | 718/721 | 🟡 |
+| Validated location | 100 % | 31.8 % | 229/721 | 🔴 |
+| Operating status | 90 % | 35.2 % | 254/721 | 🔴 |
+| Phone or contact channel | 85 % | 2.5 % | 18/721 | 🔴 |
+| Opening hours | 80 % | 34.1 % | 246/721 | 🔴 |
+| Menu or service list | 80 % | 0 % | 0/721 | 🔴 |
+| Published prices | 70 % | 3.7 % | 27/721 | 🔴 |
+| Actual business photography | 50 % | 0.1 % | 1/721 | 🔴 |
+| ↳ of which phone number | — | 2.5 % | 18/721 | |
+| Source freshness (≤ 90 days) | — | 100 % | 721/721 | |
 
 ## By research area
 
@@ -30,11 +30,11 @@ Areas follow the PO's research split. An establishment is counted in the first a
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Thảo Điền & An Phú | ChatGPT | 11 | 0 | 100 % | 100 % | 36.4 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Sala & Thủ Thiêm | ChatGPT | 2 | 0 | 100 % | 100 % | 50 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| Q7 & Phú Mỹ Hưng | ChatGPT | 38 | 0 | 100 % | 100 % | 26.3 % | 31.6 % | 0 % | 31.6 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| Q7 & Phú Mỹ Hưng | ChatGPT | 43 | 0 | 100 % | 100 % | 34.9 % | 27.9 % | 0 % | 27.9 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Q1 & Q3 | Claude Code | 186 | 0 | 100 % | 100 % | 24.7 % | 45.2 % | 8.1 % | 42.5 % | 0 % | 12.4 % | 0.5 % | 8.1 % | 100 % |
 | Phú Nhuận & Bình Thạnh | Claude Code | 48 | 0 | 100 % | 100 % | 4.2 % | 50 % | 6.3 % | 45.8 % | 0 % | 8.3 % | 0 % | 6.3 % | 100 % |
 | Other districts | unassigned | 288 | 0 | 100 % | 100 % | 12.8 % | 46.2 % | 0 % | 46.2 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| District not in address | unassigned | 130 | 0 | 100 % | 97.7 % | 85.4 % | 0.8 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| District not in address | unassigned | 143 | 0 | 100 % | 97.9 % | 86.7 % | 0.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 
 Columns: Name = Business name & category (target 100 %) · Address = Verified address (target 100 %) · Pin = Validated location (target 100 %) · Status = Operating status (target 90 %) · Contact = Phone or contact channel (target 85 %) · Hours = Opening hours (target 80 %) · Menu = Menu or service list (target 80 %) · Prices = Published prices (target 70 %) · Photo = Actual business photography (target 50 %).
 
@@ -42,7 +42,7 @@ Columns: Name = Business name & category (target 100 %) · Address = Verified ad
 
 | Experience | Profiles | Launch-ready | Name | Address | Pin | Status | Contact | Hours | Menu | Prices | Photo |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| food | 651 | 0 | 100 % | 99.5 % | 29.5 % | 38.7 % | 2.8 % | 37.8 % | 0 % | 4.1 % | 0.2 % |
+| food | 669 | 0 | 100 % | 99.6 % | 31.4 % | 37.7 % | 2.7 % | 36.8 % | 0 % | 4 % | 0.1 % |
 | coffee | 9 | 0 | 100 % | 100 % | 33.3 % | 11.1 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | bars | 30 | 0 | 100 % | 100 % | 46.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | spa | 6 | 0 | 100 % | 100 % | 0 % | 16.7 % | 0 % | 0 % | 0 % | 0 % | 0 % |
@@ -89,7 +89,7 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Pasteur Street Craft Beer – Metropole (`pasteur-street-craft-beer-metropole-20-nguyen-thien-thanh`) | bars | 1 | location, status, contact, hours, menu, prices |
 | Pasteur Street Craft Beer – Sala (`pasteur-street-craft-beer-sala-74-nguyen-co-thach`) | bars | 1 | status, contact, hours, menu, prices |
 
-### Q7 & Phú Mỹ Hưng — ChatGPT (38 profiles missing fields)
+### Q7 & Phú Mỹ Hưng — ChatGPT (43 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |
@@ -114,15 +114,15 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |
 | Le Spa des Artistes by L'Apothiquaire (Hôtel des Arts Saigon) (`le-spa-des-artistes`) | spa | 4 | location, status, contact, hours, menu, prices |
+| Góc Huế – Kỳ Đồng (`goc-hue-ky-dong-41-ky-dong`) | food | 3 | location, status, contact, hours, menu, prices |
 | Gym One Pickleball (`gym-one-pickleball-le-quy-don`) | sport | 3 | location, status, contact, hours, menu, prices |
 | La Maison de L'Apothiquaire (`la-maison-de-lapothiquaire-truong-dinh`) | spa | 3 | location, status, contact, hours, menu, prices |
+| Bánh Bèo Huế O Trinh (`banh-beo-hue-o-trinh-126-bui-thi-xuan`) | food | 2 | location, status, contact, hours, menu, prices |
 | Bún riêu cua ốc Cô Thủy (`bun-rieu-cua-oc-co-thuy-287-66-nguyen-dinh-chieu`) | food | 2 | location, status, contact, hours, menu, prices |
-| Góc Huế – Kỳ Đồng (`goc-hue-ky-dong-41-ky-dong`) | food | 2 | location, status, contact, hours, menu, prices |
 | Góc Huế – Nguyễn Thái Bình (`goc-hue-nguyen-thai-binh-155-nguyen-thai-binh`) | food | 2 | location, status, contact, hours, menu, prices |
 | Okkio Caffe (Lê Lợi) (`okkio-caffe-le-loi`) | coffee | 2 | status, contact, hours, menu, prices |
 | Phở Minh (`pho-minh-63-6-pasteur`) | food | 2 | location, menu |
 | An Miên Spa (`an-mien-spa-dinh-tien-hoang`) | spa | 1 | location, status, contact, hours, menu, prices |
-| Bánh Bèo Huế O Trinh (`banh-beo-hue-o-trinh-126-bui-thi-xuan`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Bèo Huế Thùy Linh (`banh-beo-hue-thuy-linh-209-le-van-sy`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Bèo Xíu (`banh-beo-xiu-284-le-van-sy`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh canh Trảng Bàng Ba Xi (`banh-canh-trang-bang-ba-xi-135-vo-van-tan`) | food | 1 | location, status, contact, hours, menu, prices |

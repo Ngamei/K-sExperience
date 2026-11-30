@@ -1,5 +1,16 @@
 # QA report
 
+## PR #16 venues re-imported as PO-GMAPS-004 / 005 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `48f4508`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run intake -- research-exchange/inbox/PO-GMAPS-004.json` / `-005.json` (dry run, then `--apply`) | ✅ 15 + 7 accepted, 0 rejected; backup + audit written |
+| 2 | Before/after on `data/` | **+18 venues, +22 links, 0 ids lost**; 4 records matched venues already on `main` (added by #26) → link added, venue record unchanged field by field |
+| 3 | Generators | seed (669 venues, 680 links) · data report · coverage · what-to-eat · neighbourhoods · food coverage (0 = 99, 1–4 = 45, 5+ = 37, reconciled) · gaps · profile completeness · pilot (unchanged: District 1 3 / 43, Thảo Điền 0 / 3) · exchange export |
+| 4 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning) · 268 unit/integration (incl. data integrity: HCMC boundary, evidence rules, reports current) · build · e2e 141 + 1 skipped · auth e2e 78 · modules e2e 66 |
+| 5 | `npm run test:db` | ✅ ALL DB TESTS PASSED (seed parity incl.) |
+
+
 ## Sprint 5 stream E — user-research kit (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `d87e099`)
 
 | # | Check | Result |
