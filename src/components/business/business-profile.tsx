@@ -6,7 +6,7 @@
  */
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft, BadgeCheck, Bookmark, Images, Check, Clock, ExternalLink, Globe, Lock, MapPin, Navigation, Phone, Share2, Store, TriangleAlert } from "lucide-react";
+import { ArrowLeft, BadgeCheck, Bookmark, Images, Check, Clock, ExternalLink, Globe, Lock, MapPin, Navigation, Phone, Store, TriangleAlert } from "lucide-react";
 import { loc, themeVars } from "@/experiences/registry";
 import { BUSINESS_TYPE_DEFS, formatVnd, priceAccess, type BusinessProfileModel, type BusinessTypeDef, type ProfileOffering } from "@/lib/business/profile";
 import { businessDict, type BusinessStrings } from "@/lib/i18n/business-dict";
@@ -15,6 +15,7 @@ import { useT } from "@/lib/i18n/use-t";
 import { COPY } from "@/engine/copy";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ShareButton } from "@/components/ui/share-button";
 import { SampleBadge, StatusDot } from "@/components/food/badges";
 import { useAuth } from "@/components/shell/auth-provider";
 import { useVenuePhotos } from "./venue-photos";
@@ -175,15 +176,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
   const overlay = usePartnerPublication(researched.isSample ? null : researched.id);
   const m = applyPartnerOverlay(researched, overlay);
   const def = BUSINESS_TYPE_DEFS[m.type];
-  const [shared, setShared] = useState(false);
   const open = isOpenAt(m.hours, new Date());
-  const share = async () => {
-    const url = window.location.href;
-    try {
-      if (navigator.share) await navigator.share({ title: m.name, url });
-      else { await navigator.clipboard.writeText(url); setShared(true); setTimeout(() => setShared(false), 2500); }
-    } catch { /* user cancelled */ }
-  };
   const action = "h-11 justify-center rounded-xl";
   return (
     <article className="mx-auto max-w-4xl space-y-5 px-4 py-6 md:px-6 md:py-10" style={themeVars(def.experience) as React.CSSProperties} data-testid={testid} data-business-type={m.type}>
@@ -233,7 +226,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
           {m.isSample ? <Button variant="subtle" className={action} disabled><Navigation /> {s.directions}</Button>
             : <Button asChild variant="subtle" className={action}><a href={m.mapsUrl} target="_blank" rel="noreferrer" data-testid={actions.mapsTestId ?? "action-directions"}><Navigation /> {s.directions}</a></Button>}
           <Button variant={actions.saved ? "primary" : "subtle"} className={action} onClick={actions.onSave} aria-pressed={actions.saved} disabled={m.isSample} data-testid={actions.saveTestId}><Bookmark className={actions.saved ? "fill-current" : ""} /> {actions.saved ? s.saved : s.save}</Button>
-          <Button variant="subtle" className={action} onClick={share} data-testid="action-share"><Share2 /> {shared ? s.copied : s.share}</Button>
+          <ShareButton title={m.name} variant="subtle" className={action} />
         </div>
         {m.links && m.links.length > 0 && (
           <div className="flex flex-wrap gap-2" data-testid="profile-links">{m.links.map((l) => <Button key={l.url} asChild variant="outline" size="sm"><a href={l.url} target="_blank" rel="noreferrer"><ExternalLink /> {l.label}</a></Button>)}</div>
