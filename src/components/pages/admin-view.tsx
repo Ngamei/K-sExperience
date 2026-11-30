@@ -1,5 +1,5 @@
 "use client";
-import { Activity, BookOpen, Handshake, Building2, ClipboardList, CreditCard, Download, FileUp, Flag, FlaskConical, LayoutDashboard, LogOut, Salad, ShieldAlert, ShieldCheck, Tags, Users } from "lucide-react";
+import { Activity, BookOpen, Handshake, LayoutGrid, Building2, ClipboardList, CreditCard, Download, FileUp, Flag, FlaskConical, LayoutDashboard, LogOut, Salad, ShieldAlert, ShieldCheck, Tags, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
@@ -22,7 +22,8 @@ import { DishEditor, EvidenceEditor, RestaurantEditor, field, label, type Saver 
 import { ModuleAdmin, type ModuleTab } from "@/components/admin/module-admin";
 import { ReportsQueue } from "@/components/admin/reports-queue";
 import { PartnersAdmin, type PartnersTab } from "@/components/admin/partners-admin";
-import { EXPERIENCES, isSelectable, loc, type ExperienceId } from "@/experiences/registry";
+import { EXPERIENCES, isSelectable, loc, themeVars, type ExperienceId } from "@/experiences/registry";
+import { NAV_ICONS } from "@/components/shell/icons";
 import { adminAllowed, adminGate, canEdit, canManageMembers, localAdminAllowed, STAFF_ROLE_LABELS, STAFF_ROLES, type AdminGate, type StaffRole } from "@/lib/admin/access";
 import { annualSavingsPct, B2B_PLANS, LIMITS, PLANS, projectRevenue, TIERS, usd, type Tier } from "@/lib/membership/plans";
 import { DEV_DATA } from "@/lib/env";
@@ -73,7 +74,8 @@ export function AdminView() {
   // The open module lives in the URL hash (#catalogue …): deep-linkable, back button works, prerender = Overview.
   const section = useSyncExternalStore(subscribeHash, sectionFromHash, () => "overview" as SectionId);
   const [tabs, setTabs] = useState<Partial<Record<SectionId, string>>>({});
-  const [mode, setMode] = useState<ExperienceId>("food");
+  // D111 (PO-approved option C): one experience choice for the whole Admin; "all" = cross-experience summary.
+  const [mode, setMode] = useState<ExperienceId | "all">("all");
   const [user, setUser] = useState<User | null>(null);
   const [role, setRole] = useState<StaffRole | null>(null);
   const [email, setEmail] = useState("");
@@ -169,39 +171,52 @@ export function AdminView() {
   const sec = SECTIONS.find((x) => x.id === section)!;
   const tab = tabs[section] ?? sec.tabs?.[0]?.id;
   const usesModes = Boolean(sec.module);
-  const moduleMode = usesModes && mode !== "food";
+  // Editors need one experience: "All" falls back to Vietnamese Food there (and the top bar says so).
+  const effective: ExperienceId = mode === "all" ? "food" : mode;
+  const moduleMode = usesModes && effective !== "food";
+  const foodOnly = section === "nutrition";
+  const expName = (id: ExperienceId | "all") => (id === "all" ? "All experiences" : loc(EXPERIENCES.find((e) => e.id === id)!.name, "en"));
+  const shownFor: ExperienceId | "all" = usesModes ? effective : foodOnly ? "food" : mode;
   return (
-    <div className="mx-auto max-w-7xl space-y-6 px-4 py-6 md:px-6 md:py-10" data-testid="admin" data-section={section}>
+    <div className="mx-auto max-w-7xl space-y-5 px-4 py-6 md:px-6 md:py-10" data-testid="admin" data-section={section} data-experience={mode}>
       {header}
-      <div className="grid gap-6 md:grid-cols-[230px_minmax(0,1fr)]">
-        <nav aria-label="Admin modules" className="no-scrollbar -mx-4 flex gap-2 overflow-x-auto px-4 md:mx-0 md:flex-col md:gap-0.5 md:overflow-visible md:px-0" data-testid="admin-nav">
-          {SECTIONS.map((x) => (
-            <button key={x.id} type="button" onClick={() => setSection(x.id)} aria-current={section === x.id ? "page" : undefined} data-testid={`admin-section-${x.id}`}
-              className={cn("flex shrink-0 items-center gap-2 rounded-full px-3 py-2 text-left text-sm transition-colors md:rounded-xl",
-                section === x.id ? "bg-forest text-ivory" : "bg-paper text-charcoal hover:bg-ivory-deep md:bg-transparent")}>
-              <x.icon className="size-4 shrink-0" aria-hidden /> <span className="whitespace-nowrap">{x.label}</span>
-            </button>
-          ))}
+      <div className="grid overflow-hidden rounded-3xl border border-line bg-paper md:grid-cols-[84px_240px_minmax(0,1fr)]" style={themeVars(effective) as React.CSSProperties}>
+        <ExperienceBar mode={mode} setMode={(m) => { setMode(m); if (section === "nutrition" && m !== "all" && m !== "food") setSection("overview"); }} />
+        <nav aria-label="Admin modules" className="no-scrollbar flex gap-1 overflow-x-auto border-b border-line bg-ivory/60 p-2 md:flex-col md:gap-0.5 md:overflow-visible md:border-b-0 md:border-r md:p-3" data-testid="admin-nav">
+          <p className="hidden items-center gap-2 px-2 pb-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted md:flex" data-testid="admin-nav-heading">
+            <span className="size-2 rounded-full bg-forest" aria-hidden /> {expName(mode)}
+          </p>
+          {SECTIONS.map((x) => {
+            const disabled = x.id === "nutrition" && mode !== "all" && mode !== "food";
+            const scope = x.module ? "" : x.id === "nutrition" ? "Food" : ["partners", "reports"].includes(x.id) ? "" : "shared";
+            return (
+              <button key={x.id} type="button" onClick={() => setSection(x.id)} disabled={disabled} aria-current={section === x.id ? "page" : undefined} data-testid={`admin-section-${x.id}`}
+                title={disabled ? "Vietnamese Food only" : undefined}
+                className={cn("flex shrink-0 items-center justify-between gap-2 rounded-xl px-3 py-2 text-left text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-40",
+                  section === x.id ? "bg-sage-soft text-forest" : "text-charcoal hover:bg-ivory-deep")}>
+                <span className="flex items-center gap-2.5"><x.icon className="size-[18px] shrink-0" aria-hidden /> <span className="whitespace-nowrap">{x.label}</span></span>
+                {scope && <span className="hidden text-[10.5px] font-normal text-muted md:inline">{scope}</span>}
+              </button>
+            );
+          })}
         </nav>
-        <main className="min-w-0 space-y-4">
-          <h2 className="font-display text-3xl text-forest">{sec.label}</h2>
-          {usesModes && (
-            <div className="flex flex-wrap items-center gap-2" data-testid="admin-modes" aria-label="Experience mode">
-              <span className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">Experience</span>
-              {EXPERIENCES.filter((e) => e.implemented).map((e) => (
-                <Chip key={e.id} active={mode === e.id} onClick={() => setMode(e.id)} data-testid={`admin-mode-${e.id}`}>
-                  {loc(e.name, "en")}{e.id !== "food" && !isSelectable(e) ? " · hidden" : ""}
-                </Chip>
-              ))}
+        <main className="min-w-0 bg-ivory/40">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line bg-paper px-4 py-3" data-testid="admin-topbar">
+            <div className="min-w-0">
+              <p className="text-xs text-muted" data-testid="admin-context">{expName(shownFor)} › {sec.label}</p>
+              <h2 className="font-display text-2xl text-forest">{sec.label}</h2>
             </div>
-          )}
-          {moduleMode ? <ModuleAdmin key={`${mode}-${sec.module}`} id={mode} canPersist={canPersist} inHcmc={inHcmc} tab={sec.module} /> : <>
+            <ExperienceStatus id={shownFor} />
+          </div>
+          {mode === "all" && usesModes && <p className="mx-4 mt-3 rounded-xl bg-sage-soft/60 px-3 py-2 text-xs text-forest" data-testid="admin-all-fallback">All experiences is selected, so this editor shows Vietnamese Food. Pick another experience in the bar on the left to edit it.</p>}
+          <div className="space-y-4 p-4">
+          {moduleMode ? <ModuleAdmin key={`${effective}-${sec.module}`} id={effective} canPersist={canPersist} inHcmc={inHcmc} tab={sec.module} /> : <>
             {sec.tabs && sec.tabs.length > 1 && (
               <nav className="no-scrollbar flex gap-2 overflow-x-auto" aria-label={`${sec.label} views`}>
                 {sec.tabs.map((x) => <Chip key={x.id} active={tab === x.id} onClick={() => setTabs({ ...tabs, [section]: x.id })} data-testid={`admin-tab-${x.id}`}>{x.label}</Chip>)}
               </nav>
             )}
-            {section === "overview" && <Overview />}
+            {section === "overview" && (mode === "all" ? <AllOverview onPick={setMode} /> : mode === "food" ? <Overview /> : <ModuleOverview id={mode} />)}
             {tab === "dishes" && <DishEditor onSave={onSave} canPersist={canPersist} />}
             {tab === "photos" && <Photos canPersist={canPersist} />}
             {tab === "establishments" && <RestaurantEditor onSave={onSave} canPersist={canPersist} inHcmc={inHcmc} />}
@@ -218,9 +233,109 @@ export function AdminView() {
             {section === "system" && <SystemHealth gate={gate} source={source ?? "local"} role={role} user={user} />}
             {tab === "audit" && <Audit enabled={Boolean(sb && role)} />}
           </>}
+          </div>
         </main>
       </div>
     </div>
+  );
+}
+
+/** D111 · Option C: the experience icon bar. Each icon shows its number of places (terracotta 0 = none yet). */
+function ExperienceBar({ mode, setMode }: { mode: ExperienceId | "all"; setMode: (m: ExperienceId | "all") => void }) {
+  const { rows, unique } = usePlatformStats();
+  const places = (id: string) => rows.find((r) => r.id === id)?.stats?.establishments;
+  const mods = EXPERIENCES.filter((e) => e.implemented);
+  const btn = (id: ExperienceId | "all", label: string, Icon: React.ComponentType<{ className?: string }>, count: number | null | undefined, hidden?: boolean) => (
+    <button key={id} type="button" onClick={() => setMode(id)} aria-pressed={mode === id} data-testid={`admin-mode-${id}`} title={label}
+      style={id === "all" ? undefined : (themeVars(id) as React.CSSProperties)}
+      className={cn("relative grid w-[72px] shrink-0 justify-items-center gap-1 rounded-xl px-1 py-2 text-[10.5px] font-medium leading-tight transition-colors",
+        mode === id ? "bg-sage-soft text-forest" : "text-charcoal hover:bg-ivory-deep")}>
+      {count !== undefined && count !== null && <span className={cn("absolute right-1.5 top-1 text-[9.5px] tabular-nums", count === 0 ? "font-bold text-[#a04a2e]" : "text-muted")}>{count}</span>}
+      <Icon className="size-[22px]" />
+      <span className="text-center">{label}{hidden ? " · hidden" : ""}</span>
+    </button>
+  );
+  return (
+    <nav aria-label="Experience" data-testid="admin-modes" className="no-scrollbar flex gap-1 overflow-x-auto border-b border-line p-2 md:flex-col md:items-center md:overflow-visible md:border-b-0 md:border-r">
+      {btn("all", "All", LayoutGrid, unique)}
+      {mods.map((e) => btn(e.id, SHORT_NAME[e.id] ?? loc(e.name, "en"), NAV_ICONS[e.icon] ?? LayoutGrid, places(e.id), e.id !== "food" && !isSelectable(e)))}
+    </nav>
+  );
+}
+const SHORT_NAME: Partial<Record<ExperienceId, string>> = { food: "Food", bars: "Bars", coffee: "Coffee", spa: "Spa", beauty: "Beauty", shopping: "Shopping", sport: "Sport" };
+
+/** Status pill in the top bar: what the chosen experience has today. */
+function ExperienceStatus({ id }: { id: ExperienceId | "all" }) {
+  const { rows, unique } = usePlatformStats();
+  const r = rows.find((x) => x.id === id);
+  const text = id === "all" ? `${rows.length} experiences · ${unique ?? "…"} places` : !r?.stats ? "…" : r.stats.establishments ? `${r.stats.establishments} places · ${r.stats.items} items` : `No places yet · ${r.stats.items} items`;
+  return <span className={cn("rounded-full px-2.5 py-0.5 text-xs", r?.stats && r.stats.establishments === 0 ? "bg-[#f7e2d9] text-[#8c4a3c]" : "bg-sage-soft text-forest")} data-testid="admin-status">{text}</span>;
+}
+
+/** All experiences: one row per experience (tap to switch) + what needs attention. */
+function AllOverview({ onPick }: { onPick: (m: ExperienceId) => void }) {
+  const { rows, unique } = usePlatformStats();
+  const items = rows.reduce((n, r) => n + (r.stats?.items ?? 0), 0);
+  const empty = rows.filter((r) => r.stats && r.stats.establishments === 0);
+  const stat = (l: string, v: React.ReactNode, id?: string) => <div key={l} className="rounded-2xl border border-line/80 bg-paper p-4" data-testid={id}><dt className="text-xs text-muted">{l}</dt><dd className="font-display text-3xl text-forest">{v}</dd></div>;
+  return (
+    <section className="space-y-4" data-testid="admin-overview">
+      <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4" data-testid="admin-kpis">
+        {stat("Unique establishments", unique ?? "…", "kpi-unique-places")}
+        {stat("Catalogue items", items, "kpi-items-total")}
+        {stat("Experiences", rows.length, "kpi-experiences")}
+        {stat("Experiences with no places yet", empty.length, "kpi-empty-experiences")}
+      </dl>
+      <div className="rounded-2xl border border-line/80 bg-paper p-4">
+        <h3 className="mb-2 font-display text-lg">By experience <span className="text-sm text-muted">(items with places / items · tap to open)</span></h3>
+        <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-7" data-testid="admin-catalogue-coverage">
+          {rows.map((r) => (
+            <li key={r.id}><button type="button" onClick={() => onPick(r.id as ExperienceId)} className="w-full rounded-xl bg-ivory p-3 text-left hover:bg-ivory-deep" data-testid={`coverage-${r.id}`} style={themeVars(r.id) as React.CSSProperties}>
+              <span className="block text-xs text-muted">{loc(r.name, "en")}</span>
+              <strong className="font-display text-xl text-forest">{r.stats ? `${r.stats.itemsWithEstablishments}/${r.stats.items}` : "…"}</strong>
+              {r.stats && <span className={cn("block text-[11px]", r.stats.establishments ? "text-muted" : "text-[#a04a2e]")}>{r.stats.establishments ? `${r.stats.establishments} places` : "no places yet"}</span>}
+            </button></li>
+          ))}
+        </ul>
+      </div>
+      <div className="rounded-2xl border border-line/80 bg-paper p-4">
+        <h3 className="mb-2 font-display text-lg">Data coverage by experience</h3>
+        <PlatformSummary detailed />
+      </div>
+      {empty.length > 0 && (
+        <div className="rounded-2xl border border-[#e9d9a6] bg-[#fbf3d9] p-3 text-sm text-[#5f4a0f]" data-testid="admin-needs-attention">
+          <strong>Needs attention</strong> · no researched places yet: {empty.map((r) => loc(r.name, "en")).join(", ")}. Add venues in Research & Imports, or approve partner requests.
+        </div>
+      )}
+    </section>
+  );
+}
+
+/** One non-Food experience: its own counts, coverage and next steps. */
+function ModuleOverview({ id }: { id: ExperienceId }) {
+  const { rows } = usePlatformStats();
+  const r = rows.find((x) => x.id === id);
+  const s = r?.stats;
+  const stat = (l: string, v: React.ReactNode, warn = false, tid?: string) => <div key={l} className="rounded-2xl border border-line/80 bg-paper p-4" data-testid={tid}><dt className="text-xs text-muted">{l}</dt><dd className={cn("font-display text-3xl", warn ? "text-[#a04a2e]" : "text-forest")}>{v}</dd></div>;
+  if (!s) return <p className="text-sm text-muted" data-testid="admin-overview">Loading…</p>;
+  const empty = s.establishments === 0;
+  return (
+    <section className="space-y-4" data-testid="admin-overview" data-experience={id}>
+      <dl className="grid grid-cols-2 gap-3 lg:grid-cols-4" data-testid="admin-kpis">
+        {stat("Catalogue items", s.items, false, "kpi-module-items")}
+        {stat("Places", s.establishments, empty, "kpi-module-places")}
+        {stat("Items with places", `${s.itemsWithEstablishments}/${s.items}`, empty, "kpi-module-covered")}
+        {stat("Item–place links", s.offerings, empty, "kpi-module-links")}
+      </dl>
+      <div className="rounded-2xl border border-line/80 bg-paper p-4 text-sm">
+        <h3 className="mb-2 font-display text-lg">Next for {loc(r!.name, "en")}</h3>
+        <ul className="space-y-1.5">
+          {empty ? <li data-testid="admin-next-empty"><Badge tone="warn">Empty</Badge> No researched places yet — Research & Imports, or approve partner requests for this experience.</li>
+            : <li><Badge tone="forest">{s.establishments} places</Badge> {s.pricedOfferings} of {s.offerings} links have a price.</li>}
+          <li><Badge tone="outline">Review</Badge> Catalogue items start as seed (unverified) — Data Quality & Coverage → Review queue.</li>
+        </ul>
+      </div>
+    </section>
   );
 }
 
