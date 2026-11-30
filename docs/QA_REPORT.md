@@ -1,5 +1,15 @@
 # QA report
 
+## Shopping built — D110 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `356b5fa`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run data:research -- shopping` | ✅ 8 items added, 0 errors, 0 stores (none researched); item ids unique across all modules (renamed `tra-sen` → `tra-sen-lam-qua`, Coffee already uses `tra-sen`) |
+| 2 | Sources | ✅ all 16 Wikipedia references (8 Shopping + 8 Nail & beauty) answered HTTP 200 on 2026-11-30 |
+| 3 | Modules e2e (new) | ✅ /shopping/catalogue/ shows 8 products; /shopping/nearby/ shows the no-venues empty state; item page cites "Wikipedia — Asian conical hat" |
+| 4 | Settings / passport / priority journeys | ✅ Shopping is an enabled pilot; 7 passports; `/shopping/` answers 200 |
+| 5 | `npm run qa` + `test:db` | ✅ typecheck · lint · **274** unit/integration · build · e2e **141** + 1 skipped · auth e2e **80** · modules e2e **70** · ALL DB TESTS PASSED |
+
 ## Nail & beauty built — D109 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `fd89dac`)
 
 | # | Check | Result |
