@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "targets": [
     {
       "key": "nameCategory",
@@ -118,7 +118,7 @@
       }
     },
     "launchReady": 0,
-    "medianAgeDays": 1
+    "medianAgeDays": 2
   },
   "byArea": [
     {
@@ -174,7 +174,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "sala-thu-thiem",
@@ -229,7 +229,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "q7-phu-my-hung",
@@ -284,7 +284,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "q1-q3",
@@ -339,7 +339,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "phu-nhuan-binh-thanh",
@@ -394,7 +394,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "other",
@@ -449,7 +449,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "id": "unknown",
@@ -504,7 +504,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     }
   ],
   "byExperience": [
@@ -558,7 +558,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "experience": "coffee",
@@ -610,7 +610,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 2
+      "medianAgeDays": 3
     },
     {
       "experience": "bars",
@@ -662,7 +662,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 2
     },
     {
       "experience": "spa",
@@ -714,7 +714,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 2
+      "medianAgeDays": 3
     },
     {
       "experience": "sport",
@@ -766,7 +766,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 2
+      "medianAgeDays": 3
     }
   ],
   "worklist": [
