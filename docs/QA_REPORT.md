@@ -1,6 +1,6 @@
 # QA report
 
-## S6-06 one release state for the app and the status feed — D115 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `06f285f`)
+## S6-06 one release state for the app and the status feed — D116 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `06f285f`)
 
 Audit 30 Nov §4: Shopping opened with 8 products and 0 HCMC stores while `/hub/snapshot.json` labelled it `coming-soon` (as it did Coffee, Spa, Bars and Nail & beauty — all open pilots).
 
@@ -11,6 +11,16 @@ Audit 30 Nov §4: Shopping opened with 8 products and 0 HCMC stores while `/hub/
 | 3 | Feed after build | Food `live`; Bars, Coffee, Spa, Nail & beauty, Shopping, Sport `pilot` |
 | 3b | CI `e2e (main)`: S6-06 got HTML, not JSON, from `/hub/snapshot.json` — the feed (git-ignored) was generated only by `prebuild`, not before `build:e2e` | ✅ `prebuild:e2e` generates it; reproduced from a clean tree (file deleted → fail), then passes desktop + mobile |
 | 4 | `npm run qa` | ✅ typecheck · lint (0 warnings) · **293** unit/integration · build · e2e **145** + 1 skipped · auth e2e **80** · modules e2e **70** |
+
+## Service worker: outdated worker could re-create a deleted cache (2026-11-30, PR #47)
+
+CI `e2e (modules)` on PR #47 failed `cache.spec.ts`: after a new build activated, the old cache `ksx-local-…` was still listed. Cause: the old worker stores responses fire-and-forget (`caches.open(CACHE).then(put)`); a response still in flight after the new worker deleted the old cache re-created it. Fix (`public/sw.js`): an outdated worker (no longer `registration.active`) does not store, and deletes its own cache if a store raced the switch. `main` CI was green; the failure did not reproduce locally (old worker 15/15, fixed 15/15 with `--repeat-each=15`), so it is a timing race on the slower CI runner, fixed at the cause.
+
+| Check | Result |
+| --- | --- |
+| `cache.spec.ts --repeat-each=15` (fixed worker) | ✅ 15/15 |
+| modules e2e | ✅ 70 passed |
+| `npm run qa` before this fix (merged with `main` @ `06f285f`) | ✅ typecheck · lint · 291 unit/integration · build · e2e 143 + 1 skipped · auth e2e 80 · modules e2e 70 |
 
 ## S6-01 budget shortlist actionable — D114 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `a86cd57`, merged with `main` @ `6312ed7`)
 
@@ -26,7 +36,7 @@ Audit 30 Nov §1: the Bến Thành office-lunch shortlist under 50k showed Bánh
 | 6b | CI `e2e (auth)` [mobile] "delete their account" timed out: "DELETE" typed before hydration was lost, button stayed disabled (test race, not this change) | ✅ test now retypes until the button enables; 10/10 locally (`--repeat-each 5`, desktop + mobile) |
 | 6 | `npm run qa` | ✅ typecheck · lint · **291** unit/integration · build · e2e **143** + 1 skipped · auth e2e **80** · modules e2e **70** |
 
-## Admin experience switch — D111 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `6312ed7`)
+## Admin experience switch — D115 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `6312ed7`)
 
 | # | Check | Result |
 | --- | --- | --- |
