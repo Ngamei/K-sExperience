@@ -13,7 +13,7 @@ import { create } from "zustand";
 import { TASTES, type Taste } from "@/lib/data/schema";
 import { DIET_PREFS, type DietPref } from "@/lib/food/filters";
 import {
-  BUDGET_PRESETS, DEFAULT_WTE, GOALS, OCCASIONS, UNVERIFIED_DESCRIPTION, dietCoverage, explainEmpty, recommend, surprise,
+  BUDGET_PRESETS, DEFAULT_WTE, GOALS, OCCASIONS, PRICE_OVER_BUDGET, PRICE_UNCONFIRMED, UNVERIFIED_DESCRIPTION, dietCoverage, explainEmpty, recommend, surprise,
   type Goal, type L as LT, type Meal, type Recommendation, type WhatToEatFilters,
 } from "@/lib/food/what-to-eat";
 import { COLLECTIONS, GOAL_L, MODES, OCCASION_L, applyPreset, type Preset } from "@/lib/food/what-to-eat-presets";
@@ -60,6 +60,9 @@ const T = {
   bClosed: { en: "Closed today", vi: "Hôm nay đóng cửa" }, bOpenNow: { en: "open now", vi: "đang mở" }, bClosedNow: { en: "closed now", vi: "đang đóng" },
   confirmFirst: { en: "Confirm first", vi: "Cần hỏi trước" },
   cfPrice: { en: "price here", vi: "giá ở quán" },
+  cfPriceOver: { en: "price here (range goes over your budget)", vi: "giá ở quán (khoảng giá vượt ngân sách)" },
+  bInBudget: { en: "within your budget", vi: "trong ngân sách" },
+  bOpenAt: { en: "open at {t}", vi: "mở lúc {t}" }, bClosedAt: { en: "closed at {t}", vi: "đóng lúc {t}" },
   cfHours: { en: "today's hours", vi: "giờ mở cửa hôm nay" },
   cfLocation: { en: "exact spot (pin is approximate)", vi: "vị trí chính xác (ghim gần đúng)" },
   bDirections: { en: "Directions (Google Maps)", vi: "Chỉ đường (Google Maps)" }, bSearch: { en: "Find on Google Maps", vi: "Tìm trên Google Maps" },
@@ -446,6 +449,9 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
   // C1: every fact below comes from ONE branch (never a price from one place next to another place's name).
   const branch = pickBranch(rec.venues);
   const facts = branch ? branchFacts(branch, new Date()) : null;
+  const confirm = confirmFirst(facts, rec.allergenUnknown);
+  // A price caution is said once: under "Confirm first: price" when that box lists it (S6-01).
+  const cautions = confirm.some((i) => i.kind === "price") ? rec.cautions.filter((x) => x !== PRICE_UNCONFIRMED && x !== PRICE_OVER_BUDGET) : rec.cautions;
   const tags = [
     ...d.mealTimes.slice(0, 3).map((m) => lbl(MEAL_LABELS, m, l)),
     ...(d.dietary.includes("vegan") ? [lbl(DIET_LABELS, "vegan", l)] : d.dietary.includes("vegetarian") ? [l === "vi" ? "Chay" : "Vegetarian"] : d.dietary.includes("vegetarian-version-common") ? [l === "vi" ? "Có bản chay" : "Veg version common"] : []),
@@ -464,8 +470,8 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
         </div>
       </div>
       <ul className="mt-2 space-y-0.5 text-[12.5px] text-forest sm:mt-3" data-testid="wte-reasons" aria-label={t("why", l)}>{rec.reasons.slice(0, 3).map((x, i) => <li key={x.en} className={i > 0 ? "hidden sm:list-item" : undefined}>✓ {x[l]}</li>)}</ul>
-      <ConfirmFirst items={confirmFirst(facts, rec.allergenUnknown)} l={l} />
-      {rec.cautions.length > 0 && <ul className={cn("mt-1.5 space-y-0.5 text-[11.5px] text-[#8a5a12]", rec.cautions.every((x) => x === UNVERIFIED_DESCRIPTION) && "hidden sm:block")} data-testid="wte-cautions" aria-label={t("note", l)}>{rec.cautions.slice(0, 3).map((x, i) => <li key={x.en} className={i > 0 || x === UNVERIFIED_DESCRIPTION ? "hidden sm:list-item" : undefined}>! {x[l]}</li>)}</ul>}
+      <ConfirmFirst items={confirm} l={l} />
+      {cautions.length > 0 && <ul className={cn("mt-1.5 space-y-0.5 text-[11.5px] text-[#8a5a12]", cautions.every((x) => x === UNVERIFIED_DESCRIPTION) && "hidden sm:block")} data-testid="wte-cautions" aria-label={t("note", l)}>{cautions.slice(0, 3).map((x, i) => <li key={x.en} className={i > 0 || x === UNVERIFIED_DESCRIPTION ? "hidden sm:list-item" : undefined}>! {x[l]}</li>)}</ul>}
       {facts
         ? <BranchBlock facts={facts} others={rec.venues.length - 1} dishId={d.id} l={l} />
         : <p className="mt-2 text-xs text-muted" data-testid="wte-nearest"><MapPin className="mr-1 inline size-3.5" /><span data-testid="wte-no-place">{t("noPlace", l)}</span></p>}
@@ -486,7 +492,10 @@ function BranchBlock({ facts, others, dishId, l }: { facts: BranchFacts; others:
   const p = facts.price;
   const hours = facts.hoursToday === null ? ""
     : facts.hoursToday.length === 0 ? t("bClosed", l)
-    : facts.hoursToday.map(([o, c]) => `${o}–${c}`).join(", ") + (facts.openNow === null ? "" : ` · ${facts.openNow ? t("bOpenNow", l) : t("bClosedNow", l)}`);
+    : facts.hoursToday.map(([o, c]) => `${o}–${c}`).join(", ") + (
+      // S6-01: with a planned meal (e.g. office lunch) say whether it is open THEN, not just right now.
+      facts.mealOpen !== undefined && facts.mealOpen !== null && facts.mealTime ? ` · ${t(facts.mealOpen ? "bOpenAt" : "bClosedAt", l, { t: facts.mealTime })}`
+      : facts.openNow === null ? "" : ` · ${facts.openNow ? t("bOpenNow", l) : t("bClosedNow", l)}`);
   return (
     <div className="mt-1.5 rounded-2xl bg-sage-soft/40 p-2.5 text-xs sm:mt-2" data-testid="wte-branch" data-restaurant-id={r.id}>
       <p className="text-charcoal" data-testid="wte-nearest">
@@ -498,7 +507,8 @@ function BranchBlock({ facts, others, dishId, l }: { facts: BranchFacts; others:
       {(p || facts.hoursToday !== null) && (
         <dl className="mt-1 grid grid-cols-[auto_minmax(0,1fr)] gap-x-2 gap-y-0.5">
           {p && <><dt className="text-muted">{t("bPrice", l)}</dt>
-            <dd data-testid="wte-branch-price" className="text-charcoal">{`${vnd(p.min)}${p.max !== p.min ? `–${vnd(p.max)}` : ""}${p.unit ? ` / ${p.unit}` : ""}`}</dd></>}
+            <dd data-testid="wte-branch-price" data-fit={facts.priceFit ?? undefined} className="text-charcoal">{`${vnd(p.min)}${p.max !== p.min ? `–${vnd(p.max)}` : ""}${p.unit ? ` / ${p.unit}` : ""}`}
+              {facts.priceFit === "fits" && <span className="text-forest" data-testid="wte-branch-in-budget"> · ✓ {t("bInBudget", l)}</span>}</dd></>}
           {facts.hoursToday !== null && <><dt className="text-muted">{t("bToday", l)}</dt>
             <dd data-testid="wte-branch-hours" className="text-charcoal">{hours}</dd></>}
         </dl>
@@ -526,7 +536,7 @@ function ConfirmFirst({ items, l }: { items: ConfirmItem[]; l: Lc }) {
           {n > 0 && " · "}
           {i.kind === "allergen"
             ? <span className="font-medium" data-testid="wte-allergen-unknown" data-allergens={i.allergens.join(" ")}>{i.allergens.map((a) => ALLERGEN_L[a]?.[l] ?? a).join(", ")}: {l === "vi" ? "chưa rõ — hãy hỏi quán trước" : "unknown — confirm first"}</span>
-            : <span data-testid={`wte-confirm-${i.kind}`}>{t(i.kind === "price" ? "cfPrice" : i.kind === "hours" ? "cfHours" : "cfLocation", l)}</span>}
+            : <span data-testid={`wte-confirm-${i.kind}`} data-over-budget={i.kind === "price" && i.overBudget ? "true" : undefined}>{t(i.kind === "price" ? (i.overBudget ? "cfPriceOver" : "cfPrice") : i.kind === "hours" ? "cfHours" : "cfLocation", l)}</span>}
         </span>
       ))}
     </p>

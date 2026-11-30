@@ -17,7 +17,6 @@ const EXPS = ["food", "coffee", "bars", "spa", "sport"] as const;
 interface Est { id: string; experience: string; name: string; coordinates: LngLat; precision: string; ward: string; offers: string[]; categories: string[]; priced: number; hours: boolean }
 const ests: Est[] = [];
 // Food
-const food = read("data/vietnamese-dishes.json").dishes as { id: string; dishType: string; mealTimes: string[]; dietary: string[]; category: string }[];
 const links = (read("data/dish-restaurant-mapping.json").links as { dishId: string; restaurantId: string; isSample?: boolean; status: string; priceVnd?: unknown }[]).filter((l) => !l.isSample && l.status !== "candidate");
 for (const r of read("data/hcmc-restaurants.json").restaurants as { id: string; name: string; isSample?: boolean; coordinates: LngLat; coordinatePrecision?: string; neighbourhood: string; openingHours?: unknown }[]) {
   if (r.isSample) continue;

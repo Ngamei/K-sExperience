@@ -14,6 +14,11 @@ export interface BranchCandidate {
   priceVnd?: { min: number; max: number };
   priceUnit?: string;
   lastVerified?: string;
+  /** Budget fit of this branch's own price (only when a budget is chosen) — see `PriceFit` in what-to-eat. */
+  priceFit?: "fits" | "crosses" | "unknown";
+  /** Open at the planned meal time today (only when a meal is planned; null = hours not recorded). */
+  mealOpen?: boolean | null;
+  mealTime?: string;
 }
 
 export interface BranchFacts {
@@ -30,6 +35,12 @@ export interface BranchFacts {
   maps: { url: string; exact: boolean };
   /** Pin precision as recorded ("street" = approximate). */
   precision: Restaurant["coordinatePrecision"];
+  /** Only when a budget is chosen: does this branch's own recorded price sit inside it (S6-01). */
+  priceFit: "fits" | "crosses" | "unknown" | null;
+  /** Only when a meal is planned: open at that time today (null = hours not recorded). undefined = no meal planned. */
+  mealOpen?: boolean | null;
+  /** The planned meal time, "HH:MM" HCMC time (with mealOpen). */
+  mealTime?: string;
 }
 
 /** How many of the facts a lunch decision needs this branch has (price, hours, exact place link / exact pin). */
@@ -41,16 +52,19 @@ export const actionability = (c: BranchCandidate) =>
 export const NEARBY_BAND_KM = 1;
 
 /**
- * The one branch a card shows. Among branches within NEARBY_BAND_KM of the nearest, the one with the most
- * actionable facts wins (ties → nearer). A far branch never displaces a near one just for having more facts.
+ * The one branch a card shows. Among branches within NEARBY_BAND_KM of the nearest: one known to be closed at the
+ * planned meal time goes last; then a branch whose own recorded price fits the budget comes first (S6-01); then the
+ * most actionable facts; ties → nearer. A far branch never displaces a near one.
  * Input is expected nearest-first (as the engine returns it); returns undefined when there is no branch.
  */
 export function pickBranch<T extends BranchCandidate>(venues: T[]): T | undefined {
   if (!venues.length) return undefined;
   const nearest = Math.min(...venues.map((v) => v.km));
+  const closed = (v: T) => (v.mealOpen === false ? 1 : 0);
+  const fits = (v: T) => (v.priceFit === "fits" ? 1 : 0);
   return venues
     .filter((v) => v.km <= nearest + NEARBY_BAND_KM)
-    .sort((a, b) => actionability(b) - actionability(a) || a.km - b.km)[0];
+    .sort((a, b) => closed(a) - closed(b) || fits(b) - fits(a) || actionability(b) - actionability(a) || a.km - b.km)[0];
 }
 
 export function hoursOn(hours: OpeningHours | undefined, now: Date): [string, string][] | null {
@@ -70,6 +84,8 @@ export function branchFacts(c: BranchCandidate, now: Date): BranchFacts {
     // The stored link (place link or researched search link) wins; otherwise build the cleaned search link.
     maps: { url: r.googleMapsUrl ?? googleMapsLink(r.name, r.address), exact: isGoogleMapsPlaceUrl(r.googleMapsUrl) },
     precision: r.coordinatePrecision,
+    priceFit: c.priceFit ?? null,
+    ...(c.mealOpen !== undefined ? { mealOpen: c.mealOpen, mealTime: c.mealTime } : {}),
   };
 }
 
@@ -79,7 +95,8 @@ export function branchFacts(c: BranchCandidate, now: Date): BranchFacts {
  */
 export type ConfirmItem =
   | { kind: "allergen"; allergens: string[] }
-  | { kind: "price" }
+  /** `overBudget`: a price is recorded here but its range runs past the chosen budget. */
+  | { kind: "price"; overBudget?: boolean }
   | { kind: "hours" }
   | { kind: "location" };
 export function confirmFirst(facts: BranchFacts | null, allergenUnknown: string[]): ConfirmItem[] {
@@ -87,6 +104,7 @@ export function confirmFirst(facts: BranchFacts | null, allergenUnknown: string[
   if (allergenUnknown.length) out.push({ kind: "allergen", allergens: allergenUnknown });
   if (facts) {
     if (!facts.price) out.push({ kind: "price" });
+    else if (facts.priceFit === "crosses") out.push({ kind: "price", overBudget: true });
     if (facts.hoursToday === null) out.push({ kind: "hours" });
     if (facts.precision === "street" && !facts.maps.exact) out.push({ kind: "location" });
   }
