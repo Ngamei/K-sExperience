@@ -1021,7 +1021,7 @@
       ]
     },
     "beauty": {
-      "implemented": false,
+      "implemented": true,
       "categories": [
         "nails",
         "hair",
@@ -1031,8 +1031,22 @@
         "session",
         "package"
       ],
-      "itemIds": [],
-      "itemAttributes": [],
+      "itemIds": [
+        "nails-manicure",
+        "nails-pedicure",
+        "nails-gel-polish",
+        "nails-extensions",
+        "nails-art",
+        "lash-extensions",
+        "hair-cut",
+        "hair-colouring"
+      ],
+      "itemAttributes": [
+        {
+          "id": "serviceType",
+          "kind": "text"
+        }
+      ],
       "establishmentAttributes": [
         {
           "id": "beautyTypes",
@@ -1050,14 +1064,47 @@
       ]
     },
     "shopping": {
-      "implemented": false,
-      "categories": [],
+      "implemented": true,
+      "categories": [
+        "fashion",
+        "crafts",
+        "food-gifts"
+      ],
       "pricingUnits": [
         "item"
       ],
-      "itemIds": [],
-      "itemAttributes": [],
-      "establishmentAttributes": []
+      "itemIds": [
+        "ao-dai",
+        "non-la",
+        "son-mai",
+        "gom-viet-nam",
+        "tranh-dong-ho",
+        "ca-phe-viet",
+        "tra-sen-lam-qua",
+        "nuoc-mam"
+      ],
+      "itemAttributes": [
+        {
+          "id": "productType",
+          "kind": "text"
+        },
+        {
+          "id": "madeIn",
+          "kind": "text"
+        }
+      ],
+      "establishmentAttributes": [
+        {
+          "id": "storeTypes",
+          "kind": "list",
+          "options": [
+            "market",
+            "boutique",
+            "craft-shop",
+            "speciality-food"
+          ]
+        }
+      ]
     },
     "sport": {
       "implemented": true,

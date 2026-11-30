@@ -5,7 +5,7 @@ Generated 2026-11-30 by `npm run data:what-to-eat`. Do not edit by hand.
 Provenance: **sourced** = recorded with a citation (catalogue tags count as sourced); **estimate** = recorded, marked as an estimate;
 **derived** = inferred from existing tags (e.g. proteins from `contains-*`, cooking method from dish type); **unknown** = not recorded — the engine never assumes a value.
 
-Dishes recommendable with at least one real HCMC venue: **82 / 181**. All 181 dishes can be suggested; the other 99 appear only as "no HCMC place listed yet".
+Dishes recommendable with at least one real HCMC venue: **120 / 181**. All 181 dishes can be suggested; the other 61 appear only as "no HCMC place listed yet".
 
 ## Dish attributes
 
@@ -29,11 +29,11 @@ Dishes recommendable with at least one real HCMC venue: **82 / 181**. All 181 di
 
 | Attribute | Known | Coverage |
 | --- | ---: | ---: |
-| Price range | 22 / 669 | 3% |
-| Opening hours | 246 / 669 | 37% |
-| Delivery links | 0 / 669 | 0% |
-| Dining attributes (atmosphere, occasions) | 0 / 669 | 0% |
-| Dish price at venue (link) | 27 / 680 | 4% |
+| Price range | 22 / 793 | 3% |
+| Opening hours | 246 / 793 | 31% |
+| Delivery links | 0 / 793 | 0% |
+| Dining attributes (atmosphere, occasions) | 0 / 793 | 0% |
+| Dish price at venue (link) | 27 / 805 | 3% |
 
 Unknown venue values never exclude a dish: budget, open-now, delivery and atmosphere filters add a caution instead.
 
@@ -41,34 +41,34 @@ Unknown venue values never exclude a dish: budget, open-now, delivery and atmosp
 
 | Filter | Value | Dishes | With an HCMC place | Note |
 | --- | --- | ---: | ---: | --- |
-| meal | breakfast | 46 | 33 |  |
-| meal | lunch | 68 | 40 |  |
-| meal | dinner | 51 | 27 |  |
-| meal | snack | 50 | 26 |  |
-| meal | late-night | 11 | 9 |  |
-| diet | vegetarian | 34 | 11 | includes dishes with a common vegetarian version |
-| diet | vegan | 22 | 5 |  |
-| diet | no-pork | 123 | 47 |  |
-| diet | no-beef | 168 | 76 |  |
-| diet | no-seafood | 123 | 47 |  |
-| diet | no-peanut | 168 | 75 |  |
-| diet | no-offal | 175 | 80 |  |
-| goal | balanced | 71 | 36 | derived from taste/cooking tags |
-| goal | weight | 61 | 28 | derived; no calorie data |
-| goal | protein | 125 | 74 | derived from contains-* tags |
-| goal | quick | 87 | 48 |  |
-| goal | budget | 107 | 59 | dish type only — prices mostly unknown |
+| meal | breakfast | 46 | 40 |  |
+| meal | lunch | 68 | 55 |  |
+| meal | dinner | 51 | 37 |  |
+| meal | snack | 50 | 32 |  |
+| meal | late-night | 11 | 10 |  |
+| diet | vegetarian | 34 | 17 | includes dishes with a common vegetarian version |
+| diet | vegan | 22 | 7 |  |
+| diet | no-pork | 123 | 74 |  |
+| diet | no-beef | 168 | 111 |  |
+| diet | no-seafood | 123 | 73 |  |
+| diet | no-peanut | 168 | 112 |  |
+| diet | no-offal | 175 | 117 |  |
+| goal | balanced | 71 | 54 | derived from taste/cooking tags |
+| goal | weight | 61 | 46 | derived; no calorie data |
+| goal | protein | 125 | 99 | derived from contains-* tags |
+| goal | quick | 87 | 61 |  |
+| goal | budget | 107 | 84 | dish type only — prices mostly unknown |
 | budget | u30 | 6 | 6 | dishes with a RECORDED price in range |
 | budget | u50 | 8 | 8 | dishes with a RECORDED price in range |
 | budget | u100 | 10 | 10 | dishes with a RECORDED price in range |
 | budget | 100-300 | 2 | 2 | dishes with a RECORDED price in range |
 | budget | 300+ | 0 | 0 | dishes with a RECORDED price in range |
-| spice | recorded (0–3) | 139 | 78 |  |
-| spice | no spice (0) | 79 | 42 | unknown intensity never matches |
-| spice | unknown | 42 | 5 | excluded by any spice limit below 'any' |
-| allergens | known (derived) | 181 | 83 |  |
+| spice | recorded (0–3) | 139 | 102 |  |
+| spice | no spice (0) | 79 | 55 | unknown intensity never matches |
+| spice | unknown | 42 | 19 | excluded by any spice limit below 'any' |
+| allergens | known (derived) | 181 | 121 |  |
 | allergens | complete (sourced) | 0 | 0 |  |
-| occasion | special dining (needs a place) | 83 | 83 |  |
+| occasion | special dining (needs a place) | 121 | 121 |  |
 | atmosphere | recorded | 0 | 0 |  |
 | nutrition | recorded | 0 | 0 |  |
 
@@ -94,15 +94,15 @@ By default meal time only ranks, so these combinations still return dishes; they
 | Bữa ăn giàu protein (`giau-protein`) | 181 | 6 |
 | Cơm nhà (`com-nha`) | 181 | 6 |
 | Hôm nay ăn chay (`an-chay`) | 34 | 6 |
-| Hẹn hò tối nay (`hen-ho`) | 82 | 6 |
+| Hẹn hò tối nay (`hen-ho`) | 120 | 6 |
 | Đi ăn cùng bạn bè (`ban-be`) | 181 | 6 |
-| Tự thưởng cho mình (`tu-thuong`) | 82 | 6 |
+| Tự thưởng cho mình (`tu-thuong`) | 120 | 6 |
 | Hôm nay ăn món lạ (`mon-la`) | 181 | 6 |
 | Ăn khuya Sài Gòn (`an-khuya`) | 181 | 6 |
 | Món ăn nhẹ nhàng (`nhe-nhang`) | 133 | 6 |
 | Ăn hằng ngày (`hang-ngay`) | 181 | 6 |
 | Ăn nhanh (`nhanh-gon`) | 181 | 6 |
 | Giữ dáng lành mạnh (`giu-dang`) | 181 | 6 |
-| Ăn cùng gia đình (`gia-dinh`) | 82 | 6 |
-| Ăn sang (`cao-cap`) | 82 | 6 |
+| Ăn cùng gia đình (`gia-dinh`) | 120 | 6 |
+| Ăn sang (`cao-cap`) | 120 | 6 |
 | Khám phá vùng miền (`vung-mien`) | 112 | 6 |

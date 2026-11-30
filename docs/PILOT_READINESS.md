@@ -6,20 +6,20 @@ Pilot gate (plan D91): **20–25 featured branches in District 1 and 10–15 in 
 
 | Catchment | Venues | Featured-ready (pin + hours + price) | Target | Gap |
 | --- | ---: | ---: | ---: | ---: |
-| District 1 – CBD | 43 | **3** | 20–25 | 17 |
+| District 1 – CBD | 47 | **3** | 20–25 | 17 |
 | Thảo Điền | 3 | **0** | 10–15 | 10 |
 
 ## Field coverage
 
 | Field | District 1 – CBD | Thảo Điền |
 | --- | ---: | ---: |
-| Validated pin (exact/building) *(gate)* | 16/43 (37 %) | 3/3 (100 %) |
-| Opening hours *(gate)* | 17/43 (40 %) | 0/3 (0 %) |
-| ≥ 1 confirmed dish price *(gate)* | 7/43 (16 %) | 0/3 (0 %) |
-| Google Maps share link | 7/43 (16 %) | 3/3 (100 %) |
-| Price unit | 0/43 (0 %) | 0/3 (0 %) |
-| Phone / contact | 3/43 (7 %) | 0/3 (0 %) |
-| Source date (lastVerified) | 43/43 (100 %) | 3/3 (100 %) |
+| Validated pin (exact/building) *(gate)* | 16/47 (34 %) | 3/3 (100 %) |
+| Opening hours *(gate)* | 17/47 (36 %) | 0/3 (0 %) |
+| ≥ 1 confirmed dish price *(gate)* | 7/47 (15 %) | 0/3 (0 %) |
+| Google Maps share link | 7/47 (15 %) | 3/3 (100 %) |
+| Price unit | 0/47 (0 %) | 0/3 (0 %) |
+| Phone / contact | 3/47 (6 %) | 0/3 (0 %) |
+| Source date (lastVerified) | 47/47 (100 %) | 3/3 (100 %) |
 
 ## Worklist — District 1 – CBD
 
@@ -54,6 +54,8 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Nam Giao `nam-giao-136-15-le-thanh-ton` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Nam Giao Quán `nam-giao-quan-242-de-tham` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Ốc Chị Em `oc-chi-em-24-nguyen-thai-binh` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Anh Lâm - Bánh Chuối Nướng `anh-lam-banh-chuoi-nuong-45-ly-tu-trong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình `ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Mì Chảo Anh Mập `banh-mi-chao-anh-map-93-mac-thi-buoi` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Mì Như Lan `banh-mi-nhu-lan-68-ham-nghi` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Xèo Bếp Mẹ Ỉn `banh-xeo-bep-me-in-74-7-hai-ba-trung` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
@@ -63,11 +65,13 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Bún Đậu Homemade quận 1 `bun-dau-homemade-quan-1-1-nguyen-van-trang` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún Riêu Cua Ốc Phan Rang `bun-rieu-cua-oc-phan-rang-66-nguyen-thai-binh` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún thang Thanh Thảo `bun-thang-thanh-thao-176-13-ly-tu-trong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Chị Nga - Xôi Mặn `chi-nga-xoi-man-109-ky-con` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Điểm Tâm 134 `diem-tam-134-144-ky-con` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Gỏi Cuốn Liên `goi-cuon-lien-78-nguyen-cong-tru` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Hidden House `hidden-house-55-3-le-thi-hong-gam` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Hủ Tiếu Mỹ Tho Thanh Xuân `hu-tieu-my-tho-thanh-xuan-62-ton-that-thiep` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Hủ tiếu Nam Vang `hu-tieu-nam-vang-232-bui-vien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Hủ Tiếu Sa Đéc Làng Hoa - Lê Thánh Tôn `hu-tieu-sa-dec-lang-hoa-le-thanh-ton-13-1-le-thanh-ton` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Phở Hà `pho-ha-17-19-hai-trieu` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Quán Phở Hai Thiền `quan-pho-hai-thien-14-bui-vien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 

@@ -2624,6 +2624,18 @@
       "lastVerified": "2026-11-27"
     },
     {
+      "dishId": "nem-cua-be-hai-phong",
+      "restaurantId": "bun-cha-thang-long-52-duong-so-10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Thăng Long - Bún Chả & Nem Cua Bể” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/thang-long-bun-cha-nem-cua-be"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
       "dishId": "bun-cha-ha-noi",
       "restaurantId": "bun-cha-ha-noi-126-126-duong-so-9",
       "status": "source-listed",
@@ -6744,6 +6756,1494 @@
         "type": "published-source",
         "note": "toplist.vn list “Top 6 quán mắt cá ngừ đại dương HCM ngon, đông khách” includes “Top 2: Quán Xứ Nẫu 78” at 117 Đường Tây Thạnh, Phường Tây Thạnh, Quận Tân Phú, TP.HCM..",
         "url": "https://toplist.vn/top-list/quan-mat-ca-ngu-dai-duong-hcm-ngon-dong-khach-67236.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-bo-nam-dinh",
+      "restaurantId": "pho-nam-dinh-xua-28-duong-so-1",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Phở Nam Định Xưa” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-nam-dinh-xua-duong-so-1"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-bo-nam-dinh",
+      "restaurantId": "pho-bo-nam-dinh-banh-mi-262a-man-thien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Phở Bò Nam Định & Bánh Mì” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-bo-nam-dinh-banh-mi"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-bo-nam-dinh",
+      "restaurantId": "pho-bo-nam-dinh-nguyen-kiem-371-10-nguyen-kiem",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Phở Bò Nam Định - Nguyễn Kiệm” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-bo-nam-dinh-nguyen-kiem"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-bo-nam-dinh",
+      "restaurantId": "pho-bo-nam-dinh-725-tan-son",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Phở Bò Nam Định” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-bo-nam-dinh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-bo-nam-dinh",
+      "restaurantId": "quan-52-pho-bo-nam-dinh-52-linh-trung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Quán 52 - Phở Bò Nam Định” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/quan-52-pho-bo-nam-dinh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-chua-lang-son",
+      "restaurantId": "bun-moc-gio-cha-duc-tin-pho-chua-bun-moc-36-duong-so-27",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Mọc Giò Chả Đức Tín - Phở Chua & Bún Mọc” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-moc-gio-cha-duc-tin-pho-chua-bun-moc"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "nem-cua-be-hai-phong",
+      "restaurantId": "minh-anh-bun-cha-ha-noi-bun-dau-nem-cua-be-377-le-van-tho",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Minh Anh - Bún Chả Hà Nội, Bún Đậu & Nem Cua Bể” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/minh-anh-bun-cha-ha-noi-bun-dau-nem-cua-be"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "nem-cua-be-hai-phong",
+      "restaurantId": "quan-nem-cua-be-5-nguyen-van-cua",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Quán Nem Cua Bể” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/quan-nem-cua-be"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "nem-cua-be-hai-phong",
+      "restaurantId": "bun-cha-ha-noi-nem-cua-be-hai-phong-sieu-ngon-ton-dan-30-ton-dan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Chả Hà Nội & Nem Cua Bể Hải Phòng Siêu Ngon - Tôn Đản” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-cha-ha-noi-nem-cua-be-hai-phong-sieu-ngon-ton-dan"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "nem-cua-be-hai-phong",
+      "restaurantId": "hai-san-trung-hieu-nem-cua-be-258-nguyen-duy-duong-258-nguyen-duy-duong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “HẢI SẢN TRUNG HIẾU - NEM CUA BỂ - 258 Nguyễn Duy Dương” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hai-san-trung-hieu-nem-cua-be-258-nguyen-duy-duong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-ca-cay-hai-phong",
+      "restaurantId": "moc-nhien-bun-dau-bun-ca-cay-hai-phong-236-1-thong-nhat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Mộc Nhiên - Bún Đậu & Bún Cá Cay Hải Phòng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/moc-nhien-bun-dau-bun-ca-cay-hai-phong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-ca-cay-hai-phong",
+      "restaurantId": "nha-gao-bun-ca-cay-hai-phong-phan-huy-ich-232-phan-huy-ich",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Nhà Gạo - Bún Cá Cay Hải Phòng - Phan Huy Ích” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/nha-gao-bun-ca-cay-hai-phong-phan-huy-ich"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-ca-cay-hai-phong",
+      "restaurantId": "bun-ca-cay-hai-phong-hieng-hieng-duong-so-1-135-duong-so-1",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Cá Cay Hải Phòng - Hiềng Hiềng - Đường Số 1” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-ca-cay-hai-phong-hieng-hieng-duong-so-1"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-ca-cay-hai-phong",
+      "restaurantId": "linh-bun-ca-cay-hai-phong-bun-dau-mam-tom-31-truong-hoang-thanh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Linh - Bún Cá Cay Hải Phòng & Bún Đậu Mắm Tôm” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/linh-bun-ca-cay-hai-phong-bun-dau-mam-tom"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "cha-muc-ha-long",
+      "restaurantId": "cha-muc-ha-long-1104-truong-sa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Chả Mực Hạ Long” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/cha-muc-ha-long"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "cha-muc-ha-long",
+      "restaurantId": "yen-banh-cuon-cha-muc-bun-rieu-cha-muc-ha-long-no-trang-long-351b-no-trang-long",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Yến Bánh Cuốn Chả Mực & Bún Riêu Chả Mực Hạ Long - Nơ Trang Long” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/yen-banh-cuon-cha-muc-bun-rieu-cha-muc-ha-long-no-trang-long"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "canh-ca-quynh-coi",
+      "restaurantId": "canh-ca-quynh-coi-bun-banh-da-com-ca-ro-rim-771-quang-trung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Canh Cá Quỳnh Côi - Bún, Bánh Đa & Cơm Cá Rô Rim” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/canh-ca-quynh-coi-bun-banh-da-com-ca-ro-rim"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "canh-ca-quynh-coi",
+      "restaurantId": "bun-ca-canh-ca-quynh-coi-co-diu-quan-7-duong-79-82-duong-79",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Cá & Canh Cá Quỳnh Côi - Cô Dịu Quận 7 - Đường 79” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-ca-canh-ca-quynh-coi-co-diu-quan-7-duong-79"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-kho-lang-vu-dai",
+      "restaurantId": "tran-luan-ca-kho-lang-vu-dai-232-cong-hoa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Trần Luận - Cá Kho Làng Vũ Đại” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/tran-luan-ca-kho-lang-vu-dai"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-kho-lang-vu-dai",
+      "restaurantId": "ca-kho-lang-vu-dai-127-28-ba-van",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cá Kho Làng Vũ Đại” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/ca-kho-lang-vu-dai"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "de-nui-ninh-binh",
+      "restaurantId": "hoa-lu-quan-de-nui-ninh-binh-289-nguyen-van-khoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Hoa Lư Quán - Dê Núi Ninh Bình” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hoa-lu-quan-de-nui-ninh-binh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "de-nui-ninh-binh",
+      "restaurantId": "duc-tam-de-nui-ninh-binh-53-yen-the",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Đức Tâm - Dê Núi Ninh Bình” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/duc-tam-de-nui-ninh-binh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "thang-co",
+      "restaurantId": "bep-vung-cao-thang-co-thit-ngua-51-38-cao-thang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bếp Vùng Cao - Thắng Cố Thịt Ngựa” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/son-dep-trai-thang-co-tay-bac"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-cuon-cao-bang",
+      "restaurantId": "cuon-banh-cuon-cao-bang-le-quang-dinh-253-le-quang-dinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cuốn - Bánh Cuốn Cao Bằng - Lê Quang Định” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/cuon-banh-cuon-cao-bang-le-quang-dinh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-cuon-cao-bang",
+      "restaurantId": "em-be-tay-banh-cuon-cao-bang-236-dang-thuy-tram-236-dang-thuy-tram",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Em Bé Tày - Bánh Cuốn Cao Bằng - 236 Đặng Thuỳ Trâm” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/em-be-tay-banh-cuon-cao-bang-236-dang-thuy-tram"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-cuon-cao-bang",
+      "restaurantId": "banh-cuon-cao-bang-2-co-236-nguyen-van-luong-236-nguyen-van-luong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Cuốn Cao Bằng 2 Cô - 236 Nguyễn Văn Lượng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-cuon-cao-bang-2-co-236-nguyen-van-luong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "vit-quay-lang-son",
+      "restaurantId": "vit-quay-lang-son-phu-ha-thanh-81-tran-huu-trang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Vịt Quay Lạng Sơn Phú Hà Thành” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/vit-quay-lang-son-phu-ha-thanh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "vit-quay-lang-son",
+      "restaurantId": "vit-quay-lang-son-622a-pham-the-hien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Vịt Quay Lạng Sơn” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/vit-quay-lang-son"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "vit-quay-lang-son",
+      "restaurantId": "vit-quay-lang-son-ngoc-chau-857a-nguyen-anh-thu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Vịt Quay Lạng Sơn Ngọc Châu” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/vit-quay-lang-son-ngoc-chau"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "vit-quay-lang-son",
+      "restaurantId": "heo-quay-vit-quay-lang-son-truong-chinh-386-truong-chinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “HEO QUAY - VỊT QUAY LẠNG SƠN - TRƯỜNG CHINH” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/heo-quay-vit-quay-lang-son-truong-chinh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "nem-chua-thanh-hoa",
+      "restaurantId": "nem-chua-thanh-hoa-truong-thi-su-thien-chieu-4-su-thien-chieu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Nem Chua Thanh Hóa Trường Thi - Sư Thiện Chiếu” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/nem-chua-thanh-hoa-truong-thi-su-thien-chieu"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "nem-chua-thanh-hoa",
+      "restaurantId": "nem-chua-thanh-hoa-71a-thang-long",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Nem Chua Thanh Hóa” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/nem-chua-thanh-hoa"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "nem-chua-thanh-hoa",
+      "restaurantId": "anh-anh-nem-chua-thanh-hoa-30-15-duong-so-1",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “ANH ANH - NEM CHUA THANH HOÁ” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/anh-anh-nem-chua-thanh-hoa"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-mi-hoi-an",
+      "restaurantId": "banh-mi-hoi-an-a-bin-217-nguyen-van-khoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Mì Hội An - A Bin” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-a-bin"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-mi-hoi-an",
+      "restaurantId": "banh-mi-hoi-an-nang-ut-55-nguyen-van-cong-55-nguyen-van-cong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Mì Hội An Nàng Út - 55 Nguyễn Văn Công” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-nang-ut-55-nguyen-van-cong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-mi-hoi-an",
+      "restaurantId": "tiem-banh-mi-hoi-an-duong-dinh-hoi-246-duong-dinh-hoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Tiệm Bánh Mì Hội An - Dương Đình Hội” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/tiem-banh-mi-hoi-an-duong-dinh-hoi"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-trang-cuon-thit-heo",
+      "restaurantId": "banh-canh-banh-trang-cuon-thit-heo-46-tan-hai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Canh & Bánh Tráng Cuốn Thịt Heo” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-canh-banh-trang-cuon-thit-heo"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-trang-cuon-thit-heo",
+      "restaurantId": "tiem-si-banh-trang-cuon-thit-heo-bun-mam-nem-42c-tran-thanh-tong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Tiệm Si - Bánh Tráng Cuốn Thịt Heo & Bún Mắm Nêm” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/tiem-si-banh-trang-cuon-thit-heo-bun-mam-nem"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-trang-cuon-thit-heo",
+      "restaurantId": "banh-trang-cuon-thit-heo-a-vu-117-115g-nguyen-huu-canh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Tráng Cuốn Thịt Heo A Vũ” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-trang-cuon-thit-heo-a-vu"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-trang-cuon-thit-heo",
+      "restaurantId": "xu-quang-mi-ga-mi-quang-phu-chiem-banh-trang-cuon-thit-heo-159-bau-cat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Xứ Quảng Mì Gà - Mì Quảng Phú Chiêm & Bánh Tráng Cuốn Thịt Heo” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/xu-quang-mi-ga-mi-quang-phu-chiem-banh-trang-cuon-thit-heo"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-trang-cuon-thit-heo",
+      "restaurantId": "banh-trang-cuon-thit-heo-chum-cn-phu-nhuan-hoa-hong-46-hoa-hong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “BÁNH TRÁNG CUỐN THỊT HEO CHỤM CN PHÚ NHUẬN - HOA HỒNG” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-trang-cuon-thit-heo-chum-cn-phu-nhuan-hoa-hong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-cha-ca-da-nang",
+      "restaurantId": "anh-tuan-bun-cha-ca-da-nang-793-57-tran-xuan-soan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Anh Tuấn - Bún Chả Cá Đà Nẵng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/anh-tuan-bun-cha-ca-da-nang"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-cha-ca-da-nang",
+      "restaurantId": "mi-quang-bun-cha-ca-da-nang-184-ha-huy-giap",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Mì Quảng & Bún Chả Cá Đà Nẵng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/mi-quang-bun-cha-ca-da-nang"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-cha-ca-da-nang",
+      "restaurantId": "ba-lan-bun-cha-ca-da-nang-vuon-lai-2d-vuon-lai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bà Lan - Bún Chả Cá Đà Nẵng - Vườn Lài” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/ba-lan-bun-cha-ca-da-nang-vuon-lai"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-cha-ca-da-nang",
+      "restaurantId": "banh-canh-bun-cha-ca-da-nang-nha-gau-69a-nguyen-thai-son-69a-nguyen-thai-son",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Canh & Bún Chả Cá Đà Nẵng Nhà Gấu - 69A Nguyễn Thái Sơn” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-canh-bun-cha-ca-da-nang-nha-gau-69a-nguyen-thai-son"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "don-quang-ngai",
+      "restaurantId": "don-quang-ngai-han-thuyen-14-han-thuyen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Don Quảng Ngãi - Hàn Thuyên” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/don-quang-ngai-han-thuyen"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "nem-cho-huyen",
+      "restaurantId": "quan-nem-cho-huyen-dac-san-binh-dinh-bach-dang-100a-bach-dang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Quán Nem Chợ Huyện - Đặc Sản Bình Định - Bạch Đằng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/quan-nem-cho-huyen-dac-san-binh-dinh-bach-dang"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "nem-cho-huyen",
+      "restaurantId": "nem-cho-huyen-bun-thit-nuong-banh-beo-binh-dinh-59-duong-36",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Nem Chợ Huyện - Bún Thịt Nướng & Bánh Bèo Bình Định” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/nem-cho-huyen-bun-thit-nuong-banh-beo-binh-dinh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-sua-nha-trang",
+      "restaurantId": "dac-san-nha-trang-lien-hoa-bun-ca-bun-sua-236-23-nguyen-van-linh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Đặc Sản Nha Trang Liên Hoa - Bún Cá & Bún Sứa” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/dac-san-nha-trang-lien-hoa-bun-ca-bun-sua"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-sua-nha-trang",
+      "restaurantId": "oc-tieu-bun-sua-nha-trang-179-bui-thi-xuan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Ốc Tiêu - Bún Sứa Nha Trang” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/oc-tieu-bun-sua-nha-trang"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-sua-nha-trang",
+      "restaurantId": "bun-ca-bun-sua-nha-trang-54-binh-loi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Cá & Bún Sứa Nha Trang” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-ca-bun-sua-nha-trang"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-sua-nha-trang",
+      "restaurantId": "bun-sua-nha-trang-thanh-trang-17-13-duong-so-3a",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Sứa Nha Trang - Thanh Trang” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-sua-nha-trang-thanh-trang"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-sua-nha-trang",
+      "restaurantId": "dac-san-nha-trang-banh-canh-cha-ca-bun-sua-442-ly-thai-to",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Đặc Sản Nha Trang - Bánh Canh Chả Cá & Bún Sứa” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/dac-san-nha-trang-banh-canh-cha-ca-bun-sua"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-canh-cha-ca-phan-thiet",
+      "restaurantId": "co-hai-quyen-banh-canh-cha-ca-phan-thiet-hu-tieu-dai-92-duong-so-20",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cô Hai Quyên - Bánh Canh Chả Cá Phan Thiết & Hủ Tiếu Dai” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/co-hai-quyen-banh-canh-cha-ca-phan-thiet-hu-tieu-dai"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-canh-cha-ca-phan-thiet",
+      "restaurantId": "banh-canh-cha-ca-phan-thiet-ton-that-thuyet-76-42-ton-that-thuyet",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Canh Chả Cá Phan Thiết - Tôn Thất Thuyết” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cha-ca-phan-thiet-ton-that-thuyet"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-canh-cha-ca-phan-thiet",
+      "restaurantId": "banh-canh-cha-ca-phan-thiet-nam-cao-151b-nam-cao",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Canh Chả Cá Phan Thiết - Nam Cao” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cha-ca-phan-thiet-nam-cao"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-ca-mai",
+      "restaurantId": "song-ngu-cha-gio-ca-cha-muc-goi-ca-mai-405-2d-thong-nhat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Song Ngư - Chả Giò Cá, Chả Mực & Gỏi Cá Mai” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/song-ngu-cha-gio-ca-cha-muc-goi-ca-mai"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-trang-phoi-suong-trang-bang",
+      "restaurantId": "dac-san-banh-canh-trang-bang-banh-trang-phoi-suong-101-4-thanh-thai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Đặc Sản Bánh Canh Trảng Bàng - Bánh Tráng Phơi Sương” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/dac-san-banh-canh-trang-bang-banh-trang-phoi-suong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-trang-phoi-suong-trang-bang",
+      "restaurantId": "banh-trang-tu-dung-banh-trang-phoi-suong-muoi-nhuyen-banh-trang-bo-29-1-duong-147",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Tráng Tư Dung - Bánh Tráng Phơi Sương Muối Nhuyễn & Bánh Tráng Bơ” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-trang-tu-dung-banh-trang-phoi-suong-muoi-nhuyen-banh-trang-bo"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-ga-mang-cut-lai-thieu",
+      "restaurantId": "goi-ga-mang-cut-quan-an-san-vuon-chum-1953-5d-pham-the-hien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Gỏi Gà Măng Cụt - Quán Ăn Sân Vườn Chum” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/goi-ga-mang-cut-quan-an-san-vuon-chum"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hat-dieu-rang-muoi-binh-phuoc",
+      "restaurantId": "hat-dieu-rang-muoi-binh-phuoc-cashew-nuts-habushop-205a-nguyen-xi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Hạt Điều Rang Muối Bình Phước - Cashew Nuts Habushop” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hat-dieu-rang-muoi-binh-phuoc-cashew-nuts-habushop"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-sa-dec",
+      "restaurantId": "hu-tieu-sa-dec-bong-gao-86-97-15-truong-chinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Hủ Tiếu Sa Đéc Bông Gạo” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-bong-gao"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-sa-dec",
+      "restaurantId": "hu-tieu-sa-dec-lang-hoa-le-thanh-ton-13-1-le-thanh-ton",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Hủ Tiếu Sa Đéc Làng Hoa - Lê Thánh Tôn” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-lang-hoa-le-thanh-ton"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-sa-dec",
+      "restaurantId": "quan-hu-tieu-sa-dec-co-trinh-32-han-thuyen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Quán Hủ Tiếu Sa Đéc - Cô Trinh” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/quan-hu-tieu-sa-dec-duong-so-3"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-kho-to",
+      "restaurantId": "com-viet-nam-ca-kho-to-canh-chua-dau-ca-loc-285-11-cach-mang-thang-8",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cơm Việt Nam - Cá Kho Tộ, Canh Chua Đầu Cá Lóc” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/com-viet-nam-ca-kho-to-canh-chua-dau-ca-loc"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-kho-to",
+      "restaurantId": "com-nieu-ca-kho-to-lang-tre-5-le-quang-dinh-412-le-quang-dinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cơm Niêu Cá Kho Tộ Làng Tre 5 - Lê Quang Định” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/com-nieu-ca-kho-to-lang-tre-5-le-quang-dinh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-ca-chau-doc",
+      "restaurantId": "bun-ca-chau-doc-vinh-khanh-320-79-vinh-khanh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Cá Châu Đốc - Vĩnh Khánh” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-ca-chau-doc-ton-dan"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-ca-chau-doc",
+      "restaurantId": "bun-ca-chau-doc-tang-nhon-phu-221-tang-nhon-phu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Cá Châu Đốc - Tăng Nhơn Phú” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-ca-chau-doc-tang-nhon-phu"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-ca-chau-doc",
+      "restaurantId": "a-map-bun-ca-chau-doc-26-ung-van-khiem",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “A.Mập - Bún Cá Châu Đốc” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/a-map-bun-ca-chau-doc"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-ca-chau-doc",
+      "restaurantId": "ngoc-anh-bun-ca-chau-doc-125-21a-bui-dinh-tuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Ngọc Ánh - Bún Cá Châu Đốc” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/ngoc-anh-bun-ca-chau-doc"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-ca-chau-doc",
+      "restaurantId": "quan-bun-rieu-canh-bun-bun-ca-chau-doc-97-duong-b",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Quán bún riêu, Canh bún, Bún cá Châu Đốc” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/quan-bun-mam-bun-ca-chau-doc-banh-bao"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-tet-tra-cuon",
+      "restaurantId": "banh-tet-tra-cuon-le-van-luong-78-le-van-luong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Tét Trà Cuôn - Lê Văn Lương” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-tet-tra-cuon-le-van-luong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-tet-tra-cuon",
+      "restaurantId": "banh-tet-tra-cuon-9-di-dac-san-tra-vinh-742-luy-ban-bich",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Tét Trà Cuôn 9 Di - Đặc Sản Trà Vinh” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-tet-tra-cuon-9-di-dac-san-tra-vinh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-canh-ben-co",
+      "restaurantId": "banh-canh-ben-co-nguyen-huu-tho-87-nguyen-huu-tho",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Canh Bến Có - Nguyễn Hữu Thọ” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-canh-ben-co-tran-hung-dao"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-canh-ben-co",
+      "restaurantId": "quan-cay-tre-vang-banh-canh-ben-co-bot-gao-q7-5353-duong-so-2",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Quán Cây Tre Vàng - Bánh Canh Bến Có (Bột Gạo) - Q7” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/quan-cay-tre-vang-banh-canh-ben-co-bot-gao-q7"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-tai-tuong-chien-xu",
+      "restaurantId": "vam-co-quan-ca-tai-tuong-chien-xu-mon-ngon-mien-tay-52-6-ly-chinh-thang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Vàm Cỏ Quán - Cá Tai Tượng Chiên Xù & Món Ngon Miền Tây” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/vam-co-quan-ca-tai-tuong-chien-xu-mon-ngon-mien-tay"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-tai-tuong-chien-xu",
+      "restaurantId": "ca-tai-tuong-chien-xu-68-tan-quy-18-tan-quy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cá Tai Tượng Chiên Xù 68 - Tân Quý” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-68-tan-quy"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-tai-tuong-chien-xu",
+      "restaurantId": "ca-tai-tuong-chien-xu-62-11-2-tran-minh-quyen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cá Tai Tượng Chiên Xù 62” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-62"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-tai-tuong-chien-xu",
+      "restaurantId": "ca-tai-tuong-chien-xu-bo-beo-cn1-xo-viet-nghe-tinh-549-14-21-xo-viet-nghe-tinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cá Tai Tượng Chiên Xù Bo Béo (CN1) - Xô Viết Nghệ Tĩnh” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-bo-beo-cn1-xo-viet-nghe-tinh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-chuoi-nuong",
+      "restaurantId": "banh-chuoi-nuong-ba-nam-482-51-43-le-quang-dinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Chuối Nướng Bà Năm” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-chuoi-nuong-ba-nam"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-chuoi-nuong",
+      "restaurantId": "anh-lam-banh-chuoi-nuong-45-ly-tu-trong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Anh Lâm - Bánh Chuối Nướng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/anh-lam-banh-chuoi-nuong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-chuoi-nuong",
+      "restaurantId": "tiem-banh-chu-ut-banh-chuoi-nuong-banh-dau-xanh-nuong-161b-13-lac-long-quan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Tiệm Bánh Chú Út - Bánh Chuối Nướng & Bánh Đậu Xanh Nướng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/tiem-banh-chu-ut-banh-chuoi-nuong-banh-dau-xanh-nuong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-chuoi-nuong",
+      "restaurantId": "hinaya-banh-chuoi-nuong-do-an-vat-van-phong-219b-no-trang-long",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “HinaYa - Bánh Chuối Nướng & Đồ Ăn Vặt Văn Phòng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hinaya-xoi-ga"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-rieu-chay",
+      "restaurantId": "bun-rieu-chay-53-quoc-lo-13",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Riêu Chay” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-rieu-chay-quoc-lo-13"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-rieu-chay",
+      "restaurantId": "bun-rieu-chay-minh-phuoc-cha-gio-500-ly-thai-to-500-ly-thai-to",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Riêu Chay Minh Phước - Chả Giò - 500 Lý Thái Tổ” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-rieu-chay-minh-phuoc-cha-gio-500-ly-thai-to"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-rieu-chay",
+      "restaurantId": "quan-bun-rieu-chay-an-438-pham-van-dong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Quán Bún Riêu Chay An” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/quan-bun-rieu-chay-an"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-rieu-chay",
+      "restaurantId": "so-nguyen-chay-bun-rieu-chay-com-tam-chay-1024-1c-tinh-lo-10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Sở Nguyện Chay - Bún Riêu Chay & Cơm Tấm Chay” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/so-nguyen-chay-bun-rieu-chay-com-tam-chay"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-rieu-chay",
+      "restaurantId": "lien-nhung-com-hu-tieu-bun-rieu-chay-1788-tinh-lo-10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Liên Nhung - Cơm, Hủ Tiếu & Bún Riêu Chay” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/lien-nhung-com-hu-tieu-bun-rieu-chay"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "xoi-man",
+      "restaurantId": "chi-nga-xoi-man-109-ky-con",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Chị Nga - Xôi Mặn” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/chi-nga-xoi-man"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "xoi-man",
+      "restaurantId": "xoi-man-minh-nhat-58-duong-d9",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Xôi Mặn Minh Nhật” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/xoi-man-minh-nhat"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "xoi-man",
+      "restaurantId": "season-banh-mi-xoi-man-duong-hong-53-duong-so-1",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Season - Bánh Mì & Xôi Mặn - Dương Hồng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/season-banh-mi-xoi-man-duong-hong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "xoi-man",
+      "restaurantId": "xoi-man-minh-nhat-phan-huy-ich-452-phan-huy-ich",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Xôi Mặn Minh Nhật - Phan Huy Ích” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/xoi-man-minh-nhat-phan-huy-ich"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-mi-trung",
+      "restaurantId": "banh-mi-trung-non-ga-xe-dang-van-ngu-18-dang-van-ngu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Mì Trứng Non Gà Xé - Đặng Văn Ngữ” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-mi-trung-non-ga-xe-dang-van-ngu"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-mi-trung",
+      "restaurantId": "banh-mi-trung-banh-mi-xuc-xich-122-doc-lap",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Mì Trứng & Bánh Mì Xúc Xích” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-mi-trung-banh-mi-xuc-xich"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-chay",
+      "restaurantId": "pho-chay-di-tu-376-42-nguyen-dinh-chieu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Phở Chay Dì Tư” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-chay-di-tu"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-chay",
+      "restaurantId": "pho-chay-giac-tam-no-trang-long-290-56-13-7b-no-trang-long",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Phở Chay GIÁC TÂM - Nơ Trang Long” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-chay-giac-tam-no-trang-long"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-chay",
+      "restaurantId": "pho-chay-nhu-yen-169-vuon-lai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Phở Chay Như Yên” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-chay-nhu-yen"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-chay",
+      "restaurantId": "pho-chay-cafe-the-tching-646a-nguyen-trai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Phở Chay & Cafe - The Tching” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-chay-cafe-the-tching"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-chay",
+      "restaurantId": "co-nguyet-pho-chay-155-bui-minh-truc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cô Nguyệt - Phở Chay” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/co-nguyet-pho-chay"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-mi-chay",
+      "restaurantId": "banh-mi-chay-khoi-tran-binh-trong-126-tran-binh-trong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Mì Chay KHÔI - Trần Bình Trọng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-mi-chay-khoi-tran-binh-trong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-mi-chay",
+      "restaurantId": "banh-mi-chay-lac-viet-quoc-lo-13-154-quoc-lo-13",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Mì Chay Lạc Việt - Quốc Lộ 13” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-mi-chay-lac-viet-quoc-lo-13"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "thit-kho-trung",
+      "restaurantId": "com-co-tam-thit-kho-trung-bau-cat-1-169-bau-cat-1",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cơm Cô Tám - Thịt Kho Trứng - Bàu Cát 1” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/com-co-tam-thit-kho-trung-bau-cat-1"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "thit-kho-trung",
+      "restaurantId": "quan-com-thit-kho-trung-kenh-19-5-4-kenh-19-5",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Quán Cơm Thịt Kho Trứng - Kênh 19/5” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/quan-com-thit-kho-trung-kenh-19-5"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-ho",
+      "restaurantId": "hu-tieu-ho-cao-van-lau-237-cao-van-lau",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Hủ Tiếu Hồ - Cao Văn Lầu” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-cao-van-lau"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-ho",
+      "restaurantId": "hu-tieu-ho-go-cong-44-go-cong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Hủ Tiếu Hồ - Gò Công” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-go-cong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-ho",
+      "restaurantId": "hu-tieu-ho-trieu-chau-221-32a-ha-ton-quyen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Hủ Tiếu Hồ Triều Châu” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-trieu-chau"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-bo-kho",
+      "restaurantId": "bo-kho-banh-mi-hu-tieu-bo-kho-nguyen-quang-bich-49a-nguyen-quang-bich",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bò Kho Bánh Mì & Hủ Tiếu Bò Kho - Nguyễn Quang Bích” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bo-kho-banh-mi-hu-tieu-bo-kho-nguyen-quang-bich"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-bo-kho",
+      "restaurantId": "bo-kho-co-ba-banh-mi-hu-tieu-bo-kho-451-18-xo-viet-nghe-tinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bò Kho Cô Ba - Bánh Mì & Hủ Tiếu Bò Kho” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bo-kho-co-ba-banh-mi-hu-tieu-bo-kho"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-bo-kho",
+      "restaurantId": "bo-kho-cu-pin-banh-mi-hu-tieu-bo-kho-451-20-xo-viet-nghe-tinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bò Kho Cu Pin - Bánh Mì, Hủ Tiếu Bò Kho” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bo-kho-cu-pin-banh-mi-hu-tieu-bo-kho"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "hu-tieu-bo-kho",
+      "restaurantId": "hu-tieu-bo-kho-25-25a-no-trang-long",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Hủ Tiếu Bò Kho 25” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-bo-kho-25"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-chien-phong",
+      "restaurantId": "anh-map-pho-cuon-pho-chien-phong-45-nguyen-trong-loi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Anh Mập - Phở Cuốn & Phở Chiên Phồng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/anh-map-pho-cuon-pho-chien-phong"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-chien-phong",
+      "restaurantId": "ganh-hang-ngan-ngan-chay-toi-pho-cuon-pho-chien-phong-hoang-minh-giam-17-hoang-minh-giam",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Gánh Hàng Ngan - Ngan Cháy Tỏi & Phở Cuốn, Phở Chiên Phồng - Hoàng Minh Giám” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/ganh-hang-ngan-ngan-chay-toi-pho-cuon-pho-chien-phong-hoang-minh-giam"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "pho-chien-phong",
+      "restaurantId": "tan-thang-pho-chien-phong-bo-bao-tan-thang-137-bo-bao-tan-thang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Tân Thắng - Phở Chiên Phồng - Bờ Bao Tân Thắng” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/tan-thang-pho-chien-phong-bo-bao-tan-thang.4tlraa"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-bo-nam-bo",
+      "restaurantId": "ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-bo-nam-bo",
+      "restaurantId": "bun-bo-nam-bo-phan-huy-ich-48-phan-huy-ich",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Bò Nam Bộ - Phan Huy Ích” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-bo-nam-bo-phan-huy-ich"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bun-bo-nam-bo",
+      "restaurantId": "bun-bo-nam-bo-nguyen-trong-loi-45-nguyen-trong-loi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bún Bò Nam Bộ - Nguyễn Trọng Lội” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-bo-nam-bo-nguyen-trong-loi"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "mien-ga",
+      "restaurantId": "quan-an-nam-gia-mien-ga-313-phan-xich-long",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Quán Ăn Năm Gia - Miến Gà” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/quan-an-nam-gia-mien-ga"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "mien-ga",
+      "restaurantId": "pho-ga-dzai-nhan-pho-ga-mien-ga-bun-ca-35-duong-so-10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Phở Gà Dzai Nhân - Phở Gà, Miến Gà & Bún Cá” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-ga-dzai-nhan-pho-ga-mien-ga-bun-ca"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "mi-van-than",
+      "restaurantId": "mi-van-than-tuong-huyen-280-nguyen-luong-bang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Mì Vằn Thắn - Tường Huyền” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/mi-van-than-tuong-huyen"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-goi",
+      "restaurantId": "banh-goi-tay-ho-nem-lui-canh-sui-cao-24-tran-quang-long",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bánh Gối Tây Hồ - Nem Lụi & Canh Sủi Cảo” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-goi-tay-ho-nem-lui-canh-sui-cao"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-goi",
+      "restaurantId": "bep-ha-noi-banh-goi-ha-noi-574-1-8-huynh-thi-hai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Bếp Hà Nội - Bánh Gối Hà Nội” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/bep-ha-noi-banh-goi-ha-noi"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-goi",
+      "restaurantId": "an-vat-heo-thy-nem-chua-ran-banh-goi-bo-vien-1-duong-so-1",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Ăn Vặt Heo Thỳ - Nem Chua Rán, Bánh Gối & Bò Viên” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/an-vat-heo-thy-nem-chua-ran-banh-goi-bo-vien"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-loc-kho-tieu",
+      "restaurantId": "chao-trang-ca-loc-kho-tieu-656-quang-trung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “Cháo Trắng & Cá Lóc Kho Tiêu” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/chao-trang-ca-loc-kho-tieu"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-troi",
+      "restaurantId": "3-chim-7-noi-banh-troi-nuoc-hat-sen-14-nguyen-van-bao",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody.vn listing name “3 Chìm 7 Nổi - Bánh Trôi Nước Hạt Sen” (open per its Foody page, checked 2026-11-30).",
+        "url": "https://www.foody.vn/ho-chi-minh/3-chim-7-noi-banh-troi-nuoc-hat-sen"
       },
       "lastVerified": "2026-11-27"
     },

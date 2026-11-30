@@ -7,7 +7,7 @@
       20,
       25
     ],
-    "venues": 43,
+    "venues": 47,
     "ready": 3,
     "fields": {
       "pin": 16,
@@ -16,7 +16,7 @@
       "shareLink": 7,
       "priceUnit": 0,
       "contact": 3,
-      "sourceDate": 43
+      "sourceDate": 47
     },
     "worklist": [
       {
@@ -294,6 +294,30 @@
         ]
       },
       {
+        "id": "anh-lam-banh-chuoi-nuong-45-ly-tu-trong",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
         "id": "banh-mi-chao-anh-map-93-mac-thi-buoi",
         "ready": false,
         "missing": [
@@ -402,6 +426,18 @@
         ]
       },
       {
+        "id": "chi-nga-xoi-man-109-ky-con",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
         "id": "diem-tam-134-144-ky-con",
         "ready": false,
         "missing": [
@@ -451,6 +487,18 @@
       },
       {
         "id": "hu-tieu-nam-vang-232-bui-vien",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "hu-tieu-sa-dec-lang-hoa-le-thanh-ton-13-1-le-thanh-ton",
         "ready": false,
         "missing": [
           "pin",
