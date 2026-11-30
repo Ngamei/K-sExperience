@@ -50,3 +50,19 @@ describe("partner content (D99, mirrors migration 0020)", () => {
     expect(o.partner).toMatchObject({ publishedAt: "2026-12-05", offers: [{ title: "Phở" }] });
   });
 });
+
+import { DEFAULT_OFFER, editorBusinessType } from "@/lib/partner/business-type";
+import { BUSINESS_TYPE_DEFS } from "@/lib/business/profile";
+describe("D106: the editor speaks the business type", () => {
+  it("restaurant → Thực đơn + dish; nail salon → Dịch vụ & mẫu + service; Pilates → trial", () => {
+    expect(editorBusinessType(["food"], "restaurant")).toBe("restaurant");
+    expect(DEFAULT_OFFER.restaurant).toBe("dish");
+    const nail = editorBusinessType(["beauty"], "nail salon");
+    expect(nail).toBe("nail-salon");
+    expect(BUSINESS_TYPE_DEFS[nail].label.vi).toBe("Tiệm nail");
+    expect(BUSINESS_TYPE_DEFS[nail].offeringsTitle.vi).toBe("Dịch vụ & mẫu");
+    expect(DEFAULT_OFFER[nail]).toBe("service");
+    expect(editorBusinessType(["food", "sport"], "pilates studio")).toBe("pilates");
+    expect(editorBusinessType([], "")).toBe("restaurant");
+  });
+});

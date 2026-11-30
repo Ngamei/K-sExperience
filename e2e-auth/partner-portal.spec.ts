@@ -105,8 +105,12 @@ test("owner claims, Admin invites, owner publishes; the public page shows the up
   await branch.getByTestId("settings-branch").click();
   await expect(owner.getByTestId("partner-editor")).toBeVisible();
   await expect(owner.getByTestId("partner-edit-bar")).toContainText("no draft yet");
+  // D106: the editor speaks the business type (restaurant → "Menu", new items default to Dish)
+  await expect(owner.getByTestId("partner-business-type")).toHaveText("Vietnamese restaurant");
+  await expect(owner.getByTestId("partner-offers-title")).toHaveText("Menu");
   await owner.getByTestId("pe-phone").fill("028 3829 7943");
   await owner.getByTestId("partner-add-offer").click();
+  await expect(owner.getByTestId("partner-offer").getByLabel("Type")).toHaveValue("dish");
   await owner.getByTestId("partner-offer").getByPlaceholder("Name").fill("Phở bò tái");
   await owner.getByTestId("partner-offer").getByPlaceholder("Price (VND)").fill("95000");
   await expect(owner.getByTestId("partner-draft-status")).toHaveText("Unsaved changes");

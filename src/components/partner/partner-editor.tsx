@@ -17,6 +17,9 @@ import {
 } from "@/lib/partner/api";
 import { changedFields, cleanContent, DAYS, nameOrAddressChanged, OFFER_KINDS, pageMissing, PartnerContentSchema, type Day, type PartnerContent, type PartnerOffer } from "@/lib/partner/content";
 import { fill } from "@/lib/i18n/partner-dict";
+import { useT } from "@/lib/i18n/use-t";
+import { BUSINESS_TYPE_DEFS } from "@/lib/business/profile";
+import { DEFAULT_OFFER, editorBusinessType } from "@/lib/partner/business-type";
 import { card, errorText, field, label, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
 
 const DAY_LABEL: Record<Day, string> = { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" };
@@ -73,6 +76,7 @@ const hhmm = (iso: string) => new Date(iso).toLocaleTimeString("vi-VN", { hour: 
 const withFlag = (href: string, flag: string) => href + (href.includes("?") ? "&" : "?") + flag;
 const small = "text-[11px] uppercase tracking-[0.08em] text-muted";
 
+
 type ListingData = NonNullable<Awaited<ReturnType<typeof getListing>>>;
 /**
  * D101: the editor uses the public page's own layout (header, facts, "From the business", hours) with every field
@@ -98,6 +102,9 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
   const changed = changedFields(published?.content ?? null, candidate);
   const valid = PartnerContentSchema.safeParse(candidate);
   const href = publicPageHref(id, base.experiences);
+  const { locale } = useT();
+  const btype = editorBusinessType(base.experiences, base.venue_type);
+  const bdef = BUSINESS_TYPE_DEFS[btype];
   const ok = !busy && valid.success && parsedHours !== "invalid";
 
   const set = <K extends keyof PartnerContent>(k: K, v: PartnerContent[K]) => { setDirty(true); setC((x) => ({ ...x, [k]: v })); };
@@ -133,7 +140,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
   return (
     <div className="space-y-5 pb-48 lg:pb-28" data-testid="partner-editor-page">
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-forest px-4 py-2.5 text-sm text-paper" data-testid="partner-edit-bar">
-        <span>{fill(s.editing, { name: base.name })} · {savedAt ? fill(s.draftLoaded, { time: hhmm(savedAt) }) : s.noDraftYet}</span>
+        <span>{fill(s.editing, { name: base.name })} · <span className="rounded-full bg-paper/20 px-2 py-0.5 text-xs" data-testid="partner-business-type" data-type={btype}>{bdef.label[locale]}</span> · {savedAt ? fill(s.draftLoaded, { time: hhmm(savedAt) }) : s.noDraftYet}</span>
         <span className="flex items-center gap-2">
           {published ? (published.hidden ? <Badge tone="warn">{s.hidden}</Badge> : <Badge tone="forest">{s.live}</Badge>) : <Badge tone="ochre">{s.notPublishedYet}</Badge>}
           <Button asChild size="sm" variant="outline" className="bg-paper text-forest"><Link href="/settings/#your-business">{s.close}</Link></Button>
@@ -178,7 +185,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
           <p className={small}>{s.fromBusiness}</p>
           <div><label className={small} htmlFor="pe-description">{s.description}</label>
             <textarea id="pe-description" className={field + " mt-1 h-24 py-2"} value={c.description ?? ""} onChange={(e) => set("description", e.target.value)} data-testid="pe-description" /></div>
-          <p className={small}>{s.offers}</p>
+          <p className={small} data-testid="partner-offers-title">{bdef.offeringsTitle[locale]}</p>
           <ul className="space-y-3">
             {(c.offers ?? []).map((o, i) => (
               <li key={i} className="grid gap-2 rounded-2xl border border-line/70 p-3 sm:grid-cols-6" data-testid="partner-offer">
@@ -193,7 +200,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
               </li>
             ))}
           </ul>
-          <Button variant="outline" size="sm" onClick={() => set("offers", [...(c.offers ?? []), { kind: base.sport ? "trial" : "dish", title: "" }])} data-testid="partner-add-offer"><Plus /> {s.addOffer}</Button>
+          <Button variant="outline" size="sm" onClick={() => set("offers", [...(c.offers ?? []), { kind: base.sport ? "trial" : DEFAULT_OFFER[btype], title: "" }])} data-testid="partner-add-offer"><Plus /> {s.addOffer}</Button>
         </section>
         <aside className="space-y-4">
           <fieldset className="rounded-3xl border border-line/80 bg-paper p-4">
