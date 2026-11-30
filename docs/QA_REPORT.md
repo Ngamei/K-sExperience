@@ -1,5 +1,14 @@
 # QA report
 
+## Structured menus — D106–D108, migration 0025 (2026-11-30, branch `claude/charming-feynman-4m4432`, merged with `main` @ `e8e31c3`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0025) | ✅ ALL DB TESTS PASSED — 9 new `S:` checks: nail fields + booking methods accepted; range must go up; bad Zalo / walk_in / catalogue id refused; nail page needs a main service with a duration (an add-on alone does not count) and a way to book; restaurants have no nail rule; a dish link must name a real catalogue dish |
+| 2 | Unit (`partner-content.test.ts`) | ✅ 10 — price text per type; schema; nail page rule; business type → label, menu title, default kind |
+| 3 | `e2e-auth/partner-portal.spec.ts` (desktop + mobile) | ✅ 12 — restaurant: "Menu" title, Dish default, catalogue search → Phở Sài Gòn + variant "Tái" → public "See the dish in the catalogue" → `/dishes/pho-sai-gon/`; nail salon (test fixture): lands in the editor (no public page while Nail & beauty is coming soon), rule blocks publish until a timed service + walk-in, groups/duration/from/per-nail/add-on stored; "Load theirs" reloads the other manager's draft |
+| 4 | `npm run qa` | ✅ typecheck · lint · **272** unit/integration · build · e2e **141** + 1 skipped · auth e2e **80** · modules e2e **66** |
+
 ## PR #16 venues re-imported as PO-GMAPS-004 / 005 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `48f4508`)
 
 | # | Check | Result |
