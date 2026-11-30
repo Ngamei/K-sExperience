@@ -1,6 +1,6 @@
 # QA report
 
-## Admin hub sync + deploy guard — D111 (2026-11-30, branch `claude/loving-bohr-8an5xz`, merged with `main` @ `7054e92`)
+## Admin hub sync + deploy guard — D112 (2026-11-30, branch `claude/loving-bohr-8an5xz`, merged with `main` @ `7054e92`)
 
 | Command | Result |
 | --- | --- |

@@ -20,7 +20,7 @@ if [ "$HAS_SCHEMA" = "t" ] && [ "$HAS_HISTORY" != "t" ]; then
   "$SUPABASE" migration repair --db-url "$SUPABASE_DB_URL" --status applied 0001 0002 0003 0004 0005 0006 0007 0008 0009 0010 --yes
 fi
 
-# D111: never let the seed overwrite admin-hub work. Changes made in /admin after the repository's last
+# D112: never let the seed overwrite admin-hub work. Changes made in /admin after the repository's last
 # `npm run db:pull` (data/source/admin-hub.json → pulledAt) must be pulled into Git first.
 if [ "$HAS_SCHEMA" = "t" ]; then
   echo "Admin-hub guard:"
@@ -28,7 +28,7 @@ if [ "$HAS_SCHEMA" = "t" ]; then
   GUARD=$("${PSQL[@]}" -f /tmp/ksx-admin-guard.sql)
   echo "  $GUARD"
   if [ "${GUARD#ADMIN GUARD PASS}" = "$GUARD" ]; then
-    echo "::error::The admin hub has changes that are not in the repository. Run npm run db:pull, open a PR with the result and merge it; nothing was deployed (docs/SUPABASE.md, D111)."
+    echo "::error::The admin hub has changes that are not in the repository. Run npm run db:pull, open a PR with the result and merge it; nothing was deployed (docs/SUPABASE.md, D112)."
     exit 1
   fi
 fi

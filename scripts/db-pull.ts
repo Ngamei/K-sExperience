@@ -1,5 +1,5 @@
 /**
- * Brings admin-hub work back into the repository (D111).
+ * Brings admin-hub work back into the repository (D112).
  *   NEXT_PUBLIC_SUPABASE_URL=… NEXT_PUBLIC_SUPABASE_ANON_KEY=… npm run db:pull            write the overlay + canonical files
  *   … npm run db:pull -- --check                                                            report only (exit 1 when out of sync)
  *

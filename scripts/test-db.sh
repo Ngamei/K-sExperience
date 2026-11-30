@@ -25,7 +25,7 @@ rm -f "/tmp/ksx_cols_$$.sql"
 PARITY=$(as_pg psql -X -At -v ON_ERROR_STOP=1 -d "$DB" -f "/tmp/ksx_parity_$$.sql"); rm -f "/tmp/ksx_parity_$$.sql"
 echo "$PARITY"
 echo "$PARITY" | grep -q "PARITY FAIL" && { echo "SEED PARITY FAILED"; exit 1; }
-# D111 deploy guard: passes on a freshly seeded database, fails once a signed-in editor changes content after pulledAt.
+# D112 deploy guard: passes on a freshly seeded database, fails once a signed-in editor changes content after pulledAt.
 GUARD_AT="2000-01-01T00:00:00Z"
 (cd "$ROOT" && node scripts/ts.mjs scripts/print-admin-guard-sql.ts "$GUARD_AT") > "/tmp/ksx_guard_$$.sql"; chmod 644 "/tmp/ksx_guard_$$.sql"
 G1=$(as_pg psql -X -At -v ON_ERROR_STOP=1 -d "$DB" -f "/tmp/ksx_guard_$$.sql")

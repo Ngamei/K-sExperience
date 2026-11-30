@@ -1,4 +1,4 @@
-/** D111 — admin hub → repository sync: diff, overlay fold, overlay application. */
+/** D112 — admin hub → repository sync: diff, overlay fold, overlay application. */
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
@@ -25,7 +25,7 @@ function roundTrip(food: FoodRecords): FoodRecords {
   return { dishes: live.dishes, restaurants: live.restaurants, links: live.links };
 }
 
-describe("D111 · diffLiveAgainstRepo", () => {
+describe("D112 · diffLiveAgainstRepo", () => {
   it("the repository round-tripped through the database rows has no differences", () => {
     expect(diffLiveAgainstRepo(repo, roundTrip(repo))).toEqual([]);
   });
@@ -56,7 +56,7 @@ describe("D111 · diffLiveAgainstRepo", () => {
   });
 });
 
-describe("D111 · overlay", () => {
+describe("D112 · overlay", () => {
   it("folds added/changed records whole and records removed links; a removed venue needs a person", () => {
     const live = clone(roundTrip(repo));
     live.restaurants[0].googleMapsUrl = "https://maps.app.goo.gl/AbCdEf123";

@@ -23,7 +23,7 @@ Shared hand-off point between **Claude Code** (establishment-first research, men
 
 1. **Claim** — add a `queue.json` entry with `status: "planned"`, your `assignedTo`, a precise `scope` and `claims` (`items` = dish/item ids, `districts` = former district names). Intake warns when another agent's active claim covers the same item in the same district. Current split: Claude Code = central districts (Quận 1/3/5/10, Phú Nhuận) + menus/prices + Coffee/Spa/Bars/Sport; ChatGPT = master catalogue (GPT-CAT-*) and outer districts (GPT-FOOD-*).
 2. **Research** — one batch file per queue entry, from `templates/`. Batch id `<AGENT>-<SCOPE>-<NNN>` (CC, GPT, CX, PO), e.g. `GPT-FOOD-001`.
-   Before importing, run `npm run db:pull` so admin-hub edits are in Git first (D111; the deploy guard blocks otherwise).
+   Before importing, run `npm run db:pull` so admin-hub edits are in Git first (D112; the deploy guard blocks otherwise).
 3. **Dry run** — `npm run intake -- research-exchange/inbox/GPT-FOOD-001.json`. Validates schema, ids, sources, prices, photo metadata, HCMC boundary, duplicates against `exports/`, claims overlap, and geocodes in a scratch copy (street must match, ≤ 6 km from the stated district). Writes `reports/<batchId>.md`. Nothing canonical changes.
 4. **Apply** (Claude Code or PO) — `npm run intake -- … --apply`. Backs up canonical files, stores the batch next to the legacy batches (rejected venues kept as `excluded` with the reason), runs the existing importer, verifies that **no existing id disappeared** (user saved items, history, passports and notes reference them) and restores automatically on any failure.
 5. **Rollback** — `npm run intake -- --rollback <batchId>` restores the backup and removes the stored batch.

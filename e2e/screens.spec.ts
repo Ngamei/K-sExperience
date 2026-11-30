@@ -154,7 +154,7 @@ test.describe("Admin CMS (local mode)", () => {
     await expect(issues).toContainText("neighbourhood");
     await page.getByTestId("restaurant-neighbourhood").fill("Phường Bến Thành");
     await expect(issues).toHaveCount(0);
-    // D111: an exact Google Maps place link can be pasted; anything else is refused with a hint.
+    // D112: an exact Google Maps place link can be pasted; anything else is refused with a hint.
     await page.getByTestId("restaurant-maps-url").fill("https://example.org/not-maps");
     await expect(issues).toContainText("Google Maps link");
     await page.getByTestId("restaurant-maps-url").fill("https://maps.app.goo.gl/AbCdEf123");
