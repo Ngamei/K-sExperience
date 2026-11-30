@@ -1,5 +1,5 @@
 /**
- * D110 deploy guard: prints READ-ONLY SQL that lists admin-hub changes newer than the repository's last pull
+ * D111 deploy guard: prints READ-ONLY SQL that lists admin-hub changes newer than the repository's last pull
  * (data/source/admin-hub.json → pulledAt). Run by scripts/db-deploy.sh BEFORE migrations and seed: if the database
  * holds such changes, the seed would overwrite them, so the deploy stops and asks for `npm run db:pull`.
  * Output: one line "ADMIN GUARD PASS" or "ADMIN GUARD FAIL <n>: <table> <key> <action> <time>; …".

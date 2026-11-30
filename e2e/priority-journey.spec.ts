@@ -53,8 +53,7 @@ test("priority journey: explore → region + category → dish → HCMC availabi
   await expect(page).toHaveURL(/\/settings\/?$/);
   await expect(page.getByTestId("experience-food")).toHaveAttribute("aria-pressed", "true");
   for (const id of ["bars", "coffee", "spa", "sport"]) await expect(page.getByTestId(`pilot-badge-${id}`)).toHaveText("Pilot");
-  await expect(page.getByTestId("experience-shopping")).toBeDisabled();
-  await expect(page.getByTestId("experience-shopping")).toContainText("Coming soon");
+  await expect(page.getByTestId("experience-shopping")).toBeEnabled(); // D110: Shopping is an open pilot
 });
 
 test("sample venues are opt-in, always labelled, and never verified-real", async ({ page }) => {

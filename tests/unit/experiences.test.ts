@@ -8,9 +8,9 @@ describe("experience registry", () => {
     expect(EXPERIENCES.map((e) => e.id)).toEqual(["food", "bars", "coffee", "spa", "beauty", "shopping", "sport"]);
     expect([...EXPERIENCE_IDS]).toEqual(EXPERIENCES.map((e) => e.id));
   });
-  it("Food is active; Bars, Coffee, Spa & wellness, Nail & beauty (D109) and Sport are open pilots; Shopping stays locked; Sport lists Pickleball and Pilates", () => {
-    expect(EXPERIENCES.filter((e) => isSelectable(e)).map((e) => e.id)).toEqual(["food", "bars", "coffee", "spa", "beauty", "sport"]);
-    expect(EXPERIENCES.filter((e) => isPilot(e)).map((e) => e.id)).toEqual(["bars", "coffee", "spa", "beauty", "sport"]);
+  it("Food is active; Bars, Coffee, Spa & wellness, Nail & beauty (D109), Shopping (D110) and Sport are open pilots; Sport lists Pickleball and Pilates", () => {
+    expect(EXPERIENCES.filter((e) => isSelectable(e)).map((e) => e.id)).toEqual(["food", "bars", "coffee", "spa", "beauty", "shopping", "sport"]);
+    expect(EXPERIENCES.filter((e) => isPilot(e)).map((e) => e.id)).toEqual(["bars", "coffee", "spa", "beauty", "shopping", "sport"]);
     const sport = EXPERIENCES.find((e) => e.id === "sport")!;
     expect(sport.status).toBe("pilot-planned");
     expect(sport.name).toEqual({ en: "Sport", vi: "Thể thao" });
@@ -30,7 +30,7 @@ describe("experience registry", () => {
     expect(isSelectable(coffee)).toBe(true);
     expect(isSelectable({ ...coffee, enabledByDefault: false })).toBe(false);
     expect(isSelectable({ ...coffee, enabledByDefault: false }, (f) => f === "NEXT_PUBLIC_FEATURE_COFFEE")).toBe(true);
-    expect(isSelectable(EXPERIENCES.find((e) => e.id === "shopping")!, () => true)).toBe(false);
+    expect(isSelectable({ ...EXPERIENCES.find((e) => e.id === "shopping")!, implemented: false }, () => true)).toBe(false);
   });
   it("navigation: same slots, icons and positions in every module; module labels and routes", () => {
     const food = navFor(EXPERIENCES[0]);
@@ -68,7 +68,7 @@ describe("experience registry", () => {
     expect(getExperience("sport").id).toBe("sport");
     expect(getExperience("nonsense").id).toBe("food");
     expect(getExperience("coffee").id).toBe("coffee");
-    expect(getExperience("shopping").id).toBe("food"); // not implemented
+    expect(getExperience("shopping").id).toBe("shopping"); // D110: built
     expect(navFor(getExperience("food")).length).toBe(7);
     expect(navFor(getExperience("coffee")).length).toBe(6);
   });
