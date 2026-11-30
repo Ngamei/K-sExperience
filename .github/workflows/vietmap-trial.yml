@@ -1,0 +1,39 @@
+# VietMap trial (D70) — READ-ONLY. Compares our street-level pins with VietMap geocoding and writes a report to the
+# job summary (+ a downloadable report file). Never changes data or the site; VietMap's coordinates are not stored.
+# Needs the repository secret VIETMAP_API_KEY (VietMap console → Consumers → "default" key).
+# Run it from GitHub → Actions → "VietMap trial" → Run workflow. Free trial: ≤1,500 lookups/day; each venue uses 2.
+name: VietMap trial
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many street-level venues to check in this run"
+        default: "150"
+      offset:
+        description: "Start after this many venues (the previous report says the next offset)"
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Check the secret is configured
+        env: { VIETMAP_API_KEY: "${{ secrets.VIETMAP_API_KEY }}" }
+        run: test -n "$VIETMAP_API_KEY" || { echo "::error::Add the VIETMAP_API_KEY repository secret (Settings → Secrets and variables → Actions)"; exit 1; }
+      - name: Compare pins with VietMap
+        env:
+          VIETMAP_API_KEY: "${{ secrets.VIETMAP_API_KEY }}"
+          LIMIT: "${{ inputs.limit }}"
+          OFFSET: "${{ inputs.offset }}"
+        run: npx tsx scripts/vietmap-trial.ts --limit "$LIMIT" --offset "$OFFSET" --max-calls 1400
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: vietmap-trial-report, path: vietmap-trial-report.md, retention-days: 30, if-no-files-found: ignore }
