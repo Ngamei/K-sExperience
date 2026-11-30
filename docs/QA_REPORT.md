@@ -1,5 +1,13 @@
 # QA report
 
+## Partner invitation request form — D100, migration 0021 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `fe8a428`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0021) | ✅ ALL DB TESTS PASSED — new `P:` checks: request keeps contact details; phone required; malformed MST refused; non-http shop link refused; non-staff cannot tick checks; re-sending updates the one open request; staff record checks; unknown check names refused |
+| 2 | `e2e-auth/partner-portal.spec.ts` (desktop + mobile) | ✅ 6 — form needs name + phone; bad MST keeps Send disabled; contact email pre-filled, the account-email note shown; "2 working days" copy, no "to your email"; update details later; Admin sees details, tap-to-call `tel:0901234567`, ticks are saved; rest of the journey unchanged |
+| 3 | `npm run qa` | ✅ typecheck · lint · **262** unit/integration · build · e2e **139** + 1 skipped · auth e2e **74** · modules e2e **66** |
+
 ## Partner Portal phase 1 — D99, migration 0020 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `1446646`)
 
 | # | Check | Result |
