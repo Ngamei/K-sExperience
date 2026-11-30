@@ -96,6 +96,17 @@ test("open pilots Bars, Spa and Sport render real sourced data; Shopping stays C
   await expect(page.getByTestId("pilots-sport")).toHaveText(/Pickleball.*Pilates/);
 });
 
+test("Nail & beauty (D109): sourced service catalogue; no venues yet shows an honest empty state, never invented salons", async ({ page }) => {
+  await page.goto("/beauty/catalogue/");
+  await expect(page.getByTestId("module-unavailable")).toHaveCount(0);
+  await expect(page.getByTestId("item-card")).toHaveCount(8);
+  await expect(page.getByTestId("item-card").filter({ hasText: "Gel polish" })).toHaveCount(1);
+  await page.goto("/beauty/nearby/");
+  await expect(page.getByTestId("establishment-empty")).toHaveAttribute("data-kind", "no-venues");
+  await page.goto("/beauty/item/?id=nails-gel-polish");
+  await expect(page.getByRole("link", { name: /Wikipedia — Gel nails/ })).toBeVisible();
+});
+
 test("production-like build: no fictional venues, no sample toggle, no development banners", async ({ page, request }) => {
   const food = await (await request.get("/data/food.json")).json();
   expect(food.restaurants.some((r: { isSample: boolean }) => r.isSample)).toBe(false);

@@ -103,3 +103,4 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D102 team (migration 0023): owner invites managers (one-time link), removes them, cancels invites; managers edit/publish only; Admin invite role choice
 - [x] D103 Nail & beauty split from Spa & wellness (coming soon; migration 0024); next: BEAUTY-02 images, BEAUTY-03 venues
 - [x] D106–D108 (migration 0025): editor speaks the business type; nail services menu (groups, duration, price types, add-ons, how to book, nail page rule); restaurant dishes link to K's catalogue with variants
+- [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`

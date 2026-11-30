@@ -15,7 +15,12 @@ const PK = {
 const RESTAURANTS = JSON.parse(readFileSync(new URL("../data/hcmc-restaurants.json", import.meta.url), "utf8")).restaurants
   .map((r) => ({ id: r.id, name: r.name, address: r.address, neighbourhood: r.neighbourhood, venue_type: r.venueType, is_sample: Boolean(r.isSample), opening_hours: r.openingHours ?? null, contact: r.contact ?? null }));
 // Test-only fixture (never shipped): a nail salon so the D107 services editor can be exercised; "beauty" has no venues yet.
-RESTAURANTS.push({ id: "test-nail-salon", name: "[TEST] Tiệm Nail Mẫu", address: "1 Đường Thử, Phường Bến Thành, TP. Hồ Chí Minh", neighbourhood: "Phường Bến Thành", venue_type: "nail salon", is_sample: false, opening_hours: { mon: [["09:00", "20:00"]], tue: [], wed: [], thu: [], fri: [], sat: [], sun: [] }, contact: null });
+RESTAURANTS.push({ id: "test-nail-salon", name: "[TEST] Tiệm Nail Mẫu", address: "1 Đường Thử, Phường Bến Thành, TP. Hồ Chí Minh", neighbourhood: "Phường Bến Thành", venue_type: "nail salon", is_sample: false, opening_hours: { mon: [["09:00", "20:00"]], tue: [], wed: [], thu: [], fri: [], sat: [], sun: [] }, contact: null,
+  lon: 106.7, lat: 10.775, coordinate_precision: "street", attributes: { beautyTypes: ["nail-salon"] }, delivery_links: [], last_verified: "2026-11-30" });
+// D109: the Nail & beauty module read path (experience_items + establishment_experiences) for the test salon only;
+// other modules keep falling back to their bundled files, as before.
+const BEAUTY_ITEMS = JSON.parse(readFileSync(new URL("../data/experiences/beauty.json", import.meta.url), "utf8")).items.map((i) => ({ id: i.id, experience_id: "beauty", name_vi: i.nameVi, name_en: i.nameEn, alt_names: i.altNames, category: i.category, attributes: i.attributes, description_vi: i.description.vi, description_en: i.description.en, photos: i.photos, sources: i.sources, verification_status: i.verification.status, dataset: i.dataset }));
+const NAIL_TAG = { establishment_id: "test-nail-salon", experience_id: "beauty" };
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
 const reset = () => { db = { partner: { access: [], invitations: [], requests: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
@@ -325,7 +330,14 @@ createServer(async (req, res) => {
       const fs = filters(url).filter(([k, v]) => k !== "or" && !(k === "id" && v.startsWith("in.")));
       return one(list.filter((r) => match(r, fs)).slice(0, Number(url.searchParams.get("limit") ?? 50)));
     }
-    if (t === "establishment_experiences" && req.method === "GET") return send(res, 200, [{ experience_id: url.searchParams.get("establishment_id") === "eq.test-nail-salon" ? "beauty" : "food" }]);
+    if (t === "establishment_experiences" && req.method === "GET") {
+      const est = url.searchParams.get("establishment_id"), exp = url.searchParams.get("experience_id");
+      if (exp === "eq.beauty" || est?.startsWith("in.")) return send(res, 200, exp === "eq.beauty" || est.includes("test-nail-salon") ? [NAIL_TAG] : []);
+      return send(res, 200, [{ experience_id: est === "eq.test-nail-salon" ? "beauty" : "food" }]);
+    }
+    if (t === "experience_items" && req.method === "GET" && url.searchParams.get("experience_id") === "eq.beauty") return send(res, 200, BEAUTY_ITEMS);
+    if (t === "restaurant_sources" && req.method === "GET" && url.searchParams.get("restaurant_id")?.includes("test-nail-salon")) return send(res, 200, []);
+    if (t === "offerings" && req.method === "GET" && BEAUTY_ITEMS.some((i) => url.searchParams.get("item_id")?.includes(i.id))) return send(res, 200, []);
     if (t === "dishes" && req.method === "GET") {
       let list = DISHES;
       const or = url.searchParams.get("or"), idf = url.searchParams.get("id");

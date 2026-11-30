@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "experienceId": "beauty",
+    "note": "beauty pilot: catalogue items from published references (seed, not yet reviewed); venues and offerings from desk research — every offering cites a published source; status source-listed. Built by scripts/build-experience-research.ts.",
+    "dataset": "seed",
+    "generatedAt": "2026-11-30"
+  },
+  "items": [
+    {
+      "id": "nails-manicure",
+      "experienceId": "beauty",
+      "nameVi": "Làm móng tay",
+      "nameEn": "Manicure",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Hand and fingernail care"
+      },
+      "description": {
+        "vi": "Chăm sóc thẩm mỹ cho bàn tay và móng tay.",
+        "en": "Cosmetic care of the hands and fingernails."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Manicure",
+          "url": "https://en.wikipedia.org/wiki/Manicure"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified"
+      },
+      "dataset": "seed"
+    },
+    {
+      "id": "nails-pedicure",
+      "experienceId": "beauty",
+      "nameVi": "Làm móng chân",
+      "nameEn": "Pedicure",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Foot and toenail care"
+      },
+      "description": {
+        "vi": "Chăm sóc thẩm mỹ cho bàn chân và móng chân.",
+        "en": "Cosmetic care of the feet and toenails."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Pedicure",
+          "url": "https://en.wikipedia.org/wiki/Pedicure"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified"
+      },
+      "dataset": "seed"
+    },
+    {
+      "id": "nails-gel-polish",
+      "experienceId": "beauty",
+      "nameVi": "Sơn gel",
+      "nameEn": "Gel polish",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Gel nail polish cured under a UV or LED lamp"
+      },
+      "description": {
+        "vi": "Sơn móng dạng gel được làm cứng dưới đèn UV hoặc LED, bền hơn sơn thường.",
+        "en": "Nail polish made of a gel that is hardened under a UV or LED lamp, lasting longer than ordinary polish."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Gel nails",
+          "url": "https://en.wikipedia.org/wiki/Gel_nails"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified"
+      },
+      "dataset": "seed"
+    },
+    {
+      "id": "nails-extensions",
+      "experienceId": "beauty",
+      "nameVi": "Đắp móng / nối móng",
+      "nameEn": "Nail extensions",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Artificial nails (acrylic, gel or tips)"
+      },
+      "description": {
+        "vi": "Móng giả đắp hoặc gắn lên móng thật, ví dụ đắp bột (acrylic) hoặc gel.",
+        "en": "Artificial nails added over or onto the natural nails, for example acrylic or gel extensions."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Artificial nails",
+          "url": "https://en.wikipedia.org/wiki/Artificial_nails"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified"
+      },
+      "dataset": "seed"
+    },
+    {
+      "id": "nails-art",
+      "experienceId": "beauty",
+      "nameVi": "Vẽ móng",
+      "nameEn": "Nail art",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Designs painted or applied on the nails"
+      },
+      "description": {
+        "vi": "Vẽ, trang trí hoặc đính phụ kiện lên móng.",
+        "en": "Painting, decorating or embellishing the nails with designs."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Nail art",
+          "url": "https://en.wikipedia.org/wiki/Nail_art"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified"
+      },
+      "dataset": "seed"
+    },
+    {
+      "id": "lash-extensions",
+      "experienceId": "beauty",
+      "nameVi": "Nối mi",
+      "nameEn": "Eyelash extensions",
+      "altNames": [],
+      "category": "lash-brow",
+      "attributes": {
+        "serviceType": "Individual false lashes attached to natural lashes"
+      },
+      "description": {
+        "vi": "Sợi mi nhân tạo được gắn từng sợi lên mi thật để mi dài và dày hơn.",
+        "en": "Synthetic or natural fibres attached one by one to the natural eyelashes to make them longer and fuller."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Eyelash extensions",
+          "url": "https://en.wikipedia.org/wiki/Eyelash_extensions"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified"
+      },
+      "dataset": "seed"
+    },
+    {
+      "id": "hair-cut",
+      "experienceId": "beauty",
+      "nameVi": "Cắt tóc",
+      "nameEn": "Haircut",
+      "altNames": [],
+      "category": "hair",
+      "attributes": {
+        "serviceType": "Cutting and styling the hair"
+      },
+      "description": {
+        "vi": "Cắt và tạo kiểu tóc, thường kèm gội và sấy.",
+        "en": "Cutting and shaping the hair, often with washing and styling."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Haircut",
+          "url": "https://en.wikipedia.org/wiki/Haircut"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified"
+      },
+      "dataset": "seed"
+    },
+    {
+      "id": "hair-colouring",
+      "experienceId": "beauty",
+      "nameVi": "Nhuộm tóc",
+      "nameEn": "Hair colouring",
+      "altNames": [],
+      "category": "hair",
+      "attributes": {
+        "serviceType": "Changing the colour of the hair"
+      },
+      "description": {
+        "vi": "Thay đổi màu tóc bằng thuốc nhuộm, highlight hoặc tẩy tóc.",
+        "en": "Changing the colour of the hair with dyes, highlights or bleaching."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Hair coloring",
+          "url": "https://en.wikipedia.org/wiki/Hair_coloring"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified"
+      },
+      "dataset": "seed"
+    }
+  ],
+  "establishments": [],
+  "offerings": []
+}

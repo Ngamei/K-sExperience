@@ -1,0 +1,165 @@
+{
+  "note": "Nail & beauty pilot catalogue (D109) — well-documented services only, each with a published reference; seed-unverified until reviewed. No researched venues yet.",
+  "items": [
+    {
+      "id": "nails-manicure",
+      "nameVi": "Làm móng tay",
+      "nameEn": "Manicure",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Hand and fingernail care"
+      },
+      "description": {
+        "en": "Cosmetic care of the hands and fingernails.",
+        "vi": "Chăm sóc thẩm mỹ cho bàn tay và móng tay."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Manicure",
+          "url": "https://en.wikipedia.org/wiki/Manicure"
+        }
+      ]
+    },
+    {
+      "id": "nails-pedicure",
+      "nameVi": "Làm móng chân",
+      "nameEn": "Pedicure",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Foot and toenail care"
+      },
+      "description": {
+        "en": "Cosmetic care of the feet and toenails.",
+        "vi": "Chăm sóc thẩm mỹ cho bàn chân và móng chân."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Pedicure",
+          "url": "https://en.wikipedia.org/wiki/Pedicure"
+        }
+      ]
+    },
+    {
+      "id": "nails-gel-polish",
+      "nameVi": "Sơn gel",
+      "nameEn": "Gel polish",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Gel nail polish cured under a UV or LED lamp"
+      },
+      "description": {
+        "en": "Nail polish made of a gel that is hardened under a UV or LED lamp, lasting longer than ordinary polish.",
+        "vi": "Sơn móng dạng gel được làm cứng dưới đèn UV hoặc LED, bền hơn sơn thường."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Gel nails",
+          "url": "https://en.wikipedia.org/wiki/Gel_nails"
+        }
+      ]
+    },
+    {
+      "id": "nails-extensions",
+      "nameVi": "Đắp móng / nối móng",
+      "nameEn": "Nail extensions",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Artificial nails (acrylic, gel or tips)"
+      },
+      "description": {
+        "en": "Artificial nails added over or onto the natural nails, for example acrylic or gel extensions.",
+        "vi": "Móng giả đắp hoặc gắn lên móng thật, ví dụ đắp bột (acrylic) hoặc gel."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Artificial nails",
+          "url": "https://en.wikipedia.org/wiki/Artificial_nails"
+        }
+      ]
+    },
+    {
+      "id": "nails-art",
+      "nameVi": "Vẽ móng",
+      "nameEn": "Nail art",
+      "altNames": [],
+      "category": "nails",
+      "attributes": {
+        "serviceType": "Designs painted or applied on the nails"
+      },
+      "description": {
+        "en": "Painting, decorating or embellishing the nails with designs.",
+        "vi": "Vẽ, trang trí hoặc đính phụ kiện lên móng."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Nail art",
+          "url": "https://en.wikipedia.org/wiki/Nail_art"
+        }
+      ]
+    },
+    {
+      "id": "lash-extensions",
+      "nameVi": "Nối mi",
+      "nameEn": "Eyelash extensions",
+      "altNames": [],
+      "category": "lash-brow",
+      "attributes": {
+        "serviceType": "Individual false lashes attached to natural lashes"
+      },
+      "description": {
+        "en": "Synthetic or natural fibres attached one by one to the natural eyelashes to make them longer and fuller.",
+        "vi": "Sợi mi nhân tạo được gắn từng sợi lên mi thật để mi dài và dày hơn."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Eyelash extensions",
+          "url": "https://en.wikipedia.org/wiki/Eyelash_extensions"
+        }
+      ]
+    },
+    {
+      "id": "hair-cut",
+      "nameVi": "Cắt tóc",
+      "nameEn": "Haircut",
+      "altNames": [],
+      "category": "hair",
+      "attributes": {
+        "serviceType": "Cutting and styling the hair"
+      },
+      "description": {
+        "en": "Cutting and shaping the hair, often with washing and styling.",
+        "vi": "Cắt và tạo kiểu tóc, thường kèm gội và sấy."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Haircut",
+          "url": "https://en.wikipedia.org/wiki/Haircut"
+        }
+      ]
+    },
+    {
+      "id": "hair-colouring",
+      "nameVi": "Nhuộm tóc",
+      "nameEn": "Hair colouring",
+      "altNames": [],
+      "category": "hair",
+      "attributes": {
+        "serviceType": "Changing the colour of the hair"
+      },
+      "description": {
+        "en": "Changing the colour of the hair with dyes, highlights or bleaching.",
+        "vi": "Thay đổi màu tóc bằng thuốc nhuộm, highlight hoặc tẩy tóc."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Hair coloring",
+          "url": "https://en.wikipedia.org/wiki/Hair_coloring"
+        }
+      ]
+    }
+  ]
+}
