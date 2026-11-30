@@ -1,0 +1,179 @@
+"use client";
+/**
+ * Partner Portal data access (D99). Every write is an RPC from migration 0020; the database checks the caller's
+ * partner access, contact verification and the page-complete rule. Reads go through RLS.
+ */
+import type { SupabaseClient } from "@supabase/supabase-js";
+import { cleanContent, PartnerContentSchema, type PartnerContent } from "./content";
+
+export class PartnerError extends Error {}
+const fail = (e: { message: string } | null) => { if (e) throw new PartnerError(e.message); };
+
+export interface ContactStatus { email_confirmed: boolean; phone_confirmed: boolean; phone_required: boolean; verified: boolean }
+export interface PartnerListing { establishment_id: string; name: string; address: string; role: "owner" | "manager"; has_draft: boolean; published_at: string | null; hidden: boolean; experiences: string[] }
+export interface ListingSummary { id: string; name: string; address: string; neighbourhood: string; venue_type: string; is_sample?: boolean }
+export interface Invitation { status: "valid" | "invalid" | "revoked" | "used" | "expired"; establishment_id?: string; establishment_name?: string; role?: string; expires_at?: string; email_matches?: boolean; email_hint?: string }
+export interface InvitationRequest { id: string; establishment_id: string; requester_id: string; role: string; status: "new" | "invited" | "declined" | "cancelled"; decline_reason: string | null; created_at: string; decided_at: string | null }
+export interface PartnerNotification { id: string; establishment_id: string | null; kind: string; payload: Record<string, unknown>; created_at: string; read_at: string | null }
+export interface Transfer { id: string; establishment_id: string; from_user: string; new_owner_email: string; reason: string | null; status: "pending" | "invited" | "declined" | "cancelled" | "completed"; decision_reason: string | null; created_at: string }
+export interface Dispute { id: string; establishment_id: string; claimant_id: string; role: string; evidence: string; status: "open" | "more-evidence" | "claimant" | "current-owner"; decision_reason: string | null; created_at: string }
+export interface Publication { establishment_id: string; content: PartnerContent; published_at: string; hidden: boolean }
+export interface HistoryRow { id: string; establishment_id: string; action: "publish" | "remove-update" | "hide" | "unhide"; content: PartnerContent | null; actor: string | null; reason: string | null; created_at: string }
+export interface InvitationRow { id: string; establishment_id: string; email: string; role: string; created_at: string; expires_at: string; accepted_at: string | null; revoked_at: string | null; request_id: string | null; transfer_id: string | null }
+
+// ------------------------------------------------------------ owner side
+export async function contactStatus(sb: SupabaseClient): Promise<ContactStatus> {
+  const { data, error } = await sb.rpc("my_contact_status"); fail(error);
+  return data as ContactStatus;
+}
+export async function myListings(sb: SupabaseClient): Promise<PartnerListing[]> {
+  const { data, error } = await sb.rpc("my_partner_listings"); fail(error);
+  return (data ?? []) as PartnerListing[];
+}
+export async function getListing(sb: SupabaseClient, id: string): Promise<(ListingSummary & { opening_hours: unknown; contact: { phone?: string; website?: string } | null; sport: boolean; experiences: string[] }) | null> {
+  const { data, error } = await sb.from("restaurants").select("id,name,address,neighbourhood,venue_type,is_sample,opening_hours,contact").eq("id", id).maybeSingle(); fail(error);
+  if (!data) return null;
+  const { data: tags } = await sb.from("establishment_experiences").select("experience_id").eq("establishment_id", id);
+  const experiences = (tags ?? []).map((t) => t.experience_id as string);
+  return { ...(data as ListingSummary & { opening_hours: unknown; contact: { phone?: string; website?: string } | null }), sport: experiences.includes("sport"), experiences };
+}
+/** Flow 1 step 6–7: find the business. Sample venues are never claimable. */
+export async function searchListings(sb: SupabaseClient, q: string): Promise<ListingSummary[]> {
+  const term = q.trim().replace(/[%_,()]/g, " ");
+  if (term.length < 2) return [];
+  const { data, error } = await sb.from("restaurants").select("id,name,address,neighbourhood,venue_type").eq("is_sample", false)
+    .or(`name.ilike.%${term}%,address.ilike.%${term}%`).order("name").limit(12); fail(error);
+  return (data ?? []) as ListingSummary[];
+}
+export async function listingHasOwner(sb: SupabaseClient, id: string): Promise<boolean> {
+  const { data, error } = await sb.rpc("listing_has_owner", { est: id }); fail(error);
+  return Boolean(data);
+}
+export async function requestInvitation(sb: SupabaseClient, id: string, role: "owner" | "manager"): Promise<string> {
+  const { data, error } = await sb.rpc("request_partner_invitation", { est: id, req_role: role }); fail(error);
+  return data as string;
+}
+export async function myRequests(sb: SupabaseClient, userId: string): Promise<InvitationRequest[]> {
+  const { data, error } = await sb.from("partner_invitation_requests").select("*").eq("requester_id", userId).order("created_at", { ascending: false }).limit(20); fail(error);
+  return (data ?? []) as InvitationRequest[];
+}
+export async function peekInvitation(sb: SupabaseClient, token: string): Promise<Invitation> {
+  const { data, error } = await sb.rpc("peek_partner_invitation", { token }); fail(error);
+  return data as Invitation;
+}
+export async function acceptInvitation(sb: SupabaseClient, token: string): Promise<string> {
+  const { data, error } = await sb.rpc("accept_partner_invitation", { token }); fail(error);
+  return data as string;
+}
+export async function getDraft(sb: SupabaseClient, id: string): Promise<PartnerContent | null> {
+  const { data, error } = await sb.from("partner_drafts").select("content").eq("establishment_id", id).maybeSingle(); fail(error);
+  return (data?.content as PartnerContent) ?? null;
+}
+export async function saveDraft(sb: SupabaseClient, id: string, content: PartnerContent): Promise<void> {
+  const clean = PartnerContentSchema.parse(cleanContent(content));
+  const { error } = await sb.from("partner_drafts").upsert({ establishment_id: id, content: clean }, { onConflict: "establishment_id" }); fail(error);
+}
+export async function publish(sb: SupabaseClient, id: string): Promise<{ published_at: string; name_or_address_changed: boolean }> {
+  const { data, error } = await sb.rpc("publish_partner_page", { est: id }); fail(error);
+  return data as { published_at: string; name_or_address_changed: boolean };
+}
+export async function getPublication(sb: SupabaseClient, id: string): Promise<Publication | null> {
+  const { data, error } = await sb.from("partner_publications").select("establishment_id,content,published_at,hidden").eq("establishment_id", id).maybeSingle(); fail(error);
+  return (data as Publication) ?? null;
+}
+export async function myNotifications(sb: SupabaseClient): Promise<PartnerNotification[]> {
+  const { data, error } = await sb.from("partner_notifications").select("id,establishment_id,kind,payload,created_at,read_at").order("created_at", { ascending: false }).limit(30); fail(error);
+  return (data ?? []) as PartnerNotification[];
+}
+export async function markNotificationRead(sb: SupabaseClient, id: string): Promise<void> {
+  const { error } = await sb.from("partner_notifications").update({ read_at: new Date().toISOString() }).eq("id", id); fail(error);
+}
+export async function requestTransfer(sb: SupabaseClient, id: string, email: string, reason: string): Promise<string> {
+  const { data, error } = await sb.rpc("request_partner_transfer", { est: id, new_email: email, why: reason }); fail(error);
+  return data as string;
+}
+export async function cancelTransfer(sb: SupabaseClient, transferId: string): Promise<void> {
+  const { error } = await sb.rpc("cancel_partner_transfer", { tid: transferId }); fail(error);
+}
+export async function listingTransfers(sb: SupabaseClient, id: string): Promise<Transfer[]> {
+  const { data, error } = await sb.from("partner_transfers").select("*").eq("establishment_id", id).order("created_at", { ascending: false }).limit(10); fail(error);
+  return (data ?? []) as Transfer[];
+}
+export async function openDispute(sb: SupabaseClient, id: string, role: "owner" | "manager", evidence: string): Promise<string> {
+  const { data, error } = await sb.rpc("open_partner_dispute", { est: id, claim_role: role, evidence_text: evidence }); fail(error);
+  return data as string;
+}
+export async function addDisputeEvidence(sb: SupabaseClient, disputeId: string, evidence: string): Promise<void> {
+  const { error } = await sb.rpc("add_partner_dispute_evidence", { did: disputeId, evidence_text: evidence }); fail(error);
+}
+export async function myDisputes(sb: SupabaseClient, userId: string): Promise<Dispute[]> {
+  const { data, error } = await sb.from("partner_disputes").select("*").eq("claimant_id", userId).order("created_at", { ascending: false }).limit(20); fail(error);
+  return (data ?? []) as Dispute[];
+}
+
+// ------------------------------------------------------------ admin side (RLS: staff only)
+export async function adminRequests(sb: SupabaseClient): Promise<InvitationRequest[]> {
+  const { data, error } = await sb.from("partner_invitation_requests").select("*").order("created_at", { ascending: false }).limit(100); fail(error);
+  return (data ?? []) as InvitationRequest[];
+}
+export async function declineRequest(sb: SupabaseClient, requestId: string, reason: string) {
+  const { error } = await sb.rpc("decline_partner_invitation_request", { req: requestId, reason }); fail(error);
+}
+export async function createInvitation(sb: SupabaseClient, a: { establishmentId: string; email: string; note: string; role?: "owner" | "manager"; requestId?: string }): Promise<string> {
+  const { data, error } = await sb.rpc("create_partner_invitation", { est: a.establishmentId, invite_email: a.email, note: a.note, inv_role: a.role ?? "owner", from_request: a.requestId ?? null, from_transfer: null }); fail(error);
+  return data as string;
+}
+export async function adminInvitations(sb: SupabaseClient): Promise<InvitationRow[]> {
+  const { data, error } = await sb.from("partner_invitations").select("id,establishment_id,email,role,created_at,expires_at,accepted_at,revoked_at,request_id,transfer_id").order("created_at", { ascending: false }).limit(100); fail(error);
+  return (data ?? []) as InvitationRow[];
+}
+export async function revokeInvitation(sb: SupabaseClient, id: string) {
+  const { error } = await sb.rpc("revoke_partner_invitation", { inv: id }); fail(error);
+}
+export async function adminAccess(sb: SupabaseClient): Promise<{ id: string; establishment_id: string; user_id: string; role: string; source: string; created_at: string }[]> {
+  const { data, error } = await sb.from("partner_access").select("id,establishment_id,user_id,role,source,created_at").is("revoked_at", null).order("created_at", { ascending: false }).limit(200); fail(error);
+  return data ?? [];
+}
+export async function adminTransfers(sb: SupabaseClient): Promise<Transfer[]> {
+  const { data, error } = await sb.from("partner_transfers").select("*").order("created_at", { ascending: false }).limit(100); fail(error);
+  return (data ?? []) as Transfer[];
+}
+export async function decideTransfer(sb: SupabaseClient, id: string, approve: boolean, note: string): Promise<string | null> {
+  const { data, error } = await sb.rpc("decide_partner_transfer", { tid: id, approve, note }); fail(error);
+  return (data as string | null) ?? null;
+}
+export async function adminDisputes(sb: SupabaseClient): Promise<Dispute[]> {
+  const { data, error } = await sb.from("partner_disputes").select("*").order("created_at", { ascending: false }).limit(100); fail(error);
+  return (data ?? []) as Dispute[];
+}
+export async function decideDispute(sb: SupabaseClient, id: string, outcome: "claimant" | "more-evidence" | "current-owner", reason: string) {
+  const { error } = await sb.rpc("decide_partner_dispute", { did: id, outcome, reason }); fail(error);
+}
+export async function adminPublications(sb: SupabaseClient): Promise<Publication[]> {
+  const { data, error } = await sb.from("partner_publications").select("establishment_id,content,published_at,hidden").order("published_at", { ascending: false }).limit(100); fail(error);
+  return (data ?? []) as Publication[];
+}
+export async function publicationHistory(sb: SupabaseClient, id: string): Promise<HistoryRow[]> {
+  const { data, error } = await sb.from("partner_publication_history").select("*").eq("establishment_id", id).order("created_at", { ascending: false }).limit(20); fail(error);
+  return (data ?? []) as HistoryRow[];
+}
+export async function removeUpdate(sb: SupabaseClient, id: string, reason: string) {
+  const { error } = await sb.rpc("remove_partner_update", { est: id, reason }); fail(error);
+}
+export async function setHidden(sb: SupabaseClient, id: string, hide: boolean, reason: string) {
+  const { error } = await sb.rpc("set_partner_page_hidden", { est: id, hide, reason }); fail(error);
+}
+export async function staffEmails(sb: SupabaseClient, ids: string[]): Promise<Map<string, string>> {
+  if (!ids.length) return new Map();
+  const { data, error } = await sb.rpc("staff_user_emails", { ids: [...new Set(ids)] }); fail(error);
+  return new Map(((data ?? []) as { id: string; email: string }[]).map((r) => [r.id, r.email]));
+}
+export async function listingNames(sb: SupabaseClient, ids: string[]): Promise<Map<string, string>> {
+  if (!ids.length) return new Map();
+  const { data, error } = await sb.from("restaurants").select("id,name").in("id", [...new Set(ids)]); fail(error);
+  return new Map(((data ?? []) as { id: string; name: string }[]).map((r) => [r.id, r.name]));
+}
+
+/** Public page of a listing: Food venues live at /places/<id>/, other modules at /<module>/nearby/?id=<id>. */
+export const publicPageHref = (id: string, experiences: string[]) =>
+  experiences.length === 0 || experiences.includes("food") ? `/places/${id}/` : `/${experiences[0]}/nearby/?id=${encodeURIComponent(id)}`;
