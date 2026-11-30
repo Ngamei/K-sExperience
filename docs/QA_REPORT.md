@@ -9,6 +9,7 @@ Audit 30 Nov §4: Shopping opened with 8 products and 0 HCMC stores while `/hub/
 | 1 | `tests/unit/hub-snapshot.test.ts` | ✅ 5 — schema `/2`; every module's feed status = `releaseState()` and is live/pilot exactly when the app lets people open it; Shopping = `pilot`; the rule: Food live · PO-opened → pilot · flag on → pilot · closed → coming-soon · pilot-planned → planned · no screens → never selectable |
 | 2 | e2e `S6-06` (desktop + Pixel 7) | ✅ reads the served `/hub/snapshot.json`; Settings enables exactly the live/pilot modules and shows "Pilot" exactly for `pilot` |
 | 3 | Feed after build | Food `live`; Bars, Coffee, Spa, Nail & beauty, Shopping, Sport `pilot` |
+| 3b | CI `e2e (main)`: S6-06 got HTML, not JSON, from `/hub/snapshot.json` — the feed (git-ignored) was generated only by `prebuild`, not before `build:e2e` | ✅ `prebuild:e2e` generates it; reproduced from a clean tree (file deleted → fail), then passes desktop + mobile |
 | 4 | `npm run qa` | ✅ typecheck · lint (0 warnings) · **293** unit/integration · build · e2e **145** + 1 skipped · auth e2e **80** · modules e2e **70** |
 
 ## S6-01 budget shortlist actionable — D114 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `a86cd57`, merged with `main` @ `6312ed7`)
