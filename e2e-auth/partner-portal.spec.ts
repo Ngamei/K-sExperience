@@ -1,0 +1,148 @@
+/**
+ * D99 — Partner Portal end to end, in Supabase mode against the mock (mock-supabase.mjs emulates the 0020 rules; the
+ * real RLS + SECURITY DEFINER functions are tested in PostgreSQL by `npm run test:db`).
+ * Flow 1: claim a K's-managed listing → Admin verifies and invites → owner accepts. Flow 2/4: edit, publish directly,
+ * public page shows the owner's update separately. Admin removes the update; partner access never opens Admin.
+ */
+import { expect, test, type Browser, type Page } from "@playwright/test";
+
+const MOCK = process.env.MOCK_SUPABASE_URL ?? "http://localhost:54321";
+const mock = (path: string) => fetch(`${MOCK}${path}`);
+const unique = (p: string) => `${p}-${Date.now()}-${Math.random().toString(36).slice(2, 6)}@example.com`;
+const PLACE = "/places/pho-hoa-pasteur/";
+
+async function signedIn(browser: Browser, email: string): Promise<Page> {
+  const ctx = await browser.newContext();
+  const page = await ctx.newPage();
+  await page.goto("/signup/");
+  await page.getByTestId("signup-email").fill(email);
+  await page.getByTestId("signup-password").fill("correct-horse-1");
+  await page.getByTestId("signup-submit").click();
+  await expect(page).toHaveURL(/\/passport\/$/);
+  await expect(page.getByTestId("migration-running")).toHaveCount(0);
+  return page;
+}
+
+test.beforeEach(async () => { await mock("/__reset"); });
+
+test("owner claims, Admin invites, owner publishes; the public page shows the update; Admin can remove it", async ({ browser }) => {
+  const ownerEmail = unique("owner");
+  const owner = await signedIn(browser, ownerEmail);
+
+  // Flow 1 step 1: the claim link on a listing with no owner
+  await owner.goto(PLACE);
+  await expect(owner.getByTestId("profile-management")).toHaveAttribute("data-management", "platform");
+  await owner.getByTestId("action-claim").click();
+  await expect(owner).toHaveURL(/\/partner\/join\/\?id=pho-hoa-pasteur/);
+  // Steps 7 → 11: role + partner terms, then ask for an invitation
+  await expect(owner.getByTestId("partner-request-invite")).toBeDisabled();
+  await owner.getByTestId("partner-terms").check();
+  await owner.getByTestId("partner-request-invite").click();
+  await expect(owner.getByTestId("partner-request-sent")).toBeVisible();
+
+  // A partner is not staff: Admin stays locked
+  await owner.goto("/admin/");
+  await expect(owner.getByTestId("admin-locked")).toBeVisible();
+
+  // Admin (A8): verify the person and send the invite (A2 → A3)
+  const adminEmail = unique("admin");
+  const admin = await signedIn(browser, adminEmail);
+  await mock(`/__role?email=${encodeURIComponent(adminEmail)}&role=admin`);
+  await admin.goto("/admin/#partners");
+  await expect(admin.getByTestId("admin-partners-requests")).toBeVisible();
+  await admin.getByTestId("admin-request-row").first().click();
+  await admin.locator("#ar-note").fill("Called the number on the venue's own sign on 4 Dec; owner confirmed this email.");
+  await admin.getByTestId("admin-request-invite").click();
+  const inviteUrl = await admin.getByTestId("admin-invite-url").inputValue();
+  expect(inviteUrl).toMatch(/\/partner\/invite\/\?token=[0-9a-f]{48}$/);
+
+  // Another signed-in account cannot use the invitation
+  const stranger = await signedIn(browser, unique("stranger"));
+  await stranger.goto(new URL(inviteUrl).pathname + new URL(inviteUrl).search);
+  await expect(stranger.getByTestId("partner-invite-wrong-email")).toBeVisible();
+
+  // Flow 1 steps 9–10: the invited owner accepts
+  await owner.goto(new URL(inviteUrl).pathname + new URL(inviteUrl).search);
+  await owner.getByTestId("partner-terms").check();
+  await owner.getByTestId("partner-accept").click();
+  await expect(owner.getByTestId("partner-invite-accepted")).toBeVisible();
+
+  // Flow 2: dashboard → edit → publish directly (no Admin approval)
+  await owner.goto("/partner/");
+  await expect(owner.getByTestId("partner-listing")).toHaveAttribute("data-id", "pho-hoa-pasteur");
+  await owner.getByTestId("partner-edit-link").click();
+  await expect(owner.getByTestId("partner-editor")).toBeVisible();
+  await owner.getByTestId("pe-phone").fill("028 3829 7943");
+  await owner.getByTestId("partner-add-offer").click();
+  await owner.getByTestId("partner-offer").getByPlaceholder("Name").fill("Phở bò tái");
+  await owner.getByTestId("partner-offer").getByPlaceholder("Price (VND)").fill("95000");
+  await expect(owner.getByTestId("partner-changed")).toContainText("Public phone");
+  await owner.getByTestId("partner-publish").click();
+  await expect(owner.getByTestId("partner-editor-msg")).toHaveText("Changes published");
+
+  // The public page: the owner's update, labelled separately, with its own date; no claim link any more
+  const guest = await (await browser.newContext()).newPage();
+  await guest.goto(PLACE);
+  await expect(guest.getByTestId("profile-management")).toHaveAttribute("data-management", "partner");
+  await expect(guest.getByTestId("badge-contact-verified")).toBeVisible();
+  await expect(guest.getByTestId("partner-offer-public")).toContainText("Phở bò tái");
+  await expect(guest.getByTestId("partner-offer-public")).toContainText("95.000₫");
+  await expect(guest.getByTestId("fact-phone")).toContainText("028 3829 7943");
+  await expect(guest.getByTestId("source-business-date")).toHaveText(/^\d{4}-\d{2}-\d{2}$/);
+  await expect(guest.getByTestId("action-claim")).toHaveCount(0);
+
+  // Flow 4 steps 15–17: Admin removes the update; the owner is told why
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-updates").click();
+  await admin.getByTestId("admin-update-row").getByPlaceholder("Reason (shown to the owner)").fill("Price does not match the menu photo.");
+  await admin.getByTestId("admin-remove-update").click();
+  await expect(admin.getByTestId("admin-update-row")).toHaveCount(0);
+  await guest.reload();
+  await expect(guest.getByTestId("profile-management")).toHaveAttribute("data-management", "platform");
+  await owner.goto("/partner/");
+  await expect(owner.getByTestId("partner-notification").filter({ hasText: "K's removed an update" })).toContainText("Price does not match the menu photo.");
+});
+
+test("a listing that already has an owner goes to an ownership review (Flow 5), not an invitation request", async ({ browser }) => {
+  const ownerEmail = unique("owner");
+  const owner = await signedIn(browser, ownerEmail);
+  const adminEmail = unique("admin");
+  const admin = await signedIn(browser, adminEmail);
+  await mock(`/__role?email=${encodeURIComponent(adminEmail)}&role=admin`);
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-invitations").click();
+  await admin.locator("#ai-est").fill("pho-hoa-pasteur");
+  await admin.locator("#ai-email").fill(ownerEmail);
+  await admin.locator("#ai-note").fill("Met the owner at the shop on 4 Dec.");
+  await admin.getByTestId("admin-create-invite").click();
+  const inviteUrl = new URL(await admin.getByTestId("admin-invite-url").inputValue());
+  await owner.goto(inviteUrl.pathname + inviteUrl.search);
+  await owner.getByTestId("partner-terms").check();
+  await owner.getByTestId("partner-accept").click();
+  await expect(owner.getByTestId("partner-invite-accepted")).toBeVisible();
+
+  const claimant = await signedIn(browser, unique("claimant"));
+  await claimant.goto("/partner/join/?id=pho-hoa-pasteur");
+  await expect(claimant.getByTestId("partner-dispute")).toBeVisible();
+  await claimant.getByTestId("partner-evidence").fill("I have run this shop since 1968; licence and MST available.");
+  await claimant.getByTestId("partner-send-dispute").click();
+  await expect(claimant.getByTestId("partner-dispute-sent")).toBeVisible();
+
+  await owner.goto("/partner/");
+  await expect(owner.getByTestId("partner-notification").filter({ hasText: "Someone asked to review ownership" })).toBeVisible();
+
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-disputes").click();
+  await admin.getByTestId("admin-dispute-row").getByPlaceholder("Reason (shown to the claimant)").fill("The current owner holds the invitation and the licence.");
+  await admin.getByTestId("admin-dispute-current-owner").click();
+  await claimant.goto("/partner/");
+  await expect(claimant.getByTestId("partner-notification").filter({ hasText: "current owner keeps access" })).toBeVisible();
+});
+
+test("signed-out visitors are asked to sign in; the partner workspace never shows partner data to guests", async ({ page }) => {
+  await page.goto("/partner/");
+  await expect(page.getByTestId("partner-signin")).toBeVisible();
+  await expect(page.getByTestId("partner-listings")).toHaveCount(0);
+  await page.goto("/partner/invite/?token=deadbeef");
+  await expect(page.getByTestId("partner-signin")).toBeVisible();
+});

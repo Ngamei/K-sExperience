@@ -6,7 +6,7 @@
  */
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowLeft, Bookmark, Images, Check, Clock, ExternalLink, Globe, Lock, MapPin, Navigation, Phone, Share2, Store, TriangleAlert } from "lucide-react";
+import { ArrowLeft, BadgeCheck, Bookmark, Images, Check, Clock, ExternalLink, Globe, Lock, MapPin, Navigation, Phone, Share2, Store, TriangleAlert } from "lucide-react";
 import { loc, themeVars } from "@/experiences/registry";
 import { BUSINESS_TYPE_DEFS, formatVnd, priceAccess, type BusinessProfileModel, type BusinessTypeDef, type ProfileOffering } from "@/lib/business/profile";
 import { businessDict, type BusinessStrings } from "@/lib/i18n/business-dict";
@@ -22,6 +22,8 @@ import { InfoStateLabel, restrictedText } from "./info-state-label";
 import { infoState } from "@/lib/membership/plans";
 import { ReportButton } from "./report-dialog";
 import { cn } from "@/lib/utils";
+import { supabaseEnabled } from "@/lib/supabase/client";
+import { applyPartnerOverlay, usePartnerPublication } from "@/lib/partner/overlay";
 
 const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
 
@@ -135,19 +137,43 @@ function OfferingList({ items, s, testid, thumb }: { items: ProfileOffering[]; s
   );
 }
 
+/** D99: what the business published itself — kept apart from K's researched, evidence-labelled offerings. */
+function PartnerOffers({ p, s }: { p: NonNullable<BusinessProfileModel["partner"]>; s: BusinessStrings }) {
+  return (
+    <div className="mb-4 rounded-2xl bg-ivory-deep/60 p-3" data-testid="partner-offers-public">
+      <p className="mb-2 text-xs font-semibold uppercase tracking-[0.12em] text-forest">{s.fromBusiness}</p>
+      <ul className="space-y-2.5">
+        {p.offers.map((o, i) => (
+          <li key={i} className="flex items-start gap-3 text-sm" data-testid="partner-offer-public">
+            <div className="min-w-0 flex-1">
+              <p className="font-medium">{o.title}</p>
+              {o.schedule && <p className="text-xs text-muted">{o.schedule}</p>}
+              {(o.booking_url ?? p.bookingUrl) && <a className="text-xs font-medium underline" href={o.booking_url ?? p.bookingUrl} target="_blank" rel="noreferrer">{s.bookVia} ↗</a>}
+            </div>
+            {o.price_vnd !== undefined && <span className="shrink-0 font-semibold text-forest">{o.price_vnd.toLocaleString("vi-VN")}₫{o.unit ? ` / ${o.unit}` : ""}</span>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export interface ProfileActions {
   saved: boolean; onSave: () => void; saveTestId: string;
   visitedOn?: string; onVisited: () => void; visitedTestId: string;
   mapsTestId?: string;
 }
 
-export function BusinessProfile({ model: m, back, actions, offeringTestId = "offering-row", testid, thumb, children }: {
+export function BusinessProfile({ model: researched, back, actions, offeringTestId = "offering-row", testid, thumb, children }: {
   model: BusinessProfileModel; back: { href: string; label: string }; actions: ProfileActions; offeringTestId?: string; testid: string; children?: React.ReactNode;
   /** Optional offering thumbnail (credited photo or illustration) in place of the row number. */
   thumb?: (offeringId: string) => React.ReactNode;
 }) {
   const { locale } = useT();
   const s = businessDict(locale);
+  // D99: the business's own published update (Partner Portal), overlaid and labelled separately. Never on samples.
+  const overlay = usePartnerPublication(researched.isSample ? null : researched.id);
+  const m = applyPartnerOverlay(researched, overlay);
   const def = BUSINESS_TYPE_DEFS[m.type];
   const [shared, setShared] = useState(false);
   const open = isOpenAt(m.hours, new Date());
@@ -178,7 +204,9 @@ export function BusinessProfile({ model: m, back, actions, offeringTestId = "off
         <header data-testid="branch-identity">
           <h1 className="font-display text-3xl text-forest md:text-4xl">{m.name}</h1>
           <p className="mt-1 text-sm text-muted">{[m.area, loc(def.label, locale)].filter(Boolean).join(" · ")}</p>
-          <p className="mt-0.5 flex items-center gap-1 text-xs text-muted" data-testid="profile-management"><Store className="size-3.5" aria-hidden /> {s.managed}</p>
+          <p className="mt-0.5 flex items-center gap-1 text-xs text-muted" data-testid="profile-management" data-management={m.partner ? "partner" : "platform"}><Store className="size-3.5" aria-hidden /> {m.partner ? s.partnerManaged : s.managed}</p>
+          {m.partner && <p className="mt-2"><Badge tone="forest" data-testid="badge-contact-verified"><BadgeCheck className="size-3.5" aria-hidden /> {s.contactVerified}</Badge></p>}
+          {m.partner?.description && <p className="mt-3 max-w-prose text-sm" data-testid="partner-description">{m.partner.description}</p>}
           {(m.priceRange || m.chips.length > 0 || m.isSample) && (
             <ul className="mt-3 flex flex-wrap gap-1.5" data-testid="profile-chips">
               {m.isSample && <li><SampleBadge /></li>}
@@ -220,6 +248,7 @@ export function BusinessProfile({ model: m, back, actions, offeringTestId = "off
       <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_280px]">
         <section className="rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="section-profile-offerings">
           <h2 className="mb-1 font-display text-2xl text-forest">{loc(def.offeringsTitle, locale)}</h2>
+          {m.partner && m.partner.offers.length > 0 && <PartnerOffers p={m.partner} s={s} />}
           <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} />
         </section>
         <aside className="space-y-4">
@@ -235,7 +264,12 @@ export function BusinessProfile({ model: m, back, actions, offeringTestId = "off
           </div>
           <div className="rounded-3xl border border-line/80 bg-paper p-5 text-sm" data-testid="source-freshness">
             <h3 className="mb-1 font-display text-lg">{s.sources}</h3>
-            <p className="text-xs text-muted">{s.lastChecked}: {m.lastVerified ?? "—"}</p>
+            {m.partner ? (
+              <dl className="mt-1 grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-xs" data-testid="source-dates">
+                <dt className="text-muted">{s.sourceSystem}</dt><dd>{m.lastVerified ?? "—"}</dd>
+                <dt className="text-muted">{s.sourceBusiness}</dt><dd data-testid="source-business-date">{m.partner.publishedAt}</dd>
+              </dl>
+            ) : <p className="text-xs text-muted">{s.lastChecked}: {m.lastVerified ?? "—"}</p>}
             <ul className="mt-2 space-y-1.5 text-xs text-muted" data-testid="place-sources">
               {m.sources.map((src, i) => <li key={i}>{src.url ? <a href={src.url} target="_blank" rel="noreferrer" className="underline hover:text-forest">{src.title} <ExternalLink className="inline size-3" /></a> : src.title}{src.note ? ` — ${src.note}` : ""}</li>)}
             </ul>
@@ -243,7 +277,10 @@ export function BusinessProfile({ model: m, back, actions, offeringTestId = "off
           <div className="space-y-2 rounded-3xl border border-line/80 bg-paper p-5 text-sm" data-testid="profile-footer-actions">
             {/* Fictional sample venues have nothing real to correct. */}
             <ReportButton target={{ establishmentId: m.id, establishmentName: m.name, experience: def.experience }} disabled={m.isSample} />
-            <div className="flex items-center justify-between gap-2 opacity-70" data-testid="action-claim" aria-disabled><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><Badge tone="outline">{s.soon}</Badge></div>
+            {/* D99: only a listing with no published owner shows the claim link; owned pages use "Report" (Flow 5). */}
+            {m.partner ? null : supabaseEnabled && !m.isSample
+              ? <Link href={`/partner/join/?id=${encodeURIComponent(m.id)}`} className="flex items-center justify-between gap-2 font-medium text-forest" data-testid="action-claim"><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><span aria-hidden>›</span></Link>
+              : <div className="flex items-center justify-between gap-2 opacity-70" data-testid="action-claim" aria-disabled><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><Badge tone="outline">{s.soon}</Badge></div>}
           </div>
         </aside>
       </div>

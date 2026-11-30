@@ -117,3 +117,10 @@ Route `/what-to-eat/`, in Food navigation right after Discover ("What to eat" / 
 - **Themes:** each experience has a pastel theme (Food sage, Bars dusty lilac, Coffee milk-tea beige, Spa aqua, Shopping blush, Sport mint-cyan) with readable darker accents; Settings previews each mode in its own colours.
 - **Hôm nay ăn gì?:** meal time ranks unless "Only <meal>" is on; results show dishes with HCMC places first, then suitable dishes without listed places; counts: eligible dishes, dishes with places, matching places (unique), dishes without places.
 - **Live data counts:** catalogue shows "N of total dishes", a coverage line (dishes, provinces, regions, dishes with HCMC places, places) and "N HCMC places" on each dish card; **superseded by D70:** catalogue lines show discovery counts only (dishes/items · HCMC places); the per-experience summary and coverage fractions are in Admin → Overview / Data Quality & Coverage, which shows detailed coverage (links, priced, photographed).
+
+## Partner Portal — phase 1 (D99)
+Business owners manage the public page of an existing K's listing at `/partner`.
+- **Join (Flow 1):** sign in; account email (and phone when switched on) verified once. Find the business; a K's-managed listing with no owner is taken over by **invitation** (ask K's; Admin verifies and sends a single-use link). A listing that already has an owner opens an **ownership review** (Flow 5).
+- **Publish (Flows 2 and 4):** private draft → preview of changed fields → publish directly (no Admin approval). Required before publishing: address and opening hours; Sport classes also need a schedule and a booking or enquiry link. The public page shows the owner's update separately, with its own date and a "Contact verified" badge.
+- **Admin:** spot-checks updates and can remove the latest update or hide the owner's overlay (reason shown to the owner); handles invitation requests, ownership transfers and disputes.
+- **Not yet (needs PO approval):** SMS and email providers, new-business registration, K's Partner (KYB + paid plan), photo and evidence uploads.

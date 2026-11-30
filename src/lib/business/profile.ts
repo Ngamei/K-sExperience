@@ -96,8 +96,15 @@ export interface BusinessProfileModel {
   sources: { title: string; url?: string; note?: string }[];
   lastVerified?: string;
   offerings: ProfileOffering[];
-  /** All profiles are platform-managed today (merchant claiming is future scope). */
+  /** Researched by K's Experience. Owner-published facts (Partner Portal, D99) arrive as `partner`, kept separate. */
   management: "platform";
+  /** Set when the business's own team published an update (overlay from partner_publications). */
+  partner?: {
+    publishedAt: string;
+    description?: string;
+    bookingUrl?: string;
+    offers: { kind: string; title: string; price_vnd?: number; unit?: string; schedule?: string; booking_url?: string; note?: string }[];
+  };
 }
 
 export const formatVnd = (p: { min: number; max: number }) =>
