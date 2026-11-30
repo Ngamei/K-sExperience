@@ -1,5 +1,16 @@
 # QA report
 
+## Sprint 5 stream E — user-research kit (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `d87e099`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `tests/unit/research-score.test.ts` (fictional sample sheets only) | ✅ 6 — gate rule (2:00 counts, 2:01 does not; Maps switch / give-up fail; operators excluded), day-10 vs baseline-only verdicts, per-task medians and Maps reasons, quotes never copied to results, rejection of names / phone numbers / unknown codes / impossible values |
+| 2 | `npm run research:score -- research/sessions/sample` | renders "❌ not met — 3 of 6 in the day10 round" for the fictional sample; per-task table excludes the operator row |
+| 3 | `npm run research:score` (empty `data/`) | "no sessions yet" — the committed `docs/RESEARCH_RESULTS.md` |
+| 4 | `git check-ignore research/sessions/data/x.csv` | ignored — filled sheets cannot be committed |
+| 5 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning) · **262** unit/integration · build · e2e 139 + 1 skipped · auth e2e 68 · modules e2e 66 |
+
+
 ## Sprint 5 stream D — D5 pilot readiness, D4 PR #16 dry run, D3 brief (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `50f4e26`)
 
 | # | Check | Result |

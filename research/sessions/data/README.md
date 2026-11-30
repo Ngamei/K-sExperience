@@ -1,0 +1,1 @@
+Put filled observation sheets here as `<round>-<participant>.csv` (e.g. `baseline-P07.csv`), copied from `../observation-template.csv`. They are git-ignored on purpose. Then run `npm run research:score`.

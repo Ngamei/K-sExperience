@@ -1,0 +1,9 @@
+participant,group,round,task,language,seconds,choice_venue_id,suitable,suitable_reason,maps_switches,maps_reason,gave_up,confusions,quote
+P01,office-worker,day10,office-lunch,vi,95,banh-mi-huynh-hoa,y,,0,,n,price not recorded unclear,"(fictional sample row)"
+P02,office-worker,day10,office-lunch,vi,120,banh-mi-huynh-hoa,y,,0,,n,,"(fictional sample row)"
+P03,expat,day10,office-lunch,en,121,banh-mi-huynh-hoa,y,,0,,n,,"(fictional sample row — 2:01 does not count)"
+P04,visitor,day10,office-lunch,en,80,banh-mi-huynh-hoa,y,,1,hours,n,price not recorded unclear;expected gps,"(fictional sample row — used Maps)"
+P05,wellness,day10,office-lunch,vi,60,banh-mi-huynh-hoa,y,,0,,n,,"(fictional sample row)"
+P06,office-worker,day10,office-lunch,vi,,,,,0,,y,expected gps,"(fictional sample row — gave up)"
+O01,operator,day10,office-lunch,vi,30,banh-mi-huynh-hoa,y,,0,,n,,"(fictional operator — excluded from the gate)"
+P01,office-worker,day10,tourist,vi,140,banh-mi-huynh-hoa,n,wrong dish,2,location;photos,n,,"(fictional sample row)"

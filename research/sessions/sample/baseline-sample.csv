@@ -1,0 +1,3 @@
+participant,group,round,task,language,seconds,choice_venue_id,suitable,suitable_reason,maps_switches,maps_reason,gave_up,confusions,quote
+P01,office-worker,baseline,office-lunch,vi,200,banh-mi-huynh-hoa,n,over budget,3,price;hours;location,n,no results on first screen,"(fictional sample row)"
+P02,office-worker,baseline,office-lunch,vi,150,banh-mi-huynh-hoa,y,,1,price,n,no results on first screen,"(fictional sample row)"
