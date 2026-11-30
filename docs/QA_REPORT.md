@@ -1,6 +1,20 @@
 # QA report
 
-## Admin experience switch — D114 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `6312ed7`)
+## S6-01 budget shortlist actionable — D114 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `a86cd57`, merged with `main` @ `6312ed7`)
+
+Audit 30 Nov §1: the Bến Thành office-lunch shortlist under 50k showed Bánh mì Huỳnh Hoa at 38,000–78,000 ₫ as fitting.
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `tests/unit/budget-fit.test.ts` (new, real data) | ✅ 8 — fixture is the audit's 38k–78k link; under 50k it is `crosses` → "Confirm first: price (range goes over your budget)", never "within budget"; under 100k it `fits`; across the audit flow (office lunch, under 50k, 2 km, open now) "within budget" appears only for a fitting shown branch; a venue tier never fits; a fitting branch beats a crossing one inside 1 km but never across it; lunch checked at 12:00 HCMC, closed-at-lunch branch shown last; no verdicts without a budget / meal |
+| 2 | e2e `S6-01` (desktop + Pixel 7) | ✅ office lunch + Under 50k: every card with a price ≤ 50k shows "✓ within your budget"; every other branch shows "Confirm first: price here" or "(range goes over your budget)"; hours read "open/closed at 12:00" |
+| 3 | e2e budget presets (updated) | ✅ every option is in budget or flagged once (no duplicate price caution) |
+| 4 | Phone check (Pixel 7, 11:15 Monday, office lunch + Under 50k) | Hủ tiếu Quốc Ký 25.000–50.000₫ · ✓ within your budget · open at 12:00; Bánh Mì Huỳnh Hoa 38.000–78.000₫ and Cơm tấm 86 35.000–55.000₫ → Confirm first: price (range goes over your budget) |
+| 5 | Lint | ✅ 0 warnings (the audit's warning: unused `food` in `scripts/neighbourhood-coverage.ts`, removed) |
+| 6b | CI `e2e (auth)` [mobile] "delete their account" timed out: "DELETE" typed before hydration was lost, button stayed disabled (test race, not this change) | ✅ test now retypes until the button enables; 10/10 locally (`--repeat-each 5`, desktop + mobile) |
+| 6 | `npm run qa` | ✅ typecheck · lint · **291** unit/integration · build · e2e **143** + 1 skipped · auth e2e **80** · modules e2e **70** |
+
+## Admin experience switch — D115 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `6312ed7`)
 
 | # | Check | Result |
 | --- | --- | --- |

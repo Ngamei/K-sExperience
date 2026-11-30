@@ -81,7 +81,13 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("wte-budget-u50")).toHaveAttribute("aria-pressed", "true");
     await expect(page.getByTestId("wte-budget-note")).toBeVisible();
     await expect(page.getByTestId("wte-card").first()).toBeVisible(); // unknown prices don't hide dishes…
-    await expect(page.getByTestId("wte-card").first().getByTestId("wte-cautions")).toContainText(/Price not confirmed|No price information/); // …but are flagged
+    // …every option either shows a recorded price inside the budget or is flagged (S6-01: fitting prices rank first)
+    for (const card of await page.getByTestId("wte-card").all()) {
+      if (await card.getByTestId("wte-branch-in-budget").count()) continue;
+      // said once: under "Confirm first: price" for a branch, as a caution when no place is listed
+      if (await card.getByTestId("wte-branch").count()) await expect(card.getByTestId("wte-confirm-price")).toBeVisible();
+      else await expect(card.getByTestId("wte-cautions")).toContainText(/No price information/);
+    }
     await page.getByTestId("wte-budget-custom").click();
     await page.getByTestId("wte-budget-input").fill("-5");
     await expect(page.getByTestId("wte-budget-note")).toHaveCount(0); // invalid input ignored
@@ -213,6 +219,35 @@ test.describe("Hôm nay ăn gì?", () => {
       await expect(maps).toHaveAttribute("href", /^https:\/\//);
       await expect(maps).toHaveAttribute("target", "_blank");
     }
+  });
+
+  test("S6-01: Under 50k is actionable — a fitting price is marked, a range over the cap or no price is 'confirm first'; lunch hours at 12:00", async ({ page, request }) => {
+    const food = await (await request.get("/data/food.json")).json();
+    await page.goto("/what-to-eat/");
+    await page.getByTestId("wte-card").first().waitFor();
+    await page.getByTestId("wte-occasion-office-lunch").click();
+    await page.getByTestId("wte-budget-u50").click();
+    const cards = page.getByTestId("wte-results").getByTestId("wte-card");
+    await cards.first().waitFor();
+    let checked = 0;
+    for (const card of await cards.all()) {
+      const dish = (await card.getAttribute("data-dish-id"))!;
+      const branch = card.getByTestId("wte-branch");
+      const id = (await branch.getAttribute("data-restaurant-id"))!;
+      const link = food.links.find((x: { dishId: string; restaurantId: string }) => x.dishId === dish && x.restaurantId === id);
+      const rest = food.restaurants.find((r: { id: string }) => r.id === id);
+      if (link.priceVnd && link.priceVnd.max <= 50_000) {
+        await expect(branch.getByTestId("wte-branch-in-budget"), `${dish} @ ${id}`).toBeVisible();
+        await expect(card.getByTestId("wte-confirm-price")).toHaveCount(0);
+      } else {
+        // the audit case: 38,000–78,000 ₫ under 50k must never read as within budget
+        await expect(branch.getByTestId("wte-branch-in-budget"), `${dish} @ ${id}`).toHaveCount(0);
+        await expect(card.getByTestId("wte-confirm-price")).toHaveText(link.priceVnd ? "price here (range goes over your budget)" : "price here");
+      }
+      if (rest.openingHours?.fri?.length) await expect(branch.getByTestId("wte-branch-hours")).toContainText(/(open|closed) at 12:00/);
+      checked++;
+    }
+    expect(checked).toBeGreaterThan(0);
   });
 
   test("C2: the first screen shows actionable options — 2 on a phone, controls beside results on desktop", async ({ page, isMobile }) => {
@@ -363,7 +398,7 @@ test.describe("live data counts", () => {
     await expect(page.getByTestId("settings")).toBeVisible();
     await expect(page.getByTestId("stat-food-items")).toHaveCount(0);
     await page.goto("/admin/");
-    await page.getByTestId("admin-mode-food").click(); // D114: Admin opens on All experiences
+    await page.getByTestId("admin-mode-food").click(); // D115: Admin opens on All experiences
     await expect(page.getByTestId("kpi-dishes")).toContainText(String(DISH_COUNT));
     await expect(page.getByTestId("kpi-provinces")).toContainText(/\d+\/63/);
     await page.getByTestId("admin-mode-all").click();

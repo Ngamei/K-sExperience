@@ -105,4 +105,4 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D106–D108 (migration 0025): editor speaks the business type; nail services menu (groups, duration, price types, add-ons, how to book, nail page rule); restaurant dishes link to K's catalogue with variants
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
-- [x] D114 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview
+- [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview

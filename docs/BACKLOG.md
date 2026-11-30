@@ -139,7 +139,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | BEAUTY-04 | P2 | CC | **Build Nail & beauty** as an open pilot: routes, 8 sourced services, empty venue state, nail public pages (D109) | modules e2e + auth e2e | 🟡 PR open |
 | SHOP-01 | P2 | CC | **Build Shopping** as an open pilot: routes, 8 sourced products, empty store state, Boutique page type active (D110) | modules e2e | 🟡 PR open |
 | SHOP-02 | P2 | Research→CX | Verified HCMC shops/markets for the 8 products (batch files under `data/source/experiences/shopping/`), same evidence rules | `data:validate` | ⬜ |
-| ADMIN-EXP-01 | P1 | CC | **Admin experience switch** (D114, option C): icon bar, section column with icons, breadcrumb + status, per-experience Overview | e2e (settings, what-to-eat) | 🟡 PR open |
+| ADMIN-EXP-01 | P1 | CC | **Admin experience switch** (D115, option C): icon bar, section column with icons, breadcrumb + status, per-experience Overview | e2e (settings, what-to-eat) | 🟡 PR open |
 | PARTNER-12 | P1 | CC | **Structured menus** (D106–D108, migration 0025): nail services menu + how to book + nail page rule; restaurant dish ↔ catalogue link | `test:db` (9 S: checks) + unit + auth e2e (12) | 🟡 PR open |
 | PARTNER-13 | P3 | PO→CC | Nail extras not in D107: first-visit offer, owner-stated salon facts, K's nail services catalogue (gel, extensions, nail art) | PO decision | ⬜ |
 | S4-MEM-03 | P0 | CC → PO | Plus is the default plan during development (D88); switch to Free at end of development (`DEFAULT_MEMBER_TIER` + `membership_settings.default_tier`) | unit + DB tests | ✅ default Plus · ⬜ PO switches to Free before launch |
@@ -218,3 +218,17 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 
 If District 1 passes and Thảo Điền's data does not, launch District 1 and give Thảo Điền until week 4. Don't widen either catchment.
 Later (weeks 3–12, "Not now" list and KEX-02 before any charging): see the plan; tracked in D91.
+
+## Sprint 6 — Audit 30 Nov: make one lunch decision dependable (audit at `a86cd57`)
+
+Keep discovery open; hold the broader launch. Someone near Bến Thành picks a branch, knows what they'll pay and gets there without another app for basic facts.
+
+| ID | Owner | Item | Status |
+| --- | --- | --- | --- |
+| S6-01 | CC | "Under 50k" actionable: a branch is within budget only when its own recorded price fits wholly; a range crossing the cap or no price → "Confirm first: price"; office lunch shows open at 12:00 (D114) | ✅ engine + card; regression for the 38,000–78,000 ₫ case (`tests/unit/budget-fit.test.ts`, e2e `S6-01`) |
+| S6-02 | GPT/R → CC import | District 1 first: close the 17-branch gap with a dated menu price + unit, lunch hours and an exact directions link (`docs/PILOT_READINESS.md` worklist); Thảo Điền (10) after | ⬜ needs research evidence (rule 1: nothing guessed) |
+| S6-03 | PO + R | Five first-time users near Bến Thành: 4 of 5 choose a suitable branch in 2 minutes; Maps only for directions after the choice (`research/sessions/`) | ⬜ after S6-02 + consent approval |
+| S6-04 | CC (+ PO) | Partner: "My business isn't listed" submission (duplicate check, ownership verification); Verified business as an endpoint, K's Partner optional; owner/manager/unrelated/staff role test on one controlled listing | ⬜ needs QA environment (S5-B1) for the role test |
+| S6-05 | CC + GPT | Photos: reviewed replacement import for Thịt kho trứng and Bánh flan; Ốc Sài Gòn photo; lunch-shortlist dishes first | ⬜ needs the reviewed photo package in `research-exchange/inbox/` |
+| S6-06 | CC | Shopping status: hub feed (`coming-soon`) and app (open) derived from one release state | ⬜ |
+| S6-07 | CX | Hosted account + Partner checks (S5-B3/B4) before widening access | ⬜ needs QA environment (S5-B1) |

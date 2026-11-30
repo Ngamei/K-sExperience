@@ -16,6 +16,7 @@ import { STATUS_RANK } from "../data/evidence";
 import type { AvailabilityIndex } from "./availability";
 import { DIET_PREFS, type DietPref, dishMatchesDiet, spiceWithin } from "./filters";
 import { eatingProfile } from "./eating";
+import { pickBranch } from "./branch";
 import { isOpenAt } from "./hours";
 import { haversineKm, type LngLat } from "../geo/geo";
 import { normalizeVi } from "../search/normalize";
@@ -84,7 +85,28 @@ export const BUDGET_PRESETS: { id: string; min: number | null; max: number | nul
 const TIER_RANGE: Record<Tier, [number, number]> = { $: [0, 60_000], $$: [60_000, 150_000], $$$: [150_000, 400_000], $$$$: [400_000, Infinity] };
 export const tierForBudget = (vnd: number): Tier => (vnd < 60_000 ? "$" : vnd < 150_000 ? "$$" : vnd < 400_000 ? "$$$" : "$$$$");
 const overlaps = (lo: number, hi: number, f: WhatToEatFilters) => (f.budgetMaxVnd === null || lo <= f.budgetMaxVnd) && (f.budgetMinVnd === null || hi >= f.budgetMinVnd);
-const budgetSet = (f: WhatToEatFilters) => f.budgetMinVnd !== null || f.budgetMaxVnd !== null;
+const within = (lo: number, hi: number, f: WhatToEatFilters) => (f.budgetMaxVnd === null || hi <= f.budgetMaxVnd) && (f.budgetMinVnd === null || lo >= f.budgetMinVnd);
+export const budgetSet = (f: Pick<WhatToEatFilters, "budgetMinVnd" | "budgetMaxVnd">) => f.budgetMinVnd !== null || f.budgetMaxVnd !== null;
+
+/**
+ * Budget fit of ONE branch's own recorded price for the dish (S6-01, audit 30 Nov). "fits" = the whole recorded price
+ * is inside the budget, so the item and its serving unit can be shown as within it. "crosses" = the range runs past
+ * the budget (e.g. 38,000–78,000 ₫ under 50k): it may or may not fit, so it is "confirm price first", never "within
+ * budget". "unknown" = no dish price at this branch (a venue price tier is not a dish price). Known-outside → excluded.
+ */
+export type PriceFit = "fits" | "crosses" | "unknown";
+
+/** The planned meal time (HCMC clock) used to say whether a branch is open when the person will eat. */
+export const PLANNED_MEAL_TIME: Record<Exclude<Meal, "any">, string> = { breakfast: "07:30", lunch: "12:00", snack: "15:00", dinner: "18:30", "late-night": "22:00" };
+/** The meal being planned: the chosen meal, or lunch for office lunch. null = no meal planned (any time). */
+export const plannedMeal = (f: Pick<WhatToEatFilters, "meal" | "occasion">): Exclude<Meal, "any"> | null =>
+  f.meal !== "any" ? f.meal : f.occasion === "office-lunch" ? "lunch" : null;
+/** Today's (HCMC date) instant at the planned meal time. */
+export function plannedMealAt(meal: Exclude<Meal, "any">, now: Date): Date {
+  const local = new Date(now.getTime() + 7 * 3600_000);
+  const [h, m] = PLANNED_MEAL_TIME[meal].split(":").map(Number);
+  return new Date(Date.UTC(local.getUTCFullYear(), local.getUTCMonth(), local.getUTCDate(), h, m) - 7 * 3600_000);
+}
 
 const MEAL_TIMES: Record<Exclude<Meal, "any">, MealTime[]> = {
   breakfast: ["breakfast"], lunch: ["lunch"], dinner: ["dinner"], snack: ["afternoon"], "late-night": ["late-night"],
@@ -111,7 +133,15 @@ export interface WteContext {
 }
 
 /** One branch serving the dish, with THIS branch's own link facts (price, unit, checked date) — never another branch's. */
-export interface VenueMatch { restaurant: Restaurant; km: number; status: string; priceVnd?: { min: number; max: number }; priceUnit?: string; lastVerified?: string }
+export interface VenueMatch {
+  restaurant: Restaurant; km: number; status: string; priceVnd?: { min: number; max: number }; priceUnit?: string; lastVerified?: string;
+  /** Set only when a budget is chosen: how THIS branch's own recorded price relates to it. */
+  priceFit?: PriceFit;
+  /** Set only when a meal is planned: open at the planned meal time today (null = hours not recorded). */
+  mealOpen?: boolean | null;
+  /** The planned meal time it was checked at, "HH:MM" HCMC time. */
+  mealTime?: string;
+}
 export interface Recommendation {
   dish: Dish;
   score: number;
@@ -129,6 +159,9 @@ export interface Recommendation {
 const r = (en: string, vi: string): L => ({ en, vi });
 /** About the Atlas description, not the meal decision — the phone card leaves it to the dish page (C2). */
 export const UNVERIFIED_DESCRIPTION: L = r("Dish description not yet verified", "Mô tả món chưa được xác minh");
+/** Budget cautions about the shown branch's price — the card lists these once, under "Confirm first: price". */
+export const PRICE_UNCONFIRMED: L = r("Price not confirmed — not counted as within your budget", "Chưa xác nhận giá — chưa tính là trong ngân sách");
+export const PRICE_OVER_BUDGET: L = r("Recorded price range here goes over your budget — confirm price first", "Khoảng giá ở quán này vượt ngân sách — hãy hỏi giá trước");
 const daysAgo = (iso: string, now: Date) => (now.getTime() - new Date(iso).getTime()) / 86_400_000;
 const MEAL_VI = { breakfast: "bữa sáng", lunch: "bữa trưa", dinner: "bữa tối", snack: "ăn vặt", "late-night": "ăn khuya" } as const;
 const QUICK_TYPES = ["bread", "rolls", "banh", "rice", "noodles", "porridge"];
@@ -137,16 +170,25 @@ const SHARE_TYPES = ["hotpot", "grilled", "seafood"];
 
 function venuesFor(d: Dish, f: WhatToEatFilters, ctx: WteContext, cautions: L[]) {
   const links = ctx.availability.linksByDish.get(d.id) ?? [];
-  let unknownPrice = false, unknownHours = false, unknownDelivery = false;
+  let unknownHours = false, unknownDelivery = false;
   const out: VenueMatch[] = [];
+  const meal = plannedMeal(f);
+  const mealAt = meal ? plannedMealAt(meal, ctx.now) : null;
   for (const l of links) {
     const rest = ctx.availability.restaurants.get(l.restaurantId);
     if (!rest) continue;
     const km = haversineKm(ctx.origin, rest.coordinates);
     if (f.maxDistanceKm !== null && km > f.maxDistanceKm) continue;
+    let priceFit: PriceFit | undefined;
     if (budgetSet(f)) {
-      const known = l.priceVnd ? [l.priceVnd.min, l.priceVnd.max] : rest.priceRange ? TIER_RANGE[rest.priceRange] : null;
-      if (known) { if (!overlaps(known[0], known[1], f)) continue; } else unknownPrice = true;
+      if (l.priceVnd) {
+        if (!overlaps(l.priceVnd.min, l.priceVnd.max, f)) continue; // this branch's own price is known to be outside
+        priceFit = within(l.priceVnd.min, l.priceVnd.max, f) ? "fits" : "crosses";
+      } else {
+        // A venue tier is a rough per-person band, not this dish's price: it can exclude, never confirm.
+        if (rest.priceRange && !overlaps(...TIER_RANGE[rest.priceRange], f)) continue;
+        priceFit = "unknown";
+      }
     }
     if (f.openNow) {
       const open = isOpenAt(rest.openingHours, ctx.now);
@@ -154,9 +196,14 @@ function venuesFor(d: Dish, f: WhatToEatFilters, ctx: WteContext, cautions: L[])
       if (open === null) unknownHours = true;
     }
     if (f.service === "delivery" && !rest.deliveryLinks.length) unknownDelivery = true;
-    out.push({ restaurant: rest, km, status: l.status, ...(l.priceVnd ? { priceVnd: l.priceVnd, ...(l.priceUnit ? { priceUnit: l.priceUnit } : {}) } : {}), ...(l.lastVerified ? { lastVerified: l.lastVerified } : {}) });
+    out.push({
+      restaurant: rest, km, status: l.status,
+      ...(l.priceVnd ? { priceVnd: l.priceVnd, ...(l.priceUnit ? { priceUnit: l.priceUnit } : {}) } : {}),
+      ...(l.lastVerified ? { lastVerified: l.lastVerified } : {}),
+      ...(priceFit ? { priceFit } : {}),
+      ...(meal && mealAt ? { mealOpen: isOpenAt(rest.openingHours, mealAt), mealTime: PLANNED_MEAL_TIME[meal] } : {}),
+    });
   }
-  if (unknownPrice) cautions.push(r("Price not confirmed — not counted as within your budget", "Chưa xác nhận giá — chưa tính là trong ngân sách"));
   if (unknownHours) cautions.push(r("Opening hours not confirmed — check before you go", "Chưa xác nhận giờ mở cửa — hãy kiểm tra trước"));
   if (unknownDelivery) cautions.push(r("Delivery not confirmed for some places", "Chưa xác nhận giao hàng ở một số quán"));
   return out.sort((a, b) => a.km - b.km);
@@ -272,7 +319,14 @@ export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recomme
       : r(`Listed at ${venues.length} HCMC place${venues.length > 1 ? "s" : ""} by published sources`, `${venues.length} quán ở TP.HCM được nguồn uy tín giới thiệu`));
     s += Math.max(0, 5 - Math.min(venues[0].km, 5)) * 0.3;
     if (f.maxDistanceKm !== null) reasons.push(r(`Within ${f.maxDistanceKm} km (${venues[0].km.toFixed(1)} km)`, `Trong bán kính ${f.maxDistanceKm} km (${venues[0].km.toFixed(1)} km)`));
-    if (budgetSet(f) && venues.some((v) => v.priceVnd || v.restaurant.priceRange)) { s += 1; reasons.push(r("Within your budget (recorded price)", "Trong ngân sách (giá đã ghi nhận)")); }
+    // S6-01: judged on the branch the card shows, never on another branch of the same dish.
+    const pick = pickBranch(venues)!;
+    if (budgetSet(f)) {
+      if (pick.priceFit === "fits") { s += 1.5; reasons.push(r("Within your budget at this place (recorded price)", "Trong ngân sách ở quán này (giá đã ghi nhận)")); }
+      else cautions.push(pick.priceFit === "crosses" ? PRICE_OVER_BUDGET : PRICE_UNCONFIRMED);
+    }
+    const meal = plannedMeal(f);
+    if (meal && pick.mealOpen === false) { s -= 1; cautions.push(r(`Closed at ${PLANNED_MEAL_TIME[meal]} today`, `Đóng cửa lúc ${PLANNED_MEAL_TIME[meal]} hôm nay`)); }
   } else if (f.service === "home-cooking") {
     reasons.push(r("Dish to cook at home", "Món tự nấu ở nhà"));
   } else {

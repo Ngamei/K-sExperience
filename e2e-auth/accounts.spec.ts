@@ -287,7 +287,11 @@ test("users can delete their account and all personal data", async ({ page }) =>
   await expect.poll(async () => (await historyOf(email)).filter((r) => r.item_id === "hu-tieu-nam-vang").length).toBeGreaterThan(0);
   const uid = (await db()).users.find((u) => u.email === email)!.id;
   await page.goto("/profile/");
-  await page.getByTestId("delete-confirm").fill("DELETE");
+  // Typing before hydration is lost (React resets the controlled input), leaving the button disabled: retype until it enables.
+  await expect(async () => {
+    await page.getByTestId("delete-confirm").fill("DELETE");
+    await expect(page.getByTestId("delete-account")).toBeEnabled({ timeout: 1_000 });
+  }).toPass({ timeout: 15_000 });
   await page.getByTestId("delete-account").click();
   await expect(page).toHaveURL(/localhost:3500\/$/);
   await expect.poll(async () => (await db()).users.some((u) => u.id === uid)).toBe(false);
