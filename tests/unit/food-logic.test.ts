@@ -13,11 +13,14 @@ const ctx = { availability: real, saved: new Set<string>(), tried: new Set<strin
 
 describe("availability", () => {
   it("sample venues never count unless explicitly included", () => {
-    // A dish whose only venue is a (fictional) sample — picked from the data, since real venues keep being added.
-    const sampleOnly = data.dishes.find((d) => !real.linksByDish.get(d.id)?.length && withSamples.linksByDish.get(d.id)?.some((l) => l.isSample && l.status === "menu-confirmed"));
-    expect(sampleOnly, "no dish left whose only venue is a menu-confirmed sample").toBeDefined();
-    expect(statusOf(real, sampleOnly!.id)).toBe("none-found");
-    expect(statusOf(withSamples, sampleOnly!.id)).toBe("menu-confirmed");
+    // A dish whose only venue is a (fictional) sample. Real venues keep being added, so the sample link is built here
+    // for a dish that has no real venue, rather than relying on the bundled sample file still having such a case.
+    const noVenue = data.dishes.find((d) => !real.linksByDish.get(d.id)?.length)!;
+    expect(noVenue, "every dish has a real venue — pick another way to test samples").toBeDefined();
+    const sampleVenue = data.restaurants.find((r) => r.isSample)!;
+    const links = [...data.links, { dishId: noVenue.id, restaurantId: sampleVenue.id, status: "menu-confirmed" as const, isSample: true, menuEvidence: { type: "official-menu" as const, note: "[SAMPLE] test menu" }, lastVerified: "2026-11-30" }];
+    expect(statusOf(buildAvailabilityIndex(data.restaurants, links, { includeSamples: false }), noVenue.id)).toBe("none-found");
+    expect(statusOf(buildAvailabilityIndex(data.restaurants, links, { includeSamples: true }), noVenue.id)).toBe("menu-confirmed");
     // The sample venue's link is temporarily unavailable; real listed venues outrank it.
     expect(withSamples.linksByDish.get("banh-beo-hue")?.find((l) => l.isSample)?.status).toBe("temporarily-unavailable");
     expect(statusOf(withSamples, "banh-beo-hue")).toBe(statusOf(real, "banh-beo-hue"));

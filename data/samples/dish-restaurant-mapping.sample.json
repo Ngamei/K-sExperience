@@ -232,6 +232,26 @@
         "type": "sample",
         "note": "Sample evidence — fictional."
       }
+    },
+    {
+      "dishId": "nam-pia",
+      "restaurantId": "sample-venue-07",
+      "status": "menu-confirmed",
+      "isSample": true,
+      "menuEvidence": {
+        "type": "sample",
+        "note": "Sample evidence — fictional. Test fixture: a dish whose only venue is a sample (e2e/helpers.ts sampleOnlyDish)."
+      }
+    },
+    {
+      "dishId": "pa-pinh-top",
+      "restaurantId": "sample-venue-07",
+      "status": "menu-confirmed",
+      "isSample": true,
+      "menuEvidence": {
+        "type": "sample",
+        "note": "Sample evidence — fictional. Test fixture: a dish whose only venue is a sample (e2e/helpers.ts sampleOnlyDish)."
+      }
     }
   ]
 }

@@ -28,6 +28,13 @@ export function sampleOnlyDish() {
   if (!d) throw new Error("no dish left whose only venue is a sample");
   return { id: d.id, nameVi: d.nameVi };
 }
+const searchTerms = readData("maps-search-terms.json").terms as Record<string, string>;
+/** A dish with no real HCMC venue and no shorter Maps search term (its Maps search uses "<name>, Hồ Chí Minh"). */
+export function dishWithoutVenueOrTerm() {
+  const d = (catalogue.dishes as unknown as CatDish[]).find((x) => !dishesWithVenue.has(x.id) && !searchTerms[x.id] && !sampleLinks.some((l) => l.dishId === x.id));
+  if (!d) throw new Error("every dish has a venue or a search term — pick another way to test the Maps search fallback");
+  return { id: d.id, nameVi: d.nameVi };
+}
 /** Provinces no dish names as an origin (Admin → Quality → Review). */
 export const PROVINCES_WITHOUT_DISHES = provinces.filter((p) => !usedProvinces.has(p.id)).map((p) => p.nameVi);
 

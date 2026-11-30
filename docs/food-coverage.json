@@ -12,20 +12,20 @@
   "reconciliation": {
     "dishes": 181,
     "bucketSum": 181,
-    "dishesWithVenue": 82,
-    "realVenues": 667,
+    "dishesWithVenue": 120,
+    "realVenues": 791,
     "realVenuesOutsideHcmc": 0,
-    "venuesWithAtLeastOneDish": 667,
-    "publicRealLinks": 678,
+    "venuesWithAtLeastOneDish": 791,
+    "publicRealLinks": 803,
     "candidateLinksExcluded": 0,
     "sampleLinksExcluded": 0,
     "temporarilyUnavailableLinksExcluded": 0,
     "ok": true
   },
   "buckets": {
-    "0": 99,
-    "1-4": 45,
-    "5+": 37
+    "0": 61,
+    "1-4": 74,
+    "5+": 46
   },
   "scouting": [
     {
@@ -93,8 +93,22 @@
           "prominence": 1
         },
         {
-          "id": "banh-trang-cuon-thit-heo",
-          "nameVi": "Bánh tráng cuốn thịt heo",
+          "id": "com-chay-ninh-binh",
+          "nameVi": "Cơm cháy Ninh Bình",
+          "citywideVenues": 0,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "goi-la-kon-tum",
+          "nameVi": "Gỏi lá Kon Tum",
+          "citywideVenues": 0,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "pa-pinh-top",
+          "nameVi": "Pa pỉnh tộp",
           "citywideVenues": 0,
           "lunch": true,
           "prominence": 2
@@ -102,42 +116,28 @@
         {
           "id": "banh-trang-phoi-suong-trang-bang",
           "nameVi": "Bánh tráng phơi sương Trảng Bàng",
-          "citywideVenues": 0,
+          "citywideVenues": 2,
           "lunch": true,
           "prominence": 2
         },
         {
           "id": "bun-cha-ca-da-nang",
           "nameVi": "Bún chả cá Đà Nẵng",
-          "citywideVenues": 0,
+          "citywideVenues": 4,
           "lunch": true,
           "prominence": 2
         },
         {
-          "id": "bun-sua-nha-trang",
-          "nameVi": "Bún sứa Nha Trang",
-          "citywideVenues": 0,
+          "id": "bun-nuoc-leo-soc-trang",
+          "nameVi": "Bún nước lèo Sóc Trăng",
+          "citywideVenues": 1,
           "lunch": true,
           "prominence": 2
         },
         {
           "id": "ca-kho-lang-vu-dai",
           "nameVi": "Cá kho làng Vũ Đại",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "ca-kho-to",
-          "nameVi": "Cá kho tộ",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "cha-muc-ha-long",
-          "nameVi": "Chả mực Hạ Long",
-          "citywideVenues": 0,
+          "citywideVenues": 2,
           "lunch": true,
           "prominence": 2
         }
@@ -208,8 +208,22 @@
           "prominence": 1
         },
         {
-          "id": "banh-trang-cuon-thit-heo",
-          "nameVi": "Bánh tráng cuốn thịt heo",
+          "id": "com-chay-ninh-binh",
+          "nameVi": "Cơm cháy Ninh Bình",
+          "citywideVenues": 0,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "goi-la-kon-tum",
+          "nameVi": "Gỏi lá Kon Tum",
+          "citywideVenues": 0,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "pa-pinh-top",
+          "nameVi": "Pa pỉnh tộp",
           "citywideVenues": 0,
           "lunch": true,
           "prominence": 2
@@ -217,42 +231,28 @@
         {
           "id": "banh-trang-phoi-suong-trang-bang",
           "nameVi": "Bánh tráng phơi sương Trảng Bàng",
-          "citywideVenues": 0,
+          "citywideVenues": 2,
           "lunch": true,
           "prominence": 2
         },
         {
           "id": "bun-cha-ca-da-nang",
           "nameVi": "Bún chả cá Đà Nẵng",
-          "citywideVenues": 0,
+          "citywideVenues": 4,
           "lunch": true,
           "prominence": 2
         },
         {
-          "id": "bun-sua-nha-trang",
-          "nameVi": "Bún sứa Nha Trang",
-          "citywideVenues": 0,
+          "id": "bun-nuoc-leo-soc-trang",
+          "nameVi": "Bún nước lèo Sóc Trăng",
+          "citywideVenues": 1,
           "lunch": true,
           "prominence": 2
         },
         {
           "id": "ca-kho-lang-vu-dai",
           "nameVi": "Cá kho làng Vũ Đại",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "ca-kho-to",
-          "nameVi": "Cá kho tộ",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "cha-muc-ha-long",
-          "nameVi": "Chả mực Hạ Long",
-          "citywideVenues": 0,
+          "citywideVenues": 2,
           "lunch": true,
           "prominence": 2
         }
@@ -264,7 +264,7 @@
       "formerDistrict": "Quận 1",
       "researchOwner": "claude-code (CC-CBDFOOD-001)",
       "overlapsGptFood001": false,
-      "dishesWithVenueInArea": 23,
+      "dishesWithVenueInArea": 27,
       "topDishesToScout": [
         {
           "id": "banh-da-cua-hai-phong",
@@ -279,55 +279,6 @@
           "citywideVenues": 5,
           "lunch": true,
           "prominence": 1
-        },
-        {
-          "id": "banh-trang-cuon-thit-heo",
-          "nameVi": "Bánh tráng cuốn thịt heo",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "banh-trang-phoi-suong-trang-bang",
-          "nameVi": "Bánh tráng phơi sương Trảng Bàng",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "bun-cha-ca-da-nang",
-          "nameVi": "Bún chả cá Đà Nẵng",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "bun-sua-nha-trang",
-          "nameVi": "Bún sứa Nha Trang",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "ca-kho-lang-vu-dai",
-          "nameVi": "Cá kho làng Vũ Đại",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "ca-kho-to",
-          "nameVi": "Cá kho tộ",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "cha-muc-ha-long",
-          "nameVi": "Chả mực Hạ Long",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
         },
         {
           "id": "com-chay-ninh-binh",
@@ -351,23 +302,72 @@
           "prominence": 2
         },
         {
-          "id": "pho-bo-nam-dinh",
-          "nameVi": "Phở bò Nam Định",
-          "citywideVenues": 0,
+          "id": "banh-trang-phoi-suong-trang-bang",
+          "nameVi": "Bánh tráng phơi sương Trảng Bàng",
+          "citywideVenues": 2,
           "lunch": true,
           "prominence": 2
         },
         {
-          "id": "thang-co",
-          "nameVi": "Thắng cố",
-          "citywideVenues": 0,
+          "id": "bun-cha-ca-da-nang",
+          "nameVi": "Bún chả cá Đà Nẵng",
+          "citywideVenues": 4,
           "lunch": true,
           "prominence": 2
         },
         {
-          "id": "vit-quay-lang-son",
-          "nameVi": "Vịt quay Lạng Sơn",
-          "citywideVenues": 0,
+          "id": "bun-nuoc-leo-soc-trang",
+          "nameVi": "Bún nước lèo Sóc Trăng",
+          "citywideVenues": 1,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "ca-kho-lang-vu-dai",
+          "nameVi": "Cá kho làng Vũ Đại",
+          "citywideVenues": 2,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "ca-kho-to",
+          "nameVi": "Cá kho tộ",
+          "citywideVenues": 2,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "canh-chua-ca-loc",
+          "nameVi": "Canh chua cá lóc",
+          "citywideVenues": 1,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "cha-muc-ha-long",
+          "nameVi": "Chả mực Hạ Long",
+          "citywideVenues": 2,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "com-ga-hoi-an",
+          "nameVi": "Cơm gà Hội An",
+          "citywideVenues": 2,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "com-hen",
+          "nameVi": "Cơm hến",
+          "citywideVenues": 2,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "nem-nuong-ninh-hoa",
+          "nameVi": "Nem nướng Ninh Hòa",
+          "citywideVenues": 3,
           "lunch": true,
           "prominence": 2
         }
@@ -379,7 +379,7 @@
       "formerDistrict": "Quận 7",
       "researchOwner": "claude-code (proposed CC-PMHFOOD-001)",
       "overlapsGptFood001": false,
-      "dishesWithVenueInArea": 16,
+      "dishesWithVenueInArea": 22,
       "topDishesToScout": [
         {
           "id": "hu-tieu-my-tho",
@@ -410,55 +410,6 @@
           "prominence": 1
         },
         {
-          "id": "banh-trang-cuon-thit-heo",
-          "nameVi": "Bánh tráng cuốn thịt heo",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "banh-trang-phoi-suong-trang-bang",
-          "nameVi": "Bánh tráng phơi sương Trảng Bàng",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "bun-cha-ca-da-nang",
-          "nameVi": "Bún chả cá Đà Nẵng",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "bun-sua-nha-trang",
-          "nameVi": "Bún sứa Nha Trang",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "ca-kho-lang-vu-dai",
-          "nameVi": "Cá kho làng Vũ Đại",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "ca-kho-to",
-          "nameVi": "Cá kho tộ",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
-          "id": "cha-muc-ha-long",
-          "nameVi": "Chả mực Hạ Long",
-          "citywideVenues": 0,
-          "lunch": true,
-          "prominence": 2
-        },
-        {
           "id": "com-chay-ninh-binh",
           "nameVi": "Cơm cháy Ninh Bình",
           "citywideVenues": 0,
@@ -480,9 +431,58 @@
           "prominence": 2
         },
         {
-          "id": "pho-bo-nam-dinh",
-          "nameVi": "Phở bò Nam Định",
-          "citywideVenues": 0,
+          "id": "banh-trang-phoi-suong-trang-bang",
+          "nameVi": "Bánh tráng phơi sương Trảng Bàng",
+          "citywideVenues": 2,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "bun-cha-ca-da-nang",
+          "nameVi": "Bún chả cá Đà Nẵng",
+          "citywideVenues": 4,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "bun-nuoc-leo-soc-trang",
+          "nameVi": "Bún nước lèo Sóc Trăng",
+          "citywideVenues": 1,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "ca-kho-lang-vu-dai",
+          "nameVi": "Cá kho làng Vũ Đại",
+          "citywideVenues": 2,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "ca-kho-to",
+          "nameVi": "Cá kho tộ",
+          "citywideVenues": 2,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "canh-chua-ca-loc",
+          "nameVi": "Canh chua cá lóc",
+          "citywideVenues": 1,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "cha-muc-ha-long",
+          "nameVi": "Chả mực Hạ Long",
+          "citywideVenues": 2,
+          "lunch": true,
+          "prominence": 2
+        },
+        {
+          "id": "com-ga-hoi-an",
+          "nameVi": "Cơm gà Hội An",
+          "citywideVenues": 2,
           "lunch": true,
           "prominence": 2
         }
@@ -533,15 +533,15 @@
       "dishType": "noodle-soup",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 5,
+      "venuesIncludingTemporarilyUnavailable": 5,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
-        "phu-my-hung": 0
+        "phu-my-hung": 1
       }
     },
     {
@@ -569,8 +569,8 @@
       "dishType": "noodles",
       "prominence": 3,
       "lunch": true,
-      "venues": 2,
-      "venuesIncludingTemporarilyUnavailable": 2,
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
       "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
@@ -875,15 +875,15 @@
       "dishType": "fried",
       "prominence": 3,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 5,
+      "venuesIncludingTemporarilyUnavailable": 5,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
-        "phu-my-hung": 0
+        "phu-my-hung": 1
       }
     },
     {
@@ -911,9 +911,9 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": true,
-      "venues": 1,
-      "venuesIncludingTemporarilyUnavailable": 1,
-      "bucket": "1-4",
+      "venues": 5,
+      "venuesIncludingTemporarilyUnavailable": 5,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -929,9 +929,9 @@
       "dishType": "seafood",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1001,15 +1001,15 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": true,
-      "venues": 1,
-      "venuesIncludingTemporarilyUnavailable": 1,
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
       "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
-        "phu-my-hung": 1
+        "phu-my-hung": 2
       }
     },
     {
@@ -1019,9 +1019,9 @@
       "dishType": "stew",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1073,8 +1073,8 @@
       "dishType": "grilled",
       "prominence": 3,
       "lunch": true,
-      "venues": 2,
-      "venuesIncludingTemporarilyUnavailable": 2,
+      "venues": 4,
+      "venuesIncludingTemporarilyUnavailable": 4,
       "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
@@ -1127,9 +1127,9 @@
       "dishType": "hotpot",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1163,9 +1163,9 @@
       "dishType": "banh",
       "prominence": 3,
       "lunch": false,
-      "venues": 2,
-      "venuesIncludingTemporarilyUnavailable": 2,
-      "bucket": "1-4",
+      "venues": 5,
+      "venuesIncludingTemporarilyUnavailable": 5,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1181,9 +1181,9 @@
       "dishType": "grilled",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 4,
+      "venuesIncludingTemporarilyUnavailable": 4,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1415,9 +1415,9 @@
       "dishType": "cured",
       "prominence": 1,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1793,8 +1793,8 @@
       "dishType": "bread",
       "prominence": 3,
       "lunch": true,
-      "venues": 5,
-      "venuesIncludingTemporarilyUnavailable": 5,
+      "venues": 8,
+      "venuesIncludingTemporarilyUnavailable": 8,
       "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
@@ -1829,9 +1829,9 @@
       "dishType": "rolls",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 5,
+      "venuesIncludingTemporarilyUnavailable": 5,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1847,9 +1847,9 @@
       "dishType": "noodle-soup",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 4,
+      "venuesIncludingTemporarilyUnavailable": 4,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1883,8 +1883,8 @@
       "dishType": "soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 1,
-      "venuesIncludingTemporarilyUnavailable": 1,
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
       "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
@@ -1991,9 +1991,9 @@
       "dishType": "cured",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2063,9 +2063,9 @@
       "dishType": "noodle-soup",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 5,
+      "venuesIncludingTemporarilyUnavailable": 5,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2135,9 +2135,9 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2153,9 +2153,9 @@
       "dishType": "salad",
       "prominence": 3,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2495,9 +2495,9 @@
       "dishType": "rolls",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2531,9 +2531,9 @@
       "dishType": "salad",
       "prominence": 3,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2549,9 +2549,9 @@
       "dishType": "confection",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2585,14 +2585,14 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
-        "q1-cbd": 0,
+        "q1-cbd": 1,
         "phu-my-hung": 0
       }
     },
@@ -2675,9 +2675,9 @@
       "dishType": "stew",
       "prominence": 2,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2783,9 +2783,9 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 5,
+      "venuesIncludingTemporarilyUnavailable": 5,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2873,15 +2873,15 @@
       "dishType": "banh",
       "prominence": 3,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
-        "phu-my-hung": 0
+        "phu-my-hung": 1
       }
     },
     {
@@ -2891,15 +2891,15 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
-        "phu-my-hung": 0
+        "phu-my-hung": 1
       }
     },
     {
@@ -2909,9 +2909,9 @@
       "dishType": "fried",
       "prominence": 3,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 4,
+      "venuesIncludingTemporarilyUnavailable": 4,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -2945,14 +2945,14 @@
       "dishType": "banh",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 4,
+      "venuesIncludingTemporarilyUnavailable": 4,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
-        "q1-cbd": 0,
+        "q1-cbd": 1,
         "phu-my-hung": 0
       }
     },
@@ -2999,9 +2999,9 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 5,
+      "venuesIncludingTemporarilyUnavailable": 5,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3071,14 +3071,14 @@
       "dishType": "rice",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 4,
+      "venuesIncludingTemporarilyUnavailable": 4,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
-        "q1-cbd": 0,
+        "q1-cbd": 1,
         "phu-my-hung": 0
       }
     },
@@ -3125,9 +3125,9 @@
       "dishType": "bread",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3143,9 +3143,9 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 5,
+      "venuesIncludingTemporarilyUnavailable": 5,
+      "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3161,9 +3161,9 @@
       "dishType": "bread",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3215,9 +3215,9 @@
       "dishType": "stew",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3305,9 +3305,9 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3323,9 +3323,9 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 4,
+      "venuesIncludingTemporarilyUnavailable": 4,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3341,9 +3341,9 @@
       "dishType": "fried",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3377,14 +3377,14 @@
       "dishType": "noodles",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
-        "q1-cbd": 0,
+        "q1-cbd": 1,
         "phu-my-hung": 0
       }
     },
@@ -3395,15 +3395,15 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
-        "phu-my-hung": 0
+        "phu-my-hung": 1
       }
     },
     {
@@ -3431,15 +3431,15 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
-        "phu-my-hung": 0
+        "phu-my-hung": 1
       }
     },
     {
@@ -3449,9 +3449,9 @@
       "dishType": "banh",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3647,9 +3647,9 @@
       "dishType": "stew",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3737,9 +3737,9 @@
       "dishType": "dessert",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
