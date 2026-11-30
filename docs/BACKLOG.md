@@ -175,9 +175,9 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | --- | --- | --- | --- | --- |
 | S5-D1 | KEX-12 | R / GPT | Enrich 20–25 District 1 branches; survey + add 10–15 Thảo Điền lunch branches (0 Food records today): validated pin, Maps share URL, lunch hours, ≥ 1 VND price + unit, contact, source date | ⬜ needs anchors (D91) |
 | S5-D2 | KEX-09 | R / GPT | Verify the 10 most-requested regional dish matches; licensed photos + VI/EN copy for pilot items | ⬜ |
-| S5-D3 | KEX-05, KEX-06 | R → CC | UFiTU address 3/38**A** + booking link; PickoLand and Bang Bang pins (through the importer) | ⬜ |
-| S5-D4 | — | CX | PR #16 intake dry run against `main`; merge only links that meet the rubric | ⬜ |
-| S5-D5 | — | CC | Coverage reports for the pilot view only | ⬜ |
+| S5-D3 | KEX-05, KEX-06 | R → CC | UFiTU address 3/38**A** + booking link; PickoLand and Bang Bang pins (through the importer) | 🔄 brief ready: `research-exchange/briefs/D3-KNOWN-ERRORS.md` (what is wrong today, what to find, CSV return format → `research-exchange/incoming/D3-KNOWN-ERRORS.csv`); CC applies via the Sport source batch + `npm run data:research` |
+| S5-D4 | — | CX | PR #16 intake dry run against `main`; merge only links that meet the rubric | ✅ dry run by CC (`docs/handover/PR16-DRY-RUN.md`): 22/22 accepted, all new, 0 duplicates, exact pins + Maps place links, 0 prices, 0 in the pilot catchments; **all 22 links meet D79** (confirmed 2026-11-30) as `source-listed`. PR #16 itself cannot merge (batch ids clash with `main`'s PO-GMAPS-002/003) → close it and re-import as PO-GMAPS-004/005 on PO go-ahead |
+| S5-D5 | — | CC | Coverage reports for the pilot view only | ✅ `npm run data:pilot` → `docs/PILOT_READINESS.md` + `.json` (integration test keeps it current). Today: **District 1 – CBD 3 / 43 featured-ready (target 20–25)**, **Thảo Điền 0 / 3 (target 10–15)**; biggest gaps: prices, hours, pins; price unit 0 % |
 
 ### E · People research (days 1–10)
 

@@ -29,6 +29,7 @@ The repository and the canonical docs below are the source of truth between agen
 | `docs/PLATFORM_AUDIT.md` | Platform & membership blueprint: existing vs missing, schema gaps, component reuse, phased backlog |
 | `docs/STAGING_RUNBOOK.md` | Ordered Supabase staging steps: migrations, seed parity, security + account checks, rollback |
 | `docs/FOOD_COVERAGE.md`, `docs/food-coverage.json` | Generated Food coverage (0 / 1–4 / 5+ venues per dish) + scouting priorities (`npm run data:food-coverage`) |
+| `docs/PILOT_READINESS.md`, `docs/pilot-readiness.json` | Generated pilot-gate readiness for District 1 – CBD and Thảo Điền: featured-ready count + per-venue worklist (`npm run data:pilot`) |
 | `docs/PROFILE_COMPLETENESS.md`, `docs/profile-completeness.json` | Generated business-profile completeness vs the PO launch standard, per research area (`npm run data:profile-completeness`) |
 | `docs/AUTH_CHECKLIST.md` | Auth + cross-device persistence launch checklist: what is verified, by whom, with what evidence |
 | `docs/QA_HANDOVER.md` | Independent QA departments, customer journeys, usability script |
