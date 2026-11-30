@@ -10,7 +10,7 @@ PO request: dish pages had Save and Mark as tried but no Share. One shared `Shar
 | 2 | `e2e/catalogue.spec.ts` new test (desktop + mobile): dish Share copies the link; Share visible on bars, coffee, spa, sport item pages | ✅ |
 | 3 | `npm run build:e2e` + `npx playwright test` (full default suite) | ✅ **141** passed, 1 skipped |
 | 4 | Browser check: `/dishes/banh-da-cua-hai-phong/` (desktop) and `/spa/item/?id=goi-dau-duong-sinh` (iPhone 13) | ✅ Share sits after Save / Mark as tried; fits on one row on mobile |
-| — | Auth e2e and modules e2e builds | Not run for this change (no auth or flag-gated code touched) |
+| 5 | `npm run qa` after merging `main` @ `af0a697` | ✅ typecheck · lint · **262** unit/integration · build · e2e **141** + 1 skipped · auth e2e **76** · modules e2e **66** |
 ## Owner view — D101, migration 0022 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `216f7dd`)
 
 | # | Check | Result |
