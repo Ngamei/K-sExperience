@@ -130,6 +130,7 @@ test.describe("Hôm nay ăn gì?", () => {
 
   test("advanced filters, save, find nearby", async ({ page }) => {
     await page.goto("/what-to-eat/");
+    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor(); // hydrated: a click before this is lost under load
     await page.getByTestId("wte-more").click();
     await page.getByTestId("wte-exclude").fill("zzzz-nothing");
     await page.getByTestId("wte-service-dine-in").click();
@@ -146,6 +147,7 @@ test.describe("Hôm nay ăn gì?", () => {
 
   test("KEX-03: one peanut control; every card says unknown — confirm first, never fits", async ({ page }) => {
     await page.goto("/what-to-eat/");
+    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor(); // hydrated: a click before this is lost under load
     await page.getByTestId("wte-more").click();
     await expect(page.getByTestId("wte-allergen-egg")).toBeVisible();
     await expect(page.getByTestId("wte-allergen-peanut")).toHaveCount(0); // peanut lives only in the Dietary row

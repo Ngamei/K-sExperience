@@ -1,0 +1,6 @@
+participant,group,round,task,language,seconds,choice_venue_id,suitable,suitable_reason,maps_switches,maps_reason,gave_up,confusions,quote
+P01,office-worker,baseline,office-lunch,vi,,,,,0,,n,,
+P01,office-worker,baseline,vegan,vi,,,,,0,,n,,
+P01,office-worker,baseline,tourist,vi,,,,,0,,n,,
+P01,office-worker,baseline,near-me,vi,,,,,0,,n,,
+P01,office-worker,baseline,passport,vi,,,,,0,,n,,

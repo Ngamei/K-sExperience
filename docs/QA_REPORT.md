@@ -1,5 +1,17 @@
 # QA report
 
+## Sprint 5 stream E — user-research kit (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `d87e099`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `tests/unit/research-score.test.ts` (fictional sample sheets only) | ✅ 6 — gate rule (2:00 counts, 2:01 does not; Maps switch / give-up fail; operators excluded), day-10 vs baseline-only verdicts, per-task medians and Maps reasons, quotes never copied to results, rejection of names / phone numbers / unknown codes / impossible values |
+| 2 | `npm run research:score -- research/sessions/sample` | renders "❌ not met — 3 of 6 in the day10 round" for the fictional sample; per-task table excludes the operator row |
+| 3 | `npm run research:score` (empty `data/`) | "no sessions yet" — the committed `docs/RESEARCH_RESULTS.md` |
+| 4 | `git check-ignore research/sessions/data/x.csv` | ignored — filled sheets cannot be committed |
+| 5 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning) · **262** unit/integration · build · e2e 139 + 1 skipped · auth e2e 68 · modules e2e 66 |
+| 6 | `npm run qa` after merging `main` @ `19a2138` (PRs #33–#36) | typecheck ✅ · lint ✅ · 268 unit/integration ✅ · build ✅ · auth e2e ✅ · modules e2e ✅ · e2e **1 failed** (KEX-03 on desktop: "Advanced filters" clicked before hydration under full-suite load; 20/20 alone; no change to the screen or test since it last passed) |
+| 7 | Fix: the two What-to-eat tests that open the filter sheet right after load now wait for the first result card first (same root cause and fix as KEX-10) → `npx playwright test` | ✅ 141 passed + 1 skipped |
+
 ## Nail & beauty split — D103, migration 0024 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `4ae4818`)
 
 | # | Check | Result |

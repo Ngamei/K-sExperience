@@ -86,7 +86,8 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - ✅ Stream A (trust + privacy, QA findings KEX-01, -03, -08, -10, -11, -13) — migration 0018, unit, DB and e2e tests; see `docs/BACKLOG.md` → Sprint 5 and `docs/QA_REPORT.md`.
 - 🔄 Stream B (release gate + accounts) — ✅ B2 guest adoption / serialised sync (D98) · ✅ B7 test runners + app CI on every PR (D97); B1, B3–B6 wait on the PO's QA-environment decision (D91).
 - ✅ Stream C (lunch shortlist UI) — ✅ C1 coherent branch card (D94 `priceUnit`, D95 branch choice) · ✅ C2 first-screen results on phones · ✅ C3 "Distance from Bến Thành", no GPS · ✅ C4 "Confirm first" + no empty-supply chips · ✅ C5 separate entry points · ✅ C6 shared-pin picker · ✅ C7 visible "Reference image" caption (D96). Stream C complete entry points, C6 shared-pin picker.
-- 🔄 Stream D (data) — ✅ D5 pilot readiness report (`npm run data:pilot`) · ✅ D4 PR #16 dry run (recommendation in `docs/handover/PR16-DRY-RUN.md`) · 🔄 D3 brief out to research; D1/D2 need the pilot anchors (D91). ⬜ Stream E (people research) needs the anchors too.
+- 🔄 Stream D (data) — ✅ D5 pilot readiness report (`npm run data:pilot`) · ✅ D4 PR #16 dry run (recommendation in `docs/handover/PR16-DRY-RUN.md`) · 🔄 D3 brief out to research; D1/D2 need the pilot anchors (D91).
+- 🔄 Stream E (people research) — ✅ session kit (`research/sessions/`: consent draft, screener, moderator script, observation sheet) + `npm run research:score`; ⬜ consent approval, anchors and recruiting (PO).
 
 ## Partner Portal — phase 1 (D99, branch `claude/charming-feynman-4m4432`)
 - [x] Migration 0020 + 42 RLS tests (`npm run test:db`): access, invitations, requests, drafts/publications/history, transfers, disputes, notifications, settings

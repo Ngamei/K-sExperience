@@ -196,9 +196,9 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 
 | ID | Owner | Item | Status |
 | --- | --- | --- | --- |
-| S5-E1 | PO / R | Recruit 8–12 participants (4 VN office workers, 2 expats, 2 visitors, 2–4 spa/Pilates/solo) + 3–5 operators | ⬜ |
-| S5-E2 | R | Baseline five tasks (days 1–3): office lunch, vegan zero-state, tourist, near me, signed-in Passport | ⬜ |
-| S5-E3 | R | 25-min VI/EN think-aloud sessions on own phones (days 9–10); log every switch to Google Maps for a basic fact | ⬜ |
+| S5-E1 | PO / R | Recruit 8–12 participants (4 VN office workers, 2 expats, 2 visitors, 2–4 spa/Pilates/solo) + 3–5 operators | ✅ kit ready: `research/sessions/SCREENER.md` (questions + groups) and `CONSENT.md` (VI/EN minimal-data draft — **needs PO approval**) · ⬜ recruiting needs the anchors (D91) |
+| S5-E2 | R | Baseline five tasks (days 1–3): office lunch, vegan zero-state, tourist, near me, signed-in Passport | ✅ kit ready: `research/sessions/MODERATOR_SCRIPT.md` (5 tasks, "done when", neutral prompts, fixed "suitable" rule) + `observation-template.csv` · ⬜ sessions |
+| S5-E3 | R | 25-min VI/EN think-aloud sessions on own phones (days 9–10); log every switch to Google Maps for a basic fact | ✅ kit ready: think-aloud round in the script; `npm run research:score` → `docs/RESEARCH_RESULTS.md` (pilot gate, baseline vs day 10, Maps-switch reasons, confusions; unit-tested) · ⬜ sessions |
 
 ### Pilot gate (end of day 10) — proposed targets, not measured
 
