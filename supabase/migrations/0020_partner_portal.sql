@@ -583,11 +583,12 @@ revoke execute on function decide_partner_dispute(text, text, text) from public,
 grant execute on function decide_partner_dispute(text, text, text) to authenticated;
 
 -- Partner-facing listing of their branches with names (the restaurants table is public anyway).
-create or replace function my_partner_listings() returns table (establishment_id text, name text, address text, role text, has_draft boolean, published_at timestamptz, hidden boolean)
+create or replace function my_partner_listings() returns table (establishment_id text, name text, address text, role text, has_draft boolean, published_at timestamptz, hidden boolean, experiences text[])
 language sql stable security definer set search_path = public as $$
   select a.establishment_id, r.name, r.address, a.role,
          exists (select 1 from partner_drafts d where d.establishment_id = a.establishment_id),
-         p.published_at, coalesce(p.hidden, false)
+         p.published_at, coalesce(p.hidden, false),
+         coalesce((select array_agg(e.experience_id order by e.experience_id) from establishment_experiences e where e.establishment_id = a.establishment_id), '{}')
   from partner_access a join restaurants r on r.id = a.establishment_id
   left join partner_publications p on p.establishment_id = a.establishment_id
   where a.user_id = auth.uid() and a.revoked_at is null
