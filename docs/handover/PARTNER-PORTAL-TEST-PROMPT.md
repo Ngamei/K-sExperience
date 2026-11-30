@@ -81,6 +81,15 @@ their page. Report what works, what fails, and what is confusing. Do not fix cod
 2. Admin → Ownership transfers → approve → invite link → B accepts → B manages the branch; A no longer sees it in
    Settings and gets "not partner" on its editor URL.
 
+### 7b · Team (D102)
+1. A (owner) → editor → Ownership → **Team** → manager email (a new test account D) → **Create invite link** → the
+   link is shown once; the invite appears as "Invited · expires …".
+2. D opens the link signed in as D → Accept → lands on the page; D's editor shows the team (2 people) but no invite,
+   remove or transfer controls; D can save and publish.
+3. A **cancels** a second pending invite → its link now says "cancelled". A **removes** D (two-step) → D's editor
+   says "You don't manage this business" and D gets a notification.
+4. Admin → Partners → Invitations: the form has a Role choice (owner / manager).
+
 ### 8 · Ownership dispute (Flow 5)
 1. Account B (not a manager): Settings → **Manage another business** (or open `/partner/join/`) → search A's listing → open it. A listing that
    **has** an owner shows the ownership-review (dispute) form, not the request form. (Owned pages hide the claim link.)
@@ -110,7 +119,6 @@ and a list of confusing moments, worst first.
 | --- | --- |
 | Invitations and notifications are **not emailed**; Admin sends the link by hand | Needs an email provider (PARTNER-03) |
 | Phone (SMS) verification is off | Needs an SMS provider (PARTNER-02) |
-| Admin can only invite an **owner**; there is no way to add a second manager or "team" from the app | Not built — needed before "two managers on one branch" can happen outside tests |
 | Photos and dispute evidence files | PARTNER-06 |
 | Registering a **new** business not on K's | PARTNER-04 |
 | K's Partner (MST + bank check, paid plan) | PARTNER-05 |

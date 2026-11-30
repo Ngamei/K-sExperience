@@ -13,7 +13,7 @@ import { getSupabase } from "@/lib/supabase/client";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
-  cancelTransfer, getDraft, getListing, getPublication, listingTransfers, myListings, publicPageHref, publish, requestTransfer, saveDraft, type Draft, type Publication,
+  cancelTransfer, getDraft, getListing, getTeam, inviteManager, removeManager, revokeManagerInvite, getPublication, listingTransfers, myListings, publicPageHref, publish, requestTransfer, saveDraft, type Draft, type Publication,
 } from "@/lib/partner/api";
 import { changedFields, cleanContent, DAYS, nameOrAddressChanged, OFFER_KINDS, pageMissing, PartnerContentSchema, type Day, type PartnerContent, type PartnerOffer } from "@/lib/partner/content";
 import { fill } from "@/lib/i18n/partner-dict";
@@ -217,6 +217,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
       <section className={card} data-testid="partner-ownership">
         <h2 className="font-display text-xl text-forest">{s.ownership}</h2>
         <p className="mt-1 text-sm">{fill(s.youAre, { role: role === "owner" ? s.owner : s.manager })}</p>
+        <TeamSection id={id} isOwner={role === "owner"} />
         {role === "owner" && <TransferSection id={id} />}
       </section>
 
@@ -267,6 +268,69 @@ function TransferSection({ id }: { id: string }) {
           <div className="md:col-span-2"><Button variant="outline" disabled={!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)} onClick={() => run(() => requestTransfer(sb, id, email, reason))} data-testid="partner-send-transfer">{s.sendTransfer}</Button></div>
         </div>
       )}
+      {msg && <p className="mt-2 text-sm text-[#8a3f26]" role="alert">{msg}</p>}
+    </section>
+  );
+}
+
+/** D102: who manages this branch. Owners invite managers (one-time link, no K's review), remove them, cancel invites. */
+function TeamSection({ id, isOwner }: { id: string; isOwner: boolean }) {
+  const s = usePartnerStrings();
+  const sb = getSupabase()!;
+  const qc = useQueryClient();
+  const team = useQuery({ queryKey: ["partner-team", id], queryFn: () => getTeam(sb, id) });
+  const [email, setEmail] = useState("");
+  const [link, setLink] = useState<{ email: string; url: string } | null>(null);
+  const [copied, setCopied] = useState(false);
+  const [confirm, setConfirm] = useState<string | null>(null);
+  const [msg, setMsg] = useState("");
+  const date = (iso: string) => new Date(iso).toLocaleDateString("vi-VN");
+  const run = async (fn: () => Promise<unknown>) => { setMsg(""); try { await fn(); await qc.invalidateQueries({ queryKey: ["partner-team", id] }); } catch (e) { setMsg(errorText(s, e)); } };
+  const invite = () => run(async () => {
+    const tok = await inviteManager(sb, id, email);
+    setLink({ email: email.trim().toLowerCase(), url: `${window.location.origin}/partner/invite/?token=${tok}` }); setEmail(""); setCopied(false);
+  });
+  return (
+    <section className="mt-3 border-t border-line/70 pt-3" data-testid="partner-team">
+      <h3 className="font-medium">{s.team}</h3>
+      <p className="text-xs text-muted">{s.teamBody}</p>
+      <ul className="mt-2 divide-y divide-line/60 text-sm">
+        {team.data?.members.map((m) => (
+          <li key={m.user_id} className="flex flex-wrap items-center gap-2 py-2" data-testid="partner-team-member" data-role={m.role}>
+            <span className="min-w-0 flex-1 truncate">{m.email}{m.is_me ? ` (${s.you})` : ""}</span>
+            <Badge tone={m.role === "owner" ? "forest" : "outline"}>{m.role === "owner" ? s.owner : s.manager}</Badge>
+            {isOwner && m.role === "manager" && (confirm === m.user_id
+              ? <span className="flex items-center gap-2 text-xs"><span>{fill(s.confirmRemove, { email: m.email })}</span>
+                  <Button size="sm" onClick={() => run(async () => { await removeManager(sb, id, m.user_id); setConfirm(null); })} data-testid="partner-team-remove-yes">{s.removeMember}</Button>
+                  <Button size="sm" variant="ghost" onClick={() => setConfirm(null)}>{s.cancel}</Button></span>
+              : <Button size="sm" variant="ghost" onClick={() => setConfirm(m.user_id)} data-testid="partner-team-remove">{s.removeMember}</Button>)}
+          </li>
+        ))}
+        {team.data?.invites.map((i) => (
+          <li key={i.id} className="flex flex-wrap items-center gap-2 py-2 text-muted" data-testid="partner-team-invite">
+            <span className="min-w-0 flex-1 truncate">{i.email}</span>
+            <span className="text-xs">{fill(s.pendingInvite, { date: date(i.expires_at) })}</span>
+            {isOwner && <Button size="sm" variant="ghost" onClick={() => run(() => revokeManagerInvite(sb, i.id))} data-testid="partner-team-cancel-invite">{s.cancelInvite}</Button>}
+          </li>
+        ))}
+      </ul>
+      {isOwner && (link ? (
+        <div className="mt-2 space-y-2 rounded-2xl bg-ivory-deep p-3 text-sm" data-testid="partner-team-link">
+          <p className="font-medium">{fill(s.inviteLinkTitle, { email: link.email })}</p>
+          <input readOnly className={field + " font-mono text-xs"} value={link.url} onFocus={(e) => e.target.select()} data-testid="partner-team-link-url" />
+          <p className="text-xs text-muted">{fill(s.inviteLinkBody, { email: link.email })}</p>
+          <div className="flex gap-2">
+            <Button size="sm" onClick={async () => { await navigator.clipboard?.writeText(link.url).catch(() => {}); setCopied(true); }}>{copied ? s.copied : s.copyLink}</Button>
+            <Button size="sm" variant="outline" onClick={() => setLink(null)}>{s.done}</Button>
+          </div>
+        </div>
+      ) : (
+        <div className="mt-2 flex flex-wrap items-end gap-2">
+          <div className="min-w-0 flex-1"><label className={label} htmlFor="pt-manager">{s.managerEmail}</label>
+            <input id="pt-manager" type="email" className={field} value={email} onChange={(e) => setEmail(e.target.value)} data-testid="partner-team-email" /></div>
+          <Button variant="outline" disabled={!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.trim())} onClick={invite} data-testid="partner-team-invite-btn">{s.createInviteLink}</Button>
+        </div>
+      ))}
       {msg && <p className="mt-2 text-sm text-[#8a3f26]" role="alert">{msg}</p>}
     </section>
   );

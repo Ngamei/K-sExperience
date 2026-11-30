@@ -1,5 +1,13 @@
 # QA report
 
+## Team — D102, migration 0023 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `af0a697`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0023) | ✅ ALL DB TESTS PASSED — 11 new `T:` checks: owner sees pending invite; existing member cannot be re-invited; non-owner cannot invite or read the team; invited manager gets manager access and sees the team; manager cannot invite, remove the owner or transfer; owner cancels an invite; removed manager loses access and is notified |
+| 2 | `e2e-auth/partner-portal.spec.ts` (desktop + mobile) | ✅ 10 — new: owner creates a manager link → manager accepts, edits and saves, has no team or transfer controls → owner removes them (two-step) → manager denied and notified |
+| 3 | `npm run qa` | ✅ typecheck · lint · **262** unit/integration · build · e2e **139** + 1 skipped · auth e2e **78** · modules e2e **66** |
+
 ## Owner view — D101, migration 0022 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `216f7dd`)
 
 | # | Check | Result |
