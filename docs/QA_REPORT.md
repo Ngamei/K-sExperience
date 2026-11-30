@@ -1,5 +1,14 @@
 # QA report
 
+## Admin experience switch — D111 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `6312ed7`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | e2e `settings.spec.ts` (Admin) | ✅ opens on "All experiences › Overview" with 7 experience tiles; the Nail & beauty tile opens its Overview ("Nail & beauty › Overview", empty next step); Nutrition disabled there; Food shows dish/province KPIs; Coffee catalogue shows "Coffee › Catalogue Management" |
+| 2 | e2e `what-to-eat.spec.ts` (Admin KPIs) | ✅ Food KPIs after picking Food; unique places under All |
+| 3 | Access control (auth e2e) | ✅ guests and non-staff still see no Admin tools (`admin-modes`, `admin-nav` absent) |
+| 4 | `npm run qa` | ✅ typecheck · lint · **283** unit/integration · build · e2e **141** + 1 skipped · auth e2e **80** · modules e2e **70** |
+
 ## Foody venue import CC-FOODY-001 — D113 (2026-11-30, branch `claude/loving-bohr-8an5xz` from `main` @ `a86cd57`)
 
 | Command | Result |
