@@ -420,13 +420,27 @@ function flagOn(name: string | null): boolean {
 
 /**
  * A module can be chosen only when it is implemented AND (active, opened by the PO as a pilot, or switched on
- * by its flag). Unimplemented modules (Shopping) are never selectable.
+ * by its flag). Unimplemented modules are never selectable.
  */
 export const isSelectable = (e: ExperienceModule, flags: (name: string | null) => boolean = flagOn) =>
   e.implemented && (e.status === "active" || Boolean(e.enabledByDefault) || flags(e.featureFlag));
 
 /** Selectable but not yet a full module → labelled "Pilot" in Settings. */
-export const isPilot = (e: ExperienceModule) => isSelectable(e) && e.status !== "active";
+export const isPilot = (e: ExperienceModule, flags: (name: string | null) => boolean = flagOn) => isSelectable(e, flags) && e.status !== "active";
+
+/**
+ * S6-06 — the ONE release state of a module, as people meet it. The app (Settings badges, module pages) and the
+ * public status feed (`/hub/snapshot.json`) both read this, so they can never disagree. `status` on the registry
+ * entry is only the planned lifecycle; on its own it is not what the build ships (a coming-soon module the PO opened
+ * as a pilot is a pilot).
+ *   live        — a full module, selectable (Food)
+ *   pilot       — selectable, labelled "Pilot"
+ *   planned     — not selectable yet; a pilot is planned
+ *   coming-soon — not selectable yet
+ */
+export type ReleaseState = "live" | "pilot" | "planned" | "coming-soon";
+export const releaseState = (e: ExperienceModule, flags: (name: string | null) => boolean = flagOn): ReleaseState =>
+  !isSelectable(e, flags) ? (e.status === "pilot-planned" ? "planned" : "coming-soon") : e.status === "active" ? "live" : "pilot";
 
 /** The non-Food module whose basePath starts this path (e.g. "/coffee/catalogue/" → coffee), if any. */
 export const moduleForPath = (path: string) => EXPERIENCES.find((e) => e.basePath !== "/" && path.startsWith(e.basePath));

@@ -230,5 +230,5 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | S6-03 | PO + R | Five first-time users near Bến Thành: 4 of 5 choose a suitable branch in 2 minutes; Maps only for directions after the choice (`research/sessions/`) | ⬜ after S6-02 + consent approval |
 | S6-04 | CC (+ PO) | Partner: "My business isn't listed" submission (duplicate check, ownership verification); Verified business as an endpoint, K's Partner optional; owner/manager/unrelated/staff role test on one controlled listing | ⬜ needs QA environment (S5-B1) for the role test |
 | S6-05 | CC + GPT | Photos: reviewed replacement import for Thịt kho trứng and Bánh flan; Ốc Sài Gòn photo; lunch-shortlist dishes first | ⬜ needs the reviewed photo package in `research-exchange/inbox/` |
-| S6-06 | CC | Shopping status: hub feed (`coming-soon`) and app (open) derived from one release state | ⬜ |
+| S6-06 | CC | Shopping status: hub feed (`coming-soon`) and app (open) derived from one release state | ✅ `releaseState()` in the registry feeds Settings badges and `/hub/snapshot.json` (schema /2): Shopping, Coffee, Spa, Bars, Nail & beauty, Sport → `pilot`, Food → `live` (D115) |
 | S6-07 | CX | Hosted account + Partner checks (S5-B3/B4) before widening access | ⬜ needs QA environment (S5-B1) |

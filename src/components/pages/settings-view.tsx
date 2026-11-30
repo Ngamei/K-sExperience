@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Bell, Bookmark, Check, CircleHelp, FileText, Flag, Gem, Globe, Home, Info, Lock, MessageSquare, Palette, ShieldCheck, SlidersHorizontal, Stamp } from "lucide-react";
-import { EXPERIENCES, isPilot, isSelectable, loc, themeVars } from "@/experiences/registry";
+import { EXPERIENCES, loc, releaseState, themeVars } from "@/experiences/registry";
 import { NAV_ICONS } from "@/components/shell/icons";
 import { useT } from "@/lib/i18n/use-t";
 import { settingsDict } from "@/lib/i18n/settings-dict";
@@ -48,7 +48,8 @@ export function SettingsView() {
             {EXPERIENCES.map((e) => {
               const Icon = NAV_ICONS[e.icon];
               const active = u.experience === e.id;
-              const soon = !isSelectable(e);
+              const state = releaseState(e); // S6-06: the same state the public status feed publishes
+              const soon = state === "planned" || state === "coming-soon";
               const other = locale === "en" ? "vi" : "en";
               return (
                 <li key={e.id} style={themeVars(e.id) as React.CSSProperties /* each card previews its own pastel theme */}>
@@ -74,7 +75,7 @@ export function SettingsView() {
                         </span>
                       )}
                     </span>
-                    {soon ? <Badge tone="outline"><Lock className="size-3" /> {e.status === "pilot-planned" ? t("settings.pilot") : t("settings.soon")}</Badge> : active ? <Badge tone="forest"><Check className="size-3" /> {t("settings.active")}</Badge> : isPilot(e) ? <Badge tone="outline" data-testid={`pilot-badge-${e.id}`}>{t("settings.pilotBadge")}</Badge> : null}
+                    {soon ? <Badge tone="outline"><Lock className="size-3" /> {state === "planned" ? t("settings.pilot") : t("settings.soon")}</Badge> : active ? <Badge tone="forest"><Check className="size-3" /> {t("settings.active")}</Badge> : state === "pilot" ? <Badge tone="outline" data-testid={`pilot-badge-${e.id}`}>{t("settings.pilotBadge")}</Badge> : null}
                   </button>
                 </li>
               );

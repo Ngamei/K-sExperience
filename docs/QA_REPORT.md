@@ -1,5 +1,16 @@
 # QA report
 
+## S6-06 one release state for the app and the status feed — D115 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `06f285f`)
+
+Audit 30 Nov §4: Shopping opened with 8 products and 0 HCMC stores while `/hub/snapshot.json` labelled it `coming-soon` (as it did Coffee, Spa, Bars and Nail & beauty — all open pilots).
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `tests/unit/hub-snapshot.test.ts` | ✅ 5 — schema `/2`; every module's feed status = `releaseState()` and is live/pilot exactly when the app lets people open it; Shopping = `pilot`; the rule: Food live · PO-opened → pilot · flag on → pilot · closed → coming-soon · pilot-planned → planned · no screens → never selectable |
+| 2 | e2e `S6-06` (desktop + Pixel 7) | ✅ reads the served `/hub/snapshot.json`; Settings enables exactly the live/pilot modules and shows "Pilot" exactly for `pilot` |
+| 3 | Feed after build | Food `live`; Bars, Coffee, Spa, Nail & beauty, Shopping, Sport `pilot` |
+| 4 | `npm run qa` | ✅ typecheck · lint (0 warnings) · **293** unit/integration · build · e2e **145** + 1 skipped · auth e2e **80** · modules e2e **70** |
+
 ## S6-01 budget shortlist actionable — D114 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `a86cd57`, merged with `main` @ `6312ed7`)
 
 Audit 30 Nov §1: the Bến Thành office-lunch shortlist under 50k showed Bánh mì Huỳnh Hoa at 38,000–78,000 ₫ as fitting.
