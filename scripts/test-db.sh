@@ -25,6 +25,16 @@ rm -f "/tmp/ksx_cols_$$.sql"
 PARITY=$(as_pg psql -X -At -v ON_ERROR_STOP=1 -d "$DB" -f "/tmp/ksx_parity_$$.sql"); rm -f "/tmp/ksx_parity_$$.sql"
 echo "$PARITY"
 echo "$PARITY" | grep -q "PARITY FAIL" && { echo "SEED PARITY FAILED"; exit 1; }
+# D112 deploy guard: passes on a freshly seeded database, fails once a signed-in editor changes content after pulledAt.
+GUARD_AT="2000-01-01T00:00:00Z"
+(cd "$ROOT" && node scripts/ts.mjs scripts/print-admin-guard-sql.ts "$GUARD_AT") > "/tmp/ksx_guard_$$.sql"; chmod 644 "/tmp/ksx_guard_$$.sql"
+G1=$(as_pg psql -X -At -v ON_ERROR_STOP=1 -d "$DB" -f "/tmp/ksx_guard_$$.sql")
+as_pg psql -X -q -v ON_ERROR_STOP=1 -d "$DB" -c "insert into content_audit (table_name, row_key, action, changed_by, changed_at) values ('dish_photos', 'pho-bo-ha-noi', 'INSERT', '00000000-0000-0000-0000-000000000001', now()), ('restaurants', 'x', 'UPDATE', '00000000-0000-0000-0000-000000000001', '1999-12-31T00:00:00Z'), ('dishes', 'y', 'UPDATE', null, now())"
+G2=$(as_pg psql -X -At -v ON_ERROR_STOP=1 -d "$DB" -f "/tmp/ksx_guard_$$.sql"); rm -f "/tmp/ksx_guard_$$.sql"
+as_pg psql -X -q -v ON_ERROR_STOP=1 -d "$DB" -c "delete from content_audit where changed_by = '00000000-0000-0000-0000-000000000001' or row_key = 'y'"
+echo "admin guard after seed: $G1"; echo "admin guard after an editor change: $G2"
+[ "$G1" = "ADMIN GUARD PASS" ] || { echo "ADMIN GUARD should pass after a seed"; exit 1; }
+echo "$G2" | grep -q "^ADMIN GUARD FAIL 1: dish_photos pho-bo-ha-noi INSERT" || { echo "ADMIN GUARD should flag exactly the editor change after pulledAt"; exit 1; }
 OUT=$(as_pg psql -X -At -d "$DB" -f "$ROOT/tests/db/rls.sql")
 echo "$OUT"
 echo "$OUT" | grep -q "ALL DB TESTS PASSED"

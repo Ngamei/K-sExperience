@@ -21,6 +21,7 @@ Local mode remains the default and keeps working without Supabase.
 | Account-flow e2e against a mock Supabase | `npm run build:auth-test && npm run test:e2e-auth` |
 | Admin persistence (auth, dishes, origins, establishments, evidence links, photos, import, audit) | `src/lib/supabase/admin.ts`, `src/components/admin/`, `src/components/pages/admin-view.tsx` |
 | Public-data export / backup | `npm run db:export` |
+| Bring admin-hub work into Git (D112) | `npm run db:pull` (writes `data/source/admin-hub.json` + canonical files) · `npm run db:pull -- --check` (report only) |
 
 ## Provisioning (PO, ~10 minutes, free tier)
 1. supabase.com → New project → **Free plan**, region **Southeast Asia (Singapore)**, strong DB password (store in your password manager).
@@ -67,3 +68,19 @@ Recommended: a **separate development project** for previews and one for product
 
 ## Not verified yet (needs a provisioned project)
 Real magic-link sign-in, Storage upload from the browser, PostgREST embedding/limits, and the Vercel env wiring. All SQL is tested locally; app reads/writes use the tested row mapping.
+
+## Admin hub and the seed (D112)
+
+Every merge that touches `data/` or `supabase/` re-runs `supabase/seed.sql` against production. Work done in `/admin`
+must therefore be pulled into Git first:
+
+1. Edit in the admin hub (dishes, photos, establishments with their Google Maps Share link, dish links).
+2. Claude Code (or anyone with the public URL + anon key) runs `npm run db:pull` → `data/source/admin-hub.json` and the
+   canonical files are updated; then the usual generators, `npm run qa`, PR, merge.
+3. If someone merges a data change before the pull, the deploy stops at the **admin-hub guard**
+   (`ADMIN GUARD FAIL …` in the "Supabase migrations" workflow) and nothing is overwritten. Pull, merge, and re-run the
+   workflow.
+
+Not pullable yet (the guard blocks; a person decides): deleting a dish or an establishment, and edits in the
+Bars / Coffee / Spa / Sport / Beauty / Shopping modules. Node's fetch needs `NODE_USE_ENV_PROXY=1` behind an HTTPS proxy.
+
