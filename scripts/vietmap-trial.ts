@@ -94,6 +94,7 @@ const md = [
 ].join("\n");
 writeFileSync(path.join(root, "vietmap-trial-report.md"), md);
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, md);
+console.log("\n----- REPORT -----\n" + md + "\n----- END REPORT -----"); // also in the log (the summary and artifact are not readable everywhere)
 console.log(`✓ ${rows.length} venues · door-match ${count("door-match")} · street-only ${count("street-only")} · different-street ${count("different-street")} · far ${count("far")} · no-result ${count("no-result")} · calls ${calls}${stopped ? ` · stopped: ${stopped}` : ""}`);
 if (stopped && !rows.length) process.exit(1);
 }
