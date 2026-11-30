@@ -6,20 +6,20 @@ Pilot gate (plan D91): **20–25 featured branches in District 1 and 10–15 in 
 
 | Catchment | Venues | Featured-ready (pin + hours + price) | Target | Gap |
 | --- | ---: | ---: | ---: | ---: |
-| District 1 – CBD | 36 | **3** | 20–25 | 17 |
+| District 1 – CBD | 43 | **3** | 20–25 | 17 |
 | Thảo Điền | 3 | **0** | 10–15 | 10 |
 
 ## Field coverage
 
 | Field | District 1 – CBD | Thảo Điền |
 | --- | ---: | ---: |
-| Validated pin (exact/building) *(gate)* | 14/36 (39 %) | 3/3 (100 %) |
-| Opening hours *(gate)* | 15/36 (42 %) | 0/3 (0 %) |
-| ≥ 1 confirmed dish price *(gate)* | 7/36 (19 %) | 0/3 (0 %) |
-| Google Maps share link | 7/36 (19 %) | 3/3 (100 %) |
-| Price unit | 0/36 (0 %) | 0/3 (0 %) |
-| Phone / contact | 3/36 (8 %) | 0/3 (0 %) |
-| Source date (lastVerified) | 36/36 (100 %) | 3/3 (100 %) |
+| Validated pin (exact/building) *(gate)* | 16/43 (37 %) | 3/3 (100 %) |
+| Opening hours *(gate)* | 17/43 (40 %) | 0/3 (0 %) |
+| ≥ 1 confirmed dish price *(gate)* | 7/43 (16 %) | 0/3 (0 %) |
+| Google Maps share link | 7/43 (16 %) | 3/3 (100 %) |
+| Price unit | 0/43 (0 %) | 0/3 (0 %) |
+| Phone / contact | 3/43 (7 %) | 0/3 (0 %) |
+| Source date (lastVerified) | 43/43 (100 %) | 3/3 (100 %) |
 
 ## Worklist — District 1 – CBD
 
@@ -36,6 +36,7 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Bánh Pía Sóc Trăng - Vietnam Snacks & Souvenirs - Hương Việt `banh-pia-soc-trang-vietnam-snacks-souvenirs-huong-viet-95-nguyen-thai-binh` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Bếp Kinh Kỳ - Phở Gà Bún Thang Hà Nội `bep-kinh-ky-pho-ga-bun-thang-ha-noi-63-5-pasteur` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Bún chả Đồng Xuân `bun-cha-dong-xuan-323-ly-tu-trong` | 1 | · | ✓ | ✓ | · | · | · | ✓ | pin, shareLink, priceUnit, contact |
+| Gỏi Cuốn Minh `goi-cuon-minh-84-32-bui-vien` | 1 | ✓ | ✓ | · | · | · | · | ✓ | price, shareLink, priceUnit, contact |
 | Hủ tiếu Nam Vang Quốc Ký `hu-tieu-nam-vang-quoc-ky-24-ky-con` | 1 | · | ✓ | ✓ | · | · | · | ✓ | pin, shareLink, priceUnit, contact |
 | Kẹo Dừa Bến Tre Sài Gòn `keo-dua-ben-tre-sai-gon-93-nguyen-thai-binh` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Ngõ Nhỏ Phố Nhỏ `ngo-nho-pho-nho-158-pasteur` | 1 | ✓ | ✓ | · | · | · | · | ✓ | price, shareLink, priceUnit, contact |
@@ -44,20 +45,26 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Vua Chả Cá - Số 42-44-46 Trần Hưng Đạo, Q.1, TP. HCM `vua-cha-ca-so-42-44-46-tran-hung-dao-q-1-tp-hcm-42-tran-hung-dao` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Góc Huế – Nguyễn Thái Bình `goc-hue-nguyen-thai-binh-155-nguyen-thai-binh` | 2 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh `bao-tang-my-thuat-thanh-pho-ho-chi-minh-97a-pho-duc-chinh` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Bò Kho Ông Bà Già `bo-kho-ong-ba-gia-84-34-bui-vien` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bún chả `bun-cha-121-ly-tu-trong` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bún đậu mắm tôm `bun-dau-mam-tom-01-nguyen-van-trang` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bún Riêu Gánh Chợ Bến Thành `bun-rieu-ganh-cho-ben-thanh-163-le-thanh-ton` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
+| Hủ Tiếu Mì Bò Viên, Bò Kho 158 Nguyễn Công Trứ `hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Hủ tiếu Nam Vang Kim Quán `hu-tieu-nam-vang-kim-quan-28-pho-duc-chinh` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Nam Giao `nam-giao-136-15-le-thanh-ton` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Nam Giao Quán `nam-giao-quan-242-de-tham` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Ốc Chị Em `oc-chi-em-24-nguyen-thai-binh` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Bánh Mì Chảo Anh Mập `banh-mi-chao-anh-map-93-mac-thi-buoi` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Mì Như Lan `banh-mi-nhu-lan-68-ham-nghi` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Xèo Bếp Mẹ Ỉn `banh-xeo-bep-me-in-74-7-hai-ba-trung` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bò Kho Ti Ti `bo-kho-ti-ti-353-37-pham-ngu-lao` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún Chả Hà Nội 26 `bun-cha-ha-noi-26-8a-9c2-thai-van-lung` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún đậu 46 `bun-dau-46-240-tran-hung-dao` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún Đậu Homemade quận 1 `bun-dau-homemade-quan-1-1-nguyen-van-trang` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún Riêu Cua Ốc Phan Rang `bun-rieu-cua-oc-phan-rang-66-nguyen-thai-binh` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún thang Thanh Thảo `bun-thang-thanh-thao-176-13-ly-tu-trong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Điểm Tâm 134 `diem-tam-134-144-ky-con` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Gỏi Cuốn Liên `goi-cuon-lien-78-nguyen-cong-tru` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Hidden House `hidden-house-55-3-le-thi-hong-gam` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Hủ Tiếu Mỹ Tho Thanh Xuân `hu-tieu-my-tho-thanh-xuan-62-ton-that-thiep` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Hủ tiếu Nam Vang `hu-tieu-nam-vang-232-bui-vien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |

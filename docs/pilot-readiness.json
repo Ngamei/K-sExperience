@@ -7,16 +7,16 @@
       20,
       25
     ],
-    "venues": 36,
+    "venues": 43,
     "ready": 3,
     "fields": {
-      "pin": 14,
-      "hours": 15,
+      "pin": 16,
+      "hours": 17,
       "price": 7,
       "shareLink": 7,
       "priceUnit": 0,
       "contact": 3,
-      "sourceDate": 36
+      "sourceDate": 43
     },
     "worklist": [
       {
@@ -97,6 +97,16 @@
         "ready": false,
         "missing": [
           "pin",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "goi-cuon-minh-84-32-bui-vien",
+        "ready": false,
+        "missing": [
+          "price",
           "shareLink",
           "priceUnit",
           "contact"
@@ -185,6 +195,17 @@
         ]
       },
       {
+        "id": "bo-kho-ong-ba-gia-84-34-bui-vien",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
         "id": "bun-cha-121-ly-tu-trong",
         "ready": false,
         "missing": [
@@ -208,6 +229,17 @@
       },
       {
         "id": "bun-rieu-ganh-cho-ben-thanh-163-le-thanh-ton",
+        "ready": false,
+        "missing": [
+          "pin",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru",
         "ready": false,
         "missing": [
           "pin",
@@ -262,6 +294,18 @@
         ]
       },
       {
+        "id": "banh-mi-chao-anh-map-93-mac-thi-buoi",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
         "id": "banh-mi-nhu-lan-68-ham-nghi",
         "ready": false,
         "missing": [
@@ -275,6 +319,18 @@
       },
       {
         "id": "banh-xeo-bep-me-in-74-7-hai-ba-trung",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "bo-kho-ti-ti-353-37-pham-ngu-lao",
         "ready": false,
         "missing": [
           "pin",
@@ -335,6 +391,30 @@
       },
       {
         "id": "bun-thang-thanh-thao-176-13-ly-tu-trong",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "diem-tam-134-144-ky-con",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "goi-cuon-lien-78-nguyen-cong-tru",
         "ready": false,
         "missing": [
           "pin",

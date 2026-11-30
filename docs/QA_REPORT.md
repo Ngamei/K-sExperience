@@ -4,12 +4,13 @@
 
 | # | Check | Result |
 | --- | --- | --- |
-| 1 | `npm run data:pilot` | District 1 – CBD: 36 venues, **3 featured-ready** (target 20–25) · Thảo Điền: 3 venues, **0** (target 10–15) |
+| 1 | `npm run data:pilot` (after merging `main` @ `5b1fa5f`, +109 venues) | District 1 – CBD: 43 venues, **3 featured-ready** (target 20–25) · Thảo Điền: 3 venues, **0** (target 10–15) |
 | 2 | `tests/integration/pilot-readiness.test.ts` | ✅ 3 — both catchments from approved areas; "ready" = all gate fields; committed report is current |
-| 3 | PR #16 intake dry run (throwaway worktree of `main`, ids `PO-GMAPS-PR-002/003`) | 22/22 accepted, all new, 0 duplicates, 0 in pilot catchments; no link meets the D79 rubric — `docs/handover/PR16-DRY-RUN.md` |
+| 3 | PR #16 intake dry run (throwaway worktree of `main`, ids `PO-GMAPS-PR-002/003`) | 22/22 accepted, all new, 0 duplicates, 0 in pilot catchments; all 22 links meet D79 (confirmed 2026-11-30) as `source-listed`; PR itself blocked by a batch-id clash — `docs/handover/PR16-DRY-RUN.md` |
 | 4 | `npm run qa` | typecheck ✅ · lint ✅ (1 pre-existing warning) · **253** unit/integration ✅ · build ✅ · e2e **1 failed**, 138 passed — `business-profile` "venue photo in the header" on desktop showed the illustration instead of the routed test photo · auth e2e ✅ 68 · modules e2e ✅ 66 |
 | 5 | That test alone, `--repeat-each 10` | ✅ 20/20 (desktop + mobile). This branch changes **no** file under `src/` or `e2e/` vs `main` (docs + a report script + its test only), and the test passed in `main`'s CI → timing under full-suite load, not this change |
 | 6 | Full e2e re-run | ✅ 139 passed + 1 skipped |
+| 8 | `npm run qa` after merging `main` @ `5b1fa5f` | ✅ typecheck · lint (1 pre-existing warning) · **256** unit/integration · build · e2e 139 + 1 skipped · auth e2e 68 · modules e2e 66 (the venue-photo flake did not recur) |
 | 7 | `npm run test:db` | ✅ ALL DB TESTS PASSED |
 
 Follow-up: the venue-photo header test can time out under load (pre-existing, unrelated) — worth hardening if it recurs in CI.

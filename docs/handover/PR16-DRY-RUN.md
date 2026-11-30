@@ -13,14 +13,15 @@
 | Pins | all **exact**, each with a Google Maps place (share) link |
 | Prices | **0** priced links |
 | Inside the pilot catchments (District 1 – CBD, Thảo Điền) | **0** — PR #16 does not move the pilot gate |
-| Dish evidence | **every link = the Google Maps listing only** ("venue names or menus" seen on Maps), status `source-listed` |
+| Dish evidence | every link = the venue's Google Maps place page naming the dish (venue name or menu), status `source-listed` — **meets D79** |
 
-## Against the rubric (plan D79, recommended answer — needs PO confirmation, D91)
+## Against the rubric (D79 — confirmed by the PO 2026-11-30)
 
-> A Maps place entry can support the address and pin. Dish availability needs a dated branch menu, a delivery listing or a first-hand visit.
+> A Google Maps listing that names the dish (business name, Maps menu / menu highlights or owner description) is `published-source` evidence for `source-listed`; review-only mentions stay `candidate`.
 
-- **Address + pin: pass** for all 22 (exact pin + Maps place link).
-- **Dish availability: none of the 22 links meets the rubric** — the only evidence is the Maps listing. They are the same standard as the 92 Google Maps venues already on `main` from #21 (`source-listed`), which the app labels as "listed by published sources", never "verified".
+- **All 22 links meet D79** as `source-listed`: each cites the venue's own Google Maps place page, and the dish is named by the venue name or menu (batch method notes). Same standard as the Google Maps venues already on `main` (#21, #24).
+- **Address + pin:** exact pins with Maps place links for all 22.
+- They are **not** "verified" and carry **no prices**, so none would count towards the pilot gate (which needs a confirmed price and hours) — and none is in a pilot catchment anyway.
 
 ## Why PR #16 should not be merged as it is
 
@@ -29,6 +30,5 @@
 
 ## Recommendation (PO decides)
 
-- **Close PR #16** and, if the PO wants these 22 venues, **re-import the two inbox files as new batches on current `main`** — e.g. `PO-GMAPS-004` and `PO-GMAPS-005` (`npm run intake -- research-exchange/inbox/PO-GMAPS-004.json --apply`). Expected result: 22 new venues, 22 `source-listed` links, 0 prices, no pilot impact.
-- Or **hold** them until research adds a dated menu / delivery listing for each dish link, so they meet the rubric.
-- Either way they are not pilot venues: the pilot's work is in `docs/PILOT_READINESS.md`.
+- The content is acceptable under D79. **Close PR #16** (it cannot merge: batch-id clash + stale generated files) and **re-import its two inbox files as new batches on current `main`** — `PO-GMAPS-004` (15 venues) and `PO-GMAPS-005` (7 venues): `npm run intake -- research-exchange/inbox/PO-GMAPS-004.json --apply`, same for 005, then the usual generators and `npm run qa`. Expected: +22 venues, +22 `source-listed` links, 0 prices, no pilot impact.
+- This is a data change to `main` (a production deploy), so it waits for the PO's go-ahead; it is not pilot work (that is `docs/PILOT_READINESS.md`).
