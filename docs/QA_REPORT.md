@@ -1,6 +1,6 @@
 # QA report
 
-## Admin experience switch — D111 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `6312ed7`)
+## Admin experience switch — D114 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `6312ed7`)
 
 | # | Check | Result |
 | --- | --- | --- |
