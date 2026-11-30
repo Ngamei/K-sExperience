@@ -1,0 +1,3073 @@
+{
+  "batchId": "CC-FOODY-001",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-11-30",
+  "method": "Foody.vn HCMC place search (<= 1 request / 1.6 s) for dishes with no HCMC venue, by the dish's Vietnamese name and its Google Maps search term. A listing is kept only when its Foody name contains the dish (accent-insensitive, whole words); regional dishes also need the place name unless the dish name is unique to that place (scripts/research/foody/harvest.py RULES). Each listing's own Foody page was opened and listings marked closed or paused were dropped. Up to 5 per dish, most-reviewed first (selection only). Name and address (house number + street; ward and district in the note) from the Foody page; pins by geocoding. No ratings, review counts, phones, hours, prices or photos. Status: source-listed — not yet verified on site. Reviewed by Claude Code (off-dish listings dropped, listed in the intake report).",
+  "venues": [
+    {
+      "name": "Phở Nam Định Xưa",
+      "address": "28 Đường Số 1",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-nam-dinh-xua-duong-so-1"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-bo-nam-dinh",
+          "evidence": "Foody.vn listing name “Phở Nam Định Xưa” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-nam-dinh-xua-duong-so-1"
+        }
+      ],
+      "note": "Foody.vn address: 28 Đường Số 1, P. Phú Mỹ, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "pho-nam-dinh-xua-28-duong-so-1"
+    },
+    {
+      "name": "Phở Bò Nam Định & Bánh Mì",
+      "address": "262A Man Thiện",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-bo-nam-dinh-banh-mi"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-bo-nam-dinh",
+          "evidence": "Foody.vn listing name “Phở Bò Nam Định & Bánh Mì” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-bo-nam-dinh-banh-mi"
+        }
+      ],
+      "note": "Foody.vn address: 262A Man Thiện, P. Tăng Nhơn Phú A, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "pho-bo-nam-dinh-banh-mi-262a-man-thien"
+    },
+    {
+      "name": "Phở Bò Nam Định - Nguyễn Kiệm",
+      "address": "371/10 Nguyễn Kiệm",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-bo-nam-dinh-nguyen-kiem"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-bo-nam-dinh",
+          "evidence": "Foody.vn listing name “Phở Bò Nam Định - Nguyễn Kiệm” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-bo-nam-dinh-nguyen-kiem"
+        }
+      ],
+      "note": "Foody.vn address: 371/10 Nguyễn Kiệm, P. 3, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "pho-bo-nam-dinh-nguyen-kiem-371-10-nguyen-kiem"
+    },
+    {
+      "name": "Phở Bò Nam Định",
+      "address": "725 Tân Sơn",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-bo-nam-dinh"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-bo-nam-dinh",
+          "evidence": "Foody.vn listing name “Phở Bò Nam Định” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-bo-nam-dinh"
+        }
+      ],
+      "note": "Foody.vn address: 725 Tân Sơn, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "pho-bo-nam-dinh-725-tan-son"
+    },
+    {
+      "name": "Quán 52 - Phở Bò Nam Định",
+      "address": "52 Linh Trung",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-52-pho-bo-nam-dinh"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-bo-nam-dinh",
+          "evidence": "Foody.vn listing name “Quán 52 - Phở Bò Nam Định” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-52-pho-bo-nam-dinh"
+        }
+      ],
+      "note": "Foody.vn address: 52 Linh Trung, P. Linh Trung, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-52-pho-bo-nam-dinh-52-linh-trung"
+    },
+    {
+      "name": "Phở Chua Cô Liên",
+      "address": "132/1 Đường D1 ( Nguyễn Văn Thương )",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-chua-co-lien"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chua-lang-son",
+          "evidence": "Foody.vn listing name “Phở Chua Cô Liên” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-chua-co-lien"
+        }
+      ],
+      "note": "Foody.vn address: 132/1 Đường D1 ( Nguyễn Văn Thương ), P. 25, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "pho-chua-co-lien-132-1-duong-d1-nguyen-van-thuong",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"Nguyễn Văn Thương, Khu phố 33, Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh, 72331, Việt Nam\", which is not on 132/1 Đường D1 ( Nguyễn Văn Thương )"
+    },
+    {
+      "name": "Bánh Cuốn Mẩy Linh - Phở Chua Lạng Sơn & Bún Chả",
+      "address": "245/5 Nguyễn Trãi",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-cuon-may-linh-pho-chua-lang-son-bun-cha"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chua-lang-son",
+          "evidence": "Foody.vn listing name “Bánh Cuốn Mẩy Linh - Phở Chua Lạng Sơn & Bún Chả” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-cuon-may-linh-pho-chua-lang-son-bun-cha"
+        }
+      ],
+      "note": "Foody.vn address: 245/5 Nguyễn Trãi, P. Nguyễn Cư Trinh, Quận 1, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-cuon-may-linh-pho-chua-lang-son-bun-cha-245-5-nguyen-trai",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 5 than Quận 1 — exact location unconfirmed"
+    },
+    {
+      "name": "Bún Mọc Giò Chả Đức Tín - Phở Chua & Bún Mọc",
+      "address": "36 Đường Số 27",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-moc-gio-cha-duc-tin-pho-chua-bun-moc"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chua-lang-son",
+          "evidence": "Foody.vn listing name “Bún Mọc Giò Chả Đức Tín - Phở Chua & Bún Mọc” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-moc-gio-cha-duc-tin-pho-chua-bun-moc"
+        }
+      ],
+      "note": "Foody.vn address: 36 Đường Số 27, P. Sơn Kỳ, Quận Tân Phú, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-moc-gio-cha-duc-tin-pho-chua-bun-moc-36-duong-so-27"
+    },
+    {
+      "id": "bun-cha-thang-long-52-duong-so-10",
+      "name": "Thăng Long - Bún Chả & Nem Cua Bể",
+      "address": "52 Đường Số 10",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/thang-long-bun-cha-nem-cua-be"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-cua-be-hai-phong",
+          "evidence": "Foody.vn listing name “Thăng Long - Bún Chả & Nem Cua Bể” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/thang-long-bun-cha-nem-cua-be"
+        }
+      ],
+      "note": "Foody.vn address: 52 Đường Số 10, P. Tân Quy, Quận 7, TP. HCM · Foody category: Quán ăn"
+    },
+    {
+      "name": "Minh Anh - Bún Chả Hà Nội, Bún Đậu & Nem Cua Bể",
+      "address": "377 Lê Văn Thọ",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/minh-anh-bun-cha-ha-noi-bun-dau-nem-cua-be"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-cua-be-hai-phong",
+          "evidence": "Foody.vn listing name “Minh Anh - Bún Chả Hà Nội, Bún Đậu & Nem Cua Bể” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/minh-anh-bun-cha-ha-noi-bun-dau-nem-cua-be"
+        }
+      ],
+      "note": "Foody.vn address: 377 Lê Văn Thọ, P. 9, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "minh-anh-bun-cha-ha-noi-bun-dau-nem-cua-be-377-le-van-tho"
+    },
+    {
+      "name": "Quán Nem Cua Bể",
+      "address": "5 Nguyễn Văn Của",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-nem-cua-be"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-cua-be-hai-phong",
+          "evidence": "Foody.vn listing name “Quán Nem Cua Bể” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-nem-cua-be"
+        }
+      ],
+      "note": "Foody.vn address: 5 Nguyễn Văn Của, P. 13, Quận 8, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-nem-cua-be-5-nguyen-van-cua"
+    },
+    {
+      "name": "Bún Chả Hà Nội & Nem Cua Bể Hải Phòng Siêu Ngon - Tôn Đản",
+      "address": "30 Tôn Đản",
+      "district": "Quận 4",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-cha-ha-noi-nem-cua-be-hai-phong-sieu-ngon-ton-dan"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-cua-be-hai-phong",
+          "evidence": "Foody.vn listing name “Bún Chả Hà Nội & Nem Cua Bể Hải Phòng Siêu Ngon - Tôn Đản” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-cha-ha-noi-nem-cua-be-hai-phong-sieu-ngon-ton-dan"
+        }
+      ],
+      "note": "Foody.vn address: 30 Tôn Đản, P. 13, Quận 4, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-cha-ha-noi-nem-cua-be-hai-phong-sieu-ngon-ton-dan-30-ton-dan"
+    },
+    {
+      "name": "HẢI SẢN TRUNG HIẾU - NEM CUA BỂ - 258 Nguyễn Duy Dương",
+      "address": "258 Nguyễn Duy Dương",
+      "district": "Quận 10",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hai-san-trung-hieu-nem-cua-be-258-nguyen-duy-duong"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-cua-be-hai-phong",
+          "evidence": "Foody.vn listing name “HẢI SẢN TRUNG HIẾU - NEM CUA BỂ - 258 Nguyễn Duy Dương” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hai-san-trung-hieu-nem-cua-be-258-nguyen-duy-duong"
+        }
+      ],
+      "note": "Foody.vn address: 258 Nguyễn Duy Dương, P. 4, Quận 10, TP. HCM · Foody category: Ăn vặt/vỉa hè, Quán ăn",
+      "id": "hai-san-trung-hieu-nem-cua-be-258-nguyen-duy-duong-258-nguyen-duy-duong"
+    },
+    {
+      "name": "Mộc Nhiên - Bún Đậu & Bún Cá Cay Hải Phòng",
+      "address": "236/1 Thống Nhất",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/moc-nhien-bun-dau-bun-ca-cay-hai-phong"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-cay-hai-phong",
+          "evidence": "Foody.vn listing name “Mộc Nhiên - Bún Đậu & Bún Cá Cay Hải Phòng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/moc-nhien-bun-dau-bun-ca-cay-hai-phong"
+        }
+      ],
+      "note": "Foody.vn address: 236/1 Thống Nhất, P. 10, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "moc-nhien-bun-dau-bun-ca-cay-hai-phong-236-1-thong-nhat"
+    },
+    {
+      "name": "Nhà Gạo - Bún Cá Cay Hải Phòng - Phan Huy Ích",
+      "address": "232 Phan Huy ích",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/nha-gao-bun-ca-cay-hai-phong-phan-huy-ich"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-cay-hai-phong",
+          "evidence": "Foody.vn listing name “Nhà Gạo - Bún Cá Cay Hải Phòng - Phan Huy Ích” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/nha-gao-bun-ca-cay-hai-phong-phan-huy-ich"
+        }
+      ],
+      "note": "Foody.vn address: 232 Phan Huy ích, P. 12, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "nha-gao-bun-ca-cay-hai-phong-phan-huy-ich-232-phan-huy-ich"
+    },
+    {
+      "name": "Bún Cá Cay Hải Phòng - Nguyễn Thanh Sơn",
+      "address": "36 Nguyễn Thanh Sơn",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-ca-cay-hai-phong-nguyen-thanh-son"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-cay-hai-phong",
+          "evidence": "Foody.vn listing name “Bún Cá Cay Hải Phòng - Nguyễn Thanh Sơn” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-ca-cay-hai-phong-nguyen-thanh-son"
+        }
+      ],
+      "note": "Foody.vn address: 36 Nguyễn Thanh Sơn, P. Long Thạnh Mỹ, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-ca-cay-hai-phong-nguyen-thanh-son-36-nguyen-thanh-son",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: not found"
+    },
+    {
+      "name": "Bún Cá Cay Hải Phòng - Hiềng Hiềng - Đường Số 1",
+      "address": "135 Đường Số 1",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-ca-cay-hai-phong-hieng-hieng-duong-so-1"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-cay-hai-phong",
+          "evidence": "Foody.vn listing name “Bún Cá Cay Hải Phòng - Hiềng Hiềng - Đường Số 1” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-ca-cay-hai-phong-hieng-hieng-duong-so-1"
+        }
+      ],
+      "note": "Foody.vn address: 135 Đường Số 1, P. 26, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-ca-cay-hai-phong-hieng-hieng-duong-so-1-135-duong-so-1"
+    },
+    {
+      "name": "Linh - Bún Cá Cay Hải Phòng & Bún Đậu Mắm Tôm",
+      "address": "31 Trương Hoàng Thanh",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/linh-bun-ca-cay-hai-phong-bun-dau-mam-tom"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-cay-hai-phong",
+          "evidence": "Foody.vn listing name “Linh - Bún Cá Cay Hải Phòng & Bún Đậu Mắm Tôm” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/linh-bun-ca-cay-hai-phong-bun-dau-mam-tom"
+        }
+      ],
+      "note": "Foody.vn address: 31 Trương Hoàng Thanh, P. 12, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "linh-bun-ca-cay-hai-phong-bun-dau-mam-tom-31-truong-hoang-thanh"
+    },
+    {
+      "name": "Bún Hải Sản - Chả Mực Giã Tay Hạ Long Cô Vân",
+      "address": "127 Đ. 11",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-hai-san-cha-muc-gia-tay-ha-long-co-van"
+      ],
+      "dishes": [
+        {
+          "dishId": "cha-muc-ha-long",
+          "evidence": "Foody.vn listing name “Bún Hải Sản - Chả Mực Giã Tay Hạ Long Cô Vân” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-hai-san-cha-muc-gia-tay-ha-long-co-van"
+        }
+      ],
+      "note": "Foody.vn address: 127 Đ. 11, P. Tân Kiểng, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-hai-san-cha-muc-gia-tay-ha-long-co-van-127-d-11",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"Đường Số 11, Khu phố 14, Phường Tân Thuận, Thành phố Hồ Chí Minh, 72917, Việt Nam\", which is not on 127 Đ. 11"
+    },
+    {
+      "name": "Ẩm Thực Hoàng Mai - Chả Mực Hạ Long",
+      "address": "802 Nguyễn Thị Định",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/am-thuc-hoang-mai-cha-muc-ha-long"
+      ],
+      "dishes": [
+        {
+          "dishId": "cha-muc-ha-long",
+          "evidence": "Foody.vn listing name “Ẩm Thực Hoàng Mai - Chả Mực Hạ Long” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/am-thuc-hoang-mai-cha-muc-ha-long"
+        }
+      ],
+      "note": "Foody.vn address: 802 Nguyễn Thị Định, P. Thạnh Mỹ Lợi, Quận 2, TP. HCM · Foody category: Nhà hàng",
+      "id": "am-thuc-hoang-mai-cha-muc-ha-long-802-nguyen-thi-dinh",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: ambiguous street name, no district in source"
+    },
+    {
+      "name": "Chả Mực Hạ Long",
+      "address": "1104 Trường Sa",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/cha-muc-ha-long"
+      ],
+      "dishes": [
+        {
+          "dishId": "cha-muc-ha-long",
+          "evidence": "Foody.vn listing name “Chả Mực Hạ Long” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/cha-muc-ha-long"
+        }
+      ],
+      "note": "Foody.vn address: 1104 Trường Sa, P. 13, Quận 3, TP. HCM · Foody category: Quán ăn",
+      "id": "cha-muc-ha-long-1104-truong-sa"
+    },
+    {
+      "name": "Yến Bánh Cuốn Chả Mực & Bún Riêu Chả Mực Hạ Long - Nơ Trang Long",
+      "address": "351B Nơ Trang Long",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/yen-banh-cuon-cha-muc-bun-rieu-cha-muc-ha-long-no-trang-long"
+      ],
+      "dishes": [
+        {
+          "dishId": "cha-muc-ha-long",
+          "evidence": "Foody.vn listing name “Yến Bánh Cuốn Chả Mực & Bún Riêu Chả Mực Hạ Long - Nơ Trang Long” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/yen-banh-cuon-cha-muc-bun-rieu-cha-muc-ha-long-no-trang-long"
+        }
+      ],
+      "note": "Foody.vn address: 351B Nơ Trang Long, P. 13, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "yen-banh-cuon-cha-muc-bun-rieu-cha-muc-ha-long-no-trang-long-351b-no-trang-long"
+    },
+    {
+      "name": "Bánh Mì Chả Mực Hạ Long - Ms ViC",
+      "address": "93 Hoàng Sa",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-cha-muc-ha-long-ms-vic"
+      ],
+      "dishes": [
+        {
+          "dishId": "cha-muc-ha-long",
+          "evidence": "Foody.vn listing name “Bánh Mì Chả Mực Hạ Long - Ms ViC” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-cha-muc-ha-long-ms-vic"
+        }
+      ],
+      "note": "Foody.vn address: 93 Hoàng Sa, P. Đa Kao, Quận 1, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-mi-cha-muc-ha-long-ms-vic-93-hoang-sa",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 3 than Quận 1 — exact location unconfirmed"
+    },
+    {
+      "name": "Canh Cá Quỳnh Côi - Bún, Bánh Đa & Cơm Cá Rô Rim",
+      "address": "771 Quang Trung",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/canh-ca-quynh-coi-bun-banh-da-com-ca-ro-rim"
+      ],
+      "dishes": [
+        {
+          "dishId": "canh-ca-quynh-coi",
+          "evidence": "Foody.vn listing name “Canh Cá Quỳnh Côi - Bún, Bánh Đa & Cơm Cá Rô Rim” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/canh-ca-quynh-coi-bun-banh-da-com-ca-ro-rim"
+        }
+      ],
+      "note": "Foody.vn address: 771 Quang Trung, P. 12, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "canh-ca-quynh-coi-bun-banh-da-com-ca-ro-rim-771-quang-trung"
+    },
+    {
+      "name": "Bún Cá & Canh Cá Quỳnh Côi - Cô Dịu Quận 7 - Đường 79",
+      "address": "82 Đường 79",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-ca-canh-ca-quynh-coi-co-diu-quan-7-duong-79"
+      ],
+      "dishes": [
+        {
+          "dishId": "canh-ca-quynh-coi",
+          "evidence": "Foody.vn listing name “Bún Cá & Canh Cá Quỳnh Côi - Cô Dịu Quận 7 - Đường 79” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-ca-canh-ca-quynh-coi-co-diu-quan-7-duong-79"
+        }
+      ],
+      "note": "Foody.vn address: 82 Đường 79, P. Tân Quy, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-ca-canh-ca-quynh-coi-co-diu-quan-7-duong-79-82-duong-79"
+    },
+    {
+      "name": "Trần Luận - Cá Kho Làng Vũ Đại",
+      "address": "232 Cộng Hòa",
+      "district": "Tân Bình",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/tran-luan-ca-kho-lang-vu-dai"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-kho-lang-vu-dai",
+          "evidence": "Foody.vn listing name “Trần Luận - Cá Kho Làng Vũ Đại” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/tran-luan-ca-kho-lang-vu-dai"
+        }
+      ],
+      "note": "Foody.vn address: 232 Cộng Hòa, P. 12, Quận Tân Bình, TP. HCM · Foody category: Nhà hàng",
+      "id": "tran-luan-ca-kho-lang-vu-dai-232-cong-hoa"
+    },
+    {
+      "name": "Cá Kho Làng Vũ Đại",
+      "address": "127/28 Ba Vân",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ca-kho-lang-vu-dai"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-kho-lang-vu-dai",
+          "evidence": "Foody.vn listing name “Cá Kho Làng Vũ Đại” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ca-kho-lang-vu-dai"
+        }
+      ],
+      "note": "Foody.vn address: 127/28 Ba Vân, P. 14, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "ca-kho-lang-vu-dai-127-28-ba-van"
+    },
+    {
+      "name": "ANH EM DÊ NÚI NINH BÌNH",
+      "address": "2 Bis Phạm Phú Thứ",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/anh-em-de-nui-ninh-binh"
+      ],
+      "dishes": [
+        {
+          "dishId": "de-nui-ninh-binh",
+          "evidence": "Foody.vn listing name “ANH EM DÊ NÚI NINH BÌNH” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/anh-em-de-nui-ninh-binh"
+        }
+      ],
+      "note": "Foody.vn address: 2 Bis Phạm Phú Thứ, P. 11, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "anh-em-de-nui-ninh-binh-2-bis-pham-phu-thu",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"Phạm Phú Thứ, Phường Bảy Hiền, Thành phố Hồ Chí Minh, 72124, Việt Nam\", which is not on 2 Bis Phạm Phú Thứ"
+    },
+    {
+      "name": "Đức Tâm - Dê Núi Ninh Bình",
+      "address": "674/1A Xa Lộ Hà Nội",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/duc-tam-de-nui-ninh-binh-xa-lo-ha-noi"
+      ],
+      "dishes": [
+        {
+          "dishId": "de-nui-ninh-binh",
+          "evidence": "Foody.vn listing name “Đức Tâm - Dê Núi Ninh Bình” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/duc-tam-de-nui-ninh-binh-xa-lo-ha-noi"
+        }
+      ],
+      "note": "Foody.vn address: 674/1A Xa Lộ Hà Nội, Quận 9, TP. HCM · Foody category: Quán nhậu",
+      "id": "duc-tam-de-nui-ninh-binh-674-1a-xa-lo-ha-noi",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: ambiguous street name, no district in source"
+    },
+    {
+      "name": "Hoa Lư Quán - Dê Núi Ninh Bình",
+      "address": "289 Nguyễn Văn Khối",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hoa-lu-quan-de-nui-ninh-binh"
+      ],
+      "dishes": [
+        {
+          "dishId": "de-nui-ninh-binh",
+          "evidence": "Foody.vn listing name “Hoa Lư Quán - Dê Núi Ninh Bình” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hoa-lu-quan-de-nui-ninh-binh"
+        }
+      ],
+      "note": "Foody.vn address: 289 Nguyễn Văn Khối, P. 8, Quận Gò Vấp, TP. HCM · Foody category: Quán nhậu",
+      "id": "hoa-lu-quan-de-nui-ninh-binh-289-nguyen-van-khoi"
+    },
+    {
+      "name": "Dê Núi Ninh Bình",
+      "address": "2/279 Xa Lộ Hà Nội",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/de-nui-ninh-binh-xa-lo-ha-noi"
+      ],
+      "dishes": [
+        {
+          "dishId": "de-nui-ninh-binh",
+          "evidence": "Foody.vn listing name “Dê Núi Ninh Bình” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/de-nui-ninh-binh-xa-lo-ha-noi"
+        }
+      ],
+      "note": "Foody.vn address: 2/279 Xa Lộ Hà Nội, P. Hiệp Phú, Quận 9, TP. HCM · Foody category: Nhà hàng",
+      "id": "de-nui-ninh-binh-2-279-xa-lo-ha-noi",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: ambiguous street name, no district in source"
+    },
+    {
+      "name": "Đức Tâm - Dê Núi Ninh Bình",
+      "address": "53 Yên Thế",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/duc-tam-de-nui-ninh-binh"
+      ],
+      "dishes": [
+        {
+          "dishId": "de-nui-ninh-binh",
+          "evidence": "Foody.vn listing name “Đức Tâm - Dê Núi Ninh Bình” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/duc-tam-de-nui-ninh-binh"
+        }
+      ],
+      "note": "Foody.vn address: 53 Yên Thế, P. 2, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "duc-tam-de-nui-ninh-binh-53-yen-the"
+    },
+    {
+      "name": "Bếp Vùng Cao - Thắng Cố Thịt Ngựa",
+      "address": "51/38 Cao Thắng",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/son-dep-trai-thang-co-tay-bac"
+      ],
+      "dishes": [
+        {
+          "dishId": "thang-co",
+          "evidence": "Foody.vn listing name “Bếp Vùng Cao - Thắng Cố Thịt Ngựa” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/son-dep-trai-thang-co-tay-bac"
+        }
+      ],
+      "note": "Foody.vn address: 51/38 Cao Thắng, Quận 3, TP. HCM · Foody category: Quán ăn, Quán nhậu",
+      "id": "bep-vung-cao-thang-co-thit-ngua-51-38-cao-thang"
+    },
+    {
+      "name": "Bánh Cuốn Cao Bằng Mẹ Lệ - Lý Thường Kiệt",
+      "address": "284/35 Lý Thường Kiệt",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-cuon-cao-bang-me-le-ly-thuong-kiet"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-cuon-cao-bang",
+          "evidence": "Foody.vn listing name “Bánh Cuốn Cao Bằng Mẹ Lệ - Lý Thường Kiệt” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-cuon-cao-bang-me-le-ly-thuong-kiet"
+        }
+      ],
+      "note": "Foody.vn address: 284/35 Lý Thường Kiệt, P. 14, Quận 10, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-cuon-cao-bang-me-le-ly-thuong-kiet-284-35-ly-thuong-kiet",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Tân Bình than Quận 10 — exact location unconfirmed"
+    },
+    {
+      "name": "Bánh Cuốn Cao Bằng",
+      "address": "23 Đường 9A",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-cuon-cao-bang"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-cuon-cao-bang",
+          "evidence": "Foody.vn listing name “Bánh Cuốn Cao Bằng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-cuon-cao-bang"
+        }
+      ],
+      "note": "Foody.vn address: 23 Đường 9A, P. Long Thạnh Mỹ, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-cuon-cao-bang-23-duong-9a",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: not found"
+    },
+    {
+      "name": "Cuốn - Bánh Cuốn Cao Bằng - Lê Quang Định",
+      "address": "253 Lê Quang Định",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/cuon-banh-cuon-cao-bang-le-quang-dinh"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-cuon-cao-bang",
+          "evidence": "Foody.vn listing name “Cuốn - Bánh Cuốn Cao Bằng - Lê Quang Định” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/cuon-banh-cuon-cao-bang-le-quang-dinh"
+        }
+      ],
+      "note": "Foody.vn address: 253 Lê Quang Định, P. 7, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "cuon-banh-cuon-cao-bang-le-quang-dinh-253-le-quang-dinh"
+    },
+    {
+      "name": "Em Bé Tày - Bánh Cuốn Cao Bằng - 236 Đặng Thuỳ Trâm",
+      "address": "236 Đặng Thuỳ Trâm",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/em-be-tay-banh-cuon-cao-bang-236-dang-thuy-tram"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-cuon-cao-bang",
+          "evidence": "Foody.vn listing name “Em Bé Tày - Bánh Cuốn Cao Bằng - 236 Đặng Thuỳ Trâm” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/em-be-tay-banh-cuon-cao-bang-236-dang-thuy-tram"
+        }
+      ],
+      "note": "Foody.vn address: 236 Đặng Thuỳ Trâm, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "em-be-tay-banh-cuon-cao-bang-236-dang-thuy-tram-236-dang-thuy-tram"
+    },
+    {
+      "name": "Bánh Cuốn Cao Bằng 2 Cô - 236 Nguyễn Văn Lượng",
+      "address": "236 Nguyễn Văn Lượng",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-cuon-cao-bang-2-co-236-nguyen-van-luong"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-cuon-cao-bang",
+          "evidence": "Foody.vn listing name “Bánh Cuốn Cao Bằng 2 Cô - 236 Nguyễn Văn Lượng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-cuon-cao-bang-2-co-236-nguyen-van-luong"
+        }
+      ],
+      "note": "Foody.vn address: 236 Nguyễn Văn Lượng, P. 17, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-cuon-cao-bang-2-co-236-nguyen-van-luong-236-nguyen-van-luong"
+    },
+    {
+      "name": "Vịt Quay Lạng Sơn Phú Hà Thành",
+      "address": "81 Trần Hữu Trang",
+      "district": "Phú Nhuận",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/vit-quay-lang-son-phu-ha-thanh"
+      ],
+      "dishes": [
+        {
+          "dishId": "vit-quay-lang-son",
+          "evidence": "Foody.vn listing name “Vịt Quay Lạng Sơn Phú Hà Thành” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/vit-quay-lang-son-phu-ha-thanh"
+        }
+      ],
+      "note": "Foody.vn address: 81 Trần Hữu Trang, P. 10, Quận Phú Nhuận, TP. HCM · Foody category: Quán ăn",
+      "id": "vit-quay-lang-son-phu-ha-thanh-81-tran-huu-trang"
+    },
+    {
+      "name": "Vịt Quay Lạng Sơn",
+      "address": "622A Phạm Thế Hiển",
+      "district": "Quận 8",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/vit-quay-lang-son"
+      ],
+      "dishes": [
+        {
+          "dishId": "vit-quay-lang-son",
+          "evidence": "Foody.vn listing name “Vịt Quay Lạng Sơn” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/vit-quay-lang-son"
+        }
+      ],
+      "note": "Foody.vn address: 622A Phạm Thế Hiển, P. 4, Quận 8, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "vit-quay-lang-son-622a-pham-the-hien"
+    },
+    {
+      "name": "Chú Ngữ - Vịt Quay Lạng Sơn",
+      "address": "361B Lương Định Của",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/chu-ngu-vit-quay-lang-son"
+      ],
+      "dishes": [
+        {
+          "dishId": "vit-quay-lang-son",
+          "evidence": "Foody.vn listing name “Chú Ngữ - Vịt Quay Lạng Sơn” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/chu-ngu-vit-quay-lang-son"
+        }
+      ],
+      "note": "Foody.vn address: 361B Lương Định Của, P. An Phú, Quận 2, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "chu-ngu-vit-quay-lang-son-361b-luong-dinh-cua",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: ambiguous street name, no district in source"
+    },
+    {
+      "name": "Vịt Quay Lạng Sơn Ngọc Châu",
+      "address": "857A Nguyễn Ảnh Thủ",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/vit-quay-lang-son-ngoc-chau"
+      ],
+      "dishes": [
+        {
+          "dishId": "vit-quay-lang-son",
+          "evidence": "Foody.vn listing name “Vịt Quay Lạng Sơn Ngọc Châu” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/vit-quay-lang-son-ngoc-chau"
+        }
+      ],
+      "note": "Foody.vn address: 857A Nguyễn Ảnh Thủ, P. Tân Chánh Hiệp, Quận 12, TP. HCM · Foody category: Quán ăn",
+      "id": "vit-quay-lang-son-ngoc-chau-857a-nguyen-anh-thu"
+    },
+    {
+      "name": "HEO QUAY - VỊT QUAY LẠNG SƠN - TRƯỜNG CHINH",
+      "address": "386 Trường Chinh",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/heo-quay-vit-quay-lang-son-truong-chinh"
+      ],
+      "dishes": [
+        {
+          "dishId": "vit-quay-lang-son",
+          "evidence": "Foody.vn listing name “HEO QUAY - VỊT QUAY LẠNG SƠN - TRƯỜNG CHINH” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/heo-quay-vit-quay-lang-son-truong-chinh"
+        }
+      ],
+      "note": "Foody.vn address: 386 Trường Chinh, P. 13, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "heo-quay-vit-quay-lang-son-truong-chinh-386-truong-chinh"
+    },
+    {
+      "name": "Vịt Quay Khâu Nhục - Đặc Sản Lạng Sơn",
+      "address": "576 Đường 3/2",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/vit-quay-khau-nhuc-dac-san-lang-son"
+      ],
+      "dishes": [
+        {
+          "dishId": "khau-nhuc",
+          "evidence": "Foody.vn listing name “Vịt Quay Khâu Nhục - Đặc Sản Lạng Sơn” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/vit-quay-khau-nhuc-dac-san-lang-son"
+        }
+      ],
+      "note": "Foody.vn address: 576 Đường 3/2, P. 14, Quận 10, TP. HCM · Foody category: Quán ăn",
+      "id": "vit-quay-khau-nhuc-dac-san-lang-son-576-duong-3-2",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"3 Tháng 2, Khu phố 24, Phường Hòa Hưng, Thành phố Hồ Chí Minh, 72523, Việt Nam\", which is not on 576 Đường 3/2"
+    },
+    {
+      "name": "Ăn Vặt 357 - Nem Chua Thanh Hóa & Bánh Crep",
+      "address": "74/8 Đường 14",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/an-vat-357-nem-chua-thanh-hoa-banh-crep"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-chua-thanh-hoa",
+          "evidence": "Foody.vn listing name “Ăn Vặt 357 - Nem Chua Thanh Hóa & Bánh Crep” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/an-vat-357-nem-chua-thanh-hoa-banh-crep"
+        }
+      ],
+      "note": "Foody.vn address: 74/8 Đường 14, P. Bình Hưng Hòa A, Quận Bình Tân, TP. HCM · Foody category: Quán ăn",
+      "id": "an-vat-357-nem-chua-thanh-hoa-banh-crep-74-8-duong-14",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 6 than Bình Tân — exact location unconfirmed"
+    },
+    {
+      "name": "Nem Chua Thanh Hóa Trường Thi - Sư Thiện Chiếu",
+      "address": "4 Sư Thiện Chiếu",
+      "district": "Quận 3",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/nem-chua-thanh-hoa-truong-thi-su-thien-chieu"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-chua-thanh-hoa",
+          "evidence": "Foody.vn listing name “Nem Chua Thanh Hóa Trường Thi - Sư Thiện Chiếu” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/nem-chua-thanh-hoa-truong-thi-su-thien-chieu"
+        }
+      ],
+      "note": "Foody.vn address: 4 Sư Thiện Chiếu, P. 7, Quận 3, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "nem-chua-thanh-hoa-truong-thi-su-thien-chieu-4-su-thien-chieu"
+    },
+    {
+      "name": "Nem Chua Thanh Hóa",
+      "address": "71A Thăng Long",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/nem-chua-thanh-hoa"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-chua-thanh-hoa",
+          "evidence": "Foody.vn listing name “Nem Chua Thanh Hóa” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/nem-chua-thanh-hoa"
+        }
+      ],
+      "note": "Foody.vn address: 71A Thăng Long, P. 4, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "nem-chua-thanh-hoa-71a-thang-long"
+    },
+    {
+      "name": "Nem Chua Thanh Hoa - Nguyễn Kiệm",
+      "address": "376/13 Nguyễn Kiệm",
+      "district": "Phú Nhuận",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/nem-chua-thanh-hoa-nguyen-kiem"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-chua-thanh-hoa",
+          "evidence": "Foody.vn listing name “Nem Chua Thanh Hoa - Nguyễn Kiệm” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/nem-chua-thanh-hoa-nguyen-kiem"
+        }
+      ],
+      "note": "Foody.vn address: 376/13 Nguyễn Kiệm, P. 3, Quận Phú Nhuận, TP. HCM · Foody category: Quán ăn",
+      "id": "nem-chua-thanh-hoa-nguyen-kiem-376-13-nguyen-kiem",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Gò Vấp than Phú Nhuận — exact location unconfirmed"
+    },
+    {
+      "name": "ANH ANH - NEM CHUA THANH HOÁ",
+      "address": "30/15 Đường Số 1",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/anh-anh-nem-chua-thanh-hoa"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-chua-thanh-hoa",
+          "evidence": "Foody.vn listing name “ANH ANH - NEM CHUA THANH HOÁ” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/anh-anh-nem-chua-thanh-hoa"
+        }
+      ],
+      "note": "Foody.vn address: 30/15 Đường Số 1, P. An Khánh, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "anh-anh-nem-chua-thanh-hoa-30-15-duong-so-1"
+    },
+    {
+      "name": "4T Bread - Thị Xã Cà Phê & Bánh Mì Hội An",
+      "address": "311 Điện Biên Phủ",
+      "district": "Quận 3",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/4t-bread-thi-xa-ca-phe-banh-mi-hoi-an"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-hoi-an",
+          "evidence": "Foody.vn listing name “4T Bread - Thị Xã Cà Phê & Bánh Mì Hội An” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/4t-bread-thi-xa-ca-phe-banh-mi-hoi-an"
+        }
+      ],
+      "note": "Foody.vn address: 311 Điện Biên Phủ, P. 4, Quận 3, TP. HCM · Foody category: Café/Dessert",
+      "id": "4t-bread-thi-xa-ca-phe-banh-mi-hoi-an-311-dien-bien-phu",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Thảo Điền than Quận 3 — exact location unconfirmed"
+    },
+    {
+      "name": "Bánh Mì Hội An - A Bin",
+      "address": "217 Nguyễn Văn Khối",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-a-bin"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-hoi-an",
+          "evidence": "Foody.vn listing name “Bánh Mì Hội An - A Bin” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-a-bin"
+        }
+      ],
+      "note": "Foody.vn address: 217 Nguyễn Văn Khối, P. 8, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-mi-hoi-an-a-bin-217-nguyen-van-khoi"
+    },
+    {
+      "name": "Bánh Mì Hội An Nàng Út - 55 Nguyễn Văn Công",
+      "address": "55 Nguyễn Văn Công",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-nang-ut-55-nguyen-van-cong"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-hoi-an",
+          "evidence": "Foody.vn listing name “Bánh Mì Hội An Nàng Út - 55 Nguyễn Văn Công” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-nang-ut-55-nguyen-van-cong"
+        }
+      ],
+      "note": "Foody.vn address: 55 Nguyễn Văn Công, P. 3, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-mi-hoi-an-nang-ut-55-nguyen-van-cong-55-nguyen-van-cong"
+    },
+    {
+      "name": "Bánh Mì Hội An Tâm Phúc",
+      "address": "70 Nguyễn Văn Tăng",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-tam-phuc"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-hoi-an",
+          "evidence": "Foody.vn listing name “Bánh Mì Hội An Tâm Phúc” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-tam-phuc"
+        }
+      ],
+      "note": "Foody.vn address: 70 Nguyễn Văn Tăng, P. Long Thạnh Mỹ, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-mi-hoi-an-tam-phuc-70-nguyen-van-tang",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: not found"
+    },
+    {
+      "name": "Tiệm Bánh Mì Hội An - Dương Đình Hội",
+      "address": "246 Dương Đình Hội",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/tiem-banh-mi-hoi-an-duong-dinh-hoi"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-hoi-an",
+          "evidence": "Foody.vn listing name “Tiệm Bánh Mì Hội An - Dương Đình Hội” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/tiem-banh-mi-hoi-an-duong-dinh-hoi"
+        }
+      ],
+      "note": "Foody.vn address: 246 Dương Đình Hội, P. Phước Long B, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "tiem-banh-mi-hoi-an-duong-dinh-hoi-246-duong-dinh-hoi"
+    },
+    {
+      "name": "Bánh Canh & Bánh Tráng Cuốn Thịt Heo",
+      "address": "46 Tân Hải",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-banh-trang-cuon-thit-heo"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-trang-cuon-thit-heo",
+          "evidence": "Foody.vn listing name “Bánh Canh & Bánh Tráng Cuốn Thịt Heo” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-banh-trang-cuon-thit-heo"
+        }
+      ],
+      "note": "Foody.vn address: 46 Tân Hải, P. 13, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-canh-banh-trang-cuon-thit-heo-46-tan-hai"
+    },
+    {
+      "name": "Tiệm Si - Bánh Tráng Cuốn Thịt Heo & Bún Mắm Nêm",
+      "address": "42C Trần Thánh Tông",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/tiem-si-banh-trang-cuon-thit-heo-bun-mam-nem"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-trang-cuon-thit-heo",
+          "evidence": "Foody.vn listing name “Tiệm Si - Bánh Tráng Cuốn Thịt Heo & Bún Mắm Nêm” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/tiem-si-banh-trang-cuon-thit-heo-bun-mam-nem"
+        }
+      ],
+      "note": "Foody.vn address: 42C Trần Thánh Tông, P. 15, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "tiem-si-banh-trang-cuon-thit-heo-bun-mam-nem-42c-tran-thanh-tong"
+    },
+    {
+      "name": "Bánh Tráng Cuốn Thịt Heo A Vũ",
+      "address": "117/115G Nguyễn Hữu Cảnh",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-trang-cuon-thit-heo-a-vu"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-trang-cuon-thit-heo",
+          "evidence": "Foody.vn listing name “Bánh Tráng Cuốn Thịt Heo A Vũ” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-trang-cuon-thit-heo-a-vu"
+        }
+      ],
+      "note": "Foody.vn address: 117/115G Nguyễn Hữu Cảnh, P. 22, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-trang-cuon-thit-heo-a-vu-117-115g-nguyen-huu-canh"
+    },
+    {
+      "name": "Xứ Quảng Mì Gà - Mì Quảng Phú Chiêm & Bánh Tráng Cuốn Thịt Heo",
+      "address": "159 Bàu Cát",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/xu-quang-mi-ga-mi-quang-phu-chiem-banh-trang-cuon-thit-heo"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-trang-cuon-thit-heo",
+          "evidence": "Foody.vn listing name “Xứ Quảng Mì Gà - Mì Quảng Phú Chiêm & Bánh Tráng Cuốn Thịt Heo” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/xu-quang-mi-ga-mi-quang-phu-chiem-banh-trang-cuon-thit-heo"
+        }
+      ],
+      "note": "Foody.vn address: 159 Bàu Cát, P. 13, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "xu-quang-mi-ga-mi-quang-phu-chiem-banh-trang-cuon-thit-heo-159-bau-cat"
+    },
+    {
+      "name": "BÁNH TRÁNG CUỐN THỊT HEO CHỤM CN PHÚ NHUẬN - HOA HỒNG",
+      "address": "46 Hoa Hồng",
+      "district": "Phú Nhuận",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-trang-cuon-thit-heo-chum-cn-phu-nhuan-hoa-hong"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-trang-cuon-thit-heo",
+          "evidence": "Foody.vn listing name “BÁNH TRÁNG CUỐN THỊT HEO CHỤM CN PHÚ NHUẬN - HOA HỒNG” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-trang-cuon-thit-heo-chum-cn-phu-nhuan-hoa-hong"
+        }
+      ],
+      "note": "Foody.vn address: 46 Hoa Hồng, Quận Phú Nhuận, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-trang-cuon-thit-heo-chum-cn-phu-nhuan-hoa-hong-46-hoa-hong"
+    },
+    {
+      "name": "Anh Tuấn - Bún Chả Cá Đà Nẵng",
+      "address": "793/57 Trần Xuân Soạn",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/anh-tuan-bun-cha-ca-da-nang"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-cha-ca-da-nang",
+          "evidence": "Foody.vn listing name “Anh Tuấn - Bún Chả Cá Đà Nẵng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/anh-tuan-bun-cha-ca-da-nang"
+        }
+      ],
+      "note": "Foody.vn address: 793/57 Trần Xuân Soạn, P. Tân Hưng, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "anh-tuan-bun-cha-ca-da-nang-793-57-tran-xuan-soan"
+    },
+    {
+      "name": "Mì Quảng & Bún Chả Cá Đà Nẵng",
+      "address": "184 Hà Huy Giáp",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/mi-quang-bun-cha-ca-da-nang"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-cha-ca-da-nang",
+          "evidence": "Foody.vn listing name “Mì Quảng & Bún Chả Cá Đà Nẵng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/mi-quang-bun-cha-ca-da-nang"
+        }
+      ],
+      "note": "Foody.vn address: 184 Hà Huy Giáp, P. Thạnh Lộc, Quận 12, TP. HCM · Foody category: Quán ăn",
+      "id": "mi-quang-bun-cha-ca-da-nang-184-ha-huy-giap"
+    },
+    {
+      "name": "Quán Ty - Bún Chả Cá Đà Nẵng",
+      "address": "69 Trần Hưng Đạo",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-ty-bun-cha-ca-da-nang"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-cha-ca-da-nang",
+          "evidence": "Foody.vn listing name “Quán Ty - Bún Chả Cá Đà Nẵng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-ty-bun-cha-ca-da-nang"
+        }
+      ],
+      "note": "Foody.vn address: 69 Trần Hưng Đạo, P. Tân Thành, Quận Tân Phú, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-ty-bun-cha-ca-da-nang-69-tran-hung-dao",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 5 than Tân Phú — exact location unconfirmed"
+    },
+    {
+      "name": "Bà Lan - Bún Chả Cá Đà Nẵng - Vườn Lài",
+      "address": "2D Vườn Lài",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ba-lan-bun-cha-ca-da-nang-vuon-lai"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-cha-ca-da-nang",
+          "evidence": "Foody.vn listing name “Bà Lan - Bún Chả Cá Đà Nẵng - Vườn Lài” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ba-lan-bun-cha-ca-da-nang-vuon-lai"
+        }
+      ],
+      "note": "Foody.vn address: 2D Vườn Lài, P. Tân Thành, Quận Tân Phú, TP. HCM · Foody category: Quán ăn",
+      "id": "ba-lan-bun-cha-ca-da-nang-vuon-lai-2d-vuon-lai"
+    },
+    {
+      "name": "Bánh Canh & Bún Chả Cá Đà Nẵng Nhà Gấu - 69A Nguyễn Thái Sơn",
+      "address": "69A Nguyễn Thái Sơn",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-bun-cha-ca-da-nang-nha-gau-69a-nguyen-thai-son"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-cha-ca-da-nang",
+          "evidence": "Foody.vn listing name “Bánh Canh & Bún Chả Cá Đà Nẵng Nhà Gấu - 69A Nguyễn Thái Sơn” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-bun-cha-ca-da-nang-nha-gau-69a-nguyen-thai-son"
+        }
+      ],
+      "note": "Foody.vn address: 69A Nguyễn Thái Sơn, P. 1, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-canh-bun-cha-ca-da-nang-nha-gau-69a-nguyen-thai-son-69a-nguyen-thai-son"
+    },
+    {
+      "name": "Don Quảng Ngãi - Hàn Thuyên",
+      "address": "14 Hàn Thuyên",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/don-quang-ngai-han-thuyen"
+      ],
+      "dishes": [
+        {
+          "dishId": "don-quang-ngai",
+          "evidence": "Foody.vn listing name “Don Quảng Ngãi - Hàn Thuyên” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/don-quang-ngai-han-thuyen"
+        }
+      ],
+      "note": "Foody.vn address: 14 Hàn Thuyên, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "don-quang-ngai-han-thuyen-14-han-thuyen"
+    },
+    {
+      "name": "Quán Nem Chợ Huyện - Đặc Sản Bình Định - Bạch Đằng",
+      "address": "100A Bạch Đằng",
+      "district": "Tân Bình",
+      "venueType": "market-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-nem-cho-huyen-dac-san-binh-dinh-bach-dang"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-cho-huyen",
+          "evidence": "Foody.vn listing name “Quán Nem Chợ Huyện - Đặc Sản Bình Định - Bạch Đằng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-nem-cho-huyen-dac-san-binh-dinh-bach-dang"
+        }
+      ],
+      "note": "Foody.vn address: 100A Bạch Đằng, P. 2, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-nem-cho-huyen-dac-san-binh-dinh-bach-dang-100a-bach-dang"
+    },
+    {
+      "name": "Nem Chợ Huyện - Bún Thịt Nướng & Bánh Bèo Bình Định",
+      "address": "59 Đường 36",
+      "district": "Thủ Đức",
+      "venueType": "market-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/nem-cho-huyen-bun-thit-nuong-banh-beo-binh-dinh"
+      ],
+      "dishes": [
+        {
+          "dishId": "nem-cho-huyen",
+          "evidence": "Foody.vn listing name “Nem Chợ Huyện - Bún Thịt Nướng & Bánh Bèo Bình Định” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/nem-cho-huyen-bun-thit-nuong-banh-beo-binh-dinh"
+        }
+      ],
+      "note": "Foody.vn address: 59 Đường 36, P. Linh Đông, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "nem-cho-huyen-bun-thit-nuong-banh-beo-binh-dinh-59-duong-36"
+    },
+    {
+      "name": "Đặc Sản Nha Trang Liên Hoa - Bún Cá & Bún Sứa",
+      "address": "236/23 Nguyễn Văn Linh",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/dac-san-nha-trang-lien-hoa-bun-ca-bun-sua"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-sua-nha-trang",
+          "evidence": "Foody.vn listing name “Đặc Sản Nha Trang Liên Hoa - Bún Cá & Bún Sứa” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/dac-san-nha-trang-lien-hoa-bun-ca-bun-sua"
+        }
+      ],
+      "note": "Foody.vn address: 236/23 Nguyễn Văn Linh, P. Tân Thuận Tây, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "dac-san-nha-trang-lien-hoa-bun-ca-bun-sua-236-23-nguyen-van-linh"
+    },
+    {
+      "name": "Ốc Tiêu - Bún Sứa Nha Trang",
+      "address": "179 Bùi Thị Xuân",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/oc-tieu-bun-sua-nha-trang"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-sua-nha-trang",
+          "evidence": "Foody.vn listing name “Ốc Tiêu - Bún Sứa Nha Trang” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/oc-tieu-bun-sua-nha-trang"
+        }
+      ],
+      "note": "Foody.vn address: 179 Bùi Thị Xuân, P. 1, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "oc-tieu-bun-sua-nha-trang-179-bui-thi-xuan"
+    },
+    {
+      "name": "Bún Cá & Bún Sứa Nha Trang",
+      "address": "54 Bình Lợi",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-ca-bun-sua-nha-trang"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-sua-nha-trang",
+          "evidence": "Foody.vn listing name “Bún Cá & Bún Sứa Nha Trang” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-ca-bun-sua-nha-trang"
+        }
+      ],
+      "note": "Foody.vn address: 54 Bình Lợi, P. 13, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-ca-bun-sua-nha-trang-54-binh-loi"
+    },
+    {
+      "name": "Bún Sứa Nha Trang - Thanh Trang",
+      "address": "17/13 Đường Số 3A",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-sua-nha-trang-thanh-trang"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-sua-nha-trang",
+          "evidence": "Foody.vn listing name “Bún Sứa Nha Trang - Thanh Trang” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-sua-nha-trang-thanh-trang"
+        }
+      ],
+      "note": "Foody.vn address: 17/13 Đường Số 3A, P. Bình Hưng Hòa A, Quận Bình Tân, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-sua-nha-trang-thanh-trang-17-13-duong-so-3a"
+    },
+    {
+      "name": "Đặc Sản Nha Trang - Bánh Canh Chả Cá & Bún Sứa",
+      "address": "442 Lý Thái Tổ",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/dac-san-nha-trang-banh-canh-cha-ca-bun-sua"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-sua-nha-trang",
+          "evidence": "Foody.vn listing name “Đặc Sản Nha Trang - Bánh Canh Chả Cá & Bún Sứa” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/dac-san-nha-trang-banh-canh-cha-ca-bun-sua"
+        }
+      ],
+      "note": "Foody.vn address: 442 Lý Thái Tổ, P. 10, Quận 10, TP. HCM · Foody category: Quán ăn",
+      "id": "dac-san-nha-trang-banh-canh-cha-ca-bun-sua-442-ly-thai-to"
+    },
+    {
+      "name": "Sencafe Delivery - Bánh Canh Chả Cá Phan Thiết",
+      "address": "32A Hoàng Diệu",
+      "district": "Phú Nhuận",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/sencafe-delivery-banh-canh-cha-ca-phan-thiet"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cha-ca-phan-thiet",
+          "evidence": "Foody.vn listing name “Sencafe Delivery - Bánh Canh Chả Cá Phan Thiết” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/sencafe-delivery-banh-canh-cha-ca-phan-thiet"
+        }
+      ],
+      "note": "Foody.vn address: 32A Hoàng Diệu, p.10, Quận Phú Nhuận, TP. HCM · Foody category: Café/Dessert",
+      "id": "sencafe-delivery-banh-canh-cha-ca-phan-thiet-32a-hoang-dieu",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 4 than Phú Nhuận — exact location unconfirmed"
+    },
+    {
+      "name": "Cô Hai Quyên - Bánh Canh Chả Cá Phan Thiết & Hủ Tiếu Dai",
+      "address": "92 Đường Số 20",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/co-hai-quyen-banh-canh-cha-ca-phan-thiet-hu-tieu-dai"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cha-ca-phan-thiet",
+          "evidence": "Foody.vn listing name “Cô Hai Quyên - Bánh Canh Chả Cá Phan Thiết & Hủ Tiếu Dai” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/co-hai-quyen-banh-canh-cha-ca-phan-thiet-hu-tieu-dai"
+        }
+      ],
+      "note": "Foody.vn address: 92 Đường Số 20, P. 5, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "co-hai-quyen-banh-canh-cha-ca-phan-thiet-hu-tieu-dai-92-duong-so-20"
+    },
+    {
+      "name": "Bánh Canh Chả Cá Phan Thiết - Tôn Thất Thuyết",
+      "address": "76/42 Tôn Thất Thuyết",
+      "district": "Quận 4",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cha-ca-phan-thiet-ton-that-thuyet"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cha-ca-phan-thiet",
+          "evidence": "Foody.vn listing name “Bánh Canh Chả Cá Phan Thiết - Tôn Thất Thuyết” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cha-ca-phan-thiet-ton-that-thuyet"
+        }
+      ],
+      "note": "Foody.vn address: 76/42 Tôn Thất Thuyết, P. 16, Quận 4, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-canh-cha-ca-phan-thiet-ton-that-thuyet-76-42-ton-that-thuyet"
+    },
+    {
+      "name": "Bánh Canh Chả Cá Phan Thiết - Nam Cao",
+      "address": "151B Nam Cao",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cha-ca-phan-thiet-nam-cao"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cha-ca-phan-thiet",
+          "evidence": "Foody.vn listing name “Bánh Canh Chả Cá Phan Thiết - Nam Cao” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cha-ca-phan-thiet-nam-cao"
+        }
+      ],
+      "note": "Foody.vn address: 151B Nam Cao, P. Tân Phú, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-canh-cha-ca-phan-thiet-nam-cao-151b-nam-cao"
+    },
+    {
+      "name": "Chú Mười Bánh Canh Chả Cá Phan Thiết - Đường Số 11",
+      "address": "86 Đường Số 11",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/chu-muoi-banh-canh-cha-ca-phan-thiet-duong-so-11"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cha-ca-phan-thiet",
+          "evidence": "Foody.vn listing name “Chú Mười Bánh Canh Chả Cá Phan Thiết - Đường Số 11” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/chu-muoi-banh-canh-cha-ca-phan-thiet-duong-so-11"
+        }
+      ],
+      "note": "Foody.vn address: 86 Đường Số 11, P. Tân Kiểng, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "chu-muoi-banh-canh-cha-ca-phan-thiet-duong-so-11-86-duong-so-11",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 4 than Quận 7 — exact location unconfirmed"
+    },
+    {
+      "name": "Đặc Sản Phan Thiết Như Thuỳ - Chả Giò Cá Trích & Gỏi Cá Mai Cá Trích",
+      "address": "290D/6C Dương Bá Trạc",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/dac-san-phan-thiet-nhu-thuy-cha-gio-ca-trich-goi-ca-mai-ca-trich"
+      ],
+      "dishes": [
+        {
+          "dishId": "goi-ca-mai",
+          "evidence": "Foody.vn listing name “Đặc Sản Phan Thiết Như Thuỳ - Chả Giò Cá Trích & Gỏi Cá Mai Cá Trích” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/dac-san-phan-thiet-nhu-thuy-cha-gio-ca-trich-goi-ca-mai-ca-trich"
+        }
+      ],
+      "note": "Foody.vn address: 290D/6C Dương Bá Trạc, P. Rạch Ông, Quận 8, TP. HCM · Foody category: Quán ăn",
+      "id": "dac-san-phan-thiet-nhu-thuy-cha-gio-ca-trich-goi-ca-mai-ca-trich-290d-6c-duong-ba-trac",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 4 than Quận 8 — exact location unconfirmed"
+    },
+    {
+      "name": "Song Ngư - Chả Giò Cá, Chả Mực & Gỏi Cá Mai",
+      "address": "405/2D Thống Nhất",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/song-ngu-cha-gio-ca-cha-muc-goi-ca-mai"
+      ],
+      "dishes": [
+        {
+          "dishId": "goi-ca-mai",
+          "evidence": "Foody.vn listing name “Song Ngư - Chả Giò Cá, Chả Mực & Gỏi Cá Mai” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/song-ngu-cha-gio-ca-cha-muc-goi-ca-mai"
+        }
+      ],
+      "note": "Foody.vn address: 405/2D Thống Nhất, P. 11, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "song-ngu-cha-gio-ca-cha-muc-goi-ca-mai-405-2d-thong-nhat"
+    },
+    {
+      "name": "Đặc Sản Trảng Bàng AT - Bánh Canh & Bánh Tráng Phơi Sương Cuộn Rau Rừng - Nguyễn Trung Nguyệt",
+      "address": "94 Nguyễn Trung Nguyệt",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/dac-san-trang-bang-at-banh-canh-banh-trang-phoi-suong-cuon-rau-rung-nguyen-trung-nguyet"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-trang-phoi-suong-trang-bang",
+          "evidence": "Foody.vn listing name “Đặc Sản Trảng Bàng AT - Bánh Canh & Bánh Tráng Phơi Sương Cuộn Rau Rừng - Nguyễn Trung Nguyệt” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/dac-san-trang-bang-at-banh-canh-banh-trang-phoi-suong-cuon-rau-rung-nguyen-trung-nguyet"
+        }
+      ],
+      "note": "Foody.vn address: 94 Nguyễn Trung Nguyệt, P. Bình Trưng Tây, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "dac-san-trang-bang-at-banh-canh-banh-trang-phoi-suong-cuon-rau-rung-nguyen-trung-nguyet-94-nguyen-trung-nguyet",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: not found"
+    },
+    {
+      "name": "Đặc Sản Bánh Canh Trảng Bàng - Bánh Tráng Phơi Sương",
+      "address": "101/4 Thành Thái",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/dac-san-banh-canh-trang-bang-banh-trang-phoi-suong"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-trang-phoi-suong-trang-bang",
+          "evidence": "Foody.vn listing name “Đặc Sản Bánh Canh Trảng Bàng - Bánh Tráng Phơi Sương” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/dac-san-banh-canh-trang-bang-banh-trang-phoi-suong"
+        }
+      ],
+      "note": "Foody.vn address: 101/4 Thành Thái, P. 14, Quận 10, TP. HCM · Foody category: Quán ăn",
+      "id": "dac-san-banh-canh-trang-bang-banh-trang-phoi-suong-101-4-thanh-thai"
+    },
+    {
+      "name": "Bánh Tráng Tư Dung - Bánh Tráng Phơi Sương Muối Nhuyễn & Bánh Tráng Bơ",
+      "address": "29/1 Đường 147",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-trang-tu-dung-banh-trang-phoi-suong-muoi-nhuyen-banh-trang-bo"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-trang-phoi-suong-trang-bang",
+          "evidence": "Foody.vn listing name “Bánh Tráng Tư Dung - Bánh Tráng Phơi Sương Muối Nhuyễn & Bánh Tráng Bơ” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-trang-tu-dung-banh-trang-phoi-suong-muoi-nhuyen-banh-trang-bo"
+        }
+      ],
+      "note": "Foody.vn address: 29/1 Đường 147, P. Phước Long B, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-trang-tu-dung-banh-trang-phoi-suong-muoi-nhuyen-banh-trang-bo-29-1-duong-147"
+    },
+    {
+      "name": "Gỏi Gà Măng Cụt - Quán Ăn Sân Vườn Chum",
+      "address": "1953/5D Phạm Thế Hiển",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/goi-ga-mang-cut-quan-an-san-vuon-chum"
+      ],
+      "dishes": [
+        {
+          "dishId": "goi-ga-mang-cut-lai-thieu",
+          "evidence": "Foody.vn listing name “Gỏi Gà Măng Cụt - Quán Ăn Sân Vườn Chum” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/goi-ga-mang-cut-quan-an-san-vuon-chum"
+        }
+      ],
+      "note": "Foody.vn address: 1953/5D Phạm Thế Hiển, P. 6, Quận 8, TP. HCM · Foody category: Quán ăn",
+      "id": "goi-ga-mang-cut-quan-an-san-vuon-chum-1953-5d-pham-the-hien"
+    },
+    {
+      "name": "Hạt Điều Rang Muối Bình Phước - Cashew Nuts Habushop",
+      "address": "205A Nguyễn Xí",
+      "district": "Bình Thạnh",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hat-dieu-rang-muoi-binh-phuoc-cashew-nuts-habushop"
+      ],
+      "dishes": [
+        {
+          "dishId": "hat-dieu-rang-muoi-binh-phuoc",
+          "evidence": "Foody.vn listing name “Hạt Điều Rang Muối Bình Phước - Cashew Nuts Habushop” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hat-dieu-rang-muoi-binh-phuoc-cashew-nuts-habushop"
+        }
+      ],
+      "note": "Foody.vn address: 205A Nguyễn Xí, P. 26, Quận Bình Thạnh, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "hat-dieu-rang-muoi-binh-phuoc-cashew-nuts-habushop-205a-nguyen-xi"
+    },
+    {
+      "name": "Hủ Tiếu Sa Đéc Bông Gạo",
+      "address": "86/97/15 Trường Chinh",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-bong-gao"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-sa-dec",
+          "evidence": "Foody.vn listing name “Hủ Tiếu Sa Đéc Bông Gạo” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-bong-gao"
+        }
+      ],
+      "note": "Foody.vn address: 86/97/15 Trường Chinh, P. 12, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "hu-tieu-sa-dec-bong-gao-86-97-15-truong-chinh"
+    },
+    {
+      "name": "Hủ Tiếu Sa Đéc 24H - An Dương Vương",
+      "address": "173/169 An Dương Vương",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-24h-an-duong-vuong"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-sa-dec",
+          "evidence": "Foody.vn listing name “Hủ Tiếu Sa Đéc 24H - An Dương Vương” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-24h-an-duong-vuong"
+        }
+      ],
+      "note": "Foody.vn address: 173/169 An Dương Vương, P. An Lạc, Quận Bình Tân, TP. HCM · Foody category: Quán ăn",
+      "id": "hu-tieu-sa-dec-24h-an-duong-vuong-173-169-an-duong-vuong",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 6 than Bình Tân — exact location unconfirmed"
+    },
+    {
+      "name": "Hủ Tiếu Sa Đéc TƯ KÝ",
+      "address": "53 Nguyễn Tuyển",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-tu-ky"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-sa-dec",
+          "evidence": "Foody.vn listing name “Hủ Tiếu Sa Đéc TƯ KÝ” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-tu-ky"
+        }
+      ],
+      "note": "Foody.vn address: 53 Nguyễn Tuyển, P. Bình Trưng Đông, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "hu-tieu-sa-dec-tu-ky-53-nguyen-tuyen",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: not found"
+    },
+    {
+      "name": "Hủ Tiếu Sa Đéc Làng Hoa - Lê Thánh Tôn",
+      "address": "13/1 Lê Thánh Tôn",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-lang-hoa-le-thanh-ton"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-sa-dec",
+          "evidence": "Foody.vn listing name “Hủ Tiếu Sa Đéc Làng Hoa - Lê Thánh Tôn” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-sa-dec-lang-hoa-le-thanh-ton"
+        }
+      ],
+      "note": "Foody.vn address: 13/1 Lê Thánh Tôn, P. Bến Nghé, Quận 1, TP. HCM · Foody category: Quán ăn",
+      "id": "hu-tieu-sa-dec-lang-hoa-le-thanh-ton-13-1-le-thanh-ton"
+    },
+    {
+      "name": "Quán Hủ Tiếu Sa Đéc - Cô Trinh",
+      "address": "32 Hàn Thuyên",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-hu-tieu-sa-dec-duong-so-3"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-sa-dec",
+          "evidence": "Foody.vn listing name “Quán Hủ Tiếu Sa Đéc - Cô Trinh” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-hu-tieu-sa-dec-duong-so-3"
+        }
+      ],
+      "note": "Foody.vn address: Số 32 Hàn Thuyên, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-hu-tieu-sa-dec-co-trinh-32-han-thuyen"
+    },
+    {
+      "name": "Cơm Việt Nam - Cá Kho Tộ, Canh Chua Đầu Cá Lóc",
+      "address": "285/11 Cách Mạng Tháng 8",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/com-viet-nam-ca-kho-to-canh-chua-dau-ca-loc"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-kho-to",
+          "evidence": "Foody.vn listing name “Cơm Việt Nam - Cá Kho Tộ, Canh Chua Đầu Cá Lóc” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/com-viet-nam-ca-kho-to-canh-chua-dau-ca-loc"
+        }
+      ],
+      "note": "Foody.vn address: 285/11 Cách Mạng Tháng 8, P.12, Quận 10, TP. HCM · Foody category: Quán ăn",
+      "id": "com-viet-nam-ca-kho-to-canh-chua-dau-ca-loc-285-11-cach-mang-thang-8"
+    },
+    {
+      "name": "Cơm Niêu Cá Kho Tộ Làng Tre 5 - Lê Quang Định",
+      "address": "412 Lê Quang Định",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/com-nieu-ca-kho-to-lang-tre-5-le-quang-dinh"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-kho-to",
+          "evidence": "Foody.vn listing name “Cơm Niêu Cá Kho Tộ Làng Tre 5 - Lê Quang Định” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/com-nieu-ca-kho-to-lang-tre-5-le-quang-dinh"
+        }
+      ],
+      "note": "Foody.vn address: 412 Lê Quang Định, P. 11, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "com-nieu-ca-kho-to-lang-tre-5-le-quang-dinh-412-le-quang-dinh"
+    },
+    {
+      "name": "Quán Cơm Bé Hai - Cá Kho Tộ - Đinh Bộ Lĩnh",
+      "address": "249 Đinh Bộ Lĩnh Đinh Bộ Lĩnh",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-com-be-hai-ca-kho-to-dinh-bo-linh.lsopwt"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-kho-to",
+          "evidence": "Foody.vn listing name “Quán Cơm Bé Hai - Cá Kho Tộ - Đinh Bộ Lĩnh” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-com-be-hai-ca-kho-to-dinh-bo-linh.lsopwt"
+        }
+      ],
+      "note": "Foody.vn address: 249 Đinh Bộ Lĩnh Đinh Bộ Lĩnh, P. 26, Quận Bình Thạnh, TP. HCM · Foody category: Giao cơm văn phòng",
+      "id": "quan-com-be-hai-ca-kho-to-dinh-bo-linh-249-dinh-bo-linh-dinh-bo-linh",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"Đinh Bộ Lĩnh, Khu phố 46, Phường Bình Thạnh, Thành phố Hồ Chí Minh, 72326, Việt Nam\", which is not on 249 Đinh Bộ Lĩnh Đinh Bộ Lĩnh"
+    },
+    {
+      "name": "Bún Cá Châu Đốc - Vĩnh Khánh",
+      "address": "320/79 Vĩnh Khánh",
+      "district": "Quận 4",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-ca-chau-doc-ton-dan"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-chau-doc",
+          "evidence": "Foody.vn listing name “Bún Cá Châu Đốc - Vĩnh Khánh” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-ca-chau-doc-ton-dan"
+        }
+      ],
+      "note": "Foody.vn address: 320/79 Vĩnh Khánh, P. 10, Quận 4, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-ca-chau-doc-vinh-khanh-320-79-vinh-khanh"
+    },
+    {
+      "name": "Bún Cá Châu Đốc - Tăng Nhơn Phú",
+      "address": "221 Tăng Nhơn Phú",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-ca-chau-doc-tang-nhon-phu"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-chau-doc",
+          "evidence": "Foody.vn listing name “Bún Cá Châu Đốc - Tăng Nhơn Phú” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-ca-chau-doc-tang-nhon-phu"
+        }
+      ],
+      "note": "Foody.vn address: 221 Tăng Nhơn Phú, P. Tăng Nhơn Phú B, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-ca-chau-doc-tang-nhon-phu-221-tang-nhon-phu"
+    },
+    {
+      "name": "A.Mập - Bún Cá Châu Đốc",
+      "address": "26 Ung Văn Khiêm",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/a-map-bun-ca-chau-doc"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-chau-doc",
+          "evidence": "Foody.vn listing name “A.Mập - Bún Cá Châu Đốc” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/a-map-bun-ca-chau-doc"
+        }
+      ],
+      "note": "Foody.vn address: 26 Ung Văn Khiêm, P. 25, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "a-map-bun-ca-chau-doc-26-ung-van-khiem"
+    },
+    {
+      "name": "Ngọc Ánh - Bún Cá Châu Đốc",
+      "address": "125/21A Bùi Đình Túy",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ngoc-anh-bun-ca-chau-doc"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-chau-doc",
+          "evidence": "Foody.vn listing name “Ngọc Ánh - Bún Cá Châu Đốc” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ngoc-anh-bun-ca-chau-doc"
+        }
+      ],
+      "note": "Foody.vn address: 125/21A Bùi Đình Túy, P. 24, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "ngoc-anh-bun-ca-chau-doc-125-21a-bui-dinh-tuy"
+    },
+    {
+      "name": "Quán bún riêu, Canh bún, Bún cá Châu Đốc",
+      "address": "97 Đường B",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-bun-mam-bun-ca-chau-doc-banh-bao"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-ca-chau-doc",
+          "evidence": "Foody.vn listing name “Quán bún riêu, Canh bún, Bún cá Châu Đốc” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-bun-mam-bun-ca-chau-doc-banh-bao"
+        }
+      ],
+      "note": "Foody.vn address: 97 Đường B, P. Hiệp Bình Chánh, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-bun-rieu-canh-bun-bun-ca-chau-doc-97-duong-b"
+    },
+    {
+      "name": "Bánh Tét Trà Cuôn - Lê Văn Lương",
+      "address": "78 Lê Văn Lương",
+      "district": "Quận 7",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-tet-tra-cuon-le-van-luong"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-tet-tra-cuon",
+          "evidence": "Foody.vn listing name “Bánh Tét Trà Cuôn - Lê Văn Lương” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-tet-tra-cuon-le-van-luong"
+        }
+      ],
+      "note": "Foody.vn address: 78 Lê Văn Lương, P. Tân Hưng, Quận 7, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "banh-tet-tra-cuon-le-van-luong-78-le-van-luong"
+    },
+    {
+      "name": "Ăn Vặt Kim Anh - Bánh Tét Trà Cuôn, Bánh Quê & Nem Lai Vung",
+      "address": "514/4 Hồ Học Lãm",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/an-vat-kim-anh-banh-tet-tra-cuon-banh-que-nem-lai-vung"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-tet-tra-cuon",
+          "evidence": "Foody.vn listing name “Ăn Vặt Kim Anh - Bánh Tét Trà Cuôn, Bánh Quê & Nem Lai Vung” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/an-vat-kim-anh-banh-tet-tra-cuon-banh-que-nem-lai-vung"
+        }
+      ],
+      "note": "Foody.vn address: 514/4 Hồ Học Lãm, P. An Lạc, Quận Bình Tân, TP. HCM · Foody category: Quán ăn",
+      "id": "an-vat-kim-anh-banh-tet-tra-cuon-banh-que-nem-lai-vung-514-4-ho-hoc-lam",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Bình Chánh than Bình Tân — exact location unconfirmed"
+    },
+    {
+      "name": "Bánh Tét Trà Cuôn 9 Di - Đặc Sản Trà Vinh",
+      "address": "742 Lũy Bán Bích",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-tet-tra-cuon-9-di-dac-san-tra-vinh"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-tet-tra-cuon",
+          "evidence": "Foody.vn listing name “Bánh Tét Trà Cuôn 9 Di - Đặc Sản Trà Vinh” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-tet-tra-cuon-9-di-dac-san-tra-vinh"
+        }
+      ],
+      "note": "Foody.vn address: 742 Lũy Bán Bích, P. Tân Thành, Quận Tân Phú, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-tet-tra-cuon-9-di-dac-san-tra-vinh-742-luy-ban-bich"
+    },
+    {
+      "name": "Bánh Tét Trà Cuốn - Nguyễn Hữu Thọ",
+      "address": "79 Nguyễn Hữu Thọ",
+      "district": "Nhà Bè",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-tet-tra-cuon-nguyen-huu-tho"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-tet-tra-cuon",
+          "evidence": "Foody.vn listing name “Bánh Tét Trà Cuốn - Nguyễn Hữu Thọ” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-tet-tra-cuon-nguyen-huu-tho"
+        }
+      ],
+      "note": "Foody.vn address: 79 Nguyễn Hữu Thọ, Xã Phước Kiển, Huyện Nhà Bè, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-tet-tra-cuon-nguyen-huu-tho-79-nguyen-huu-tho",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 7 than Nhà Bè — exact location unconfirmed"
+    },
+    {
+      "name": "Bánh Canh Bến Có - Nguyễn Hữu Thọ",
+      "address": "87 Nguyễn Hữu Thọ",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-ben-co-tran-hung-dao"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-ben-co",
+          "evidence": "Foody.vn listing name “Bánh Canh Bến Có - Nguyễn Hữu Thọ” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-ben-co-tran-hung-dao"
+        }
+      ],
+      "note": "Foody.vn address: 87 Nguyễn Hữu Thọ, P. Tân Hưng, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-canh-ben-co-nguyen-huu-tho-87-nguyen-huu-tho"
+    },
+    {
+      "name": "Quán Cây Tre Vàng - Bánh Canh Bến Có (Bột Gạo) - Q7",
+      "address": "5353 Đường Số 2",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-cay-tre-vang-banh-canh-ben-co-bot-gao-q7"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-ben-co",
+          "evidence": "Foody.vn listing name “Quán Cây Tre Vàng - Bánh Canh Bến Có (Bột Gạo) - Q7” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-cay-tre-vang-banh-canh-ben-co-bot-gao-q7"
+        }
+      ],
+      "note": "Foody.vn address: 5353 Đường Số 2, Khu Hưng Gia 2, P. Tân Phong, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-cay-tre-vang-banh-canh-ben-co-bot-gao-q7-5353-duong-so-2"
+    },
+    {
+      "name": "Cá Tai Tượng Chiên Xù - Tân Quý",
+      "address": "13 Tân Quý",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-tan-quy"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-tai-tuong-chien-xu",
+          "evidence": "Foody.vn listing name “Cá Tai Tượng Chiên Xù - Tân Quý” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-tan-quy"
+        }
+      ],
+      "note": "Foody.vn address: 13 Tân Quý, Quận Tân Phú, TP. HCM · Foody category: Quán ăn",
+      "id": "ca-tai-tuong-chien-xu-tan-quy-13-tan-quy",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"Trường Tiểu học Tô Vĩnh Diện, 13, Đô Đốc Lộc, Khu phố 16, Phường Phú Thọ Hòa, Thành phố Hồ Chí Minh, 72012, Việt Nam\", which is not on 13 Tân Quý"
+    },
+    {
+      "name": "Vàm Cỏ Quán - Cá Tai Tượng Chiên Xù & Món Ngon Miền Tây",
+      "address": "52/6 Lý Chính Thắng",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/vam-co-quan-ca-tai-tuong-chien-xu-mon-ngon-mien-tay"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-tai-tuong-chien-xu",
+          "evidence": "Foody.vn listing name “Vàm Cỏ Quán - Cá Tai Tượng Chiên Xù & Món Ngon Miền Tây” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/vam-co-quan-ca-tai-tuong-chien-xu-mon-ngon-mien-tay"
+        }
+      ],
+      "note": "Foody.vn address: 52/6 Lý Chính Thắng, P. Võ Thị Sáu, Quận 3, TP. HCM · Foody category: Quán ăn",
+      "id": "vam-co-quan-ca-tai-tuong-chien-xu-mon-ngon-mien-tay-52-6-ly-chinh-thang"
+    },
+    {
+      "name": "Cá Tai Tượng Chiên Xù 68 - Tân Quý",
+      "address": "18 Tân Quý",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-68-tan-quy"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-tai-tuong-chien-xu",
+          "evidence": "Foody.vn listing name “Cá Tai Tượng Chiên Xù 68 - Tân Quý” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-68-tan-quy"
+        }
+      ],
+      "note": "Foody.vn address: 18 Tân Quý, P. Tân Quý, Quận Tân Phú, TP. HCM · Foody category: Quán ăn",
+      "id": "ca-tai-tuong-chien-xu-68-tan-quy-18-tan-quy"
+    },
+    {
+      "name": "Cá Tai Tượng Chiên Xù 62",
+      "address": "11/2 Trần Minh Quyền",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-62"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-tai-tuong-chien-xu",
+          "evidence": "Foody.vn listing name “Cá Tai Tượng Chiên Xù 62” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-62"
+        }
+      ],
+      "note": "Foody.vn address: 11/2 Trần Minh Quyền, P. Vườn Lài, Quận 10, TP. HCM · Foody category: Quán ăn",
+      "id": "ca-tai-tuong-chien-xu-62-11-2-tran-minh-quyen"
+    },
+    {
+      "name": "Cá Tai Tượng Chiên Xù Bo Béo (CN1) - Xô Viết Nghệ Tĩnh",
+      "address": "549/14/21 Xô Viết Nghệ Tĩnh",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-bo-beo-cn1-xo-viet-nghe-tinh"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-tai-tuong-chien-xu",
+          "evidence": "Foody.vn listing name “Cá Tai Tượng Chiên Xù Bo Béo (CN1) - Xô Viết Nghệ Tĩnh” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ca-tai-tuong-chien-xu-bo-beo-cn1-xo-viet-nghe-tinh"
+        }
+      ],
+      "note": "Foody.vn address: 549/14/21 Xô Viết Nghệ Tĩnh, P. 26, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "ca-tai-tuong-chien-xu-bo-beo-cn1-xo-viet-nghe-tinh-549-14-21-xo-viet-nghe-tinh"
+    },
+    {
+      "name": "Bánh Chuối Nướng Bà Năm",
+      "address": "482/51/43 Lê Quang Định",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-chuoi-nuong-ba-nam"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-chuoi-nuong",
+          "evidence": "Foody.vn listing name “Bánh Chuối Nướng Bà Năm” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-chuoi-nuong-ba-nam"
+        }
+      ],
+      "note": "Foody.vn address: 482/51/43 Lê Quang Định, P. 11, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-chuoi-nuong-ba-nam-482-51-43-le-quang-dinh"
+    },
+    {
+      "name": "Anh Lâm - Bánh Chuối Nướng",
+      "address": "45 Lý Tự Trọng",
+      "district": "Quận 1",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/anh-lam-banh-chuoi-nuong"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-chuoi-nuong",
+          "evidence": "Foody.vn listing name “Anh Lâm - Bánh Chuối Nướng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/anh-lam-banh-chuoi-nuong"
+        }
+      ],
+      "note": "Foody.vn address: 45 Lý Tự Trọng, P. Bến Nghé, Quận 1, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "anh-lam-banh-chuoi-nuong-45-ly-tu-trong"
+    },
+    {
+      "name": "Tiệm Bánh Chú Út - Bánh Chuối Nướng & Bánh Đậu Xanh Nướng",
+      "address": "161B/13 Lạc Long Quân",
+      "district": "Quận 11",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/tiem-banh-chu-ut-banh-chuoi-nuong-banh-dau-xanh-nuong"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-chuoi-nuong",
+          "evidence": "Foody.vn listing name “Tiệm Bánh Chú Út - Bánh Chuối Nướng & Bánh Đậu Xanh Nướng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/tiem-banh-chu-ut-banh-chuoi-nuong-banh-dau-xanh-nuong"
+        }
+      ],
+      "note": "Foody.vn address: 161B/13 Lạc Long Quân, P. 3, Quận 11, TP. HCM · Foody category: Quán ăn",
+      "id": "tiem-banh-chu-ut-banh-chuoi-nuong-banh-dau-xanh-nuong-161b-13-lac-long-quan"
+    },
+    {
+      "name": "Tiệm Bánh Rong - Panna Cotta & Bánh Chuối Nướng",
+      "address": "23 Nguyễn Bá Lân",
+      "district": "Thủ Đức",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/tiem-banh-rong-panna-cotta-banh-chuoi-nuong"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-chuoi-nuong",
+          "evidence": "Foody.vn listing name “Tiệm Bánh Rong - Panna Cotta & Bánh Chuối Nướng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/tiem-banh-rong-panna-cotta-banh-chuoi-nuong"
+        }
+      ],
+      "note": "Foody.vn address: 23 Nguyễn Bá Lân, P. Thảo Điền, Tp. Thủ Đức, TP. HCM · Foody category: Tiệm bánh",
+      "id": "tiem-banh-rong-panna-cotta-banh-chuoi-nuong-23-nguyen-ba-lan",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: not found"
+    },
+    {
+      "name": "HinaYa - Bánh Chuối Nướng & Đồ Ăn Vặt Văn Phòng",
+      "address": "219B Nơ Trang Long",
+      "district": "Bình Thạnh",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hinaya-xoi-ga"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-chuoi-nuong",
+          "evidence": "Foody.vn listing name “HinaYa - Bánh Chuối Nướng & Đồ Ăn Vặt Văn Phòng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hinaya-xoi-ga"
+        }
+      ],
+      "note": "Foody.vn address: 219B Nơ Trang Long, P. 12, Quận Bình Thạnh, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "hinaya-banh-chuoi-nuong-do-an-vat-van-phong-219b-no-trang-long"
+    },
+    {
+      "name": "Bún Riêu Chay",
+      "address": "53 Quốc Lộ 13",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-rieu-chay-quoc-lo-13"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-rieu-chay",
+          "evidence": "Foody.vn listing name “Bún Riêu Chay” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-rieu-chay-quoc-lo-13"
+        }
+      ],
+      "note": "Foody.vn address: 53 Quốc Lộ 13, P. Hiệp Bình Phước, Tp. Thủ Đức, TP. HCM · Foody category: Ăn chay",
+      "id": "bun-rieu-chay-53-quoc-lo-13"
+    },
+    {
+      "name": "Bún Riêu Chay Minh Phước - Chả Giò - 500 Lý Thái Tổ",
+      "address": "500 Lý Thái Tổ",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-rieu-chay-minh-phuoc-cha-gio-500-ly-thai-to"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-rieu-chay",
+          "evidence": "Foody.vn listing name “Bún Riêu Chay Minh Phước - Chả Giò - 500 Lý Thái Tổ” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-rieu-chay-minh-phuoc-cha-gio-500-ly-thai-to"
+        }
+      ],
+      "note": "Foody.vn address: 500 Lý Thái Tổ, P. 10, Quận 10, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-rieu-chay-minh-phuoc-cha-gio-500-ly-thai-to-500-ly-thai-to"
+    },
+    {
+      "name": "Quán Bún Riêu Chay An",
+      "address": "438 Phạm Văn Đồng",
+      "district": "Thủ Đức",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-bun-rieu-chay-an"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-rieu-chay",
+          "evidence": "Foody.vn listing name “Quán Bún Riêu Chay An” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-bun-rieu-chay-an"
+        }
+      ],
+      "note": "Foody.vn address: 438 Phạm Văn Đồng, P. Hiệp Bình Chánh, Tp. Thủ Đức, TP. HCM · Foody category: Ăn vặt/vỉa hè, Quán ăn",
+      "id": "quan-bun-rieu-chay-an-438-pham-van-dong"
+    },
+    {
+      "name": "Sở Nguyện Chay - Bún Riêu Chay & Cơm Tấm Chay",
+      "address": "1024/1C Tỉnh Lộ 10",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/so-nguyen-chay-bun-rieu-chay-com-tam-chay"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-rieu-chay",
+          "evidence": "Foody.vn listing name “Sở Nguyện Chay - Bún Riêu Chay & Cơm Tấm Chay” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/so-nguyen-chay-bun-rieu-chay-com-tam-chay"
+        }
+      ],
+      "note": "Foody.vn address: 1024/1C Tỉnh Lộ 10, P. Tân Tạo, Quận Bình Tân, TP. HCM · Foody category: Ăn chay",
+      "id": "so-nguyen-chay-bun-rieu-chay-com-tam-chay-1024-1c-tinh-lo-10"
+    },
+    {
+      "name": "Liên Nhung - Cơm, Hủ Tiếu & Bún Riêu Chay",
+      "address": "1788 Tỉnh Lộ 10",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/lien-nhung-com-hu-tieu-bun-rieu-chay"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-rieu-chay",
+          "evidence": "Foody.vn listing name “Liên Nhung - Cơm, Hủ Tiếu & Bún Riêu Chay” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/lien-nhung-com-hu-tieu-bun-rieu-chay"
+        }
+      ],
+      "note": "Foody.vn address: 1788 Tỉnh Lộ 10, P. Tân Tạo, Quận Bình Tân, TP. HCM · Foody category: Ăn chay",
+      "id": "lien-nhung-com-hu-tieu-bun-rieu-chay-1788-tinh-lo-10"
+    },
+    {
+      "name": "Chị Nga - Xôi Mặn",
+      "address": "109 Ký Con",
+      "district": "Quận 1",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/chi-nga-xoi-man"
+      ],
+      "dishes": [
+        {
+          "dishId": "xoi-man",
+          "evidence": "Foody.vn listing name “Chị Nga - Xôi Mặn” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/chi-nga-xoi-man"
+        }
+      ],
+      "note": "Foody.vn address: 109 Ký Con, P. Nguyễn Thái Bình, Quận 1, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "chi-nga-xoi-man-109-ky-con"
+    },
+    {
+      "name": "BÁNH MÌ THỊT NƯỚNG - XÔI MẶN - Phan Văn Hớn",
+      "address": "267 Phan Văn Hớn",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-thit-nuong-xoi-man-phan-van-hon"
+      ],
+      "dishes": [
+        {
+          "dishId": "xoi-man",
+          "evidence": "Foody.vn listing name “BÁNH MÌ THỊT NƯỚNG - XÔI MẶN - Phan Văn Hớn” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-thit-nuong-xoi-man-phan-van-hon"
+        }
+      ],
+      "note": "Foody.vn address: 267 Phan Văn Hớn, P. Tân Thới Nhất, Quận 12, TP. HCM · Foody category: Quán ăn, Giao cơm văn phòng",
+      "id": "banh-mi-thit-nuong-xoi-man-phan-van-hon-267-phan-van-hon",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Tân Phú than Quận 12 — exact location unconfirmed"
+    },
+    {
+      "name": "Xôi Mặn Minh Nhật",
+      "address": "58 Đường D9",
+      "district": "Tân Phú",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/xoi-man-minh-nhat"
+      ],
+      "dishes": [
+        {
+          "dishId": "xoi-man",
+          "evidence": "Foody.vn listing name “Xôi Mặn Minh Nhật” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/xoi-man-minh-nhat"
+        }
+      ],
+      "note": "Foody.vn address: 58 Đường D9, P. Tây Thạnh, Quận Tân Phú, TP. HCM · Foody category: Café/Dessert, Quán ăn",
+      "id": "xoi-man-minh-nhat-58-duong-d9"
+    },
+    {
+      "name": "Season - Bánh Mì & Xôi Mặn - Dương Hồng",
+      "address": "53 Đường Số 1",
+      "district": "Bình Chánh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/season-banh-mi-xoi-man-duong-hong"
+      ],
+      "dishes": [
+        {
+          "dishId": "xoi-man",
+          "evidence": "Foody.vn listing name “Season - Bánh Mì & Xôi Mặn - Dương Hồng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/season-banh-mi-xoi-man-duong-hong"
+        }
+      ],
+      "note": "Foody.vn address: 53 Đường Số 1, Khu Dương Hồng, X. Bình Hưng, Huyện Bình Chánh, TP. HCM · Foody category: Quán ăn",
+      "id": "season-banh-mi-xoi-man-duong-hong-53-duong-so-1"
+    },
+    {
+      "name": "Xôi Mặn Minh Nhật - Phan Huy Ích",
+      "address": "452 Phan Huy Ích",
+      "district": "Gò Vấp",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/xoi-man-minh-nhat-phan-huy-ich"
+      ],
+      "dishes": [
+        {
+          "dishId": "xoi-man",
+          "evidence": "Foody.vn listing name “Xôi Mặn Minh Nhật - Phan Huy Ích” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/xoi-man-minh-nhat-phan-huy-ich"
+        }
+      ],
+      "note": "Foody.vn address: 452 Phan Huy Ích, P. 12, Quận Gò Vấp, TP. HCM · Foody category: Ăn vặt/vỉa hè, Khu Ẩm Thực",
+      "id": "xoi-man-minh-nhat-phan-huy-ich-452-phan-huy-ich"
+    },
+    {
+      "name": "Bánh Mì Trứng Non Gà Xé - Đặng Văn Ngữ",
+      "address": "18 Đặng Văn Ngữ",
+      "district": "Phú Nhuận",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-trung-non-ga-xe-dang-van-ngu"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-trung",
+          "evidence": "Foody.vn listing name “Bánh Mì Trứng Non Gà Xé - Đặng Văn Ngữ” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-trung-non-ga-xe-dang-van-ngu"
+        }
+      ],
+      "note": "Foody.vn address: 18 Đặng Văn Ngữ, P. 10, Quận Phú Nhuận, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "banh-mi-trung-non-ga-xe-dang-van-ngu-18-dang-van-ngu"
+    },
+    {
+      "name": "Bánh Mì Trứng & Chả - Đường Số 9A",
+      "address": "309 Đường Số 9A",
+      "district": "Bình Chánh",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-trung-cha-duong-so-9a"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-trung",
+          "evidence": "Foody.vn listing name “Bánh Mì Trứng & Chả - Đường Số 9A” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-trung-cha-duong-so-9a"
+        }
+      ],
+      "note": "Foody.vn address: 309 Đường Số 9A, X. Bình Hưng, Huyện Bình Chánh, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "banh-mi-trung-cha-duong-so-9a-309-duong-so-9a",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"Đường Số 25A, Khu phố 3, Phường An Lạc, Thành phố Hồ Chí Minh, 73118, Việt Nam\", which is not on 309 Đường Số 9A"
+    },
+    {
+      "name": "Bánh Mì Trứng & Bánh Mì Xúc Xích",
+      "address": "122 Độc Lập",
+      "district": "Tân Phú",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-trung-banh-mi-xuc-xich"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-trung",
+          "evidence": "Foody.vn listing name “Bánh Mì Trứng & Bánh Mì Xúc Xích” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-trung-banh-mi-xuc-xich"
+        }
+      ],
+      "note": "Foody.vn address: 122 Độc Lập, P. Tân Thành, Quận Tân Phú, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "banh-mi-trung-banh-mi-xuc-xich-122-doc-lap"
+    },
+    {
+      "name": "Phở Chay Dì Tư",
+      "address": "376/42 Nguyễn Đình Chiểu",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-chay-di-tu"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chay",
+          "evidence": "Foody.vn listing name “Phở Chay Dì Tư” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-chay-di-tu"
+        }
+      ],
+      "note": "Foody.vn address: 376/42 Nguyễn Đình Chiểu, Quận 3, TP. HCM · Foody category: Ăn chay, Quán ăn",
+      "id": "pho-chay-di-tu-376-42-nguyen-dinh-chieu"
+    },
+    {
+      "name": "Phở Chay GIÁC TÂM - Nơ Trang Long",
+      "address": "290/56/13/7B Nơ Trang Long",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-chay-giac-tam-no-trang-long"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chay",
+          "evidence": "Foody.vn listing name “Phở Chay GIÁC TÂM - Nơ Trang Long” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-chay-giac-tam-no-trang-long"
+        }
+      ],
+      "note": "Foody.vn address: 290/56/13/7B Nơ Trang Long, P. 12, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "pho-chay-giac-tam-no-trang-long-290-56-13-7b-no-trang-long"
+    },
+    {
+      "name": "Phở Chay Như Yên",
+      "address": "169 Vườn Lài",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-chay-nhu-yen"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chay",
+          "evidence": "Foody.vn listing name “Phở Chay Như Yên” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-chay-nhu-yen"
+        }
+      ],
+      "note": "Foody.vn address: 169 Vườn Lài, P. Phú Thọ Hòa, Quận Tân Phú, TP. HCM · Foody category: Ăn chay",
+      "id": "pho-chay-nhu-yen-169-vuon-lai"
+    },
+    {
+      "name": "Phở Chay & Cafe - The Tching",
+      "address": "646A Nguyễn Trãi",
+      "district": "Quận 5",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-chay-cafe-the-tching"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chay",
+          "evidence": "Foody.vn listing name “Phở Chay & Cafe - The Tching” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-chay-cafe-the-tching"
+        }
+      ],
+      "note": "Foody.vn address: 646A Nguyễn Trãi, P. 11, Quận 5, TP. HCM · Foody category: Quán ăn",
+      "id": "pho-chay-cafe-the-tching-646a-nguyen-trai"
+    },
+    {
+      "name": "Cô Nguyệt - Phở Chay",
+      "address": "155 Bùi Minh Trực",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/co-nguyet-pho-chay"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chay",
+          "evidence": "Foody.vn listing name “Cô Nguyệt - Phở Chay” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/co-nguyet-pho-chay"
+        }
+      ],
+      "note": "Foody.vn address: 155 Bùi Minh Trực, P. 5, Quận 8, TP. HCM · Foody category: Ăn chay",
+      "id": "co-nguyet-pho-chay-155-bui-minh-truc"
+    },
+    {
+      "name": "Bánh Mì Chay KHÔI - Trần Bình Trọng",
+      "address": "126 Trần Bình Trọng",
+      "district": "Quận 5",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-chay-khoi-tran-binh-trong"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-chay",
+          "evidence": "Foody.vn listing name “Bánh Mì Chay KHÔI - Trần Bình Trọng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-chay-khoi-tran-binh-trong"
+        }
+      ],
+      "note": "Foody.vn address: 126 Trần Bình Trọng, P. 2, Quận 5, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-mi-chay-khoi-tran-binh-trong-126-tran-binh-trong"
+    },
+    {
+      "name": "Bánh Mì Chay Khôi - 338 Trường Sa",
+      "address": "338 Trường Sa",
+      "district": "Phú Nhuận",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-chay-khoi-338-truong-sa"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-chay",
+          "evidence": "Foody.vn listing name “Bánh Mì Chay Khôi - 338 Trường Sa” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-chay-khoi-338-truong-sa"
+        }
+      ],
+      "note": "Foody.vn address: 338 Trường Sa, P. 7, Quận Phú Nhuận, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-mi-chay-khoi-338-truong-sa-338-truong-sa",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 3 than Phú Nhuận — exact location unconfirmed"
+    },
+    {
+      "name": "Bánh Mì Chay Lạc Việt - Quốc Lộ 13",
+      "address": "154 Quốc Lộ 13",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-mi-chay-lac-viet-quoc-lo-13"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-mi-chay",
+          "evidence": "Foody.vn listing name “Bánh Mì Chay Lạc Việt - Quốc Lộ 13” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-chay-lac-viet-quoc-lo-13"
+        }
+      ],
+      "note": "Foody.vn address: 154 Quốc Lộ 13, P. 26, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-mi-chay-lac-viet-quoc-lo-13-154-quoc-lo-13"
+    },
+    {
+      "name": "Cơm Cô Tám - Thịt Kho Trứng - Bàu Cát 1",
+      "address": "169 Bàu Cát 1",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/com-co-tam-thit-kho-trung-bau-cat-1"
+      ],
+      "dishes": [
+        {
+          "dishId": "thit-kho-trung",
+          "evidence": "Foody.vn listing name “Cơm Cô Tám - Thịt Kho Trứng - Bàu Cát 1” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/com-co-tam-thit-kho-trung-bau-cat-1"
+        }
+      ],
+      "note": "Foody.vn address: 169 Bàu Cát 1, P. 12, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "com-co-tam-thit-kho-trung-bau-cat-1-169-bau-cat-1"
+    },
+    {
+      "name": "Quán Cơm Thịt Kho Trứng - Kênh 19/5",
+      "address": "4 Kênh 19/5",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-com-thit-kho-trung-kenh-19-5"
+      ],
+      "dishes": [
+        {
+          "dishId": "thit-kho-trung",
+          "evidence": "Foody.vn listing name “Quán Cơm Thịt Kho Trứng - Kênh 19/5” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-com-thit-kho-trung-kenh-19-5"
+        }
+      ],
+      "note": "Foody.vn address: 4 Kênh 19/5, Quận Tân Phú, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-com-thit-kho-trung-kenh-19-5-4-kenh-19-5"
+    },
+    {
+      "name": "Hủ Tiếu Hồ - Cao Văn Lầu",
+      "address": "237 Cao Văn Lầu",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-cao-van-lau"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-ho",
+          "evidence": "Foody.vn listing name “Hủ Tiếu Hồ - Cao Văn Lầu” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-cao-van-lau"
+        }
+      ],
+      "note": "Foody.vn address: 237 Cao Văn Lầu, Quận 6, TP. HCM · Foody category: Quán ăn",
+      "id": "hu-tieu-ho-cao-van-lau-237-cao-van-lau"
+    },
+    {
+      "name": "Đỗ Khôn - Huy Đạt - Hủ Tiếu Hồ & Sa Tế Nai",
+      "address": "26 Đinh Hòa",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/do-khon-huy-dat-hu-tieu-ho-sa-te-nai"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-ho",
+          "evidence": "Foody.vn listing name “Đỗ Khôn - Huy Đạt - Hủ Tiếu Hồ & Sa Tế Nai” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/do-khon-huy-dat-hu-tieu-ho-sa-te-nai"
+        }
+      ],
+      "note": "Foody.vn address: 26 Đinh Hòa, P. 13, Quận 8, TP. HCM · Foody category: Quán ăn",
+      "id": "do-khon-huy-dat-hu-tieu-ho-sa-te-nai-26-dinh-hoa",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"Nguyễn Văn Cừ, Khu phố 16, Phường Chợ Quán, Thành phố Hồ Chí Minh, 72722, Việt Nam\", which is not on 26 Đinh Hòa"
+    },
+    {
+      "name": "Hủ Tiếu Hồ - Gò Công",
+      "address": "44 Gò Công",
+      "district": "Quận 5",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-go-cong"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-ho",
+          "evidence": "Foody.vn listing name “Hủ Tiếu Hồ - Gò Công” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-go-cong"
+        }
+      ],
+      "note": "Foody.vn address: 44 Gò Công, Quận 5, TP. HCM · Foody category: Quán ăn",
+      "id": "hu-tieu-ho-go-cong-44-go-cong"
+    },
+    {
+      "name": "Hủ Tiếu Hồ Triều Châu",
+      "address": "221/32A Hà Tôn Quyền",
+      "district": "Quận 11",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-trieu-chau"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-ho",
+          "evidence": "Foody.vn listing name “Hủ Tiếu Hồ Triều Châu” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-trieu-chau"
+        }
+      ],
+      "note": "Foody.vn address: 221/32A Hà Tôn Quyền, P. 6, Quận 11, TP. HCM · Foody category: Quán ăn",
+      "id": "hu-tieu-ho-trieu-chau-221-32a-ha-ton-quyen"
+    },
+    {
+      "name": "Hủ Tiếu Hồ, Cà Ri & Phá Lấu",
+      "address": "106 Bến Bãi Sậy",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-ca-ri-pha-lau"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-ho",
+          "evidence": "Foody.vn listing name “Hủ Tiếu Hồ, Cà Ri & Phá Lấu” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-ho-ca-ri-pha-lau"
+        }
+      ],
+      "note": "Foody.vn address: 106 Bến Bãi Sậy, P. 1, Quận 6, TP. HCM · Foody category: Quán ăn",
+      "id": "hu-tieu-ho-ca-ri-pha-lau-106-ben-bai-say",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"Bãi Sậy, Khu phố 1, Phường Bình Tiên, Thành phố Hồ Chí Minh, 73120, Việt Nam\", which is not on 106 Bến Bãi Sậy"
+    },
+    {
+      "name": "Bò Kho Bánh Mì & Hủ Tiếu Bò Kho - Nguyễn Quang Bích",
+      "address": "49A Nguyễn Quang Bích",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bo-kho-banh-mi-hu-tieu-bo-kho-nguyen-quang-bich"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-bo-kho",
+          "evidence": "Foody.vn listing name “Bò Kho Bánh Mì & Hủ Tiếu Bò Kho - Nguyễn Quang Bích” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bo-kho-banh-mi-hu-tieu-bo-kho-nguyen-quang-bich"
+        }
+      ],
+      "note": "Foody.vn address: 49A Nguyễn Quang Bích, P. 13, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "bo-kho-banh-mi-hu-tieu-bo-kho-nguyen-quang-bich-49a-nguyen-quang-bich"
+    },
+    {
+      "name": "Bò Kho Cô Ba - Bánh Mì & Hủ Tiếu Bò Kho",
+      "address": "451/18 Xô Viết Nghệ Tĩnh",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bo-kho-co-ba-banh-mi-hu-tieu-bo-kho"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-bo-kho",
+          "evidence": "Foody.vn listing name “Bò Kho Cô Ba - Bánh Mì & Hủ Tiếu Bò Kho” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bo-kho-co-ba-banh-mi-hu-tieu-bo-kho"
+        }
+      ],
+      "note": "Foody.vn address: 451/18 Xô Viết Nghệ Tĩnh, P. 26, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "bo-kho-co-ba-banh-mi-hu-tieu-bo-kho-451-18-xo-viet-nghe-tinh"
+    },
+    {
+      "name": "Bò Kho Cu Pin - Bánh Mì, Hủ Tiếu Bò Kho",
+      "address": "451/20 Xô Viết Nghệ Tĩnh",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bo-kho-cu-pin-banh-mi-hu-tieu-bo-kho"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-bo-kho",
+          "evidence": "Foody.vn listing name “Bò Kho Cu Pin - Bánh Mì, Hủ Tiếu Bò Kho” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bo-kho-cu-pin-banh-mi-hu-tieu-bo-kho"
+        }
+      ],
+      "note": "Foody.vn address: 451/20 Xô Viết Nghệ Tĩnh, P. 26, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "bo-kho-cu-pin-banh-mi-hu-tieu-bo-kho-451-20-xo-viet-nghe-tinh"
+    },
+    {
+      "name": "Hủ Tiếu Bò Kho 25",
+      "address": "25A Nơ Trang Long",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/hu-tieu-bo-kho-25"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-bo-kho",
+          "evidence": "Foody.vn listing name “Hủ Tiếu Bò Kho 25” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/hu-tieu-bo-kho-25"
+        }
+      ],
+      "note": "Foody.vn address: 25A Nơ Trang Long, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "hu-tieu-bo-kho-25-25a-no-trang-long"
+    },
+    {
+      "name": "Quán Cô Sáu - Hủ Tiếu Sườn & Hủ Tiếu Bò Kho",
+      "address": "428/3 Nguyễn Chí Thanh",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-co-sau-hu-tieu-suon-hu-tieu-bo-kho"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-bo-kho",
+          "evidence": "Foody.vn listing name “Quán Cô Sáu - Hủ Tiếu Sườn & Hủ Tiếu Bò Kho” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-co-sau-hu-tieu-suon-hu-tieu-bo-kho"
+        }
+      ],
+      "note": "Foody.vn address: 428/3 Nguyễn Chí Thanh, P. 6, Quận 10, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-co-sau-hu-tieu-suon-hu-tieu-bo-kho-428-3-nguyen-chi-thanh",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Quận 5 than Quận 10 — exact location unconfirmed"
+    },
+    {
+      "name": "Anh Mập - Phở Cuốn & Phở Chiên Phồng",
+      "address": "45 Nguyễn Trọng Lội",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/anh-map-pho-cuon-pho-chien-phong"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chien-phong",
+          "evidence": "Foody.vn listing name “Anh Mập - Phở Cuốn & Phở Chiên Phồng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/anh-map-pho-cuon-pho-chien-phong"
+        }
+      ],
+      "note": "Foody.vn address: 45 Nguyễn Trọng Lội, Quận Tân Bình, TP. HCM · Foody category: Quán ăn, Giao cơm văn phòng",
+      "id": "anh-map-pho-cuon-pho-chien-phong-45-nguyen-trong-loi"
+    },
+    {
+      "name": "Gánh Hàng Ngan - Ngan Cháy Tỏi & Phở Cuốn, Phở Chiên Phồng - Hoàng Minh Giám",
+      "address": "17 Hoàng Minh Giám",
+      "district": "Phú Nhuận",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ganh-hang-ngan-ngan-chay-toi-pho-cuon-pho-chien-phong-hoang-minh-giam"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chien-phong",
+          "evidence": "Foody.vn listing name “Gánh Hàng Ngan - Ngan Cháy Tỏi & Phở Cuốn, Phở Chiên Phồng - Hoàng Minh Giám” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ganh-hang-ngan-ngan-chay-toi-pho-cuon-pho-chien-phong-hoang-minh-giam"
+        }
+      ],
+      "note": "Foody.vn address: 17 Hoàng Minh Giám, P. 9, Quận Phú Nhuận, TP. HCM · Foody category: Quán ăn",
+      "id": "ganh-hang-ngan-ngan-chay-toi-pho-cuon-pho-chien-phong-hoang-minh-giam-17-hoang-minh-giam"
+    },
+    {
+      "name": "Phở Vị Xưa - Phở Chiên Phồng",
+      "address": "27 Lô M Đường Số 3",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-vi-xua-pho-chien-phong"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chien-phong",
+          "evidence": "Foody.vn listing name “Phở Vị Xưa - Phở Chiên Phồng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-vi-xua-pho-chien-phong"
+        }
+      ],
+      "note": "Foody.vn address: 27 Lô M Đường Số 3, P. Phú Mỹ, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "pho-vi-xua-pho-chien-phong-27-lo-m-duong-so-3",
+      "excluded": "intake CC-FOODY-001: coordinates: not geocoded: not found"
+    },
+    {
+      "name": "Tân Thắng - Phở Chiên Phồng - Bờ Bao Tân Thắng",
+      "address": "137 Bờ Bao Tân Thắng",
+      "district": "Tân Phú",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/tan-thang-pho-chien-phong-bo-bao-tan-thang.4tlraa"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chien-phong",
+          "evidence": "Foody.vn listing name “Tân Thắng - Phở Chiên Phồng - Bờ Bao Tân Thắng” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/tan-thang-pho-chien-phong-bo-bao-tan-thang.4tlraa"
+        }
+      ],
+      "note": "Foody.vn address: 137 Bờ Bao Tân Thắng, P. Sơn Kỳ, Quận Tân Phú, TP. HCM · Foody category: Nhà hàng, Quán ăn",
+      "id": "tan-thang-pho-chien-phong-bo-bao-tan-thang-137-bo-bao-tan-thang"
+    },
+    {
+      "name": "Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình",
+      "address": "76 Nguyễn Thái Bình",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-bo-nam-bo",
+          "evidence": "Foody.vn listing name “Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh"
+        }
+      ],
+      "note": "Foody.vn address: 76 Nguyễn Thái Bình, P. Nguyễn Thái Bình, Quận 1, TP. HCM · Foody category: Quán ăn",
+      "id": "ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh"
+    },
+    {
+      "name": "Bún Bò Nam Bộ - Phan Huy Ích",
+      "address": "48 Phan Huy Ích",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-bo-nam-bo-phan-huy-ich"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-bo-nam-bo",
+          "evidence": "Foody.vn listing name “Bún Bò Nam Bộ - Phan Huy Ích” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-bo-nam-bo-phan-huy-ich"
+        }
+      ],
+      "note": "Foody.vn address: 48 Phan Huy Ích, P. 15, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-bo-nam-bo-phan-huy-ich-48-phan-huy-ich"
+    },
+    {
+      "name": "Bún Bò Nam Bộ - Nguyễn Trọng Lội",
+      "address": "45 Nguyễn Trọng Lội",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bun-bo-nam-bo-nguyen-trong-loi"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-bo-nam-bo",
+          "evidence": "Foody.vn listing name “Bún Bò Nam Bộ - Nguyễn Trọng Lội” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-bo-nam-bo-nguyen-trong-loi"
+        }
+      ],
+      "note": "Foody.vn address: 45 Nguyễn Trọng Lội, P. 4, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "bun-bo-nam-bo-nguyen-trong-loi-45-nguyen-trong-loi"
+    },
+    {
+      "name": "Hà Thành Quán - Bún Đậu Mẹt & Bún Bò Nam Bộ - Phạm Văn Bạch",
+      "address": "760 Phạm Văn Bạch",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ha-thanh-quan-bun-dau-met-bun-bo-nam-bo-pham-van-bach"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-bo-nam-bo",
+          "evidence": "Foody.vn listing name “Hà Thành Quán - Bún Đậu Mẹt & Bún Bò Nam Bộ - Phạm Văn Bạch” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/ha-thanh-quan-bun-dau-met-bun-bo-nam-bo-pham-van-bach"
+        }
+      ],
+      "note": "Foody.vn address: 760 Phạm Văn Bạch, P. 12, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "ha-thanh-quan-bun-dau-met-bun-bo-nam-bo-pham-van-bach-760-pham-van-bach",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Tân Bình than Gò Vấp — exact location unconfirmed"
+    },
+    {
+      "name": "Quán Ăn Năm Gia - Miến Gà",
+      "address": "313 Phan Xích Long",
+      "district": "Phú Nhuận",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-an-nam-gia-mien-ga"
+      ],
+      "dishes": [
+        {
+          "dishId": "mien-ga",
+          "evidence": "Foody.vn listing name “Quán Ăn Năm Gia - Miến Gà” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-an-nam-gia-mien-ga"
+        }
+      ],
+      "note": "Foody.vn address: 313 Phan Xích Long, P. 2, Quận Phú Nhuận, TP. HCM · Foody category: Quán ăn",
+      "id": "quan-an-nam-gia-mien-ga-313-phan-xich-long"
+    },
+    {
+      "name": "Miến Gà Gia Truyền Thiện Chân",
+      "address": "56 Trần Khắc Chân",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/mien-ga-gia-truyen-thien-chan"
+      ],
+      "dishes": [
+        {
+          "dishId": "mien-ga",
+          "evidence": "Foody.vn listing name “Miến Gà Gia Truyền Thiện Chân” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/mien-ga-gia-truyen-thien-chan"
+        }
+      ],
+      "note": "Foody.vn address: 56 Trần Khắc Chân, P. Tân Định, Quận 1, TP. HCM · Foody category: Quán ăn",
+      "id": "mien-ga-gia-truyen-thien-chan-56-tran-khac-chan",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Phú Nhuận than Quận 1 — exact location unconfirmed"
+    },
+    {
+      "name": "Tài Phúc - Phở Miến Gà",
+      "address": "20A Hoàng Hoa Thám",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/tai-phuc-pho-mien-ga"
+      ],
+      "dishes": [
+        {
+          "dishId": "mien-ga",
+          "evidence": "Foody.vn listing name “Tài Phúc - Phở Miến Gà” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/tai-phuc-pho-mien-ga"
+        }
+      ],
+      "note": "Foody.vn address: 20A Hoàng Hoa Thám, P. 12, Quận Tân Bình, TP. HCM · Foody category: Quán ăn",
+      "id": "tai-phuc-pho-mien-ga-20a-hoang-hoa-tham",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Phú Nhuận than Tân Bình — exact location unconfirmed"
+    },
+    {
+      "name": "Phở Gà Dzai Nhân - Phở Gà, Miến Gà & Bún Cá",
+      "address": "35 Đường Số 10",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/pho-ga-dzai-nhan-pho-ga-mien-ga-bun-ca"
+      ],
+      "dishes": [
+        {
+          "dishId": "mien-ga",
+          "evidence": "Foody.vn listing name “Phở Gà Dzai Nhân - Phở Gà, Miến Gà & Bún Cá” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-ga-dzai-nhan-pho-ga-mien-ga-bun-ca"
+        }
+      ],
+      "note": "Foody.vn address: 35 Đường Số 10, Khu Starhill, P. Tân Phú, Quận 7, TP. HCM · Foody category: Quán ăn",
+      "id": "pho-ga-dzai-nhan-pho-ga-mien-ga-bun-ca-35-duong-so-10"
+    },
+    {
+      "name": "Miến Gà Kỳ Đồng 586 - Vạn Kiếp",
+      "address": "36A Vạn Kiếp",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/mien-ga-ky-dong-586-van-kiep"
+      ],
+      "dishes": [
+        {
+          "dishId": "mien-ga",
+          "evidence": "Foody.vn listing name “Miến Gà Kỳ Đồng 586 - Vạn Kiếp” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/mien-ga-ky-dong-586-van-kiep"
+        }
+      ],
+      "note": "Foody.vn address: 36A Vạn Kiếp, P. 3, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "mien-ga-ky-dong-586-van-kiep-36a-van-kiep",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Phú Nhuận than Bình Thạnh — exact location unconfirmed"
+    },
+    {
+      "name": "Mì Vằn Thắn - Tường Huyền",
+      "address": "280 Nguyễn Lương Bằng",
+      "district": "Quận 7",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/mi-van-than-tuong-huyen"
+      ],
+      "dishes": [
+        {
+          "dishId": "mi-van-than",
+          "evidence": "Foody.vn listing name “Mì Vằn Thắn - Tường Huyền” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/mi-van-than-tuong-huyen"
+        }
+      ],
+      "note": "Foody.vn address: 280 Nguyễn Lương Bằng, P. Tân Mỹ, Quận 7, TP. HCM · Foody category: Nhà hàng",
+      "id": "mi-van-than-tuong-huyen-280-nguyen-luong-bang"
+    },
+    {
+      "name": "Bánh Gối Tây Hồ - Nem Lụi & Canh Sủi Cảo",
+      "address": "24 Trần Quang Long",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-goi-tay-ho-nem-lui-canh-sui-cao"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-goi",
+          "evidence": "Foody.vn listing name “Bánh Gối Tây Hồ - Nem Lụi & Canh Sủi Cảo” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-goi-tay-ho-nem-lui-canh-sui-cao"
+        }
+      ],
+      "note": "Foody.vn address: 24 Trần Quang Long, P. 19, Quận Bình Thạnh, TP. HCM · Foody category: Quán ăn",
+      "id": "banh-goi-tay-ho-nem-lui-canh-sui-cao-24-tran-quang-long"
+    },
+    {
+      "name": "Xóm Xèo Ăn Vặt - Nem Chua Rán, Thịt Nướng & Bánh Gối - Nguyễn Thượng Hiền",
+      "address": "273 Nguyễn Thượng Hiền",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/xom-xeo-an-vat-nem-chua-ran-thit-nuong-banh-goi-nguyen-thuong-hien"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-goi",
+          "evidence": "Foody.vn listing name “Xóm Xèo Ăn Vặt - Nem Chua Rán, Thịt Nướng & Bánh Gối - Nguyễn Thượng Hiền” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/xom-xeo-an-vat-nem-chua-ran-thit-nuong-banh-goi-nguyen-thuong-hien"
+        }
+      ],
+      "note": "Foody.vn address: 273 Nguyễn Thượng Hiền, P. 4, Quận 3, TP. HCM · Foody category: Quán ăn",
+      "id": "xom-xeo-an-vat-nem-chua-ran-thit-nuong-banh-goi-nguyen-thuong-hien-273-nguyen-thuong-hien",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Phú Nhuận than Quận 3 — exact location unconfirmed"
+    },
+    {
+      "name": "Bếp Hà Nội - Bánh Gối Hà Nội",
+      "address": "574/1/8 Huỳnh Thị Hai",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/bep-ha-noi-banh-goi-ha-noi"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-goi",
+          "evidence": "Foody.vn listing name “Bếp Hà Nội - Bánh Gối Hà Nội” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/bep-ha-noi-banh-goi-ha-noi"
+        }
+      ],
+      "note": "Foody.vn address: 574/1/8 Huỳnh Thị Hai, P. Tân Chánh Hiệp, Quận 12, TP. HCM · Foody category: Quán ăn",
+      "id": "bep-ha-noi-banh-goi-ha-noi-574-1-8-huynh-thi-hai"
+    },
+    {
+      "name": "Vàng Giòn - Bánh Tôm & Bánh Gối Hà Nội",
+      "address": "71/18 Hoàng Hoa Thám",
+      "district": "Bình Thạnh",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/vang-gion-banh-tom-banh-goi-ha-noi"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-goi",
+          "evidence": "Foody.vn listing name “Vàng Giòn - Bánh Tôm & Bánh Gối Hà Nội” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/vang-gion-banh-tom-banh-goi-ha-noi"
+        }
+      ],
+      "note": "Foody.vn address: 71/18 Hoàng Hoa Thám, P. 6, Quận Bình Thạnh, TP. HCM · Foody category: Ăn vặt/vỉa hè, Quán ăn",
+      "id": "vang-gion-banh-tom-banh-goi-ha-noi-71-18-hoang-hoa-tham",
+      "excluded": "intake CC-FOODY-001: coordinates: street-level pin (house number not located) lies nearer Phú Nhuận than Bình Thạnh — exact location unconfirmed"
+    },
+    {
+      "name": "Ăn Vặt Heo Thỳ - Nem Chua Rán, Bánh Gối & Bò Viên",
+      "address": "1 Đường Số 1",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/an-vat-heo-thy-nem-chua-ran-banh-goi-bo-vien"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-goi",
+          "evidence": "Foody.vn listing name “Ăn Vặt Heo Thỳ - Nem Chua Rán, Bánh Gối & Bò Viên” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/an-vat-heo-thy-nem-chua-ran-banh-goi-bo-vien"
+        }
+      ],
+      "note": "Foody.vn address: Số 1 Đường Số 1, P. Phước Long B, Tp. Thủ Đức, TP. HCM · Foody category: Quán ăn",
+      "id": "an-vat-heo-thy-nem-chua-ran-banh-goi-bo-vien-1-duong-so-1"
+    },
+    {
+      "name": "Cơm Nhà Dâu Tây - Cá Lóc Kho Tiêu & Cá Kèo Kho",
+      "address": "1664/1B Tổ 18 Khu Phố 1",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/com-nha-dau-tay-ca-loc-kho-tieu-ca-keo-kho"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-loc-kho-tieu",
+          "evidence": "Foody.vn listing name “Cơm Nhà Dâu Tây - Cá Lóc Kho Tiêu & Cá Kèo Kho” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/com-nha-dau-tay-ca-loc-kho-tieu-ca-keo-kho"
+        }
+      ],
+      "note": "Foody.vn address: 1664/1B Tổ 18 Khu Phố 1, P. An Phú Đông, Quận 12, TP. HCM · Foody category: Quán ăn",
+      "id": "com-nha-dau-tay-ca-loc-kho-tieu-ca-keo-kho-1664-1b-to-18-khu-pho-1",
+      "excluded": "intake CC-FOODY-001: coordinates: geocoder matched \"Trung tâm Công nghệ Sinh học Thành phố Hồ Chí Minh, 2374, Đỗ Mười, Khu phố 19, Phường Đông Hưng Thuận, Thành phố Hồ Chí Minh, 71508, Việt Nam\", which is not on 1664/1B Tổ 18 Khu Phố 1"
+    },
+    {
+      "name": "Cháo Trắng & Cá Lóc Kho Tiêu",
+      "address": "656 Quang Trung",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/chao-trang-ca-loc-kho-tieu"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-loc-kho-tieu",
+          "evidence": "Foody.vn listing name “Cháo Trắng & Cá Lóc Kho Tiêu” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/chao-trang-ca-loc-kho-tieu"
+        }
+      ],
+      "note": "Foody.vn address: 656 Quang Trung, P. 11, Quận Gò Vấp, TP. HCM · Foody category: Quán ăn",
+      "id": "chao-trang-ca-loc-kho-tieu-656-quang-trung"
+    },
+    {
+      "name": "3 Chìm 7 Nổi - Bánh Trôi Nước Hạt Sen",
+      "address": "14 Nguyễn Văn Bảo",
+      "district": "Gò Vấp",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/3-chim-7-noi-banh-troi-nuoc-hat-sen"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-troi",
+          "evidence": "Foody.vn listing name “3 Chìm 7 Nổi - Bánh Trôi Nước Hạt Sen” (open per its Foody page, checked 2026-11-30).",
+          "url": "https://www.foody.vn/ho-chi-minh/3-chim-7-noi-banh-troi-nuoc-hat-sen"
+        }
+      ],
+      "note": "Foody.vn address: 14 Nguyễn Văn Bảo, Quận Gò Vấp, TP. HCM · Foody category: Ăn vặt/vỉa hè",
+      "id": "3-chim-7-noi-banh-troi-nuoc-hat-sen-14-nguyen-van-bao"
+    }
+  ]
+}

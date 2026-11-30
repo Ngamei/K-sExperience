@@ -29,6 +29,22 @@ spa,facial,Chăm sóc da mặt,Facial,facial,seed-unverified
 spa,manicure,Làm móng tay,Manicure,nails,seed-unverified
 spa,pedicure,Làm móng chân,Pedicure,nails,seed-unverified
 spa,body-scrub,Tẩy tế bào chết toàn thân,Body scrub,body-care,seed-unverified
+beauty,nails-manicure,Làm móng tay,Manicure,nails,seed-unverified
+beauty,nails-pedicure,Làm móng chân,Pedicure,nails,seed-unverified
+beauty,nails-gel-polish,Sơn gel,Gel polish,nails,seed-unverified
+beauty,nails-extensions,Đắp móng / nối móng,Nail extensions,nails,seed-unverified
+beauty,nails-art,Vẽ móng,Nail art,nails,seed-unverified
+beauty,lash-extensions,Nối mi,Eyelash extensions,lash-brow,seed-unverified
+beauty,hair-cut,Cắt tóc,Haircut,hair,seed-unverified
+beauty,hair-colouring,Nhuộm tóc,Hair colouring,hair,seed-unverified
+shopping,ao-dai,Áo dài,Áo dài,fashion,seed-unverified
+shopping,non-la,Nón lá,Conical leaf hat,fashion,seed-unverified
+shopping,son-mai,Tranh sơn mài,Lacquer painting,crafts,seed-unverified
+shopping,gom-viet-nam,Gốm Việt Nam,Vietnamese ceramics,crafts,seed-unverified
+shopping,tranh-dong-ho,Tranh Đông Hồ,Đông Hồ painting,crafts,seed-unverified
+shopping,ca-phe-viet,Cà phê Việt,Vietnamese coffee,food-gifts,seed-unverified
+shopping,tra-sen-lam-qua,Trà sen (làm quà),Lotus tea (to take home),food-gifts,seed-unverified
+shopping,nuoc-mam,Nước mắm,Fish sauce,food-gifts,seed-unverified
 sport,pickleball-court-rental,Thuê sân pickleball,Pickleball court rental,pickleball,seed-unverified
 sport,pickleball-coaching,Học pickleball có huấn luyện viên,Pickleball coaching,pickleball,seed-unverified
 sport,pickleball-social-play,Giao lưu pickleball,Pickleball social play,pickleball,seed-unverified

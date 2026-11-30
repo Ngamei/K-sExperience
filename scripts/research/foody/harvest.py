@@ -84,7 +84,11 @@ REVIEW = {
     "hu-tieu-bo-kho Vinh Ký - Hủ Tiếu & Bò Kho": "sells hủ tiếu and bò kho; hủ tiếu bò kho not named",
     "ca-com-sua-rim-dau-phong Cá Cơm Rim Trang Của Chang - Nguyễn Công Hoan": "cá cơm rim, not cá cơm sữa rim đậu phộng",
     "nem-cho-huyen Nem Chợ Huyện Ôlala - Phước Lộc": "same address as Quán Nem Chợ Huyện - Đặc Sản Bình Định (100A Bạch Đằng)",
+    "pho-chua-lang-son Phở Chua Lạng Sơn - Nguyễn Thiện Thuật": "already in the atlas as pho-chua-thanh-242-101-nguyen-thien-thuat (same address, already linked)",
+    "banh-trang-cuon-thit-heo Bánh Tráng Cuốn Thịt Heo Hoàng Bèo - Tú Xương": "6C Tú Xương is listed in the atlas as Bún bò Huế Út Hưng; which business is there now is unclear",
 }
+# Foody listing name → existing establishment id (same house number + street, same business): the dish link is merged into it.
+MERGE = {"Thăng Long - Bún Chả & Nem Cua Bể": "bun-cha-thang-long-52-duong-so-10"}
 
 
 def norm(s: str) -> str:
@@ -183,6 +187,16 @@ def venue_type(name: str, categories: list) -> str:
     return "eatery"
 
 
+# Former-district names the geocoder knows (scripts/geocode-venue-research.mjs DISTRICTS); others (Quận 2, 9, Củ Chi…) search all HCMC.
+GEO_DISTRICTS = {"Quận 1", "Quận 3", "Quận 4", "Quận 5", "Quận 6", "Quận 7", "Quận 8", "Quận 10", "Quận 11", "Quận 12", "Bình Thạnh", "Phú Nhuận",
+                 "Tân Bình", "Tân Phú", "Gò Vấp", "Bình Tân", "Thủ Đức", "Nhà Bè", "Bình Chánh"}
+
+
+def geo_district(locality: str):
+    d = re.sub(r"^(Quận|Huyện|Tp\.|TP\.)\s+(?=\D)", "", locality.strip())
+    return d if d in GEO_DISTRICTS else None
+
+
 def km(a, b):
     return 6371 * 2 * math.asin(math.sqrt(math.sin(math.radians(b[1] - a[1]) / 2) ** 2 + math.cos(math.radians(a[1])) * math.cos(math.radians(b[1])) * math.sin(math.radians(b[0] - a[0]) / 2) ** 2))
 
@@ -223,9 +237,9 @@ def build(work: str, batch_id: str):
                 if dish_id not in {x["dishId"] for x in v["dishes"]}:
                     v["dishes"].append(ev)
                 kept += 1; brands[brand] = brands.get(brand, 0) + 1; addresses.add(norm(h["address"].split(",")[0])); continue
-            district = re.sub(r"^(Quận|Huyện)\s+", "", facts["locality"] or h["district"]).replace("Tp. Thủ Đức", "Thủ Đức")
+            district = geo_district(facts["locality"] or h["district"])
             full = ", ".join([facts["street"], facts["locality"] or h["district"], "TP. HCM"])
-            v = {"name": facts["name"] or h["name"], "address": street, "district": district, "venueType": venue_type(h["name"], h.get("categories", [])),
+            v = {**({"id": MERGE[h["name"]]} if h["name"] in MERGE else {}), "name": facts["name"] or h["name"], "address": street, **({"district": district} if district else {}), "venueType": venue_type(h["name"], h.get("categories", [])),
                  "sources": [h["url"]], "dishes": [ev], "note": f"Foody.vn address: {full}" + (f" · Foody category: {', '.join(h['categories'])}" if h.get("categories") else "")}
             by_url[h["url"]] = v; venues.append(v); kept += 1
             brands[brand] = brands.get(brand, 0) + 1; addresses.add(norm(h["address"].split(",")[0]))
@@ -235,9 +249,9 @@ def build(work: str, batch_id: str):
     out = os.path.join(ROOT, "research-exchange/inbox", f"{batch_id}.json")
     json.dump(batch, open(out, "w"), ensure_ascii=False, indent=2)
     json.dump(dropped, open(os.path.join(work, "dropped.json"), "w"), ensure_ascii=False, indent=1)
-    for v in venues:  # possible duplicates of existing venues: same street address or shared name words
+    for v in venues:  # possible duplicates of existing venues: same house number + street (intake re-checks with pins)
         for e in existing:
-            if norm(v["address"]) == norm(e["address"].split(",")[0]) or len(set(norm(v["name"]).split()) & set(norm(e["name"]).split()) - {"quan", "banh", "bun", "pho", "com", "mi", "ca", "nha", "hang", "va"}) >= 3:
+            if "id" not in v and norm(v["address"]).replace(" duong ", " ") == norm(e["address"].split(",")[0]).replace(" duong ", " "):
                 print(f"possible duplicate: {v['name']} | {v['address']}  <->  {e['id']} | {e['name']} | {e['address']}")
     covered = {x["dishId"] for v in venues for x in v["dishes"]}
     print(f"✓ {out}: {len(venues)} venues, {sum(len(v['dishes']) for v in venues)} dish links, {len(covered)} dishes covered · dropped {len(dropped)} (see {work}/dropped.json)")

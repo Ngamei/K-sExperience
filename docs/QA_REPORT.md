@@ -1,5 +1,17 @@
 # QA report
 
+## Foody venue import CC-FOODY-001 — D113 (2026-11-30, branch `claude/loving-bohr-8an5xz` from `main` @ `a86cd57`)
+
+| Command | Result |
+| --- | --- |
+| `npm run db:pull -- --check` | 0 differences (no admin-hub work to bring in first) |
+| `npm run intake -- research-exchange/inbox/CC-FOODY-001.json --apply` | 125 accepted (124 new + 1 merge), 43 rejected (location), pins reused from the reviewed dry run |
+| generators (`db:seed-sql`, `data:*`, `exchange:export`) | 181 dishes, 793 restaurants, 805 links; 120/181 dishes with a real HCMC venue; food-coverage reconciled |
+| `npm run qa` | exit 0 — vitest 40 files / 283 tests, e2e 141, e2e-auth 80, e2e-modules 70 |
+
+Test changes: the import filled the dishes some tests used as "no venue" examples. `food-logic.test.ts` now builds its sample-only case; `e2e/screens.spec.ts` picks a dish with no venue and no search term from the data (`dishWithoutVenueOrTerm`); two fictional sample links (Nậm pịa, Pa pỉnh tộp → sample-venue-07) back `sampleOnlyDish()`.
+Known limit: the Foody closed/paused check is implemented but not proven on a closed sample page.
+
 ## Admin hub sync + deploy guard — D112 (2026-11-30, branch `claude/loving-bohr-8an5xz`, merged with `main` @ `4b0a2c1`)
 
 | Command | Result |
