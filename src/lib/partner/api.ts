@@ -79,6 +79,24 @@ export async function acceptInvitation(sb: SupabaseClient, token: string): Promi
   const { data, error } = await sb.rpc("accept_partner_invitation", { token }); fail(error);
   return data as string;
 }
+// ------------------------------------------------------------ team (0023, D102)
+export interface TeamMember { user_id: string; email: string; role: "owner" | "manager"; since: string; is_me: boolean }
+export interface TeamInvite { id: string; email: string; created_at: string; expires_at: string }
+export async function getTeam(sb: SupabaseClient, id: string): Promise<{ members: TeamMember[]; invites: TeamInvite[] }> {
+  const { data, error } = await sb.rpc("partner_team", { est: id }); fail(error);
+  return data as { members: TeamMember[]; invites: TeamInvite[] };
+}
+/** Owner only. Returns the one-time invitation token (single use, 7 days, only for that email). */
+export async function inviteManager(sb: SupabaseClient, id: string, email: string): Promise<string> {
+  const { data, error } = await sb.rpc("invite_partner_manager", { est: id, invite_email: email }); fail(error);
+  return data as string;
+}
+export async function removeManager(sb: SupabaseClient, id: string, userId: string) {
+  const { error } = await sb.rpc("remove_partner_manager", { est: id, member: userId }); fail(error);
+}
+export async function revokeManagerInvite(sb: SupabaseClient, inviteId: string) {
+  const { error } = await sb.rpc("revoke_partner_manager_invite", { inv: inviteId }); fail(error);
+}
 export async function getDraft(sb: SupabaseClient, id: string): Promise<Draft | null> {
   const { data, error } = await sb.from("partner_drafts").select("content,updated_at,updated_by").eq("establishment_id", id).maybeSingle(); fail(error);
   return (data as Draft) ?? null;

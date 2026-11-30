@@ -81,6 +81,13 @@ const en = {
   previewCustomer: "Preview as customer", previewBar: "Preview of your draft · not public", backToEditing: "Back to editing",
   conflict: "Another manager saved this branch at {time}.", loadTheirs: "Load theirs", overwrite: "Overwrite",
   ownership: "Ownership", youAre: "You · {role}", adjustPin: "Adjust map pin", photosLater: "Photos: coming later", fromBusiness: "From the business", settings: "Settings",
+  // D102 team
+  team: "Team", teamBody: "People who can edit and publish this branch. Managers cannot transfer ownership or change the team.",
+  you: "you", pendingInvite: "Invited · expires {date}", cancelInvite: "Cancel invite", removeMember: "Remove",
+  confirmRemove: "Remove {email}? They lose access right away.", inviteManager: "Invite a manager", managerEmail: "Manager's email",
+  createInviteLink: "Create invite link", inviteLinkTitle: "Send this link to {email}",
+  inviteLinkBody: "Copy it now: it is shown only once. Send it by Zalo or email. It works once, for 7 days, only when signed in as {email}.",
+  copyLink: "Copy link", copied: "Copied", done: "Done",
   errors: {
     contact_not_verified: "Verify your email and phone first.", listing_has_owner: "This business already has an owner.",
     too_many_requests: "You have too many open requests.", unknown_listing: "This business cannot be managed.",
@@ -90,6 +97,7 @@ const en = {
     dispute_already_open: "You already have an open request for this business.", already_partner: "You already manage this business.",
     listing_has_no_owner: "This business has no owner yet. Request an invitation instead.",
     not_partner: "You don't manage this business.", not_owner: "Only the owner can do this.", not_allowed: "Not allowed.",
+    already_member: "This person already manages the branch.", bad_email: "Check the email address.", too_many_invites: "Too many open invites. Cancel some first.", not_a_manager: "This person is not a manager.",
     contact_required: "Fill in your name and phone.", bad_details: "Check the phone, email, MST or link format.",
     invalid_content: "Some fields are not valid.", unknown: "Something went wrong. Try again.",
   } as Record<string, string>,
@@ -98,7 +106,7 @@ const en = {
     "page-unhidden": "Your page is visible again", "invitation-request-declined": "Invitation request not approved",
     "dispute-opened": "Someone asked to review ownership", "dispute-more-evidence": "K's needs more evidence",
     "dispute-access-moved": "Access moved to another owner", "dispute-owner-kept": "Ownership review: current owner keeps access",
-    "transfer-declined": "Transfer not approved", "transfer-completed": "Transfer completed", "access-granted": "You now manage this business",
+    "transfer-declined": "Transfer not approved", "transfer-completed": "Transfer completed", "access-granted": "You now manage this business", "manager-removed": "The owner removed you from this business",
   } as Record<string, string>,
   reasonLabel: "Reason",
 };
@@ -182,6 +190,13 @@ const vi: typeof en = {
   previewCustomer: "Xem như khách hàng", previewBar: "Xem trước bản nháp · chưa công khai", backToEditing: "Quay lại chỉnh sửa",
   conflict: "Người quản lý khác đã lưu chi nhánh này lúc {time}.", loadTheirs: "Mở bản của họ", overwrite: "Ghi đè",
   ownership: "Quyền sở hữu", youAre: "Bạn · {role}", adjustPin: "Chỉnh ghim bản đồ", photosLater: "Ảnh: sẽ có sau", fromBusiness: "Từ cơ sở", settings: "Cài đặt",
+  // D102
+  team: "Nhóm quản lý", teamBody: "Những người có thể sửa và đăng trang chi nhánh này. Quản lý không thể chuyển quyền sở hữu hay thay đổi nhóm.",
+  you: "bạn", pendingInvite: "Đã mời · hết hạn {date}", cancelInvite: "Huỷ lời mời", removeMember: "Gỡ",
+  confirmRemove: "Gỡ {email}? Người này mất quyền ngay.", inviteManager: "Mời người quản lý", managerEmail: "Email người quản lý",
+  createInviteLink: "Tạo link mời", inviteLinkTitle: "Gửi link này cho {email}",
+  inviteLinkBody: "Sao chép ngay: link chỉ hiện một lần. Gửi qua Zalo hoặc email. Link dùng được một lần, trong 7 ngày, khi đăng nhập bằng {email}.",
+  copyLink: "Sao chép link", copied: "Đã sao chép", done: "Xong",
   errors: {
     contact_not_verified: "Hãy xác minh email và số điện thoại trước.", listing_has_owner: "Cơ sở này đã có người quản lý.",
     too_many_requests: "Bạn có quá nhiều yêu cầu đang chờ.", unknown_listing: "Không thể quản lý cơ sở này.",
@@ -191,6 +206,7 @@ const vi: typeof en = {
     dispute_already_open: "Bạn đã có yêu cầu đang mở cho cơ sở này.", already_partner: "Bạn đã quản lý cơ sở này.",
     listing_has_no_owner: "Cơ sở chưa có người quản lý. Hãy yêu cầu lời mời.",
     not_partner: "Bạn không quản lý cơ sở này.", not_owner: "Chỉ chủ cơ sở mới làm được việc này.", not_allowed: "Không được phép.",
+    already_member: "Người này đã quản lý chi nhánh.", bad_email: "Kiểm tra lại email.", too_many_invites: "Quá nhiều lời mời đang mở. Hãy huỷ bớt.", not_a_manager: "Người này không phải quản lý.",
     contact_required: "Hãy điền họ tên và số điện thoại.", bad_details: "Kiểm tra lại số điện thoại, email, MST hoặc link.",
     invalid_content: "Một số mục chưa hợp lệ.", unknown: "Có lỗi xảy ra. Hãy thử lại.",
   },
@@ -199,7 +215,7 @@ const vi: typeof en = {
     "page-unhidden": "Trang của bạn đã hiển thị lại", "invitation-request-declined": "Yêu cầu lời mời không được duyệt",
     "dispute-opened": "Có người yêu cầu xem xét quyền quản lý", "dispute-more-evidence": "K’s cần thêm bằng chứng",
     "dispute-access-moved": "Quyền quản lý đã chuyển cho người khác", "dispute-owner-kept": "Xem xét quyền: người đang quản lý giữ quyền",
-    "transfer-declined": "Chuyển quyền không được duyệt", "transfer-completed": "Đã chuyển quyền xong", "access-granted": "Bạn đã có quyền quản lý cơ sở này",
+    "transfer-declined": "Chuyển quyền không được duyệt", "transfer-completed": "Đã chuyển quyền xong", "access-granted": "Bạn đã có quyền quản lý cơ sở này", "manager-removed": "Chủ cơ sở đã gỡ bạn khỏi nhóm quản lý",
   },
   reasonLabel: "Lý do",
 };
