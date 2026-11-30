@@ -13,9 +13,11 @@ const ctx = { availability: real, saved: new Set<string>(), tried: new Set<strin
 
 describe("availability", () => {
   it("sample venues never count unless explicitly included", () => {
-    // banh-flan has only a (fictional) sample venue
-    expect(statusOf(real, "banh-flan")).toBe("none-found");
-    expect(statusOf(withSamples, "banh-flan")).toBe("menu-confirmed");
+    // A dish whose only venue is a (fictional) sample — picked from the data, since real venues keep being added.
+    const sampleOnly = data.dishes.find((d) => !real.linksByDish.get(d.id)?.length && withSamples.linksByDish.get(d.id)?.some((l) => l.isSample && l.status === "menu-confirmed"));
+    expect(sampleOnly, "no dish left whose only venue is a menu-confirmed sample").toBeDefined();
+    expect(statusOf(real, sampleOnly!.id)).toBe("none-found");
+    expect(statusOf(withSamples, sampleOnly!.id)).toBe("menu-confirmed");
     // The sample venue's link is temporarily unavailable; real listed venues outrank it.
     expect(withSamples.linksByDish.get("banh-beo-hue")?.find((l) => l.isSample)?.status).toBe("temporarily-unavailable");
     expect(statusOf(withSamples, "banh-beo-hue")).toBe(statusOf(real, "banh-beo-hue"));

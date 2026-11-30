@@ -203,6 +203,18 @@ Screenshots: `docs/screenshots/settings-admin/after-membership-*.png`, `after-ad
 _Run date: 2026-11-28 (re-run after PO decisions D55–D58: mobile nav, soft meal time, pastel themes, research exchange) · Branch `claude/trusting-clarke-44sf7b` · Environment: Linux cloud container, Node 22.23.5, npm 10.9.9,
 headless Chromium (Playwright 1.63) with SwiftShader WebGL._ The exact commit is the branch head that contains this file.
 
+## 2026-11-30 · CC-PHOTO-01 fix + D79 confirmed
+
+- New `tests/unit/seed-rebuild.test.ts` (seed rebuild keeps every dish id and the size, keeps master dishes byte-for-byte even when a seed row has the same id, refreshes seed dishes).
+- Real run: `npm run data:seed` → "kept 44 master-catalogue dishes unchanged", 181 → 181 dishes, 0 dishes changed (only metadata; reverted to keep the diff focused).
+- `npm run qa` → **exit 0**: vitest 35 files / 253 tests, e2e 139, e2e-auth 68, e2e-modules 66. `npm run test:db` → ALL DB TESTS PASSED (parity 181 / 703 / 658).
+
+## 2026-11-29 · CC-FOOD-013 (toplist.vn venues)
+
+- Intake dry run (after a geocoder re-run) 109 accepted / 47 rejected; `--apply` OK. Venues 544 → 651, links 549 → 658; dishes with an open venue 61 → 75.
+- Test fixes (data-driven): `tests/unit/food-logic.test.ts` and e2e `priority-journey.spec.ts` › "sample venues are opt-in…" used bánh flan as the sample-only dish; bánh flan now has real venues, so both pick a sample-only dish from the data (`sampleOnlyDish` in `e2e/helpers.ts`).
+- `npm run qa` → **exit 0**: vitest 245, e2e 139, e2e-auth 62, e2e-modules 66. `npm run test:db` → ALL DB TESTS PASSED (parity 181 / 703 / 658).
+
 ## 2026-11-29 · Merge PO-GMAPS-003; foodStats closure fix
 
 - Merged `origin/po-gmaps-003` (13 venues, exact pins; one temporarily closed record). Conflicts only in generated files/logs: logs kept both sides, queue entries combined, generated reports and seed rebuilt → 181 dishes, 544 restaurants, 549 links.

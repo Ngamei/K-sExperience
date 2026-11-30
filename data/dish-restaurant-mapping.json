@@ -4480,6 +4480,18 @@
       "lastVerified": "2026-11-27"
     },
     {
+      "dishId": "goi-cuon",
+      "restaurantId": "banh-xeo-rau-rung-pho-thanh-97-duong-41",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 4 Quán gỏi cuốn ngon nhất Quận 4, TP. HCM” includes “Bánh Xèo Rau Rừng Phố Thành” at 97 đường 41, Quận 4, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-4-tp-hcm-56111.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
       "dishId": "banh-khot-vung-tau",
       "restaurantId": "banh-khot-vung-tau-77-21b-77-21b-ho-thi-ky",
       "status": "source-listed",
@@ -4572,6 +4584,18 @@
         "type": "published-source",
         "note": "mia.vn guide “Top 9 quán bánh xèo Thủ Đức thơm ngon, giá bình dân” (2025-04-07) lists Quán Ăn Miền Trung Kim Thoa at 58A Đường 36, Phường Linh Đông, Thành phố Thủ Đức, Thành phố Hồ Chí Minh for this dish. Regional style not confirmed.",
         "url": "https://mia.vn/cam-nang-du-lich/quan-banh-xeo-thu-duc-18184"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "quan-an-mien-trung-kim-thoa-58a-duong-36",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất TP. Thủ Đức, TP. HCM” includes “Quán Ăn Miền Trung Kim Thoa” at 58 Đường 36, Quận Thủ Đức, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm"
       },
       "lastVerified": "2026-11-27"
     },
@@ -5388,6 +5412,1290 @@
         "type": "published-source",
         "note": "mia.vn guide “Điểm danh 6 quán bún thịt nướng ngon trứ danh Sài Gòn” (2024-08-05) lists “Vị Sài Gòn” at Số 157 đường Nguyễn Văn Thủ, phường Đa Kao, quận 1, Thành phố Hồ Chí Minh.; the article is about this dish.",
         "url": "https://mia.vn/cam-nang-du-lich/quan-bun-thit-nuong-sai-gon-16349"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-ga-xoi-mo",
+      "restaurantId": "dua-com-ga-74-nguyen-gia-tri",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 12 Cơm gà xối mỡ ngon nhất tại Sài Gòn” includes “Dứa • Cơm Gà” at 74 Nguyễn Gia Trí, Quận Bình Thạnh, TP. HCM - 028 3535 7994 513 Phan Văn Trị, Quận Gò Vấp, TP. HCM - 028 3636 3156 Email: duacomga@gmail.com.",
+        "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-ga-xoi-mo",
+      "restaurantId": "com-ga-xoi-mo-anh-vy-123-ba-hat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 12 Cơm gà xối mỡ ngon nhất tại Sài Gòn” includes “Cơm Gà Xối Mỡ Ánh Vy” at 123 Bà Hạt, Quận 10, TP. HCM.",
+        "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-ga-xoi-mo",
+      "restaurantId": "com-ga-co-ba-j-98-nguyen-van-nghi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 12 Cơm gà xối mỡ ngon nhất tại Sài Gòn” includes “Cơm Gà Cô Ba J” at 98 Nguyễn Văn Nghi, Quận Gò Vấp, TP. HCM.",
+        "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-ga-xoi-mo",
+      "restaurantId": "com-ga-xoi-mo-tu-kieu-29-dong-den",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 12 Cơm gà xối mỡ ngon nhất tại Sài Gòn” includes “Cơm Gà Xối Mỡ Tư Kiều” at 29 Đồng Đen, Quận Tân Bình, TP.HCM.",
+        "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-ga-xoi-mo",
+      "restaurantId": "com-ga-ba-luan-tam-ky-82-1-chu-van-an",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 12 Cơm gà xối mỡ ngon nhất tại Sài Gòn” includes “Cơm Gà Bà Luận Tam Kỳ” at 82/1 Chu Văn An, Quận Bình Thạnh, TP. HCM.",
+        "url": "https://toplist.vn/top-list/com-ga-xoi-mo-ngon-nhat-tai-sai-gon-30598.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-flan",
+      "restaurantId": "banh-flan-binh-thuan-2-vu-huy-tan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Địa chỉ bán bánh Flan ngon nhất tại Sài Gòn” includes “Bánh Flan Bình Thuận” at 2 Vũ Huy Tấn, Quận Bình Thạnh, TP. HCM Điện thoại: 0946 678 878 Fanpage: https://web.facebook.com/banhflanbinhthuan/.",
+        "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-flan",
+      "restaurantId": "banh-flan-hoa-hao-88-ngo-quyen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Địa chỉ bán bánh Flan ngon nhất tại Sài Gòn” includes “Bánh Flan - Hòa Hảo” at 88 Ngô Quyền, Quận 10, TP. HCM.",
+        "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-flan",
+      "restaurantId": "banh-flan-di-chi-35-8b-so-8",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Địa chỉ bán bánh Flan ngon nhất tại Sài Gòn” includes “Bánh Flan Dì Chi” at 35/8B Đường Số 8, Quận 7, TP. HCM.",
+        "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-flan",
+      "restaurantId": "banh-flan-man-nguyen-92-ba-thang-hai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Địa chỉ bán bánh Flan ngon nhất tại Sài Gòn” includes “Bánh Flan Mận Nguyễn” at 92 Ba Tháng Hai, Quận 10, TP. HCM.",
+        "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-flan",
+      "restaurantId": "quan-banh-flan-quen-ma-la-210-le-quang-sung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Địa chỉ bán bánh Flan ngon nhất tại Sài Gòn” includes “Quân Bánh Flan Quen Mà Lạ” at 210 Lê Quang Sung, Quận 6, TP. HCM.",
+        "url": "https://toplist.vn/top-list/dia-chi-ban-banh-flan-ngon-nhat-tai-sai-gon-18161.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-tam-bi-bac-lieu",
+      "restaurantId": "banh-tam-bi-dong-thap-352-nguyen-trai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Địa chỉ bán bánh tằm bì ngon nhất tại TP. HCM” includes “Bánh tằm bì Đồng Tháp” at 352 Nguyễn Trãi, Phường 8, Quận 5, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/dia-chi-ban-banh-tam-bi-ngon-nhat-tai-tphcm-18220.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-tam-bi-bac-lieu",
+      "restaurantId": "trung-banh-tam-bi-ha-cao-xoi-ga-5-hoang-thieu-hoa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Địa chỉ bán bánh tằm bì ngon nhất tại TP. HCM” includes “Trung - Bánh Tằm Bì, Há Cảo & Xôi Gà” at 5 Hoàng Thiều Hoa, Phường Hiệp Tân, Quận Tân Phú, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/dia-chi-ban-banh-tam-bi-ngon-nhat-tai-tphcm-18220.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-tam-bi-bac-lieu",
+      "restaurantId": "banh-tam-bi-ba-bay-273-nguyen-van-khoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Địa chỉ bán bánh tằm bì ngon nhất tại TP. HCM” includes “Bánh Tằm Bì Bà Bảy” at 273 Đường Nguyễn Văn Khối, Phường 8, Quận Gò Vấp, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/dia-chi-ban-banh-tam-bi-ngon-nhat-tai-tphcm-18220.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-tam-bi-bac-lieu",
+      "restaurantId": "bep-nha-bao-tieu-thu-com-banh-tam-bi-43-dao-cam-moc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Địa chỉ bán bánh tằm bì ngon nhất tại TP. HCM” includes “Bếp Nhà Bao Tiểu Thư - Cơm & Bánh Tằm Bì” at 43 Đào Cam Mộc, Phường 4, Quận 8, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/dia-chi-ban-banh-tam-bi-ngon-nhat-tai-tphcm-18220.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-canh-he-phu-yen",
+      "restaurantId": "banh-canh-he-cha-ca-phu-yen-ut-quyen-437-tran-xuan-soan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán bánh canh hẹ tại TPHCM: ngon & đông khách” includes “Bánh Canh Hẹ Chả Cá Phú Yên - Út Quyên” at 437 Trần Xuân Soạn, Tân Kiểng, Quận 7, HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-banh-canh-he-tai-tphcm-ngon-dong-khach-nhat-66754.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-canh-he-phu-yen",
+      "restaurantId": "he-quan-113-cao-thang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán bánh canh hẹ tại TPHCM: ngon & đông khách” includes “Hẹ Quán” at 113 Cao Thắng, p.10, Quận 10, TPHCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-banh-canh-he-tai-tphcm-ngon-dong-khach-nhat-66754.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-canh-he-phu-yen",
+      "restaurantId": "banh-canh-he-bun-cha-ca-am-thuc-phu-yen-111-diep-minh-chau",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán bánh canh hẹ tại TPHCM: ngon & đông khách” includes “Bánh canh hẹ - Bún chả cá - Ẩm Thực PHÚ YÊN” at 111 Diệp Minh Châu, Tân Sơn Nhì, Tân Phú, Thành phố Hồ Chí Minh. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-banh-canh-he-tai-tphcm-ngon-dong-khach-nhat-66754.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "xiu-mai",
+      "restaurantId": "banh-mi-xiu-mai-79-da-lat-thanh-thai-3-71-10-thanh-thai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán bánh mì xíu mại ngon nhất TP. HCM” includes “Bánh mì xíu mại 79 Đà Lạt - Thành Thái” at 3/71/10 Thành Thái, Quận 10, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-banh-mi-xiu-mai-ngon-nhat-tp-hcm-57627.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "xiu-mai",
+      "restaurantId": "banh-mi-xiu-mai-cham-da-lat-kl-525-hem-525-su-van-hanh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán bánh mì xíu mại ngon nhất TP. HCM” includes “Bánh mì xíu mại chấm Đà Lạt KL” at 525 Hẻm 525 Sư Vạn Hạnh, Quận 10, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-banh-mi-xiu-mai-ngon-nhat-tp-hcm-57627.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-muot-nghe-an",
+      "restaurantId": "quan-banh-muot-nghe-an-tuan-hoa-201-30-nguyen-xi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán bánh mướt Nghệ An ngon nhất TP.HCM” includes “Quán bánh mướt Nghệ An - Tuấn Hoa” at 201/30 Nguyễn Xí, F.26, Q. Bình Thạnh, TPHCM.",
+        "url": "https://toplist.vn/top-list/quan-banh-muot-nghe-an-ngon-nhat-tphcm-66287.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-muot-nghe-an",
+      "restaurantId": "banh-muot-nghe-an-kien-loan-75-5-nguyen-tu-gian",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán bánh mướt Nghệ An ngon nhất TP.HCM” includes “Bánh Mướt Nghệ An Kiên Loan” at 75/5 Nguyễn Tư Giản, p12, Gò vấp, TPHCM.",
+        "url": "https://toplist.vn/top-list/quan-banh-muot-nghe-an-ngon-nhat-tphcm-66287.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "banh-muot-nghe-an",
+      "restaurantId": "hoai-banh-muot-xao-long-nghe-an-48-11-truong-phuoc-phan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán bánh mướt Nghệ An ngon nhất TP.HCM” includes “Hoài - Bánh Mướt Xáo Lòng Nghệ An” at 48/11 Trương Phước Phan, P. Bình Trị Đông, Bình Tân, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-banh-muot-nghe-an-ngon-nhat-tphcm-66287.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "banh-mi-chao-anh-map-93-mac-thi-buoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Quán bò kho ngon ở Quận 1, TP. HCM” includes “Bánh Mì Chảo Anh Mập” at 93 Mạc Thị Bưởi, Quận 1, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "diem-tam-134-144-ky-con",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Quán bò kho ngon ở Quận 1, TP. HCM” includes “Điểm Tâm 134” at 144 Ký Con, Quận 1, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "bo-kho-ti-ti-353-37-pham-ngu-lao",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Quán bò kho ngon ở Quận 1, TP. HCM” includes “Bò Kho Ti Ti” at 353/37 Phạm Ngũ Lão, Quận 1, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "bo-kho-ong-ba-gia-84-34-bui-vien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Quán bò kho ngon ở Quận 1, TP. HCM” includes “Bò Kho Ông Bà Già” at 84/34 Bùi Viện, Quận 1, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Quán bò kho ngon ở Quận 1, TP. HCM” includes “Hủ Tiếu Mì Bò Viên, Bò Kho 158 Nguyễn Công Trứ” at 158 Nguyễn Công Trứ, Quận 1, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-1-tphcm-40120.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "quan-mi-ca-bo-kho-nguyen-tieu-la-272-42-nguyen-tieu-la",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán bò kho ngon ở Quận 10, TP. HCM” includes “Quán mì cá - bò kho Nguyễn Tiểu La” at 272/42 Nguyễn Tiểu La, Quận 10, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-10-tphcm-40129.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "bo-kho-di-ut-an-do-5-194-vo-van-tan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán bò kho ngon ở Quận 3, TP. HCM” includes “Bò kho Dì Út Ấn Độ” at 5/194 Võ Văn Tần, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-3-tphcm-40126.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "chi-le-bun-bo-mi-quang-bo-kho-108-rach-bung-binh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán bò kho ngon ở Quận 3, TP. HCM” includes “Chị Lệ - Bún Bò, Mì Quảng & Bò Kho” at 108 Rạch Bùng Binh, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-3-tphcm-40126.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "pho-bo-kho-nam-ky-khoi-nghia-384-22-nam-ky-khoi-nghia",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán bò kho ngon ở Quận 3, TP. HCM” includes “Phở & Bò Kho - Nam Kỳ Khởi Nghĩa” at 384/22 Nam Kỳ Khởi Nghĩa, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-3-tphcm-40126.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "lau-bo-kho-campuchia-vuon-chuoi-128-vuon-chuoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán bò kho ngon ở Quận 3, TP. HCM” includes “Lẩu Bò Kho Campuchia - Vườn Chuối” at 128 Vườn Chuối, Phường 4, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-3-tphcm-40126.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "thanh-tam-ky-bo-kho-hu-tieu-mi-51-tran-huu-trang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Quán bò kho ngon nhất Quận Phú Nhuận, TP. HCM” includes “Thanh Tâm Ký - Bò Kho & Hủ Tiếu Mì” at 51 Trần Hữu Trang, Quận Phú Nhuận, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "phung-ky-mi-gia-224-huynh-van-banh-224-huynh-van-banh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Quán bò kho ngon nhất Quận Phú Nhuận, TP. HCM” includes “Phụng Ký Mì Gia 224 - Huỳnh Văn Bánh” at 224 Huỳnh Văn Bánh, Quận Phú Nhuận, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "pho-86-pho-bo-bo-kho-5-thich-quang-duc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Quán bò kho ngon nhất Quận Phú Nhuận, TP. HCM” includes “Phở 86 - Phở Bò & Bò Kho” at 5 Thích Quảng Đức, Quận Phú Nhuận, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "moc-quan-bo-kho-bun-moc-18-ho-bieu-chanh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Quán bò kho ngon nhất Quận Phú Nhuận, TP. HCM” includes “Mộc Quán - Bò Kho & Bún Mọc” at 18 Hồ Biểu Chánh, Quận Phú Nhuận, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "mi-quang-bo-kho-67-dang-van-ngu-67-dang-van-ngu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Quán bò kho ngon nhất Quận Phú Nhuận, TP. HCM” includes “Mì Quảng & Bò Kho 67 - Đặng Văn Ngữ” at 67 Đặng Văn Ngữ, Quận Phú Nhuận, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "hu-tiu-bo-kho-525-2-huynh-van-banh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Quán bò kho ngon nhất Quận Phú Nhuận, TP. HCM” includes “Hủ Tíu Bò Kho” at 525/2 Huỳnh Văn Bánh, Quận Phú Nhuận, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "hu-tieu-bo-vien-phuoc-ky-91-10-9-nguyen-trong-tuyen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Quán bò kho ngon nhất Quận Phú Nhuận, TP. HCM” includes “Hủ Tiếu Bò Viên Phước Ký” at 91/10/9 Nguyễn Trọng Tuyển, Quận Phú Nhuận, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "bun-bo-hue-song-huong-bun-bo-ngon-phu-nhuan-225-nguyen-trong-tuyen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Quán bò kho ngon nhất Quận Phú Nhuận, TP. HCM” includes “Bún Bò Huế Sông Hương | Bún Bò Ngon Phú Nhuận” at 225 Nguyễn Trọng Tuyển, Quận Phú Nhuận, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "hu-tieu-bo-vien-a-kem-474b-huynh-van-banh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 10 Quán bò kho ngon nhất Quận Phú Nhuận, TP. HCM” includes “Hủ Tiếu Bò Viên A Kẽm” at 474B Huỳnh Văn Bánh, Quận Phú Nhuận, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-phu-nhuan-tphcm-40130.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "bun-bo-bo-kho-co-sen-204-22-bui-thi-xuan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 4 Quán bò kho ngon ở Quận Tân Bình, TP. HCM” includes “Bún Bò & Bò Kho Cô Sen” at 204/22 Bùi Thị Xuân, Quận Tân Bình, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-tan-binh-tphcm-40131.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "bo-bit-tet-pho-bo-kho-83-bau-cat-2",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 4 Quán bò kho ngon ở Quận Tân Bình, TP. HCM” includes “Bò Bít Tết Phố Bò Kho” at 83 Bàu Cát 2, Quận Tân Bình, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-tan-binh-tphcm-40131.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "bun-bo-bo-kho-dong-den-31-dong-den",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 4 Quán bò kho ngon ở Quận Tân Bình, TP. HCM” includes “Bún Bò & Bò Kho Đồng Đen” at 31 Đồng Đen, Quận Tân Bình, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-bo-kho-ngon-o-quan-tan-binh-tphcm-40131.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-loc-nuong-trui",
+      "restaurantId": "ca-loc-nuong-tu-map-33-hem-440-thong-nhat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán cá lóc nướng ngon nhất TP. HCM” includes “Cá lóc nướng Tư Mâp” at 33 Hẻm 440 Thống Nhất, Quận Gò Vấp, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-ca-loc-nuong-ngon-nhat-tp-hcm-57978.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-loc-nuong-trui",
+      "restaurantId": "ca-loc-nuong-467-8-le-dai-hanh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán cá lóc nướng ngon nhất TP. HCM” includes “Cá Lóc Nướng 467” at 8 Lê Đại Hành, Quận 11, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-ca-loc-nuong-ngon-nhat-tp-hcm-57978.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-loc-nuong-trui",
+      "restaurantId": "quan-tai-map-ca-loc-nuong-15-nguyen-van-khoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán cá lóc nướng ngon nhất TP. HCM” includes “Quán Tài Mập Cá lóc nướng” at 15 Nguyễn Văn Khối, Quận Gò Vấp, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-ca-loc-nuong-ngon-nhat-tp-hcm-57978.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "ca-loc-nuong-trui",
+      "restaurantId": "ca-loc-nuong-tay-nam-3-71-4-thanh-thai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán cá lóc nướng ngon nhất TP. HCM” includes “Cá Lóc Nướng Tây Nam” at 3/71/4 Thành Thái, Quận 10, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-ca-loc-nuong-ngon-nhat-tp-hcm-57978.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "chao-luon-nghe-an",
+      "restaurantId": "chao-luon-tri-nhan-73-nguyen-minh-hoang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán cháo lươn ngon nhất TPHCM” includes “Cháo lươn Trí Nhân” at 73 Nguyễn Minh Hoàng, Phường 12, Quận Tân Bình, TPHCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "chao-luon-nghe-an",
+      "restaurantId": "chao-luon-xu-nghe-quan-hao-rau-214-man-thien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán cháo lươn ngon nhất TPHCM” includes “Cháo lươn xứ nghệ - Quán Hảo Râu” at 214 Man Thiện, Phường Tân Phú, Thủ Đức, TPHCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "chao-luon-nghe-an",
+      "restaurantId": "cay-sung-quan-16-thong-nhat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán cháo lươn ngon nhất TPHCM” includes “Cây Sung Quán” at 16 Thống Nhất, Bình Thọ, Thủ Đức, Hồ Chí Minh. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "chao-luon-nghe-an",
+      "restaurantId": "ruong-quan-luon-dong-xu-nghe-3-5-duong-duc-hien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán cháo lươn ngon nhất TPHCM” includes “Ruộng Quán - Lươn đồng Xứ Nghệ” at 3-5 Dương Đức Hiền, Tây Thạnh, Tân Phú, TPHCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "chao-luon-nghe-an",
+      "restaurantId": "luon-cay-thang-troc-27-nguyen-van-mai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán cháo lươn ngon nhất TPHCM” includes “Lươn cay Thắng Trọc” at 27 Nguyễn Văn Mại, Phường 4, Tân Bình, Hồ Chí Minh. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "chao-luon-nghe-an",
+      "restaurantId": "quan-dac-san-luon-xu-nghe-co-ha-215-hung-vuong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 9 Quán cháo lươn ngon nhất TPHCM” includes “Quán Đặc Sản Lươn Xứ Nghệ - Cô Hà” at 215 Hùng Vương, Phường 9, Quận 5, Hồ Chí Minh. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-chao-luon-ngon-nhat-tphcm-66288.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-lam-ga-nuong-tay-nguyen",
+      "restaurantId": "ga-nuong-com-lam-sai-gon-234-55-61-le-duc-tho",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gà nướng cơm lam ngon nhất TP. HCM” includes “Gà nướng cơm lam Sài Gòn” at 234/55/61 Lê Đức Thọ, Quận Gò Vấp, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-lam-ga-nuong-tay-nguyen",
+      "restaurantId": "ga-kung-fu-117-5-33-tran-van-khe",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gà nướng cơm lam ngon nhất TP. HCM” includes “Gà Kung Fu” at 117/5/33 Trần Văn Khê, Quận Bình Thạnh, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-lam-ga-nuong-tay-nguyen",
+      "restaurantId": "ga-nuong-bao-linh-sai-gon-1091-hau-giang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gà nướng cơm lam ngon nhất TP. HCM” includes “Gà Nướng Bảo Linh Sài Gòn” at 1091 Hậu Giang, Quận 6, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-lam-ga-nuong-tay-nguyen",
+      "restaurantId": "ga-nuong-com-lam-tay-nguyen-133-nguyen-sy-sach",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gà nướng cơm lam ngon nhất TP. HCM” includes “Gà nướng, cơm lam - Tây Nguyên” at 133 Nguyễn Sỹ Sách, Quận Tân Bình, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "com-lam-ga-nuong-tay-nguyen",
+      "restaurantId": "ga-baby-139-19-dang-van-bi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gà nướng cơm lam ngon nhất TP. HCM” includes “Gà Baby” at 139/19 Đặng Văn Bi, TP. Thủ Đức, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-ga-nuong-com-lam-ngon-nhat-tp-hcm-57620.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-ca-trich-phu-quoc",
+      "restaurantId": "goi-ca-trich-phu-quoc-hcm-139-10b-phan-dang-luu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cá trích ngon nhất TP. HCM” includes “Gỏi Cá Trích Phú Quốc HCM” at 139/10B Phan Đăng Lưu, Quận Phú Nhuận, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-ca-trich-phu-quoc",
+      "restaurantId": "goi-ca-trich-phu-quoc-79-35-1-le-hoang-phai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cá trích ngon nhất TP. HCM” includes “Gỏi cá trích Phú Quốc” at 79/35/1 Lê Hoàng Phái, Quận Gò Vấp, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-ca-trich-phu-quoc",
+      "restaurantId": "quan-goi-ca-anh-khoi-sai-gon-178-2-so-8",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cá trích ngon nhất TP. HCM” includes “Quán Gỏi Cá Anh Khôi Sài Gòn” at 178/2 Đường Số 8, Quận Gò Vấp, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-ca-trich-phu-quoc",
+      "restaurantId": "goi-ca-trich-phu-quoc-quan-qui-qui-20-24-bo-bao-1",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cá trích ngon nhất TP. HCM” includes “Gỏi Cá Trích Phú Quốc (Quán Quí Quí)” at 20/24 Bờ Bao 1, Quận Tân Phú, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-ca-trich-phu-quoc",
+      "restaurantId": "goi-ca-trich-trinh-dang-36-tay-thanh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cá trích ngon nhất TP. HCM” includes “Gỏi cá trích Trinh Đặng” at 36 Tây Thạnh, Quận Tân Phú, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-goi-ca-trich-ngon-nhat-tp-hcm-57975.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-minh-84-32-bui-vien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 4 Quán gỏi cuốn ngon nhất Quận 1, TP. HCM” includes “Gỏi Cuốn Minh” at 84/32 Bùi Viện, Quận 1, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-1-tp-hcm-56105.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-lien-78-nguyen-cong-tru",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 4 Quán gỏi cuốn ngon nhất Quận 1, TP. HCM” includes “Gỏi Cuốn Liên” at 78 Nguyễn Công Trứ, Quận 1, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-1-tp-hcm-56105.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "quan-chay-thien-truc-140a-binh-thoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất Quận 11, TP. HCM” includes “Quán chay Thiên Trúc” at 140A Bình Thới, Quận 11, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "am-thuc-chay-hue-phat-330-lanh-binh-thang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất Quận 11, TP. HCM” includes “Ẩm Thực Chay Huệ Phát” at 330 Lãnh Binh Thăng, Quận 11, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-co-loan-57-3-doi-cung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất Quận 11, TP. HCM” includes “Gỏi cuốn Cô Loan” at 57/3 Đội Cung, Quận 11, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "co-tuyet-hu-tieu-goi-cuon-chay-333a-han-hai-nguyen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất Quận 11, TP. HCM” includes “Cô Tuyết - Hủ tiếu & Gỏi cuốn chay” at 333A Hàn Hải Nguyên, Quận 11, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-co-hue-hoa-binh-94-6-hoa-binh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất Quận 11, TP. HCM” includes “Gỏi cuốn Cô Huệ - Hòa Bình” at 94/6 Hòa Bình, Quận 11, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "quan-chay-the-rice-44k-nguyen-thi-dang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 Quán gỏi cuốn ngon nhất Quận 12, TP. HCM” includes “Quán Chay The Rice” at 44K Nguyễn Thị Đặng, Quận 12, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-12-tp-hcm-56121.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "bep-cuon-sai-gon-76-vo-van-tan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận 3, TP. HCM” includes “Bếp Cuốn Sài Gòn” at 76 Võ Văn Tần, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-le-van-sy-359-le-van-sy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận 3, TP. HCM” includes “Gỏi Cuốn Lê Văn Sỹ” at 359 Lê Văn Sỹ, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-ma-toi-221-19-vo-van-tan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận 3, TP. HCM” includes “Gỏi cuốn Mạ Tôi” at 221/19 Võ Văn Tần, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-1102-truong-sa-1102-truong-sa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận 3, TP. HCM” includes “Gỏi Cuốn 1102 Trường Sa” at 1102 Trường Sa, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-bep-nha-258-tran-van-dang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận 3, TP. HCM” includes “Gỏi Cuốn Bếp Nhà” at 258 Trần Văn Đang, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-com-bo-ca-vien-2-chi-em-1013-hoang-sa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận 3, TP. HCM” includes “Gỏi cuốn cơm bò cá viên 2 Chị Em” at 1013 Hoàng Sa, Quận 3, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-3-tp-hcm-56107.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-ca-trich-cuon-co-tu-dac-san-phu-quoc-236-238-ton-dan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 4 Quán gỏi cuốn ngon nhất Quận 4, TP. HCM” includes “Gỏi Cá Trích Cuốn - Cô Tư Đặc Sản Phú Quốc” at 236-238 Tôn Đản, Quận 4, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-4-tp-hcm-56111.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "nem-nuong-nha-trang-co-diep-khanh-hoi-216-khanh-hoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 4 Quán gỏi cuốn ngon nhất Quận 4, TP. HCM” includes “Nem Nướng Nha Trang Cô Điệp Khánh Hội” at 216 Khánh Hội, Quận 4, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-4-tp-hcm-56111.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "thien-an-goi-cuon-bo-bia-5-3a-pham-hung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất Quận 8, TP. HCM” includes “Thiên Ân - Gỏi Cuốn & Bò Bía” at 5/3A Phạm Hùng, Quận 8, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-8-tp-hcm-56155.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "quan-chay-di-bay-lo-do-3a-bui-minh-truc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất Quận 8, TP. HCM” includes “Quán Chay Dì Bảy Lộ Đỏ” at 3A Bùi Minh Trực, Quận 8, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-8-tp-hcm-56155.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-chi-linh-22-nguyen-che-nghia",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất Quận 8, TP. HCM” includes “Gỏi Cuốn Chị Linh” at 22 Nguyễn Chế Nghĩa, Quận 8, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-8-tp-hcm-56155.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-long-hoang-ky-416-nguyen-xi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận Bình Thạnh, TP. HCM” includes “Gỏi Cuốn Long Hoàng Ký” at 416 Nguyễn Xí, Quận Bình Thạnh, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-binh-thanh-tp-hcm-56110.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-nhi-137-quoc-lo-13",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận Bình Thạnh, TP. HCM” includes “Gỏi Cuốn Nhi” at 137 Quốc Lộ 13, Quận Bình Thạnh, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-binh-thanh-tp-hcm-56110.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-chi-thu-183-1-no-trang-long",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận Bình Thạnh, TP. HCM” includes “Gỏi Cuốn Chị Thư” at 183/1 Nơ Trang Long, Quận Bình Thạnh, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-binh-thanh-tp-hcm-56110.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-co-chi-148-le-quang-dinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận Bình Thạnh, TP. HCM” includes “Gỏi Cuốn Cô Chi” at 148 Lê Quang Định, Quận Bình Thạnh, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-binh-thanh-tp-hcm-56110.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "an-vat-bo-bia-hai-ngan-1414-6-le-duc-tho",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận Gò Vấp, TP. HCM” includes “Ăn Vặt Bò Bía Hai Ngàn” at 1414/6 Lê Đức Thọ , Quận Gò Vấp, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "hu-tiu-chay-cay-de-quang-trung-449-quang-trung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận Gò Vấp, TP. HCM” includes “Hủ Tíu Chay Cây Đề Quang Trung” at 449 Quang Trung, Quận Gò Vấp, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "bun-thit-nuong-goi-cuon-bi-cuon-91-nguyen-van-nghi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận Gò Vấp, TP. HCM” includes “Bún Thịt Nướng, Gỏi Cuốn, Bì Cuốn” at 91 Nguyễn Văn Nghi, Quận Gò Vấp, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-chi-lien-67-bui-quang-la",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 7 Quán gỏi cuốn ngon nhất Quận Gò Vấp, TP. HCM” includes “Gỏi Cuốn Chị Liên” at 67 Bùi Quang Là, Quận Gò Vấp, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "banh-xeo-banh-khot-goi-cuon-y-lan-88-88-y-lan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gỏi cuốn ngon nhất Quận Tân Phú, TP. HCM” includes “Bánh Xèo - Bánh Khọt - Gỏi Cuốn Ỷ Lan 88” at 88 Ỷ Lan, Phường Hiệp Tân, Quận Tân Phú, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "banh-xeo-goi-cuon-khuong-viet-91-khuong-viet",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gỏi cuốn ngon nhất Quận Tân Phú, TP. HCM” includes “Bánh xèo, gỏi cuốn Khuông Việt” at 91 Khuông Việt, Phường Phú Trung, Quận Tân Phú, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "hu-tieu-chay-cay-de-01-diep-minh-chau",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gỏi cuốn ngon nhất Quận Tân Phú, TP. HCM” includes “Hủ tiếu chay Cây Đề” at 01 Diệp Minh Châu, Phường Tân Sơn Nhì, Quận Tân Phú, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "quan-hong-89-duong-khue",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gỏi cuốn ngon nhất Quận Tân Phú, TP. HCM” includes “Quán Hồng” at 89 Dương Khuê, Phú Thạnh, Quận Tân Phú, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "quan-bibo-34-nguyen-thai-hoc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 5 Quán gỏi cuốn ngon nhất Quận Tân Phú, TP. HCM” includes “Quán Bibo” at 34 Nguyễn Thái Học, Tân Thành, Quận Tân Phú, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-thanh-thao-147-147-hiep-binh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất TP. Thủ Đức, TP. HCM” includes “Gỏi Cuốn Thanh Thảo 147” at 147 Hiệp Bình, TP. Thủ Đức, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-co-lieu-16-duong-so-8",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất TP. Thủ Đức, TP. HCM” includes “Gỏi cuốn Cô Liễu” at 16 Đường số 8, TP. Thủ Đức, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-nguyen-huu-huan-32-chu-manh-trinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất TP. Thủ Đức, TP. HCM” includes “Gỏi cuốn Nguyễn Hữu Huân” at 32 Chu Mạnh Trinh, TP. Thủ Đức, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-kim-ngan-31-1b-so-9",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất TP. Thủ Đức, TP. HCM” includes “Gỏi Cuốn Kim Ngân” at 31/1B Đường Số 9, TP. Thủ Đức, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "goi-cuon-bun-bo-19-truong-van-ngu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất TP. Thủ Đức, TP. HCM” includes “Gỏi cuốn - Bún bò” at 19 Trương Văn Ngư, TP. HCM Thủ Đức, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "quan-an-binh-dinh-140-linh-dong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán gỏi cuốn ngon nhất TP. Thủ Đức, TP. HCM” includes “Quán ăn Bình Định” at 140 Linh Đông, TP. Thủ Đức, TP. HCM.",
+        "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-tp-thu-duc-tp-hcm-56106.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "kem-bo-da-lat",
+      "restaurantId": "tiem-cafe-che-kem-bo-nha-cam-33-quang-trung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán kem bơ được yêu thích nhất TP. HCM” includes “Tiệm Cafe - Chè - Kem Bơ Nhà Cam” at 33 Quang Trung, Quận 9, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "kem-bo-da-lat",
+      "restaurantId": "kem-bo-nang-zoe-92a-truong-sa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán kem bơ được yêu thích nhất TP. HCM” includes “Kem Bơ Nàng Zoe” at 92A Trương Sa, Quận Bình Thạnh, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "kem-bo-da-lat",
+      "restaurantId": "kem-bo-sau-rieng-bi-do-tho-ngoc-xinh-xinh-56-nguyen-duc-canh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán kem bơ được yêu thích nhất TP. HCM” includes “Kem Bơ Sầu Riêng Bí Đỏ Thỏ Ngọc Xinh Xinh” at 56 Nguyễn Đức Cảnh, Quận 7, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "kem-bo-da-lat",
+      "restaurantId": "kem-bo-sau-rieng-5-duong-so-10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 8 Quán kem bơ được yêu thích nhất TP. HCM” includes “Kem Bơ Sầu Riêng” at 5 Đường số 10, Quận 6, TP. HCM. Regional style not confirmed.",
+        "url": "https://toplist.vn/top-list/quan-kem-bo-duoc-yeu-thich-nhat-tp-hcm-56289.htm"
+      },
+      "lastVerified": "2026-11-27"
+    },
+    {
+      "dishId": "mat-ca-ngu-dai-duong",
+      "restaurantId": "quan-xu-nau-78-117-tay-thanh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "toplist.vn list “Top 6 quán mắt cá ngừ đại dương HCM ngon, đông khách” includes “Top 2: Quán Xứ Nẫu 78” at 117 Đường Tây Thạnh, Phường Tây Thạnh, Quận Tân Phú, TP.HCM..",
+        "url": "https://toplist.vn/top-list/quan-mat-ca-ngu-dai-duong-hcm-ngon-dong-khach-67236.htm"
       },
       "lastVerified": "2026-11-27"
     },

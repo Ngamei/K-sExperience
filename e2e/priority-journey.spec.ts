@@ -3,7 +3,7 @@
  * Explore Vietnam → filter by region and Savory/Sweet/Snack → dish detail → HCMC-only availability → Settings.
  */
 import { expect, test } from "@playwright/test";
-import { dishWithoutVenue, enableSamples, isMobile, visible, waitForIdle, waitForMap } from "./helpers";
+import { dishWithoutVenue, enableSamples, sampleOnlyDish, isMobile, visible, waitForIdle, waitForMap } from "./helpers";
 
 test("priority journey: explore → region + category → dish → HCMC availability → settings", async ({ page }) => {
   // The culinary map is the home page.
@@ -58,11 +58,12 @@ test("priority journey: explore → region + category → dish → HCMC availabi
 });
 
 test("sample venues are opt-in, always labelled, and never verified-real", async ({ page }) => {
-  // Bánh flan has no real venue yet, only a fictional sample one.
-  await page.goto("/dishes/banh-flan/");
+  // A dish with no real venue yet, only a fictional sample one (picked from the data).
+  const { id } = sampleOnlyDish();
+  await page.goto(`/dishes/${id}/`);
   await expect(page.getByTestId("hcmc-block")).toContainText("No verified HCMC establishment found");
   await enableSamples(page);
-  await page.goto("/dishes/banh-flan/");
+  await page.goto(`/dishes/${id}/`);
   const samples = page.getByTestId("sample-venues");
   await expect(samples).toBeVisible();
   await expect(samples.getByTestId("sample-badge").first()).toBeVisible();

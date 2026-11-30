@@ -73,3 +73,21 @@ export function mergeCatalogues(
   for (const e of existing) if (!touched.has(e.id)) report.keptNotInImport.push(e.id);
   return { dishes: [...result.values()], report };
 }
+
+/**
+ * CC-PHOTO-01 — rebuild the seed part of the catalogue without losing master-catalogue dishes.
+ * Seed dishes are replaced by the fresh seed rows (same order); every non-seed dish (master imports, PO corrections)
+ * is kept exactly as it is, even when a seed row has the same id; seed rows for new ids are appended.
+ */
+export function rebuildSeedKeepingMaster(existing: Dish[], seed: Dish[]): Dish[] {
+  const seedById = new Map(seed.map((d) => [d.id, d]));
+  const out: Dish[] = [];
+  const placed = new Set<string>();
+  for (const e of existing) {
+    if (e.dataset !== "seed") { out.push(e); placed.add(e.id); continue; }
+    const s = seedById.get(e.id);
+    if (s) { out.push(s); placed.add(e.id); }
+  }
+  for (const s of seed) if (!placed.has(s.id)) out.push(s);
+  return out;
+}
