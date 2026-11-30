@@ -326,26 +326,39 @@ export const EXPERIENCES: ExperienceModule[] = [
     passport: { name: { en: "Beauty Passport", vi: "Hộ chiếu làm đẹp" }, summary: { en: "Services tried · salons visited", vi: "Dịch vụ đã thử · tiệm đã ghé" } },
   },
   {
+    // D110 (PO 2026-11-30 "build other experience module as well if it missing"): built as an open pilot like Nail &
+    // beauty — Vietnamese-made things to buy, each from a published reference; no researched stores yet (none invented).
     id: "shopping", labelKey: "exp.shopping", name: { en: "Shopping", vi: "Mua sắm" }, status: "coming-soon", icon: "bag",
-    implemented: false, featureFlag: null, accent: "#8A4954", basePath: "/shopping/",
+    implemented: true, featureFlag: "NEXT_PUBLIC_FEATURE_SHOPPING", enabledByDefault: true, accent: "#8A4954", basePath: "/shopping/",
     navLabels: nav({ en: "Shopping Map", vi: "Bản đồ mua sắm" }, { en: "Shopping Catalogue", vi: "Danh mục mua sắm" }, { en: "Shopping Passport", vi: "Hộ chiếu mua sắm" }),
     navShort: SHORT,
     routes: routesFor("/shopping/"),
-    searchable: ["nameVi", "nameEn", "altNames"],
-    attributes: [],
-    establishmentAttributes: [],
-    catalogue: { cardAttributes: [], sorts: ["name"] },
-    detailSections: [OFFERINGS_SECTION({ en: "Where to find it in Ho Chi Minh City", vi: "Tìm ở đâu tại TP.HCM" })],
-    offerings: [],
+    searchable: ["nameVi", "nameEn", "altNames", "description"],
+    attributes: [
+      { id: "productType", label: { en: "What it is", vi: "Là gì" }, kind: "text" },
+      { id: "madeIn", label: { en: "Traditionally from", vi: "Xuất xứ truyền thống" }, kind: "text" },
+    ],
+    establishmentAttributes: [
+      { id: "storeTypes", label: { en: "Store type", vi: "Loại cửa hàng" }, kind: "list", filterable: true, options: [o("market", "Market", "Chợ"), o("boutique", "Boutique", "Cửa hàng thời trang"), o("craft-shop", "Craft shop", "Cửa hàng thủ công"), o("speciality-food", "Speciality food", "Đặc sản")] },
+    ],
+    catalogue: { cardAttributes: ["productType"], sorts: ["name", "availability"] },
+    detailSections: [
+      { id: "product", title: { en: "About it", vi: "Giới thiệu" }, attributes: ["productType", "madeIn"] },
+      OFFERINGS_SECTION({ en: "Where to find it in Ho Chi Minh City", vi: "Tìm ở đâu tại TP.HCM" }),
+    ],
+    offerings: [{ en: "Products", vi: "Sản phẩm" }],
     terms: {
       item: { en: "product", vi: "sản phẩm" }, items: { en: "products", vi: "sản phẩm" }, establishment: { en: "store", vi: "cửa hàng" }, establishments: { en: "stores", vi: "cửa hàng" },
-      findIn: { en: "Where to find it in Ho Chi Minh City", vi: "Tìm ở đâu tại TP.HCM" }, completed: { en: "Discovered", vi: "Đã khám phá" }, note: { en: "Personal note", vi: "Ghi chú cá nhân" },
+      findIn: { en: "Where to find it in Ho Chi Minh City", vi: "Tìm ở đâu tại TP.HCM" }, completed: { en: "Bought", vi: "Đã mua" }, note: { en: "Personal note", vi: "Ghi chú cá nhân" },
     },
     map: { layers: ["hcmc-establishments"] },
-    categories: [],
+    categories: [
+      { id: "fashion", name: { en: "Fashion & textiles", vi: "Thời trang & vải" } }, { id: "crafts", name: { en: "Crafts & art", vi: "Thủ công & nghệ thuật" } },
+      { id: "food-gifts", name: { en: "Food gifts", vi: "Đặc sản làm quà" } },
+    ],
     filters: SHARED_FILTERS,
     pricingUnits: ["item"],
-    passport: { name: { en: "Shopping Passport", vi: "Hộ chiếu mua sắm" }, summary: { en: "Stores discovered", vi: "Cửa hàng đã khám phá" } },
+    passport: { name: { en: "Shopping Passport", vi: "Hộ chiếu mua sắm" }, summary: { en: "Things bought · stores visited", vi: "Đã mua · cửa hàng đã ghé" } },
   },
   {
     id: "sport", labelKey: "exp.sport", name: { en: "Sport", vi: "Thể thao" }, status: "pilot-planned", icon: "activity",

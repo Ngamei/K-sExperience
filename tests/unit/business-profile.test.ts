@@ -13,10 +13,10 @@ const typesOf = (id: "coffee" | "bars" | "spa" | "sport") => {
 };
 
 describe("Business Profile Engine — business types", () => {
-  it("nine types, each tied to an existing experience; Shopping is future-only", () => {
+  it("nine types, each tied to an existing experience; none future-only (D110)", () => {
     expect(BUSINESS_TYPES).toHaveLength(9);
     for (const t of BUSINESS_TYPES) expect(EXPERIENCES.some((e) => e.id === BUSINESS_TYPE_DEFS[t].experience)).toBe(true);
-    expect(BUSINESS_TYPES.filter((t) => BUSINESS_TYPE_DEFS[t].future)).toEqual(["boutique"]);
+    expect(BUSINESS_TYPES.filter((t) => BUSINESS_TYPE_DEFS[t].future)).toEqual([]); // D110: Shopping built
     expect(BUSINESS_TYPE_DEFS["nail-salon"].experience).toBe("beauty"); // D103: split from Spa & wellness
   });
   it("every business type has a default header image that exists in public/", async () => {
