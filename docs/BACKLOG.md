@@ -150,12 +150,12 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | ID | Owner | Item | Status |
 | --- | --- | --- | --- |
 | S5-B1 | CC + PO | Approved QA environment; one release record = commit + applied migration version + data revision; promotion gated on migration state (tech debt P0 #1) | ⬜ needs PO decision (D91) |
-| S5-B2 | CC | Guest adoption: session-scoped guard, serialised + retryable mutations incl. deletes (tech debt P0 #2) | ⬜ |
+| S5-B2 | CC | Guest adoption: session-scoped guard, serialised + retryable mutations incl. deletes (tech debt P0 #2) | ✅ `src/lib/passport/sync-queue.ts` (one request at a time, always diffed from the server-confirmed state, 3 retries with backoff, session-scoped) + generation guard in `AuthProvider` (a slow adoption, sync or profile load from a previous sign-in never writes into the current session; edits made during adoption are kept). **Real bug fixed:** signing out while the account was still loading put that account's Passport back on the device (reproduced on the old code: device owner = the signed-out account). Unit (fake backend) + 3 auth e2e with a slow/failing mock network |
 | S5-B3 | CX (+ PO inboxes) | Account matrix: email confirm, Google callback, recovery, logout, guest→account carryover ×2, second device add/remove, fast account switching, delete account | ⬜ needs QA environment |
 | S5-B4 | CX | Role matrix: guest, two members on different tiers, reviewer, editor, admin; cross-account isolation + admin denial; **KEX-01 retest** | ⬜ |
 | S5-B5 | CC + PO | Backup restore drill into an isolated target; record recovery time + owner | ⬜ |
 | S5-B6 | CX | One synthetic correction report walked through staff triage to resolution | ⬜ |
-| S5-B7 | CC | Test runners: fix the `tsx` IPC error; Playwright Chromium in CI; e2e on every PR | ⬜ (all suites ran green locally in this container on 2026-11-29 — see QA_REPORT) |
+| S5-B7 | CC | Test runners: fix the `tsx` IPC error; Playwright Chromium in CI; e2e on every PR | ✅ `scripts/ts.mjs` replaces the `tsx` CLI in every npm and shell script (the CLI hangs when the temp dir is not writable — reproduced; the launcher uses `node --import tsx` and turns tsx's cache off only then). New `.github/workflows/ci.yml`: typecheck · lint · unit · build + e2e main / auth / modules (Playwright Chromium installed) on every PR and push to main (D97) |
 
 ### C · Lunch shortlist UI (days 3–8, engineering) — gates the first test session
 

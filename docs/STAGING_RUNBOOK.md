@@ -50,7 +50,7 @@ What they change: 0009 makes `dishes.spice_level` nullable (unknown ≠ 0; the 0
 ## 3. Seed + parity
 
 1. Run `supabase/seed.sql` (idempotent — the local test runs it twice).
-2. Generate the parity SQL from the review commit: `npx tsx scripts/print-seed-parity-sql.ts > parity.sql`. It is **read-only** (selects only).
+2. Generate the parity SQL from the review commit: `node scripts/ts.mjs scripts/print-seed-parity-sql.ts > parity.sql`. It is **read-only** (selects only).
 3. Paste `parity.sql` into the SQL editor. Every row must read `PARITY PASS …`.
 
 Expected at review commit (from canonical JSON): dishes 138 · unknown-spice dishes 0 · establishments 170 · experience tags 170 · Food links 121 · module items 37 · module offerings 61 · street pins 126 · building pins 1 · sample establishments 0.

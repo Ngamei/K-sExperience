@@ -1,5 +1,19 @@
 # QA report
 
+## Sprint 5 B2 + B7 — serialised Passport sync; test runners + CI (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | **B2 bug reproduction** on the OLD `auth-provider.tsx` (new auth e2e, mock network 2.5 s): sign in, then sign out while the account is still loading | ❌ old code: after sign-out the device belonged to the signed-out account again (`ownerId` = its id) — its Passport back on a shared phone |
+| 2 | Same e2e on the new code | ✅ desktop + mobile |
+| 3 | The two other new B2 e2e (save → unsave on a slow network; sync during an outage) on the old code | pass there too — the old sync re-triggered itself on its own status changes and converged; kept as regression tests for the new queue |
+| 4 | `tests/unit/sync-queue.test.ts` (fake backend, manual timers) | ✅ 5 — never two requests in flight; a mid-flight change is diffed from the confirmed state; retries incl. deletes; error after the budget; a stale session is ignored |
+| 5 | **B7 reproduction** with an unwritable temp dir | `tsx` CLI (direct or via npx) hangs; `node --import tsx` hangs unless tsx's cache is off; `node scripts/ts.mjs …` runs (`data:food-coverage` output unchanged) |
+| 6 | `npm run qa` after merging `main` @ `4ec5a17` | ✅ typecheck · lint (1 pre-existing warning) · **250** unit/integration · build · e2e 139 + 1 skipped · auth e2e **68** · modules e2e 66 |
+| 7 | `npm run test:db` (now via `scripts/ts.mjs`) | ✅ ALL DB TESTS PASSED |
+| 8 | `.github/workflows/ci.yml` | YAML valid; first real run is this PR's checks |
+
+
 ## Sprint 5 C4–C7 — Confirm first, entry points, shared-pin picker, reference caption (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
 | # | Command | Result |

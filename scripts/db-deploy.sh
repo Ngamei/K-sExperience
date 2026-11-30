@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Applies pending Supabase migrations, then the seed, then the read-only parity check — to the database in
 # $SUPABASE_DB_URL. Run by .github/workflows/supabase-deploy.yml after a merge to the production branch.
-#   SUPABASE_DB_URL=postgresql://… bash scripts/db-deploy.sh            (needs: supabase CLI, psql, npx tsx)
+#   SUPABASE_DB_URL=postgresql://… bash scripts/db-deploy.sh            (needs: supabase CLI, psql, node)
 # Stops at the first error. Never prints the URL.
 set -euo pipefail
 : "${SUPABASE_DB_URL:?set SUPABASE_DB_URL (a secret; never commit it)}"
@@ -28,7 +28,7 @@ echo "Seed (idempotent):"
 "${PSQL[@]}" -f supabase/seed.sql > /dev/null
 
 echo "Parity:"
-npx tsx scripts/print-seed-parity-sql.ts > /tmp/ksx-parity.sql
+node scripts/ts.mjs scripts/print-seed-parity-sql.ts > /tmp/ksx-parity.sql
 OUT=$("${PSQL[@]}" -f /tmp/ksx-parity.sql)
 echo "$OUT" | sed 's/^/  /'
 if echo "$OUT" | grep -q "PARITY FAIL"; then echo "Seed parity failed"; exit 1; fi

@@ -1,0 +1,64 @@
+# App CI (Sprint 5 B7): every pull request and every push to main runs what `npm run qa` runs locally —
+# typecheck, lint, unit + integration tests, production build, and the three Playwright e2e suites
+# (main, accounts against the mock Supabase, experience modules) on desktop + mobile Chromium.
+# The database checks stay in supabase-deploy.yml (they need PostgreSQL + PostGIS).
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: typecheck · lint · unit · build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+  e2e:
+    name: e2e (${{ matrix.suite }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { suite: main, build: "build:e2e", test: "test:e2e" }
+          - { suite: auth, build: "build:auth-test", test: "test:e2e-auth" }
+          - { suite: modules, build: "build:modules-test", test: "test:e2e-modules" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Install Playwright Chromium (version pinned by package-lock)
+        run: npx playwright install --with-deps chromium
+      - run: npm run ${{ matrix.build }}
+      - run: npm run ${{ matrix.test }}
+        env: { CI: "1" }
+      - name: Upload Playwright report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-${{ matrix.suite }}
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7

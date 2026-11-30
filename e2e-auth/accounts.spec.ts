@@ -55,7 +55,7 @@ async function logout(page: Page) {
 }
 const triedCount = async (page: Page) => Number((await page.getByTestId("passport-tried").textContent())!.split("/")[0]);
 
-test.beforeEach(async () => { await fetch(`${MOCK}/__fail?on=0`); });
+test.beforeEach(async () => { await fetch(`${MOCK}/__fail?on=0`); await fetch(`${MOCK}/__delay?ms=0`); });
 
 const openPassportFromNav = async (page: Page, isMobile: boolean) =>
   (isMobile ? page.getByTestId("tab-passport") : page.getByTestId("nav-passport")).click();
@@ -361,4 +361,65 @@ test("Facebook and Google buttons start their provider's sign-in, returning to t
   const url = new URL(req.url());
   expect(url.searchParams.get("provider")).toBe("facebook");
   expect(url.searchParams.get("redirect_to")).toContain("/auth/callback/?next=%2Fpassport%2F");
+});
+
+// ---- B2 (tech-debt P0 #2): serialised, retrying Passport sync ------------------------------------------------
+const savedOf = async (email: string) => {
+  const d = await db();
+  const uid = d.users.find((u) => u.email === email)?.id;
+  return d.saved_experiences.filter((r) => r.user_id === uid).map((r) => r.item_id);
+};
+
+test("B2: save then quickly unsave on a slow network — the account ends without it (requests never race)", async ({ page }) => {
+  const email = unique("race");
+  await signup(page, email);
+  await fetch(`${MOCK}/__delay?ms=1500`);
+  await page.goto("/dishes/pho-bo-ha-noi/");
+  await page.getByTestId("save-dish").click();
+  await expect(page.getByTestId("save-dish")).toHaveAttribute("aria-pressed", "true");
+  await page.waitForTimeout(700);                     // the save request is now in flight (slow)
+  await page.getByTestId("save-dish").click();        // unsave while it is still running
+  await expect(page.getByTestId("save-dish")).toHaveAttribute("aria-pressed", "false");
+  await page.waitForTimeout(6000);                    // every request (save and/or unsave) has landed by now
+  await fetch(`${MOCK}/__delay?ms=0`);
+  expect(await savedOf(email)).not.toContain("pho-bo-ha-noi"); // the last action wins on the account…
+  await expect(page.getByTestId("save-dish")).toHaveAttribute("aria-pressed", "false"); // …and on the device
+  await page.waitForTimeout(1500);
+  expect(await savedOf(email)).not.toContain("pho-bo-ha-noi"); // and nothing late overwrites it
+});
+
+test("B2: a sync that fails during an outage reaches the account by itself once the network is back", async ({ page }) => {
+  const email = unique("retry");
+  await signup(page, email);
+  await fetch(`${MOCK}/__fail?on=1`);
+  await saveDish(page, "bun-cha-ha-noi");
+  await page.waitForTimeout(800);                     // first attempt fails
+  expect(await savedOf(email)).not.toContain("bun-cha-ha-noi");
+  await fetch(`${MOCK}/__fail?on=0`);                 // network back — no click, no new change
+  await expect.poll(() => savedOf(email), { timeout: 15_000 }).toContain("bun-cha-ha-noi");
+});
+
+test("B2: signing out while the account is still loading never puts that account's Passport back on the device", async ({ page }) => {
+  const email = unique("leak");
+  await signup(page, email);
+  await tryDish(page, "bun-cha-ha-noi");
+  await expect.poll(() => historyOf(email).then((h) => h.length), { timeout: 15_000 }).toBe(1);
+  await logout(page);
+  await fetch(`${MOCK}/__delay?ms=2500`);              // the account's Passport now loads slowly
+  await page.goto("/login/");
+  await page.getByTestId("login-email").fill(email);
+  await page.getByTestId("login-password").fill("correct-horse-1");
+  await page.getByTestId("login-submit").click();
+  await expect(page).toHaveURL(/\/passport\/$/);
+  await expect(page.getByTestId("migration-running")).toBeVisible(); // still loading…
+  await page.goto("/profile/");
+  await page.getByTestId("logout").click();            // …and the person signs out (shared phone)
+  await expect(page).toHaveURL(/localhost:3500\/$/);
+  await page.waitForTimeout(6000);                     // the slow load finishes in the background
+  await fetch(`${MOCK}/__delay?ms=0`);
+  const device = await page.evaluate(() => JSON.parse(localStorage.getItem("ks-experience-user") ?? "{}").state ?? {});
+  expect(device.ownerId ?? null, "signed out: the device belongs to no account").toBeNull();
+  expect(Object.keys(device.tried ?? {}), "signed out: none of that account's Passport on the device").toEqual([]);
+  await page.goto("/dishes/bun-cha-ha-noi/");
+  await expect(page.getByTestId("tried-dish")).toHaveAttribute("aria-pressed", "false");
 });

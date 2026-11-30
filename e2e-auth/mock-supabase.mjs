@@ -42,6 +42,7 @@ createServer(async (req, res) => {
   if (req.method === "OPTIONS") return send(res, 204);
   // ---- test control -------------------------------------------------------------------------
   if (p === "/__reset") { reset(); return send(res, 200, { ok: true }); }
+  if (p === "/__delay") { db.delay = Number(url.searchParams.get("ms") ?? 0); return send(res, 200, { delay: db.delay }); } // B2: slow network
   if (p === "/__fail") { db.fail = url.searchParams.get("on") === "1"; return send(res, 200, { fail: db.fail }); }
   if (p === "/__role") { // grant a role to a test identity (stands in for an admin inserting into user_roles)
     const u = db.users.find((x) => x.email === url.searchParams.get("email"));
@@ -200,6 +201,7 @@ createServer(async (req, res) => {
   const sub = subOf(req);
   const own = (r) => sub && r.user_id === sub; // emulates owner-only RLS
   if (req.method === "GET") {
+    if (db.delay && table !== "user_profiles") await new Promise((r) => setTimeout(r, db.delay)); // slow account load
     const rows = db.tables[table].filter((r) => own(r) && match(r, filters(url)));
     if ((req.headers.accept ?? "").includes("vnd.pgrst.object")) return rows.length === 1 ? send(res, 200, rows[0]) : send(res, 406, { code: "PGRST116", message: "0 rows", details: "", hint: null });
     return send(res, 200, rows);
@@ -207,6 +209,7 @@ createServer(async (req, res) => {
   if (req.method === "POST") {
     if (db.fail) return send(res, 503, { message: "mock outage" });
     const body = await readBody(req);
+    if (db.delay) await new Promise((r) => setTimeout(r, db.delay)); // a slow write lands late, like a real network
     const rows = Array.isArray(body) ? body : [body];
     if (rows.some((r) => r.user_id !== sub)) return send(res, 403, { code: "42501", message: "new row violates row-level security policy" });
     const ignore = (req.headers.prefer ?? "").includes("ignore-duplicates");
@@ -218,6 +221,7 @@ createServer(async (req, res) => {
   }
   if (req.method === "DELETE") {
     if (db.fail) return send(res, 503, { message: "mock outage" });
+    if (db.delay) await new Promise((r) => setTimeout(r, db.delay));
     db.tables[table] = db.tables[table].filter((r) => !(own(r) && match(r, filters(url))));
     return send(res, 204);
   }

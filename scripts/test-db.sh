@@ -16,12 +16,12 @@ as_pg $PSQL -d "$DB" -f "$ROOT/supabase/local/grants.sql"
 as_pg $PSQL -d "$DB" -f "$ROOT/supabase/seed.sql"
 as_pg $PSQL -d "$DB" -f "$ROOT/supabase/seed.sql"                    # idempotency: second run must succeed
 # The exact columns the app reads must exist and be readable by the anon role.
-COLS_SQL=$(cd "$ROOT" && npx tsx scripts/print-read-columns-sql.ts)
+COLS_SQL=$(cd "$ROOT" && node scripts/ts.mjs scripts/print-read-columns-sql.ts)
 echo "$COLS_SQL" > "/tmp/ksx_cols_$$.sql"; chmod 644 "/tmp/ksx_cols_$$.sql"
 as_pg psql -X -At -v ON_ERROR_STOP=1 -d "$DB" -f "/tmp/ksx_cols_$$.sql" | sed 's/^/columns readable by anon: /'
 rm -f "/tmp/ksx_cols_$$.sql"
 # KEX-DB-01: the seeded database matches the canonical JSON (read-only parity checks, also usable on staging).
-(cd "$ROOT" && npx tsx scripts/print-seed-parity-sql.ts) > "/tmp/ksx_parity_$$.sql"; chmod 644 "/tmp/ksx_parity_$$.sql"
+(cd "$ROOT" && node scripts/ts.mjs scripts/print-seed-parity-sql.ts) > "/tmp/ksx_parity_$$.sql"; chmod 644 "/tmp/ksx_parity_$$.sql"
 PARITY=$(as_pg psql -X -At -v ON_ERROR_STOP=1 -d "$DB" -f "/tmp/ksx_parity_$$.sql"); rm -f "/tmp/ksx_parity_$$.sql"
 echo "$PARITY"
 echo "$PARITY" | grep -q "PARITY FAIL" && { echo "SEED PARITY FAILED"; exit 1; }
