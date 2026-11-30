@@ -1,10 +1,10 @@
 # QA report
 
-## Admin hub sync + deploy guard — D111 (2026-11-30, branch `claude/loving-bohr-8an5xz`, merged with `main` @ `356b5fa`)
+## Admin hub sync + deploy guard — D111 (2026-11-30, branch `claude/loving-bohr-8an5xz`, merged with `main` @ `7054e92`)
 
 | Command | Result |
 | --- | --- |
-| `npm run qa` | exit 0 — vitest 39 files / 280 tests (incl. `tests/unit/admin-hub.test.ts`, 7), e2e 141, e2e-auth 80, e2e-modules 68 |
+| `npm run qa` | vitest 39 files / 281 tests (incl. `tests/unit/admin-hub.test.ts`, 7), e2e 141, e2e-auth 80, e2e-modules 69/70: `e2e-modules/cache.spec.ts` [desktop] timed out in the service-worker register step while the container was busy (a Foody intake dry run was geocoding in parallel); re-run alone: 2/2 passed. The diff does not touch the service worker. |
 | `npm run test:db` | ALL DB TESTS PASSED — `ADMIN GUARD PASS` after the seed; `ADMIN GUARD FAIL 1: dish_photos pho-bo-ha-noi INSERT …` after a simulated editor change (an older editor change and a seed change are not flagged) |
 | `npm run db:pull -- --check` against production (public read) | `Live vs repository: 0 difference(s)` — the comparison raises no false differences across 181 dishes, 669 establishments, 680 links |
 | `npm run db:pull` | `pulledAt 2026-11-30T13:55:14.000Z`, empty overlay |
