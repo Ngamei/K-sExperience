@@ -1,5 +1,15 @@
 # QA report
 
+## Nail & beauty built — D109 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `fd89dac`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run data:research -- beauty` | ✅ 8 items added, 0 errors, 0 venues (none researched) |
+| 2 | `npm run test:db` / `data:validate` | ✅ ALL DB TESTS PASSED · 34 integration |
+| 3 | Modules e2e `journeys.spec.ts` (new) | ✅ /beauty/catalogue/ shows 8 services; /beauty/nearby/ shows the no-venues empty state; item page cites "Wikipedia — Gel nails" |
+| 4 | Auth e2e nail test (updated) | ✅ owner lands on `/beauty/nearby/?id=…&welcome=owner`; after publish the public page shows grouped services, "from 150.000₫", the add-on under its service and "Walk-ins welcome" |
+| 5 | `npm run qa` | ✅ typecheck · lint · **273** unit/integration · build · e2e **141** + 1 skipped · auth e2e **80** · modules e2e **68** |
+
 ## Structured menus — D106–D108, migration 0025 (2026-11-30, branch `claude/charming-feynman-4m4432`, merged with `main` @ `e8e31c3`)
 
 | # | Check | Result |
