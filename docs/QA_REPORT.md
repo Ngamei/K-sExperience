@@ -19,7 +19,9 @@ PO request: dish pages had Save and Mark as tried but no Share. One shared `Shar
 | 2 | `e2e/catalogue.spec.ts` new test (desktop + mobile): dish Share copies the link; Share visible on bars, coffee, spa, sport item pages | ✅ |
 | 3 | `npm run build:e2e` + `npx playwright test` (full default suite) | ✅ **141** passed, 1 skipped |
 | 4 | Browser check: `/dishes/banh-da-cua-hai-phong/` (desktop) and `/spa/item/?id=goi-dau-duong-sinh` (iPhone 13) | ✅ Share sits after Save / Mark as tried; fits on one row on mobile |
-| 5 | `npm run qa` after merging `main` @ `af0a697` (re-run after `20b71f6` below) | ✅ typecheck · lint · **262** unit/integration · build · e2e **141** + 1 skipped · auth e2e **76** · modules e2e **66** |
+| 5 | `npm run qa` after merging `main` @ `af0a697` | ✅ typecheck · lint · **262** unit/integration · build · e2e **141** + 1 skipped · auth e2e **76** · modules e2e **66** |
+| 6 | `npm run qa` after re-merging `main` @ `20b71f6` (final PR #34 head `8c8ce32`) | ✅ typecheck · lint · **262** unit/integration · build · e2e **141** + 1 skipped · auth e2e **78** · modules e2e **66** |
+| 7 | GitHub CI on `main` after merging PR #34 (`4ae4818`) | ✅ typecheck · lint · unit · build · e2e (main) · e2e (auth) · e2e (modules) · Supabase Preview |
 ## Team — D102, migration 0023 (2026-11-30, branch `claude/charming-feynman-4m4432` from `main` @ `af0a697`)
 
 | # | Check | Result |
