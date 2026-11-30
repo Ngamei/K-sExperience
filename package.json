@@ -31,6 +31,7 @@
     "data:what-to-eat": "node scripts/ts.mjs scripts/what-to-eat-report.ts",
     "data:neighbourhoods": "node scripts/ts.mjs scripts/neighbourhood-coverage.ts",
     "data:food-coverage": "node scripts/ts.mjs scripts/food-coverage.ts",
+    "data:gmaps-sessions": "python3 -I scripts/research/gmaps-session-prompts.py",
     "data:gaps": "node scripts/ts.mjs scripts/dish-gaps.ts",
     "data:profile-completeness": "node scripts/ts.mjs scripts/profile-completeness.ts",
     "data:pilot": "node scripts/ts.mjs scripts/pilot-readiness.ts",
