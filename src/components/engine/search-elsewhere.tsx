@@ -30,8 +30,8 @@ type Brand = { path: string; title: string };
 /** The service's logo in its own colours: white glyph on the brand colour (Instagram: its gradient). */
 function BrandIcon({ icon, bg }: { icon: Brand; bg: string }) {
   return (
-    <span className="flex size-10 shrink-0 items-center justify-center rounded-full" style={{ background: bg }} data-testid="brand-icon" title={icon.title}>
-      <svg viewBox="0 0 24 24" className="size-5" fill="#fff" aria-hidden="true"><path d={icon.path} /></svg>
+    <span className="flex size-8 shrink-0 items-center justify-center rounded-full" style={{ background: bg }} data-testid="brand-icon" title={icon.title}>
+      <svg viewBox="0 0 24 24" className="size-4" fill="#fff" aria-hidden="true"><path d={icon.path} /></svg>
     </span>
   );
 }
@@ -41,24 +41,22 @@ export function SearchElsewhere({ query, children, testid = "search-elsewhere" }
   const { t } = useT();
   const l = searchLinks(query);
   const items = [
-    { id: "google-maps-search", href: l.maps, icon: siGooglemaps, bg: `#${siGooglemaps.hex}`, title: t("dish.searchMaps"), sub: t("dish.searchMapsSub", { name: query }) },
-    { id: "search-tiktok", href: l.tiktok, icon: siTiktok, bg: `#${siTiktok.hex}`, title: t("search.tiktok"), sub: `${query} Sài Gòn` },
-    { id: "search-instagram", href: l.instagram, icon: siInstagram, bg: IG_GRADIENT, title: t("search.instagram"), sub: `#${l.tag}` },
-    { id: "search-x", href: l.x, icon: siX, bg: `#${siX.hex}`, title: t("search.x"), sub: `${query} Sài Gòn` },
+    { id: "google-maps-search", href: l.maps, icon: siGooglemaps, bg: `#${siGooglemaps.hex}`, name: "Google Maps", label: t("dish.searchMaps") },
+    { id: "search-tiktok", href: l.tiktok, icon: siTiktok, bg: `#${siTiktok.hex}`, name: "TikTok", label: t("search.tiktok") },
+    { id: "search-instagram", href: l.instagram, icon: siInstagram, bg: IG_GRADIENT, name: "Instagram", label: t("search.instagram") },
+    { id: "search-x", href: l.x, icon: siX, bg: `#${siX.hex}`, name: "X", label: t("search.x") },
   ];
   return (
-    <section className="rounded-3xl border border-line/80 bg-paper p-5 md:p-6" data-testid={testid}>
+    <section className="rounded-3xl border border-line/80 bg-paper p-4 md:p-6" data-testid={testid}>
       <h2 className="font-display text-xl text-forest">{t("search.title")}</h2>
-      <div className="mt-3 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-        {items.map(({ id, href, icon, bg, title, sub }) => (
-          <a key={id} href={href} target="_blank" rel="noreferrer" data-testid={id}
-            className="group flex items-center gap-3 rounded-2xl border border-line/80 bg-ivory/60 p-3 transition-colors hover:border-forest/40 hover:bg-sage-soft/40">
+      <div className="mt-3 grid grid-cols-2 gap-1.5 sm:gap-2 lg:grid-cols-4">
+        {/* D137: just the app name and an arrow (the full "Search on …" stays as the accessible name). */}
+        {items.map(({ id, href, icon, bg, name, label }) => (
+          <a key={id} href={href} target="_blank" rel="noreferrer" data-testid={id} aria-label={label} title={`${label} — ${query}`}
+            className="group flex items-center gap-1.5 rounded-2xl border border-line/80 bg-ivory/60 px-2 py-2 transition-colors sm:gap-2.5 sm:px-3 sm:py-2.5 hover:border-forest/40 hover:bg-sage-soft/40">
             <BrandIcon icon={icon} bg={bg} />
-            <span className="min-w-0 flex-1">
-              <span className="block text-sm font-medium text-charcoal group-hover:text-forest">{title}</span>
-              <span className="block truncate text-xs text-muted">{sub}</span>
-            </span>
-            <ArrowUpRight className="size-4 shrink-0 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-forest" />
+            <span className="min-w-0 flex-1 whitespace-nowrap text-[13px] font-medium text-charcoal group-hover:text-forest sm:text-sm">{name}</span>
+            <ArrowUpRight className="size-3.5 shrink-0 text-muted sm:size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-forest" />
           </a>
         ))}
       </div>
