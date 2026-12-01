@@ -1,5 +1,5 @@
 /** Hôm nay ăn gì? — runs against the real bundled catalogue and HCMC venues (desktop + Pixel 7). */
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 import { DISH_COUNT } from "./helpers";
 
 const setPrefs = async (page: Page, diet: string[], maxSpice = 3) => {
@@ -15,6 +15,13 @@ const openFilters = async (page: Page) => { await page.getByTestId("wte-filters-
 const apply = async (page: Page) => { await page.getByTestId("wte-apply").click(); await expect(page.getByTestId("wte-controls")).toHaveCount(0); };
 const eligible = async (page: Page) => Number((await page.getByTestId("wte-apply").textContent())!.match(/\((\d+)\)/)![1]);
 const results = (page: Page) => page.getByTestId("wte-results").getByTestId("wte-card");
+// D158: the card shows the dish description — no reasons, cautions or "Confirm first" box.
+const REMOVED_CARD_UI = ["wte-reasons", "wte-cautions", "wte-confirm-first", "wte-confirm-price", "wte-confirm-hours", "wte-confirm-location", "wte-allergen-unknown"];
+const expectD158Card = async (card: Locator) => {
+  await expect(card.getByTestId("wte-description")).toBeVisible();
+  await expect(card.getByTestId("wte-description")).not.toBeEmpty();
+  for (const id of REMOVED_CARD_UI) await expect(card.getByTestId(id)).toHaveCount(0);
+};
 const cardIds = async (page: Page) => { await page.getByTestId("wte-card").first().waitFor(); return page.getByTestId("wte-card").evaluateAll((xs) => xs.map((x) => x.getAttribute("data-dish-id"))); };
 
 test.describe("Hôm nay ăn gì?", () => {
@@ -42,7 +49,7 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
   });
 
-  test("guest: entry from Find food near me (D154: not in the menu); D157: no page heading, three lunch suggestions with reasons, filters in a sheet", async ({ page }) => {
+  test("guest: entry from Find food near me (D154: not in the menu); D157: no page heading, three lunch suggestions, filters in a sheet; D158: cards show the description", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByRole("navigation", { name: /Main/ }).filter({ visible: true }).getByRole("link", { name: /Eat today|What to eat/ })).toHaveCount(0);
     await page.getByTestId("entry-near").filter({ visible: true }).first().click();
@@ -54,7 +61,7 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(cards.first()).toBeVisible();
     await expect(cards).toHaveCount(3); // D157: three suggestions
     const first = cards.first();
-    await expect(first.getByTestId("wte-reasons").locator("li").first()).toContainText("Suits lunch");
+    for (const c of await cards.all()) await expectD158Card(c);
     await expect(first.getByTestId("wte-tags")).toContainText("Lunch");
     await expect(first.getByTestId("wte-details")).toBeVisible();
     await expect(first.getByTestId("wte-nearest")).toBeVisible();
@@ -114,7 +121,7 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("wte-diet-vegan")).toHaveAttribute("aria-pressed", "true");
   });
 
-  test("budget presets, custom budget validation, group total; reset clears temporary filters", async ({ page }) => {
+  test("budget presets (D158: price facts in the branch block), custom budget validation, group total; reset clears temporary filters", async ({ page }) => {
     await page.goto("/what-to-eat/");
     await page.getByTestId("wte-card").first().waitFor();
     await openFilters(page);
@@ -124,12 +131,12 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("wte-budget-note")).toBeVisible();
     await expect(page.getByTestId("wte-filter-count")).toHaveText("1");
     await expect(page.getByTestId("wte-card").first()).toBeVisible(); // unknown prices don't hide dishes…
-    // …every option either shows a recorded price inside the budget or is flagged (S6-01: fitting prices rank first)
+    // …every option either shows a recorded price marked inside the budget, or is never marked as fitting (S6-01: fitting prices rank first)
     for (const card of await page.getByTestId("wte-card").all()) {
-      if (await card.getByTestId("wte-branch-in-budget").count()) continue;
-      // said once: under "Confirm first: price" for a branch, as a caution when no place is listed
-      if (await card.getByTestId("wte-branch").count()) await expect(card.getByTestId("wte-confirm-price")).toBeVisible();
-      else await expect(card.getByTestId("wte-cautions")).toContainText(/No price information/);
+      await expectD158Card(card);
+      const price = card.getByTestId("wte-branch-price");
+      if (await card.getByTestId("wte-branch-in-budget").count()) { await expect(price).toHaveAttribute("data-fit", "fits"); continue; }
+      if (await price.count()) await expect(price).not.toHaveAttribute("data-fit", "fits");
     }
     await openFilters(page);
     await page.getByTestId("wte-budget-custom").click();
@@ -148,7 +155,7 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("wte-filter-count")).toHaveCount(0);
   });
 
-  test("goals change the ranking; special dining shows only dishes with a listed place", async ({ page }) => {
+  test("goals change the ranking (D158: no reasons shown); special dining shows only dishes with a listed place", async ({ page }) => {
     await page.goto("/what-to-eat/");
     // D157: three cards show at a time — compare the top six (the three shown + "Show other suggestions")
     const top6 = async () => {
@@ -165,7 +172,7 @@ test.describe("Hôm nay ăn gì?", () => {
     await page.getByTestId("wte-goal-weight").click();
     await apply(page);
     expect(await top6()).not.toEqual(before);
-    await expect(page.getByTestId("wte-card").first().getByTestId("wte-reasons")).toContainText(/vegetables|lighter cooking/);
+    await expectD158Card(page.getByTestId("wte-card").first()); // D158: no reasons list on the card any more
     await openFilters(page);
     await page.getByTestId("wte-reset").click();
     await page.getByTestId("wte-occasion-special").click();
@@ -212,24 +219,26 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("hcmc-block")).toBeVisible();
   });
 
-  test("KEX-03: one peanut control; every card says unknown — confirm first, never fits", async ({ page }) => {
+  test("KEX-03 (D158): one peanut control; No peanuts keeps unknown dishes listed and never marks anything as fitting", async ({ page }) => {
     await page.goto("/what-to-eat/");
     await results(page).first().waitFor(); // hydrated: a click before this is lost under load
     await openFilters(page);
     await expect(page.getByTestId("wte-allergen-egg")).toBeVisible();
     await expect(page.getByTestId("wte-allergen-peanut")).toHaveCount(0); // peanut lives only in the Dietary row
-    await apply(page);
-    await expect(page.getByTestId("wte-allergen-unknown")).toHaveCount(0);
-    await openFilters(page);
+    const all = await eligible(page);
     await page.getByTestId("wte-diet-no-peanut").click();
     await expect(page.getByTestId("wte-diet-no-peanut")).toHaveAttribute("aria-pressed", "true");
+    // only dishes KNOWN to contain peanut drop out: most dishes (allergens unknown) stay eligible
+    await expect.poll(() => eligible(page)).toBeLessThanOrEqual(all);
+    expect(await eligible(page)).toBeGreaterThanOrEqual(3);
     await apply(page);
-    const cards = page.getByTestId("wte-card");
-    await cards.first().waitFor();
-    const n = await cards.count();
-    for (let i = 0; i < n; i++) {
-      await expect(cards.nth(i).getByTestId("wte-allergen-unknown")).toHaveText("Peanut: unknown — confirm first");
-      await expect(cards.nth(i).getByTestId("wte-reasons")).not.toContainText(/fits/i);
+    await expect(page.getByTestId("wte-filter-count")).toHaveText("1");
+    const cards = results(page);
+    await expect(cards).toHaveCount(3);
+    for (const card of await cards.all()) {
+      await expectD158Card(card); // D158: no "Peanut: unknown — confirm first" line on the card
+      await expect(card).not.toContainText(/\bfits\b|peanut[- ]free|no peanuts|safe/i); // never claims the dish fits the allergy
+      await expect(card.getByTestId("wte-branch-in-budget")).toHaveCount(0);
     }
   });
 
@@ -254,7 +263,7 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("action-report")).toBeFocused();
   });
 
-  test("C1: each option is one coherent branch — its own price, today's hours and a Maps link", async ({ page, request }) => {
+  test("C1 (D158): each option is one coherent branch — its own price, today's hours and a Maps link; no Confirm-first box", async ({ page, request }) => {
     const food = await (await request.get("/data/food.json")).json();
     const linkOf = (dish: string, rest: string) => food.links.find((x: { dishId: string; restaurantId: string }) => x.dishId === dish && x.restaurantId === rest);
     await page.goto("/what-to-eat/");
@@ -267,24 +276,23 @@ test.describe("Hôm nay ăn gì?", () => {
       await expect(branch.getByTestId("wte-branch-name")).toHaveAttribute("href", `/places/${id}/`);
       const link = linkOf(dish, id);
       expect(link, `${dish} @ ${id}`).toBeTruthy();
-      // C4: a known fact is in the branch block; an unknown one is listed once under "Confirm first"
+      // C4: a known fact is in the branch block; D158: an unknown one is simply not shown (no "Confirm first" box)
+      await expectD158Card(card);
       const rest = food.restaurants.find((r: { id: string }) => r.id === id);
       if (link.priceVnd) {
         await expect(branch.getByTestId("wte-branch-price")).toContainText(link.priceVnd.min.toLocaleString("vi-VN"));
-        await expect(card.getByTestId("wte-confirm-price")).toHaveCount(0);
       } else {
         await expect(branch.getByTestId("wte-branch-price")).toHaveCount(0);
-        await expect(card.getByTestId("wte-confirm-price")).toHaveText("price here");
       }
       if (rest.openingHours) await expect(branch.getByTestId("wte-branch-hours")).not.toBeEmpty();
-      else await expect(card.getByTestId("wte-confirm-hours")).toBeVisible();
+      else await expect(branch.getByTestId("wte-branch-hours")).toHaveCount(0);
       const maps = branch.getByTestId("wte-branch-maps");
       await expect(maps).toHaveAttribute("href", /^https:\/\//);
       await expect(maps).toHaveAttribute("target", "_blank");
     }
   });
 
-  test("S6-01: Under 50k is actionable — a fitting price is marked, a range over the cap or no price is 'confirm first'; lunch hours at 12:00", async ({ page, request }) => {
+  test("S6-01 (D158): Under 50k is actionable — a fitting price is marked, a range over the cap or no price is never marked; lunch hours at 12:00", async ({ page, request }) => {
     const food = await (await request.get("/data/food.json")).json();
     await page.goto("/what-to-eat/");
     await page.getByTestId("wte-card").first().waitFor();
@@ -303,12 +311,14 @@ test.describe("Hôm nay ăn gì?", () => {
       const rest = food.restaurants.find((r: { id: string }) => r.id === id);
       if (link.priceVnd && link.priceVnd.max <= 50_000) {
         await expect(branch.getByTestId("wte-branch-in-budget"), `${dish} @ ${id}`).toBeVisible();
-        await expect(card.getByTestId("wte-confirm-price")).toHaveCount(0);
+        await expect(branch.getByTestId("wte-branch-price")).toHaveAttribute("data-fit", "fits");
       } else {
         // the audit case: 38,000–78,000 ₫ under 50k must never read as within budget
         await expect(branch.getByTestId("wte-branch-in-budget"), `${dish} @ ${id}`).toHaveCount(0);
-        await expect(card.getByTestId("wte-confirm-price")).toHaveText(link.priceVnd ? "price here (range goes over your budget)" : "price here");
+        if (link.priceVnd) await expect(branch.getByTestId("wte-branch-price")).not.toHaveAttribute("data-fit", "fits");
+        else await expect(branch.getByTestId("wte-branch-price")).toHaveCount(0);
       }
+      await expectD158Card(card);
       if (rest.openingHours?.fri?.length) await expect(branch.getByTestId("wte-branch-hours")).toContainText(/(open|closed) at 12:00/);
       checked++;
     }
@@ -423,11 +433,15 @@ test.describe("Hôm nay ăn gì?", () => {
     expect(await cards.count()).toBeLessThanOrEqual(3);
   });
 
-  test("Vietnamese", async ({ page }) => {
+  test("Vietnamese (D158: the card description is in Vietnamese)", async ({ page, request }) => {
+    const food = await (await request.get("/data/food.json")).json();
     await page.goto("/settings/");
     await page.getByTestId("locale-vi").click();
     await page.goto("/what-to-eat/");
-    await expect(page.getByTestId("wte-card").first().getByTestId("wte-reasons")).toContainText("Hợp cho bữa trưa");
+    const first = page.getByTestId("wte-card").first();
+    await expectD158Card(first);
+    const id = (await first.getAttribute("data-dish-id"))!;
+    await expect(first.getByTestId("wte-description")).toHaveText(food.dishes.find((d: { id: string }) => d.id === id).description.vi);
     await expect(page.getByTestId("wte-filters-open")).toHaveAccessibleName("Bộ lọc");
     // KEX-11: no raw English filter values or Passport labels in the Vietnamese UI (D157: the filters live in the sheet)
     await openFilters(page);
