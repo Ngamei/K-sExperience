@@ -28,6 +28,13 @@ export interface InvitationRequest {
   id: string; establishment_id: string; requester_id: string; role: string; status: "new" | "invited" | "declined" | "cancelled"; decline_reason: string | null; created_at: string; decided_at: string | null;
   full_name: string | null; contact_phone: string | null; contact_email: string | null; call_time: string | null; mst: string | null; licence_name: string | null; shop_link: string | null; note: string | null; checks: RequestCheck[] | null;
 }
+/** 0026 (S6-04): "My business isn't listed" — the business as the person describes it + how to reach them (D100 fields). */
+export interface BusinessDetails extends RequestDetails { business_name: string; address: string; area?: string; experience_id?: string; maps_link?: string; business_phone?: string; role?: "owner" | "manager" }
+export interface BusinessSubmission extends Omit<InvitationRequest, "establishment_id" | "status"> {
+  status: "new" | "listed" | "declined" | "cancelled"; establishment_id: string | null;
+  business_name: string; address: string; area: string | null; experience_id: string; maps_link: string | null; business_phone: string | null; possible_duplicates: string[];
+}
+export interface DuplicateHit { id: string; name: string; address: string }
 export interface PartnerNotification { id: string; establishment_id: string | null; kind: string; payload: Record<string, unknown>; created_at: string; read_at: string | null }
 export interface Transfer { id: string; establishment_id: string; from_user: string; new_owner_email: string; reason: string | null; status: "pending" | "invited" | "declined" | "cancelled" | "completed"; decision_reason: string | null; created_at: string }
 export interface Dispute { id: string; establishment_id: string; claimant_id: string; role: string; evidence: string; status: "open" | "more-evidence" | "claimant" | "current-owner"; decision_reason: string | null; created_at: string }
@@ -77,13 +84,26 @@ export async function listingHasOwner(sb: SupabaseClient, id: string): Promise<b
   return Boolean(data);
 }
 export async function requestInvitation(sb: SupabaseClient, id: string, role: "owner" | "manager", details: RequestDetails): Promise<string> {
-  const clean = Object.fromEntries(Object.entries(details).map(([k, v]) => [k, typeof v === "string" ? v.trim() : v]).filter(([, v]) => v));
+  const clean = trimmed(details);
   const { data, error } = await sb.rpc("request_partner_invitation", { est: id, req_role: role, details: clean }); fail(error);
   return data as string;
 }
 export async function myRequests(sb: SupabaseClient, userId: string): Promise<InvitationRequest[]> {
   const { data, error } = await sb.from("partner_invitation_requests").select("*").eq("requester_id", userId).order("created_at", { ascending: false }).limit(20); fail(error);
   return (data ?? []) as InvitationRequest[];
+}
+const trimmed = (o: object) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, typeof v === "string" ? v.trim() : v]).filter(([, v]) => v));
+/** S6-04: submit a business that is not listed. Returns the listings that look like the same place (submitting anyway is allowed). */
+export async function submitBusiness(sb: SupabaseClient, details: BusinessDetails): Promise<{ id: string; possible_duplicates: DuplicateHit[] }> {
+  const { data, error } = await sb.rpc("submit_partner_business", { details: trimmed(details) }); fail(error);
+  return data as { id: string; possible_duplicates: DuplicateHit[] };
+}
+export async function mySubmissions(sb: SupabaseClient, userId: string): Promise<BusinessSubmission[]> {
+  const { data, error } = await sb.from("partner_business_submissions").select("*").eq("requester_id", userId).order("created_at", { ascending: false }).limit(20); fail(error);
+  return (data ?? []) as BusinessSubmission[];
+}
+export async function cancelSubmission(sb: SupabaseClient, id: string) {
+  const { error } = await sb.rpc("cancel_partner_business", { sub: id }); fail(error);
 }
 export async function peekInvitation(sb: SupabaseClient, token: string): Promise<Invitation> {
   const { data, error } = await sb.rpc("peek_partner_invitation", { token }); fail(error);
@@ -161,6 +181,21 @@ export async function myDisputes(sb: SupabaseClient, userId: string): Promise<Di
 export async function adminRequests(sb: SupabaseClient): Promise<InvitationRequest[]> {
   const { data, error } = await sb.from("partner_invitation_requests").select("*").order("created_at", { ascending: false }).limit(100); fail(error);
   return (data ?? []) as InvitationRequest[];
+}
+export async function adminSubmissions(sb: SupabaseClient): Promise<BusinessSubmission[]> {
+  const { data, error } = await sb.from("partner_business_submissions").select("*").order("created_at", { ascending: false }).limit(100); fail(error);
+  return (data ?? []) as BusinessSubmission[];
+}
+export async function setSubmissionChecks(sb: SupabaseClient, id: string, done: RequestCheck[]) {
+  const { error } = await sb.rpc("set_partner_business_checks", { sub: id, done }); fail(error);
+}
+/** Links the submission to a listing (existing duplicate, or one just added in the admin hub) → the owner's one-time invite token. */
+export async function linkSubmission(sb: SupabaseClient, id: string, establishmentId: string, note: string): Promise<string> {
+  const { data, error } = await sb.rpc("link_partner_business", { sub: id, est: establishmentId, note }); fail(error);
+  return data as string;
+}
+export async function declineSubmission(sb: SupabaseClient, id: string, reason: string) {
+  const { error } = await sb.rpc("decline_partner_business", { sub: id, reason }); fail(error);
 }
 export async function setRequestChecks(sb: SupabaseClient, requestId: string, done: RequestCheck[]) {
   const { error } = await sb.rpc("set_partner_request_checks", { req: requestId, done }); fail(error);
