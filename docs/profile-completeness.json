@@ -70,19 +70,19 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 845,
+    "total": 844,
     "fields": {
       "nameCategory": {
-        "count": 845,
+        "count": 844,
         "pct": 100
       },
       "address": {
-        "count": 842,
+        "count": 841,
         "pct": 99.6
       },
       "location": {
-        "count": 240,
-        "pct": 28.4
+        "count": 239,
+        "pct": 28.3
       },
       "status": {
         "count": 254,
@@ -113,7 +113,7 @@
         "pct": 2.1
       },
       "fresh90": {
-        "count": 845,
+        "count": 844,
         "pct": 100
       }
     },
@@ -401,23 +401,23 @@
       "label": "Other districts",
       "owner": "unassigned",
       "rule": "address names another former district",
-      "total": 370,
+      "total": 369,
       "fields": {
         "nameCategory": {
-          "count": 370,
+          "count": 369,
           "pct": 100
         },
         "address": {
-          "count": 370,
+          "count": 369,
           "pct": 100
         },
         "location": {
-          "count": 44,
-          "pct": 11.9
+          "count": 43,
+          "pct": 11.7
         },
         "status": {
           "count": 133,
-          "pct": 35.9
+          "pct": 36
         },
         "contact": {
           "count": 0,
@@ -425,7 +425,7 @@
         },
         "hours": {
           "count": 133,
-          "pct": 35.9
+          "pct": 36
         },
         "menu": {
           "count": 0,
@@ -444,7 +444,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 370,
+          "count": 369,
           "pct": 100
         }
       },
@@ -510,19 +510,19 @@
   "byExperience": [
     {
       "experience": "food",
-      "total": 793,
+      "total": 792,
       "fields": {
         "nameCategory": {
-          "count": 793,
+          "count": 792,
           "pct": 100
         },
         "address": {
-          "count": 790,
+          "count": 789,
           "pct": 99.6
         },
         "location": {
-          "count": 221,
-          "pct": 27.9
+          "count": 220,
+          "pct": 27.8
         },
         "status": {
           "count": 252,
@@ -534,7 +534,7 @@
         },
         "hours": {
           "count": 246,
-          "pct": 31
+          "pct": 31.1
         },
         "menu": {
           "count": 0,
@@ -553,7 +553,7 @@
           "pct": 2.3
         },
         "fresh90": {
-          "count": 793,
+          "count": 792,
           "pct": 100
         }
       },

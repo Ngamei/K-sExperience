@@ -4,23 +4,23 @@ Generated 2026-12-01 by `npm run data:profile-completeness` from the canonical d
 
 **Targets** are the PO's proposed launch quality standard (2026-11-28) — target coverage, not measured coverage. **Current** is measured from the records; a field counts only if the record carries it. Real records only (no samples). ✅ meets target · 🟡 at least half way · 🔴 below half.
 
-**845 real establishments** (Food 793 · Coffee 9 · Bars 30 · Spa 6 · Sport 7). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 3; checked in the last 90 days: 100 %.
+**844 real establishments** (Food 792 · Coffee 9 · Bars 30 · Spa 6 · Sport 7). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 3; checked in the last 90 days: 100 %.
 
 ## Overall vs launch standard
 
 | Field | Target | Current | Count | |
 | --- | --- | --- | --- | --- |
-| Business name & category | 100 % | 100 % | 845/845 | ✅ |
-| Verified address | 100 % | 99.6 % | 842/845 | 🟡 |
-| Validated location | 100 % | 28.4 % | 240/845 | 🔴 |
-| Operating status | 90 % | 30.1 % | 254/845 | 🔴 |
-| Phone or contact channel | 85 % | 2.1 % | 18/845 | 🔴 |
-| Opening hours | 80 % | 29.1 % | 246/845 | 🔴 |
-| Menu or service list | 80 % | 0 % | 0/845 | 🔴 |
-| Published prices | 70 % | 3.2 % | 27/845 | 🔴 |
-| Actual business photography | 50 % | 0.1 % | 1/845 | 🔴 |
-| ↳ of which phone number | — | 2.1 % | 18/845 | |
-| Source freshness (≤ 90 days) | — | 100 % | 845/845 | |
+| Business name & category | 100 % | 100 % | 844/844 | ✅ |
+| Verified address | 100 % | 99.6 % | 841/844 | 🟡 |
+| Validated location | 100 % | 28.3 % | 239/844 | 🔴 |
+| Operating status | 90 % | 30.1 % | 254/844 | 🔴 |
+| Phone or contact channel | 85 % | 2.1 % | 18/844 | 🔴 |
+| Opening hours | 80 % | 29.1 % | 246/844 | 🔴 |
+| Menu or service list | 80 % | 0 % | 0/844 | 🔴 |
+| Published prices | 70 % | 3.2 % | 27/844 | 🔴 |
+| Actual business photography | 50 % | 0.1 % | 1/844 | 🔴 |
+| ↳ of which phone number | — | 2.1 % | 18/844 | |
+| Source freshness (≤ 90 days) | — | 100 % | 844/844 | |
 
 ## By research area
 
@@ -33,7 +33,7 @@ Areas follow the PO's research split. An establishment is counted in the first a
 | Q7 & Phú Mỹ Hưng | ChatGPT | 52 | 0 | 100 % | 100 % | 30.8 % | 23.1 % | 0 % | 23.1 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Q1 & Q3 | Claude Code | 195 | 0 | 100 % | 100 % | 23.6 % | 43.1 % | 7.7 % | 40.5 % | 0 % | 11.8 % | 0.5 % | 7.7 % | 100 % |
 | Phú Nhuận & Bình Thạnh | Claude Code | 72 | 0 | 100 % | 100 % | 6.9 % | 33.3 % | 4.2 % | 30.6 % | 0 % | 5.6 % | 0 % | 4.2 % | 100 % |
-| Other districts | unassigned | 370 | 0 | 100 % | 100 % | 11.9 % | 35.9 % | 0 % | 35.9 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| Other districts | unassigned | 369 | 0 | 100 % | 100 % | 11.7 % | 36 % | 0 % | 36 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | District not in address | unassigned | 143 | 0 | 100 % | 97.9 % | 86.7 % | 0.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 
 Columns: Name = Business name & category (target 100 %) · Address = Verified address (target 100 %) · Pin = Validated location (target 100 %) · Status = Operating status (target 90 %) · Contact = Phone or contact channel (target 85 %) · Hours = Opening hours (target 80 %) · Menu = Menu or service list (target 80 %) · Prices = Published prices (target 70 %) · Photo = Actual business photography (target 50 %).
@@ -42,7 +42,7 @@ Columns: Name = Business name & category (target 100 %) · Address = Verified ad
 
 | Experience | Profiles | Launch-ready | Name | Address | Pin | Status | Contact | Hours | Menu | Prices | Photo |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| food | 793 | 0 | 100 % | 99.6 % | 27.9 % | 31.8 % | 2.3 % | 31 % | 0 % | 3.4 % | 0.1 % |
+| food | 792 | 0 | 100 % | 99.6 % | 27.8 % | 31.8 % | 2.3 % | 31.1 % | 0 % | 3.4 % | 0.1 % |
 | coffee | 9 | 0 | 100 % | 100 % | 33.3 % | 11.1 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | bars | 30 | 0 | 100 % | 100 % | 46.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | spa | 6 | 0 | 100 % | 100 % | 0 % | 16.7 % | 0 % | 0 % | 0 % | 0 % | 0 % |
