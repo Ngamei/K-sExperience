@@ -324,3 +324,19 @@ test("D133: the Food Map opens on Tây Nam Bộ; All Vietnam shows every dish", 
   await page.getByTestId("region-all").filter({ visible: true }).first().click();
   await expect(page.getByTestId("region-all").filter({ visible: true }).first()).toHaveAttribute("aria-pressed", "true");
 });
+
+test("D134: on the Food Map, clicking a dish in the list puts a larger card first and highlights its marker; only View dish opens the page", async ({ page, isMobile }) => {
+  test.skip(isMobile, "desktop side list");
+  await page.goto("/");
+  await expect(page.getByTestId("vietnam-map")).toHaveAttribute("data-ready", "1");
+  const card = page.getByTestId("explore-list").getByTestId("dish-card").nth(1);
+  const id = (await card.getAttribute("data-dish-id"))!;
+  await card.click();
+  await expect(page).toHaveURL(/\/$/); // stayed on the map
+  const preview = page.getByTestId("dish-preview").filter({ visible: true });
+  await expect(preview).toBeVisible();
+  await expect(page.getByTestId("explore-list").locator(`[data-dish-id="${id}"]`)).toHaveCount(0); // it moved to the top card
+  await expect(page.locator(`[data-testid="dish-marker"][data-dish-id="${id}"]`)).toHaveAttribute("data-selected", "1", { timeout: 15000 });
+  await preview.getByTestId("preview-view-dish").click();
+  await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
+});

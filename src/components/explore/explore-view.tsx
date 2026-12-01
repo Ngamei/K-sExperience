@@ -2,13 +2,13 @@
 import Link from "next/link";
 import { ArrowRight, List, SlidersHorizontal, X } from "lucide-react";
 import dynamic from "next/dynamic";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useT } from "@/lib/i18n/use-t";
 import { useFilters } from "@/lib/store/filters";
 import { Button } from "@/components/ui/button";
 import { Sheet } from "@/components/ui/sheet";
 import { DishCard } from "@/components/food/dish-card";
-import { DishArt } from "@/components/food/dish-art";
+import { DishThumb } from "@/components/food/dish-image";
 import { CategoryBadge } from "@/components/food/badges";
 import { useFoodData } from "@/components/food/food-data";
 import { ActiveChips, CategoryChips, FilterPanel, RegionChips, SearchBox } from "@/components/food/filter-panel";
@@ -61,9 +61,13 @@ export function ExploreView() {
     return { title: t("explore.title"), sub: t("explore.subtitle") };
   })();
 
+  // D134 (like Nearby): picking a dish on the map or in the list puts a larger card first and highlights its marker;
+  // only "View dish" opens the dish page.
+  const listRef = useRef<HTMLDivElement>(null);
+  const pick = (id: string) => { setSelectedDish(id); setListOpen(false); listRef.current?.scrollTo({ top: 0, behavior: "smooth" }); };
   const list = (
     <div className="grid gap-2.5" data-testid="explore-list">
-      {dishes.map((d) => <DishCard key={d.id} dish={d} status={statusOf(ctx.availability, d.id)} compact />)}
+      {dishes.filter((d) => d.id !== selectedDish).map((d) => <DishCard key={d.id} dish={d} status={statusOf(ctx.availability, d.id)} compact onSelect={pick} />)}
       {dishes.length === 0 && <p className="py-8 text-center text-sm text-muted">—</p>}
     </div>
   );
@@ -79,7 +83,8 @@ export function ExploreView() {
           selectedProvince={selectedProvince}
           selectedRegion={selectedRegion}
           onProvinceClick={onProvinceClick}
-          onDishClick={setSelectedDish}
+          onDishClick={pick}
+          selectedDish={selectedDish}
         />
         {/* Mobile overlays */}
         <div className="pointer-events-none absolute inset-x-0 top-0 space-y-2 p-3 lg:hidden">
@@ -119,7 +124,7 @@ export function ExploreView() {
           </div>
           <ActiveChips count={dishes.length} />
         </div>
-        <div className="min-h-0 flex-1 overflow-y-auto px-6 py-4">
+        <div ref={listRef} className="min-h-0 flex-1 overflow-y-auto px-6 py-4">
           {dish && <div className="mb-4" data-testid="dish-preview"><DishPreview id={dish.id} onClose={() => setSelectedDish(null)} /></div>}
           {list}
         </div>
@@ -144,9 +149,9 @@ function DishPreview({ id, onClose }: { id: string; onClose: () => void }) {
   const d = dishById.get(id)!;
   const o = d.origins.find((x) => x.role === "primary") ?? d.origins[0];
   return (
-    <div className="relative flex gap-3 rounded-2xl border border-line bg-paper p-3.5 shadow-[0_12px_32px_-12px_rgba(41,45,41,.35)]">
+    <div className="relative flex gap-3.5 rounded-2xl border-2 border-terracotta bg-paper p-3.5 shadow-[0_12px_32px_-12px_rgba(182,107,80,.35)]" data-selected="1">
       <button onClick={onClose} className="absolute right-2 top-2 rounded-full p-1.5 text-muted hover:bg-ivory-deep" aria-label={t("common.close")}><X className="size-4" /></button>
-      <DishArt type={d.dishType} category={d.category} size={72} className="bg-ivory" />
+      <DishThumb dish={d} size={88} className="bg-ivory" />
       <div className="min-w-0 flex-1 pr-6">
         <h3 className="font-display text-xl leading-tight">{d.nameVi}</h3>
         <p className="text-xs text-muted">{d.nameEn} · {o.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(o.regionId)?.nameVi}</p>

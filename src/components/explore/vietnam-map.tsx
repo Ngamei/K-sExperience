@@ -48,6 +48,8 @@ interface Props {
   selectedRegion: string | null;
   onProvinceClick: (id: string) => void;
   onDishClick: (id: string) => void;
+  /** D134: the dish picked on the map or in the list — its marker is enlarged and ringed in terracotta. */
+  selectedDish?: string | null;
 }
 
 const fetchJson = (url: string) => fetch(url).then((r) => { if (!r.ok) throw new Error(url); return r.json(); });
@@ -281,9 +283,11 @@ export function VietnamMap(props: Props) {
         el.dataset.dishId = d.id;
         el.setAttribute("aria-label", `${d.nameVi} — ${d.nameEn}`);
         el.title = `${d.nameVi} · ${d.nameEn}`;
-        const size = big ? 46 : 38;
-        el.replaceChildren(medallion(d, size, `0 0 0 2.5px ${CATEGORY_COLORS[d.category]},0 3px 8px rgba(41,45,41,.28)`));
-        if (showNames || big) {
+        const sel = d.id === props.selectedDish;
+        const size = sel ? 58 : big ? 46 : 38;
+        if (sel) { el.dataset.selected = "1"; el.style.zIndex = "5"; }
+        el.replaceChildren(medallion(d, size, sel ? "0 0 0 4px #B66B50,0 6px 16px rgba(41,45,41,.35)" : `0 0 0 2.5px ${CATEGORY_COLORS[d.category]},0 3px 8px rgba(41,45,41,.28)`));
+        if (showNames || big || sel) {
           const name = document.createElement("span");
           name.className = "mt-1 rounded-full bg-[#FFFDF8]/95 px-1.5 text-[10.5px] font-medium leading-4 text-[#292D29] whitespace-nowrap shadow-sm";
           name.textContent = d.nameVi;
@@ -293,7 +297,17 @@ export function VietnamMap(props: Props) {
       }
       return new ml.Marker({ element: el, anchor: "top", offset: [0, -20] }).setLngLat([lng, lat]).addTo(map);
     });
-  }, [ready, props.dishes, positions, tier, zInt, zoom - baseZoom >= 0.9]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [ready, props.dishes, props.selectedDish, positions, tier, zInt, zoom - baseZoom >= 0.9]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // D134: a dish picked from the list that is off-screen or hidden in a cluster — glide/zoom until it has its own marker.
+  useEffect(() => {
+    const map = mapRef.current;
+    const pos = props.selectedDish ? positions.get(props.selectedDish) : undefined;
+    if (!ready || !map || !pos) return;
+    const shown = containerRef.current?.querySelector(`[data-testid="dish-marker"][data-dish-id="${CSS.escape(props.selectedDish!)}"]`);
+    if (shown && map.getBounds().contains(pos)) return;
+    map.easeTo({ center: pos, zoom: Math.max(map.getZoom(), shown ? map.getZoom() : 8.5), duration: 600 });
+  }, [ready, props.selectedDish, positions]);
 
   const level = zoomLevelName(zoom, baseZoom);
 
