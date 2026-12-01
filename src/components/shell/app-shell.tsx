@@ -61,26 +61,33 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className={cn("flex flex-col bg-ivory", fullBleed ? "h-dvh" : "min-h-dvh")} style={vars as React.CSSProperties} data-experience={exp.id}>
       <header className="sticky top-0 z-40 border-b border-line/70 bg-ivory/90 backdrop-blur">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-4 px-4 md:h-16 md:px-6">
-          <Link href={exp.routes.map} className="flex items-baseline gap-2" aria-label="K's Experience home">
+          <Link href={exp.routes.map} className="flex shrink-0 items-baseline gap-2 whitespace-nowrap" aria-label="K's Experience home">
             <Wordmark />
-            <span className="hidden rounded-full bg-sage-soft px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-forest sm:inline">
+            <span className="hidden rounded-full bg-sage-soft px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-forest whitespace-nowrap sm:inline lg:hidden min-[1680px]:inline">
               {loc(exp.name, locale)}
             </span>
           </Link>
-          <nav className="ml-6 hidden items-center gap-1 lg:flex" aria-label="Main">
-            {nav.map((n) => (
-              <Link
-                key={n.slot}
-                href={n.href}
-                className={cn(
-                  "rounded-full px-3 py-1.5 text-sm transition-colors",
-                  isActive(path, n.href, exp.basePath) ? "bg-sage-soft font-medium text-forest" : "text-charcoal/80 hover:bg-ivory-deep",
-                )}
-                data-testid={`nav-${n.slot}`}
-              >
-                {loc(n.label, locale)}
-              </Link>
-            ))}
+          <nav className="ml-2 hidden items-center gap-0.5 lg:flex xl:ml-6 xl:gap-1" aria-label="Main">
+            {nav.map((n) => {
+              const Icon = NAV_ICONS[n.icon];
+              const active = isActive(path, n.href, exp.basePath);
+              return (
+                <Link
+                  key={n.slot}
+                  href={n.href}
+                  className={cn(
+                    "inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-1.5 text-sm transition-colors xl:px-3",
+                    active ? "bg-sage-soft font-medium text-forest" : "text-charcoal/80 hover:bg-ivory-deep",
+                  )}
+                  data-testid={`nav-${n.slot}`}
+                >
+                  {Icon && <Icon className={cn("size-4 shrink-0", active ? "text-forest" : "text-charcoal/60")} aria-hidden />}
+                  {/* Full label on wide screens; the short label (as on the phone bar) on laptop widths so it fits in one line. */}
+                  <span className="hidden min-[1440px]:inline">{loc(n.label, locale)}</span>
+                  <span className="min-[1440px]:hidden" title={loc(n.label, locale)}>{n.slot === "map" ? (locale === "vi" ? "Bản đồ" : "Map") : loc(n.short, locale)}</span>
+                </Link>
+              );
+            })}
           </nav>
           <div className="ml-auto flex items-center gap-1">
             <div className="flex h-8 items-center rounded-full border border-line p-0.5 text-xs font-semibold" role="group" aria-label="Language" data-testid="lang-toggle">
