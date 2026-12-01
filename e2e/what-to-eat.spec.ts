@@ -10,6 +10,11 @@ const setPrefs = async (page: Page, diet: string[], maxSpice = 3) => {
     localStorage.setItem("ks-experience-user", JSON.stringify(raw));
   }, [diet, maxSpice] as const);
 };
+// D157: every filter lives in a side sheet opened from the toolbar; "Show suggestions (n)" applies and closes it.
+const openFilters = async (page: Page) => { await page.getByTestId("wte-filters-open").click(); await expect(page.getByTestId("wte-controls")).toBeVisible(); };
+const apply = async (page: Page) => { await page.getByTestId("wte-apply").click(); await expect(page.getByTestId("wte-controls")).toHaveCount(0); };
+const eligible = async (page: Page) => Number((await page.getByTestId("wte-apply").textContent())!.match(/\((\d+)\)/)![1]);
+const results = (page: Page) => page.getByTestId("wte-results").getByTestId("wte-card");
 const cardIds = async (page: Page) => { await page.getByTestId("wte-card").first().waitFor(); return page.getByTestId("wte-card").evaluateAll((xs) => xs.map((x) => x.getAttribute("data-dish-id"))); };
 
 test.describe("Hôm nay ăn gì?", () => {
@@ -37,19 +42,17 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
   });
 
-  test("guest: entry from Find food near me (D154: not in the menu), default lunch suggestions with reasons, primary action scrolls to results", async ({ page }) => {
+  test("guest: entry from Find food near me (D154: not in the menu); D157: no page heading, three lunch suggestions with reasons, filters in a sheet", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByRole("navigation", { name: /Main/ }).filter({ visible: true }).getByRole("link", { name: /Eat today|What to eat/ })).toHaveCount(0);
     await page.getByTestId("entry-near").filter({ visible: true }).first().click();
     await expect(page).toHaveURL(/\/what-to-eat\/$/);
-    await expect(page.getByTestId("eat-today-full").getByRole("heading", { level: 1 })).toHaveText("Hôm nay ăn gì?"); // the full filters sit under Surprise me
-    await expect(page.getByTestId("wte-meal-lunch")).toHaveAttribute("aria-pressed", "true");
-    await page.getByTestId("wte-find").click();
-    await expect(page.getByTestId("wte-results-section")).toBeInViewport();
-    const cards = page.getByTestId("wte-results").getByTestId("wte-card");
+    const full = page.getByTestId("eat-today-full");
+    await expect(full.getByRole("heading", { level: 1 })).toHaveCount(0); // D157: no "Hôm nay ăn gì?" heading under Surprise me
+    for (const id of ["wte-find", "wte-surprise", "wte-more", "wte-jump-filters", "wte-counts"]) await expect(page.getByTestId(id)).toHaveCount(0);
+    const cards = results(page);
     await expect(cards.first()).toBeVisible();
-    expect(await cards.count()).toBeGreaterThanOrEqual(3);
-    expect(await cards.count()).toBeLessThanOrEqual(6);
+    await expect(cards).toHaveCount(3); // D157: three suggestions
     const first = cards.first();
     await expect(first.getByTestId("wte-reasons").locator("li").first()).toContainText("Suits lunch");
     await expect(first.getByTestId("wte-tags")).toContainText("Lunch");
@@ -57,6 +60,11 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(first.getByTestId("wte-nearest")).toBeVisible();
     await expect(page.getByTestId("wte-disclaimer")).toContainText("allergies");
     await expect(page.getByTestId("wte-collections").locator("button")).toHaveCount(12);
+    // the meal defaults to lunch (HCMC clock); applying from the sheet brings the results into view
+    await openFilters(page);
+    await expect(page.getByTestId("wte-meal-lunch")).toHaveAttribute("aria-pressed", "true");
+    await apply(page);
+    await expect(page.getByTestId("wte-results-section")).toBeInViewport();
     // no horizontal page overflow (pill rows scroll inside the card)
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   });
@@ -64,43 +72,57 @@ test.describe("Hôm nay ăn gì?", () => {
   test("reported bug: saved Vegan + No pork → vegan suggestions, shown as saved, switchable for this meal only", async ({ page }) => {
     await setPrefs(page, ["vegan", "no-pork"]);
     await page.goto("/what-to-eat/");
-    await expect(page.getByTestId("wte-saved-vegan")).toBeVisible();
-    await expect(page.getByTestId("wte-diet-vegan")).toHaveAttribute("aria-pressed", "true");
     await expect(page.getByTestId("wte-card").first()).toBeVisible(); // was: zero results, no explanation
     for (const card of await page.getByTestId("wte-card").all()) await expect(card.getByTestId("wte-tags")).toContainText(/Vegan|Thuần chay/);
-    const veganCount = await page.getByTestId("wte-count-eligible").textContent();
+    await expect(page.getByTestId("wte-filter-count")).toHaveText("2"); // the saved diet counts as active filters
+    await openFilters(page);
+    await expect(page.getByTestId("wte-saved-vegan")).toBeVisible();
+    await expect(page.getByTestId("wte-diet-vegan")).toHaveAttribute("aria-pressed", "true");
+    const veganCount = await eligible(page);
     // switch Vegan off for this meal only
     await page.getByTestId("wte-diet-vegan").click();
     await expect(page.getByTestId("wte-diet-vegan")).toHaveAttribute("aria-pressed", "false");
     await expect(page.getByTestId("wte-prefs")).toContainText("still saved in Settings");
-    await expect(page.getByTestId("wte-count-eligible")).not.toHaveText(veganCount!);
+    await expect.poll(() => eligible(page)).not.toBe(veganCount);
     const stored = await page.evaluate(() => JSON.parse(localStorage.getItem("ks-experience-user")!).state.preferences.diet);
     expect(stored).toEqual(["vegan", "no-pork"]); // Settings untouched
     // Reset restores saved preferences (temporary changes cleared)
     await page.getByTestId("wte-reset").click();
     await expect(page.getByTestId("wte-diet-vegan")).toHaveAttribute("aria-pressed", "true");
+    await expect.poll(() => eligible(page)).toBe(veganCount);
   });
 
   test("zero results are explained and fixable without relaxing the diet", async ({ page }) => {
     await setPrefs(page, ["vegan"]);
     await page.goto("/what-to-eat/");
+    await page.getByTestId("wte-card").first().waitFor();
+    await openFilters(page);
     await page.getByTestId("wte-meal-late-night").click();
+    await apply(page);
     await expect(page.getByTestId("wte-card").first()).toBeVisible(); // meal time only ranks by default
+    await openFilters(page);
     await page.getByTestId("wte-strict-meal").click(); // "Only late night" → explicit hard constraint
+    await expect(page.getByTestId("wte-apply")).toContainText("(0)");
+    await apply(page);
     await expect(page.getByTestId("wte-empty")).toBeVisible();
     await expect(page.getByTestId("wte-blockers")).toContainText("Only this meal");
     await expect(page.getByTestId("wte-blockers")).toContainText("Vegan");
     await page.getByTestId("wte-unblock-meal").click();
     await expect(page.getByTestId("wte-card").first()).toBeVisible();
-    await expect(page.getByTestId("wte-diet-vegan")).toHaveAttribute("aria-pressed", "true");
     for (const card of await page.getByTestId("wte-card").all()) await expect(card.getByTestId("wte-tags")).toContainText("Vegan");
+    await openFilters(page);
+    await expect(page.getByTestId("wte-diet-vegan")).toHaveAttribute("aria-pressed", "true");
   });
 
   test("budget presets, custom budget validation, group total; reset clears temporary filters", async ({ page }) => {
     await page.goto("/what-to-eat/");
+    await page.getByTestId("wte-card").first().waitFor();
+    await openFilters(page);
     await page.getByTestId("wte-budget-u50").click();
     await expect(page.getByTestId("wte-budget-u50")).toHaveAttribute("aria-pressed", "true");
+    await apply(page);
     await expect(page.getByTestId("wte-budget-note")).toBeVisible();
+    await expect(page.getByTestId("wte-filter-count")).toHaveText("1");
     await expect(page.getByTestId("wte-card").first()).toBeVisible(); // unknown prices don't hide dishes…
     // …every option either shows a recorded price inside the budget or is flagged (S6-01: fitting prices rank first)
     for (const card of await page.getByTestId("wte-card").all()) {
@@ -109,9 +131,11 @@ test.describe("Hôm nay ăn gì?", () => {
       if (await card.getByTestId("wte-branch").count()) await expect(card.getByTestId("wte-confirm-price")).toBeVisible();
       else await expect(card.getByTestId("wte-cautions")).toContainText(/No price information/);
     }
+    await openFilters(page);
     await page.getByTestId("wte-budget-custom").click();
     await page.getByTestId("wte-budget-input").fill("-5");
     await expect(page.getByTestId("wte-budget-note")).toHaveCount(0); // invalid input ignored
+    await expect(page.getByTestId("wte-budget-per")).toHaveCount(0);
     await page.getByTestId("wte-budget-input").fill("400000");
     await page.getByTestId("wte-budget-mode").click();
     await expect(page.getByTestId("wte-budget-per")).toContainText("400.000");
@@ -120,49 +144,65 @@ test.describe("Hôm nay ăn gì?", () => {
     await page.getByTestId("wte-reset").click();
     for (const id of ["wte-goal-protein", "wte-occasion-office-lunch", "wte-budget-custom"]) await expect(page.getByTestId(id)).toHaveAttribute("aria-pressed", "false");
     await expect(page.getByTestId("wte-budget-any")).toHaveAttribute("aria-pressed", "true");
+    await apply(page);
+    await expect(page.getByTestId("wte-filter-count")).toHaveCount(0);
   });
 
   test("goals change the ranking; special dining shows only dishes with a listed place", async ({ page }) => {
     await page.goto("/what-to-eat/");
-    const before = await cardIds(page);
+    // D157: three cards show at a time — compare the top six (the three shown + "Show other suggestions")
+    const top6 = async () => {
+      const shown = await cardIds(page);
+      await page.getByTestId("wte-alternatives").click();
+      await expect.poll(() => cardIds(page)).not.toEqual(shown);
+      const other = await cardIds(page);
+      await page.getByTestId("wte-alternatives").click();
+      await expect.poll(() => cardIds(page)).toEqual(shown);
+      return [...shown, ...other];
+    };
+    const before = await top6();
+    await openFilters(page);
     await page.getByTestId("wte-goal-weight").click();
-    await expect.poll(() => cardIds(page)).not.toEqual(before);
+    await apply(page);
+    expect(await top6()).not.toEqual(before);
     await expect(page.getByTestId("wte-card").first().getByTestId("wte-reasons")).toContainText(/vegetables|lighter cooking/);
+    await openFilters(page);
     await page.getByTestId("wte-reset").click();
     await page.getByTestId("wte-occasion-special").click();
+    await apply(page);
     await expect(page.getByTestId("wte-card").first()).toBeVisible();
     await expect(page.getByTestId("wte-no-place")).toHaveCount(0);
   });
 
-  test("surprise picks a different eligible dish; not-today removes; alternatives differ", async ({ page }) => {
+  test("D157: not-today removes a suggestion; other suggestions differ (no in-page surprise button)", async ({ page }) => {
     await page.goto("/what-to-eat/");
     const top = await cardIds(page);
-    await page.getByTestId("wte-surprise").click();
-    await expect(page.getByTestId("wte-card")).toHaveCount(1);
-    const s1 = await page.getByTestId("wte-card").getAttribute("data-dish-id");
-    expect(top).not.toContain(s1);
-    await page.getByTestId("wte-surprise").click();
-    await expect.poll(() => page.getByTestId("wte-card").getAttribute("data-dish-id")).not.toBe(s1);
-    await page.getByRole("button", { name: "Back to top suggestions" }).click();
+    await expect(page.getByTestId("wte-surprise")).toHaveCount(0); // D157: "Surprise me" lives only at the top (eat-surprise)
     const first = top[0]!;
     await page.locator(`[data-testid="wte-card"][data-dish-id="${first}"]`).getByTestId("wte-not-interested").click();
     await expect(page.locator(`[data-testid="wte-card"][data-dish-id="${first}"]`)).toHaveCount(0);
-    const placed = async () => { await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor(); return page.getByTestId("wte-results").getByTestId("wte-card").evaluateAll((xs) => xs.map((x) => x.getAttribute("data-dish-id"))); };
+    const placed = async () => { await results(page).first().waitFor(); return results(page).evaluateAll((xs) => xs.map((x) => x.getAttribute("data-dish-id"))); };
     const now = await placed();
+    expect(now).not.toContain(first);
+    expect(now.length).toBeLessThanOrEqual(3);
     await page.getByTestId("wte-alternatives").click();
     await expect.poll(placed).not.toEqual(now);
     const alt = await placed();
     expect(alt.some((x) => now.includes(x))).toBe(false);
+    expect(alt).not.toContain(first);
+    await page.getByTestId("wte-alternatives").click(); // "Back to top suggestions"
+    await expect.poll(placed).toEqual(now);
   });
 
-  test("advanced filters, save, find nearby", async ({ page }) => {
+  test("advanced filters (D157: in the filter sheet, counted on the Filters button), save, find nearby", async ({ page }) => {
     await page.goto("/what-to-eat/");
-    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor(); // hydrated: a click before this is lost under load
-    await page.getByTestId("wte-more").click();
+    await results(page).first().waitFor(); // hydrated: a click before this is lost under load
+    await expect(page.getByTestId("wte-filter-count")).toHaveCount(0);
+    await openFilters(page);
     await page.getByTestId("wte-exclude").fill("zzzz-nothing");
     await page.getByTestId("wte-service-dine-in").click();
-    await page.getByTestId("wte-apply").click();
-    await expect(page.getByTestId("wte-advanced-count")).toHaveText("2");
+    await apply(page);
+    await expect(page.getByTestId("wte-filter-count")).toHaveText("2");
     const card = page.getByTestId("wte-card").first();
     await card.getByTestId("wte-save").click();
     await expect(card.getByTestId("wte-save")).toHaveAttribute("aria-pressed", "true");
@@ -174,14 +214,16 @@ test.describe("Hôm nay ăn gì?", () => {
 
   test("KEX-03: one peanut control; every card says unknown — confirm first, never fits", async ({ page }) => {
     await page.goto("/what-to-eat/");
-    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor(); // hydrated: a click before this is lost under load
-    await page.getByTestId("wte-more").click();
+    await results(page).first().waitFor(); // hydrated: a click before this is lost under load
+    await openFilters(page);
     await expect(page.getByTestId("wte-allergen-egg")).toBeVisible();
     await expect(page.getByTestId("wte-allergen-peanut")).toHaveCount(0); // peanut lives only in the Dietary row
-    await page.getByTestId("wte-apply").click();
+    await apply(page);
     await expect(page.getByTestId("wte-allergen-unknown")).toHaveCount(0);
+    await openFilters(page);
     await page.getByTestId("wte-diet-no-peanut").click();
     await expect(page.getByTestId("wte-diet-no-peanut")).toHaveAttribute("aria-pressed", "true");
+    await apply(page);
     const cards = page.getByTestId("wte-card");
     await cards.first().waitFor();
     const n = await cards.count();
@@ -193,13 +235,13 @@ test.describe("Hôm nay ăn gì?", () => {
 
   test("KEX-10: closing a dialog with Escape returns focus to the control that opened it", async ({ page }) => {
     await page.goto("/what-to-eat/");
-    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor();
-    await page.getByTestId("wte-more").focus();
+    await results(page).first().waitFor();
+    await page.getByTestId("wte-filters-open").focus();
     await page.keyboard.press("Enter");
     await expect(page.getByTestId("wte-filter-panel")).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(page.getByTestId("wte-filter-panel")).toHaveCount(0);
-    await expect(page.getByTestId("wte-more")).toBeFocused();
+    await expect(page.getByTestId("wte-filters-open")).toBeFocused();
     // the business report dialog behaves the same way
     await page.goto("/places/pho-hoa-pasteur/");
     await page.waitForLoadState("networkidle"); // keyboard input before hydration is lost under load
@@ -216,7 +258,7 @@ test.describe("Hôm nay ăn gì?", () => {
     const food = await (await request.get("/data/food.json")).json();
     const linkOf = (dish: string, rest: string) => food.links.find((x: { dishId: string; restaurantId: string }) => x.dishId === dish && x.restaurantId === rest);
     await page.goto("/what-to-eat/");
-    const cards = page.getByTestId("wte-results").getByTestId("wte-card");
+    const cards = results(page);
     await cards.first().waitFor();
     for (const card of await cards.all()) {
       const dish = (await card.getAttribute("data-dish-id"))!;
@@ -246,9 +288,11 @@ test.describe("Hôm nay ăn gì?", () => {
     const food = await (await request.get("/data/food.json")).json();
     await page.goto("/what-to-eat/");
     await page.getByTestId("wte-card").first().waitFor();
+    await openFilters(page);
     await page.getByTestId("wte-occasion-office-lunch").click();
     await page.getByTestId("wte-budget-u50").click();
-    const cards = page.getByTestId("wte-results").getByTestId("wte-card");
+    await apply(page);
+    const cards = results(page);
     await cards.first().waitFor();
     let checked = 0;
     for (const card of await cards.all()) {
@@ -271,31 +315,37 @@ test.describe("Hôm nay ăn gì?", () => {
     expect(checked).toBeGreaterThan(0);
   });
 
-  test("C2: the first screen shows actionable options — 2 on a phone, controls beside results on desktop", async ({ page, isMobile }) => {
+  test("D157: the first screen shows the Filters button and three actionable options — 2 above the phone nav, one row on desktop; filters open in a sheet", async ({ page, isMobile }) => {
     await page.goto("/what-to-eat/");
-    const cards = page.getByTestId("wte-results").getByTestId("wte-card");
+    const cards = results(page);
     await cards.first().waitFor();
-    // The filter screen sits under "Surprise me" — measure from where it starts.
+    await expect(cards).toHaveCount(3);
+    await expect(page.getByTestId("wte-controls")).toHaveCount(0); // no filter column beside or above the results
+    // The suggestions sit under "Surprise me" — measure from where they start.
     await page.getByTestId("eat-today-full").evaluate((e) => window.scrollTo(0, e.getBoundingClientRect().top + window.scrollY));
+    await expect(page.getByTestId("wte-filters-open")).toBeInViewport();
     if (isMobile) {
-      // from the top of the filter screen: the first two options' Maps links sit above the bottom navigation
+      // the first two options' Maps links sit above the bottom navigation
       const navTop = (await page.getByRole("navigation", { name: "Main mobile" }).boundingBox())!.y;
       for (const i of [0, 1]) {
         const maps = (await cards.nth(i).getByTestId("wte-branch-maps").boundingBox())!;
         expect(maps.y + maps.height, `card ${i + 1} Maps link above the nav`).toBeLessThanOrEqual(navTop);
       }
-      // the other controls are one tap away and still work
-      await page.getByTestId("wte-jump-filters").click();
-      await expect(page.getByTestId("wte-occasion-office-lunch")).toBeInViewport();
     } else {
-      const controls = (await page.getByTestId("wte-controls").boundingBox())!;
-      const more = (await page.getByTestId("wte-controls-more").boundingBox())!;
-      const results = (await page.getByTestId("wte-results-section").boundingBox())!;
-      expect(results.x).toBeGreaterThan(controls.x + controls.width - 1); // results to the right
-      expect(Math.abs(more.x - controls.x)).toBeLessThan(1); // both control cards in the left column
-      expect(Math.abs(more.y - (controls.y + controls.height)), "the two control cards read as one (no gap)").toBeLessThan(2);
-      await expect(page.getByTestId("wte-jump-filters")).toBeHidden();
+      // three cards side by side in one row
+      const boxes = await Promise.all([0, 1, 2].map(async (i) => (await cards.nth(i).boundingBox())!));
+      for (const i of [1, 2]) {
+        expect(Math.abs(boxes[i]!.y - boxes[0]!.y)).toBeLessThan(2);
+        expect(boxes[i]!.x).toBeGreaterThan(boxes[i - 1]!.x + boxes[i - 1]!.width - 1);
+      }
     }
+    // every control is one tap away, in the sheet, and still works
+    await openFilters(page);
+    await expect(page.getByTestId("wte-occasion-office-lunch")).toBeInViewport();
+    await page.getByTestId("wte-occasion-office-lunch").click();
+    await expect(page.getByTestId("wte-occasion-office-lunch")).toHaveAttribute("aria-pressed", "true");
+    await apply(page);
+    await expect(page.getByTestId("wte-filter-count")).toHaveText("1");
   });
 
   test("C3: distances say where they are measured from — Bến Thành by default, no GPS prompt; one shared origin", async ({ page, context }) => {
@@ -306,13 +356,13 @@ test.describe("Hôm nay ăn gì?", () => {
       if (g) g.getCurrentPosition = () => { (window as unknown as { __gpsAsked: () => void }).__gpsAsked(); };
     });
     await page.goto("/what-to-eat/");
-    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor();
+    await results(page).first().waitFor();
     const origin = page.getByTestId("wte-origin");
     await expect(origin).toBeVisible();
     await expect(origin).toContainText("Distance from");
     await expect(page.getByTestId("wte-origin-input").locator("option:checked")).toHaveText("Bến Thành");
     // choosing another area changes the distances and is the same origin on Nearby
-    const km = async () => (await page.getByTestId("wte-results").getByTestId("wte-card").first().getByTestId("wte-nearest").textContent())!;
+    const km = async () => (await results(page).first().getByTestId("wte-nearest").textContent())!;
     const before = await km();
     await page.getByTestId("wte-origin-input").selectOption("thao-dien");
     await expect.poll(km).not.toBe(before);
@@ -321,57 +371,68 @@ test.describe("Hôm nay ăn gì?", () => {
     expect(asked, "no GPS request without choosing My location").toBe(false);
   });
 
-  test("C5: two separate doors — the Atlas leads to 'Find food near me', the lunch shortlist leads back", async ({ page, isMobile }) => {
+  test("C5 (D157): 'Find food near me' leads to the lunch shortlist; the main navigation leads back (no Atlas card on the page)", async ({ page, isMobile }) => {
     for (const path of ["/", "/discover/"]) {
       await page.goto(path);
-      await expect(page.getByTestId("entry-near")).toContainText("Find food near me");
+      await expect(page.getByTestId("entry-near").filter({ visible: true }).first()).toContainText("Find food near me");
     }
-    await page.getByTestId("entry-near").click();
+    await page.getByTestId("entry-near").filter({ visible: true }).first().click();
     await expect(page).toHaveURL(/\/what-to-eat\/$/);
-    await page.getByTestId("wte-results").getByTestId("wte-card").first().waitFor();
+    await results(page).first().waitFor();
     await expect(page.getByTestId("entry-near")).toHaveCount(0); // not repeated on the shortlist itself
-    if (isMobile) {
-      await expect(page.getByTestId("entry-atlas")).toBeHidden(); // phones: the Explore tab is the way back; options keep the first screen
-      await page.getByRole("navigation", { name: "Main mobile" }).getByRole("link", { name: /Explore/ }).click();
-    } else {
-      await expect(page.getByTestId("entry-atlas")).toContainText("Where does this dish come from?");
-      await page.getByTestId("entry-atlas").click();
-    }
+    await expect(page.getByTestId("entry-atlas")).toHaveCount(0); // D157: the "Where does this dish come from?" card is gone
+    if (isMobile) await page.getByRole("navigation", { name: "Main mobile" }).getByRole("link", { name: /Explore/ }).click();
+    else await page.getByTestId("nav-map").click();
     await expect(page).toHaveURL(/\/$/);
   });
 
   test("marking as eaten with skip-recent removes the dish", async ({ page }) => {
     await page.goto("/what-to-eat/");
-    const card = page.getByTestId("wte-card").first();
-    const id = await card.getAttribute("data-dish-id");
+    await page.getByTestId("wte-card").first().waitFor();
+    const id = await page.getByTestId("wte-card").first().getAttribute("data-dish-id");
+    const card = page.locator(`[data-testid="wte-card"][data-dish-id="${id}"]`);
     await card.getByTestId("wte-eaten").click();
-    await page.getByTestId("wte-more").click();
+    await expect(card.getByTestId("wte-eaten")).toHaveAttribute("aria-pressed", "true");
+    await openFilters(page);
     await page.getByTestId("wte-recent-7").click();
-    await page.getByTestId("wte-apply").click();
+    await apply(page);
     await expect(page.locator(`[data-testid="wte-card"][data-dish-id="${id}"]`)).toHaveCount(0);
   });
 
-  test("results are split: places first, then dishes without listed places; counts are shown", async ({ page }) => {
+  test("D157: only three suggestions, all with a listed place; no counts or unplaced section; 'Show suggestions (n)' gives the eligible count", async ({ page }) => {
     await page.goto("/what-to-eat/");
-    await expect(page.getByTestId("wte-placed-heading")).toBeVisible();
-    for (const c of await page.getByTestId("wte-results").getByTestId("wte-card").all()) await expect(c.getByTestId("wte-no-place")).toHaveCount(0);
-    const unplaced = page.getByTestId("wte-unplaced");
-    await expect(unplaced).toBeVisible();
-    for (const c of await unplaced.getByTestId("wte-card").all()) await expect(c.getByTestId("wte-no-place")).toBeVisible();
-    const n = async (id: string) => Number(await page.getByTestId(id).textContent());
-    expect(await n("wte-count-placed") + await n("wte-count-unplaced")).toBe(await n("wte-count-eligible"));
-    expect(await n("wte-count-places")).toBeGreaterThan(0);
+    const cards = results(page);
+    await cards.first().waitFor();
+    await expect(cards).toHaveCount(3);
+    for (const c of await cards.all()) {
+      await expect(c.getByTestId("wte-no-place")).toHaveCount(0);
+      await expect(c.getByTestId("wte-branch")).toBeVisible();
+    }
+    for (const id of ["wte-placed-heading", "wte-unplaced", "wte-counts", "wte-count-eligible", "wte-count-placed", "wte-count-unplaced", "wte-count-places"]) await expect(page.getByTestId(id)).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "Suggestions for you" })).toHaveCount(0);
+    await openFilters(page);
+    const all = await eligible(page);
+    expect(all).toBeGreaterThanOrEqual(3);
+    // a hard filter narrows the eligible count shown on the apply button
+    await page.getByTestId("wte-diet-vegan").click();
+    await expect.poll(() => eligible(page)).toBeLessThan(all);
+    await apply(page);
+    await expect(page.getByTestId("wte-filter-count")).toHaveText("1");
+    expect(await cards.count()).toBeLessThanOrEqual(3);
   });
 
   test("Vietnamese", async ({ page }) => {
     await page.goto("/settings/");
     await page.getByTestId("locale-vi").click();
     await page.goto("/what-to-eat/");
-    await expect(page.getByTestId("wte-find")).toContainText("Gợi ý món ăn");
     await expect(page.getByTestId("wte-card").first().getByTestId("wte-reasons")).toContainText("Hợp cho bữa trưa");
-    // KEX-11: no raw English filter values or Passport labels in the Vietnamese UI
-    await page.getByTestId("wte-more").click();
+    await expect(page.getByTestId("wte-filters-open")).toHaveAccessibleName("Bộ lọc");
+    // KEX-11: no raw English filter values or Passport labels in the Vietnamese UI (D157: the filters live in the sheet)
+    await openFilters(page);
+    await expect(page.getByTestId("wte-apply")).toContainText("Xem gợi ý");
     await expect(page.getByTestId("wte-protein-poultry")).toHaveText("Gia cầm");
+    await expect(page.getByTestId("wte-controls")).not.toContainText(/\b(Lunch|Dinner|Budget|Dietary|Vegan|Custom|per person)\b/);
+    await expect(page.getByTestId("wte-filter-panel")).not.toContainText(/\b(Poultry|Seafood|Exclude ingredients|Max spice|Dine in|Takeaway)\b/);
     await page.keyboard.press("Escape");
     await page.goto("/passport/");
     await expect(page.getByTestId("passport-more-stats")).toContainText("Ghi chú nếm thử");
