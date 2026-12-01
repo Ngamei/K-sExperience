@@ -28,24 +28,41 @@ test.describe("Hôm nay ăn gì?", () => {
   // The default meal follows the HCMC clock; pin it to 12:00 (lunch).
   test.beforeEach(async ({ page }) => { await page.clock.setFixedTime(new Date("2026-11-27T12:00:00+07:00")); });
 
-  test("D152: Surprise me gives one savory dish with places; Another one picks a different savory dish", async ({ page }) => {
+  test("D152/D160: Surprise me opens a carousel of savory dishes with places; next/prev, keys and swipe move between them", async ({ page, isMobile }) => {
     await page.goto("/what-to-eat/");
     await expect(page.getByTestId("eat-surprise-card")).toHaveCount(0);
     await page.getByTestId("eat-surprise").click();
-    const card = page.getByTestId("eat-surprise-card");
-    await expect(card).toHaveAttribute("data-category", "savory");
-    await expect(card.getByTestId("eat-surprise-places")).toBeVisible();
-    const seen = new Set<string>();
-    for (let i = 0; i < 6; i++) {
-      const id = (await card.getAttribute("data-dish-id"))!;
-      expect(seen.has(id) && seen.size === 1, "never the same dish twice in a row").toBe(false);
-      seen.add(id);
-      await expect(card).toHaveAttribute("data-category", "savory");
-      await page.getByTestId("eat-surprise-again").click();
-      await expect(card).not.toHaveAttribute("data-dish-id", id);
+    const cards = page.getByTestId("eat-surprise-card");
+    expect(await cards.count()).toBeGreaterThan(5);
+    for (const cat of await cards.evaluateAll((els) => els.map((e) => e.getAttribute("data-category")))) expect(cat).toBe("savory");
+    const ids = await cards.evaluateAll((els) => els.map((e) => e.getAttribute("data-dish-id")));
+    expect(new Set(ids).size, "no dish twice in the deck").toBe(ids.length);
+    const active = page.locator('[data-testid="eat-surprise-card"][data-active="1"]');
+    await expect(active).toHaveAttribute("data-index", "0");
+    await expect(active.getByTestId("eat-surprise-places")).toBeVisible();
+    await expect(page.getByTestId("eat-surprise-count")).toHaveText(`1 / ${ids.length}`);
+    await active.getByTestId("eat-surprise-again").click(); // "next"
+    await expect(active).toHaveAttribute("data-index", "1");
+    if (!isMobile) {
+      await page.getByTestId("eat-surprise-next").click();
+      await expect(active).toHaveAttribute("data-index", "2");
+      await page.getByTestId("eat-surprise-prev").click();
+      await expect(active).toHaveAttribute("data-index", "1");
+      await page.getByTestId("eat-surprise-track").focus();
+      await page.keyboard.press("ArrowRight");
+      await expect(active).toHaveAttribute("data-index", "2");
+    } else {
+      // swipe: scroll the track one card to the left
+      await page.waitForTimeout(600); // let the "next" glide finish
+      await page.getByTestId("eat-surprise-track").evaluate((el) => {
+        const c = el.querySelector<HTMLElement>('[data-index="2"]')!;
+        el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.clientWidth) / 2 });
+      });
+      await expect(active).toHaveAttribute("data-index", "2");
     }
-    const id = (await card.getAttribute("data-dish-id"))!;
-    await page.getByTestId("eat-surprise-view").click();
+    await expect(page.getByTestId("eat-surprise-count")).toHaveText(`3 / ${ids.length}`);
+    const id = (await active.getAttribute("data-dish-id"))!;
+    await active.getByTestId("eat-surprise-view").click();
     await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
   });
 
