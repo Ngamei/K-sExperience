@@ -1,0 +1,28 @@
+{
+  "batchId": "CC-CAT-002",
+  "experience": "food",
+  "kind": "catalogue",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-01",
+  "method": "PO request (2026-12-01): add Bánh canh cua, a Saigon street-food staple missing from the catalogue (only regional bánh canh variants — ghẹ Vũng Tàu, Nam Phổ, Trảng Bàng… — existed). Kept separate from Bánh canh ghẹ Vũng Tàu (swimming crab, regional dish). Facts from English Wikipedia 'Bánh canh' (variant list: 'a rich, thick crab soup, often with the addition of quail eggs'; origin of bánh canh in Đông Nam Bộ per Vietnamese Wikipedia) and the VnExpress recipe it cites. Origin is an association with the South-east / Saigon, not a birthplace claim. Spice level, meal times and prices omitted (not sourced).",
+  "dishes": [
+    {
+      "nameVi": "Bánh canh cua",
+      "nameEn": "Crab thick-noodle soup",
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": "region:dong-nam-bo; ~Hồ Chí Minh",
+      "ingredients": "thick tapioca-rice noodles; crab meat; crab cake; quail eggs",
+      "taste": "umami; rich",
+      "dietary": "contains-seafood",
+      "descriptionVi": "Sợi bánh canh trong nước dùng cua sánh đặc, ăn với thịt cua, chả cua và trứng cút — món quen của Sài Gòn.",
+      "descriptionEn": "Thick noodles in a rich, thickened crab broth with crab meat, crab cake and quail eggs — a Saigon favourite.",
+      "sources": [
+        { "title": "Bánh canh — Wikipedia (English), variants", "url": "https://en.wikipedia.org/wiki/B%C3%A1nh_canh", "accessed": "2026-12-01" },
+        { "title": "Bánh canh — Wikipedia (Vietnamese)", "url": "https://vi.wikipedia.org/wiki/B%C3%A1nh_canh", "accessed": "2026-12-01" },
+        { "title": "Bánh canh cua biển đậm đà nước dùng thích hợp cho ngày lạnh — VnExpress", "url": "https://vnexpress.net/banh-canh-cua-bien-dam-da-nuoc-dung-thich-hop-cho-ngay-lanh-3682200.html", "accessed": "2026-12-01" }
+      ],
+      "verificationStatus": "pending-review"
+    }
+  ]
+}

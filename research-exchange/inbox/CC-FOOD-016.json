@@ -1,0 +1,83 @@
+{
+  "batchId": "CC-FOOD-016",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-01",
+  "method": "PO request (2026-12-01) to enrich vegetarian dishes and venues: four existing venues whose own names state a chay dish added in CC-CAT-003 (hủ tiếu chay, gỏi cuốn chay, cơm tấm chay) get that link. Same name, address and former district as their original batches (CC-FOOD-013, CC-FOODY-001) so they merge into the existing records; sources are the ones already cited. Status: source-listed.",
+  "venues": [
+    {
+      "name": "Cô Tuyết - Hủ tiếu & Gỏi cuốn chay",
+      "address": "333A Hàn Hải Nguyên",
+      "district": "Quận 11",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-chay",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm",
+          "evidence": "toplist.vn “Top 8 Quán gỏi cuốn ngon nhất Quận 11, TP. HCM” names this venue “Cô Tuyết - Hủ tiếu & Gỏi cuốn chay” at 333A Hàn Hải Nguyên (Quận 11); the venue's name states hủ tiếu (chay)."
+        },
+        {
+          "dishId": "goi-cuon-chay",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm",
+          "evidence": "toplist.vn “Top 8 Quán gỏi cuốn ngon nhất Quận 11, TP. HCM” names this venue “Cô Tuyết - Hủ tiếu & Gỏi cuốn chay” at 333A Hàn Hải Nguyên (Quận 11); the venue's name states gỏi cuốn chay."
+        }
+      ],
+      "note": "Existing venue (same name + address as its earlier batch); adds the chay dish its own name states."
+    },
+    {
+      "name": "Hủ Tíu Chay Cây Đề Quang Trung",
+      "address": "449 Quang Trung",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-chay",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm",
+          "evidence": "toplist.vn “Top 7 Quán gỏi cuốn ngon nhất Quận Gò Vấp, TP. HCM” names this venue “Hủ Tíu Chay Cây Đề Quang Trung” at 449 Quang Trung (Gò Vấp); the venue's name states hủ tíu chay."
+        }
+      ],
+      "note": "Existing venue (same name + address as its earlier batch); adds the chay dish its own name states."
+    },
+    {
+      "name": "Hủ tiếu chay Cây Đề",
+      "address": "01 Diệp Minh Châu",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "hu-tieu-chay",
+          "url": "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm",
+          "evidence": "toplist.vn “Top 5 Quán gỏi cuốn ngon nhất Quận Tân Phú, TP. HCM” names this venue “Hủ tiếu chay Cây Đề” at 01 Diệp Minh Châu (Tân Phú); the venue's name states hủ tiếu chay."
+        }
+      ],
+      "note": "Existing venue (same name + address as its earlier batch); adds the chay dish its own name states."
+    },
+    {
+      "name": "Sở Nguyện Chay - Bún Riêu Chay & Cơm Tấm Chay",
+      "address": "1024/1C Tỉnh Lộ 10",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/so-nguyen-chay-bun-rieu-chay-com-tam-chay"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-tam-chay",
+          "url": "https://www.foody.vn/ho-chi-minh/so-nguyen-chay-bun-rieu-chay-com-tam-chay",
+          "evidence": "Foody.vn listing (open, checked 2026-11-30) names this venue “Sở Nguyện Chay - Bún Riêu Chay & Cơm Tấm Chay” at 1024/1C Tỉnh Lộ 10 (Bình Tân); the venue's name states cơm tấm chay (D113: Foody listing name contains the dish)."
+        }
+      ],
+      "note": "Existing venue (same name + address as its earlier batch); adds the chay dish its own name states."
+    }
+  ]
+}

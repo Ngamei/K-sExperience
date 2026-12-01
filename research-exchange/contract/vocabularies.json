@@ -665,7 +665,14 @@
       "canh-bo-nau-khe",
       "nham-tram",
       "goi-ca-dang",
-      "banh-troi"
+      "banh-troi",
+      "banh-canh-cua",
+      "com-chay",
+      "lau-nam-chay",
+      "banh-xeo-chay",
+      "goi-cuon-chay",
+      "com-tam-chay",
+      "hu-tieu-chay"
     ]
   },
   "evidence": {

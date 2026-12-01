@@ -4,23 +4,23 @@ Generated 2026-12-01 by `npm run data:profile-completeness` from the canonical d
 
 **Targets** are the PO's proposed launch quality standard (2026-11-28) — target coverage, not measured coverage. **Current** is measured from the records; a field counts only if the record carries it. Real records only (no samples). ✅ meets target · 🟡 at least half way · 🔴 below half.
 
-**841 real establishments** (Food 789 · Coffee 9 · Bars 30 · Spa 6 · Sport 7). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 3; checked in the last 90 days: 100 %.
+**949 real establishments** (Food 897 · Coffee 9 · Bars 30 · Spa 6 · Sport 7). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 3; checked in the last 90 days: 100 %.
 
 ## Overall vs launch standard
 
 | Field | Target | Current | Count | |
 | --- | --- | --- | --- | --- |
-| Business name & category | 100 % | 100 % | 841/841 | ✅ |
-| Verified address | 100 % | 99.6 % | 838/841 | 🟡 |
-| Validated location | 100 % | 28.4 % | 239/841 | 🔴 |
-| Operating status | 90 % | 30.2 % | 254/841 | 🔴 |
-| Phone or contact channel | 85 % | 2.1 % | 18/841 | 🔴 |
-| Opening hours | 80 % | 29.3 % | 246/841 | 🔴 |
-| Menu or service list | 80 % | 0 % | 0/841 | 🔴 |
-| Published prices | 70 % | 3.2 % | 27/841 | 🔴 |
-| Actual business photography | 50 % | 0.1 % | 1/841 | 🔴 |
-| ↳ of which phone number | — | 2.1 % | 18/841 | |
-| Source freshness (≤ 90 days) | — | 100 % | 841/841 | |
+| Business name & category | 100 % | 100 % | 949/949 | ✅ |
+| Verified address | 100 % | 99.7 % | 946/949 | 🟡 |
+| Validated location | 100 % | 27.5 % | 261/949 | 🔴 |
+| Operating status | 90 % | 31.6 % | 300/949 | 🔴 |
+| Phone or contact channel | 85 % | 1.9 % | 18/949 | 🔴 |
+| Opening hours | 80 % | 30.8 % | 292/949 | 🔴 |
+| Menu or service list | 80 % | 0 % | 0/949 | 🔴 |
+| Published prices | 70 % | 2.8 % | 27/949 | 🔴 |
+| Actual business photography | 50 % | 0.1 % | 1/949 | 🔴 |
+| ↳ of which phone number | — | 1.9 % | 18/949 | |
+| Source freshness (≤ 90 days) | — | 100 % | 949/949 | |
 
 ## By research area
 
@@ -30,11 +30,11 @@ Areas follow the PO's research split. An establishment is counted in the first a
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Thảo Điền & An Phú | ChatGPT | 11 | 0 | 100 % | 100 % | 36.4 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Sala & Thủ Thiêm | ChatGPT | 2 | 0 | 100 % | 100 % | 50 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| Q7 & Phú Mỹ Hưng | ChatGPT | 52 | 0 | 100 % | 100 % | 30.8 % | 23.1 % | 0 % | 23.1 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| Q1 & Q3 | Claude Code | 194 | 0 | 100 % | 100 % | 23.7 % | 43.3 % | 7.7 % | 40.7 % | 0 % | 11.9 % | 0.5 % | 7.7 % | 100 % |
-| Phú Nhuận & Bình Thạnh | Claude Code | 72 | 0 | 100 % | 100 % | 6.9 % | 33.3 % | 4.2 % | 30.6 % | 0 % | 5.6 % | 0 % | 4.2 % | 100 % |
-| Other districts | unassigned | 368 | 0 | 100 % | 100 % | 12 % | 36.1 % | 0 % | 36.1 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| District not in address | unassigned | 142 | 0 | 100 % | 97.9 % | 86.6 % | 0.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| Q7 & Phú Mỹ Hưng | ChatGPT | 54 | 0 | 100 % | 100 % | 29.6 % | 24.1 % | 0 % | 24.1 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| Q1 & Q3 | Claude Code | 209 | 0 | 100 % | 100 % | 23.4 % | 43.5 % | 7.2 % | 41.1 % | 0 % | 11 % | 0.5 % | 7.2 % | 100 % |
+| Phú Nhuận & Bình Thạnh | Claude Code | 81 | 0 | 100 % | 100 % | 7.4 % | 35.8 % | 3.7 % | 33.3 % | 0 % | 4.9 % | 0 % | 3.7 % | 100 % |
+| Other districts | unassigned | 435 | 0 | 100 % | 100 % | 12.6 % | 37.7 % | 0 % | 37.7 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| District not in address | unassigned | 157 | 0 | 100 % | 98.1 % | 82.8 % | 1.9 % | 0 % | 1.3 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 
 Columns: Name = Business name & category (target 100 %) · Address = Verified address (target 100 %) · Pin = Validated location (target 100 %) · Status = Operating status (target 90 %) · Contact = Phone or contact channel (target 85 %) · Hours = Opening hours (target 80 %) · Menu = Menu or service list (target 80 %) · Prices = Published prices (target 70 %) · Photo = Actual business photography (target 50 %).
 
@@ -42,7 +42,7 @@ Columns: Name = Business name & category (target 100 %) · Address = Verified ad
 
 | Experience | Profiles | Launch-ready | Name | Address | Pin | Status | Contact | Hours | Menu | Prices | Photo |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| food | 789 | 0 | 100 % | 99.6 % | 27.9 % | 31.9 % | 2.3 % | 31.2 % | 0 % | 3.4 % | 0.1 % |
+| food | 897 | 0 | 100 % | 99.7 % | 27 % | 33.2 % | 2 % | 32.6 % | 0 % | 3 % | 0.1 % |
 | coffee | 9 | 0 | 100 % | 100 % | 33.3 % | 11.1 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | bars | 30 | 0 | 100 % | 100 % | 46.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | spa | 6 | 0 | 100 % | 100 % | 0 % | 16.7 % | 0 % | 0 % | 0 % | 0 % | 0 % |
@@ -89,13 +89,14 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Pasteur Street Craft Beer – Metropole (`pasteur-street-craft-beer-metropole-20-nguyen-thien-thanh`) | bars | 1 | location, status, contact, hours, menu, prices |
 | Pasteur Street Craft Beer – Sala (`pasteur-street-craft-beer-sala-74-nguyen-co-thach`) | bars | 1 | status, contact, hours, menu, prices |
 
-### Q7 & Phú Mỹ Hưng — ChatGPT (52 profiles missing fields)
+### Q7 & Phú Mỹ Hưng — ChatGPT (54 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |
 | Bún Chả Thăng Long (`bun-cha-thang-long-52-duong-so-10`) | food | 2 | contact, menu, prices |
 | Anh Tuấn - Bún Chả Cá Đà Nẵng (`anh-tuan-bun-cha-ca-da-nang-793-57-tran-xuan-soan`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Canh Bến Có - Nguyễn Hữu Thọ (`banh-canh-ben-co-nguyen-huu-tho-87-nguyen-huu-tho`) | food | 1 | location, status, contact, hours, menu, prices |
+| Bánh Canh Cua 56 (`banh-canh-cua-56-56c-duong-so-25`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Đa Cua Lão Ngư (`banh-da-cua-lao-ngu-105-duong-so-53`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Tét Trà Cuôn - Lê Văn Lương (`banh-tet-tra-cuon-le-van-luong-78-le-van-luong`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bún Cá & Canh Cá Quỳnh Côi - Cô Dịu Quận 7 - Đường 79 (`bun-ca-canh-ca-quynh-coi-co-diu-quan-7-duong-79-82-duong-79`) | food | 1 | location, status, contact, hours, menu, prices |
@@ -107,9 +108,8 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Kem Bơ Sầu Riêng Bí Đỏ Thỏ Ngọc Xinh Xinh (`kem-bo-sau-rieng-bi-do-tho-ngoc-xinh-xinh-56-nguyen-duc-canh`) | food | 1 | location, status, contact, hours, menu, prices |
 | Lẩu Mắm Bà Dú (`lau-mam-ba-du-436-nguyen-thi-thap`) | food | 1 | location, status, contact, hours, menu, prices |
 | Mì Vằn Thắn - Tường Huyền (`mi-van-than-tuong-huyen-280-nguyen-luong-bang`) | food | 1 | location, status, contact, hours, menu, prices |
-| Ốc Ben (`oc-ben-12-duong-so-3`) | food | 1 | location, status, contact, hours, menu, prices |
 
-### Q1 & Q3 — Claude Code (194 profiles missing fields)
+### Q1 & Q3 — Claude Code (209 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |
@@ -127,12 +127,15 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình (`ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Bèo Huế Thùy Linh (`banh-beo-hue-thuy-linh-209-le-van-sy`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Bèo Xíu (`banh-beo-xiu-284-le-van-sy`) | food | 1 | location, status, contact, hours, menu, prices |
-| Bánh canh Trảng Bàng Ba Xi (`banh-canh-trang-bang-ba-xi-135-vo-van-tan`) | food | 1 | location, status, contact, hours, menu, prices |
+| Bánh Canh Cua Anh Vũ (`banh-canh-cua-anh-vu-19-calmette`) | food | 1 | location, status, contact, hours, menu, prices |
 
-### Phú Nhuận & Bình Thạnh — Claude Code (72 profiles missing fields)
+### Phú Nhuận & Bình Thạnh — Claude Code (81 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |
+| Cơm chay An Nhiên (`com-chay-an-nhien-673-xo-viet-nghe-tinh`) | food | 2 | location, status, contact, hours, menu, prices |
+| Bánh Canh Cua Bà Dạng (`banh-canh-cua-ba-dang-135-dang-van-ngu`) | food | 1 | location, status, contact, hours, menu, prices |
+| Bánh Canh Cua Bột Gạo - Súp Cua Chị Liên (`banh-canh-cua-bot-gao-sup-cua-chi-lien-332-38-phan-van-tri`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Chuối Nướng Bà Năm (`banh-chuoi-nuong-ba-nam-482-51-43-le-quang-dinh`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Flan Bình Thuận (`banh-flan-binh-thuan-2-vu-huy-tan`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Mì Chay Lạc Việt - Quốc Lộ 13 (`banh-mi-chay-lac-viet-quoc-lo-13-154-quoc-lo-13`) | food | 1 | location, status, contact, hours, menu, prices |
@@ -145,6 +148,3 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Bún Cá & Bún Sứa Nha Trang (`bun-ca-bun-sua-nha-trang-54-binh-loi`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bún Cá Cay Hải Phòng - Hiềng Hiềng - Đường Số 1 (`bun-ca-cay-hai-phong-hieng-hieng-duong-so-1-135-duong-so-1`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bún Nước Lèo Sóc Trăng – Lê Quang Định (`bun-nuoc-leo-soc-trang-le-quang-dinh-401-le-quang-dinh`) | food | 1 | location, status, contact, hours, menu, prices |
-| Bún Ốc Song Anh (`bun-oc-song-anh-100-nguyen-van-dau`) | food | 1 | location, status, contact, hours, menu, prices |
-| Cá Tai Tượng Chiên Xù Bo Béo (CN1) - Xô Viết Nghệ Tĩnh (`ca-tai-tuong-chien-xu-bo-beo-cn1-xo-viet-nghe-tinh-549-14-21-xo-viet-nghe-tinh`) | food | 1 | location, status, contact, hours, menu, prices |
-| Chè Đèn Dầu (`che-den-dau-504-nguyen-kiem`) | food | 1 | location, status, contact, hours, menu, prices |

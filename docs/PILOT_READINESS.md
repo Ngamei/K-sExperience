@@ -6,20 +6,20 @@ Pilot gate (plan D91): **20–25 featured branches in District 1 and 10–15 in 
 
 | Catchment | Venues | Featured-ready (pin + hours + price) | Target | Gap |
 | --- | ---: | ---: | ---: | ---: |
-| District 1 – CBD | 47 | **3** | 20–25 | 17 |
+| District 1 – CBD | 51 | **3** | 20–25 | 17 |
 | Thảo Điền | 3 | **0** | 10–15 | 10 |
 
 ## Field coverage
 
 | Field | District 1 – CBD | Thảo Điền |
 | --- | ---: | ---: |
-| Validated pin (exact/building) *(gate)* | 16/47 (34 %) | 3/3 (100 %) |
-| Opening hours *(gate)* | 17/47 (36 %) | 0/3 (0 %) |
-| ≥ 1 confirmed dish price *(gate)* | 7/47 (15 %) | 0/3 (0 %) |
-| Google Maps share link | 7/47 (15 %) | 3/3 (100 %) |
-| Price unit | 0/47 (0 %) | 0/3 (0 %) |
-| Phone / contact | 3/47 (6 %) | 0/3 (0 %) |
-| Source date (lastVerified) | 47/47 (100 %) | 3/3 (100 %) |
+| Validated pin (exact/building) *(gate)* | 16/51 (31 %) | 3/3 (100 %) |
+| Opening hours *(gate)* | 18/51 (35 %) | 0/3 (0 %) |
+| ≥ 1 confirmed dish price *(gate)* | 7/51 (14 %) | 0/3 (0 %) |
+| Google Maps share link | 7/51 (14 %) | 3/3 (100 %) |
+| Price unit | 0/51 (0 %) | 0/3 (0 %) |
+| Phone / contact | 3/51 (6 %) | 0/3 (0 %) |
+| Source date (lastVerified) | 51/51 (100 %) | 3/3 (100 %) |
 
 ## Worklist — District 1 – CBD
 
@@ -44,6 +44,7 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Quán Ngon `quan-ngon-209-de-tham` | 1 | · | ✓ | ✓ | · | · | · | ✓ | pin, shareLink, priceUnit, contact |
 | Vua Chả Cá - Số 42-44-46 Trần Hưng Đạo, Q.1, TP. HCM `vua-cha-ca-so-42-44-46-tran-hung-dao-q-1-tp-hcm-42-tran-hung-dao` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Góc Huế – Nguyễn Thái Bình `goc-hue-nguyen-thai-binh-155-nguyen-thai-binh` | 2 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
+| Bánh Canh Cua Dì Năm - Bùi Viện `banh-canh-cua-di-nam-bui-vien-198-bui-vien` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh `bao-tang-my-thuat-thanh-pho-ho-chi-minh-97a-pho-duc-chinh` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bò Kho Ông Bà Già `bo-kho-ong-ba-gia-84-34-bui-vien` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bún chả `bun-cha-121-ly-tu-trong` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
@@ -56,6 +57,9 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Ốc Chị Em `oc-chi-em-24-nguyen-thai-binh` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Anh Lâm - Bánh Chuối Nướng `anh-lam-banh-chuoi-nuong-45-ly-tu-trong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình `ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bánh Canh Cua Anh Vũ `banh-canh-cua-anh-vu-19-calmette` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bánh Canh Cua - Nguyễn Công Trứ `banh-canh-cua-nguyen-cong-tru-16-nguyen-cong-tru` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bánh Canh Cua Út Thảo `banh-canh-cua-ut-thao-171-le-thanh-ton` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Mì Chảo Anh Mập `banh-mi-chao-anh-map-93-mac-thi-buoi` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Mì Như Lan `banh-mi-nhu-lan-68-ham-nghi` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Xèo Bếp Mẹ Ỉn `banh-xeo-bep-me-in-74-7-hai-ba-trung` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |

@@ -1,5 +1,18 @@
 # QA report
 
+## Bánh canh cua (D152) + vegetarian dishes and venues (D153) (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `8b8a420`)
+
+Data-only change through the intake (`npm run intake`, dry run then `--apply`): CC-CAT-002, CC-CAT-003, CC-FOOD-014, CC-FOOD-015, CC-FOOD-016; all generators re-run (`db:seed-sql`, `data:report`, `data:coverage`, `data:experiences`, `data:what-to-eat`, `exchange:export`, `data:food-coverage`, `data:gaps`, `data:gmaps-sessions`, `data:neighbourhoods`, `data:pilot`, `data:profile-completeness`).
+
+| Check | Result |
+| --- | --- |
+| Intake | CC-CAT-002 1/1 · CC-CAT-003 6/6 · CC-FOOD-014 72 accepted / 16 rejected (location checks) · CC-FOOD-015 32 / 20 (location checks) · CC-FOOD-016 4 merges / 0; no existing id lost |
+| Catalogue / links | 188 dishes, 897 restaurants, 919 links (`supabase/seed.sql`); bánh canh cua 72 links; chay: cơm chay 25, lẩu nấm chay 7, bún riêu chay 7, phở chay 5, hủ tiếu chay 3, bánh mì chay 2, gỏi cuốn chay 2, cơm tấm chay 2, bánh xèo chay 1 |
+| `npm run qa` | typecheck ✓ · lint ✓ · unit+integration 45 files / 310 tests ✓ · build ✓ · e2e 184 ✓ · e2e-auth 86 ✓ · e2e-modules 69 ✓ / 1 ✘ (`cache.spec.ts:13` desktop, 1 min timeout; same test passed on mobile in 2 s) |
+| Flake check | `npx playwright test -c playwright.modules.config.ts e2e-modules/cache.spec.ts --repeat-each 3` → 6/6 passed (2.1–2.2 s each) |
+
+Known issues: Nhà Bè and Cần Giờ venues are rejected as outside `data/hcmc-boundary.geojson` (coarse source, see IMPLEMENTATION_PLAN); 3 Foody listing pins await PO confirmation (D152); `npm run db:pull` not run (no Supabase public keys in this container).
+
 ## Admin portal reflects the live situation + PO browser QA fixes (2026-12-01, branch `claude/loving-bohr-8an5xz` from `main` @ `c61fdf4`)
 
 PO browser QA (Claude in Chrome, live site) found: a What-to-eat card without "Listed at N HCMC places"; every link "Last checked 2026-11-27"; the admin Maps-link error only in the summary box. Audit of every admin number against the data found closed venues counted in Overview ("Real HCMC venues" 793 vs 791 open; links 805 vs 803 public), in module stats (Coffee, Spa: 1 closed each) and in "Unique establishments", plus an outdated catalogue note ("the master catalogue will be merged in").

@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-01T15:22:44.728Z",
+  "pins": {
+    "Cô Tuyết - Hủ tiếu & Gỏi cuốn chay|333A Hàn Hải Nguyên|Quận 11": {
+      "lon": 106.645765,
+      "lat": 10.759805,
+      "precision": "street",
+      "ward": "Phường Bình Thới",
+      "displayName": "Hẻm 214 Hàn Hải Nguyên, Khu phố 10, Phường Bình Thới, Thành phố Hồ Chí Minh, 72622, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hủ Tíu Chay Cây Đề Quang Trung|449 Quang Trung|Gò Vấp": {
+      "lon": 106.66401,
+      "lat": 10.834817,
+      "precision": "street",
+      "ward": "Phường Thông Tây Hội",
+      "displayName": "Quang Trung, Khu phố 4, Phường Thông Tây Hội, Thành phố Hồ Chí Minh, 71426, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hủ tiếu chay Cây Đề|01 Diệp Minh Châu|Tân Phú": {
+      "lon": 106.632897,
+      "lat": 10.79662,
+      "precision": "street",
+      "ward": "Phường Tân Sơn Nhì",
+      "displayName": "Diệp Minh Châu, Khu phố 46, Phường Tân Sơn Nhì, Thành phố Hồ Chí Minh, 72008, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Sở Nguyện Chay - Bún Riêu Chay & Cơm Tấm Chay|1024/1C Tỉnh Lộ 10|Bình Tân": {
+      "lon": 106.608086,
+      "lat": 10.758037,
+      "precision": "street",
+      "ward": "Phường An Lạc",
+      "displayName": "Tỉnh lộ 10, Khu phố 1, Phường An Lạc, Thành phố Hồ Chí Minh, 71906, Việt Nam",
+      "origin": "geocoder"
+    }
+  }
+}
