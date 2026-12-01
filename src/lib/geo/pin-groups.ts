@@ -1,7 +1,7 @@
 /**
  * Sprint 5 C6 (KEX-06) — venues that share a map pin. Street-level geocodes, food courts and malls put several
  * venues on (almost) the same point, so their markers stack and only the top one can be tapped. Venues within
- * SHARED_PIN_KM of a group's first venue form one group; the map shows one marker with a count and a picker.
+ * SHARED_PIN_KM of a group's first venue form one group; the map spreads its markers around the point (D119).
  * Greedy and order-stable: the same input always gives the same groups.
  */
 import { haversineKm, type LngLat } from "./geo";
@@ -22,12 +22,11 @@ export function groupSharedPins<V extends { id: string; coordinates: LngLat }>(v
 }
 
 /**
- * D119 — street-level pins are not real co-location: the geocoder found only the street, so different house numbers
- * landed on one point (e.g. 109 and 144 Ký Con). Such a group is fanned out — each venue keeps its own marker,
- * placed around the shared point — instead of being merged behind a count. Only exact/building pins merge.
+ * D119 — every venue keeps its own pin. A shared point is usually a street-level geocode (the geocoder found only the
+ * street, so 109 and 144 Ký Con landed together), so a group is spread on a ring around the point (fanOffsets).
+ * Street-level pins are drawn with a dashed outline meaning "approximate".
  */
 export const isApproximatePin = (v: { coordinatePrecision?: string }) => v.coordinatePrecision === "street";
-export const fansOut = <V extends { coordinatePrecision?: string }>(g: PinGroup<V>) => g.venues.length > 1 && g.venues.some(isApproximatePin);
 
 /** Pixel offsets around a point for n markers of `size` px: a ring that grows with n, starting at the top. */
 export function fanOffsets(n: number, size = 50): [number, number][] {

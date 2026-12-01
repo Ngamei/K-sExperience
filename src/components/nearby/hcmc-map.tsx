@@ -4,7 +4,7 @@ import type { Map as MLMap, Marker as MLMarker, StyleSpecification } from "mapli
 import type { Restaurant } from "@/lib/data/schema";
 import type { LngLat } from "@/lib/geo/geo";
 import { HCMC_CENTER } from "@/lib/food/hcmc";
-import { fanOffsets, fansOut, groupSharedPins, isApproximatePin } from "@/lib/geo/pin-groups";
+import { fanOffsets, groupSharedPins, isApproximatePin } from "@/lib/geo/pin-groups";
 import { useT } from "@/lib/i18n/use-t";
 
 /**
@@ -47,8 +47,6 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, rad
   const markers = useRef<MLMarker[]>([]);
   const [ready, setReady] = useState(false);
   const [basemap, setBasemap] = useState(false);
-  // C6 (KEX-06): venues sharing a pin → one marker with a count; tapping it opens this picker.
-  const [picker, setPicker] = useState<{ id: string; name: string }[] | null>(null);
   const { locale } = useT();
   const onSelectRef = useRef(onSelect);
   const markerRef = useRef(marker);
@@ -126,26 +124,11 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, rad
       el.onclick = () => onSelectRef.current(v.id);
       markers.current.push(new ml.Marker({ element: el, offset }).setLngLat(at).addTo(map));
     };
+    // D119: every place has its own pin. Places on (almost) the same point — usually street-level geocodes of
+    // different house numbers — are spread on a small ring around that point instead of hiding behind a count.
     for (const g of groupSharedPins(venues)) {
-      if (g.venues.length === 1) { single(g.venues[0], g.coordinates); continue; }
-      if (fansOut(g)) {
-        // D119: street-level pins sharing a point are different places — show each one, spread around the point.
-        const offs = fanOffsets(g.venues.length);
-        g.venues.forEach((v, i) => single(v, g.coordinates, offs[i]));
-        continue;
-      }
-      // Exact pins at one point (food court, mall, sports complex): one marker with a count and a picker.
-      const el = document.createElement("button");
-      el.type = "button";
-      el.className = "dish-marker flex flex-col items-center";
-      const sel = g.venues.some((v) => v.id === selected);
-      el.dataset.testid = "venue-marker-group";
-      el.dataset.count = String(g.venues.length);
-      el.innerHTML = `<span class="relative flex size-9 items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[12px] font-bold shadow">${g.venues.length}</span>`;
-      el.title = g.venues.map((v) => v.name).join(" · ");
-      el.setAttribute("aria-label", `${g.venues.length} ${locale === "vi" ? "địa điểm cùng vị trí" : "places at this pin"}: ${el.title}`);
-      el.onclick = () => setPicker(g.venues.map((v) => ({ id: v.id, name: v.name })));
-      markers.current.push(new ml.Marker({ element: el }).setLngLat(g.coordinates).addTo(map));
+      const offs = fanOffsets(g.venues.length);
+      g.venues.forEach((v, i) => single(v, g.coordinates, offs[i]));
     }
   }, [ready, venues, origin, selected, locale]);
 
@@ -160,24 +143,6 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, rad
   return (
     <div className="relative h-full w-full" data-testid="hcmc-map" data-radius-km={radiusKm ?? ""} data-basemap={basemap ? "1" : "0"}>
       <div ref={ref} className="h-full w-full" />
-      {picker && (
-        <div className="absolute inset-x-3 bottom-3 z-10 max-h-[60%] overflow-y-auto rounded-2xl border border-line bg-paper p-3 shadow-lg sm:left-3 sm:right-auto sm:w-80"
-          role="dialog" aria-label={locale === "vi" ? "Chọn địa điểm" : "Choose a place"} data-testid="pin-picker"
-          onKeyDown={(e) => { if (e.key === "Escape") setPicker(null); }}>
-          <div className="mb-1.5 flex items-center justify-between gap-2">
-            <p className="text-xs font-semibold text-forest">{locale === "vi" ? `${picker.length} địa điểm ở cùng vị trí trên bản đồ` : `${picker.length} places share this map pin`}</p>
-            <button type="button" className="rounded-full px-2 text-sm text-muted hover:text-forest" onClick={() => setPicker(null)} aria-label={locale === "vi" ? "Đóng" : "Close"} data-testid="pin-picker-close">✕</button>
-          </div>
-          <ul className="grid gap-1">
-            {picker.map((v, i) => (
-              <li key={v.id}>
-                <button type="button" autoFocus={i === 0} className="w-full rounded-xl border border-line/70 px-3 py-2 text-left text-sm hover:border-forest/50"
-                  onClick={() => { setPicker(null); onSelectRef.current(v.id); }} data-testid="pin-picker-option" data-id={v.id}>{v.name}</button>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
       {ready && !basemap && (
         <p className="pointer-events-none absolute left-3 top-3 rounded-full bg-paper/90 px-3 py-1 text-[11px] text-muted shadow-sm">Offline map: HCMC boundary only (street basemap unavailable)</p>
       )}

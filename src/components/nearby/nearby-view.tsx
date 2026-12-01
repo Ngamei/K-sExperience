@@ -48,8 +48,13 @@ export function NearbyView() {
   }, [availability, filters, origin, now]);
   const radiusKm = chosenKm === undefined ? autoRadiusKm(all.map((v) => v.km)) : chosenKm;
   const venues = useMemo(() => (radiusKm === null ? all : all.filter((v) => v.km <= radiusKm)), [all, radiusKm]);
+  // D119: the place tapped on the map moves to the top of the list.
+  const listed = useMemo(() => {
+    const i = venues.findIndex((v) => v.r.id === selected);
+    return i > 0 ? [venues[i], ...venues.slice(0, i), ...venues.slice(i + 1)] : venues;
+  }, [venues, selected]);
   const photoFor = useMemo(() => (id: string) => venuePinPhoto(availability.linksByRestaurant.get(id) ?? [], dishById), [availability, dishById]);
-  // Tapping a pin brings its card into view (on phones the list sits under the map).
+  // Tapping a pin brings its card (now first in the list) into view; on phones the list sits under the map.
   useEffect(() => {
     if (!selected) return;
     document.querySelector(`[data-venue-id="${CSS.escape(selected)}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" });
@@ -93,7 +98,7 @@ export function NearbyView() {
           </div>
         ) : (
           <ul className="mt-5 grid gap-2.5" data-testid="venue-list">
-            {venues.map(({ r, km }) => {
+            {listed.map(({ r, km }) => {
               const ls = availability.linksByRestaurant.get(r.id) ?? [];
               const open = isOpenAt(r.openingHours, now);
               return (
