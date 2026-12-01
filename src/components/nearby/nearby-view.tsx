@@ -20,6 +20,7 @@ import { SampleBadge } from "@/components/food/badges";
 import { useBrowseAvailability, useFoodData } from "@/components/food/food-data";
 import { venuePinPhoto, autoRadiusKm } from "@/lib/food/nearby";
 import { isApproximatePin } from "@/lib/geo/pin-groups";
+import { dishSvg } from "@/components/food/illustrations";
 import type { Restaurant } from "@/lib/data/schema";
 
 const HcmcMap = dynamic(() => import("./hcmc-map").then((m) => m.HcmcMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
@@ -54,6 +55,11 @@ export function NearbyView() {
     return i > 0 ? [venues[i], ...venues.slice(0, i), ...venues.slice(i + 1)] : venues;
   }, [venues, selected]);
   const photoFor = useMemo(() => (id: string) => venuePinPhoto(availability.linksByRestaurant.get(id) ?? [], dishById), [availability, dishById]);
+  // No photo → our own illustration of the venue's first dish (never a third-party map icon).
+  const artFor = useMemo(() => (id: string, px = 26) => {
+    const d = (availability.linksByRestaurant.get(id) ?? []).map((l) => dishById.get(l.dishId)).find(Boolean);
+    return dishSvg(d?.dishType ?? "noodle-soup", px);
+  }, [availability, dishById]);
   // Tapping a pin brings its card (now first in the list) into view; on phones the list sits under the map.
   useEffect(() => {
     if (!selected) return;
@@ -63,7 +69,7 @@ export function NearbyView() {
   return (
     <div className="flex h-full flex-col lg:flex-row">
       <div className="relative h-[42%] shrink-0 lg:h-full lg:flex-1 lg:border-r lg:border-line">
-        <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} photo={photoFor} radiusKm={radiusKm} />
+        <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} photo={photoFor} art={artFor} radiusKm={radiusKm} />
       </div>
       <section className="min-h-0 flex-1 overflow-y-auto px-4 py-4 lg:max-w-xl lg:px-6 lg:py-6">
         <h1 className="font-display text-3xl text-forest">{t("nearby.title")}</h1>
@@ -103,7 +109,7 @@ export function NearbyView() {
               const open = isOpenAt(r.openingHours, now);
               return (
                 <li key={r.id} data-venue-id={r.id}>
-                  {selected === r.id ? <SelectedCard r={r} km={km} open={open} photo={photoFor(r.id)} dishes={ls.map((l) => dishById.get(l.dishId)?.nameVi).filter((x): x is string => !!x)} /> : (
+                  {selected === r.id ? <SelectedCard r={r} km={km} open={open} photo={photoFor(r.id)} art={artFor(r.id, 64)} dishes={ls.map((l) => dishById.get(l.dishId)?.nameVi).filter((x): x is string => !!x)} /> : (
                   <Link href={`/places/${r.id}/`}
                     className="block rounded-2xl border border-line/80 bg-paper p-3.5 transition hover:border-forest/30" data-testid="venue-card">
                     <div className="flex items-start justify-between gap-2">
@@ -133,8 +139,8 @@ export function NearbyView() {
 }
 
 /** D119 — the place tapped on the map: a slightly larger card with its address and quick actions. */
-function SelectedCard({ r, km, open, photo, dishes }: {
-  r: Restaurant; km: number; open: boolean | null; photo: { url: string; label: string } | null; dishes: string[];
+function SelectedCard({ r, km, open, photo, art, dishes }: {
+  r: Restaurant; km: number; open: boolean | null; photo: { url: string; label: string } | null; art: string; dishes: string[];
 }) {
   const { t } = useT();
   const saved = useUser((s) => s.savedVenues.includes(r.id));
@@ -155,7 +161,7 @@ function SelectedCard({ r, km, open, photo, dishes }: {
     <article className="flex gap-3.5 rounded-2xl border-2 border-terracotta bg-paper p-3.5 shadow-[0_6px_18px_rgba(182,107,80,0.18)]" data-testid="venue-card" data-selected="1">
       <div className="size-24 shrink-0 overflow-hidden rounded-xl bg-sea" title={photo?.label}>
         {/* eslint-disable-next-line @next/next/no-img-element -- remote licensed photo, same as the map pins */}
-        {photo && photoOk ? <img src={photo.url} alt="" className="size-full object-cover" onError={() => setPhotoOk(false)} /> : <Store className="m-auto mt-8 size-8 text-muted" />}
+        {photo && photoOk ? <img src={photo.url} alt="" className="size-full object-cover" onError={() => setPhotoOk(false)} /> : <span className="flex size-full items-center justify-center bg-[#FBF7EE]" data-testid="selected-dish-art" dangerouslySetInnerHTML={{ __html: art }} />}
       </div>
       <div className="min-w-0 flex-1">
         <div className="flex items-baseline justify-between gap-2">

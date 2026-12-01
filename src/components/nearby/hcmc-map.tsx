@@ -6,6 +6,7 @@ import type { LngLat } from "@/lib/geo/geo";
 import { HCMC_CENTER } from "@/lib/food/hcmc";
 import { fanOffsets, groupSharedPins, isApproximatePin } from "@/lib/geo/pin-groups";
 import { useT } from "@/lib/i18n/use-t";
+import { dishSvg } from "@/components/food/illustrations";
 
 /**
  * HCMC establishment map. Uses an optional street basemap (NEXT_PUBLIC_BASEMAP_STYLE_URL,
@@ -32,12 +33,14 @@ async function loadStyle(): Promise<{ style: StyleSpecification | string; basema
 /** Shared HCMC establishment map (Food Nearby and every other module's map slot). */
 export interface MarkerVisual { svg: string; accent: string }
 
-export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, radiusKm }: {
+export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art, radiusKm }: {
   venues: Pick<Restaurant, "id" | "name" | "isSample" | "coordinates" | "coordinatePrecision">[]; origin: LngLat; selected: string | null; onSelect: (id: string) => void;
   /** Experience-specific marker art per venue (shared engine modules); Food keeps its dot markers. */
   marker?: (id: string) => MarkerVisual;
   /** Food photo for a venue's pin (Food Nearby); a pin without one, or whose image fails, keeps the dot. */
   photo?: (id: string) => { url: string; label: string } | null;
+  /** Our own dish illustration for a venue without a photo (Food Nearby); defaults to the noodle-bowl illustration. */
+  art?: (id: string) => string | null;
   /** When set, the map frames this radius around the origin (Nearby's distance filter). */
   radiusKm?: number | null;
 }) {
@@ -51,7 +54,8 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, rad
   const onSelectRef = useRef(onSelect);
   const markerRef = useRef(marker);
   const photoRef = useRef(photo);
-  useEffect(() => { onSelectRef.current = onSelect; markerRef.current = marker; photoRef.current = photo; });
+  const artRef = useRef(art);
+  useEffect(() => { onSelectRef.current = onSelect; markerRef.current = marker; photoRef.current = photo; artRef.current = art; });
 
   useEffect(() => {
     let cancelled = false;
@@ -88,9 +92,9 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, rad
     markers.current = [new ml.Marker({ element: originEl }).setLngLat(origin).addTo(map)];
     type V = (typeof venues)[number];
     const approxLabel = locale === "vi" ? "vị trí gần đúng" : "approximate location";
-    // D119: a map-pin (teardrop) marker — white pin, round head holding the food photo, or the orange fork-and-knife
-    // when there is no photo. Selected: terracotta pin, larger, on top. Street-level (approximate): dashed outline.
-    const UTENSILS = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2v20"></path><path d="M4 2v6a3 3 0 0 0 6 0V2"></path><path d="M18 22V2c-2.2 0-4 2.7-4 6v5h4"></path></svg>`;
+    // D119: a map-pin (teardrop) marker — white pin whose round head holds the food photo, or, with no photo, our own
+    // original dish illustration (src/components/food/illustrations.ts — no third-party map icons). Selected:
+    // terracotta pin, larger, on top. Street-level (approximate): dashed outline.
     const single = (v: V, at: LngLat, offset: [number, number] = [0, 0]) => {
       const el = document.createElement("button");
       el.type = "button";
@@ -106,10 +110,10 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, rad
       pin.className = `relative block h-[56px] w-[44px] origin-bottom drop-shadow-md transition-transform ${sel ? "scale-125" : ""}`;
       pin.innerHTML = `<svg class="absolute inset-0" width="44" height="56" viewBox="0 0 44 56" aria-hidden="true"><path d="M22 54 L9.5 36.5 A19 19 0 1 1 34.5 36.5 Z" fill="${sel ? "#B66B50" : "#FFFFFF"}" stroke="${approx ? "#294C3D" : sel ? "#B66B50" : "#E4DFD2"}" stroke-width="${approx ? 1.6 : 1}" ${approx ? 'stroke-dasharray="3 2.5"' : ""} stroke-linejoin="round"></path></svg>`;
       const head = document.createElement("span");
-      head.className = "absolute left-[6px] top-[6px] flex size-8 items-center justify-center overflow-hidden rounded-full bg-[#E07B39] text-[11px] font-bold text-white";
+      head.className = "absolute left-[6px] top-[6px] flex size-8 items-center justify-center overflow-hidden rounded-full bg-[#FBF7EE] text-[11px] font-bold text-[#294C3D]";
       const vis = markerRef.current?.(v.id);
       const pic = !vis && !v.isSample ? photoRef.current?.(v.id) : null;
-      const fallback = () => { head.className = head.className.replace("bg-[#FFFDF8]", "bg-[#E07B39]"); head.innerHTML = v.isSample ? "S" : UTENSILS; };
+      const fallback = () => { head.dataset.testid = "venue-marker-dish-art"; head.innerHTML = v.isSample ? "S" : artRef.current?.(v.id) ?? dishSvg("noodle-soup", 26); };
       if (pic) {
         // Built with DOM APIs (not markup) so a URL can never inject HTML; a failed image falls back to fork-and-knife.
         head.dataset.testid = "venue-marker-photo";
@@ -120,7 +124,6 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, rad
         head.appendChild(img);
         el.title = `${v.name} — ${pic.label}`;
       } else if (vis) {
-        head.className = head.className.replace("bg-[#E07B39]", "bg-[#FFFDF8]");
         head.dataset.testid = "venue-marker-art";
         head.style.boxShadow = `inset 0 0 0 2px ${vis.accent}`;
         head.innerHTML = vis.svg;
