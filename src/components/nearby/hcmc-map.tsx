@@ -32,10 +32,14 @@ async function loadStyle(): Promise<{ style: StyleSpecification | string; basema
 /** Shared HCMC establishment map (Food Nearby and every other module's map slot). */
 export interface MarkerVisual { svg: string; accent: string }
 
-export function HcmcMap({ venues, origin, selected, onSelect, marker }: {
+export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, radiusKm }: {
   venues: Pick<Restaurant, "id" | "name" | "isSample" | "coordinates">[]; origin: LngLat; selected: string | null; onSelect: (id: string) => void;
   /** Experience-specific marker art per venue (shared engine modules); Food keeps its dot markers. */
   marker?: (id: string) => MarkerVisual;
+  /** Food photo for a venue's pin (Food Nearby); a pin without one, or whose image fails, keeps the dot. */
+  photo?: (id: string) => { url: string; label: string } | null;
+  /** When set, the map frames this radius around the origin (Nearby's distance filter). */
+  radiusKm?: number | null;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
@@ -48,7 +52,8 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker }: {
   const { locale } = useT();
   const onSelectRef = useRef(onSelect);
   const markerRef = useRef(marker);
-  useEffect(() => { onSelectRef.current = onSelect; markerRef.current = marker; });
+  const photoRef = useRef(photo);
+  useEffect(() => { onSelectRef.current = onSelect; markerRef.current = marker; photoRef.current = photo; });
 
   useEffect(() => {
     let cancelled = false;
@@ -100,9 +105,27 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker }: {
         el.dataset.testid = "venue-marker";
         const sel = v.id === selected;
         const vis = markerRef.current?.(v.id);
+        const pic = !vis && !v.isSample ? photoRef.current?.(v.id) : null;
+        const dot = `<span class="flex size-8 items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[11px] font-bold shadow">${v.isSample ? "S" : "●"}</span>`;
+        if (pic) {
+          // Built with DOM APIs (not markup) so a URL can never inject HTML; a failed image falls back to the dot.
+          const ring = document.createElement("span");
+          ring.className = `block size-11 overflow-hidden rounded-full border-[3px] bg-[#FFFDF8] shadow-md ${sel ? "border-[#B66B50] scale-110" : "border-white"}`;
+          ring.dataset.testid = "venue-marker-photo";
+          const img = document.createElement("img");
+          img.src = pic.url; img.alt = ""; img.loading = "lazy"; img.decoding = "async";
+          img.className = "size-full object-cover";
+          img.onerror = () => { el.innerHTML = dot; };
+          ring.appendChild(img);
+          el.replaceChildren(ring);
+          el.title = `${v.name} — ${pic.label}`;
+          el.onclick = () => onSelectRef.current(v.id);
+          markers.current.push(new ml.Marker({ element: el }).setLngLat(g.coordinates).addTo(map));
+          continue;
+        }
         el.innerHTML = vis
           ? `<span class="flex size-10 items-center justify-center rounded-full border-2 bg-[#FFFDF8] shadow" style="border-color:${sel ? "#B66B50" : vis.accent}" data-testid="venue-marker-art">${vis.svg}</span>`
-          : `<span class="flex size-8 items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[11px] font-bold shadow">${v.isSample ? "S" : "●"}</span>`;
+          : dot;
         el.title = v.name;
         el.onclick = () => onSelectRef.current(v.id);
       }
@@ -110,8 +133,16 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker }: {
     }
   }, [ready, venues, origin, selected, locale]);
 
+  // Frame the chosen radius around the origin (Nearby): ~1 km at street level, 3–5 km a few neighbourhoods.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!ready || !map || !radiusKm) return;
+    const dLat = radiusKm / 111.32, dLng = radiusKm / (111.32 * Math.cos((origin[1] * Math.PI) / 180));
+    map.fitBounds([[origin[0] - dLng, origin[1] - dLat], [origin[0] + dLng, origin[1] + dLat]], { padding: 24, maxZoom: 16.5, duration: 600 });
+  }, [ready, radiusKm, origin]);
+
   return (
-    <div className="relative h-full w-full" data-testid="hcmc-map" data-basemap={basemap ? "1" : "0"}>
+    <div className="relative h-full w-full" data-testid="hcmc-map" data-radius-km={radiusKm ?? ""} data-basemap={basemap ? "1" : "0"}>
       <div ref={ref} className="h-full w-full" />
       {picker && (
         <div className="absolute inset-x-3 bottom-3 z-10 max-h-[60%] overflow-y-auto rounded-2xl border border-line bg-paper p-3 shadow-lg sm:left-3 sm:right-auto sm:w-80"

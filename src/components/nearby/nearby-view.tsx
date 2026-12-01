@@ -18,6 +18,7 @@ import { Chip } from "@/components/ui/chip";
 import { Badge } from "@/components/ui/badge";
 import { SampleBadge } from "@/components/food/badges";
 import { useBrowseAvailability, useFoodData } from "@/components/food/food-data";
+import { venuePinPhoto, autoRadiusKm } from "@/lib/food/nearby";
 
 const HcmcMap = dynamic(() => import("./hcmc-map").then((m) => m.HcmcMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
@@ -32,18 +33,25 @@ export function NearbyView() {
   const origin = useFilters((s) => s.originCoords);
   const [selected, setSelected] = useState<string | null>(null);
   const now = useMemo(() => new Date(), []);
+  // Nearby keeps its own radius (the Catalogue's distance filter is separate): undefined = automatic
+  // (1 km, widened to 3 km when fewer than 5 places are that close), null = all of HCMC.
+  const [chosenKm, setChosenKm] = useState<number | null | undefined>(undefined);
 
-  const venues = useMemo(() => {
-    const list = [...availability.restaurants.values()]
-      .filter((r) => restaurantMatches(r, filters, { availability, saved: new Set(), tried: new Set(), origin, now }))
-      .map((r) => ({ r, km: haversineKm(origin, r.coordinates) }));
-    return list.sort((a, b) => a.km - b.km);
+  const all = useMemo(() => {
+    const f = { ...filters, maxDistanceKm: null };
+    return [...availability.restaurants.values()]
+      .filter((r) => restaurantMatches(r, f, { availability, saved: new Set(), tried: new Set(), origin, now }))
+      .map((r) => ({ r, km: haversineKm(origin, r.coordinates) }))
+      .sort((a, b) => a.km - b.km);
   }, [availability, filters, origin, now]);
+  const radiusKm = chosenKm === undefined ? autoRadiusKm(all.map((v) => v.km)) : chosenKm;
+  const venues = useMemo(() => (radiusKm === null ? all : all.filter((v) => v.km <= radiusKm)), [all, radiusKm]);
+  const photoFor = useMemo(() => (id: string) => venuePinPhoto(availability.linksByRestaurant.get(id) ?? [], dishById), [availability, dishById]);
 
   return (
     <div className="flex h-full flex-col lg:flex-row">
       <div className="relative h-[42%] shrink-0 lg:h-full lg:flex-1 lg:border-r lg:border-line">
-        <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} />
+        <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} photo={photoFor} radiusKm={radiusKm} />
       </div>
       <section className="min-h-0 flex-1 overflow-y-auto px-4 py-4 lg:max-w-xl lg:px-6 lg:py-6">
         <h1 className="font-display text-3xl text-forest">{t("nearby.title")}</h1>
@@ -51,7 +59,8 @@ export function NearbyView() {
         <div className="mt-4 space-y-2">
           <div className="flex flex-wrap items-center gap-2">
             <OriginSelect testid="nearby-origin" />
-            {[1, 3, 5].map((km) => <Chip key={km} active={filters.maxDistanceKm === km} onClick={() => set({ maxDistanceKm: filters.maxDistanceKm === km ? null : km })}>≤ {km} km</Chip>)}
+            {[1, 3, 5].map((km) => <Chip key={km} active={radiusKm === km} onClick={() => setChosenKm(km)} data-testid={`nearby-km-${km}`}>≤ {km} km</Chip>)}
+            <Chip active={radiusKm === null} onClick={() => setChosenKm(null)} data-testid="nearby-km-all">{locale === "vi" ? "Tất cả" : "All"}</Chip>
             <Chip active={filters.openNow} onClick={() => set({ openNow: !filters.openNow })}>{t("filters.openNow")}</Chip>
           </div>
           <div className="no-scrollbar flex gap-2 overflow-x-auto">
@@ -66,7 +75,7 @@ export function NearbyView() {
             <Store className="mx-auto size-8 text-muted" />
             <h2 className="mt-2 font-display text-xl">{t("nearby.emptyFiltered")}</h2>
             <p className="mx-auto mt-1 max-w-sm text-sm text-muted">{t("nearby.emptyFilteredBody", { n: availability.restaurants.size })}</p>
-            <Button className="mt-4" variant="outline" onClick={() => set({ maxDistanceKm: null, openNow: false, budget: [], venueTypes: [] })} data-testid="nearby-clear-filters">{t("nearby.clearFilters")}</Button>
+            <Button className="mt-4" variant="outline" onClick={() => { setChosenKm(null); set({ maxDistanceKm: null, openNow: false, budget: [], venueTypes: [] }); }} data-testid="nearby-clear-filters">{t("nearby.clearFilters")}</Button>
           </div>
         ) : venues.length === 0 ? (
           <div className="mt-6 rounded-3xl border border-dashed border-line bg-paper p-6 text-center" data-testid="nearby-empty" data-kind="no-venues">

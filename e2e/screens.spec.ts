@@ -64,8 +64,20 @@ test("Surprise me recommends a dish", async ({ page }) => {
   await expect(page.getByTestId("surprise-result")).toContainText(/View dish/);
 });
 
+test("Nearby opens close to the starting point, with food-photo pins", async ({ page }) => {
+  await stubCommonsPhotos(page);
+  await page.goto("/nearby/");
+  await expect(page.getByTestId("nearby-km-1")).toHaveAttribute("aria-pressed", "true"); // Bến Thành has 5+ places within 1 km
+  await expect(page.getByTestId("hcmc-map")).toHaveAttribute("data-radius-km", "1");
+  for (const text of await page.getByTestId("venue-card").allInnerTexts()) expect(parseFloat(text.match(/(\d+\.\d) km/)?.[1] ?? "99")).toBeLessThanOrEqual(1);
+  await expect(page.getByTestId("venue-marker-photo").first()).toBeVisible();
+  await page.getByTestId("nearby-km-all").click();
+  await expect(page.getByTestId("hcmc-map")).toHaveAttribute("data-radius-km", "");
+});
+
 test("Nearby: real researched venues, samples only when enabled", async ({ page }) => {
   await page.goto("/nearby/");
+  await page.getByTestId("nearby-km-all").click(); // whole city (default is the 1–3 km around the starting point)
   const cards = page.getByTestId("venue-card");
   await expect(cards.first()).toBeVisible();
   const realCount = await cards.count();
@@ -74,6 +86,7 @@ test("Nearby: real researched venues, samples only when enabled", async ({ page 
   await expect(page.getByTestId("venue-list")).toContainText("Phở Hòa Pasteur");
   await enableSamples(page);
   await page.goto("/nearby/");
+  await page.getByTestId("nearby-km-all").click();
   await expect(cards.first()).toBeVisible();
   expect(await cards.count()).toBe(realCount + 8);
   expect(await page.getByTestId("sample-badge").count()).toBe(8);
