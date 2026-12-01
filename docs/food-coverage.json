@@ -13,10 +13,10 @@
     "dishes": 181,
     "bucketSum": 181,
     "dishesWithVenue": 120,
-    "realVenues": 788,
+    "realVenues": 787,
     "realVenuesOutsideHcmc": 0,
-    "venuesWithAtLeastOneDish": 788,
-    "publicRealLinks": 800,
+    "venuesWithAtLeastOneDish": 787,
+    "publicRealLinks": 799,
     "candidateLinksExcluded": 0,
     "sampleLinksExcluded": 0,
     "temporarilyUnavailableLinksExcluded": 0,
@@ -81,7 +81,7 @@
         {
           "id": "com-tam-sai-gon",
           "nameVi": "Cơm tấm Sài Gòn",
-          "citywideVenues": 65,
+          "citywideVenues": 64,
           "lunch": true,
           "prominence": 1
         },
@@ -196,7 +196,7 @@
         {
           "id": "com-tam-sai-gon",
           "nameVi": "Cơm tấm Sài Gòn",
-          "citywideVenues": 65,
+          "citywideVenues": 64,
           "lunch": true,
           "prominence": 1
         },
@@ -2297,8 +2297,8 @@
       "dishType": "rice",
       "prominence": 1,
       "lunch": true,
-      "venues": 65,
-      "venuesIncludingTemporarilyUnavailable": 65,
+      "venues": 64,
+      "venuesIncludingTemporarilyUnavailable": 64,
       "bucket": "5+",
       "pricedVenues": 6,
       "byArea": {

@@ -1315,7 +1315,7 @@
     },
     {
       "id": "com-tam-bai-rac-73-le-van-linh",
-      "name": "Cơm Tấm Bài Rác",
+      "name": "Cơm tấm Bãi Rác",
       "isSample": false,
       "address": "73 Lê Văn Linh, Quận 4, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Xóm Chiếu",
@@ -1334,12 +1334,17 @@
           "accessed": "2026-11-27"
         },
         {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/com-tam-sa-bi-chuong-sai-gon-18750",
+          "accessed": "2026-11-28"
+        },
+        {
           "title": "OpenStreetMap / Nominatim (coordinates)",
           "url": "https://www.openstreetmap.org/",
           "accessed": "2026-11-27"
         }
       ],
-      "lastVerified": "2026-11-27"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pho-cao-van-25-mac-dinh-chi",
@@ -18666,34 +18671,6 @@
         {
           "title": "mia.vn",
           "url": "https://mia.vn/cam-nang-du-lich/can-quet-quan-an-ngon-quan-3-15242",
-          "accessed": "2026-11-28"
-        },
-        {
-          "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/",
-          "accessed": "2026-11-28"
-        }
-      ],
-      "lastVerified": "2026-11-28"
-    },
-    {
-      "id": "com-tam-bai-rac-77-le-van-linh",
-      "name": "Cơm tấm Bãi Rác",
-      "isSample": false,
-      "address": "77 Lê Văn Linh, Quận 4, TP. Hồ Chí Minh",
-      "neighbourhood": "Phường Xóm Chiếu",
-      "coordinates": [
-        106.706983,
-        10.764103
-      ],
-      "coordinatePrecision": "street",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20t%E1%BA%A5m%20B%C3%A3i%20R%C3%A1c%2C%2077%20L%C3%AA%20V%C4%83n%20Linh%2C%20Qu%E1%BA%ADn%204%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
-      "venueType": "eatery",
-      "deliveryLinks": [],
-      "sources": [
-        {
-          "title": "mia.vn",
-          "url": "https://mia.vn/cam-nang-du-lich/com-tam-sa-bi-chuong-sai-gon-18750",
           "accessed": "2026-11-28"
         },
         {

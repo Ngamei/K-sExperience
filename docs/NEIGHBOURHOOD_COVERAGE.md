@@ -28,7 +28,7 @@ Generated 2026-12-01 by `npm run data:neighbourhoods` from the canonical data. D
 | Phạm Viết Chánh | 2 | 6 (2 exact · 4 approx) | 0 | 2 (1 exact · 1 approx) | 0 | 0 | 6 | 0 | 1 | Phường Gia Định, Phường Sài Gòn, Phường Thạnh Mỹ Tây |
 | An Phú – An Khánh | 2 | 1 (1 exact · 0 approx) | 1 (0 exact · 1 approx) | 0 | 0 | 0 | 1 | 0 | 0 | Phường An Khánh, TP. Hồ Chí Minh |
 | Hồ Con Rùa – Quận 3 | 2 | 17 (5 exact · 12 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 1 (0 exact · 1 approx) | 12 | 2 | 9 | Phường Sài Gòn, Phường Tân Định, Phường Xuân Hòa, TP. Hồ Chí Minh |
-| Bến Vân Đồn – Quận 4 | 2 | 47 (12 exact · 35 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 0 | 18 | 1 | 16 | Phường Cầu Ông Lãnh, Phường Khánh Hội, Phường Vĩnh Hội, Phường Xóm Chiếu, TP. Hồ Chí Minh |
+| Bến Vân Đồn – Quận 4 | 2 | 46 (12 exact · 34 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 0 | 18 | 1 | 16 | Phường Cầu Ông Lãnh, Phường Khánh Hội, Phường Vĩnh Hội, Phường Xóm Chiếu, TP. Hồ Chí Minh |
 | Hồ Thị Kỷ – Quận 10 | 2 | 16 (4 exact · 12 approx) | 0 | 0 | 0 | 0 | 14 | 0 | 5 | Phường Bàn Cờ, Phường Chợ Quán, Phường Cầu Ông Lãnh, Phường Vườn Lài, TP. Hồ Chí Minh |
 | Ba Son – Golden River | 2 | 2 (1 exact · 1 approx) | 0 | 1 (1 exact · 0 approx) | 0 | 0 | 2 | 1 | 1 | Phường Sài Gòn |
 
@@ -51,7 +51,7 @@ Generated 2026-12-01 by `npm run data:neighbourhoods` from the canonical data. D
 
 ## Outside all 12 areas and overlaps
 
-- Establishment records (experience × venue) inside at least one area: **218 / 842**; outside all areas: 624 (kept — nothing outside the priority areas is removed).
+- Establishment records (experience × venue) inside at least one area: **217 / 841**; outside all areas: 624 (kept — nothing outside the priority areas is removed).
 - Overlap: Thảo Điền ∩ An Phú – An Khánh: 2 records (provisional polygons touch; resolve when boundaries are reviewed).
 - Overlap: Quận 1 – Trung tâm ∩ Hồ Con Rùa – Quận 3: 3 records (provisional polygons touch; resolve when boundaries are reviewed).
 - Overlap: Quận 1 – Trung tâm ∩ Ba Son – Golden River: 1 records (provisional polygons touch; resolve when boundaries are reviewed).

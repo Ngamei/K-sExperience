@@ -4936,18 +4936,6 @@
       "lastVerified": "2026-11-28"
     },
     {
-      "dishId": "com-tam-sai-gon",
-      "restaurantId": "com-tam-bai-rac-77-le-van-linh",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "mia.vn guide “Cơm tấm “Sà Bì Chưởng”: Từ món ăn bình dân đến đệ nhất ẩm thực Sài Gòn” (2025-06-23) lists “Cơm tấm Bãi Rác” at 77 Lê Văn Linh, Quận 4, TP.HCM; the venue's name names this dish.",
-        "url": "https://mia.vn/cam-nang-du-lich/com-tam-sa-bi-chuong-sai-gon-18750"
-      },
-      "lastVerified": "2026-11-28"
-    },
-    {
       "dishId": "pho-sai-gon",
       "restaurantId": "bao-tang-lich-su-thanh-pho-ho-chi-minh-2-nguyen-binh-khiem",
       "status": "source-listed",

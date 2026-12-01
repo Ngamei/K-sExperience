@@ -35,7 +35,7 @@ com-tam-sa-bi-chuong-179-tran-binh-trong,food,Cơm Tấm Sà Bì Chưởng,"179 
 com-tam-67-tam-99-1b-vo-van-tan,food,Cơm Tấm 67 Tấm,"99/1B Võ Văn Tần, Quận 3, TP. Hồ Chí Minh",Phường Bàn Cờ,106.685605,10.771487,street,eatery,1,2026-11-27
 com-tam-ba-ha-389-hung-phu,food,Cơm Tấm Ba Há,"389 Hưng Phú, Quận 8, TP. Hồ Chí Minh",Phường Chánh Hưng,106.678814,10.750041,street,eatery,1,2026-11-27
 com-tam-hong-calmette-134-hoang-dieu,food,Cơm Tấm Hồng Calmette,"134 Hoàng Diệu, Quận 4, TP. Hồ Chí Minh",Phường Khánh Hội,106.700444,10.760974,street,eatery,1,2026-11-27
-com-tam-bai-rac-73-le-van-linh,food,Cơm Tấm Bài Rác,"73 Lê Văn Linh, Quận 4, TP. Hồ Chí Minh",Phường Xóm Chiếu,106.706983,10.764103,street,eatery,1,2026-11-27
+com-tam-bai-rac-73-le-van-linh,food,Cơm tấm Bãi Rác,"73 Lê Văn Linh, Quận 4, TP. Hồ Chí Minh",Phường Xóm Chiếu,106.706983,10.764103,street,eatery,1,2026-11-28
 pho-cao-van-25-mac-dinh-chi,food,Phở Cao Vân,"25 Mạc Đĩnh Chi, Quận 1, TP. Hồ Chí Minh",Phường Sài Gòn,106.699443,10.784722,exact,eatery,1,2026-11-28
 pho-trang-since-1936-420-pham-thai-buong,food,Phở Trang Since 1936,"420 Phạm Thái Bường, Quận 7, TP. Hồ Chí Minh",Phường Tân Hưng,106.707584,10.727498,exact,eatery,1,2026-11-27
 pho-le-415-nguyen-trai,food,Phở Lệ,"413-415 Nguyễn Trãi, Quận 5, TP. Hồ Chí Minh",Phường An Đông,106.673528,10.755249,exact,eatery,1,2026-11-28
@@ -389,7 +389,6 @@ banh-mi-xoi-ga-56-56-trinh-dinh-trong,food,Bánh mì xôi gà 56,"56 Trịnh Đ�
 bun-dau-mam-tom-01-nguyen-van-trang,food,Bún đậu mắm tôm,"01 Nguyễn Văn Tráng, Quận 1, TP. Hồ Chí Minh",Phường Bến Thành,106.692363,10.770009,street,eatery,1,2026-11-28
 nha-hang-pho-79-5-pham-ngoc-thach,food,Nhà hàng Phố 79,"5 Phạm Ngọc Thạch, Quận 3, TP. Hồ Chí Minh",Phường Xuân Hòa,106.691973,10.786248,street,eatery,1,2026-11-28
 com-ga-hoi-an-me-vui-29-tran-quoc-toan,food,Cơm gà Hội An Mệ Vui,"29 Trần Quốc Toản, Quận 3, TP. Hồ Chí Minh",Phường Xuân Hòa,106.689479,10.789654,street,eatery,1,2026-11-28
-com-tam-bai-rac-77-le-van-linh,food,Cơm tấm Bãi Rác,"77 Lê Văn Linh, Quận 4, TP. Hồ Chí Minh",Phường Xóm Chiếu,106.706983,10.764103,street,eatery,1,2026-11-28
 bao-tang-lich-su-thanh-pho-ho-chi-minh-2-nguyen-binh-khiem,food,Bảo tàng Lịch sử Thành phố Hồ Chí Minh,"2 Nguyễn Bỉnh Khiêm, Quận 1, TP. Hồ Chí Minh",Phường Sài Gòn,106.704042,10.788443,exact,eatery,1,2026-11-28
 bao-tang-my-thuat-thanh-pho-ho-chi-minh-97a-pho-duc-chinh,food,Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh,"97A Phó Đức Chính, Quận 1, TP. Hồ Chí Minh",Phường Bến Thành,106.69927,10.769596,exact,eatery,1,2026-11-28
 bun-oc-thanh-hai-12-ky-dong,food,Bún Ốc Thanh Hải,"12 Kỳ Đồng, Quận 3, TP. Hồ Chí Minh",Phường Nhiêu Lộc,106.681284,10.780893,street,eatery,1,2026-11-28

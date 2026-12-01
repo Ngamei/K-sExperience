@@ -29,7 +29,7 @@ import { establishmentsEmptyState, filterEstablishments, filterItems, keepSuppli
 import { useModuleFilters, useModuleFilterState } from "@/lib/store/module-filters";
 import { StatusDot } from "@/components/food/badges";
 import { NAV_ICONS } from "@/components/shell/icons";
-import { OfferingRow } from "./offering-row";
+import { OfferingPhotoCredits, OfferingRow } from "./offering-row";
 import { ItemArt } from "./item-art";
 import { itemSvg } from "./item-illustrations";
 import { HeroPhoto, PhotoThumb, VenueThumb } from "@/components/food/dish-image";
@@ -262,6 +262,7 @@ export function ItemDetail({ d }: { d: ModuleData }) {
       {m.detailSections.map((sec) =>
         sec.id === "offerings" ? (
           <OfferingsSection key={sec.id} testid="section-offerings" title={loc(sec.title, locale)} status={status} noneFoundBody={loc(COPY.noneFound, locale)} mapsQuery={item.nameVi}
+            credits={<OfferingPhotoCredits images={offerings.map((o) => offeringImage(item, o))} itemNoun={loc(m.terms.item, locale)} />}
             rows={offerings.map((o) => {
               const e = d.index.establishments.get(o.establishmentId)!;
               const vt = m.establishmentAttributes[0];

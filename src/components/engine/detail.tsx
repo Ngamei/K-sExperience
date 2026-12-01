@@ -18,8 +18,10 @@ export function DetailBlock({ title, children, testid }: { title: string; childr
  * "Where to … in Ho Chi Minh City": establishment cards (OfferingRow) or an honest "none found",
  * plus a clearly labelled live Google Maps search. Extra actions/sections go in `children`.
  */
-export function OfferingsSection({ title, rows, status, noneFoundBody, note, mapsQuery, children, testid = "hcmc-block" }: {
+export function OfferingsSection({ title, rows, status, noneFoundBody, note, credits, mapsQuery, children, testid = "hcmc-block" }: {
   title: string; rows: React.ReactNode[]; status: AvailabilityStatus; noneFoundBody: string; note?: string;
+  /** Photo credits for the rows, shown once under the list (D123). */
+  credits?: React.ReactNode;
   /** Item name searched on Google Maps (in HCMC). */
   mapsQuery: string; children?: React.ReactNode; testid?: string;
 }) {
@@ -30,6 +32,7 @@ export function OfferingsSection({ title, rows, status, noneFoundBody, note, map
         <div className="grid gap-2">
           {rows}
           {note && <p className="text-[11.5px] text-muted">{note}</p>}
+          {credits}
         </div>
       ) : (
         <div className="rounded-2xl border border-dashed border-line bg-ivory/60 p-4" data-testid="none-found">
