@@ -37,10 +37,10 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
   });
 
-  test("guest: nav entry, default lunch suggestions with reasons, primary action scrolls to results", async ({ page, isMobile }) => {
-    await page.goto("/discover/");
-    if (isMobile) await page.getByRole("link", { name: /Eat today/ }).first().click();
-    else await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "What to eat" }).click();
+  test("guest: entry from Find food near me (D154: not in the menu), default lunch suggestions with reasons, primary action scrolls to results", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.getByRole("navigation", { name: /Main/ }).filter({ visible: true }).getByRole("link", { name: /Eat today|What to eat/ })).toHaveCount(0);
+    await page.getByTestId("entry-near").filter({ visible: true }).first().click();
     await expect(page).toHaveURL(/\/what-to-eat\/$/);
     await expect(page.getByTestId("eat-today-staging").getByRole("heading", { level: 1 })).toHaveText("Hôm nay ăn gì?"); // D152: staging-only filters
     await expect(page.getByTestId("wte-meal-lunch")).toHaveAttribute("aria-pressed", "true");
@@ -390,10 +390,10 @@ test.describe("Hôm nay ăn gì?", () => {
 });
 
 test.describe("mobile navigation (D153: no Discover or Catalogue in the menu)", () => {
-  test("Food: five tabs, no Map | Discover switch; Discover and Catalogue deep links keep working", async ({ page, isMobile }) => {
+  test("Food: four tabs (D154: no Eat today), no Map | Discover switch; Discover and Catalogue deep links keep working", async ({ page, isMobile }) => {
     test.skip(!isMobile, "mobile bottom bar");
     await page.goto("/");
-    await expect(page.locator('[aria-label="Main mobile"] a')).toHaveText(["Explore", "Eat today", "Inspo", "Nearby", "Passport"]);
+    await expect(page.locator('[aria-label="Main mobile"] a')).toHaveText(["Explore", "Inspo", "Nearby", "Passport"]);
     await expect(page.getByTestId("explore-switch")).toHaveCount(0);
     await page.goto("/discover/"); // direct deep link still works
     await expect(page.getByTestId("tab-map")).toHaveAttribute("aria-current", "page");

@@ -10,7 +10,7 @@ const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR
 const stubCommons = (page: Page) => page.route(/wikimedia\.org/, (r) => r.fulfill({ status: 200, contentType: "image/png", body: PNG }));
 const navTexts = (page: Page, isMobile: boolean) =>
   isMobile ? page.locator('[aria-label="Main mobile"] a').allInnerTexts() : page.getByRole("navigation", { name: "Main" }).getByRole("link").evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D126: full names (laptop widths show short labels) */;
-const FOOD = { desktop: ["Food Map", "What to eat", "Inspo", "Nearby", "Food Passport", "Saved"], mobile: ["Explore", "Eat today", "Inspo", "Nearby", "Passport"] };
+const FOOD = { desktop: ["Food Map", "Inspo", "Nearby", "Food Passport", "Saved"], mobile: ["Explore", "Inspo", "Nearby", "Passport"] };
 const COFFEE = { desktop: ["Café Map", "Nearby", "Coffee Passport", "Saved"], mobile: ["Explore", "Nearby", "Passport"] };
 
 test("switching repeatedly between Food and Coffee keeps navigation, data and URLs consistent", async ({ page, isMobile }) => {

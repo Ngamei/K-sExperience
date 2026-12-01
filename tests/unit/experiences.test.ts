@@ -35,8 +35,8 @@ describe("experience registry", () => {
   it("navigation: same slots, icons and positions in every module; module labels and routes", () => {
     const food = navFor(EXPERIENCES[0]);
     // Food adds module-specific entries (Eat today, Inspo); D153: Discover and Catalogue are not in the menu.
-    expect(food.map((n) => n.href)).toEqual(["/", "/what-to-eat/", "/inspo/", "/nearby/", "/passport/", "/saved/"]);
-    expect(food.filter((n) => n.mobile).map((n) => n.short.en)).toEqual(["Explore", "Eat today", "Inspo", "Nearby", "Passport"]);
+    expect(food.map((n) => n.href)).toEqual(["/", "/inspo/", "/nearby/", "/passport/", "/saved/"]);
+    expect(food.filter((n) => n.mobile).map((n) => n.short.en)).toEqual(["Explore", "Inspo", "Nearby", "Passport"]);
     expect(navFor(EXPERIENCES.find((e) => e.id === "coffee")!).filter((n) => n.mobile).map((n) => n.short.en)).toEqual(["Explore", "Nearby", "Passport"]);
     const shared = (e: (typeof EXPERIENCES)[number]) => navFor(e).filter((x) => (NAV_SLOTS as readonly string[]).includes(x.slot));
     for (const e of EXPERIENCES) {
@@ -69,7 +69,7 @@ describe("experience registry", () => {
     expect(getExperience("nonsense").id).toBe("food");
     expect(getExperience("coffee").id).toBe("coffee");
     expect(getExperience("shopping").id).toBe("shopping"); // D110: built
-    expect(navFor(getExperience("food")).length).toBe(6);
+    expect(navFor(getExperience("food")).length).toBe(5);
     expect(navFor(getExperience("coffee")).length).toBe(4);
   });
   it("every module labels the same navigation slots in both languages", () => {
