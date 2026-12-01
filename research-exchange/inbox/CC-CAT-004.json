@@ -1,0 +1,73 @@
+{
+  "batchId": "CC-CAT-004",
+  "experience": "food",
+  "kind": "catalogue",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-01",
+  "method": "PO feedback (2026-12-01): Bánh canh cua showed 'No regional variations' and a vague region-wide origin. The seven bánh canh dishes (cua, Nam Phổ, hẹ Phú Yên, chả cá Phan Thiết, ghẹ Vũng Tàu, Trảng Bàng, Bến Có) form one family `banh-canh` (rule 6: separate dishes linked by family), so each dish page lists the others. Bánh canh cua's origin becomes TP. Hồ Chí Minh only (still 'associated' — no source claims it was born there; the separate Đông Nam Bộ region entry was redundant). Every other field is copied unchanged from the catalogue; the merge only overwrites fields a row provides.",
+  "dishes": [
+    {
+      "nameVi": "Bánh canh cua",
+      "nameEn": "Crab thick-noodle soup",
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "family": "banh-canh",
+      "origins": "~Hồ Chí Minh",
+      "verificationStatus": "pending-review"
+    },
+    {
+      "nameVi": "Bánh canh Nam Phổ",
+      "nameEn": "Nam Phổ noodle soup",
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "family": "banh-canh",
+      "origins": "Thừa Thiên Huế",
+      "verificationStatus": "seed-unverified"
+    },
+    {
+      "nameVi": "Bánh canh hẹ Phú Yên",
+      "nameEn": "Phú Yên chive noodle soup",
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "family": "banh-canh",
+      "origins": "Phú Yên",
+      "verificationStatus": "seed-unverified"
+    },
+    {
+      "nameVi": "Bánh canh chả cá Phan Thiết",
+      "nameEn": "Phan Thiết fish cake noodle soup",
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "family": "banh-canh",
+      "origins": "Bình Thuận",
+      "verificationStatus": "seed-unverified"
+    },
+    {
+      "nameVi": "Bánh canh ghẹ Vũng Tàu",
+      "nameEn": "Vũng Tàu crab noodle soup",
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "family": "banh-canh",
+      "origins": "Bà Rịa – Vũng Tàu",
+      "verificationStatus": "seed-unverified"
+    },
+    {
+      "nameVi": "Bánh canh Trảng Bàng",
+      "nameEn": "Trảng Bàng noodle soup",
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "family": "banh-canh",
+      "origins": "Tây Ninh",
+      "verificationStatus": "seed-unverified"
+    },
+    {
+      "nameVi": "Bánh canh Bến Có",
+      "nameEn": "Bến Có noodle soup",
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "family": "banh-canh",
+      "origins": "Trà Vinh",
+      "verificationStatus": "seed-unverified"
+    }
+  ]
+}

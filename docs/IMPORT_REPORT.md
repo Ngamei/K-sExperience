@@ -1,28 +1,29 @@
 # Master catalogue import report
 
-_Generated 2026-12-01 from `../../../tmp/intake-QsqGpt/dishes.json`._
+_Generated 2026-12-01 from `../../../tmp/intake-S3dQCB/dishes.json`._
 
 | | Count |
 | --- | ---: |
-| Rows in file | 6 |
+| Rows in file | 7 |
 | Rejected rows (errors) | 0 |
-| Matched existing dishes | 0 (by id 0, by name 0) |
-| New dishes added | 6 |
-| Existing dishes kept (not in file) | 182 |
+| Matched existing dishes | 7 (by id 7, by name 0) |
+| New dishes added | 0 |
+| Existing dishes kept (not in file) | 181 |
 | "verified" without sources → pending-review | 0 |
 | Total after merge | 188 |
 | Restaurant links pointing to missing dishes | 0 (must be 0) |
 
 ## Matched (fields changed)
-none
+- `banh-canh-cua` (id): family, origins
+- `banh-canh-nam-pho` (id): family
+- `banh-canh-he-phu-yen` (id): family
+- `banh-canh-cha-ca-phan-thiet` (id): family
+- `banh-canh-ghe-vung-tau` (id): family
+- `banh-canh-trang-bang` (id): family
+- `banh-canh-ben-co` (id): family
 
 ## Added
-- `com-chay`
-- `lau-nam-chay`
-- `banh-xeo-chay`
-- `goi-cuon-chay`
-- `com-tam-chay`
-- `hu-tieu-chay`
+none
 
 ## Kept, not in import (review)
 - `pho-bo-ha-noi`
@@ -93,7 +94,6 @@ none
 - `banh-bot-loc-hue`
 - `che-hat-sen-long-nhan`
 - `me-xung-hue`
-- `banh-canh-nam-pho`
 - `mi-quang`
 - `cao-lau-hoi-an`
 - `com-ga-hoi-an`
@@ -111,12 +111,10 @@ none
 - `nem-cho-huyen`
 - `banh-hoi-chao-long`
 - `mat-ca-ngu-dai-duong`
-- `banh-canh-he-phu-yen`
 - `bun-sua-nha-trang`
 - `nem-nuong-ninh-hoa`
 - `banh-can`
 - `thit-de-phan-rang`
-- `banh-canh-cha-ca-phan-thiet`
 - `goi-ca-mai`
 - `goi-la-kon-tum`
 - `com-lam-ga-nuong-tay-nguyen`
@@ -135,9 +133,7 @@ none
 - `che-ba-mau`
 - `sam-bo-luong`
 - `banh-khot-vung-tau`
-- `banh-canh-ghe-vung-tau`
 - `banh-trang-phoi-suong-trang-bang`
-- `banh-canh-trang-bang`
 - `goi-ga-mang-cut-lai-thieu`
 - `hat-dieu-rang-muoi-binh-phuoc`
 - `hu-tieu-my-tho`
@@ -158,7 +154,6 @@ none
 - `goi-ca-trich-phu-quoc`
 - `keo-dua-ben-tre`
 - `banh-tet-tra-cuon`
-- `banh-canh-ben-co`
 - `ca-tai-tuong-chien-xu`
 - `lap-xuong-can-duoc`
 - `banh-chuoi-nuong`
@@ -206,14 +201,19 @@ none
 - `nham-tram`
 - `goi-ca-dang`
 - `banh-troi`
-- `banh-canh-cua`
+- `com-chay`
+- `lau-nam-chay`
+- `banh-xeo-chay`
+- `goi-cuon-chay`
+- `com-tam-chay`
+- `hu-tieu-chay`
 
 ## Issues
-- warning row 1 (Cơm chay): No primary origin; dish will be placed at its first associated origin
-- warning row 2 (Lẩu nấm chay): No primary origin; dish will be placed at its first associated origin
-- warning row 3 (Bánh xèo chay): No primary origin; dish will be placed at its first associated origin
-- warning row 4 (Gỏi cuốn chay): No primary origin; dish will be placed at its first associated origin
-- warning row 5 (Cơm tấm chay): No primary origin; dish will be placed at its first associated origin
-- warning row 6 (Hủ tiếu chay): No primary origin; dish will be placed at its first associated origin
-- warning row 0: Family "banh-xeo" has a single member
-- warning row 0: Family "hu-tieu" has a single member
+- warning row 1 (Bánh canh cua): No primary origin; dish will be placed at its first associated origin
+- warning row 1 (Bánh canh cua): Missing English or Vietnamese description
+- warning row 2 (Bánh canh Nam Phổ): Missing English or Vietnamese description
+- warning row 3 (Bánh canh hẹ Phú Yên): Missing English or Vietnamese description
+- warning row 4 (Bánh canh chả cá Phan Thiết): Missing English or Vietnamese description
+- warning row 5 (Bánh canh ghẹ Vũng Tàu): Missing English or Vietnamese description
+- warning row 6 (Bánh canh Trảng Bàng): Missing English or Vietnamese description
+- warning row 7 (Bánh canh Bến Có): Missing English or Vietnamese description

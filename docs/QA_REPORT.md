@@ -1,5 +1,16 @@
 # QA report
 
+## D155 bánh canh family + map framing (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `f3af4c5`)
+
+| Check | Result |
+| --- | --- |
+| CC-CAT-004 | 7 matched; changed only `family` (7) and Bánh canh cua `origins` |
+| `tests/unit/geo-frame.test.ts` | 4 ✓ (BR–VT frame excludes Côn Đảo; Kiên Giang keeps Phú Quốc; Đông Nam Bộ frame stays on the mainland) |
+| Browser check (Playwright, 1440×900) | `/dishes/banh-canh-cua/`: Regional variations lists the 6 other bánh canh dishes; origin "TP. Hồ Chí Minh · Đông Nam Bộ". Food Map → Đông Nam Bộ: framed on the mainland provinces |
+| `npm run qa` | exit 0 — 46 files / 314 tests ✓ · build ✓ · e2e 184 ✓ · e2e-auth 86 ✓ · e2e-modules 70 ✓ |
+
+Known issue: Bánh canh cua still has no photo — Wikimedia (API and upload host) returned HTTP 429 to every request from this environment, so the Commons candidate could not be checked visually.
+
 ## HCMC boundary from districts — D154; D152/D153 approved (2026-12-01, branch `ccr-c7f17011-pwjj0v`, `main` @ `8b8a420`)
 
 | Check | Result |
