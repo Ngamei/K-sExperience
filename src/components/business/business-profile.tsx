@@ -240,64 +240,71 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
 
       <section className="space-y-4 rounded-3xl border border-line/80 bg-paper p-4 md:p-5">
         <HeroMedia def={def} s={s} venueId={m.id} name={m.name} mapsUrl={m.isSample ? undefined : m.mapsUrl} />
-        <header data-testid="branch-identity">
-          <h1 className="font-display text-3xl text-forest md:text-4xl">{m.name}</h1>
-          <p className="mt-1 text-sm text-muted">{[m.area, loc(def.label, locale)].filter(Boolean).join(" · ")}</p>
-          <p className="mt-0.5 flex items-center gap-1 text-xs text-muted" data-testid="profile-management" data-management={m.partner ? "partner" : "platform"}><Store className="size-3.5" aria-hidden /> {m.partner ? s.partnerManaged : s.managed}</p>
-          {m.partner && <p className="mt-2"><Badge tone="forest" data-testid="badge-contact-verified"><BadgeCheck className="size-3.5" aria-hidden /> {s.contactVerified}</Badge></p>}
-          {m.partner?.description && <p className="mt-3 max-w-prose text-sm" data-testid="partner-description">{m.partner.description}</p>}
-          {(m.priceRange || m.chips.length > 0 || m.isSample) && (
-            <ul className="mt-3 flex flex-wrap gap-1.5" data-testid="profile-chips">
-              {m.isSample && <li><SampleBadge /></li>}
-              {m.priceRange && <li><Badge tone="forest" data-testid="profile-price-range">{m.priceRange}</Badge></li>}
-              {m.chips.map((c) => <li key={c}><Badge tone="forest">{c}</Badge></li>)}
-            </ul>
+        {/* D147: under the photo, the details take 2/3 and "On the map" the right 1/3. */}
+        <div className="grid gap-5 md:grid-cols-3">
+          <div className="min-w-0 space-y-4 md:col-span-2">
+          <header data-testid="branch-identity">
+            <h1 className="font-display text-3xl text-forest md:text-4xl">{m.name}</h1>
+            <p className="mt-1 text-sm text-muted">{[m.area, loc(def.label, locale)].filter(Boolean).join(" · ")}</p>
+            <p className="mt-0.5 flex items-center gap-1 text-xs text-muted" data-testid="profile-management" data-management={m.partner ? "partner" : "platform"}><Store className="size-3.5" aria-hidden /> {m.partner ? s.partnerManaged : s.managed}</p>
+            {m.partner && <p className="mt-2"><Badge tone="forest" data-testid="badge-contact-verified"><BadgeCheck className="size-3.5" aria-hidden /> {s.contactVerified}</Badge></p>}
+            {m.partner?.description && <p className="mt-3 max-w-prose text-sm" data-testid="partner-description">{m.partner.description}</p>}
+            {(m.priceRange || m.chips.length > 0 || m.isSample) && (
+              <ul className="mt-3 flex flex-wrap gap-1.5" data-testid="profile-chips">
+                {m.isSample && <li><SampleBadge /></li>}
+                {m.priceRange && <li><Badge tone="forest" data-testid="profile-price-range">{m.priceRange}</Badge></li>}
+                {m.chips.map((c) => <li key={c}><Badge tone="forest">{c}</Badge></li>)}
+              </ul>
+            )}
+          </header>
+
+          <dl className="grid gap-3 border-t border-line/70 pt-4 sm:grid-cols-2" data-testid="contact-facts">
+            <Fact icon={MapPin} label={s.address} testid="fact-address" known>{m.address}</Fact>
+            <Fact icon={Phone} label={s.phone} testid="fact-phone" known={Boolean(m.phone)}>{m.phone ?? s.notPublished}</Fact>
+            <Fact icon={Clock} label={s.hours} testid="fact-hours" known={Boolean(m.hours)}>{m.hours ? (open === null ? s.hoursUnknown : open ? s.openNow : s.closedNow) : s.hoursUnknown}</Fact>
+            <Fact icon={Globe} label={s.web} testid="fact-web" known={Boolean(m.website || m.social)}>
+              {m.website || m.social ? <span className="flex flex-wrap gap-x-3">{m.website && <a href={m.website} target="_blank" rel="noreferrer" className="underline">{new URL(m.website).host}</a>}{m.social && <a href={m.social} target="_blank" rel="noreferrer" className="underline">{new URL(m.social).host}</a>}</span> : s.notPublished}
+            </Fact>
+          </dl>
+          {m.precision === "street" && <p className="text-xs text-[#8a6420]" data-testid="approx-location">{loc(COPY.approxLocation, locale)}</p>}
+          {m.precision === "building" && <p className="text-xs text-[#8a6420]" data-testid="building-location">{loc(COPY.buildingLocation, locale)}</p>}
+
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-4" data-testid="contact-actions">
+            {m.phone ? <Button asChild variant="subtle" className={action}><a href={`tel:${m.phone.replace(/\s/g, "")}`} data-testid="action-call"><Phone /> {s.call}</a></Button>
+              : <Button variant="subtle" className={action} disabled data-testid="action-call" title={s.noPhone}><Phone /> {s.noPhone}</Button>}
+            {m.isSample ? <Button variant="subtle" className={action} disabled><Navigation /> {s.directions}</Button>
+              : <Button asChild variant="subtle" className={action}><a href={m.mapsUrl} target="_blank" rel="noreferrer" data-testid={actions.mapsTestId ?? "action-directions"}><Navigation /> {s.directions}</a></Button>}
+            <Button variant={actions.saved ? "primary" : "subtle"} className={action} onClick={actions.onSave} aria-pressed={actions.saved} disabled={m.isSample} data-testid={actions.saveTestId}><Bookmark className={actions.saved ? "fill-current" : ""} /> {actions.saved ? s.saved : s.save}</Button>
+            <ShareButton title={m.name} variant="subtle" className={action} />
+          </div>
+          {m.links && m.links.length > 0 && (
+            <div className="flex flex-wrap gap-2" data-testid="profile-links">{m.links.map((l) => <Button key={l.url} asChild variant="outline" size="sm"><a href={l.url} target="_blank" rel="noreferrer"><ExternalLink /> {l.label}</a></Button>)}</div>
           )}
-        </header>
-
-        <dl className="grid gap-3 border-t border-line/70 pt-4 sm:grid-cols-2" data-testid="contact-facts">
-          <Fact icon={MapPin} label={s.address} testid="fact-address" known>{m.address}</Fact>
-          <Fact icon={Phone} label={s.phone} testid="fact-phone" known={Boolean(m.phone)}>{m.phone ?? s.notPublished}</Fact>
-          <Fact icon={Clock} label={s.hours} testid="fact-hours" known={Boolean(m.hours)}>{m.hours ? (open === null ? s.hoursUnknown : open ? s.openNow : s.closedNow) : s.hoursUnknown}</Fact>
-          <Fact icon={Globe} label={s.web} testid="fact-web" known={Boolean(m.website || m.social)}>
-            {m.website || m.social ? <span className="flex flex-wrap gap-x-3">{m.website && <a href={m.website} target="_blank" rel="noreferrer" className="underline">{new URL(m.website).host}</a>}{m.social && <a href={m.social} target="_blank" rel="noreferrer" className="underline">{new URL(m.social).host}</a>}</span> : s.notPublished}
-          </Fact>
-        </dl>
-        {m.precision === "street" && <p className="text-xs text-[#8a6420]" data-testid="approx-location">{loc(COPY.approxLocation, locale)}</p>}
-        {m.precision === "building" && <p className="text-xs text-[#8a6420]" data-testid="building-location">{loc(COPY.buildingLocation, locale)}</p>}
-
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4" data-testid="contact-actions">
-          {m.phone ? <Button asChild variant="subtle" className={action}><a href={`tel:${m.phone.replace(/\s/g, "")}`} data-testid="action-call"><Phone /> {s.call}</a></Button>
-            : <Button variant="subtle" className={action} disabled data-testid="action-call" title={s.noPhone}><Phone /> {s.noPhone}</Button>}
-          {m.isSample ? <Button variant="subtle" className={action} disabled><Navigation /> {s.directions}</Button>
-            : <Button asChild variant="subtle" className={action}><a href={m.mapsUrl} target="_blank" rel="noreferrer" data-testid={actions.mapsTestId ?? "action-directions"}><Navigation /> {s.directions}</a></Button>}
-          <Button variant={actions.saved ? "primary" : "subtle"} className={action} onClick={actions.onSave} aria-pressed={actions.saved} disabled={m.isSample} data-testid={actions.saveTestId}><Bookmark className={actions.saved ? "fill-current" : ""} /> {actions.saved ? s.saved : s.save}</Button>
-          <ShareButton title={m.name} variant="subtle" className={action} />
+          {!m.isSample && (
+            <Button variant={actions.visitedOn ? "primary" : "outline"} size="sm" onClick={actions.onVisited} aria-pressed={Boolean(actions.visitedOn)} data-testid={actions.visitedTestId}>
+              <Check /> {actions.visitedOn ? s.visitedOn.replace("{d}", actions.visitedOn) : s.visited}
+            </Button>
+          )}
+          </div>
+          {!m.isSample && <div className="min-w-0"><GoogleMapPanel name={m.name} address={m.address} /></div>}
         </div>
-        {m.links && m.links.length > 0 && (
-          <div className="flex flex-wrap gap-2" data-testid="profile-links">{m.links.map((l) => <Button key={l.url} asChild variant="outline" size="sm"><a href={l.url} target="_blank" rel="noreferrer"><ExternalLink /> {l.label}</a></Button>)}</div>
-        )}
-        {!m.isSample && (
-          <Button variant={actions.visitedOn ? "primary" : "outline"} size="sm" onClick={actions.onVisited} aria-pressed={Boolean(actions.visitedOn)} data-testid={actions.visitedTestId}>
-            <Check /> {actions.visitedOn ? s.visitedOn.replace("{d}", actions.visitedOn) : s.visited}
-          </Button>
-        )}
       </section>
 
-      {/* D145: Menu 1/3 · videos (or the Google Map when there are none) 2/3; then map, hours and sources in one row. */}
+      {/* D147: Videos 2/3 on the left, the Menu 1/3 on the right (under the map). */}
       <div className="grid gap-5 md:grid-cols-3">
-        <section className="min-w-0 self-start rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="section-profile-offerings">
+        {media || children ? (
+          <div className="min-w-0 space-y-4 md:col-span-2" data-testid="profile-media">
+            {media}
+            {children}
+          </div>
+        ) : null}
+        <section className="min-w-0 self-start rounded-3xl border border-line/80 bg-paper p-4 md:col-start-3 md:p-5" data-testid="section-profile-offerings">
           <h2 className="mb-1 font-display text-2xl text-forest">{loc(def.offeringsTitle, locale)}</h2>
           {m.partner && (m.partner.offers.length > 0 || m.partner.walkIn || m.partner.zalo) && <PartnerOffers p={m.partner} s={s} locale={locale} />}
           <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} />
         </section>
-        <div className="min-w-0 space-y-4 md:col-span-2" data-testid="profile-media">
-          {media ?? (!m.isSample && <GoogleMapPanel name={m.name} address={m.address} />)}
-          {children}
-        </div>
       </div>
       <div className="grid gap-5 md:grid-cols-3" data-testid="profile-details">
-        {media && !m.isSample ? <div className="min-w-0"><GoogleMapPanel name={m.name} address={m.address} /></div> : null}
         <div className="min-w-0">
           <div className="rounded-3xl border border-line/80 bg-paper p-5" data-testid="hours-panel">
             <h3 className="mb-2 flex items-center gap-2 font-display text-lg"><Clock className="size-4" /> {s.openingHours}</h3>

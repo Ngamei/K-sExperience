@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Bell, Bookmark, Check, CircleHelp, FileText, Flag, Gem, Globe, Home, Info, Lock, MessageSquare, Palette, ShieldCheck, SlidersHorizontal, Stamp } from "lucide-react";
+import { Bell, Bookmark, Check, CircleHelp, FileText, Flag, Gem, Globe, Home, Info, Lock, MessageSquare, Palette, ShieldCheck, SlidersHorizontal, BookUser } from "lucide-react";
 import { EXPERIENCES, loc, releaseState, themeVars } from "@/experiences/registry";
 import { NAV_ICONS } from "@/components/shell/icons";
 import { useT } from "@/lib/i18n/use-t";
@@ -113,7 +113,7 @@ export function SettingsView() {
             })}
           </ul>
         </SettingsBlock>
-        <SettingsRow icon={Stamp} title={s.passport} subtitle={s.passportSub} href={current.routes.passport} testId="settings-passport" />
+        <SettingsRow icon={BookUser} title={s.passport} subtitle={s.passportSub} href={current.routes.passport} testId="settings-passport" />
         <SettingsRow icon={Bookmark} title={s.saved} subtitle={s.savedSub} href="/saved/" testId="settings-saved" />
         <SettingsRow icon={SlidersHorizontal} title={s.preferences} subtitle={s.preferencesSub} href="/settings/preferences/" testId="settings-preferences" />
         <SettingsRow icon={Home} title={s.homeWork} subtitle={s.homeWorkSub} soon soonLabel={s.soon} testId="settings-home-work" />
