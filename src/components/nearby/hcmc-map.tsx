@@ -88,41 +88,53 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, rad
     markers.current = [new ml.Marker({ element: originEl }).setLngLat(origin).addTo(map)];
     type V = (typeof venues)[number];
     const approxLabel = locale === "vi" ? "vị trí gần đúng" : "approximate location";
+    // D119: a map-pin (teardrop) marker — white pin, round head holding the food photo, or the orange fork-and-knife
+    // when there is no photo. Selected: terracotta pin, larger, on top. Street-level (approximate): dashed outline.
+    const UTENSILS = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2v20"></path><path d="M4 2v6a3 3 0 0 0 6 0V2"></path><path d="M18 22V2c-2.2 0-4 2.7-4 6v5h4"></path></svg>`;
     const single = (v: V, at: LngLat, offset: [number, number] = [0, 0]) => {
       const el = document.createElement("button");
       el.type = "button";
-      el.className = "dish-marker flex flex-col items-center";
+      el.className = "dish-marker block";
       el.dataset.testid = "venue-marker";
       el.dataset.id = v.id;
       const sel = v.id === selected;
       if (sel) { el.dataset.selected = "1"; el.style.zIndex = "3"; }
       const approx = isApproximatePin(v);
-      if (approx) { el.dataset.approx = "1"; el.style.borderRadius = "9999px"; el.style.outline = "2px dashed #294C3D"; el.style.outlineOffset = "1px"; }
+      if (approx) el.dataset.approx = "1";
+      // Inner wrapper carries the scale (MapLibre owns the button's own transform for positioning).
+      const pin = document.createElement("span");
+      pin.className = `relative block h-[56px] w-[44px] origin-bottom drop-shadow-md transition-transform ${sel ? "scale-125" : ""}`;
+      pin.innerHTML = `<svg class="absolute inset-0" width="44" height="56" viewBox="0 0 44 56" aria-hidden="true"><path d="M22 54 L9.5 36.5 A19 19 0 1 1 34.5 36.5 Z" fill="${sel ? "#B66B50" : "#FFFFFF"}" stroke="${approx ? "#294C3D" : sel ? "#B66B50" : "#E4DFD2"}" stroke-width="${approx ? 1.6 : 1}" ${approx ? 'stroke-dasharray="3 2.5"' : ""} stroke-linejoin="round"></path></svg>`;
+      const head = document.createElement("span");
+      head.className = "absolute left-[6px] top-[6px] flex size-8 items-center justify-center overflow-hidden rounded-full bg-[#E07B39] text-[11px] font-bold text-white";
       const vis = markerRef.current?.(v.id);
       const pic = !vis && !v.isSample ? photoRef.current?.(v.id) : null;
-      const dot = `<span class="flex ${sel ? "size-11" : "size-8"} items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[11px] font-bold shadow">${v.isSample ? "S" : "●"}</span>`;
+      const fallback = () => { head.className = head.className.replace("bg-[#FFFDF8]", "bg-[#E07B39]"); head.innerHTML = v.isSample ? "S" : UTENSILS; };
       if (pic) {
-        // Built with DOM APIs (not markup) so a URL can never inject HTML; a failed image falls back to the dot.
-        const ring = document.createElement("span");
-        ring.className = `block overflow-hidden rounded-full bg-[#FFFDF8] ${sel ? "size-14 border-4 border-[#B66B50] shadow-lg" : "size-11 border-[3px] border-white shadow-md"}`;
-        ring.dataset.testid = "venue-marker-photo";
+        // Built with DOM APIs (not markup) so a URL can never inject HTML; a failed image falls back to fork-and-knife.
+        head.dataset.testid = "venue-marker-photo";
         const img = document.createElement("img");
         img.src = pic.url; img.alt = ""; img.loading = "lazy"; img.decoding = "async";
         img.className = "size-full object-cover";
-        img.onerror = () => { el.innerHTML = dot; };
-        ring.appendChild(img);
-        el.replaceChildren(ring);
+        img.onerror = fallback;
+        head.appendChild(img);
         el.title = `${v.name} — ${pic.label}`;
+      } else if (vis) {
+        head.className = head.className.replace("bg-[#E07B39]", "bg-[#FFFDF8]");
+        head.dataset.testid = "venue-marker-art";
+        head.style.boxShadow = `inset 0 0 0 2px ${vis.accent}`;
+        head.innerHTML = vis.svg;
+        el.title = v.name;
       } else {
-        el.innerHTML = vis
-          ? `<span class="flex size-10 items-center justify-center rounded-full border-2 bg-[#FFFDF8] shadow" style="border-color:${sel ? "#B66B50" : vis.accent}" data-testid="venue-marker-art">${vis.svg}</span>`
-          : dot;
+        fallback();
         el.title = v.name;
       }
+      pin.appendChild(head);
+      el.appendChild(pin);
       if (approx) el.title += ` (${approxLabel})`;
       el.setAttribute("aria-label", el.title);
       el.onclick = () => onSelectRef.current(v.id);
-      markers.current.push(new ml.Marker({ element: el, offset }).setLngLat(at).addTo(map));
+      markers.current.push(new ml.Marker({ element: el, anchor: "bottom", offset }).setLngLat(at).addTo(map));
     };
     // D119: every place has its own pin. Places on (almost) the same point — usually street-level geocodes of
     // different house numbers — are spread on a small ring around that point instead of hiding behind a count.
