@@ -1,5 +1,17 @@
 # QA report
 
+## S6-06 one release state for the app and the status feed — D116 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `06f285f`)
+
+Audit 30 Nov §4: Shopping opened with 8 products and 0 HCMC stores while `/hub/snapshot.json` labelled it `coming-soon` (as it did Coffee, Spa, Bars and Nail & beauty — all open pilots).
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `tests/unit/hub-snapshot.test.ts` | ✅ 5 — schema `/2`; every module's feed status = `releaseState()` and is live/pilot exactly when the app lets people open it; Shopping = `pilot`; the rule: Food live · PO-opened → pilot · flag on → pilot · closed → coming-soon · pilot-planned → planned · no screens → never selectable |
+| 2 | e2e `S6-06` (desktop + Pixel 7) | ✅ reads the served `/hub/snapshot.json`; Settings enables exactly the live/pilot modules and shows "Pilot" exactly for `pilot` |
+| 3 | Feed after build | Food `live`; Bars, Coffee, Spa, Nail & beauty, Shopping, Sport `pilot` |
+| 3b | CI `e2e (main)`: S6-06 got HTML, not JSON, from `/hub/snapshot.json` — the feed (git-ignored) was generated only by `prebuild`, not before `build:e2e` | ✅ `prebuild:e2e` generates it; reproduced from a clean tree (file deleted → fail), then passes desktop + mobile |
+| 4 | `npm run qa` | ✅ typecheck · lint (0 warnings) · **293** unit/integration · build · e2e **145** + 1 skipped · auth e2e **80** · modules e2e **70** |
+
 ## Service worker: outdated worker could re-create a deleted cache (2026-11-30, PR #47)
 
 CI `e2e (modules)` on PR #47 failed `cache.spec.ts`: after a new build activated, the old cache `ksx-local-…` was still listed. Cause: the old worker stores responses fire-and-forget (`caches.open(CACHE).then(put)`); a response still in flight after the new worker deleted the old cache re-created it. Fix (`public/sw.js`): an outdated worker (no longer `registration.active`) does not store, and deletes its own cache if a store raced the switch. `main` CI was green; the failure did not reproduce locally (old worker 15/15, fixed 15/15 with `--repeat-each=15`), so it is a timing race on the slower CI runner, fixed at the cause.

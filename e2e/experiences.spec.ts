@@ -9,7 +9,7 @@ test("Settings lists seven experience modes in order (D103 Nail & beauty); Sport
   await expect(page.getByTestId("experience-food")).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("experience-food")).toContainText("Ẩm thực Việt Nam");
   const sport = page.getByTestId("experience-sport");
-  // PO decision: Bars, Coffee, Spa and Sport are open pilots, labelled "Pilot"; Shopping stays Coming soon.
+  // PO decisions: every non-Food module is an open pilot, labelled "Pilot" (Nail & beauty D109, Shopping D110).
   for (const id of ["bars", "coffee", "spa", "beauty", "shopping", "sport"]) {
     await expect(page.getByTestId(`experience-${id}`)).toBeEnabled();
     await expect(page.getByTestId(`pilot-badge-${id}`)).toHaveText("Pilot");
@@ -25,6 +25,20 @@ test("Settings lists seven experience modes in order (D103 Nail & beauty); Sport
   await expect(page.getByTestId("experience-beauty")).toContainText("Làm móng & làm đẹp");
   await expect(page.getByTestId("pilot-badge-sport")).toHaveText("Thí điểm");
   await expect(page.getByTestId("experience-shopping")).toContainText("Mua sắm");
+});
+
+test("S6-06: the public status feed says what Settings shows — one release state per module", async ({ page, request }) => {
+  const feed = await (await request.get("/hub/snapshot.json")).json();
+  expect(feed.schema).toBe("ks-experience.hub-snapshot/2");
+  await page.goto("/settings/");
+  await expect(page.getByTestId("experience-sport")).toBeVisible();
+  for (const m of feed.metrics.modules as { id: string; status: string }[]) {
+    const row = page.getByTestId(`experience-${m.id}`);
+    if (m.status === "live" || m.status === "pilot") await expect(row, m.id).toBeEnabled();
+    else await expect(row, m.id).toBeDisabled();
+    await expect(page.getByTestId(`pilot-badge-${m.id}`), m.id).toHaveCount(m.status === "pilot" ? 1 : 0);
+  }
+  expect(feed.metrics.modules.find((m: { id: string }) => m.id === "shopping").status).toBe("pilot"); // audit 30 Nov: was "coming-soon"
 });
 
 test("Food navigation and passport are unchanged; all seven passports listed", async ({ page, isMobile }) => {
