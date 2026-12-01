@@ -75,6 +75,31 @@ test("Nearby opens close to the starting point, with food-photo pins", async ({ 
   await expect(page.getByTestId("hcmc-map")).toHaveAttribute("data-radius-km", "");
 });
 
+test("Nearby: tapping a pin opens that place's card in the list, with View, Maps, Save and Share (D119)", async ({ page }) => {
+  await stubCommonsPhotos(page);
+  await page.goto("/nearby/");
+  const marker = page.getByTestId("venue-marker").first();
+  await expect(marker).toBeAttached();
+  const id = await marker.getAttribute("data-id");
+  await marker.evaluate((el: HTMLElement) => el.click()); // markers can sit under neighbours; click the element itself
+  const card = page.locator('[data-testid="venue-card"][data-selected="1"]');
+  await expect(card).toBeVisible();
+  await expect(page.locator(`[data-venue-id="${id}"]`)).toContainText(/km/);
+  await expect(card.getByTestId("selected-view")).toHaveAttribute("href", `/places/${id}/`);
+  await expect(card.getByTestId("selected-maps")).toHaveAttribute("href", /google\.com\/maps|maps\.app\.goo\.gl/);
+  await card.getByTestId("selected-save").click();
+  await expect(card.getByTestId("selected-save")).toHaveAttribute("aria-pressed", "true");
+  await expect(card.getByTestId("selected-share")).toBeVisible();
+  await expect(page.locator('[data-testid="venue-marker"][data-selected="1"]')).toHaveCount(1);
+});
+
+test("Nearby: street-level places that share a point each get their own pin (D119)", async ({ page }) => {
+  await page.goto("/nearby/");
+  await page.getByTestId("nearby-km-all").click();
+  await expect(page.locator('[data-testid="venue-marker"][data-id="diem-tam-134-144-ky-con"]')).toBeAttached();
+  await expect(page.locator('[data-testid="venue-marker"][data-id="diem-tam-134-144-ky-con"]')).toHaveAttribute("data-approx", "1");
+});
+
 test("Nearby: real researched venues, samples only when enabled", async ({ page }) => {
   await page.goto("/nearby/");
   await page.getByTestId("nearby-km-all").click(); // whole city (default is the 1–3 km around the starting point)

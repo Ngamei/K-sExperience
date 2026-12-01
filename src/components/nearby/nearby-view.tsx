@@ -1,8 +1,8 @@
 "use client";
 import Link from "next/link";
 import dynamic from "next/dynamic";
-import { MapPin, Store } from "lucide-react";
-import { useMemo, useState } from "react";
+import { ArrowRight, Bookmark, MapPin, Map as MapIcon, Share2, Store } from "lucide-react";
+import { useEffect, useMemo, useState } from "react";
 import { useT } from "@/lib/i18n/use-t";
 import { useShowSamples, useUser } from "@/lib/store/user";
 import { DEV_DATA } from "@/lib/env";
@@ -19,6 +19,8 @@ import { Badge } from "@/components/ui/badge";
 import { SampleBadge } from "@/components/food/badges";
 import { useBrowseAvailability, useFoodData } from "@/components/food/food-data";
 import { venuePinPhoto, autoRadiusKm } from "@/lib/food/nearby";
+import { isApproximatePin } from "@/lib/geo/pin-groups";
+import type { Restaurant } from "@/lib/data/schema";
 
 const HcmcMap = dynamic(() => import("./hcmc-map").then((m) => m.HcmcMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
@@ -47,6 +49,11 @@ export function NearbyView() {
   const radiusKm = chosenKm === undefined ? autoRadiusKm(all.map((v) => v.km)) : chosenKm;
   const venues = useMemo(() => (radiusKm === null ? all : all.filter((v) => v.km <= radiusKm)), [all, radiusKm]);
   const photoFor = useMemo(() => (id: string) => venuePinPhoto(availability.linksByRestaurant.get(id) ?? [], dishById), [availability, dishById]);
+  // Tapping a pin brings its card into view (on phones the list sits under the map).
+  useEffect(() => {
+    if (!selected) return;
+    document.querySelector(`[data-venue-id="${CSS.escape(selected)}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }, [selected]);
 
   return (
     <div className="flex h-full flex-col lg:flex-row">
@@ -90,9 +97,10 @@ export function NearbyView() {
               const ls = availability.linksByRestaurant.get(r.id) ?? [];
               const open = isOpenAt(r.openingHours, now);
               return (
-                <li key={r.id}>
-                  <Link href={`/places/${r.id}/`} onMouseEnter={() => setSelected(r.id)}
-                    className={`block rounded-2xl border bg-paper p-3.5 transition ${selected === r.id ? "border-terracotta" : "border-line/80 hover:border-forest/30"}`} data-testid="venue-card">
+                <li key={r.id} data-venue-id={r.id}>
+                  {selected === r.id ? <SelectedCard r={r} km={km} open={open} photo={photoFor(r.id)} dishes={ls.map((l) => dishById.get(l.dishId)?.nameVi).filter((x): x is string => !!x)} /> : (
+                  <Link href={`/places/${r.id}/`}
+                    className="block rounded-2xl border border-line/80 bg-paper p-3.5 transition hover:border-forest/30" data-testid="venue-card">
                     <div className="flex items-start justify-between gap-2">
                       <div className="min-w-0">
                         <div className="flex flex-wrap items-center gap-1.5"><span className="font-medium">{r.name}</span>{r.isSample && <SampleBadge />}</div>
@@ -108,6 +116,7 @@ export function NearbyView() {
                       {ls.map((l) => <Badge key={l.dishId} tone={l.status === "source-listed" ? "ochre" : l.status === "temporarily-unavailable" ? "warn" : "forest"}>{dishById.get(l.dishId)?.nameVi}</Badge>)}
                     </div>
                   </Link>
+                  )}
                 </li>
               );
             })}
@@ -115,5 +124,52 @@ export function NearbyView() {
         )}
       </section>
     </div>
+  );
+}
+
+/** D119 — the place tapped on the map: a slightly larger card with its address and quick actions. */
+function SelectedCard({ r, km, open, photo, dishes }: {
+  r: Restaurant; km: number; open: boolean | null; photo: { url: string; label: string } | null; dishes: string[];
+}) {
+  const { t } = useT();
+  const saved = useUser((s) => s.savedVenues.includes(r.id));
+  const toggleSavedVenue = useUser((s) => s.toggleSavedVenue);
+  const [copied, setCopied] = useState(false);
+  const [photoOk, setPhotoOk] = useState(true);
+  const mapsUrl = r.googleMapsUrl ?? `https://www.google.com/maps/search/?api=1&query=${r.coordinates[1]},${r.coordinates[0]}`;
+  const share = async () => {
+    const url = `${window.location.origin}/places/${r.id}/`;
+    try {
+      if (navigator.share) await navigator.share({ title: r.name, url });
+      else { await navigator.clipboard.writeText(url); setCopied(true); setTimeout(() => setCopied(false), 2500); }
+    } catch { /* cancelled or blocked */ }
+  };
+  const pill = "inline-flex h-8 items-center gap-1.5 whitespace-nowrap rounded-full px-3 text-xs font-semibold transition";
+  const quiet = `${pill} border border-line text-forest hover:border-forest/50`;
+  return (
+    <article className="flex gap-3.5 rounded-2xl border-2 border-terracotta bg-paper p-3.5 shadow-[0_6px_18px_rgba(182,107,80,0.18)]" data-testid="venue-card" data-selected="1">
+      <div className="size-24 shrink-0 overflow-hidden rounded-xl bg-sea" title={photo?.label}>
+        {/* eslint-disable-next-line @next/next/no-img-element -- remote licensed photo, same as the map pins */}
+        {photo && photoOk ? <img src={photo.url} alt="" className="size-full object-cover" onError={() => setPhotoOk(false)} /> : <Store className="m-auto mt-8 size-8 text-muted" />}
+      </div>
+      <div className="min-w-0 flex-1">
+        <div className="flex items-baseline justify-between gap-2">
+          <h2 className="truncate text-lg font-semibold">{r.name}</h2>
+          <span className="shrink-0 text-sm font-semibold text-forest">{t("nearby.km", { n: km.toFixed(1) })}</span>
+        </div>
+        <p className="text-xs text-charcoal/80" data-testid="selected-address">{r.address}</p>
+        <div className="mt-1.5 flex flex-wrap gap-1">
+          {dishes.map((d) => <Badge key={d} tone="ochre">{d}</Badge>)}
+          {isApproximatePin(r) && <span className="rounded-full border border-dashed border-muted/60 px-2 py-0.5 text-[11px] text-muted" title={t("nearby.approxHint")} data-testid="approx-pin">{t("nearby.approx")}</span>}
+          <span className={`px-1 text-[11px] ${open ? "text-forest" : "text-muted"}`}>{open === null ? t("place.hoursUnknown") : open ? t("place.openNow") : t("place.closed")}</span>
+        </div>
+        <div className="mt-2.5 flex flex-wrap gap-1.5">
+          <Link href={`/places/${r.id}/`} className={`${pill} bg-forest text-white hover:bg-forest/90`} data-testid="selected-view">{t("nearby.view")} <ArrowRight className="size-3.5" /></Link>
+          <a href={mapsUrl} target="_blank" rel="noopener noreferrer" className={quiet} data-testid="selected-maps"><MapIcon className="size-3.5" /> {t("nearby.maps")}</a>
+          <button type="button" onClick={() => toggleSavedVenue(r.id)} aria-pressed={saved} disabled={r.isSample} className={`${quiet} disabled:opacity-50`} data-testid="selected-save"><Bookmark className={`size-3.5 ${saved ? "fill-current" : ""}`} /> {saved ? t("nearby.saved") : t("nearby.save")}</button>
+          <button type="button" onClick={share} className={quiet} data-testid="selected-share"><Share2 className="size-3.5" /> <span aria-live="polite">{copied ? t("nearby.copied") : t("nearby.share")}</span></button>
+        </div>
+      </div>
+    </article>
   );
 }

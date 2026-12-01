@@ -4,7 +4,7 @@ import type { Map as MLMap, Marker as MLMarker, StyleSpecification } from "mapli
 import type { Restaurant } from "@/lib/data/schema";
 import type { LngLat } from "@/lib/geo/geo";
 import { HCMC_CENTER } from "@/lib/food/hcmc";
-import { groupSharedPins } from "@/lib/geo/pin-groups";
+import { fanOffsets, fansOut, groupSharedPins, isApproximatePin } from "@/lib/geo/pin-groups";
 import { useT } from "@/lib/i18n/use-t";
 
 /**
@@ -33,7 +33,7 @@ async function loadStyle(): Promise<{ style: StyleSpecification | string; basema
 export interface MarkerVisual { svg: string; accent: string }
 
 export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, radiusKm }: {
-  venues: Pick<Restaurant, "id" | "name" | "isSample" | "coordinates">[]; origin: LngLat; selected: string | null; onSelect: (id: string) => void;
+  venues: Pick<Restaurant, "id" | "name" | "isSample" | "coordinates" | "coordinatePrecision">[]; origin: LngLat; selected: string | null; onSelect: (id: string) => void;
   /** Experience-specific marker art per venue (shared engine modules); Food keeps its dot markers. */
   marker?: (id: string) => MarkerVisual;
   /** Food photo for a venue's pin (Food Nearby); a pin without one, or whose image fails, keeps the dot. */
@@ -88,47 +88,63 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, rad
     const originEl = document.createElement("div");
     originEl.className = "size-4 rounded-full border-2 border-white bg-[#3b82f6] shadow";
     markers.current = [new ml.Marker({ element: originEl }).setLngLat(origin).addTo(map)];
-    for (const g of groupSharedPins(venues)) {
+    type V = (typeof venues)[number];
+    const approxLabel = locale === "vi" ? "vị trí gần đúng" : "approximate location";
+    const single = (v: V, at: LngLat, offset: [number, number] = [0, 0]) => {
       const el = document.createElement("button");
       el.type = "button";
       el.className = "dish-marker flex flex-col items-center";
-      if (g.venues.length > 1) {
-        const sel = g.venues.some((v) => v.id === selected);
-        el.dataset.testid = "venue-marker-group";
-        el.dataset.count = String(g.venues.length);
-        el.innerHTML = `<span class="relative flex size-9 items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[12px] font-bold shadow">${g.venues.length}</span>`;
-        el.title = g.venues.map((v) => v.name).join(" · ");
-        el.setAttribute("aria-label", `${g.venues.length} ${locale === "vi" ? "địa điểm cùng vị trí" : "places at this pin"}: ${el.title}`);
-        el.onclick = () => setPicker(g.venues.map((v) => ({ id: v.id, name: v.name })));
+      el.dataset.testid = "venue-marker";
+      el.dataset.id = v.id;
+      const sel = v.id === selected;
+      if (sel) { el.dataset.selected = "1"; el.style.zIndex = "3"; }
+      const approx = isApproximatePin(v);
+      if (approx) { el.dataset.approx = "1"; el.style.borderRadius = "9999px"; el.style.outline = "2px dashed #294C3D"; el.style.outlineOffset = "1px"; }
+      const vis = markerRef.current?.(v.id);
+      const pic = !vis && !v.isSample ? photoRef.current?.(v.id) : null;
+      const dot = `<span class="flex ${sel ? "size-11" : "size-8"} items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[11px] font-bold shadow">${v.isSample ? "S" : "●"}</span>`;
+      if (pic) {
+        // Built with DOM APIs (not markup) so a URL can never inject HTML; a failed image falls back to the dot.
+        const ring = document.createElement("span");
+        ring.className = `block overflow-hidden rounded-full bg-[#FFFDF8] ${sel ? "size-14 border-4 border-[#B66B50] shadow-lg" : "size-11 border-[3px] border-white shadow-md"}`;
+        ring.dataset.testid = "venue-marker-photo";
+        const img = document.createElement("img");
+        img.src = pic.url; img.alt = ""; img.loading = "lazy"; img.decoding = "async";
+        img.className = "size-full object-cover";
+        img.onerror = () => { el.innerHTML = dot; };
+        ring.appendChild(img);
+        el.replaceChildren(ring);
+        el.title = `${v.name} — ${pic.label}`;
       } else {
-        const v = g.venues[0];
-        el.dataset.testid = "venue-marker";
-        const sel = v.id === selected;
-        const vis = markerRef.current?.(v.id);
-        const pic = !vis && !v.isSample ? photoRef.current?.(v.id) : null;
-        const dot = `<span class="flex size-8 items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[11px] font-bold shadow">${v.isSample ? "S" : "●"}</span>`;
-        if (pic) {
-          // Built with DOM APIs (not markup) so a URL can never inject HTML; a failed image falls back to the dot.
-          const ring = document.createElement("span");
-          ring.className = `block size-11 overflow-hidden rounded-full border-[3px] bg-[#FFFDF8] shadow-md ${sel ? "border-[#B66B50] scale-110" : "border-white"}`;
-          ring.dataset.testid = "venue-marker-photo";
-          const img = document.createElement("img");
-          img.src = pic.url; img.alt = ""; img.loading = "lazy"; img.decoding = "async";
-          img.className = "size-full object-cover";
-          img.onerror = () => { el.innerHTML = dot; };
-          ring.appendChild(img);
-          el.replaceChildren(ring);
-          el.title = `${v.name} — ${pic.label}`;
-          el.onclick = () => onSelectRef.current(v.id);
-          markers.current.push(new ml.Marker({ element: el }).setLngLat(g.coordinates).addTo(map));
-          continue;
-        }
         el.innerHTML = vis
           ? `<span class="flex size-10 items-center justify-center rounded-full border-2 bg-[#FFFDF8] shadow" style="border-color:${sel ? "#B66B50" : vis.accent}" data-testid="venue-marker-art">${vis.svg}</span>`
           : dot;
         el.title = v.name;
-        el.onclick = () => onSelectRef.current(v.id);
       }
+      if (approx) el.title += ` (${approxLabel})`;
+      el.setAttribute("aria-label", el.title);
+      el.onclick = () => onSelectRef.current(v.id);
+      markers.current.push(new ml.Marker({ element: el, offset }).setLngLat(at).addTo(map));
+    };
+    for (const g of groupSharedPins(venues)) {
+      if (g.venues.length === 1) { single(g.venues[0], g.coordinates); continue; }
+      if (fansOut(g)) {
+        // D119: street-level pins sharing a point are different places — show each one, spread around the point.
+        const offs = fanOffsets(g.venues.length);
+        g.venues.forEach((v, i) => single(v, g.coordinates, offs[i]));
+        continue;
+      }
+      // Exact pins at one point (food court, mall, sports complex): one marker with a count and a picker.
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "dish-marker flex flex-col items-center";
+      const sel = g.venues.some((v) => v.id === selected);
+      el.dataset.testid = "venue-marker-group";
+      el.dataset.count = String(g.venues.length);
+      el.innerHTML = `<span class="relative flex size-9 items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[12px] font-bold shadow">${g.venues.length}</span>`;
+      el.title = g.venues.map((v) => v.name).join(" · ");
+      el.setAttribute("aria-label", `${g.venues.length} ${locale === "vi" ? "địa điểm cùng vị trí" : "places at this pin"}: ${el.title}`);
+      el.onclick = () => setPicker(g.venues.map((v) => ({ id: v.id, name: v.name })));
       markers.current.push(new ml.Marker({ element: el }).setLngLat(g.coordinates).addTo(map));
     }
   }, [ready, venues, origin, selected, locale]);

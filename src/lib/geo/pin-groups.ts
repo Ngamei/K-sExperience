@@ -20,3 +20,21 @@ export function groupSharedPins<V extends { id: string; coordinates: LngLat }>(v
   }
   return groups;
 }
+
+/**
+ * D119 — street-level pins are not real co-location: the geocoder found only the street, so different house numbers
+ * landed on one point (e.g. 109 and 144 Ký Con). Such a group is fanned out — each venue keeps its own marker,
+ * placed around the shared point — instead of being merged behind a count. Only exact/building pins merge.
+ */
+export const isApproximatePin = (v: { coordinatePrecision?: string }) => v.coordinatePrecision === "street";
+export const fansOut = <V extends { coordinatePrecision?: string }>(g: PinGroup<V>) => g.venues.length > 1 && g.venues.some(isApproximatePin);
+
+/** Pixel offsets around a point for n markers of `size` px: a ring that grows with n, starting at the top. */
+export function fanOffsets(n: number, size = 50): [number, number][] {
+  if (n <= 1) return [[0, 0]];
+  const r = Math.max(28, (n * size) / (2 * Math.PI));
+  return Array.from({ length: n }, (_, i) => {
+    const a = -Math.PI / 2 + (2 * Math.PI * i) / n;
+    return [Math.round(r * Math.cos(a)), Math.round(r * Math.sin(a))] as [number, number];
+  });
+}
