@@ -9,6 +9,7 @@
 | Previously rejected | Bánh Canh Cua 442 (Nhà Bè, 10.6908, 106.7414) and Katy (Cần Giờ, 10.6584, 106.7805) now inside → CC-FOOD-014 re-applied: 74 accepted / 14 rejected |
 | Data | 188 dishes, 899 restaurants, 921 links (`supabase/seed.sql`) |
 | `npm run qa` | exit 0 — typecheck ✓ · lint ✓ · 45 files / 310 tests ✓ · build ✓ · e2e 184 ✓ · e2e-auth 86 ✓ · e2e-modules 70 ✓ |
+| CI fix (PR #54) | `e2e (main)` failed on GitHub: `screens.spec.ts` D132 expected the first marker (a dish without a photo) to show the illustration but read "photo". Root cause: markers are rebuilt on every zoom step while the map eases to its opening region, and the test read a marker's dish id and its image through positional handles that could re-resolve to another dish in between. The test now reads id + image kind in one DOM snapshot (same rule). `--repeat-each 5`: 10/10 ✓ |
 
 Known issue: `npm run db:pull` not run (no Supabase public keys in this container) — run before merging (D112).
 

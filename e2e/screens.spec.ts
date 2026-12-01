@@ -312,10 +312,12 @@ test("D132: Food Map markers show the dish photo when there is one, else our ill
   await expect(page.locator('[data-testid="dish-marker"] [data-kind="photo"] img').first()).toBeAttached();
   const dishes = (await (await page.request.get("/data/food.json")).json()).dishes as { id: string; photos: unknown[] }[];
   const noPhoto = new Set(dishes.filter((d) => !d.photos.length).map((d) => d.id));
-  for (const m of await page.getByTestId("dish-marker").all()) {
-    const id = (await m.getAttribute("data-dish-id"))!;
-    await expect(m.locator("[data-kind]").first()).toHaveAttribute("data-kind", noPhoto.has(id) ? "illustration" : /photo|illustration/);
-  }
+  // Markers are rebuilt on every zoom step (the map eases to its opening region), so positional handles can point at a
+  // different dish between reading its id and its image: read id + image kind together, in one DOM snapshot.
+  const markers = await page.locator('[data-testid="dish-marker"]').evaluateAll((els) =>
+    els.map((e) => ({ id: (e as HTMLElement).dataset.dishId!, kind: e.querySelector("[data-kind]")?.getAttribute("data-kind") ?? null })));
+  expect(markers.length).toBeGreaterThan(0);
+  for (const { id, kind } of markers) expect(kind, id).toMatch(noPhoto.has(id) ? /^illustration$/ : /^(photo|illustration)$/);
 });
 
 test("D133: the Food Map opens on Tây Nam Bộ; All Vietnam shows every dish", async ({ page }) => {
