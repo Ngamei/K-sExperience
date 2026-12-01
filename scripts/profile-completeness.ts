@@ -87,7 +87,7 @@ function build(r: Raw, experience: string, links: Link[]): Est {
 const ests: Est[] = [];
 const foodLinks = read("data/dish-restaurant-mapping.json").links as (Link & { restaurantId: string })[];
 for (const r of read("data/hcmc-restaurants.json").restaurants as Raw[]) if (!r.isSample) ests.push(build(r, "food", foodLinks.filter((l) => l.restaurantId === r.id)));
-for (const m of ["coffee", "bars", "spa", "sport"]) {
+for (const m of ["coffee", "bars", "spa", "beauty", "shopping", "sport"]) {
   const d = read(`data/experiences/${m}.json`);
   for (const e of d.establishments as Raw[]) if (!e.isSample) ests.push(build(e, m, (d.offerings as (Link & { establishmentId: string })[]).filter((o) => o.establishmentId === e.id)));
 }
@@ -120,7 +120,7 @@ function summarise(es: Est[]) {
 const overall = summarise(ests);
 const byArea = [...AREAS.map((a) => ({ id: a.id, label: a.label, owner: a.owner, rule: a.rule })), { id: "other", label: "Other districts", owner: "unassigned", rule: "address names another former district" }, { id: "unknown", label: "District not in address", owner: "unassigned", rule: "address omits the district (pin-only)" }]
   .map((a) => ({ ...a, ...summarise(ests.filter((e) => areaOf(e) === a.id)) }));
-const byExperience = ["food", "coffee", "bars", "spa", "sport"].map((x) => ({ experience: x, ...summarise(ests.filter((e) => e.experience === x)) }));
+const byExperience = ["food", "coffee", "bars", "spa", "beauty", "shopping", "sport"].map((x) => ({ experience: x, ...summarise(ests.filter((e) => e.experience === x)) }));
 /** Enrichment worklist: in-area profiles missing the most target fields, most-linked first (the research order). */
 const missing = (e: Est) => TARGETS.filter((t) => !e.checks[t.key] && t.key !== "photo").map((t) => t.key);
 const worklist = AREAS.map((a) => ({

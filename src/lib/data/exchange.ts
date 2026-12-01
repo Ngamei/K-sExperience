@@ -10,7 +10,7 @@ import { pointInGeometry, haversineKm, type GeoJsonGeometry, type LngLat } from 
 import { LinkPhotoSchema, OpeningHoursSchema, PRICE_RANGES, VENUE_TYPES } from "./schema";
 import { enrichProblems } from "./enrich";
 
-export const EXCHANGE_EXPERIENCES = ["food", "coffee", "bars", "spa", "sport"] as const;
+export const EXCHANGE_EXPERIENCES = ["food", "coffee", "bars", "spa", "beauty", "shopping", "sport"] as const; // D109 · D110: beauty + shopping
 export const AGENTS = ["claude-code", "chatgpt", "codex", "product-owner"] as const;
 const Https = z.string().regex(/^https:\/\/[^\s]+\.[^\s]+/, "must be an https:// URL");
 const Day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "YYYY-MM-DD");

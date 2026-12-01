@@ -27,7 +27,7 @@ const rel = (p: string) => path.relative(root, p);
 const readJson = (p: string) => JSON.parse(readFileSync(path.join(root, p), "utf8"));
 const audit = (e: Record<string, unknown>) => { mkdirSync(path.join(X, "audit"), { recursive: true }); appendFileSync(path.join(X, "audit/history.jsonl"), JSON.stringify({ at: now(), ...e }) + "\n"); };
 const run = (script: string, a: string[] = []) => execFileSync("npx", ["tsx", path.join(root, "scripts", script), ...a], { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
-const MODULES = ["coffee", "bars", "spa", "sport"];
+const MODULES = ["coffee", "bars", "spa", "beauty", "shopping", "sport"];
 /** Canonical files an intake may change (backed up first). */
 const CANONICAL = ["data/vietnamese-dishes.json", "data/hcmc-restaurants.json", "data/dish-restaurant-mapping.json", "data/source/venue-research/geocoded.json",
   ...MODULES.flatMap((m) => [`data/experiences/${m}.json`, `data/source/experiences/${m}/geocoded.json`])];

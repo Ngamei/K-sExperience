@@ -1,0 +1,72 @@
+{
+  "Zeni Nail Spa|52 Calmette|Quận 1": {
+    "lon": 106.698476,
+    "lat": 10.768894,
+    "precision": "street",
+    "ward": "Phường Bến Thành",
+    "displayName": "Calmette, Khu phố 15, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam"
+  },
+  "Kolour de Beauty|174/8 Lý Tự Trọng|Quận 1": {
+    "lon": 106.7016,
+    "lat": 10.77857,
+    "precision": "street",
+    "ward": "Phường Sài Gòn",
+    "displayName": "Lý Tự Trọng, Khu phố 3, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam"
+  },
+  "JM Beauty Lounge|174/1 Lý Tự Trọng|Quận 1": {
+    "lon": 106.7016,
+    "lat": 10.77857,
+    "precision": "street",
+    "ward": "Phường Sài Gòn",
+    "displayName": "Lý Tự Trọng, Khu phố 3, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam"
+  },
+  "Tru Nail & Beauty Japan|8/7 Lê Thánh Tôn|Quận 1": {
+    "lon": 106.702357,
+    "lat": 10.777877,
+    "precision": "street",
+    "ward": "Phường Sài Gòn",
+    "displayName": "Lê Thánh Tôn, Khu phố 3, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam"
+  },
+  "Top Nail|14B Võ Thị Sáu|Quận 1": {
+    "lon": 106.684237,
+    "lat": 10.780095,
+    "precision": "street",
+    "ward": "Phường Xuân Hòa",
+    "displayName": "Võ Thị Sáu, Khu phố 6, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam"
+  },
+  "Fame Nails (Mạc Thị Bưởi)|45 Mạc Thị Bưởi|Quận 1": {
+    "lon": 106.704927,
+    "lat": 10.775518,
+    "precision": "street",
+    "ward": "Phường Sài Gòn",
+    "displayName": "Mạc Thị Bưởi, Khu phố 9, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam"
+  },
+  "Nguyệt Nails|6E bis Phan Kế Bính|Quận 1": {
+    "lon": 106.699668,
+    "lat": 10.789595,
+    "precision": "street",
+    "ward": "Phường Tân Định",
+    "displayName": "Phan Kế Bính, Khu phố 15, Phường Tân Định, Thành phố Hồ Chí Minh, 71008, Việt Nam"
+  },
+  "Fame Nails (Thảo Điền)|10 Thảo Điền|Thảo Điền": {
+    "lon": 106.738096,
+    "lat": 10.802426,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "Pharmacity, 10, Thảo Điền, Khu phố 5, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Maria Nail House|9C Thảo Điền|Thảo Điền": {
+    "lon": 106.735443,
+    "lat": 10.806026,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Thảo Điền, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Luna Nguyen Nail & Beauty|11A Xuân Thủy|Thảo Điền": {
+    "lon": 106.734706,
+    "lat": 10.803753,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Xuân Thủy, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  }
+}
