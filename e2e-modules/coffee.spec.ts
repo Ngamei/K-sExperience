@@ -84,7 +84,7 @@ test("item detail: module sections, shared establishment card with offering phot
   await expect(rows.getByTestId("venue-thumb")).toHaveAttribute("data-kind", "menu-photo");
   await expect(rows.getByTestId("venue-thumb-img")).toHaveAttribute("src", PHOTO);
   await expect(rows).toHaveAttribute("data-status", "menu-confirmed");
-  await expect(rows.getByTestId("last-checked")).toContainText("2026-11-27");
+  await expect(rows).toHaveAttribute("data-last-checked", "2026-11-27");
   await expect(rows).toContainText("35.000–45.000 ₫ / cup");
   await expect(rows.getByTestId("venue-phone")).toBeVisible();
   await expect(rows.getByTestId("google-maps-link")).toBeVisible();

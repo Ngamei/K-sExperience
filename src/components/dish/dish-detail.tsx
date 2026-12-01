@@ -54,7 +54,6 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
   const showSamples = useShowSamples();
   const collections = useUser((s) => s.collections);
   const toggleInCollection = useUser((s) => s.toggleInCollection);
-  const override = useUser((s) => s.verificationOverrides[id]);
   const [colOpen, setColOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const replaceFilters = useFilters((s) => s.replace);
@@ -89,7 +88,6 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
       </ul>
     </Block>
   );
-  const verification = (override as typeof d.verification.status | undefined) ?? d.verification.status;
 
   return (
     <article className="mx-auto max-w-6xl px-4 pt-4 md:px-6 md:pt-8" data-testid="dish-detail" data-dish-id={d.id}>
@@ -196,12 +194,6 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
           <div className="flex flex-wrap gap-1.5">{d.dietary.map((x) => <Badge key={x} tone="outline">{lbl(DIETARY_TAG_LABELS, x, locale)}</Badge>)}</div>
           <p className="mt-3 text-xs text-muted">{t("dish.dietaryNote")}</p>
         </Block>
-        <Block title={t("dish.sources")} testid="sources-block">
-          <Badge tone={verification === "verified" ? "forest" : "sample"} data-testid="verification-status">{t(`verif.${verification}`)}</Badge>
-          {d.sources.length ? (
-            <ul className="mt-3 space-y-1 text-sm">{d.sources.map((s, i) => <li key={i}>{s.url ? <a className="text-forest underline" href={s.url} target="_blank" rel="noreferrer">{s.title}</a> : s.title}</li>)}</ul>
-          ) : <p className="mt-3 text-sm text-muted">{t("dish.noSources")}</p>}
-        </Block>
       </div>
 
       <div className="mt-6"><MyNotes dishId={d.id} /></div>
@@ -212,7 +204,6 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
           rows={realLinks.map((l) => <VenueRow key={l.restaurantId} l={l} dish={d} restaurant={restaurants.find((x) => x.id === l.restaurantId)!} />)}
           status={realStatus}
           noneFoundBody={t("status.noneFoundBody")}
-          note={t("dish.hcmcNote")}
           credits={<OfferingPhotoCredits images={realLinks.map((l) => venueCardImage(d, l))} />}
         >
           {sampleLinks.length > 0 && (

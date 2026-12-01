@@ -62,7 +62,6 @@ export function SearchElsewhere({ query, children, testid = "search-elsewhere" }
           </a>
         ))}
       </div>
-      <p className="mt-2 text-[11px] text-muted/80">{t("search.note")}</p>
       {children}
     </section>
   );

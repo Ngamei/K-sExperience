@@ -33,8 +33,7 @@ export interface OfferingRowProps {
 
 /**
  * Establishment card on an item page — shared by every experience module (Food dish pages included).
- * Shows the offering photo (with fallback to the icon), name, address, type, price, last-checked date, phone and
- * directions. D123 (PO): no per-card photo credit, evidence note or evidence-status chip — the evidence stays on the
+ * Shows the offering photo (with fallback to the icon), name, address, type, price, phone and directions. D123 (PO): no per-card photo credit, evidence note, evidence-status chip or last-checked date — the evidence stays on the
  * place page and in Admin; photo credits are listed once under the list (OfferingPhotoCredits).
  */
 export function OfferingRow({ establishment: e, typeLabel, href, offering: o, priceText, image, itemName, itemNoun, fallback }: OfferingRowProps) {
@@ -47,7 +46,7 @@ export function OfferingRow({ establishment: e, typeLabel, href, offering: o, pr
   const [failedUrl, setFailedUrl] = useState<string | null>(null);
   const img = image && image.url !== failedUrl ? image : null;
   return (
-    <div className="rounded-2xl border border-line/80 bg-ivory/60 p-3.5" data-testid="venue-row" data-venue-id={e.id} data-status={o.status}>
+    <div className="rounded-2xl border border-line/80 bg-ivory/60 p-3.5" data-testid="venue-row" data-venue-id={e.id} data-status={o.status} data-last-checked={o.lastVerified ?? ""}>
       <div className="flex items-start gap-3">
         <VenueThumb image={img} alt={`${itemName} — ${e.name}`} onError={setFailedUrl} fallback={fallback} />
         <div className="min-w-0 flex-1">
@@ -63,7 +62,6 @@ export function OfferingRow({ establishment: e, typeLabel, href, offering: o, pr
         </div>
       </div>
       <div className="mt-2.5 flex flex-wrap items-center gap-2 sm:pl-[76px]">
-        {o.lastVerified && !e.isSample && <span className="text-[11px] text-muted" data-testid="last-checked">{t("status.lastChecked", { date: o.lastVerified })}</span>}
         {e.contact?.phone && !e.isSample && (
           <a href={`tel:${e.contact.phone.replace(/\s/g, "")}`} className="inline-flex h-7 items-center gap-1 rounded-full border border-line px-3 text-[11.5px] hover:border-forest/40" data-testid="venue-phone">
             <Phone className="size-3.5" /> {e.contact.phone}

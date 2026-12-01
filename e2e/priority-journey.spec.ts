@@ -40,7 +40,7 @@ test("priority journey: explore → region + category → dish → HCMC availabi
   await expect(page).toHaveURL(new RegExp(`/dishes/${pick.id}/?$`));
   await expect(page.getByTestId("dish-title")).toHaveText(pick.nameVi);
   if (pick.provinceVi) await expect(page.getByTestId("origin-block")).toContainText(pick.provinceVi);
-  await expect(page.getByTestId("verification-status")).toHaveText(/not yet verified/i);
+  await expect(page.getByTestId("sources-block")).toHaveCount(0); // D125: no Sources & verification block
 
   // HCMC-only availability: no real venues are verified → honest "none found", samples hidden by default
   const hcmc = page.getByTestId("hcmc-block");

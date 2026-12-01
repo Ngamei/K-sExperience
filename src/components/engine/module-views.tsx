@@ -283,14 +283,6 @@ export function ItemDetail({ d }: { d: ModuleData }) {
           </DetailBlock>
         ),
       )}
-      <DetailBlock title={loc(COPY.sourcesTitle, locale)} testid="item-sources">
-        <p className="mb-2 text-sm" data-testid="item-verification">
-          {item.verification.status === "verified" ? loc(COPY.verifiedItem, locale) : loc(COPY.unverifiedItem, locale)}
-        </p>
-        <ul className="space-y-1 text-xs text-muted">
-          {item.sources.map((s) => <li key={s.title}>{s.url ? <a href={s.url} target="_blank" rel="noreferrer" className="underline">{s.title}</a> : s.title}</li>)}
-        </ul>
-      </DetailBlock>
     </article>
   );
 }

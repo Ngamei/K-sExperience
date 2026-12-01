@@ -56,12 +56,12 @@ test("real Coffee data: sourced cafés per drink, establishment filters, no unve
   await expect(rows).toHaveCount(3) // Okkio, Góc Hà Nội, Runam (Ông Chú Cuội Hẻm is closed — D67)
   for (const r of await rows.all()) {
     await expect(r).toHaveAttribute("data-status", "source-listed");
-    await expect(r.getByTestId("last-checked")).toBeVisible();
+    await expect(r.getByTestId("last-checked")).toHaveCount(0); // D125
     // no venue photo → the drink's reference photo, labelled as not from this venue (never a borrowed venue image)
     await expect(r.getByTestId("venue-thumb")).toHaveAttribute("data-kind", "generic-dish");
     await expect(r.getByTestId("venue-photo-credit")).toContainText("not from this venue");
   }
-  await expect(page.getByTestId("item-verification")).toContainText("not yet verified");
+  await expect(page.getByTestId("item-sources")).toHaveCount(0); // D125: no Sources & verification block
   // café characteristics are establishment filters: Speciality coffee shop → only drinks such a café offers
   await page.goto("/coffee/catalogue/");
   if (isMobile) await page.getByTestId("open-filters").click();
