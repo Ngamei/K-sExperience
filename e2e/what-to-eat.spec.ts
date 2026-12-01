@@ -42,7 +42,7 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByRole("navigation", { name: /Main/ }).filter({ visible: true }).getByRole("link", { name: /Eat today|What to eat/ })).toHaveCount(0);
     await page.getByTestId("entry-near").filter({ visible: true }).first().click();
     await expect(page).toHaveURL(/\/what-to-eat\/$/);
-    await expect(page.getByTestId("eat-today-staging").getByRole("heading", { level: 1 })).toHaveText("Hôm nay ăn gì?"); // D152: staging-only filters
+    await expect(page.getByTestId("eat-today-full").getByRole("heading", { level: 1 })).toHaveText("Hôm nay ăn gì?"); // the full filters sit under Surprise me
     await expect(page.getByTestId("wte-meal-lunch")).toHaveAttribute("aria-pressed", "true");
     await page.getByTestId("wte-find").click();
     await expect(page.getByTestId("wte-results-section")).toBeInViewport();
@@ -275,8 +275,8 @@ test.describe("Hôm nay ăn gì?", () => {
     await page.goto("/what-to-eat/");
     const cards = page.getByTestId("wte-results").getByTestId("wte-card");
     await cards.first().waitFor();
-    // D152: the filter screen is staging-only, under "Surprise me" — measure from where it starts.
-    await page.getByTestId("eat-today-staging").evaluate((e) => window.scrollTo(0, e.getBoundingClientRect().top + window.scrollY));
+    // The filter screen sits under "Surprise me" — measure from where it starts.
+    await page.getByTestId("eat-today-full").evaluate((e) => window.scrollTo(0, e.getBoundingClientRect().top + window.scrollY));
     if (isMobile) {
       // from the top of the filter screen: the first two options' Maps links sit above the bottom navigation
       const navTop = (await page.getByRole("navigation", { name: "Main mobile" }).boundingBox())!.y;

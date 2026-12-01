@@ -1,24 +1,18 @@
 "use client";
-import { STAGING } from "@/lib/env";
 import { EatTodaySurprise } from "./eat-today-surprise";
 import { WhatToEatView } from "./what-to-eat-view";
-import { EatTodayComingSoon } from "./eat-today-coming-soon";
 
 /**
- * D152 — Eat today. Live site: just "Surprise me" (a savory dish). The full filters and categories are not accurate
- * enough yet, so they show only on staging (preview links and test builds), under the surprise, clearly labelled.
+ * Eat today: "Surprise me" (a savory dish) first, then the full filters and suggestions. D156 (PO): no staging-only
+ * split and no sign-in — everyone sees the same page on every link while the filters are being fixed.
  */
 export function EatTodayPage() {
   return (
     <>
       <EatTodaySurprise />
-      {!STAGING && <EatTodayComingSoon />}
-      {STAGING && (
-        <div className="border-t-4 border-dashed border-[#e4c35a]" data-testid="eat-today-staging">
-          <p className="mx-auto max-w-6xl px-4 pt-4 text-xs font-semibold uppercase tracking-[0.14em] text-[#8a6420] md:px-6">Staging only · filters &amp; categories (not on the live site)</p>
-          <WhatToEatView />
-        </div>
-      )}
+      <div className="border-t border-line/70" data-testid="eat-today-full">
+        <WhatToEatView />
+      </div>
     </>
   );
 }

@@ -428,22 +428,12 @@ test("B2: signing out while the account is still loading never puts that account
   await expect(page.getByTestId("tried-dish")).toHaveAttribute("aria-pressed", "false");
 });
 
-test("D151: Eat today is for signed-in members — guests get the sign-in dialog, members get suggestions", async ({ page }) => {
-  await page.goto("/what-to-eat/");
-  await expect(page.getByTestId("eat-today-locked")).toBeVisible();
-  await expect(gate(page)).toContainText("Sign in to get today's food suggestions");
-  await expect(page.getByTestId("eat-surprise")).toHaveCount(0); // nothing behind the gate
-  await gate(page).getByTestId("auth-dialog-close").click();
-  await expect(page).not.toHaveURL(/what-to-eat/);
-  await signup(page, unique("eat"));
+test("D156: Eat today is open to everyone — Surprise me, the full filters and Coming soon badges, no sign-in", async ({ page }) => {
   await page.goto("/what-to-eat/");
   await expect(page.getByTestId("eat-today-locked")).toHaveCount(0);
-  // D152: the live site shows only "Surprise me" (a savory dish); filters and categories are staging-only.
+  await expect(gate(page)).toHaveCount(0);
   await page.getByTestId("eat-surprise").click();
   await expect(page.getByTestId("eat-surprise-card")).toHaveAttribute("data-category", "savory");
-  await expect(page.getByTestId("eat-today-staging")).toHaveCount(0);
-  // D155: Quick collections and More ways to choose are previews marked Coming soon (not tappable).
-  await expect(page.getByTestId("eat-today-coming-soon").getByTestId("coming-soon")).toHaveCount(2);
-  await expect(page.getByTestId("eat-today-coming-soon").getByRole("button")).toHaveCount(0);
-  await expect(page.getByTestId("wte-find")).toHaveCount(0);
+  await expect(page.getByTestId("wte-find")).toBeVisible(); // the full filters are on the live page again
+  await expect(page.getByTestId("coming-soon")).toHaveCount(2); // Quick collections + More ways to choose
 });
