@@ -4,7 +4,7 @@
  * ownership dispute (P14, Flow 5) and accepting an invitation (P1). Static-export friendly: ids come from ?id= / ?token=.
  */
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Bell, CheckCircle2, Search } from "lucide-react";
@@ -12,9 +12,12 @@ import { getSupabase } from "@/lib/supabase/client";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { fill } from "@/lib/i18n/partner-dict";
+import { useT } from "@/lib/i18n/use-t";
+import { EXPERIENCES, loc } from "@/experiences/registry";
 import {
-  acceptInvitation, addDisputeEvidence, getListing, listingHasOwner, listingNames, markNotificationRead, myDisputes, myNotifications,
-  myRequests, openDispute, peekInvitation, publicPageHref, hasPublicPage, requestInvitation, searchListings, type InvitationRequest, type RequestDetails,
+  acceptInvitation, addDisputeEvidence, cancelSubmission, getListing, listingHasOwner, listingNames, markNotificationRead, myDisputes, myNotifications,
+  myRequests, mySubmissions, openDispute, peekInvitation, publicPageHref, hasPublicPage, requestInvitation, searchListings, submitBusiness,
+  type BusinessDetails, type InvitationRequest, type RequestDetails,
 } from "@/lib/partner/api";
 import { card, errorText, field, label, PartnerGate, PartnerShell, Terms, usePartnerStrings } from "./partner-common";
 
@@ -37,6 +40,8 @@ function Dashboard({ userId }: { userId: string }) {
   const notes = useQuery({ queryKey: ["partner-notes", userId], queryFn: () => myNotifications(sb) });
   const requests = useQuery({ queryKey: ["partner-requests", userId], queryFn: () => myRequests(sb, userId) });
   const disputes = useQuery({ queryKey: ["partner-disputes", userId], queryFn: () => myDisputes(sb, userId) });
+  const submissions = useQuery({ queryKey: ["partner-submissions", userId], queryFn: () => mySubmissions(sb, userId) });
+  const withdraw = async (id: string) => { await cancelSubmission(sb, id); qc.invalidateQueries({ queryKey: ["partner-submissions"] }); };
   const ids = [...(requests.data ?? []).map((r) => r.establishment_id), ...(disputes.data ?? []).map((d) => d.establishment_id)];
   const names = useQuery({ queryKey: ["partner-names", [...new Set(ids)].sort().join(",")], queryFn: () => listingNames(sb, ids), enabled: ids.length > 0 });
   const name = (id: string) => names.data?.get(id) ?? id;
@@ -59,6 +64,7 @@ function Dashboard({ userId }: { userId: string }) {
             {notes.data?.map((n) => (
               <li key={n.id} className={n.read_at ? "text-muted" : ""} data-testid="partner-notification" data-kind={n.kind}>
                 <p className="font-medium">{s.note_kinds[n.kind] ?? n.kind}</p>
+                {typeof n.payload?.business === "string" && <p className="text-xs">{n.payload.business}</p>}
                 {typeof n.payload?.reason === "string" && n.payload.reason && <p className="text-xs">{s.reasonLabel}: {n.payload.reason}</p>}
                 <p className="text-[11px] text-muted">{date(n.created_at)} {!n.read_at && <button className="ml-2 underline" onClick={() => read(n.id)}>✓</button>}</p>
               </li>
@@ -69,6 +75,17 @@ function Dashboard({ userId }: { userId: string }) {
           <section className={card} data-testid="partner-requests">
             <h2 className="font-display text-lg">{s.requests}</h2>
             <ul className="mt-2 space-y-1.5 text-sm">{requests.data!.map((r) => <li key={r.id} data-testid="partner-request-row">{name(r.establishment_id)} · <Badge tone={r.status === "declined" ? "warn" : "outline"}>{r.status}</Badge>{r.decline_reason && <span className="block text-xs text-muted">{r.decline_reason}</span>}</li>)}</ul>
+          </section>
+        )}
+        {(submissions.data?.length ?? 0) > 0 && (
+          <section className={card} data-testid="partner-submissions">
+            <h2 className="font-display text-lg">{s.submissions}</h2>
+            <ul className="mt-2 space-y-2 text-sm">{submissions.data!.map((x) => (
+              <li key={x.id} data-testid="partner-submission-row" data-status={x.status}>
+                <span className="font-medium">{x.business_name}</span> · <Badge tone={x.status === "declined" ? "warn" : x.status === "listed" ? "forest" : "outline"}>{s.subStatus[x.status] ?? x.status}</Badge>
+                {x.decline_reason && <span className="block text-xs text-muted">{s.reasonLabel}: {x.decline_reason}</span>}
+                {x.status === "new" && <button className="ml-2 text-xs underline" onClick={() => withdraw(x.id)} data-testid="partner-submission-withdraw">{s.withdraw}</button>}
+              </li>))}</ul>
           </section>
         )}
         {(disputes.data?.length ?? 0) > 0 && (
@@ -90,10 +107,13 @@ function Dashboard({ userId }: { userId: string }) {
 // ------------------------------------------------------------------ find / claim (P2, P14)
 export function PartnerJoin() {
   const s = usePartnerStrings();
-  const id = useSearchParams().get("id");
+  const params = useSearchParams();
+  const id = params.get("id");
+  const isNew = params.get("new") === "1";
+  const next = id ? `/partner/join/?id=${encodeURIComponent(id)}` : isNew ? "/partner/join/?new=1" : "/partner/join/";
   return (
-    <PartnerShell title={id ? s.findBusiness : s.joinTitle} back={{ href: "/settings/#your-business", label: s.settings }}>
-      <PartnerGate next={id ? `/partner/join/?id=${encodeURIComponent(id)}` : "/partner/join/"}>{(user) => id ? <Claim id={id} userId={user.id} email={user.email ?? ""} /> : <Find />}</PartnerGate>
+    <PartnerShell title={id ? s.findBusiness : isNew ? s.newBizTitle : s.joinTitle} back={isNew ? { href: "/partner/join/", label: s.findBusiness } : { href: "/settings/#your-business", label: s.settings }}>
+      <PartnerGate next={next}>{(user) => id ? <Claim id={id} userId={user.id} email={user.email ?? ""} /> : isNew ? <NewBusiness email={user.email ?? ""} /> : <Find />}</PartnerGate>
     </PartnerShell>
   );
 }
@@ -117,7 +137,12 @@ function Find() {
         {results.data?.length === 0 && <li className="text-sm text-muted">{s.noResults}</li>}
       </ul>
       <button className="mt-4 text-sm underline" onClick={() => setNotListed(true)} data-testid="partner-not-listed">{s.notListed}</button>
-      {notListed && <p className="mt-2 rounded-2xl bg-ivory-deep p-3 text-sm" data-testid="partner-not-listed-note">{s.notListedBody}</p>}
+      {notListed && (
+        <div className="mt-2 rounded-2xl bg-ivory-deep p-3 text-sm" data-testid="partner-not-listed-note">
+          <p>{s.notListedBody}</p>
+          <Button asChild size="sm" className="mt-2"><Link href="/partner/join/?new=1" data-testid="partner-add-business">{s.addBusiness}</Link></Button>
+        </div>
+      )}
     </section>
   );
 }
@@ -185,7 +210,11 @@ const MST_RE = /^[0-9]{10}(-[0-9]{3})?$/;
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 
 /** D100 request form: name + phone required, everything else optional. K's calls or emails back to verify. */
-function RequestForm({ initial, email, onSubmit, busy }: { initial: InvitationRequest | null; email: string; busy: boolean; onSubmit: (role: "owner" | "manager", d: RequestDetails) => void }) {
+function RequestForm({ initial, email, onSubmit, busy, before, blocked = false, submitLabel, intro }: {
+  initial: InvitationRequest | null; email: string; busy: boolean; onSubmit: (role: "owner" | "manager", d: RequestDetails) => void;
+  /** S6-04: the new-business fields, shown first; `blocked` keeps submit off until they are valid. */
+  before?: ReactNode; blocked?: boolean; submitLabel?: string; intro?: string;
+}) {
   const s = usePartnerStrings();
   const [role, setRole] = useState<"owner" | "manager">(initial?.role === "manager" ? "manager" : "owner");
   const [d, setD] = useState<RequestDetails>({
@@ -204,8 +233,9 @@ function RequestForm({ initial, email, onSubmit, busy }: { initial: InvitationRe
       {opts.hint && <p className="mt-1 text-xs text-muted">{opts.hint}</p>}</div>
   );
   return (
-    <form className="mt-3 space-y-4" data-testid="partner-request-form" onSubmit={(e) => { e.preventDefault(); if (ok && terms) onSubmit(role, { ...d, mst, contact_email: ce, shop_link: link }); }}>
-      <p className="text-sm text-muted">{initial && !initial.contact_phone ? s.addDetailsBody : s.requestForm}</p>
+    <form className="mt-3 space-y-4" data-testid="partner-request-form" onSubmit={(e) => { e.preventDefault(); if (ok && terms && !blocked) onSubmit(role, { ...d, mst, contact_email: ce, shop_link: link }); }}>
+      <p className="text-sm text-muted">{intro ?? (initial && !initial.contact_phone ? s.addDetailsBody : s.requestForm)}</p>
+      {before}
       <fieldset className="space-y-3"><legend className="mb-1 font-medium">{s.aboutYou}</legend>
         {input("full_name", s.fullName, { required: true })}
         <div><label className={label} htmlFor="pc-role">{s.role} *</label>
@@ -223,10 +253,85 @@ function RequestForm({ initial, email, onSubmit, busy }: { initial: InvitationRe
           <textarea id="pr-note" className={field + " h-20 py-2"} value={d.note ?? ""} onChange={set("note")} maxLength={1000} data-testid="pr-note" /></div>
       </fieldset>
       {!initial && <Terms checked={terms} onChange={setTerms} />}
-      <Button type="submit" disabled={busy || !terms || !ok} data-testid="partner-request-invite">{initial ? s.saveDetails : s.requestInvite}</Button>
+      <Button type="submit" disabled={busy || !terms || !ok || blocked} data-testid="partner-request-invite">{submitLabel ?? (initial ? s.saveDetails : s.requestInvite)}</Button>
     </form>
   );
 }
+// ------------------------------------------------------------------ "My business isn't listed" (S6-04)
+const HTTPS_RE = /^https:\/\//;
+/**
+ * The second onboarding route: a business K's does not list yet. Similar listings are shown while typing the name
+ * ("Is it one of these?") so nobody adds a copy; submitting anyway is allowed and K's checks again. K's calls back,
+ * adds the listing with its own evidence, and sends the owner's invitation — nothing becomes public from this form.
+ */
+function NewBusiness({ email }: { email: string }) {
+  const s = usePartnerStrings();
+  const { locale } = useT();
+  const sb = getSupabase()!;
+  const qc = useQueryClient();
+  const [b, setB] = useState({ business_name: "", address: "", area: "", experience_id: "food", maps_link: "", business_phone: "" });
+  const [notDup, setNotDup] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState("");
+  const [sent, setSent] = useState(false);
+  const name = b.business_name.trim();
+  const similar = useQuery({ queryKey: ["partner-search", name], queryFn: () => searchListings(sb, name), enabled: name.length >= 3 });
+  const dups = name.length >= 3 ? similar.data ?? [] : [];
+  const set = (k: keyof typeof b) => (e: { target: { value: string } }) => { setB((x) => ({ ...x, [k]: e.target.value })); if (k === "business_name") setNotDup(false); };
+  const valid = name.length >= 2 && b.address.trim().length >= 5 && (!b.maps_link.trim() || HTTPS_RE.test(b.maps_link.trim()))
+    && (!b.business_phone.trim() || PHONE_RE.test(b.business_phone.trim()));
+  const blocked = !valid || (dups.length > 0 && !notDup);
+  if (sent) return (
+    <section className={card} data-testid="partner-business-sent">
+      <h2 className="font-display text-xl text-forest"><CheckCircle2 className="mr-1 inline size-5" />{s.bizSent}</h2>
+      <p className="mt-1 text-sm text-muted">{s.bizSentBody}</p>
+      <p className="mt-2 text-sm font-medium">{name}</p>
+      <Button asChild variant="outline" size="sm" className="mt-3"><Link href="/partner/" data-testid="partner-to-requests">{s.notesRequests}</Link></Button>
+    </section>
+  );
+  const input = (k: keyof typeof b, text: string, opts: { required?: boolean; hint?: string; type?: string; inputMode?: "tel" | "url"; placeholder?: string } = {}) => (
+    <div><label className={label} htmlFor={`nb-${k}`}>{text}{opts.required ? " *" : ""}</label>
+      <input id={`nb-${k}`} className={field} type={opts.type ?? "text"} inputMode={opts.inputMode} value={b[k]} onChange={set(k)} placeholder={opts.placeholder} required={opts.required} data-testid={`nb-${k}`} />
+      {opts.hint && <p className="mt-1 text-xs text-muted">{opts.hint}</p>}</div>
+  );
+  const before = (
+    <fieldset className="space-y-3" data-testid="partner-new-business"><legend className="mb-1 font-medium">{s.aboutNewBusiness}</legend>
+      {input("business_name", s.bizName, { required: true })}
+      {dups.length > 0 && (
+        <div className="rounded-2xl bg-[#fff1c2] p-3 text-sm ring-1 ring-[#e4c35a]" data-testid="partner-duplicates">
+          <p className="font-medium">{s.dupTitle}</p><p className="text-xs text-[#5f4a0f]">{s.dupBody}</p>
+          <ul className="mt-2 space-y-1.5">{dups.slice(0, 5).map((r) => (
+            <li key={r.id} className="flex flex-wrap items-center gap-2" data-testid="partner-duplicate"><span><span className="font-medium">{r.name}</span><span className="block text-xs text-muted">{r.address}</span></span>
+              <Link href={`/partner/join/?id=${r.id}`} className="ml-auto text-xs font-medium underline" data-testid="partner-duplicate-mine">{s.dupMine}</Link></li>))}</ul>
+          <label className="mt-2 flex items-center gap-2 text-xs"><input type="checkbox" checked={notDup} onChange={(e) => setNotDup(e.target.checked)} data-testid="partner-not-duplicate" /> {s.dupNone}</label>
+        </div>
+      )}
+      {input("address", s.bizAddress, { required: true })}
+      {input("area", s.bizArea, { hint: s.bizAreaHint })}
+      <div><label className={label} htmlFor="nb-experience">{s.bizExperience}</label>
+        <select id="nb-experience" className={field + " max-w-xs"} value={b.experience_id} onChange={set("experience_id")} data-testid="nb-experience_id">
+          {EXPERIENCES.map((e) => <option key={e.id} value={e.id}>{loc(e.name, locale)}</option>)}</select></div>
+      {input("maps_link", s.mapsLink, { type: "url", inputMode: "url", hint: s.mapsLinkHint, placeholder: "https://maps.app.goo.gl/…" })}
+      {input("business_phone", s.bizPhone, { type: "tel", inputMode: "tel" })}
+    </fieldset>
+  );
+  const submit = async (role: "owner" | "manager", d: RequestDetails) => {
+    setBusy(true); setMsg("");
+    try {
+      const details: BusinessDetails = { ...d, ...b, role };
+      await submitBusiness(sb, details);
+      await qc.invalidateQueries({ queryKey: ["partner-submissions"] });
+      setSent(true);
+    } catch (e) { setMsg(errorText(s, e)); } finally { setBusy(false); }
+  };
+  return (
+    <section className={card} data-testid="partner-new-business-form">
+      <RequestForm initial={null} email={email} busy={busy} onSubmit={submit} before={before} blocked={blocked} submitLabel={s.submitBiz} intro={s.newBizIntro} />
+      {msg && <p className="mt-2 text-sm text-[#8a3f26]" role="alert">{msg}</p>}
+    </section>
+  );
+}
+
 // ------------------------------------------------------------------ invitation (P1)
 export function PartnerInvite() {
   const s = usePartnerStrings();

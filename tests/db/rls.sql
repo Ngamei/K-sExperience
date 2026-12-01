@@ -1008,6 +1008,79 @@ update restaurants set venue_type = 'restaurant' where id = 'banh-mi-huynh-hoa';
 insert into results select 'S: restaurant page has no nail rule', not ('service_duration' = any(partner_page_missing('banh-mi-huynh-hoa', '{}'::jsonb)));
 insert into results select 'S: dish link must name a real catalogue dish', 'unknown_dish' = any(partner_page_missing('banh-mi-huynh-hoa', '{"offers":[{"kind":"dish","title":"Phở","catalogue_id":"not-a-dish"}]}'::jsonb))
   and not ('unknown_dish' = any(partner_page_missing('banh-mi-huynh-hoa', '{"offers":[{"kind":"dish","title":"Phở bò tái","catalogue_id":"pho-sai-gon","variant":"Tái"}]}'::jsonb)));
+-- 0026 S6-04: "My business isn't listed" — submit, duplicate check, Admin links (invite) or declines
+reset role;
+insert into auth.users (id, email, email_confirmed_at) values ('00000000-0000-0000-0000-000000000106', 'newbiz@example.com', now());
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'N: anon cannot read submissions', count(*) = 0 from partner_business_submissions;
+do $$ begin
+  begin perform submit_partner_business('{"business_name":"Cơm Tấm Mới","address":"12 Lê Lợi, Bến Nghé","full_name":"Trần B","contact_phone":"0902 222 333"}'::jsonb); insert into results values ('N: anon cannot submit', false);
+  exception when others then insert into results values ('N: anon cannot submit', true); end;
+end $$;
+reset role;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000103';
+do $$ begin
+  begin perform submit_partner_business('{"business_name":"Cơm Tấm Mới","address":"12 Lê Lợi, Bến Nghé","full_name":"Trần B","contact_phone":"0902 222 333"}'::jsonb); insert into results values ('N: unverified contact cannot submit', false);
+  exception when others then insert into results values ('N: unverified contact cannot submit', sqlerrm like '%contact_not_verified%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000106';
+do $$ begin
+  begin perform submit_partner_business('{"business_name":"Cơm Tấm Mới","address":"12 Lê Lợi, Bến Nghé","full_name":"Trần B"}'::jsonb); insert into results values ('N: contact phone required', false);
+  exception when others then insert into results values ('N: contact phone required', sqlerrm like '%contact_required%'); end;
+  begin perform submit_partner_business('{"address":"12 Lê Lợi, Bến Nghé","full_name":"Trần B","contact_phone":"0902 222 333"}'::jsonb); insert into results values ('N: business name required', false);
+  exception when others then insert into results values ('N: business name required', sqlerrm like '%business_required%'); end;
+  begin perform submit_partner_business('{"business_name":"Cơm Tấm Mới","address":"12 Lê Lợi, Bến Nghé","full_name":"Trần B","contact_phone":"0902 222 333","maps_link":"javascript:alert(1)"}'::jsonb); insert into results values ('N: non-https maps link refused', false);
+  exception when others then insert into results values ('N: non-https maps link refused', sqlerrm like '%bad_details%'); end;
+end $$;
+-- a business with the same name as a listing is flagged as a possible duplicate (submitting is still allowed)
+insert into ptok select 'dup', submit_partner_business('{"business_name":"cơm tấm ba ghiền","address":"84 Đặng Văn Ngữ","full_name":"Trần B","contact_phone":"0902 222 333","experience_id":"food"}'::jsonb)::text;
+insert into results select 'N: same name flagged as a possible duplicate', (select v::jsonb from ptok where k = 'dup')->'possible_duplicates' @> '[{"id":"com-tam-ba-ghien"}]'::jsonb
+  and 'com-tam-ba-ghien' = any(possible_duplicates) from partner_business_submissions where id = ((select v::jsonb from ptok where k = 'dup')->>'id')::uuid;
+insert into ptok select 'new', (submit_partner_business('{"business_name":"Tiệm Nail Hoa Mai Thử Nghiệm","address":"999 Đường Thử Nghiệm, Thảo Điền","full_name":"Trần B","contact_phone":"0902 222 333","experience_id":"beauty","mst":"0312345678"}'::jsonb))->>'id';
+insert into results select 'N: a new name has no duplicates', possible_duplicates = '{}' and experience_id = 'beauty' from partner_business_submissions where id = (select v::uuid from ptok where k = 'new');
+insert into results select 'N: requester sees only own submissions', count(*) = 2 from partner_business_submissions;
+do $$ begin
+  begin perform link_partner_business((select v from ptok where k = 'new'), 'com-tam-ba-ghien', 'self-link attempt'); insert into results values ('N: non-staff cannot link', false);
+  exception when others then insert into results values ('N: non-staff cannot link', true); end;
+  begin perform set_partner_business_checks((select v from ptok where k = 'new'), array['contacted']); insert into results values ('N: non-staff cannot tick checks', false);
+  exception when others then insert into results values ('N: non-staff cannot tick checks', true); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
+insert into results select 'N: another account cannot see them', count(*) = 0 from partner_business_submissions;
+-- Admin: checks, decline with reason (person told), link to a listing → owner invitation for the requester's email
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'N: staff see the queue', count(*) = 2 from partner_business_submissions where status = 'new';
+select set_partner_business_checks((select v::jsonb->>'id' from ptok where k = 'dup'), array['contacted', 'own_channel']);
+insert into results select 'N: staff record checks', checks = array['contacted', 'own_channel'] from partner_business_submissions where id = ((select v::jsonb from ptok where k = 'dup')->>'id')::uuid;
+do $$ begin
+  begin perform link_partner_business((select v::jsonb->>'id' from ptok where k = 'dup'), 'com-tam-ba-ghien', 'x'); insert into results values ('N: linking needs a note', false);
+  exception when others then insert into results values ('N: linking needs a note', sqlerrm like '%reason_required%'); end;
+  begin perform link_partner_business((select v::jsonb->>'id' from ptok where k = 'dup'), 'no-such-listing', 'Called the shop number on 1 Dec.'); insert into results values ('N: unknown listing refused', false);
+  exception when others then insert into results values ('N: unknown listing refused', sqlerrm like '%unknown_listing%'); end;
+end $$;
+insert into ptok select 'ntok', link_partner_business((select v::jsonb->>'id' from ptok where k = 'dup'), 'com-tam-ba-ghien', 'Duplicate of the listing; called the published number on 1 Dec.');
+insert into results select 'N: linked submission records the listing', status = 'listed' and establishment_id = 'com-tam-ba-ghien' from partner_business_submissions where id = ((select v::jsonb from ptok where k = 'dup')->>'id')::uuid;
+insert into results select 'N: invitation goes to the requester''s account email', count(*) = 1 from partner_invitations where establishment_id = 'com-tam-ba-ghien' and email = 'newbiz@example.com' and accepted_at is null;
+do $$ begin
+  begin perform decline_partner_business((select v from ptok where k = 'new'), 'no'); insert into results values ('N: declining needs a reason', false);
+  exception when others then insert into results values ('N: declining needs a reason', sqlerrm like '%reason_required%'); end;
+end $$;
+select decline_partner_business((select v from ptok where k = 'new'), 'We could not reach the shop on its own number yet.');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000106';
+insert into results select 'N: requester is told of the decline with the reason', exists (select 1 from partner_notifications where kind = 'new-business-declined' and payload->>'reason' like 'We could not reach%')
+  and exists (select 1 from partner_notifications where kind = 'new-business-listed' and establishment_id = 'com-tam-ba-ghien');
+insert into results select 'N: requester accepts the invitation', accept_partner_invitation((select v from ptok where k = 'ntok')) = 'com-tam-ba-ghien';
+insert into results select 'N: verified business: they now own the listing', is_partner_of('com-tam-ba-ghien') and exists (select 1 from my_partner_listings() where establishment_id = 'com-tam-ba-ghien' and role = 'owner');
+insert into ptok select 'c', (submit_partner_business('{"business_name":"Quán Thử Hủy","address":"1 Đường Thử Hủy, Quận 1","full_name":"Trần B","contact_phone":"0902 222 333"}'::jsonb))->>'id';
+select cancel_partner_business((select v from ptok where k = 'c'));
+insert into results select 'N: requester can withdraw an open submission', status = 'cancelled' from partner_business_submissions where id = (select v::uuid from ptok where k = 'c');
+reset role;
+insert into results select 'N: a short generic listing name ("Quán") does not flag every new name', partner_possible_duplicates('Quán Thử Nghiệm Hai', '1 Đường Không Có') = '{}'::text[];
+insert into results select 'N: submissions are audited', count(*) >= 3 from content_audit where table_name = 'partner_business_submissions';
+insert into results select 'N: duplicate helpers not executable by API roles', not has_function_privilege('authenticated', 'partner_possible_duplicates(text, text)', 'execute')
+  and not has_function_privilege('anon', 'partner_norm(text)', 'execute');
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;

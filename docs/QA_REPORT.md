@@ -1,5 +1,15 @@
 # QA report
 
+## S6-04 "My business isn't listed" — D117, migration 0026 (2026-12-01, branch `claude/laughing-babbage-ohmvtv` from `main` @ `d5f4e1c`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0026) | ✅ ALL DB TESTS PASSED — 26 new `N:` checks: anon and unverified refused; name/address and name/phone required; non-https Maps link refused; same-name listing flagged as a possible duplicate, a new name not, a generic "Quán" listing never; requester sees only own submissions, another account none; non-staff cannot link or tick checks; staff checks, note required, unknown listing refused; link → invitation for the requester's account email; decline reason reaches the requester; accept → owner (`my_partner_listings` role owner); withdraw; audited; helpers not executable by API roles |
+| 2 | `e2e-auth/partner-new-business.spec.ts` (desktop + Pixel 7) | ✅ 4 — not listed → "Is it one of these?" (This is mine → claim; submit waits for "Not one of these"; https-only Maps link) → sent → `/partner/` + Settings → stranger sees nothing, partner not staff → Admin: duplicate badge, details, checks persisted, listing prefilled, note required, invite link → owner notified, K's Partner card says optional, accepts → place page → Settings "Verified business"; second test: withdraw one, Admin declines the other (no duplicates for a new name) → reason shown |
+| 3 | Bug found by the test | The first duplicate rule flagged every "Quán …" name because a listing is called just "Quán"; a listing name must now be 6+ letters to match inside a new name (DB + mock + `N:` check) |
+| 4 | `npm run qa` | ✅ typecheck · lint · **293** unit/integration · build · e2e **145** + 1 skipped · auth e2e **84** · modules e2e **70** |
+| 5 | Hosted role test (owner / manager / unrelated / staff on one controlled listing) | ⬜ needs the QA environment (S5-B1) |
+
 ## S6-06 one release state for the app and the status feed — D116 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `06f285f`)
 
 Audit 30 Nov §4: Shopping opened with 8 products and 0 HCMC stores while `/hub/snapshot.json` labelled it `coming-soon` (as it did Coffee, Spa, Bars and Nail & beauty — all open pilots).

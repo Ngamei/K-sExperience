@@ -23,7 +23,7 @@ const BEAUTY_ITEMS = JSON.parse(readFileSync(new URL("../data/experiences/beauty
 const NAIL_TAG = { establishment_id: "test-nail-salon", experience_id: "beauty" };
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
-const reset = () => { db = { partner: { access: [], invitations: [], requests: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
+const reset = () => { db = { partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
 reset();
 
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
@@ -179,7 +179,8 @@ createServer(async (req, res) => {
     const rows = (list) => one(list.filter((r) => match(r, filters(url))));
     function one(list) { return (req.headers.accept ?? "").includes("vnd.pgrst.object") ? (list.length === 1 ? send(res, 200, list[0]) : list.length === 0 ? send(res, 200, null) : send(res, 406, { code: "PGRST116" })) : send(res, 200, list); }
     if (p.startsWith("/rest/v1/rpc/") && ["my_contact_status", "listing_has_owner", "request_partner_invitation", "set_partner_request_checks", "peek_partner_invitation", "accept_partner_invitation", "my_partner_listings", "publish_partner_page",
-      "create_partner_invitation", "decline_partner_invitation_request", "staff_user_emails", "remove_partner_update", "set_partner_page_hidden", "open_partner_dispute", "decide_partner_dispute", "request_partner_transfer", "decide_partner_transfer", "revoke_partner_invitation", "cancel_partner_transfer", "add_partner_dispute_evidence", "invite_partner_manager", "partner_team", "remove_partner_manager", "revoke_partner_manager_invite"].includes(p.slice(13))) {
+      "create_partner_invitation", "decline_partner_invitation_request", "staff_user_emails", "remove_partner_update", "set_partner_page_hidden", "open_partner_dispute", "decide_partner_dispute", "request_partner_transfer", "decide_partner_transfer", "revoke_partner_invitation", "cancel_partner_transfer", "add_partner_dispute_evidence", "invite_partner_manager", "partner_team", "remove_partner_manager", "revoke_partner_manager_invite",
+      "submit_partner_business", "cancel_partner_business", "set_partner_business_checks", "link_partner_business", "decline_partner_business"].includes(p.slice(13))) {
       const fn = p.slice(13), a = await readBody(req);
       const verified = Boolean(me?.email);
       if (fn === "my_contact_status") return me ? send(res, 200, { email_confirmed: verified, phone_confirmed: Boolean(me.phone), phone_required: false, verified }) : send(res, 401, { message: "not_authenticated" });
@@ -191,7 +192,7 @@ createServer(async (req, res) => {
       }
       if (fn === "staff_user_emails") return staffP ? send(res, 200, db.users.filter((u) => a.ids.includes(u.id)).map((u) => ({ id: u.id, email: u.email }))) : denied("not_staff");
       if (!sub) return send(res, 401, { message: "not_authenticated" });
-      const staffOnly = ["set_partner_request_checks", "create_partner_invitation", "decline_partner_invitation_request", "remove_partner_update", "set_partner_page_hidden", "decide_partner_dispute", "decide_partner_transfer", "revoke_partner_invitation"];
+      const staffOnly = ["set_partner_business_checks", "link_partner_business", "decline_partner_business", "set_partner_request_checks", "create_partner_invitation", "decline_partner_invitation_request", "remove_partner_update", "set_partner_page_hidden", "decide_partner_dispute", "decide_partner_transfer", "revoke_partner_invitation"];
       if (staffOnly.includes(fn) && !staffP) return denied("not_staff");
       if (!staffOnly.includes(fn) && fn !== "my_partner_listings" && !verified) return refuse("contact_not_verified");
       if (fn === "request_partner_invitation") {
@@ -209,6 +210,56 @@ createServer(async (req, res) => {
         if (!r) { r = { id: randomUUID(), establishment_id: a.est, requester_id: sub, status: "new", decline_reason: null, created_at: new Date().toISOString(), decided_at: null, checks: [] }; P.requests.push(r); }
         Object.assign(r, det, { role: a.req_role ?? "owner" });
         return send(res, 200, r.id);
+      }
+      // 0026 (S6-04): "My business isn't listed" — same rules as the database (name/address + name/phone required,
+      // https Maps link, ≤ 3 open, possible duplicates by name containment or same address; Admin links → owner invite).
+      if (fn === "submit_partner_business") {
+        const d = a.details ?? {};
+        const v = (k) => (typeof d[k] === "string" && d[k].trim() ? d[k].trim() : null);
+        const sub0 = { business_name: v("business_name"), address: v("address"), area: v("area"), experience_id: v("experience_id") ?? "food", maps_link: v("maps_link"), business_phone: v("business_phone"),
+          full_name: v("full_name"), contact_phone: v("contact_phone"), contact_email: v("contact_email")?.toLowerCase() ?? null, call_time: v("call_time"), mst: v("mst")?.replace(/\s/g, "") ?? null,
+          licence_name: v("licence_name"), shop_link: v("shop_link"), note: v("note"), role: v("role") ?? "owner" };
+        if (!sub0.business_name || !sub0.address) return refuse("business_required");
+        if (!sub0.full_name || !sub0.contact_phone) return refuse("contact_required");
+        const phoneOk = (x) => /^\+?[0-9][0-9 .()-]{7,19}$/.test(x);
+        if (!phoneOk(sub0.contact_phone) || (sub0.business_phone && !phoneOk(sub0.business_phone)) || (sub0.maps_link && !/^https:\/\//.test(sub0.maps_link))
+          || (sub0.mst && !/^[0-9]{10}(-[0-9]{3})?$/.test(sub0.mst)) || (sub0.contact_email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(sub0.contact_email))) return refuse("bad_details");
+        if (P.submissions.filter((x) => x.requester_id === sub && x.status === "new").length >= 3) return refuse("too_many_requests");
+        const norm = (t) => String(t ?? "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+        const nn = norm(sub0.business_name), na = norm(sub0.address);
+        const dups = RESTAURANTS.filter((r) => (nn.length >= 3 && (norm(r.name).includes(nn) || (norm(r.name).length >= 6 && nn.includes(norm(r.name))))) || (na.length >= 8 && norm(r.address) === na)).map((r) => r.id).sort().slice(0, 8);
+        const row = { id: randomUUID(), requester_id: sub, status: "new", ...sub0, possible_duplicates: dups, checks: [], establishment_id: null, decline_reason: null, created_at: new Date().toISOString(), decided_at: null };
+        P.submissions.push(row);
+        return send(res, 200, { id: row.id, possible_duplicates: dups.map((id) => ({ id, name: listing(id).name, address: listing(id).address })) });
+      }
+      if (fn === "cancel_partner_business") { const x = P.submissions.find((y) => y.id === a.sub && y.requester_id === sub && y.status === "new"); if (!x) return refuse("request_not_open"); x.status = "cancelled"; return send(res, 204); }
+      if (fn === "set_partner_business_checks") {
+        const x = P.submissions.find((y) => y.id === a.sub && y.status === "new");
+        if (!x) return refuse("request_not_open");
+        if (!(a.done ?? []).every((c) => ["contacted", "mst_match", "own_channel", "name_match"].includes(c))) return refuse("bad_checks");
+        x.checks = [...(a.done ?? [])];
+        return send(res, 200, null);
+      }
+      if (fn === "link_partner_business") {
+        if (String(a.note ?? "").trim().length < 5) return refuse("reason_required");
+        const x = P.submissions.find((y) => y.id === a.sub && y.status === "new");
+        if (!x) return refuse("request_not_open");
+        if (!listing(a.est)) return refuse("unknown_listing");
+        if (active(a.est).length && x.role === "owner") return refuse("listing_has_owner");
+        const token = randomBytes(24).toString("hex");
+        const em = db.users.find((u) => u.id === x.requester_id)?.email;
+        P.invitations.push({ id: randomUUID(), establishment_id: a.est, email: em, role: x.role, token_hash: hash(token), request_id: null, transfer_id: null, created_at: new Date().toISOString(), expires_at: new Date(Date.now() + 7 * 86400e3).toISOString(), accepted_at: null, revoked_at: null });
+        Object.assign(x, { status: "listed", establishment_id: a.est, decided_at: new Date().toISOString() });
+        notify(a.est, x.requester_id, "new-business-listed", { submission: x.id });
+        return send(res, 200, token);
+      }
+      if (fn === "decline_partner_business") {
+        if (String(a.reason ?? "").trim().length < 5) return refuse("reason_required");
+        const x = P.submissions.find((y) => y.id === a.sub && y.status === "new");
+        if (!x) return refuse("request_not_open");
+        Object.assign(x, { status: "declined", decline_reason: a.reason.trim(), decided_at: new Date().toISOString() });
+        notify(null, x.requester_id, "new-business-declined", { reason: a.reason.trim(), business: x.business_name });
+        return send(res, 204);
       }
       if (fn === "set_partner_request_checks") {
         const r = P.requests.find((x) => x.id === a.req && x.status === "new");
@@ -355,6 +406,7 @@ createServer(async (req, res) => {
       if (req.method === "PATCH") { const b = await readBody(req); P.notes.filter((n) => n.recipient_id === sub && match(n, filters(url))).forEach((n) => (n.read_at = b.read_at)); return send(res, 204); }
     }
     if (t === "partner_invitation_requests" && req.method === "GET") return rows(P.requests.filter((r) => r.requester_id === sub || staffP));
+    if (t === "partner_business_submissions" && req.method === "GET") return rows(P.submissions.filter((r) => r.requester_id === sub || staffP));
     if (t === "partner_invitations" && req.method === "GET") return rows(staffP ? P.invitations : []);
     if (t === "partner_access" && req.method === "GET") return rows(P.access.filter((x) => (x.user_id === sub || staffP) && !x.revoked_at));
     if (t === "partner_transfers" && req.method === "GET") return rows(P.transfers.filter((x) => x.from_user === sub || isPartner(x.establishment_id) || staffP));

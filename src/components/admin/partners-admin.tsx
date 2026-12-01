@@ -1,6 +1,6 @@
 "use client";
 /**
- * Admin → Partners (D99): invitation requests (A8), invitations (A2/A3), owners, published updates (A6: remove an
+ * Admin → Partners (D99): invitation requests (A8), new businesses (S6-04), invitations (A2/A3), owners, published updates (A6: remove an
  * update / hide the page), ownership transfers (A5) and ownership disputes (A4). Staff only — RLS + the 0020
  * functions refuse everyone else; this screen only explains. Every decision needs a reason and is audited.
  */
@@ -9,15 +9,16 @@ import { useState } from "react";
 import { ExternalLink } from "lucide-react";
 import { getSupabase } from "@/lib/supabase/client";
 import {
-  adminAccess, adminDisputes, adminInvitations, adminPublications, adminRequests, adminTransfers, createInvitation, decideDispute,
-  decideTransfer, declineRequest, listingNames, REQUEST_CHECKS, setRequestChecks, type InvitationRequest, type RequestCheck, removeUpdate, revokeInvitation, setHidden, staffEmails,
+  adminAccess, adminDisputes, adminInvitations, adminPublications, adminRequests, adminSubmissions, adminTransfers, createInvitation, decideDispute,
+  decideTransfer, declineRequest, declineSubmission, linkSubmission, listingNames, REQUEST_CHECKS, setRequestChecks, setSubmissionChecks,
+  type BusinessSubmission, type InvitationRequest, type RequestCheck, removeUpdate, revokeInvitation, setHidden, staffEmails,
 } from "@/lib/partner/api";
 import { partnerErrorCode } from "@/lib/partner/content";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { field, label } from "./admin-forms";
 
-export type PartnersTab = "requests" | "invitations" | "owners" | "updates" | "transfers" | "disputes";
+export type PartnersTab = "requests" | "new-business" | "invitations" | "owners" | "updates" | "transfers" | "disputes";
 const box = "rounded-2xl border border-line/80 bg-paper p-4";
 const when = (iso?: string | null) => (iso ? new Date(iso).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }) : "—");
 const errMsg = (e: unknown) => { const m = e instanceof Error ? e.message : String(e); const { code, detail } = partnerErrorCode(m); return code === "unknown" ? m : detail ? `${code}: ${detail}` : code; };
@@ -55,7 +56,7 @@ const CHECK_LABEL: Record<RequestCheck, string> = {
 };
 
 /** What the requester filled in (D100). Tap to call or email; the shop link opens in a new tab. */
-function RequestContact({ r }: { r: InvitationRequest }) {
+function RequestContact({ r }: { r: Pick<InvitationRequest, "full_name" | "contact_phone" | "contact_email" | "call_time" | "mst" | "licence_name" | "shop_link" | "note"> }) {
   const rows: [string, React.ReactNode][] = [];
   if (r.full_name) rows.push(["Name", r.full_name]);
   if (r.contact_phone) rows.push(["Phone", <a key="p" className="underline" href={`tel:${r.contact_phone.replace(/[^0-9+]/g, "")}`} data-testid="admin-request-call">{r.contact_phone}</a>]);
@@ -74,7 +75,7 @@ function RequestContact({ r }: { r: InvitationRequest }) {
 }
 
 /** The same checks for every admin, in order. Ticks are saved on the request and audited. */
-function RequestChecklist({ r }: { r: InvitationRequest }) {
+function RequestChecklist({ r, kind = "request" }: { r: Pick<InvitationRequest, "id" | "checks">; kind?: "request" | "submission" }) {
   const sb = getSupabase()!;
   const qc = useQueryClient();
   const [done, setDone] = useState<RequestCheck[]>(r.checks ?? []);
@@ -82,7 +83,10 @@ function RequestChecklist({ r }: { r: InvitationRequest }) {
   const toggle = async (c: RequestCheck) => {
     const next = done.includes(c) ? done.filter((x) => x !== c) : [...done, c];
     setDone(next); setMsg("");
-    try { await setRequestChecks(sb, r.id, next); await qc.invalidateQueries({ queryKey: ["admin-partner-requests"] }); } catch (e) { setDone(done); setMsg(errMsg(e)); }
+    try {
+      if (kind === "submission") await setSubmissionChecks(sb, r.id, next); else await setRequestChecks(sb, r.id, next);
+      await qc.invalidateQueries({ queryKey: [kind === "submission" ? "admin-partner-submissions" : "admin-partner-requests"] });
+    } catch (e) { setDone(done); setMsg(errMsg(e)); }
   };
   return (
     <fieldset className="space-y-1.5 text-sm" data-testid="admin-request-checks">
@@ -138,6 +142,82 @@ function Requests() {
                 <Button className="ml-auto" disabled={note.trim().length < 5} data-testid="admin-request-invite"
                   onClick={() => act(async () => { const emails = await staffEmails(sb, [sel.requester_id]); const email = emails.get(sel.requester_id); if (!email) throw new Error("no email for this account");
                     setToken(await createInvitation(sb, { establishmentId: sel.establishment_id, email, note, role: sel.role as "owner" | "manager", requestId: sel.id })); })}>Verify and send invite</Button>
+              </div>
+            </>
+          )}
+          {msg && <p className="text-sm text-[#8a3f26]" role="alert">{msg}</p>}
+        </section>
+      )}
+    </div>
+  );
+}
+
+/**
+ * S6-04 — "My business isn't listed" submissions. Admin calls the person back (same checks as D100), checks the
+ * possible duplicates, and either links the submission to a listing — an existing one, or one added first in
+ * Business Directory → Establishments with its own evidence (a submission is not evidence) — which creates the
+ * owner's one-time invite link, or declines with a reason the person sees.
+ */
+function NewBusinesses() {
+  const sb = getSupabase()!;
+  const qc = useQueryClient();
+  const q = useQuery({ queryKey: ["admin-partner-submissions"], queryFn: () => adminSubmissions(sb) });
+  const rows = q.data ?? [];
+  const look = useLookups(rows.map((r) => r.requester_id), rows.flatMap((r) => [...r.possible_duplicates, ...(r.establishment_id ? [r.establishment_id] : [])]));
+  const [open, setOpen] = useState<string | null>(null);
+  const [est, setEst] = useState("");
+  const [note, setNote] = useState("");
+  const [token, setToken] = useState<string | null>(null);
+  const [msg, setMsg] = useState("");
+  const sel = rows.find((r) => r.id === open);
+  const pick = (r: BusinessSubmission) => { setOpen(r.id); setEst(r.possible_duplicates[0] ?? ""); setNote(""); setToken(null); setMsg(""); };
+  const act = async (fn: () => Promise<unknown>) => { setMsg(""); try { await fn(); setNote(""); await qc.invalidateQueries({ queryKey: ["admin-partner-submissions"] }); } catch (e) { setMsg(errMsg(e)); } };
+  return (
+    <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)]">
+      <section className={box} data-testid="admin-partner-submissions">
+        <h3 className="mb-2 font-display text-lg">New businesses</h3>
+        <p className="mb-3 text-xs text-muted">Someone could not find their business and asked K’s to add it. Call them back, check it is not already listed, add the listing with its own evidence, then link it to send the owner’s invite.</p>
+        {q.isLoading && <p className="text-sm text-muted">Loading…</p>}
+        {rows.length === 0 && !q.isLoading && <p className="text-sm text-muted">No submissions.</p>}
+        <ul className="divide-y divide-line/70">
+          {rows.map((r) => (
+            <li key={r.id}><button type="button" className={"w-full py-2.5 text-left text-sm " + (open === r.id ? "font-medium" : "")} onClick={() => pick(r)} data-testid="admin-submission-row">
+              {r.business_name} <span className="text-xs text-muted">· {r.full_name} · {r.contact_phone} · {when(r.created_at)}</span>{" "}
+              {r.possible_duplicates.length > 0 && <Badge tone="warn" data-testid="admin-submission-dup-badge">possible duplicate</Badge>} <Badge tone={r.status === "new" ? "warn" : "outline"}>{r.status}</Badge>
+            </button></li>
+          ))}
+        </ul>
+      </section>
+      {sel && (
+        <section className={box + " space-y-3"} data-testid="admin-submission-detail">
+          <h3 className="font-display text-lg">New business · {sel.business_name}</h3>
+          <dl className="grid grid-cols-[120px_1fr] gap-y-1 text-sm">
+            <dt className="text-muted">Address</dt><dd>{sel.address}{sel.area ? ` · ${sel.area}` : ""}</dd>
+            <dt className="text-muted">Experience</dt><dd>{sel.experience_id}</dd>
+            {sel.maps_link && <><dt className="text-muted">Google Maps</dt><dd><a className="inline-flex items-center gap-1 underline" href={sel.maps_link} target="_blank" rel="noopener noreferrer nofollow">open <ExternalLink className="size-3" /></a></dd></>}
+            {sel.business_phone && <><dt className="text-muted">Business phone</dt><dd>{sel.business_phone}</dd></>}
+            <dt className="text-muted">Account</dt><dd>{look.email(sel.requester_id)} (email verified · the invite goes here)</dd>
+            <dt className="text-muted">Role</dt><dd>{sel.role}</dd><dt className="text-muted">Status</dt><dd>{sel.status}{sel.establishment_id ? ` → ${look.name(sel.establishment_id)}` : ""}</dd>
+          </dl>
+          <div className="rounded-2xl bg-ivory-deep p-3 text-sm" data-testid="admin-submission-duplicates">
+            <p className="font-medium">Possible duplicates (same name or address)</p>
+            {sel.possible_duplicates.length === 0 ? <p className="text-muted">None found. Still search Establishments before adding.</p> : (
+              <ul className="mt-1 space-y-1">{sel.possible_duplicates.map((id) => (
+                <li key={id}><a className="underline" href={`/places/${id}/`} target="_blank" rel="noopener noreferrer">{look.name(id)}</a> <span className="text-xs text-muted">{id}</span></li>))}</ul>
+            )}
+          </div>
+          <RequestContact r={sel} />
+          {sel.status === "new" && <RequestChecklist key={sel.id + (sel.checks ?? []).join()} r={sel} kind="submission" />}
+          {token ? <InviteLink token={token} onDone={() => setToken(null)} /> : sel.status === "new" && (
+            <>
+              <div><label className={label} htmlFor="ns-est">Listing id to link (a duplicate above, or the one you added in Business Directory → Establishments)</label>
+                <input id="ns-est" className={field + " font-mono text-xs"} value={est} onChange={(e) => setEst(e.target.value.trim())} placeholder="e.g. com-tam-ba-ghien" data-testid="admin-submission-listing" /></div>
+              <div><label className={label} htmlFor="ns-note">How you verified the owner (Admin only; required — also the decline reason shown to them)</label>
+                <textarea id="ns-note" className={field + " h-20 py-2"} value={note} onChange={(e) => setNote(e.target.value)} placeholder="Called the shop’s number on its sign on 2 Dec; the owner confirmed this email." data-testid="admin-submission-note" /></div>
+              <div className="flex flex-wrap gap-2">
+                <Button variant="outline" disabled={note.trim().length < 5} onClick={() => act(() => declineSubmission(sb, sel.id, note))} data-testid="admin-submission-decline">Decline with reason</Button>
+                <Button className="ml-auto" disabled={note.trim().length < 5 || !est} data-testid="admin-submission-link"
+                  onClick={() => act(async () => setToken(await linkSubmission(sb, sel.id, est, note)))}>Link listing and send invite</Button>
               </div>
             </>
           )}
@@ -330,6 +410,7 @@ export function PartnersAdmin({ enabled, tab }: { enabled: boolean; tab: Partner
   return (
     <div data-testid={`admin-partners-${tab}`}>
       {tab === "requests" && <Requests />}
+      {tab === "new-business" && <NewBusinesses />}
       {tab === "invitations" && <Invitations />}
       {tab === "owners" && <Owners />}
       {tab === "updates" && <Updates />}

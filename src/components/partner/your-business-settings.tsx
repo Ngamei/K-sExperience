@@ -1,7 +1,8 @@
 "use client";
 /**
  * Settings → Your business (D101). Shown only to signed-in accounts that manage a business or have a pending
- * invitation request. One row per branch with its own draft status (one draft per branch); each opens the editor.
+ * invitation request or new-business submission (S6-04). An owner's branch reads "Verified business": that is a
+ * complete endpoint — K's Partner (paid) is a separate, optional step. One row per branch with its own draft status (one draft per branch); each opens the editor.
  * The public page itself stays view-only.
  */
 import { useQuery } from "@tanstack/react-query";
@@ -10,7 +11,7 @@ import { getSupabase, supabaseEnabled } from "@/lib/supabase/client";
 import { useAuth } from "@/components/shell/auth-provider";
 import { Badge } from "@/components/ui/badge";
 import { SettingsRow, SettingsSection } from "@/components/settings/settings-ui";
-import { hasUnpublished, myListings, myNotifications, myRequests, type PartnerListing } from "@/lib/partner/api";
+import { hasUnpublished, myListings, myNotifications, myRequests, mySubmissions, type PartnerListing } from "@/lib/partner/api";
 import { fill, type PartnerStrings } from "@/lib/i18n/partner-dict";
 import { usePartnerStrings } from "./partner-common";
 
@@ -38,10 +39,12 @@ function Section({ userId }: { userId: string }) {
   const sb = getSupabase()!;
   const listings = useQuery({ queryKey: ["partner-listings", userId], queryFn: () => myListings(sb), retry: false });
   const requests = useQuery({ queryKey: ["partner-requests", userId], queryFn: () => myRequests(sb, userId), retry: false });
-  const notes = useQuery({ queryKey: ["partner-notes", userId], queryFn: () => myNotifications(sb), retry: false, enabled: Boolean(listings.data?.length || requests.data?.length) });
+  const submissions = useQuery({ queryKey: ["partner-submissions", userId], queryFn: () => mySubmissions(sb, userId), retry: false });
+  const any = Boolean(listings.data?.length || requests.data?.length || submissions.data?.length);
+  const notes = useQuery({ queryKey: ["partner-notes", userId], queryFn: () => myNotifications(sb), retry: false, enabled: any });
   const rows = listings.data ?? [];
-  const pending = (requests.data ?? []).filter((r) => r.status === "new").length;
-  if (rows.length === 0 && (requests.data?.length ?? 0) === 0) return null;
+  const pending = (requests.data ?? []).filter((r) => r.status === "new").length + (submissions.data ?? []).filter((x) => x.status === "new").length;
+  if (!any) return null;
   const unread = (notes.data ?? []).filter((n) => !n.read_at).length;
   return (
     <div id="your-business" className="scroll-mt-20">
@@ -50,7 +53,8 @@ function Section({ userId }: { userId: string }) {
           const st = branchStatus(l, s);
           return (
             <div key={l.establishment_id} data-branch={l.establishment_id} data-status={st.key} className="contents">
-              <SettingsRow icon={Store} title={l.name} subtitle={st.text} href={`/partner/edit/?id=${encodeURIComponent(l.establishment_id)}`} testId="settings-branch" />
+              <SettingsRow icon={Store} title={l.name} subtitle={st.text} href={`/partner/edit/?id=${encodeURIComponent(l.establishment_id)}`} testId="settings-branch"
+                value={l.role === "owner" ? <Badge tone="forest" data-testid="verified-business">{s.verifiedBusiness}</Badge> : undefined} />
             </div>
           );
         })}

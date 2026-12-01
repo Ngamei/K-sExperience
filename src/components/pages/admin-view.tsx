@@ -45,7 +45,7 @@ type SectionId = "overview" | "business" | "partners" | "catalogue" | "menus" | 
 const SECTIONS: { id: SectionId; label: string; icon: LucideIcon; tabs?: { id: string; label: string }[]; module?: ModuleTab }[] = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
   { id: "business", label: "Business Directory", icon: Building2, tabs: [{ id: "establishments", label: "Establishments" }], module: "Establishments" },
-  { id: "partners", label: "Partners", icon: Handshake, tabs: [{ id: "requests", label: "Invitation requests" }, { id: "invitations", label: "Invitations" }, { id: "owners", label: "Branches" }, { id: "updates", label: "Studio updates" }, { id: "transfers", label: "Ownership transfers" }, { id: "disputes", label: "Ownership disputes" }] },
+  { id: "partners", label: "Partners", icon: Handshake, tabs: [{ id: "requests", label: "Invitation requests" }, { id: "new-business", label: "New businesses" }, { id: "invitations", label: "Invitations" }, { id: "owners", label: "Branches" }, { id: "updates", label: "Studio updates" }, { id: "transfers", label: "Ownership transfers" }, { id: "disputes", label: "Ownership disputes" }] },
   { id: "catalogue", label: "Catalogue Management", icon: BookOpen, tabs: [{ id: "dishes", label: "Dishes" }, { id: "photos", label: "Photos" }], module: "Items" },
   { id: "menus", label: "Menus & Pricing", icon: Tags, tabs: [{ id: "evidence", label: "Dish–venue evidence" }], module: "Offerings" },
   { id: "nutrition", label: "Nutrition Database", icon: Salad },
