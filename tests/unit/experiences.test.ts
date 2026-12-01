@@ -35,7 +35,7 @@ describe("experience registry", () => {
   it("navigation: same slots, icons and positions in every module; module labels and routes", () => {
     const food = navFor(EXPERIENCES[0]);
     // Food adds one module-specific entry ("Hôm nay ăn gì?") after Discover; the shared slots are unchanged.
-    expect(food.map((n) => n.href)).toEqual(["/", "/discover/", "/what-to-eat/", "/catalogue/", "/nearby/", "/passport/", "/saved/"]);
+    expect(food.map((n) => n.href)).toEqual(["/", "/discover/", "/what-to-eat/", "/inspo/", "/catalogue/", "/nearby/", "/passport/", "/saved/"]);
     expect(food.filter((n) => n.mobile).map((n) => n.short.en)).toEqual(["Explore", "Eat today", "Catalogue", "Nearby", "Passport"]); // Discover lives inside Explore on mobile
     expect(navFor(EXPERIENCES.find((e) => e.id === "coffee")!).filter((n) => n.mobile).map((n) => n.short.en)).toEqual(["Explore", "Catalogue", "Nearby", "Passport"]);
     const shared = (e: (typeof EXPERIENCES)[number]) => navFor(e).filter((x) => (NAV_SLOTS as readonly string[]).includes(x.slot));
@@ -69,7 +69,7 @@ describe("experience registry", () => {
     expect(getExperience("nonsense").id).toBe("food");
     expect(getExperience("coffee").id).toBe("coffee");
     expect(getExperience("shopping").id).toBe("shopping"); // D110: built
-    expect(navFor(getExperience("food")).length).toBe(7);
+    expect(navFor(getExperience("food")).length).toBe(8);
     expect(navFor(getExperience("coffee")).length).toBe(6);
   });
   it("every module labels the same navigation slots in both languages", () => {
