@@ -18,7 +18,7 @@ import { cn } from "@/lib/utils";
 let autoLocateTried = false;
 const IN_CITY_KM = 40;
 
-export function OriginSelect({ className, testid = "origin-select", autoLocate = false }: { className?: string; testid?: string; autoLocate?: boolean }) {
+export function OriginSelect({ className, testid = "origin-select", autoLocate = false, compact = false }: { className?: string; testid?: string; autoLocate?: boolean; /** Phones: hide the "Distance from" words (the pin icon stays). */ compact?: boolean }) {
   const { t } = useT();
   const originId = useFilters((s) => s.originId);
   const setOrigin = useFilters((s) => s.pickOrigin);
@@ -32,9 +32,9 @@ export function OriginSelect({ className, testid = "origin-select", autoLocate =
     }, () => { /* refused or unavailable: keep Bến Thành */ }, { timeout: 10000, maximumAge: 300000 });
   }, [autoLocate]);
   return (
-    <label className={cn("inline-flex items-center gap-1 text-xs text-muted", className)} data-testid={testid}>
+    <label className={cn("inline-flex shrink-0 items-center gap-1 text-xs text-muted", className)} data-testid={testid}>
       <MapPin className="size-3.5 text-forest" aria-hidden />
-      <span>{t("nearby.from")}</span>
+      <span className={compact ? "hidden lg:inline" : undefined}>{t("nearby.from")}</span>
       <select
         className="h-8 rounded-full border border-line bg-paper px-2.5 text-xs font-medium text-charcoal"
         value={originId}

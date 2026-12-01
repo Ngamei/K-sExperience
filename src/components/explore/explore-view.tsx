@@ -87,11 +87,12 @@ export function ExploreView() {
           selectedDish={selectedDish}
         />
         {/* Mobile overlays */}
-        <div className="pointer-events-none absolute inset-x-0 top-0 space-y-2 p-3 lg:hidden">
-          <div className="pointer-events-auto"><RegionChips onPick={(id) => focusOn(id ? { kind: "region", id } : { kind: "all" })} className="pb-0.5" /></div>
-          <div className="pointer-events-auto flex items-center gap-2">
-            <CategoryChips />
-            <Button variant="outline" size="sm" onClick={() => setFiltersOpen(true)} aria-label={t("common.filters")}><SlidersHorizontal /></Button>
+        {/* D136: phones — one compact swipeable strip (filters button, region, category) so the map gets the room. */}
+        <div className="pointer-events-none absolute inset-x-0 top-0 p-2 lg:hidden">
+          <div className="no-scrollbar pointer-events-auto flex items-center gap-1.5 overflow-x-auto">
+            <Button variant="outline" size="sm" className="shrink-0" onClick={() => setFiltersOpen(true)} aria-label={t("common.filters")}><SlidersHorizontal /></Button>
+            <RegionChips onPick={(id) => focusOn(id ? { kind: "region", id } : { kind: "all" })} className="shrink-0 gap-1.5 overflow-visible" />
+            <CategoryChips className="shrink-0 gap-1.5" />
           </div>
         </div>
         <div className="absolute inset-x-0 bottom-3 z-10 flex justify-center lg:hidden">
@@ -110,13 +111,13 @@ export function ExploreView() {
 
       {/* Side panel (desktop) */}
       <aside className="hidden min-h-0 min-w-0 flex-1 flex-col lg:flex">
-        <div className="space-y-3 border-b border-line px-6 pb-4 pt-5">
+        <div className="space-y-2.5 border-b border-line px-6 pb-3 pt-4">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-terracotta">{province ? t("explore.selectedProvince") : region ? t("filters.region") : t("nav.explore")}</p>
-            <h1 className="font-display text-3xl text-forest" data-testid="explore-heading">{heading.title}</h1>
-            <p className="mt-1 max-w-prose text-sm text-muted">{heading.sub}</p>
+            <p className="text-[10.5px] font-semibold uppercase tracking-[0.18em] text-terracotta">{province ? t("explore.selectedProvince") : region ? t("filters.region") : t("nav.explore")}</p>
+            <h1 className="font-display text-2xl text-forest" data-testid="explore-heading">{heading.title}</h1>
+            <p className="mt-0.5 line-clamp-1 max-w-prose text-[13px] text-muted" title={heading.sub}>{heading.sub}</p>
           </div>
-          <SearchBox />
+          <SearchBox className="[&_input]:h-10" />
           <RegionChips onPick={(id) => focusOn(id ? { kind: "region", id } : { kind: "all" })} />
           <div className="flex items-center gap-2">
             <CategoryChips />

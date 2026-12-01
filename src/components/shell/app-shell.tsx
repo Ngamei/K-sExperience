@@ -125,10 +125,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </header>
       {(onMap || onDiscover) && (
         /* Mobile: Discover lives inside Explore — one switch between the map and the discovery feed. */
-        <div className="z-30 border-b border-line/70 bg-ivory/95 px-4 py-2 lg:hidden" data-testid="explore-switch">
+        <div className="z-30 border-b border-line/70 bg-ivory/95 px-3 py-1.5 lg:hidden" data-testid="explore-switch">
           <div className="mx-auto flex max-w-lg rounded-full border border-line bg-paper p-0.5 text-sm" role="tablist" aria-label={locale === "vi" ? "Khám phá" : "Explore"}>
             {[{ id: "map", href: exp.routes.map, label: loc(exp.navLabels.map, locale), on: onMap }, { id: "discover", href: exp.routes.discover, label: loc(exp.navLabels.discover, locale), on: onDiscover }].map((x) => (
-              <Link key={x.id} href={x.href} role="tab" aria-selected={x.on} className={cn("flex-1 rounded-full py-1.5 text-center font-medium transition-colors", x.on ? "bg-sage-soft text-forest" : "text-charcoal/70")} data-testid={`explore-${x.id}`}>{x.label}</Link>
+              <Link key={x.id} href={x.href} role="tab" aria-selected={x.on} className={cn("flex-1 rounded-full py-1 text-center font-medium transition-colors", x.on ? "bg-sage-soft text-forest" : "text-charcoal/70")} data-testid={`explore-${x.id}`}>{x.label}</Link>
             ))}
           </div>
         </div>

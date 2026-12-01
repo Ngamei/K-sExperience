@@ -69,20 +69,21 @@ export function NearbyView() {
 
   return (
     <div className="flex h-full flex-col lg:flex-row">
-      <div className="relative h-[42%] shrink-0 lg:h-full lg:flex-1 lg:border-r lg:border-line">
+      <div className="relative h-[60%] shrink-0 lg:h-full lg:flex-1 lg:border-r lg:border-line">
         <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} photo={photoFor} art={artFor} radiusKm={radiusKm} />
       </div>
-      <section ref={listRef} className="min-h-0 flex-1 overflow-y-auto px-4 py-4 lg:max-w-xl lg:px-6 lg:py-6">
-        <h1 className="font-display text-3xl text-forest">{t("nearby.title")}</h1>
-        <p className="mt-1 text-sm text-muted">{t("nearby.subtitle")}</p>
-        <div className="mt-4 space-y-2">
-          <div className="flex flex-wrap items-center gap-2">
-            <OriginSelect testid="nearby-origin" autoLocate />
+      <section ref={listRef} className="min-h-0 flex-1 overflow-y-auto px-3 py-2 lg:max-w-xl lg:px-6 lg:py-6">
+        {/* D136: on phones the title is for screen readers only and the filters are one compact scrolling strip, so the map gets more room. */}
+        <h1 className="sr-only font-display text-3xl text-forest lg:not-sr-only lg:block">{t("nearby.title")}</h1>
+        <p className="mt-1 hidden text-sm text-muted lg:block">{t("nearby.subtitle")}</p>
+        <div className="space-y-1.5 lg:mt-4 lg:space-y-2" data-testid="nearby-filters">
+          <div className="no-scrollbar -mx-3 flex items-center gap-1.5 overflow-x-auto px-3 lg:mx-0 lg:flex-wrap lg:gap-2 lg:overflow-visible lg:px-0">
+            <OriginSelect testid="nearby-origin" autoLocate compact />
             {[1, 3, 5].map((km) => <Chip key={km} active={radiusKm === km} onClick={() => setChosenKm(km)} data-testid={`nearby-km-${km}`}>≤ {km} km</Chip>)}
             <Chip active={radiusKm === null} onClick={() => setChosenKm(null)} data-testid="nearby-km-all">{locale === "vi" ? "Tất cả" : "All"}</Chip>
             <Chip active={filters.openNow} onClick={() => set({ openNow: !filters.openNow })}>{t("filters.openNow")}</Chip>
           </div>
-          <div className="no-scrollbar flex gap-2 overflow-x-auto">
+          <div className="no-scrollbar -mx-3 flex gap-1.5 overflow-x-auto px-3 lg:mx-0 lg:gap-2 lg:px-0">
             {PRICE_RANGES.map((p) => <Chip key={p} active={filters.budget.includes(p)} onClick={() => set({ budget: toggleIn(filters.budget, p) })}>{p}</Chip>)}
             {VENUE_TYPES.map((v) => <Chip key={v} active={filters.venueTypes.includes(v)} onClick={() => set({ venueTypes: toggleIn(filters.venueTypes, v) })}>{lbl(VENUE_LABELS, v, locale)}</Chip>)}
           </div>
@@ -104,7 +105,7 @@ export function NearbyView() {
             {DEV_DATA && !showSamples && <Button className="mt-4" variant="outline" onClick={() => setShowSamples(true)} data-testid="enable-samples">{t("nearby.enableSamples")}</Button>}
           </div>
         ) : (
-          <ul className="mt-5 grid gap-2.5" data-testid="venue-list">
+          <ul className="mt-2.5 grid gap-2.5 lg:mt-5" data-testid="venue-list">
             {listed.map(({ r, km }) => {
               const ls = availability.linksByRestaurant.get(r.id) ?? [];
               const open = isOpenAt(r.openingHours, now);
