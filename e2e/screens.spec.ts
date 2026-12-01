@@ -272,3 +272,24 @@ test("D124: a dish page has a 'Find it elsewhere' panel under the first row — 
   const panelY = (await panel.boundingBox())!.y;
   expect(panelY).toBeLessThan((await page.getByTestId("hcmc-block").boundingBox())!.y);
 });
+
+test("D128: a dish without a photo has the same layout — large illustration beside the title, origin below", async ({ page, isMobile }) => {
+  await page.goto("/dishes/banh-chuoi-nuong/");
+  const art = page.getByTestId("dish-hero-art").filter({ visible: true });
+  await expect(art).toBeVisible();
+  const origin = page.getByTestId("origin-block").filter({ visible: true });
+  await expect(origin).toBeVisible();
+  if (!isMobile) {
+    const title = (await page.getByTestId("dish-title").boundingBox())!;
+    const a = (await art.boundingBox())!;
+    expect(a.x).toBeGreaterThan(title.x); // beside the title card, on the right
+    expect((await origin.boundingBox())!.y).toBeGreaterThan((await page.getByTestId("search-elsewhere").boundingBox())!.y); // origin below
+  }
+});
+
+test("D129: ingredients, taste profile and dietary sit in one card", async ({ page }) => {
+  await page.goto("/dishes/banh-xeo-nam-bo/");
+  const card = page.getByTestId("dish-profile");
+  await expect(card).toBeVisible();
+  for (const id of ["dish-ingredients", "dish-taste", "dish-dietary"]) await expect(card.getByTestId(id)).toBeVisible();
+});

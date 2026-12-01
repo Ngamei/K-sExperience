@@ -60,8 +60,23 @@ export function HeroPhoto({ photo, alt, creditLabel, testid = "dish-photo", fall
   );
 }
 
-export function DishHeroPhoto({ dish, creditLabel }: { dish: Dish; creditLabel: string }) {
-  return <HeroPhoto photo={dish.photos[0]} alt={`${dish.nameVi} — ${dish.nameEn}`} creditLabel={creditLabel} />;
+export function DishHeroPhoto({ dish, creditLabel, fallback = null }: { dish: Dish; creditLabel: string; fallback?: React.ReactNode }) {
+  return <HeroPhoto photo={dish.photos[0]} alt={`${dish.nameVi} — ${dish.nameEn}`} creditLabel={creditLabel} fallback={fallback} />;
+}
+
+/**
+ * D128 — the photo slot for a dish without a photo (or whose photo fails): the same card as the hero photo,
+ * holding a large version of our own dish illustration, so every dish page has the same layout.
+ */
+export function DishHeroArt({ dish, caption }: { dish: Dish; caption: string }) {
+  return (
+    <figure className="overflow-hidden rounded-3xl border border-line/80 bg-paper" data-testid="dish-hero-art">
+      <div className="flex aspect-[4/3] w-full items-center justify-center bg-[radial-gradient(ellipse_at_center,#fffdf8,#efe9dc)]">
+        <DishArt type={dish.dishType} category={dish.category} size={210} className="shadow-[0_14px_40px_-18px_rgba(41,45,41,.45)]" />
+      </div>
+      <figcaption className="px-4 py-2 text-[11px] leading-snug text-muted">{caption}</figcaption>
+    </figure>
+  );
 }
 
 /**

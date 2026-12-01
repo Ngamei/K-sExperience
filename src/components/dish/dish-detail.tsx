@@ -12,7 +12,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ShareButton } from "@/components/ui/share-button";
 import { DishArt } from "@/components/food/dish-art";
-import { DishHeroPhoto } from "@/components/food/dish-image";
+import { DishHeroArt, DishHeroPhoto } from "@/components/food/dish-image";
 import { OfferingPhotoCredits, OfferingRow } from "@/components/engine/offering-row";
 import { SearchElsewhere } from "@/components/engine/search-elsewhere";
 import { DetailBlock, OfferingsSection } from "@/components/engine/detail";
@@ -95,13 +95,12 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
         <ArrowLeft className="size-4" /> {t("nav.catalogue")}
       </button>
 
-      <div className="mb-6 md:hidden"><DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} /></div>
+      <div className="mb-6 md:hidden"><DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} fallback={<DishHeroArt dish={d} caption={t("dish.photoPending")} />} /></div>
       <div className="grid gap-6 md:grid-cols-[1fr_360px]">
         <div className="paper-grain relative overflow-hidden rounded-3xl border border-line/80 bg-[radial-gradient(ellipse_at_top_left,#fffdf8,#efe9dc)] p-6 md:p-8">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
             <div className="relative">
-              <DishArt type={d.dishType} category={d.category} size={d.photos.length ? 88 : 132} className="bg-paper shadow-[0_10px_30px_-14px_rgba(41,45,41,.45)]" />
-              {!d.photos.length && <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-paper/95 px-2 py-0.5 text-[9.5px] text-muted shadow-sm">{t("dish.photoPending")}</span>}
+              <DishArt type={d.dishType} category={d.category} size={88} className="bg-paper shadow-[0_10px_30px_-14px_rgba(41,45,41,.45)]" />
             </div>
             <div className="min-w-0">
               <div className="mb-2 flex flex-wrap gap-1.5">
@@ -168,7 +167,12 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
 
         {/* With a photo, the photo sits beside the title card (similar heights) and the origin map moves into the grid
             below; without one, the origin map keeps this slot. Avoids a half-empty title card stretched to a tall column. */}
-        {hasPhoto ? <div className="hidden md:block"><DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} /></div> : originBlock}
+        {/* D128: every dish has the same layout — photo (or our large illustration) beside the title card; origin below. */}
+        <div className="hidden md:block">
+          {hasPhoto
+            ? <DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} fallback={<DishHeroArt dish={d} caption={t("dish.photoPending")} />} />
+            : <DishHeroArt dish={d} caption={t("dish.photoPending")} />}
+        </div>
       </div>
 
       {/* D124: second row — search the dish elsewhere (Google Maps, TikTok, Instagram, X). */}
@@ -177,18 +181,24 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
       </div>
 
       <div className="mt-6 grid gap-6 md:grid-cols-2">
-        {hasPhoto && <div className="md:row-span-2">{originBlock}</div>}
-        <Block title={t("dish.ingredients")}>
-          <ul className="flex flex-wrap gap-1.5">{d.ingredients.map((i) => <li key={i}><Badge tone="neutral" className="text-xs">{i}</Badge></li>)}</ul>
-        </Block>
-        <Block title={t("dish.taste")}>
-          <div className="flex flex-wrap gap-1.5">{d.taste.map((x) => <Badge key={x} tone="terracotta" className="text-xs">{lbl(TASTE_LABELS, x, locale)}</Badge>)}</div>
-          <p className="mt-3 text-sm"><span className="text-muted">{t("dish.spice")}: </span>{d.spiceLevel === undefined ? <span data-testid="spice-unknown">{t("dish.spiceUnknown")}</span> : <>{"🌶".repeat(d.spiceLevel) || "○"} {lbl(SPICE_LABELS, String(d.spiceLevel), locale)}</>}</p>
-          <p className="mt-1 text-sm"><span className="text-muted">{t("dish.meal")}: </span>{d.mealTimes.map((m) => lbl(MEAL_LABELS, m, locale)).join(", ")}</p>
-        </Block>
-        <Block title={t("dish.dietary")}>
-          <div className="flex flex-wrap gap-1.5">{d.dietary.map((x) => <Badge key={x} tone="outline">{lbl(DIETARY_TAG_LABELS, x, locale)}</Badge>)}</div>
-          <p className="mt-3 text-xs text-muted">{t("dish.dietaryNote")}</p>
+        <div>{originBlock}</div>
+        {/* D129: ingredients, taste and dietary in one card. */}
+        <Block title={t("dish.profile")} testid="dish-profile">
+          <section data-testid="dish-ingredients">
+            <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">{t("dish.ingredients")}</h3>
+            <ul className="flex flex-wrap gap-1.5">{d.ingredients.map((i) => <li key={i}><Badge tone="neutral" className="text-xs">{i}</Badge></li>)}</ul>
+          </section>
+          <section className="mt-5 border-t border-line/70 pt-4" data-testid="dish-taste">
+            <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">{t("dish.taste")}</h3>
+            <div className="flex flex-wrap gap-1.5">{d.taste.map((x) => <Badge key={x} tone="terracotta" className="text-xs">{lbl(TASTE_LABELS, x, locale)}</Badge>)}</div>
+            <p className="mt-3 text-sm"><span className="text-muted">{t("dish.spice")}: </span>{d.spiceLevel === undefined ? <span data-testid="spice-unknown">{t("dish.spiceUnknown")}</span> : <>{"🌶".repeat(d.spiceLevel) || "○"} {lbl(SPICE_LABELS, String(d.spiceLevel), locale)}</>}</p>
+            <p className="mt-1 text-sm"><span className="text-muted">{t("dish.meal")}: </span>{d.mealTimes.map((m) => lbl(MEAL_LABELS, m, locale)).join(", ")}</p>
+          </section>
+          <section className="mt-5 border-t border-line/70 pt-4" data-testid="dish-dietary">
+            <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">{t("dish.dietary")}</h3>
+            <div className="flex flex-wrap gap-1.5">{d.dietary.map((x) => <Badge key={x} tone="outline">{lbl(DIETARY_TAG_LABELS, x, locale)}</Badge>)}</div>
+            <p className="mt-3 text-xs text-muted">{t("dish.dietaryNote")}</p>
+          </section>
         </Block>
       </div>
 
