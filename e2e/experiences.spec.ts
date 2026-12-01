@@ -44,6 +44,7 @@ test("S6-06: the public status feed says what Settings shows — one release sta
 test("Food navigation and passport are unchanged; all seven passports listed", async ({ page, isMobile }) => {
   await page.goto("/catalogue/");
   if (!isMobile) {
+    await page.getByTestId("menu-button").click(); // D144: desktop links live in the Menu
     const nav = page.getByRole("navigation", { name: "Main" });
     // D126: laptop widths show short labels with icons; each link keeps its full name for screen readers.
     const names = ["Food Map", "Discover", "What to eat", "Food Catalogue", "Nearby", "Food Passport", "Saved"];
