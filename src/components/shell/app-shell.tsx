@@ -134,13 +134,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       )}
 
-      {exp.id === "food" && (onMap || onDiscover) && (
+      {exp.id === "food" && onDiscover && (
         /* C5 (Sprint 5): the Atlas answers "where does this dish come from?"; today's meal has its own door. */
         <div className="z-30 border-b border-line/70 bg-ivory/95 px-4 py-2 md:px-6" data-testid="entry-near-bar">
           <div className="mx-auto max-w-lg lg:max-w-7xl"><NearMeEntry className="lg:max-w-md" /></div>
         </div>
       )}
-      <main className={cn("flex-1", fullBleed ? "min-h-0 pb-[calc(57px+env(safe-area-inset-bottom))] lg:pb-0" : "pb-24 lg:pb-12")}>{children}</main>
+      <main className={cn("relative flex-1", fullBleed ? "min-h-0 pb-[calc(57px+env(safe-area-inset-bottom))] lg:pb-0" : "pb-24 lg:pb-12")}>
+        {/* D131: on the Food Map, "Find food near me" floats over the map's top-left corner. */}
+        {exp.id === "food" && onMap && (
+          <div className="pointer-events-none absolute left-3 top-3 z-30 w-[min(20rem,calc(100%-4.5rem))]" data-testid="entry-near-bar">
+            <NearMeEntry className="pointer-events-auto shadow-[0_8px_24px_-10px_rgba(41,45,41,.45)]" />
+          </div>
+        )}
+        {children}
+      </main>
 
       <nav
         className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
