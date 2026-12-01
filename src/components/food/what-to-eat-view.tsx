@@ -7,7 +7,7 @@
  * temporary changes. When nothing matches, the page says which filters restrict the results.
  */
 import Link from "next/link";
-import { Bookmark, Check, Info, MapPin, RefreshCw, SlidersHorizontal, ThumbsDown } from "lucide-react";
+import { Bookmark, Check, Info, MapPin, RefreshCw, SlidersHorizontal, ThumbsDown, X } from "lucide-react";
 import { useMemo, useRef, useState } from "react";
 import { create } from "zustand";
 import { TASTES, type Taste } from "@/lib/data/schema";
@@ -74,7 +74,7 @@ const T = {
   dataNote: { en: "Data note: only {n} of {t} dishes in our catalogue are tagged {x}.", vi: "Lưu ý dữ liệu: chỉ {n}/{t} món trong danh mục được gắn nhãn {x}." },
   budgetNote: { en: "Few places have a recorded price yet, so budget is shown as unconfirmed instead of hiding dishes.", vi: "Ít quán có giá đã ghi nhận, nên ngân sách được ghi là chưa xác nhận thay vì ẩn món." },
   disclaimer: { en: "Suggestions use dish tags and HCMC places with a published source. Prices, opening hours, nutrition and allergens appear only when recorded — never assumed. Always check allergies with the venue.", vi: "Gợi ý dựa trên thành phần món và quán ở TP.HCM có nguồn. Giá, giờ mở cửa, dinh dưỡng và dị ứng chỉ hiện khi có dữ liệu — không phỏng đoán. Luôn hỏi quán về dị ứng." },
-  collections: { en: "Quick collections", vi: "Bộ sưu tập nhanh" }, modes: { en: "More ways to choose", vi: "Thêm cách chọn" }, filters: { en: "Filters", vi: "Bộ lọc" }, apply: { en: "Show suggestions", vi: "Xem gợi ý" },
+  collections: { en: "Quick collections", vi: "Bộ sưu tập nhanh" }, modes: { en: "More ways to choose", vi: "Thêm cách chọn" }, filters: { en: "Filters", vi: "Bộ lọc" }, showAll: { en: "Show all ({n})", vi: "Xem tất cả ({n})" }, showFewer: { en: "Show fewer", vi: "Thu gọn" }, removeFilter: { en: "Remove filter", vi: "Bỏ lọc" }, apply: { en: "Show suggestions", vi: "Xem gợi ý" },
 } as const;
 const t = (k: keyof typeof T, l: Lc, v: Record<string, string | number> = {}) => Object.entries(v).reduce<string>((s, [a, b]) => s.replace(`{${a}}`, String(b)), T[k][l]);
 
@@ -171,7 +171,9 @@ export function WhatToEatView() {
   const pickedRec = st.picked ? res.results.concat(res.alternatives).find((x) => x.dish.id === st.picked) ?? null : null;
   const [pickedState] = useState<Recommendation | null>(null);
   const picked = st.picked ? pickedRec ?? (pickedState?.dish.id === st.picked ? pickedState : null) : null;
-  const shown: Recommendation[] = picked ? [picked] : st.showAlt ? res.alternatives : res.results;
+  // D163: the first three matches; "Show all" lists every match with a place (top picks first).
+  const [showAll, setShowAll] = useState(false);
+  const shown: Recommendation[] = picked ? [picked] : showAll ? res.allPlaced : res.results.slice(0, 3);
 
   const toggle = <V extends string>(xs: V[], v: V) => (xs.includes(v) ? xs.filter((x) => x !== v) : [...xs, v]);
   const scrollToResults = () => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -181,6 +183,13 @@ export function WhatToEatView() {
     if (prefs.diet.includes(d)) setUi({ savedOff: toggle(st.savedOff, d), showAlt: false, picked: null });
     else set({ diet: toggle(f.diet, d) });
   };
+  const chips: { key: string; label: string; remove: () => void }[] = [
+    ...(f.meal !== "any" ? [{ key: "meal", label: MEAL_L[f.meal as Exclude<Meal, "any">][l], remove: () => set({ meal: "any", strictMeal: false }) }] : []),
+    ...(f.occasion !== "everyday" ? [{ key: "occasion", label: OCCASION_L[f.occasion][l], remove: () => set({ occasion: "everyday" }) }] : []),
+    ...(st.budgetId !== "any" ? [{ key: "budget", label: st.budgetId === "custom" ? `≤ ${st.customBudget ? vnd(st.customBudget) : t("custom", l)}` : BUDGET_PRESETS.find((b) => b.id === st.budgetId)?.label[l] ?? "", remove: () => setUi({ budgetId: "any", customBudget: null }) }] : []),
+    ...f.goals.map((g) => ({ key: `goal-${g}`, label: GOAL_L[g][l], remove: () => set({ goals: f.goals.filter((x) => x !== g) }) })),
+    ...filters.diet.map((d) => ({ key: `diet-${d}`, label: d === "vegetarian" ? (l === "vi" ? "Ăn chay" : "Vegetarian") : lbl(DIET_LABELS, d, l), remove: () => toggleDiet(d) })),
+  ];
   const activeBasic = [f.occasion !== "everyday" ? 1 : 0, st.budgetId !== "any" ? 1 : 0, f.goals.length, filters.diet.length].reduce((a, b) => a + b, 0);
   const advancedCount = [filters.allergens.length, f.excludeIngredients.trim() ? 1 : 0, f.tastes.length, f.proteins.length, f.cooking.length, f.portion ? 1 : 0, f.moreVeg ? 1 : 0, f.maxSpice < 3 ? 1 : 0,
     f.maxDistanceKm ? 1 : 0, f.openNow ? 1 : 0, f.service !== "any" ? 1 : 0, f.atmosphere.length, f.excludeRecentDays ? 1 : 0, f.newOnly ? 1 : 0, f.savedOnly ? 1 : 0, f.people > 1 ? 1 : 0].reduce((a, b) => a + b, 0);
@@ -244,6 +253,14 @@ export function WhatToEatView() {
               {activeBasic + advancedCount > 0 && <span className="rounded-full bg-forest px-1.5 text-[10px] text-ivory" data-testid="wte-filter-count">{activeBasic + advancedCount}</span>}
             </Button>
             {picked && <span className="font-display text-lg text-forest">{t("surprisePick", l)}</span>}
+            {/* D163: what you chose shows here as chips; tap one to remove it. */}
+            {chips.map((c) => (
+              <button key={c.key} type="button" onClick={() => { c.remove(); setShowAll(false); }} aria-label={`${t("removeFilter", l)}: ${c.label}`}
+                className="inline-flex h-8 items-center gap-1 rounded-full bg-sage-soft px-3 text-xs font-medium text-forest hover:bg-sage" data-testid={`wte-chip-${c.key}`}>
+                {c.label} <X className="size-3.5" aria-hidden />
+              </button>
+            ))}
+            {advancedCount > 0 && <button type="button" onClick={() => setOpen(true)} className="h-8 rounded-full border border-dashed border-line px-3 text-xs text-muted hover:text-forest" data-testid="wte-chip-more">+{advancedCount}</button>}
           </div>
           {filters.budgetMaxVnd !== null || filters.budgetMinVnd !== null ? <p className="mt-1 flex items-start gap-1 text-[11.5px] text-muted" data-testid="wte-budget-note"><Info className="mt-0.5 size-3.5 shrink-0" />{t("budgetNote", l)}</p> : null}
             {res.eligible === 0 ? (
@@ -254,13 +271,13 @@ export function WhatToEatView() {
                 {shown.length === 0
                   ? <p className="mt-2 rounded-2xl border border-dashed border-line bg-paper p-4 text-sm text-muted" data-testid="wte-no-placed">{t("noPlacedMatch", l)}</p>
                   : <div className="mt-3 grid gap-3 md:grid-cols-3" data-testid="wte-results">
-                      {shown.slice(0, 3).map((x) => <RecCard key={x.dish.id} rec={x} l={l} onNotInterested={() => setUi({ notInterested: [...st.notInterested, x.dish.id], picked: null })} />)}
+                      {shown.map((x) => <RecCard key={x.dish.id} rec={x} l={l} onNotInterested={() => setUi({ notInterested: [...st.notInterested, x.dish.id], picked: null })} />)}
                     </div>}
               </>
             )}
-          <div className="mt-3 flex flex-wrap gap-2">
+          <div className="mt-3 flex flex-wrap justify-center gap-2">
             {picked ? <Button variant="outline" size="sm" onClick={() => setUi({ picked: null })}>{t("back", l)}</Button>
-              : res.alternatives.length > 0 && <Button variant="outline" size="sm" onClick={() => setUi({ showAlt: !st.showAlt })} data-testid="wte-alternatives"><RefreshCw /> {st.showAlt ? t("back", l) : t("alternatives", l)}</Button>}
+              : res.allPlaced.length > 3 && <Button variant="outline" onClick={() => { setShowAll((v) => !v); if (showAll) scrollToResults(); }} aria-expanded={showAll} data-testid="wte-show-all">{showAll ? t("showFewer", l) : t("showAll", l, { n: res.allPlaced.length })}</Button>}
           </div>
           <p className="mt-3 text-[11px] text-muted" data-testid="wte-disclaimer">{t("disclaimer", l)}</p>
         </section>
@@ -339,7 +356,7 @@ export function WhatToEatView() {
         <div className="mt-4"><FilterDrawer defs={defs} testid="wte-filter-panel" /></div>
         <div className="sticky bottom-0 -mx-1 mt-4 flex gap-2 bg-ivory px-1 pb-1 pt-2">
           <Button variant="ghost" onClick={() => st.reset()} data-testid="wte-reset"><RefreshCw /> {t("reset", l)}</Button>
-          <Button className="flex-1" onClick={() => { setUi({ showAlt: false, picked: null }); setOpen(false); setTimeout(scrollToResults, 50); }} data-testid="wte-apply">{t("apply", l)} ({res.eligible})</Button>
+          <Button className="flex-1" onClick={() => { setUi({ showAlt: false, picked: null }); setShowAll(false); setOpen(false); setTimeout(scrollToResults, 50); }} data-testid="wte-apply">{t("apply", l)} ({res.eligible})</Button>
         </div>
       </Sheet>
     </div>

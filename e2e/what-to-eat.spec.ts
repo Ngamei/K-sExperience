@@ -180,15 +180,16 @@ test.describe("Hôm nay ăn gì?", () => {
 
   test("goals change the ranking (D158: no reasons shown); special dining shows only dishes with a listed place", async ({ page }) => {
     await page.goto("/what-to-eat/");
-    // D157: three cards show at a time — compare the top six (the three shown + "Show other suggestions")
+    // D157/D163: three cards show at a time — compare the top six from "Show all"
     const top6 = async () => {
       const shown = await cardIds(page);
-      await page.getByTestId("wte-alternatives").click();
-      await expect.poll(() => cardIds(page)).not.toEqual(shown);
-      const other = await cardIds(page);
-      await page.getByTestId("wte-alternatives").click();
+      await page.getByTestId("wte-show-all").click();
+      await expect.poll(async () => (await cardIds(page)).length).toBeGreaterThan(3);
+      const all = await cardIds(page);
+      expect(all.slice(0, 3)).toEqual(shown); // the top picks come first
+      await page.getByTestId("wte-show-all").click(); // "Show fewer"
       await expect.poll(() => cardIds(page)).toEqual(shown);
-      return [...shown, ...other];
+      return all.slice(0, 6);
     };
     const before = await top6();
     await openFilters(page);
@@ -204,7 +205,7 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("wte-no-place")).toHaveCount(0);
   });
 
-  test("D157: not-today removes a suggestion; other suggestions differ (no in-page surprise button)", async ({ page }) => {
+  test("D157/D163: not-today removes a suggestion; Show all lists every match with the first three on top (no in-page surprise button)", async ({ page }) => {
     await page.goto("/what-to-eat/");
     const top = await cardIds(page);
     await expect(page.getByTestId("wte-surprise")).toHaveCount(0); // D157: "Surprise me" lives only at the top (eat-surprise)
@@ -215,12 +216,17 @@ test.describe("Hôm nay ăn gì?", () => {
     const now = await placed();
     expect(now).not.toContain(first);
     expect(now.length).toBeLessThanOrEqual(3);
-    await page.getByTestId("wte-alternatives").click();
-    await expect.poll(placed).not.toEqual(now);
-    const alt = await placed();
-    expect(alt.some((x) => now.includes(x))).toBe(false);
-    expect(alt).not.toContain(first);
-    await page.getByTestId("wte-alternatives").click(); // "Back to top suggestions"
+    const showAll = page.getByTestId("wte-show-all");
+    await expect(showAll).toContainText(/Show all \(\d+\)/);
+    const total = Number((await showAll.textContent())!.match(/\((\d+)\)/)![1]);
+    await showAll.click();
+    await expect(results(page)).toHaveCount(total);
+    const all = await placed();
+    expect(all.slice(0, now.length)).toEqual(now);
+    expect(all).not.toContain(first);
+    expect(new Set(all).size).toBe(all.length);
+    await expect(page.getByTestId("wte-no-place")).toHaveCount(0); // every listed match has a place
+    await showAll.click(); // "Show fewer"
     await expect.poll(placed).toEqual(now);
   });
 
@@ -460,6 +466,23 @@ test.describe("Hôm nay ăn gì?", () => {
     await apply(page);
     await expect(page.getByTestId("wte-filter-count")).toHaveText("1");
     expect(await cards.count()).toBeLessThanOrEqual(3);
+  });
+
+  test("D163: chosen filters show as chips under Filters; tapping one removes it", async ({ page }) => {
+    await page.goto("/what-to-eat/");
+    await results(page).first().waitFor();
+    await openFilters(page);
+    await page.getByTestId("wte-occasion-office-lunch").click();
+    await page.getByTestId("wte-budget-u50").click();
+    await page.getByTestId("wte-diet-vegan").click();
+    await apply(page);
+    await expect(page.getByTestId("wte-chip-occasion")).toHaveText(/Office lunch/);
+    await expect(page.getByTestId("wte-chip-budget")).toHaveText(/Under 50k/);
+    await expect(page.getByTestId("wte-chip-diet-vegan")).toHaveText(/Vegan/);
+    await page.getByTestId("wte-chip-diet-vegan").click();
+    await expect(page.getByTestId("wte-chip-diet-vegan")).toHaveCount(0);
+    await openFilters(page);
+    await expect(page.getByTestId("wte-diet-vegan")).toHaveAttribute("aria-pressed", "false");
   });
 
   test("Vietnamese (D158: the card description is in Vietnamese)", async ({ page, request }) => {

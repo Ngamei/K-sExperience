@@ -391,7 +391,9 @@ export function recommend(dishes: Dish[], f: WhatToEatFilters, ctx: WteContext, 
   const withoutPlaces = diverse(unplaced, n);
   const alternatives = diverse(placed, n, new Set(top.map((x) => x.dish.id)));
   const establishments = new Set(placed.flatMap((x) => x.venues.map((v) => v.restaurant.id))).size;
-  return { results: top, withoutPlaces, alternatives, eligible: eligible.length, withVenue: placed.length, withoutVenue: unplaced.length, establishments };
+  // D163: every dish with a place, the top picks first (for "Show all").
+  const allPlaced = [...top, ...placed.filter((x) => !top.includes(x))];
+  return { results: top, allPlaced, withoutPlaces, alternatives, eligible: eligible.length, withVenue: placed.length, withoutVenue: unplaced.length, establishments };
 }
 
 /** "Surprise me": a weighted random pick among eligible dishes, avoiding `exclude` when possible (rand injectable). */
