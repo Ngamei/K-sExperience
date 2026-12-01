@@ -7625,6 +7625,30 @@
     },
     {
       "dishId": "banh-canh-cua",
+      "restaurantId": "banh-canh-cua-442-1942-huynh-tan-phat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody listing “Bánh Canh Cua 442” (open listing, checked 2026-12-01) at 1942 Huỳnh Tấn Phát, Xã Phú Xuân, Huyện Nhà Bè, TP. HCM; the venue's name states bánh canh cua.",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-442"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "banh-canh-cua",
+      "restaurantId": "banh-canh-cua-katy-165-rung-sac",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Foody listing “Bánh Canh Cua Katy” (open listing, checked 2026-12-01) at 165 Rừng Sác, Huyện Cần Giờ, TP. HCM; the venue's name states bánh canh cua.",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-katy"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "banh-canh-cua",
       "restaurantId": "quan-duong-24-banh-canh-cua-20-duong-so-24",
       "status": "source-listed",
       "isSample": false,

@@ -18,7 +18,8 @@
 ## Data flow (local mode)
 ```
 data/source/*  ──scripts/build-geo.ts──▶ data/{provinces,regions}.json, data/vietnam.geojson,
-                                        data/hcmc-boundary.geojson, public/geo/*.json (simplified)
+                                        data/hcmc-boundary.geojson (from the ADM2 district subset, D154),
+                                        public/geo/*.json (simplified)
 data/source/seed-catalogue.json ──scripts/import-catalogue.ts (src/lib/data/importer.ts)──▶ data/vietnamese-dishes.json
 data/*.json + data/samples/*.json ──src/lib/data/catalogue.ts──▶ /data/food.json (static route, prerendered)
                                                                └─▶ FoodDataProvider (client, TanStack Query)

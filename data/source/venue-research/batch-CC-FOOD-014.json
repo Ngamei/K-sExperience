@@ -3083,8 +3083,7 @@
       "note": "Source address: 1942 Huỳnh Tấn Phát, Xã Phú Xuân, Huyện Nhà Bè, TP. HCM · Coordinates: the Foody listing's own map pin (itemprop latitude/longitude), not geocoded. · Former area: Nhà Bè",
       "coordinatePrecision": "exact",
       "coordinateSource": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-442",
-      "id": "banh-canh-cua-442-1942-huynh-tan-phat",
-      "excluded": "intake CC-FOOD-014: coordinates are outside Ho Chi Minh City"
+      "id": "banh-canh-cua-442-1942-huynh-tan-phat"
     },
     {
       "name": "Bánh Canh Cua Katy",
@@ -3105,8 +3104,7 @@
       "note": "Source address: 165 Rừng Sác, Huyện Cần Giờ, TP. HCM · Former area: Cần Giờ · Coordinates: the Foody listing's own map pin (itemprop latitude/longitude), not geocoded.",
       "coordinatePrecision": "exact",
       "coordinateSource": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-katy",
-      "id": "banh-canh-cua-katy-165-rung-sac",
-      "excluded": "intake CC-FOOD-014: coordinates are outside Ho Chi Minh City"
+      "id": "banh-canh-cua-katy-165-rung-sac"
     },
     {
       "name": "Quán Đường 24 - Bánh Canh Cua",

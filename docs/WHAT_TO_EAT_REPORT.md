@@ -29,11 +29,11 @@ Dishes recommendable with at least one real HCMC venue: **127 / 188**. All 188 d
 
 | Attribute | Known | Coverage |
 | --- | ---: | ---: |
-| Price range | 22 / 897 | 2% |
-| Opening hours | 292 / 897 | 33% |
-| Delivery links | 0 / 897 | 0% |
-| Dining attributes (atmosphere, occasions) | 0 / 897 | 0% |
-| Dish price at venue (link) | 27 / 919 | 3% |
+| Price range | 22 / 899 | 2% |
+| Opening hours | 292 / 899 | 32% |
+| Delivery links | 0 / 899 | 0% |
+| Dining attributes (atmosphere, occasions) | 0 / 899 | 0% |
+| Dish price at venue (link) | 27 / 921 | 3% |
 
 Unknown venue values never exclude a dish: budget, open-now, delivery and atmosphere filters add a caution instead.
 

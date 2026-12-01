@@ -29718,6 +29718,62 @@
       "lastVerified": "2026-12-01"
     },
     {
+      "id": "banh-canh-cua-442-1942-huynh-tan-phat",
+      "name": "Bánh Canh Cua 442",
+      "isSample": false,
+      "address": "1942 Huỳnh Tấn Phát, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.741449,
+        10.690829
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Canh%20Cua%20442%2C%201942%20Hu%E1%BB%B3nh%20T%E1%BA%A5n%20Ph%C3%A1t%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-442",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "id": "banh-canh-cua-katy-165-rung-sac",
+      "name": "Bánh Canh Cua Katy",
+      "isSample": false,
+      "address": "165 Rừng Sác, TP. Hồ Chí Minh",
+      "neighbourhood": "TP. Hồ Chí Minh",
+      "coordinates": [
+        106.78051,
+        10.658352
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Canh%20Cua%20Katy%2C%20165%20R%E1%BB%ABng%20S%C3%A1c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-katy",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01"
+    },
+    {
       "id": "quan-duong-24-banh-canh-cua-20-duong-so-24",
       "name": "Quán Đường 24 - Bánh Canh Cua",
       "isSample": false,

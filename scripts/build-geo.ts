@@ -145,7 +145,8 @@ const archipelagoRecords = archipelagos.map((a) => {
 const out = (rel: string, data: unknown) => {
   const file = path.join(root, rel);
   mkdirSync(path.dirname(file), { recursive: true });
-  writeFileSync(file, JSON.stringify(data, null, rel.startsWith("public") ? 0 : 2) + "\n");
+  // The district-level HCMC boundary is large (~1.4 MB): written compact, like the browser files.
+  writeFileSync(file, JSON.stringify(data, null, rel.startsWith("public") || rel === "data/hcmc-boundary.geojson" ? 0 : 2) + "\n");
 };
 
 const meta = {
@@ -171,12 +172,26 @@ out("data/provinces.json", {
   archipelagos: archipelagoRecords,
 });
 
-// HCMC current (2025) boundary = former HCMC + Bình Dương + Bà Rịa–Vũng Tàu
+// HCMC current (2025) boundary = former HCMC + Bình Dương + Bà Rịa–Vũng Tàu, built from the district (ADM2)
+// layer: the ADM1 outline above is too coarse here (it cut off the Nhà Bè riverside and southern Cần Giờ, D154).
 const hcmcIds = provinces.filter((p) => p.current.id === "ho-chi-minh").map((p) => p.id);
+const adm2 = JSON.parse(readFileSync(path.join(root, "data/source/geoBoundaries-VNM-ADM2-HCMC.geojson"), "utf8"));
+const adm2Provinces = new Set((adm2.features as Feature[]).map((f) => String(f.properties.province)));
+if (hcmcIds.some((id) => !adm2Provinces.has(id)) || adm2Provinces.size !== hcmcIds.length)
+  throw new Error(`ADM2 HCMC districts cover ${[...adm2Provinces].join(", ")}, expected ${hcmcIds.join(", ")}`);
 const hcmc = {
   type: "FeatureCollection",
-  metadata: { ...meta, note: `Union of historical units ${hcmcIds.join(", ")} (HCMC since 1 July 2025).` },
-  features: features.filter((f) => hcmcIds.includes(String(f.properties.id))),
+  metadata: {
+    source: adm2.metadata.source,
+    license: adm2.metadata.boundaryLicense,
+    attribution: adm2.metadata.attribution,
+    note: `Union of the ${adm2.features.length} districts (geoBoundaries VNM ADM2, 2020) of historical units ${hcmcIds.join(", ")} (HCMC since 1 July 2025).`,
+  },
+  features: (adm2.features as Feature[]).map((f) => ({
+    type: "Feature",
+    properties: { name: f.properties.shapeName, province: f.properties.province },
+    geometry: f.geometry,
+  })),
 };
 out("data/hcmc-boundary.geojson", hcmc);
 
@@ -188,6 +203,7 @@ run(["data/vietnam.geojson", "-simplify", "40%", "keep-shapes", "-o", "public/ge
 run(["data/vietnam.geojson", "-filter", "kind === 'province'", "-dissolve", "regionId", "-simplify", "30%", "keep-shapes", "-o", "public/geo/regions.json", "precision=0.0005", "format=geojson"]);
 // Tiny geometry for static per-dish origin locator SVGs (rendered into every dish page).
 run(["data/vietnam.geojson", "-simplify", "6%", "keep-shapes", "-o", "public/geo/vietnam-locator.json", "precision=0.01", "format=geojson"]);
-run(["data/hcmc-boundary.geojson", "-dissolve", "-simplify", "60%", "-o", "public/geo/hcmc.json", "precision=0.0002", "format=geojson"]);
+// Outline only (venue checks use the full data/hcmc-boundary.geojson); 4% of the district vertices ≈ 10 KB.
+run(["data/hcmc-boundary.geojson", "-dissolve", "-simplify", "4%", "keep-shapes", "-o", "public/geo/hcmc.json", "precision=0.0002", "format=geojson"]);
 
 console.log(`✓ ${provinces.length} provinces, ${archipelagoRecords.length} archipelagos, ${REGIONS.length} regions written.`);

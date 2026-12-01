@@ -1590,12 +1590,12 @@
         "https://www.foody.vn/ho-chi-minh/banh-canh-cua-binh-hung-banh-canh-cua-duong-so-1",
         "https://www.foody.vn/ho-chi-minh/banh-canh-cua-991"
       ],
-      "importStatus": "imported 2026-12-01 (72 venues)",
+      "importStatus": "imported 2026-12-01 (74 venues)",
       "validation": {
         "at": "2026-12-01",
-        "accepted": 72,
-        "rejected": 16,
-        "warnings": 1,
+        "accepted": 74,
+        "rejected": 14,
+        "warnings": 2,
         "report": "research-exchange/reports/CC-FOOD-014.md"
       },
       "updatedAt": "2026-12-01"

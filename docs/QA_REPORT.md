@@ -1,5 +1,17 @@
 # QA report
 
+## HCMC boundary from districts — D154; D152/D153 approved (2026-12-01, branch `ccr-c7f17011-pwjj0v`, `main` @ `8b8a420`)
+
+| Check | Result |
+| --- | --- |
+| Boundary | `npm run data:geo`: only `data/hcmc-boundary.geojson` (41 ADM2 districts, 1.34 MB compact) and `public/geo/hcmc.json` (4%, 9.7 KB) change; provinces/regions/vietnam files byte-identical |
+| Existing establishments | 957 (food 897 + modules + samples) all inside the new boundary (point-in-polygon check before the switch); `data:validate` integration tests ✓ |
+| Previously rejected | Bánh Canh Cua 442 (Nhà Bè, 10.6908, 106.7414) and Katy (Cần Giờ, 10.6584, 106.7805) now inside → CC-FOOD-014 re-applied: 74 accepted / 14 rejected |
+| Data | 188 dishes, 899 restaurants, 921 links (`supabase/seed.sql`) |
+| `npm run qa` | exit 0 — typecheck ✓ · lint ✓ · 45 files / 310 tests ✓ · build ✓ · e2e 184 ✓ · e2e-auth 86 ✓ · e2e-modules 70 ✓ |
+
+Known issue: `npm run db:pull` not run (no Supabase public keys in this container) — run before merging (D112).
+
 ## Bánh canh cua (D152) + vegetarian dishes and venues (D153) (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `8b8a420`)
 
 Data-only change through the intake (`npm run intake`, dry run then `--apply`): CC-CAT-002, CC-CAT-003, CC-FOOD-014, CC-FOOD-015, CC-FOOD-016; all generators re-run (`db:seed-sql`, `data:report`, `data:coverage`, `data:experiences`, `data:what-to-eat`, `exchange:export`, `data:food-coverage`, `data:gaps`, `data:gmaps-sessions`, `data:neighbourhoods`, `data:pilot`, `data:profile-completeness`).
@@ -11,7 +23,7 @@ Data-only change through the intake (`npm run intake`, dry run then `--apply`): 
 | `npm run qa` | typecheck ✓ · lint ✓ · unit+integration 45 files / 310 tests ✓ · build ✓ · e2e 184 ✓ · e2e-auth 86 ✓ · e2e-modules 69 ✓ / 1 ✘ (`cache.spec.ts:13` desktop, 1 min timeout; same test passed on mobile in 2 s) |
 | Flake check | `npx playwright test -c playwright.modules.config.ts e2e-modules/cache.spec.ts --repeat-each 3` → 6/6 passed (2.1–2.2 s each) |
 
-Known issues: Nhà Bè and Cần Giờ venues are rejected as outside `data/hcmc-boundary.geojson` (coarse source, see IMPLEMENTATION_PLAN); 3 Foody listing pins await PO confirmation (D152); `npm run db:pull` not run (no Supabase public keys in this container).
+Known issues (both resolved later the same day, see the D154 entry above): Nhà Bè and Cần Giờ venues rejected by the coarse boundary; Foody listing pins awaiting PO confirmation. `npm run db:pull` not run (no Supabase public keys in this container).
 
 ## Admin portal reflects the live situation + PO browser QA fixes (2026-12-01, branch `claude/loving-bohr-8an5xz` from `main` @ `c61fdf4`)
 
