@@ -39,7 +39,7 @@ test("dish page: copy dish name and browse more dishes from its origin province"
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
   await page.goto("/dishes/bun-bo-hue/");
   await page.getByTestId("copy-dish-name").click();
-  await expect(page.getByTestId("copy-dish-name")).toContainText("Copied");
+  await expect(page.getByTestId("copy-dish-name")).toHaveAttribute("aria-label", "Copied"); // D138: icon next to the title
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe("Bún bò Huế");
   await page.getByTestId("more-from-origin").click();
   await expect(page).toHaveURL(/\/catalogue\/$/);

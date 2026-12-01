@@ -108,7 +108,22 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
                 <Badge tone="outline">{lbl(DISH_TYPE_LABELS, d.dishType, locale)}</Badge>
                 {d.regionIds.map((r) => <Badge key={r} tone="forest">{regionById.get(r)?.nameVi}</Badge>)}
               </div>
-              <h1 className="font-display text-4xl leading-[1.05] text-charcoal md:text-5xl" data-testid="dish-title">{d.nameVi}</h1>
+              {/* D138: copy the Vietnamese name with a small icon next to it (no separate button). */}
+              <div className="flex items-start gap-2">
+                <h1 className="font-display text-4xl leading-[1.05] text-charcoal md:text-5xl" data-testid="dish-title">{d.nameVi}</h1>
+                <button
+                  type="button"
+                  onClick={async () => {
+                    try { await navigator.clipboard.writeText(d.nameVi); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { /* clipboard unavailable */ }
+                  }}
+                  className="mt-1.5 grid size-8 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-ivory-deep hover:text-forest md:mt-2.5"
+                  aria-label={copied ? t("dish.copied") : t("dish.copyName")}
+                  title={copied ? t("dish.copied") : t("dish.copyName")}
+                  data-testid="copy-dish-name"
+                >
+                  {copied ? <Check className="size-4 text-forest" /> : <Copy className="size-4" />}
+                </button>
+              </div>
               <p className="mt-1 text-lg text-muted">{d.nameEn}</p>
               {d.altNames.length > 0 && <p className="mt-1 text-sm text-muted">{d.altNames.join(" · ")}</p>}
             </div>
@@ -123,15 +138,6 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
             </Button>
             <ShareButton title={`${d.nameVi} · ${d.nameEn}`} testid="share-dish" />
             {/* D127: quick actions sit with Save / Mark as tried / Share. */}
-            <Button
-              variant="outline"
-              onClick={async () => {
-                try { await navigator.clipboard.writeText(d.nameVi); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { /* clipboard unavailable */ }
-              }}
-              data-testid="copy-dish-name"
-            >
-              {copied ? <Check className="text-forest" /> : <Copy />} {copied ? t("dish.copied") : t("dish.copyName")}
-            </Button>
             {(() => {
               const o = d.origins.find((x) => x.role === "primary" && x.provinceId) ?? d.origins.find((x) => x.provinceId);
               const place = o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
