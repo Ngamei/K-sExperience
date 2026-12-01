@@ -19,7 +19,7 @@ test.describe("Hôm nay ăn gì?", () => {
   test("guest: nav entry, default lunch suggestions with reasons, primary action scrolls to results", async ({ page, isMobile }) => {
     await page.goto("/discover/");
     if (isMobile) await page.getByRole("link", { name: /Eat today/ }).first().click();
-    else { await page.getByTestId("menu-button").click(); await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "What to eat" }).click(); }
+    else await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "What to eat" }).click();
     await expect(page).toHaveURL(/\/what-to-eat\/$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hôm nay ăn gì?");
     await expect(page.getByTestId("wte-meal-lunch")).toHaveAttribute("aria-pressed", "true");
@@ -293,7 +293,6 @@ test.describe("Hôm nay ăn gì?", () => {
     const before = await km();
     await page.getByTestId("wte-origin-input").selectOption("thao-dien");
     await expect.poll(km).not.toBe(before);
-    if (await page.getByTestId("menu-button").isVisible()) await page.getByTestId("menu-button").click(); // D144
     await page.getByRole("link", { name: /Nearby/ }).first().click();
     await expect(page.getByTestId("nearby-origin-input").locator("option:checked")).toHaveText("Thảo Điền");
     expect(asked, "no GPS request without choosing My location").toBe(false);

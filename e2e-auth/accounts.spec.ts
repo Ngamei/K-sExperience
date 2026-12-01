@@ -57,11 +57,8 @@ const triedCount = async (page: Page) => Number((await page.getByTestId("passpor
 
 test.beforeEach(async () => { await fetch(`${MOCK}/__fail?on=0`); await fetch(`${MOCK}/__delay?ms=0`); });
 
-const openPassportFromNav = async (page: Page, isMobile: boolean) => {
-  if (isMobile) return page.getByTestId("tab-passport").click();
-  await page.getByTestId("menu-button").click(); // D144: desktop links live in the Menu
-  return page.getByTestId("nav-passport").click();
-};
+const openPassportFromNav = async (page: Page, isMobile: boolean) =>
+  (isMobile ? page.getByTestId("tab-passport") : page.getByTestId("nav-passport")).click();
 const gate = (page: Page) => page.getByTestId("auth-dialog");
 
 test("guests browse freely; Passport asks to sign in and cancelling returns to where they were", async ({ page, isMobile }) => {

@@ -1,10 +1,10 @@
 "use client";
 import Link from "next/link";
 import { NearMeEntry } from "./entry-points";
-import { useEffect, useRef, useState } from "react";
+import { useEffect } from "react";
 import { recordPath } from "@/lib/nav-history";
 import { usePathname } from "next/navigation";
-import { ChevronDown, Menu as MenuIcon, Settings } from "lucide-react";
+import { Settings } from "lucide-react";
 import { getExperience, loc, moduleForPath, navFor, themeVars } from "@/experiences/registry";
 import { useT } from "@/lib/i18n/use-t";
 import { useShowSamples, useUser } from "@/lib/store/user";
@@ -54,15 +54,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   useEffect(() => { applyTheme(exp.id); }, [exp.id]);
   const onMap = path === "/" || path.startsWith("/explore") || (mod ? norm(path) === mod.routes.map : false);
   const onDiscover = norm(path).startsWith(norm(exp.routes.discover));
-  const [menuOpen, setMenuOpen] = useState(false);
-  const menuRef = useRef<HTMLElement>(null);
-  useEffect(() => { setMenuOpen(false); }, [path]); // eslint-disable-line react-hooks/set-state-in-effect -- close the menu after navigating
-  useEffect(() => {
-    if (!menuOpen) return;
-    const close = (e: MouseEvent) => { if (!menuRef.current?.contains(e.target as Node)) setMenuOpen(false); };
-    document.addEventListener("mousedown", close);
-    return () => document.removeEventListener("mousedown", close);
-  }, [menuOpen]);
   const fullBleed = path === "/" || path.startsWith("/explore") || path.startsWith("/nearby") || path.startsWith("/watch") ||
     Boolean(mod && (norm(path) === mod.routes.map || norm(path).startsWith(mod.routes.nearby))); // module establishment maps
 
@@ -76,43 +67,29 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               {loc(exp.name, locale)}
             </span>
           </Link>
-          {/* D144: desktop navigation is one Menu button (current page shown) that opens the full list — kept compact
-              until the PO settles the final menu. Phones keep the bottom tab bar. */}
-          <nav className="relative ml-2 hidden lg:block xl:ml-4" aria-label="Main" ref={menuRef}
-            onKeyDown={(e) => { if (e.key === "Escape") setMenuOpen(false); }}>
-            {(() => {
-              const cur = nav.find((n) => isActive(path, n.href, exp.basePath));
-              const CurIcon = cur ? NAV_ICONS[cur.icon] : null;
+          <nav className="ml-2 hidden items-center gap-0.5 lg:flex xl:ml-6 xl:gap-1" aria-label="Main">
+            {nav.map((n) => {
+              const Icon = NAV_ICONS[n.icon];
+              const active = isActive(path, n.href, exp.basePath);
               return (
-                <button type="button" onClick={() => setMenuOpen((o) => !o)} aria-expanded={menuOpen} aria-controls="main-menu" data-testid="menu-button"
-                  className={cn("inline-flex h-9 items-center gap-2 rounded-full border px-3 text-sm transition-colors", menuOpen ? "border-forest/50 bg-sage-soft text-forest" : "border-line bg-paper text-charcoal hover:border-forest/40")}>
-                  <MenuIcon className="size-4" aria-hidden />
-                  <span className="font-medium">{locale === "vi" ? "Menu" : "Menu"}</span>
-                  {cur && <span className="inline-flex items-center gap-1 border-l border-line pl-2 text-charcoal/70">{CurIcon && <CurIcon className="size-3.5" aria-hidden />}{loc(cur.label, locale)}</span>}
-                  <ChevronDown className={cn("size-4 transition-transform", menuOpen && "rotate-180")} aria-hidden />
-                </button>
+                <Link
+                  key={n.slot}
+                  href={n.href}
+                  className={cn(
+                    "inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-1.5 text-sm transition-colors xl:px-3",
+                    active ? "bg-sage-soft font-medium text-forest" : "text-charcoal/80 hover:bg-ivory-deep",
+                  )}
+                  data-testid={`nav-${n.slot}`}
+                  aria-label={loc(n.label, locale)}
+                  aria-current={active ? "page" : undefined}
+                >
+                  {Icon && <Icon className={cn("size-4 shrink-0", active ? "text-forest" : "text-charcoal/60")} aria-hidden />}
+                  {/* Full label on wide screens; the short label (as on the phone bar) on laptop widths so it fits in one line. */}
+                  <span className="hidden min-[1440px]:inline">{loc(n.label, locale)}</span>
+                  <span className="min-[1440px]:hidden" title={loc(n.label, locale)}>{n.slot === "map" ? (locale === "vi" ? "Bản đồ" : "Map") : loc(n.short, locale)}</span>
+                </Link>
               );
-            })()}
-            <div id="main-menu" hidden={!menuOpen} className="absolute left-0 top-11 z-50 w-72 rounded-2xl border border-line bg-paper p-1.5 shadow-[0_16px_40px_-16px_rgba(41,45,41,.35)]" data-testid="main-menu">
-              {nav.map((n) => {
-                const Icon = NAV_ICONS[n.icon];
-                const active = isActive(path, n.href, exp.basePath);
-                return (
-                  <Link
-                    key={n.slot}
-                    href={n.href}
-                    onClick={() => setMenuOpen(false)}
-                    className={cn("flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm transition-colors", active ? "bg-sage-soft font-medium text-forest" : "text-charcoal hover:bg-ivory-deep")}
-                    data-testid={`nav-${n.slot}`}
-                    aria-label={loc(n.label, locale)}
-                    aria-current={active ? "page" : undefined}
-                  >
-                    {Icon && <Icon className={cn("size-4 shrink-0", active ? "text-forest" : "text-charcoal/60")} aria-hidden />}
-                    {loc(n.label, locale)}
-                  </Link>
-                );
-              })}
-            </div>
+            })}
           </nav>
           <div className="ml-auto flex items-center gap-1">
             <div className="flex h-8 items-center rounded-full border border-line p-0.5 text-xs font-semibold" role="group" aria-label="Language" data-testid="lang-toggle">
