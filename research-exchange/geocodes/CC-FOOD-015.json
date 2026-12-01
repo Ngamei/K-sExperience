@@ -1,0 +1,381 @@
+{
+  "at": "2026-12-01T15:21:56.782Z",
+  "pins": {
+    "Cơm Chay Ngọc Ý|117 Điện Biên Phủ|Bình Thạnh": {
+      "lon": 106.714644,
+      "lat": 10.801091,
+      "precision": "street",
+      "ward": "Phường Thạnh Mỹ Tây",
+      "displayName": "Điện Biên Phủ, Khu phố 37, Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh, 72331, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Chay Thiện Tâm 2|180 Ung Văn Khiêm|Bình Thạnh": {
+      "lon": 106.723376,
+      "lat": 10.800794,
+      "precision": "street",
+      "ward": "Phường Thạnh Mỹ Tây",
+      "displayName": "Ung Văn Khiêm, Khu phố 31, Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh, 72331, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm chay An Nhiên|673 Xô Viết Nghệ Tĩnh|Bình Thạnh": {
+      "lon": 106.70699,
+      "lat": 10.792469,
+      "precision": "street",
+      "ward": "Phường Gia Định",
+      "displayName": "Xô Viết Nghệ Tĩnh, Khu phố 55, Phường Gia Định, Thành phố Hồ Chí Minh, 72330, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Chay Viên Dung|14 Đặng Văn Bi|Thủ Đức": {
+      "lon": 106.758793,
+      "lat": 10.849378,
+      "precision": "street",
+      "ward": "Phường Thủ Đức",
+      "displayName": "Đặng Văn Bi, Khu phố 18, Phường Thủ Đức, Thành phố Hồ Chí Minh, 71319, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Phương Mai Chay Quán|86F Võ Thị Sáu|Quận 1": {
+      "lon": 106.686129,
+      "lat": 10.782004,
+      "precision": "street",
+      "ward": "Phường Xuân Hòa",
+      "displayName": "Võ Thị Sáu, Khu phố 6, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Nhà Hàng Chay Bếp Xanh An Duyên|10 Nguyễn Tri Phương|Quận 5": {
+      "lon": 106.669599,
+      "lat": 10.751281,
+      "precision": "exact",
+      "ward": "Phường An Đông",
+      "displayName": "An Duyên, 10-12, Nguyễn Tri Phương, Khu phố 2, Phường An Đông, Thành phố Hồ Chí Minh, 72721, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Veggie Saigon|35 Nguyễn Văn Tráng|Quận 1": {
+      "lon": 106.691699,
+      "lat": 10.770861,
+      "precision": "street",
+      "ward": "Phường Bến Thành",
+      "displayName": "Nguyễn Văn Tráng, Khu phố 5, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm chay Hương Trần|266 Lê Hồng Phong|": {
+      "lon": 107.083343,
+      "lat": 10.355737,
+      "precision": "exact",
+      "ward": "Phường Vũng Tàu",
+      "displayName": "Auto Care 266, 266, Lê Hồng Phong, Khu phố 28, Phường Vũng Tàu, Thành phố Hồ Chí Minh, 78860, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Ẩm Thực Chay Bát Nhã|113 Đào Duy Từ|Quận 10": {
+      "lon": 106.663329,
+      "lat": 10.759691,
+      "precision": "street",
+      "ward": "Phường Diên Hồng",
+      "displayName": "Đào Duy Từ, Khu phố 18, Phường Diên Hồng, Thành phố Hồ Chí Minh, 72521, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Nhà Hàng Chay Sân Mây|771 Lê Hồng Phong|Quận 10": {
+      "lon": 106.678538,
+      "lat": 10.755977,
+      "precision": "street",
+      "ward": "Phường Chợ Quán",
+      "displayName": "Lê Hồng Phong, Khu phố 12, Phường Chợ Quán, Thành phố Hồ Chí Minh, 72722, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Chay Diệu Lan|11A Hoà Hưng|Quận 10": {
+      "lon": 106.676672,
+      "lat": 10.779913,
+      "precision": "exact",
+      "ward": "Phường Hòa Hưng",
+      "displayName": "Hừng Hoa Beer & Cinema, 11a, Hòa Hưng, Khu phố 4, Phường Hòa Hưng, Thành phố Hồ Chí Minh, 72523, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Chay Tuệ Tâm|40 Đường 46|Quận 4": {
+      "lon": 106.710028,
+      "lat": 10.736221,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Đường Số 46, Khu phố 28, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Chay Nhân Tâm|65 Tôn Đản|Quận 4": {
+      "lon": 106.70789,
+      "lat": 10.761795,
+      "precision": "street",
+      "ward": "Phường Xóm Chiếu",
+      "displayName": "Tôn Đản, Khu phố 6, Phường Xóm Chiếu, Thành phố Hồ Chí Minh, 72823, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm chay Nguyên Hậu|322 Đoàn Văn Bơ|Quận 4": {
+      "lon": 106.714432,
+      "lat": 10.756877,
+      "precision": "street",
+      "ward": "Phường Xóm Chiếu",
+      "displayName": "Đoàn Văn Bơ, Phường Xóm Chiếu, Thành phố Hồ Chí Minh, 72823, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Chay Minh Lộc|31B Tôn Thất Thuyết|Quận 4": {
+      "lon": 106.706575,
+      "lat": 10.753283,
+      "precision": "street",
+      "ward": "Phường Khánh Hội",
+      "displayName": "Tôn Thất Thuyết, Khu phố 16, Phường Khánh Hội, Thành phố Hồ Chí Minh, 72822, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bongensai Vegetarian and Tea|49 Nguyễn Đăng Giai|Thủ Đức": {
+      "failed": true,
+      "reason": "not found"
+    },
+    "Cơm chay Thanh Trai|479 Nguyễn Thị Định|Thủ Đức": {
+      "lon": 106.777051,
+      "lat": 10.816712,
+      "precision": "street",
+      "ward": "Phường Phước Long",
+      "displayName": "Nguyễn Đình Thi, Khu phố 48, Phường Phước Long, Thành phố Hồ Chí Minh, 71321, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm chay Diệu Giác|177 Trần Não|Thủ Đức": {
+      "failed": true,
+      "reason": "not found"
+    },
+    "Cơm Chay Tịnh Độ|140 Võ Duy Ninh|Bình Thạnh": {
+      "lon": 106.716356,
+      "lat": 10.791903,
+      "precision": "street",
+      "ward": "Phường Thạnh Mỹ Tây",
+      "displayName": "Võ Duy Ninh, Khu phố 18, Phường Thạnh Mỹ Tây, Thành phố Hồ Chí Minh, 72331, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Nhà hàng Chay An Nhiên|126 Nguyễn Văn Thủ|Quận 1": {
+      "lon": 106.701032,
+      "lat": 10.792089,
+      "precision": "street",
+      "ward": "Phường Tân Định",
+      "displayName": "Nguyễn Văn Thủ, Khu phố 13, Phường Tân Định, Thành phố Hồ Chí Minh, 71008, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Lẩu chay Tâm Diệu|76 Đường 16|Thủ Đức": {
+      "lon": 106.781722,
+      "lat": 10.817101,
+      "precision": "street",
+      "ward": "Phường Phước Long",
+      "displayName": "Đường 16, KDC KHANG ĐIỀN, Phường Phước Long, Thành phố Hồ Chí Minh, 71321, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Chay Kỳ Duyên|120 Tô Ngọc Vân|Thủ Đức": {
+      "lon": 106.743149,
+      "lat": 10.862778,
+      "precision": "street",
+      "ward": "Phường Tam Bình",
+      "displayName": "Tô Ngọc Vân, Khu phố 34, Phường Tam Bình, Thành phố Hồ Chí Minh, 71312, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán chay Tiên Xuân|36 Đường Số 16|Thủ Đức": {
+      "lon": 106.782199,
+      "lat": 10.861114,
+      "precision": "street",
+      "ward": "Phường Linh Xuân",
+      "displayName": "Đường số 16, Khu phố 12, Phường Linh Xuân, Thành phố Hồ Chí Minh, 71309, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Chay Minh Thiện - 504 Tô Ký|504 Tô ký|Quận 12": {
+      "lon": 106.618445,
+      "lat": 10.862019,
+      "precision": "street",
+      "ward": "Phường Trung Mỹ Tây",
+      "displayName": "Hẻm 470 Tô Ký, Khu phố 13, Phường Trung Mỹ Tây, Thành phố Hồ Chí Minh, 71716, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Chay Thiện Nhẫn|63 Dương Thị Mười|Quận 12": {
+      "lon": 106.634675,
+      "lat": 10.865803,
+      "precision": "street",
+      "ward": "Phường Tân Thới Hiệp",
+      "displayName": "Dương Thị Mười, Khu phố 6, Phường Tân Thới Hiệp, Thành phố Hồ Chí Minh, 71507, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Cơm Chay Thiên Nhiên 13000|169 Nguyễn Thị Kiểu|Quận 12": {
+      "lon": 106.646125,
+      "lat": 10.86715,
+      "precision": "street",
+      "ward": "Phường Tân Thới Hiệp",
+      "displayName": "Nguyễn Thị Kiểu, Khu phố 9, Phường Tân Thới Hiệp, Thành phố Hồ Chí Minh, 71511, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán cơm chay Cư Sĩ|2797 QL1A|Quận 12": {
+      "failed": true,
+      "reason": "not found"
+    },
+    "Cơm tấm chay An Đông|228 Hậu Giang|Quận 6": {
+      "lon": 106.641027,
+      "lat": 10.749969,
+      "precision": "exact",
+      "ward": "Phường Bình Tây",
+      "displayName": "Chùa Phước Long, 228, Hậu Giang, Khu phố 10, Phường Bình Tây, Thành phố Hồ Chí Minh, 73121, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán chay Số 12|12 Bình Tiên|Quận 6": {
+      "lon": 106.64346,
+      "lat": 10.741566,
+      "precision": "street",
+      "ward": "Phường Bình Tiên",
+      "displayName": "Bình Tiên, Khu phố 10, Phường Bình Tiên, Thành phố Hồ Chí Minh, 73120, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Chay Thảo|30/11 Nguyễn Đình Chi|Quận 6": {
+      "lon": 106.641498,
+      "lat": 10.750868,
+      "precision": "street",
+      "ward": "Phường Bình Tây",
+      "displayName": "Hẻm 30 Nguyễn Đình Chi, Khu phố 10, Phường Bình Tây, Thành phố Hồ Chí Minh, 73121, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Cơm Chay Hòa Hảo|154 Phạm Hùng|Quận 8": {
+      "lon": 106.671076,
+      "lat": 10.737084,
+      "precision": "street",
+      "ward": "Phường Chánh Hưng",
+      "displayName": "Phạm Hùng, Khu phố 46, Phường Chánh Hưng, Thành phố Hồ Chí Minh, 73023, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Chay Diệu Hiền|133 Bông Sao|Quận 8": {
+      "lon": 106.66301,
+      "lat": 10.737069,
+      "precision": "street",
+      "ward": "Phường Bình Đông",
+      "displayName": "Bông Sao, Khu phố 3, Phường Bình Đông, Thành phố Hồ Chí Minh, 73024, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán chay Sen Vàng|397 Hưng Phú|Quận 8": {
+      "lon": 106.678814,
+      "lat": 10.750041,
+      "precision": "street",
+      "ward": "Phường Chánh Hưng",
+      "displayName": "Đường Hưng Phú, Khu phố 3, Phường Chánh Hưng, Thành phố Hồ Chí Minh, 73023, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Cơm Chay Hoan Hỷ|1605 Phạm Thế Hiển|Quận 8": {
+      "lon": 106.621923,
+      "lat": 10.705366,
+      "precision": "street",
+      "ward": "Phường Bình Đông",
+      "displayName": "Phạm Thế Hiển, Khu phố 25, Phường Bình Đông, Thành phố Hồ Chí Minh, 71959, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán chay Thiền Định|204 An Dương Vương|Quận 8": {
+      "lon": 106.620229,
+      "lat": 10.72698,
+      "precision": "street",
+      "ward": "Phường An Lạc",
+      "displayName": "An Dương Vương, Khu phố 42, Phường An Lạc, Thành phố Hồ Chí Minh, 71906, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Cơm Chay Thiện Duyên|9 Man Thiện|Thủ Đức": {
+      "lon": 106.794236,
+      "lat": 10.851294,
+      "precision": "exact",
+      "ward": "Phường Tăng Nhơn Phú",
+      "displayName": "202/9, Man Thiện, Khu phố 26, Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh, 71300, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Lẩu Chay Hằng Thiện|102 Đường 11|Thủ Đức": {
+      "lon": 106.733503,
+      "lat": 10.862291,
+      "precision": "street",
+      "ward": "Phường Tam Bình",
+      "displayName": "Đường số 11, Depot Hiệp Bình Phước, Phường Tam Bình, Thành phố Hồ Chí Minh, 71312, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Chay Diệu Tâm|14/219 Lã Xuân Oai|Thủ Đức": {
+      "lon": 106.794582,
+      "lat": 10.839879,
+      "precision": "street",
+      "ward": "Phường Tăng Nhơn Phú",
+      "displayName": "Lã Xuân Oai, Khu phố 71, Phường Tăng Nhơn Phú, Thành phố Hồ Chí Minh, 71320, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Tiệm Cơm Chay Tâm Đức|25 Nguyễn Văn Tăng|Thủ Đức": {
+      "failed": true,
+      "reason": "not found"
+    },
+    "Tiệm chay Chế Mai|2 Đường số 8A|Bình Tân": {
+      "lon": 106.618336,
+      "lat": 10.753853,
+      "precision": "exact",
+      "ward": "Phường An Lạc",
+      "displayName": "2, Đường số 8A, Khu phố 10, Phường An Lạc, Thành phố Hồ Chí Minh, 73118, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Cơm Chay Việt 8 4357|4357 Nguyễn Cửu Phú|Bình Tân": {
+      "lon": 106.583475,
+      "lat": 10.742234,
+      "precision": "street",
+      "ward": "Phường Tân Tạo",
+      "displayName": "Nguyễn Cửu Phú, Khu phố 26, Phường Tân Tạo, Thành phố Hồ Chí Minh, 71915, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Nhà Hàng Chay Rôu Trần Hưng Đạo|567A Trần Hưng Đạo|Quận 1": {
+      "lon": 106.685709,
+      "lat": 10.756692,
+      "precision": "exact",
+      "ward": "Phường Cầu Ông Lãnh",
+      "displayName": "Rôu Vegetarian, 567A, Trần Hưng Đạo, Khu phố 9, Phường Cầu Ông Lãnh, Thành phố Hồ Chí Minh, 71011, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Tàu Hủ Phố|2 Lý Thường Kiệt|": {
+      "lon": 106.659871,
+      "lat": 10.762333,
+      "precision": "exact",
+      "ward": "Phường Minh Phụng",
+      "displayName": "Trường Trung học cơ sở Nguyễn Minh Hoàng, 185/2, Lý Thường Kiệt, Khu phố 1, Phường Minh Phụng, Thành phố Hồ Chí Minh, 72624, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Ẩm Thực Chay Gia Đình Đậu - Bean Family|38 Đường D1|": {
+      "failed": true,
+      "reason": "ambiguous street name, no district in source"
+    },
+    "Quán Cơm Chay Khai Tâm|98 Thích Quảng Đức|": {
+      "lon": 106.682952,
+      "lat": 10.804816,
+      "precision": "street",
+      "ward": "Phường Đức Nhuận",
+      "displayName": "Thích Quảng Đức, Phường Đức Nhuận, Thành phố Hồ Chí Minh, 72223, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Thuần Chay Quán|779 Cách Mạng Tháng Tám|": {
+      "failed": true,
+      "reason": "ambiguous street name, no district in source"
+    },
+    "Cơm chay Tây Tạng|151 Thích Quảng Đức|": {
+      "lon": 106.682952,
+      "lat": 10.804816,
+      "precision": "street",
+      "ward": "Phường Đức Nhuận",
+      "displayName": "Thích Quảng Đức, Phường Đức Nhuận, Thành phố Hồ Chí Minh, 72223, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán Chay Bồ Đề|200 Thích Quảng Đức|": {
+      "lon": 106.682952,
+      "lat": 10.804816,
+      "precision": "street",
+      "ward": "Phường Đức Nhuận",
+      "displayName": "Thích Quảng Đức, Phường Đức Nhuận, Thành phố Hồ Chí Minh, 72223, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Chay Quốc Tế|9 Trần Tử Bình|": {
+      "failed": true,
+      "reason": "ambiguous street name, no district in source"
+    },
+    "Nhà Hàng Chay Tuệ Nguyên|152 Bàu Bàng|": {
+      "failed": true,
+      "reason": "ambiguous street name, no district in source"
+    },
+    "Nhà Hàng Chay An|17 Đường Chùa Hội Khánh|": {
+      "failed": true,
+      "reason": "not found"
+    },
+    "Quán Chay Di Lặc|54 Trần Tử Bình|": {
+      "failed": true,
+      "reason": "ambiguous street name, no district in source"
+    }
+  }
+}

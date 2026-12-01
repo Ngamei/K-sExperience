@@ -1,23 +1,28 @@
 # Master catalogue import report
 
-_Generated 2026-11-29 from `../../../tmp/intake-9frQ5M/dishes.json`._
+_Generated 2026-12-01 from `../../../tmp/intake-QsqGpt/dishes.json`._
 
 | | Count |
 | --- | ---: |
-| Rows in file | 2 |
+| Rows in file | 6 |
 | Rejected rows (errors) | 0 |
-| Matched existing dishes | 1 (by id 1, by name 0) |
-| New dishes added | 1 |
-| Existing dishes kept (not in file) | 179 |
+| Matched existing dishes | 0 (by id 0, by name 0) |
+| New dishes added | 6 |
+| Existing dishes kept (not in file) | 182 |
 | "verified" without sources → pending-review | 0 |
-| Total after merge | 181 |
+| Total after merge | 188 |
 | Restaurant links pointing to missing dishes | 0 (must be 0) |
 
 ## Matched (fields changed)
-- `banh-troi-banh-chay` (id): nameVi, nameEn, origins, ingredients, description
+none
 
 ## Added
-- `banh-troi`
+- `com-chay`
+- `lau-nam-chay`
+- `banh-xeo-chay`
+- `goi-cuon-chay`
+- `com-tam-chay`
+- `hu-tieu-chay`
 
 ## Kept, not in import (review)
 - `pho-bo-ha-noi`
@@ -37,6 +42,7 @@ _Generated 2026-11-29 from `../../../tmp/intake-9frQ5M/dishes.json`._
 - `xoi-xeo`
 - `banh-tom-ho-tay`
 - `com-lang-vong`
+- `banh-troi-banh-chay`
 - `o-mai-hang-duong`
 - `banh-khuc`
 - `banh-da-cua-hai-phong`
@@ -199,6 +205,15 @@ _Generated 2026-11-29 from `../../../tmp/intake-9frQ5M/dishes.json`._
 - `canh-bo-nau-khe`
 - `nham-tram`
 - `goi-ca-dang`
+- `banh-troi`
+- `banh-canh-cua`
 
 ## Issues
-none
+- warning row 1 (Cơm chay): No primary origin; dish will be placed at its first associated origin
+- warning row 2 (Lẩu nấm chay): No primary origin; dish will be placed at its first associated origin
+- warning row 3 (Bánh xèo chay): No primary origin; dish will be placed at its first associated origin
+- warning row 4 (Gỏi cuốn chay): No primary origin; dish will be placed at its first associated origin
+- warning row 5 (Cơm tấm chay): No primary origin; dish will be placed at its first associated origin
+- warning row 6 (Hủ tiếu chay): No primary origin; dish will be placed at its first associated origin
+- warning row 0: Family "banh-xeo" has a single member
+- warning row 0: Family "hu-tieu" has a single member
