@@ -86,7 +86,7 @@ export function EatTodaySurprise() {
         <div className="relative mx-auto mt-5 max-w-5xl">
           <div
             ref={track}
-            className="no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth px-[7%] pb-2 sm:px-[calc(50%-17rem)]"
+            className="no-scrollbar flex snap-x snap-mandatory gap-0 overflow-x-auto scroll-smooth px-[9%] py-4 sm:-mx-0 sm:px-[calc(50%-17rem)]"
             tabIndex={0}
             aria-label={L("swipe")}
             onKeyDown={(e) => { if (e.key === "ArrowRight") { e.preventDefault(); go(active + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); go(active - 1); } }}
@@ -123,8 +123,11 @@ function SurpriseCard({ dish, index, total, active, places, ref, onNext, L }: {
   const photo = dish.photos[0];
   return (
     <article ref={ref} data-index={index} aria-roledescription="slide" aria-label={`${index + 1} / ${total}: ${dish.nameVi}`}
-      className={cn("w-[86%] shrink-0 snap-center overflow-hidden rounded-3xl border border-line/80 bg-paper text-left shadow-sm transition-opacity sm:w-[34rem]", !active && "opacity-60")}
+      className={cn("relative w-[82%] shrink-0 snap-center overflow-hidden rounded-3xl border border-line/80 bg-paper text-left transition-[transform,box-shadow] duration-300 sm:w-[34rem]",
+        // D161: the middle card is the big one with a deep shadow; the side cards are smaller and dimmed.
+        active ? "z-10 scale-100 shadow-[0_28px_60px_-22px_rgba(20,30,25,.55)]" : "scale-[.84] shadow-[0_10px_24px_-14px_rgba(20,30,25,.35)]")}
       data-testid="eat-surprise-card" data-dish-id={dish.id} data-category={dish.category} data-active={active ? "1" : undefined}>
+      {!active && <span className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-charcoal/35 to-charcoal/55 transition-opacity" aria-hidden data-testid="eat-surprise-dim" />}
       <div className="relative aspect-[16/9] w-full bg-ivory-deep">
         {/* eslint-disable-next-line @next/next/no-img-element -- licensed Commons photo; static export */}
         {photo && !failed ? <img src={sized(photo.url, 960)} alt={`${dish.nameVi} — ${dish.nameEn}`} className="size-full object-cover" loading={index < 3 ? "eager" : "lazy"} onError={() => setFailed(true)} />
