@@ -8,6 +8,8 @@ const CASES = [
   ["/spa/nearby/?id=le-spa-des-artistes", "spa", "Treatment menu", "massage"],
   ["/sport/nearby/?id=ufitu-pilates-thao-dien-3-38-quoc-huong", "pilates", "Classes & memberships", "pilates"],
   ["/sport/nearby/?id=pickoland-thao-dien", "pickleball", "Courts & services", "court"],
+  ["/beauty/nearby/?id=zeni-nail-spa-52-calmette", "nail-salon", "Services & portfolio", "nails"], // D109 · BEAUTY-03
+  ["/shopping/nearby/?id=ao-dai-ha-cuc-91-ly-tu-trong", "boutique", "Product catalogue", "bags"], // D110 · SHOP-02
 ] as const;
 
 for (const [url, type, section, art] of CASES) {

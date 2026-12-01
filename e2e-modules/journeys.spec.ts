@@ -95,26 +95,37 @@ test("open pilots Bars, Spa and Sport render real sourced data; Shopping is an o
   await expect(page.getByTestId("pilots-sport")).toHaveText(/Pickleball.*Pilates/);
 });
 
-test("Nail & beauty (D109): sourced service catalogue; no venues yet shows an honest empty state, never invented salons", async ({ page }) => {
+test("Nail & beauty (D109): sourced service catalogue; real salons from BEAUTY-03 research, each linked only to services its source names", async ({ page }) => {
   await page.goto("/beauty/catalogue/");
   await expect(page.getByTestId("module-unavailable")).toHaveCount(0);
   await expect(page.getByTestId("item-card")).toHaveCount(8);
   await expect(page.getByTestId("item-card").filter({ hasText: "Gel polish" })).toHaveCount(1);
-  await page.goto("/beauty/nearby/");
-  await expect(page.getByTestId("establishment-empty")).toHaveAttribute("data-kind", "no-venues");
   await page.goto("/beauty/item/?id=nails-gel-polish");
   await expect(page.getByTestId("item-sources")).toHaveCount(0); // D125: sources stay in the data, not on the page
+  // the salons listed for gel polish are exactly those the data links to it (derived from the data, not hard-coded)
+  const beauty = JSON.parse(readFileSync("data/experiences/beauty.json", "utf8"));
+  const gel = beauty.offerings.filter((o: { itemId: string }) => o.itemId === "nails-gel-polish").length;
+  expect(gel).toBeGreaterThan(0);
+  await expect(page.getByTestId("section-offerings").getByTestId("venue-row")).toHaveCount(gel);
+  await page.goto("/beauty/nearby/?id=maria-nail-house-9c-thao-dien");
+  await expect(page.getByTestId("establishment-offering")).toHaveCount(2); // manicure + eyelash extensions, as the source names
+  await expect(page.getByTestId("establishment-empty")).toHaveCount(0);
 });
 
-test("Shopping (D110): sourced catalogue of Vietnamese-made things to buy; no stores yet shows an honest empty state", async ({ page }) => {
+test("Shopping (D110): sourced catalogue of Vietnamese-made things to buy; real District 1 shops from SHOP-02 research", async ({ page }) => {
   await page.goto("/shopping/catalogue/");
   await expect(page.getByTestId("module-unavailable")).toHaveCount(0);
   await expect(page.getByTestId("item-card")).toHaveCount(8);
   await expect(page.getByTestId("item-card").filter({ hasText: "Áo dài" })).toHaveCount(1);
-  await page.goto("/shopping/nearby/");
-  await expect(page.getByTestId("establishment-empty")).toHaveAttribute("data-kind", "no-venues");
   await page.goto("/shopping/item/?id=non-la");
   await expect(page.getByTestId("item-sources")).toHaveCount(0); // D125: sources stay in the data, not on the page
+  const shopping = JSON.parse(readFileSync("data/experiences/shopping.json", "utf8"));
+  const aoDai = shopping.offerings.filter((o: { itemId: string }) => o.itemId === "ao-dai").length;
+  expect(aoDai).toBeGreaterThan(0);
+  await page.goto("/shopping/item/?id=ao-dai");
+  await expect(page.getByTestId("section-offerings").getByTestId("venue-row")).toHaveCount(aoDai);
+  await page.goto("/shopping/nearby/?id=ao-dai-ha-cuc-91-ly-tu-trong");
+  await expect(page.getByTestId("establishment-offering")).toHaveCount(1);
 });
 
 test("production-like build: no fictional venues, no sample toggle, no development banners", async ({ page, request }) => {

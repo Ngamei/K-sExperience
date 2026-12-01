@@ -22,7 +22,7 @@ type Est = { id: string; name: string; address: string; neighbourhood?: string; 
 const read = (p: string) => JSON.parse(readFileSync(path.join(root, p), "utf8"));
 const all: (Est & { mode: string })[] = [
   ...(read("data/hcmc-restaurants.json").restaurants as Est[]).map((e) => ({ ...e, mode: "food" })),
-  ...["coffee", "bars", "spa", "sport"].flatMap((m) => (read(`data/experiences/${m}.json`).establishments as Est[]).map((e) => ({ ...e, mode: m }))),
+  ...["coffee", "bars", "spa", "beauty", "shopping", "sport"].flatMap((m) => (read(`data/experiences/${m}.json`).establishments as Est[]).map((e) => ({ ...e, mode: m }))),
 ];
 const seen = new Set<string>();
 const targets = all.filter((e) => !e.isSample && !e.closure && (e.coordinatePrecision ?? "exact") === "street" && !seen.has(e.id) && seen.add(e.id))

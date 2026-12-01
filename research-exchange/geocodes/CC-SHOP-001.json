@@ -1,0 +1,69 @@
+{
+  "at": "2026-12-01T16:48:57.387Z",
+  "pins": {
+    "Xéo Xọ|43 Đặng Thị Nhu|Quận 1": {
+      "lon": 106.697306,
+      "lat": 10.769364,
+      "precision": "street",
+      "ward": "Phường Bến Thành",
+      "displayName": "Đặng Thị Nhu, Khu phố 15, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Làhoa|42 Tôn Thất Thiệp|Quận 1": {
+      "lon": 106.702299,
+      "lat": 10.773724,
+      "precision": "exact",
+      "ward": "Phường Sài Gòn",
+      "displayName": "Chung cư 42 Tôn Thất Thiệp, 42, Tôn Thất Thiệp, Khu phố 5, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    },
+    "OnOn Made|1C Lê Thị Riêng|Quận 1": {
+      "lon": 106.690945,
+      "lat": 10.77123,
+      "precision": "street",
+      "ward": "Phường Bến Thành",
+      "displayName": "Lê Thị Riêng, Khu phố 4, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Áo Dài Hà Cúc|91 Lý Tự Trọng|Quận 1": {
+      "lon": 106.7016,
+      "lat": 10.77857,
+      "precision": "street",
+      "ward": "Phường Sài Gòn",
+      "displayName": "Lý Tự Trọng, Khu phố 3, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hạnh Phúc Ceramic Store|214/19/22B Nguyễn Văn Nguyễn|Quận 1": {
+      "lon": 106.687528,
+      "lat": 10.792972,
+      "precision": "street",
+      "ward": "Phường Tân Định",
+      "displayName": "Nguyễn Văn Nguyễn, Khu phố 2, Phường Tân Định, Thành phố Hồ Chí Minh, 71008, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bát Tràng Ceramic Space|96 Võ Thị Sáu|Quận 1": {
+      "lon": 106.684237,
+      "lat": 10.780095,
+      "precision": "street",
+      "ward": "Phường Xuân Hòa",
+      "displayName": "Võ Thị Sáu, Khu phố 6, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Saigon Ceramics (Lý Tự Trọng)|26 Lý Tự Trọng|Quận 1": {
+      "lon": 106.701136,
+      "lat": 10.778196,
+      "precision": "exact",
+      "ward": "Phường Sài Gòn",
+      "displayName": "Cửa Hàng Thời Trang The New Playground, 26, Lý Tự Trọng, Khu phố 3, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Saigon Ceramics (Nguyễn Huệ)|42 Nguyễn Huệ|Quận 1": {
+      "lon": 106.704259,
+      "lat": 10.774095,
+      "precision": "exact",
+      "ward": "Phường Sài Gòn",
+      "displayName": "21 Grams Chay, 42, Nguyễn Huệ, Khu phố 9, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    }
+  }
+}

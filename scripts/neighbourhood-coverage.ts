@@ -12,7 +12,7 @@ const root = path.resolve(__dirname, "..");
 const read = (p: string) => JSON.parse(readFileSync(path.join(root, p), "utf8"));
 type Area = { id: string; tier: number; name: { vi: string; en: string }; searchArea: GeoJsonGeometry & { status: string }; targets?: Record<string, number> };
 const areas: Area[] = read("data/neighbourhoods/neighbourhoods.json").neighbourhoods;
-const EXPS = ["food", "coffee", "bars", "spa", "sport"] as const;
+const EXPS = ["food", "coffee", "bars", "spa", "beauty", "shopping", "sport"] as const;
 
 interface Est { id: string; experience: string; name: string; coordinates: LngLat; precision: string; ward: string; offers: string[]; categories: string[]; priced: number; hours: boolean }
 const ests: Est[] = [];
