@@ -75,8 +75,8 @@ test("sample venues are opt-in, always labelled, and never verified-real", async
 
 test("Google Maps search uses the shorter search term when a dish has one (PO 2026-11-29)", async ({ page }) => {
   await page.goto("/dishes/ba-khia-muoi-rach-goc/");
-  const link = page.getByTestId("hcmc-block").getByTestId("google-maps-search");
+  const link = page.getByTestId("search-elsewhere").getByTestId("google-maps-search"); // D124: own panel under the first row
   await expect(link).toHaveAttribute("href", `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Ba khía, Hồ Chí Minh")}`);
   await page.goto("/dishes/bun-bo-hue/");
-  await expect(page.getByTestId("hcmc-block").getByTestId("google-maps-search")).toHaveAttribute("href", `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Bún bò Huế, Hồ Chí Minh")}`);
+  await expect(page.getByTestId("search-elsewhere").getByTestId("google-maps-search")).toHaveAttribute("href", `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Bún bò Huế, Hồ Chí Minh")}`);
 });

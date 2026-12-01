@@ -14,6 +14,7 @@ import { ShareButton } from "@/components/ui/share-button";
 import { DishArt } from "@/components/food/dish-art";
 import { DishHeroPhoto } from "@/components/food/dish-image";
 import { OfferingPhotoCredits, OfferingRow } from "@/components/engine/offering-row";
+import { SearchElsewhere } from "@/components/engine/search-elsewhere";
 import { DetailBlock, OfferingsSection } from "@/components/engine/detail";
 import { venueCardImage } from "@/lib/food/venue-photo";
 import { MyNotes } from "./my-notes";
@@ -146,6 +147,41 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
         {hasPhoto ? <div className="hidden md:block"><DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} /></div> : originBlock}
       </div>
 
+      {/* D124: second row — search the dish elsewhere (Google Maps, TikTok, Instagram, X) + quick actions. */}
+      <div className="mt-6">
+        <SearchElsewhere query={mapsSearchTerm(d)}>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={async () => {
+                try { await navigator.clipboard.writeText(d.nameVi); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { /* clipboard unavailable */ }
+              }}
+              className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line bg-paper px-3 text-xs font-medium hover:border-forest/40"
+              data-testid="copy-dish-name"
+            >
+              {copied ? <Check className="size-3.5 text-forest" /> : <Copy className="size-3.5" />} {copied ? t("dish.copied") : t("dish.copyName")}
+            </button>
+            {(() => {
+              const o = d.origins.find((x) => x.role === "primary" && x.provinceId) ?? d.origins.find((x) => x.provinceId);
+              const place = o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
+              return (
+                <button
+                  type="button"
+                  onClick={() => {
+                    replaceFilters(o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
+                    router.push("/catalogue/");
+                  }}
+                  className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line bg-paper px-3 text-xs font-medium hover:border-forest/40"
+                  data-testid="more-from-origin"
+                >
+                  <Utensils className="size-3.5" /> {t("dish.moreFrom", { place: place ?? "" })}
+                </button>
+              );
+            })()}
+          </div>
+        </SearchElsewhere>
+      </div>
+
       <div className="mt-6 grid gap-6 md:grid-cols-2">
         {hasPhoto && <div className="md:row-span-2">{originBlock}</div>}
         <Block title={t("dish.ingredients")}>
@@ -178,37 +214,7 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
           noneFoundBody={t("status.noneFoundBody")}
           note={t("dish.hcmcNote")}
           credits={<OfferingPhotoCredits images={realLinks.map((l) => venueCardImage(d, l))} />}
-          mapsQuery={mapsSearchTerm(d)}
         >
-          <div className="mt-2.5 flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={async () => {
-                try { await navigator.clipboard.writeText(d.nameVi); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { /* clipboard unavailable */ }
-              }}
-              className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line bg-paper px-3 text-xs font-medium hover:border-forest/40"
-              data-testid="copy-dish-name"
-            >
-              {copied ? <Check className="size-3.5 text-forest" /> : <Copy className="size-3.5" />} {copied ? t("dish.copied") : t("dish.copyName")}
-            </button>
-            {(() => {
-              const o = d.origins.find((x) => x.role === "primary" && x.provinceId) ?? d.origins.find((x) => x.provinceId);
-              const place = o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
-              return (
-                <button
-                  type="button"
-                  onClick={() => {
-                    replaceFilters(o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
-                    router.push("/catalogue/");
-                  }}
-                  className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line bg-paper px-3 text-xs font-medium hover:border-forest/40"
-                  data-testid="more-from-origin"
-                >
-                  <Utensils className="size-3.5" /> {t("dish.moreFrom", { place: place ?? "" })}
-                </button>
-              );
-            })()}
-          </div>
           {sampleLinks.length > 0 && (
             <div className="mt-4 rounded-2xl bg-[#fff8e1] p-3 ring-1 ring-[#efd98c]" data-testid="sample-venues">
               <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#6b4e00]">Sample venues — fictional, for interface preview only</p>

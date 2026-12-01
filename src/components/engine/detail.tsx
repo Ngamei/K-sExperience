@@ -1,8 +1,6 @@
 "use client";
 /** Shared detail-page building blocks (Food dish pages and every module's item pages). */
-import { ArrowUpRight, MapPin } from "lucide-react";
 import type { AvailabilityStatus } from "@/lib/data/schema";
-import { useT } from "@/lib/i18n/use-t";
 import { StatusDot } from "@/components/food/badges";
 
 export function DetailBlock({ title, children, testid }: { title: string; children: React.ReactNode; testid?: string }) {
@@ -18,14 +16,13 @@ export function DetailBlock({ title, children, testid }: { title: string; childr
  * "Where to … in Ho Chi Minh City": establishment cards (OfferingRow) or an honest "none found",
  * plus a clearly labelled live Google Maps search. Extra actions/sections go in `children`.
  */
-export function OfferingsSection({ title, rows, status, noneFoundBody, note, credits, mapsQuery, children, testid = "hcmc-block" }: {
+export function OfferingsSection({ title, rows, status, noneFoundBody, note, credits, children, testid = "hcmc-block" }: {
   title: string; rows: React.ReactNode[]; status: AvailabilityStatus; noneFoundBody: string; note?: string;
   /** Photo credits for the rows, shown once under the list (D123). */
   credits?: React.ReactNode;
-  /** Item name searched on Google Maps (in HCMC). */
-  mapsQuery: string; children?: React.ReactNode; testid?: string;
+  /** D124: the Google Maps / TikTok / Instagram / X search moved to its own panel (SearchElsewhere). */
+  children?: React.ReactNode; testid?: string;
 }) {
-  const { t } = useT();
   return (
     <DetailBlock title={title} testid={testid}>
       {rows.length > 0 ? (
@@ -40,20 +37,6 @@ export function OfferingsSection({ title, rows, status, noneFoundBody, note, cre
           <p className="mt-2 max-w-2xl text-sm text-charcoal/80">{noneFoundBody}</p>
         </div>
       )}
-      <a
-        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${mapsQuery}, Hồ Chí Minh`)}`}
-        target="_blank" rel="noreferrer"
-        className="group mt-3 flex items-center gap-3 rounded-2xl border border-line/80 bg-paper p-3.5 transition-colors hover:border-forest/40 hover:bg-sage-soft/40"
-        data-testid="google-maps-search"
-      >
-        <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-forest text-ivory"><MapPin className="size-5" /></span>
-        <span className="min-w-0 flex-1">
-          <span className="block text-sm font-medium text-charcoal group-hover:text-forest">{t("dish.searchMaps")}</span>
-          <span className="block truncate text-xs text-muted">{t("dish.searchMapsSub", { name: mapsQuery })}</span>
-          <span className="mt-0.5 block text-[11px] text-muted/80">{t("dish.searchMapsNote")}</span>
-        </span>
-        <ArrowUpRight className="size-4 shrink-0 text-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-forest" />
-      </a>
       {children}
     </DetailBlock>
   );

@@ -30,6 +30,7 @@ import { useModuleFilters, useModuleFilterState } from "@/lib/store/module-filte
 import { StatusDot } from "@/components/food/badges";
 import { NAV_ICONS } from "@/components/shell/icons";
 import { OfferingPhotoCredits, OfferingRow } from "./offering-row";
+import { SearchElsewhere } from "./search-elsewhere";
 import { ItemArt } from "./item-art";
 import { itemSvg } from "./item-illustrations";
 import { HeroPhoto, PhotoThumb, VenueThumb } from "@/components/food/dish-image";
@@ -259,9 +260,10 @@ export function ItemDetail({ d }: { d: ModuleData }) {
         <Button variant={p.tried[item.id] ? "primary" : "outline"} size="sm" onClick={() => toggleTried(item.id)} data-testid="item-tried"><Check /> {loc(m.terms.completed, locale)}</Button>
         <ShareButton title={`${item.nameVi} · ${item.nameEn}`} size="sm" testid="item-share" />
       </div>
+      <SearchElsewhere query={item.nameVi} />
       {m.detailSections.map((sec) =>
         sec.id === "offerings" ? (
-          <OfferingsSection key={sec.id} testid="section-offerings" title={loc(sec.title, locale)} status={status} noneFoundBody={loc(COPY.noneFound, locale)} mapsQuery={item.nameVi}
+          <OfferingsSection key={sec.id} testid="section-offerings" title={loc(sec.title, locale)} status={status} noneFoundBody={loc(COPY.noneFound, locale)}
             credits={<OfferingPhotoCredits images={offerings.map((o) => offeringImage(item, o))} itemNoun={loc(m.terms.item, locale)} />}
             rows={offerings.map((o) => {
               const e = d.index.establishments.get(o.establishmentId)!;

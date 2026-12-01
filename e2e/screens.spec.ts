@@ -258,3 +258,17 @@ test("Nearby keeps Bến Thành when location is not allowed (D120)", async ({ p
   await expect(page.getByTestId("venue-card").first()).toBeVisible();
   await expect(page.getByTestId("nearby-origin-input")).toHaveValue("ben-thanh");
 });
+
+test("D124: a dish page has a 'Find it elsewhere' panel under the first row — Google Maps, TikTok, Instagram, X", async ({ page }) => {
+  await page.goto("/dishes/banh-chuoi-nuong/");
+  const panel = page.getByTestId("search-elsewhere");
+  await expect(panel).toBeVisible();
+  await expect(panel.getByTestId("google-maps-search")).toHaveAttribute("href", /google\.com\/maps\/search/);
+  await expect(panel.getByTestId("search-tiktok")).toHaveAttribute("href", "https://www.tiktok.com/search?q=B%C3%A1nh%20chu%E1%BB%91i%20n%C6%B0%E1%BB%9Bng%20S%C3%A0i%20G%C3%B2n");
+  await expect(panel.getByTestId("search-instagram")).toHaveAttribute("href", "https://www.instagram.com/explore/tags/banhchuoinuong/");
+  await expect(panel.getByTestId("search-x")).toHaveAttribute("href", /^https:\/\/x\.com\/search\?q=B%C3%A1nh/);
+  await expect(panel.getByTestId("copy-dish-name")).toBeVisible();
+  // second row: above the ingredients / venues blocks
+  const panelY = (await panel.boundingBox())!.y;
+  expect(panelY).toBeLessThan((await page.getByTestId("hcmc-block").boundingBox())!.y);
+});
