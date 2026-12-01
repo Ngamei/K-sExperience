@@ -3,7 +3,7 @@
     "experienceId": "beauty",
     "note": "beauty pilot: catalogue items from published references (seed, not yet reviewed); venues and offerings from desk research — every offering cites a published source; status source-listed. Built by scripts/build-experience-research.ts.",
     "dataset": "seed",
-    "generatedAt": "2026-11-30"
+    "generatedAt": "2026-12-01"
   },
   "items": [
     {
@@ -215,6 +215,503 @@
       "dataset": "seed"
     }
   ],
-  "establishments": [],
-  "offerings": []
+  "establishments": [
+    {
+      "id": "zeni-nail-spa-52-calmette",
+      "name": "Zeni Nail Spa",
+      "isSample": false,
+      "address": "52 Calmette",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.698476,
+        10.768894
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Zeni%20Nail%20Spa%2C%2052%20Calmette%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "nail salon",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-12-most-beautiful-and-reliable-nail-salons-in-ho-chi-minh-city.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "beauty"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon",
+          "lash-brow"
+        ]
+      }
+    },
+    {
+      "id": "kolour-de-beauty-174-8-ly-tu-trong",
+      "name": "Kolour de Beauty",
+      "isSample": false,
+      "address": "174/8 Lý Tự Trọng",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.7016,
+        10.77857
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kolour%20de%20Beauty%2C%20174%2F8%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "nail salon",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-12-most-beautiful-and-reliable-nail-salons-in-ho-chi-minh-city.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "beauty"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      }
+    },
+    {
+      "id": "jm-beauty-lounge-174-1-ly-tu-trong",
+      "name": "JM Beauty Lounge",
+      "isSample": false,
+      "address": "174/1 Lý Tự Trọng",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.7016,
+        10.77857
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JM%20Beauty%20Lounge%2C%20174%2F1%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "nail salon",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "beauty"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      }
+    },
+    {
+      "id": "tru-nail-beauty-japan-8-7-le-thanh-ton",
+      "name": "Tru Nail & Beauty Japan",
+      "isSample": false,
+      "address": "8/7 Lê Thánh Tôn",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.702357,
+        10.777877
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tru%20Nail%20%26%20Beauty%20Japan%2C%208%2F7%20L%C3%AA%20Th%C3%A1nh%20T%C3%B4n%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "nail salon",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "beauty"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon",
+          "lash-brow"
+        ]
+      }
+    },
+    {
+      "id": "fame-nails-mac-thi-buoi-45-mac-thi-buoi",
+      "name": "Fame Nails (Mạc Thị Bưởi)",
+      "isSample": false,
+      "address": "45 Mạc Thị Bưởi",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.704927,
+        10.775518
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Fame%20Nails%2C%2045%20M%E1%BA%A1c%20Th%E1%BB%8B%20B%C6%B0%E1%BB%9Fi%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "nail salon",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "beauty"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      }
+    },
+    {
+      "id": "fame-nails-thao-dien-10-thao-dien",
+      "name": "Fame Nails (Thảo Điền)",
+      "isSample": false,
+      "address": "10 Thảo Điền",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.738096,
+        10.802426
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Fame%20Nails%2C%2010%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "nail salon",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-uy-tin-nhat-quan-2-tp-ho-chi-minh.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "beauty"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      }
+    },
+    {
+      "id": "maria-nail-house-9c-thao-dien",
+      "name": "Maria Nail House",
+      "isSample": false,
+      "address": "9C Thảo Điền",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.735443,
+        10.806026
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Maria%20Nail%20House%2C%209C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "nail salon",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-uy-tin-nhat-quan-2-tp-ho-chi-minh.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "beauty"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon",
+          "lash-brow"
+        ]
+      }
+    },
+    {
+      "id": "luna-nguyen-nail-beauty-11a-xuan-thuy",
+      "name": "Luna Nguyen Nail & Beauty",
+      "isSample": false,
+      "address": "11A Xuân Thủy",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.734706,
+        10.803753
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Luna%20Nguyen%20Nail%20%26%20Beauty%2C%2011A%20Xu%C3%A2n%20Th%E1%BB%A7y%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "nail salon",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-uy-tin-nhat-quan-2-tp-ho-chi-minh.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "beauty"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      }
+    }
+  ],
+  "offerings": [
+    {
+      "itemId": "nails-gel-polish",
+      "establishmentId": "zeni-nail-spa-52-calmette",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour lists “Gel Manicure & Pedicure” among Zeni Nail Spa's popular services (52 Đ. Calmette, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-12-most-beautiful-and-reliable-nail-salons-in-ho-chi-minh-city.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-art",
+      "establishmentId": "zeni-nail-spa-52-calmette",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour lists “Nail Art & Custom Designs”.",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-12-most-beautiful-and-reliable-nail-salons-in-ho-chi-minh-city.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "lash-extensions",
+      "establishmentId": "zeni-nail-spa-52-calmette",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour lists “Eyelash Extensions with a natural look”.",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-12-most-beautiful-and-reliable-nail-salons-in-ho-chi-minh-city.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-art",
+      "establishmentId": "kolour-de-beauty-174-8-ly-tu-trong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: services include “artistic nail designs” (branch 2: 174/8 Ly Tu Trong, Ben Thanh Ward, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-12-most-beautiful-and-reliable-nail-salons-in-ho-chi-minh-city.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-extensions",
+      "establishmentId": "kolour-de-beauty-174-8-ly-tu-trong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “flower and acrylic nail applications to gel nail extensions”.",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-12-most-beautiful-and-reliable-nail-salons-in-ho-chi-minh-city.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-gel-polish",
+      "establishmentId": "kolour-de-beauty-174-8-ly-tu-trong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: staff experienced in “nail art and gel application”.",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-12-most-beautiful-and-reliable-nail-salons-in-ho-chi-minh-city.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-gel-polish",
+      "establishmentId": "jm-beauty-lounge-174-1-ly-tu-trong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “a variety of premium gel polishes” at JM Beauty Lounge (174/1 Ly Tu Trong, Ben Thanh Ward, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-art",
+      "establishmentId": "tru-nail-beauty-japan-8-7-le-thanh-ton",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: known for “nail art” (8/7 Le Thanh Ton, Ben Nghe Ward, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-gel-polish",
+      "establishmentId": "tru-nail-beauty-japan-8-7-le-thanh-ton",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “nail painting, gel nails, and stone embellishments”.",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "lash-extensions",
+      "establishmentId": "tru-nail-beauty-japan-8-7-le-thanh-ton",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “Japanese-style eyelash extensions”.",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-gel-polish",
+      "establishmentId": "fame-nails-mac-thi-buoi-45-mac-thi-buoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “nail care, painting, stone embellishment, and gel application” (45 Mạc Thị Bưởi, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-art",
+      "establishmentId": "fame-nails-mac-thi-buoi-45-mac-thi-buoi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: painting and stone embellishment.",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-extensions",
+      "establishmentId": "fame-nails-thao-dien-10-thao-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “địa chỉ đắp bột, design đính đá hàng đầu” (10 Thảo Điền, phường Thảo Điền, Quận 2).",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-uy-tin-nhat-quan-2-tp-ho-chi-minh.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-art",
+      "establishmentId": "fame-nails-thao-dien-10-thao-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “những mẫu móng nghệ thuật độc đáo”.",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-uy-tin-nhat-quan-2-tp-ho-chi-minh.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-manicure",
+      "establishmentId": "maria-nail-house-9c-thao-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “chăm sóc đa dạng từ làm móng, nối mi đến massage” (9C đường Thảo Điền, phường Thảo Điền, Quận 2).",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-uy-tin-nhat-quan-2-tp-ho-chi-minh.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "lash-extensions",
+      "establishmentId": "maria-nail-house-9c-thao-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “làm móng, nối mi”.",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-uy-tin-nhat-quan-2-tp-ho-chi-minh.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "nails-art",
+      "establishmentId": "luna-nguyen-nail-beauty-11a-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “từ những thiết kế đơn giản đến những bộ nail nghệ thuật tinh tế” (11A Xuân Thuỷ, P. Thảo Điền, Q. 2).",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-uy-tin-nhat-quan-2-tp-ho-chi-minh.html"
+      },
+      "lastVerified": "2026-12-01"
+    }
+  ]
 }

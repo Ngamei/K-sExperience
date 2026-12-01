@@ -56,3 +56,10 @@
 {"at":"2026-11-30T14:18:54.930Z","batchId":"CC-FOODY-001","action":"dry-run","result":"ok","accepted":0,"rejected":169,"warnings":1,"file":"research-exchange/inbox/CC-FOODY-001.json"}
 {"at":"2026-11-30T14:23:23.432Z","batchId":"CC-FOODY-001","action":"dry-run","result":"ok","accepted":125,"rejected":43,"warnings":0,"file":"research-exchange/inbox/CC-FOODY-001.json"}
 {"at":"2026-11-30T14:45:01.536Z","batchId":"CC-FOODY-001","action":"apply","result":"ok","accepted":125,"rejected":43,"warnings":1,"file":"research-exchange/inbox/CC-FOODY-001.json"}
+{"at":"2026-12-01T16:47:00.847Z","batchId":"CC-BEAUTY-001","action":"validate","result":"schema-error","issues":1}
+{"at":"2026-12-01T16:47:01.375Z","batchId":"CC-SHOP-001","action":"validate","result":"schema-error","issues":1}
+{"at":"2026-12-01T16:47:39.958Z","batchId":"CC-BEAUTY-001","action":"dry-run","result":"ok","accepted":8,"rejected":2,"warnings":0,"file":"research-exchange/inbox/CC-BEAUTY-001.json"}
+{"at":"2026-12-01T16:48:01.885Z","batchId":"CC-SHOP-001","action":"dry-run","result":"ok","accepted":6,"rejected":3,"warnings":0,"file":"research-exchange/inbox/CC-SHOP-001.json"}
+{"at":"2026-12-01T16:48:57.398Z","batchId":"CC-SHOP-001","action":"dry-run","result":"ok","accepted":6,"rejected":2,"warnings":0,"file":"research-exchange/inbox/CC-SHOP-001.json"}
+{"at":"2026-12-01T16:50:17.492Z","batchId":"CC-BEAUTY-001","action":"apply","result":"ok","accepted":8,"rejected":2,"warnings":1,"file":"research-exchange/inbox/CC-BEAUTY-001.json"}
+{"at":"2026-12-01T16:50:18.627Z","batchId":"CC-SHOP-001","action":"apply","result":"ok","accepted":6,"rejected":2,"warnings":1,"file":"research-exchange/inbox/CC-SHOP-001.json"}

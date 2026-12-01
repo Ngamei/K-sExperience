@@ -3,7 +3,7 @@
     "experienceId": "shopping",
     "note": "shopping pilot: catalogue items from published references (seed, not yet reviewed); venues and offerings from desk research — every offering cites a published source; status source-listed. Built by scripts/build-experience-research.ts.",
     "dataset": "seed",
-    "generatedAt": "2026-11-30"
+    "generatedAt": "2026-12-01"
   },
   "items": [
     {
@@ -223,6 +223,296 @@
       "dataset": "seed"
     }
   ],
-  "establishments": [],
-  "offerings": []
+  "establishments": [
+    {
+      "id": "xeo-xo-43-dang-thi-nhu",
+      "name": "Xéo Xọ",
+      "isSample": false,
+      "address": "43 Đặng Thị Nhu",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.697306,
+        10.769364
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=X%C3%A9o%20X%E1%BB%8D%2C%2043%20%C4%90%E1%BA%B7ng%20Th%E1%BB%8B%20Nhu%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-10-best-modern-ao-dai-shops-in-ho-chi-minh-city-mytour.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "lahoa-42-ton-that-thiep",
+      "name": "Làhoa",
+      "isSample": false,
+      "address": "42 Tôn Thất Thiệp",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.702299,
+        10.773724
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=L%C3%A0hoa%2C%2042%20T%C3%B4n%20Th%E1%BA%A5t%20Thi%E1%BB%87p%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-10-best-modern-ao-dai-shops-in-ho-chi-minh-city-mytour.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "onon-made-1c-le-thi-rieng",
+      "name": "OnOn Made",
+      "isSample": false,
+      "address": "1C Lê Thị Riêng",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.690945,
+        10.77123
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=OnOn%20Made%2C%201C%20L%C3%AA%20Th%E1%BB%8B%20Ri%C3%AAng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-10-best-modern-ao-dai-shops-in-ho-chi-minh-city-mytour.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "ao-dai-ha-cuc-91-ly-tu-trong",
+      "name": "Áo Dài Hà Cúc",
+      "isSample": false,
+      "address": "91 Lý Tự Trọng",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.7016,
+        10.77857
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%C3%81o%20D%C3%A0i%20H%C3%A0%20C%C3%BAc%2C%2091%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-10-best-modern-ao-dai-shops-in-ho-chi-minh-city-mytour.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "saigon-ceramics-ly-tu-trong-26-ly-tu-trong",
+      "name": "Saigon Ceramics (Lý Tự Trọng)",
+      "isSample": false,
+      "address": "26 Lý Tự Trọng",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.701136,
+        10.778196
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Saigon%20Ceramics%2C%2026%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "craft shop",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-6-beautiful-ceramic-stores-in-district-1-ho-chi-minh-city-mytour.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      }
+    },
+    {
+      "id": "saigon-ceramics-nguyen-hue-42-nguyen-hue",
+      "name": "Saigon Ceramics (Nguyễn Huệ)",
+      "isSample": false,
+      "address": "42 Nguyễn Huệ",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.704259,
+        10.774095
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Saigon%20Ceramics%2C%2042%20Nguy%E1%BB%85n%20Hu%E1%BB%87%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "craft shop",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-6-beautiful-ceramic-stores-in-district-1-ho-chi-minh-city-mytour.html",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "lastVerified": "2026-12-01",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      }
+    }
+  ],
+  "offerings": [
+    {
+      "itemId": "ao-dai",
+      "establishmentId": "xeo-xo-43-dang-thi-nhu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “If you're looking for modern Ao Dai, the store is the perfect place” (43 Đặng Thị Nhu, Nguyễn Thái Bình Ward, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-10-best-modern-ao-dai-shops-in-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "ao-dai",
+      "establishmentId": "lahoa-42-ton-that-thiep",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “Làhoa offers a wide variety of modern Ao Dai styles” (1st Floor, 42 Tôn Thất Thiệp Apartment, Bến Nghé Ward, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-10-best-modern-ao-dai-shops-in-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "ao-dai",
+      "establishmentId": "onon-made-1c-le-thi-rieng",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “a boutique that specializes in creating modernized Ao Dai”, custom-made (1C Lê Thị Riêng, Phạm Ngũ Lão, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-10-best-modern-ao-dai-shops-in-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "ao-dai",
+      "establishmentId": "ao-dai-ha-cuc-91-ly-tu-trong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: Hà Cúc is dedicated to “the beauty of traditional Ao Dai” (91 Lý Tự Trọng, Bến Thành Ward, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-10-best-modern-ao-dai-shops-in-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "gom-viet-nam",
+      "establishmentId": "saigon-ceramics-ly-tu-trong-26-ly-tu-trong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: ceramics “made by … artisans from famous ceramic villages like Bát Tràng, Biên Hòa, and Bình Dương” (2nd Floor, 26 Lý Tự Trọng, District 1).",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-6-beautiful-ceramic-stores-in-district-1-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "gom-viet-nam",
+      "establishmentId": "saigon-ceramics-nguyen-hue-42-nguyen-hue",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: same brand, second shop (2nd Floor, 42 Nguyễn Huệ, District 1); Bát Tràng, Biên Hòa and Bình Dương ceramics.",
+        "url": "https://mytour.vn/en/blog/bai-viet/top-6-beautiful-ceramic-stores-in-district-1-ho-chi-minh-city-mytour.html"
+      },
+      "lastVerified": "2026-12-01"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 # Business profile completeness
 
-Generated 2026-11-30 by `npm run data:profile-completeness` from the canonical data. Do not edit by hand. Machine-readable: `docs/profile-completeness.json`.
+Generated 2026-12-01 by `npm run data:profile-completeness` from the canonical data. Do not edit by hand. Machine-readable: `docs/profile-completeness.json`.
 
 **Targets** are the PO's proposed launch quality standard (2026-11-28) — target coverage, not measured coverage. **Current** is measured from the records; a field counts only if the record carries it. Real records only (no samples). ✅ meets target · 🟡 at least half way · 🔴 below half.
 
-**845 real establishments** (Food 793 · Coffee 9 · Bars 30 · Spa 6 · Sport 7). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 2; checked in the last 90 days: 100 %.
+**859 real establishments** (Food 793 · Coffee 9 · Bars 30 · Spa 6 · Sport 8). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 3; checked in the last 90 days: 100 %.
 
 ## Overall vs launch standard
 
 | Field | Target | Current | Count | |
 | --- | --- | --- | --- | --- |
-| Business name & category | 100 % | 100 % | 845/845 | ✅ |
-| Verified address | 100 % | 99.6 % | 842/845 | 🟡 |
-| Validated location | 100 % | 28.4 % | 240/845 | 🔴 |
-| Operating status | 90 % | 30.1 % | 254/845 | 🔴 |
-| Phone or contact channel | 85 % | 2.1 % | 18/845 | 🔴 |
-| Opening hours | 80 % | 29.1 % | 246/845 | 🔴 |
-| Menu or service list | 80 % | 0 % | 0/845 | 🔴 |
-| Published prices | 70 % | 3.2 % | 27/845 | 🔴 |
-| Actual business photography | 50 % | 0.1 % | 1/845 | 🔴 |
-| ↳ of which phone number | — | 2.1 % | 18/845 | |
-| Source freshness (≤ 90 days) | — | 100 % | 845/845 | |
+| Business name & category | 100 % | 100 % | 859/859 | ✅ |
+| Verified address | 100 % | 99.7 % | 856/859 | 🟡 |
+| Validated location | 100 % | 28.4 % | 244/859 | 🔴 |
+| Operating status | 90 % | 29.6 % | 254/859 | 🔴 |
+| Phone or contact channel | 85 % | 2.1 % | 18/859 | 🔴 |
+| Opening hours | 80 % | 28.6 % | 246/859 | 🔴 |
+| Menu or service list | 80 % | 0 % | 0/859 | 🔴 |
+| Published prices | 70 % | 3.1 % | 27/859 | 🔴 |
+| Actual business photography | 50 % | 0.1 % | 1/859 | 🔴 |
+| ↳ of which phone number | — | 2.1 % | 18/859 | |
+| Source freshness (≤ 90 days) | — | 100 % | 859/859 | |
 
 ## By research area
 
@@ -28,13 +28,13 @@ Areas follow the PO's research split. An establishment is counted in the first a
 
 | Area | Owner | Profiles | Launch-ready | Name | Address | Pin | Status | Contact | Hours | Menu | Prices | Photo | Phone | ≤ 90 d |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Thảo Điền & An Phú | ChatGPT | 11 | 0 | 100 % | 100 % | 36.4 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| Thảo Điền & An Phú | ChatGPT | 14 | 0 | 100 % | 100 % | 35.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Sala & Thủ Thiêm | ChatGPT | 2 | 0 | 100 % | 100 % | 50 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Q7 & Phú Mỹ Hưng | ChatGPT | 52 | 0 | 100 % | 100 % | 30.8 % | 23.1 % | 0 % | 23.1 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Q1 & Q3 | Claude Code | 195 | 0 | 100 % | 100 % | 23.6 % | 43.1 % | 7.7 % | 40.5 % | 0 % | 11.8 % | 0.5 % | 7.7 % | 100 % |
 | Phú Nhuận & Bình Thạnh | Claude Code | 72 | 0 | 100 % | 100 % | 6.9 % | 33.3 % | 4.2 % | 30.6 % | 0 % | 5.6 % | 0 % | 4.2 % | 100 % |
 | Other districts | unassigned | 370 | 0 | 100 % | 100 % | 11.9 % | 35.9 % | 0 % | 35.9 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| District not in address | unassigned | 143 | 0 | 100 % | 97.9 % | 86.7 % | 0.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| District not in address | unassigned | 154 | 0 | 100 % | 98.1 % | 82.5 % | 0.6 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 
 Columns: Name = Business name & category (target 100 %) · Address = Verified address (target 100 %) · Pin = Validated location (target 100 %) · Status = Operating status (target 90 %) · Contact = Phone or contact channel (target 85 %) · Hours = Opening hours (target 80 %) · Menu = Menu or service list (target 80 %) · Prices = Published prices (target 70 %) · Photo = Actual business photography (target 50 %).
 
@@ -46,6 +46,8 @@ Columns: Name = Business name & category (target 100 %) · Address = Verified ad
 | coffee | 9 | 0 | 100 % | 100 % | 33.3 % | 11.1 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | bars | 30 | 0 | 100 % | 100 % | 46.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | spa | 6 | 0 | 100 % | 100 % | 0 % | 16.7 % | 0 % | 0 % | 0 % | 0 % | 0 % |
+| beauty | 8 | 0 | 100 % | 100 % | 12.5 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
+| shopping | 6 | 0 | 100 % | 100 % | 50 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | sport | 7 | 0 | 100 % | 100 % | 28.6 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 
 ## Definitions
@@ -66,13 +68,16 @@ Columns: Name = Business name & category (target 100 %) · Address = Verified ad
 
 Existing profiles first (PO: enrich before adding). Ordered by number of linked dishes/items, then most missing fields. Full lists in the JSON.
 
-### Thảo Điền & An Phú — ChatGPT (11 profiles missing fields)
+### Thảo Điền & An Phú — ChatGPT (14 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |
 | Bang Bang Pickleball Club (`bang-bang-pickleball-club`) | sport | 2 | location, status, contact, hours, menu, prices |
+| Maria Nail House (`maria-nail-house-9c-thao-dien`) | beauty | 2 | location, status, contact, hours, menu, prices |
+| Fame Nails (Thảo Điền) (`fame-nails-thao-dien-10-thao-dien`) | beauty | 2 | status, contact, hours, menu, prices |
 | Anh Coffee Matcha Bar (`anh-coffee-matcha-bar-37-thao-dien`) | coffee | 1 | location, status, contact, hours, menu, prices |
 | Belgica Brewpub (`belgica-brewpub-198a-nguyen-van-huong`) | bars | 1 | location, status, contact, hours, menu, prices |
+| Luna Nguyen Nail & Beauty (`luna-nguyen-nail-beauty-11a-xuan-thuy`) | beauty | 1 | location, status, contact, hours, menu, prices |
 | Pasteur Street Craft Beer – Thảo Điền (`pasteur-street-craft-beer-thao-dien-120-xuan-thuy`) | bars | 1 | location, status, contact, hours, menu, prices |
 | PickoLand Thảo Điền Pickleball Club (`pickoland-thao-dien`) | sport | 1 | location, status, contact, hours, menu, prices |
 | Tiệm Bia Gà – Thảo Điền (`tiem-bia-ga-thao-dien-26b-xuan-thuy`) | bars | 1 | location, status, contact, hours, menu, prices |

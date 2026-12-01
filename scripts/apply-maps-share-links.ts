@@ -23,7 +23,7 @@ const ACCEPT = new Set(["exact", "same-business-different-name", "closed"]);
 const wanted = new Map(rows.filter((r) => ACCEPT.has(r.match) && isGoogleMapsPlaceUrl(r.share_link)).map((r) => [r.id, r]));
 const skipped = rows.filter((r) => !wanted.has(r.id)).map((r) => `${r.id} (${r.match || "no match"}${r.share_link && !isGoogleMapsPlaceUrl(r.share_link) && r.share_link !== "NOT FOUND" ? ", not a place link" : ""})`);
 
-const dirs = ["data/source/venue-research", ...["bars", "coffee", "spa", "sport"].map((m) => `data/source/experiences/${m}`)];
+const dirs = ["data/source/venue-research", ...["bars", "coffee", "spa", "beauty", "shopping", "sport"].map((m) => `data/source/experiences/${m}`)];
 const done = new Set<string>();
 for (const dir of dirs) {
   for (const f of readdirSync(path.join(root, dir)).filter((x) => /^batch-[\w-]+\.json$/.test(x))) {

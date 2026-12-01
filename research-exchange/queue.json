@@ -1468,6 +1468,71 @@
         "report": "research-exchange/reports/CC-FOODY-001.md"
       },
       "updatedAt": "2026-11-30"
+    },
+    {
+      "batchId": "CC-BEAUTY-001",
+      "experience": "beauty",
+      "kind": "venues",
+      "scope": "BEAUTY-03 · nail salons in District 1 and Thảo Điền named with address + exact service by a published guide",
+      "claims": {
+        "items": [
+          "nails-gel-polish",
+          "nails-art",
+          "nails-extensions",
+          "nails-manicure",
+          "lash-extensions"
+        ],
+        "districts": [
+          "Quận 1",
+          "Thảo Điền"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://mytour.vn/en/blog/bai-viet/top-12-most-beautiful-and-reliable-nail-salons-in-ho-chi-minh-city.html",
+        "https://mytour.vn/en/blog/bai-viet/top-11-beautiful-and-high-quality-nail-salons-in-district-1-ho-chi-minh-city-mytour.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-uy-tin-nhat-quan-2-tp-ho-chi-minh.html"
+      ],
+      "importStatus": "imported 2026-12-01 (8 venues)",
+      "validation": {
+        "at": "2026-12-01",
+        "accepted": 8,
+        "rejected": 2,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-BEAUTY-001.md"
+      },
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "batchId": "CC-SHOP-001",
+      "experience": "shopping",
+      "kind": "venues",
+      "scope": "SHOP-02 · District 1 shops selling áo dài and Vietnamese ceramics, named with address + product by a published guide",
+      "claims": {
+        "items": [
+          "ao-dai",
+          "gom-viet-nam"
+        ],
+        "districts": [
+          "Quận 1"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://mytour.vn/en/blog/bai-viet/top-10-best-modern-ao-dai-shops-in-ho-chi-minh-city-mytour.html",
+        "https://mytour.vn/en/blog/bai-viet/top-6-beautiful-ceramic-stores-in-district-1-ho-chi-minh-city-mytour.html"
+      ],
+      "importStatus": "imported 2026-12-01 (6 venues)",
+      "validation": {
+        "at": "2026-12-01",
+        "accepted": 6,
+        "rejected": 2,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-SHOP-001.md"
+      },
+      "updatedAt": "2026-12-01"
     }
   ]
 }

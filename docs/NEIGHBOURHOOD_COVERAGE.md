@@ -1,6 +1,6 @@
 # Neighbourhood coverage audit
 
-Generated 2026-11-30 by `npm run data:neighbourhoods` from the canonical data. Do not edit by hand.
+Generated 2026-12-01 by `npm run data:neighbourhoods` from the canonical data. Do not edit by hand.
 
 **Method.** An establishment belongs to a neighbourhood only if its coordinates fall inside the neighbourhood's **provisional** search polygon (`data/neighbourhoods/neighbourhoods.json`), never because of a district name. *Exact* = mapped POI/house number; *approx* = street-level pin (house number not located — may sit elsewhere on the street, so membership near an edge is uncertain). Real records only (no samples, no candidates). Targets are the PO's Phase 1 proposals; gaps compare against **all** in-area records, the exact count is the conservative figure.
 
@@ -8,9 +8,9 @@ Generated 2026-11-30 by `npm run data:neighbourhoods` from the canonical data. D
 
 | Neighbourhood | Food | Coffee | Bars | Spa | Sport | Unique venues | Target total |
 | --- | --- | --- | --- | --- | --- | ---: | ---: |
-| Thảo Điền | 3/100 (gap 97) | 1/40 (gap 39) | 4/20 (gap 16) | 0/25 (gap 25) | 3/15 (gap 12) | 11 | 200 |
+| Thảo Điền | 3/100 (gap 97) | 1/40 (gap 39) | 4/20 (gap 16) | 0/25 (gap 25) | 3/15 (gap 12) | 14 | 200 |
 | Sala – Thủ Thiêm | 0/50 (gap 50) | 0/25 (gap 25) | 2/10 (gap 8) | 0/15 (gap 15) | 0/10 (gap 10) | 2 | 110 |
-| Quận 1 – Trung tâm | 47/150 (gap 103) | 5/60 (gap 55) | 14/40 (gap 26) | 0/30 (gap 30) | 3/15 (gap 12) | 69 | 295 |
+| Quận 1 – Trung tâm | 47/150 (gap 103) | 5/60 (gap 55) | 14/40 (gap 26) | 0/30 (gap 30) | 3/15 (gap 12) | 79 | 295 |
 | Phú Mỹ Hưng | 35/100 (gap 65) | 0/40 (gap 40) | 2/15 (gap 13) | 0/35 (gap 35) | 0/20 (gap 20) | 37 | 210 |
 | Vinhomes Central Park – Nguyễn Hữu Cảnh | 1/60 (gap 59) | 0/25 (gap 25) | 0/10 (gap 10) | 0/20 (gap 20) | 0/10 (gap 10) | 1 | 125 |
 | Phan Xích Long – Phú Nhuận | 10/100 (gap 90) | 0/40 (gap 40) | 0/15 (gap 15) | 0/30 (gap 30) | 0/10 (gap 10) | 10 | 195 |
@@ -51,8 +51,8 @@ Generated 2026-11-30 by `npm run data:neighbourhoods` from the canonical data. D
 
 ## Outside all 12 areas and overlaps
 
-- Establishment records (experience × venue) inside at least one area: **218 / 845**; outside all areas: 627 (kept — nothing outside the priority areas is removed).
-- Overlap: Thảo Điền ∩ An Phú – An Khánh: 2 records (provisional polygons touch; resolve when boundaries are reviewed).
+- Establishment records (experience × venue) inside at least one area: **231 / 859**; outside all areas: 628 (kept — nothing outside the priority areas is removed).
+- Overlap: Thảo Điền ∩ An Phú – An Khánh: 3 records (provisional polygons touch; resolve when boundaries are reviewed).
 - Overlap: Quận 1 – Trung tâm ∩ Hồ Con Rùa – Quận 3: 3 records (provisional polygons touch; resolve when boundaries are reviewed).
 - Overlap: Quận 1 – Trung tâm ∩ Ba Son – Golden River: 1 records (provisional polygons touch; resolve when boundaries are reviewed).
 - Overlap: Vinhomes Central Park – Nguyễn Hữu Cảnh ∩ Phạm Viết Chánh: 1 records (provisional polygons touch; resolve when boundaries are reviewed).

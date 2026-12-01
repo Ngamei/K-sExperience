@@ -15,7 +15,7 @@ const read = (p: string) => JSON.parse(readFileSync(path.join(root, p), "utf8"))
 type E = { id: string; name: string; address: string; isSample?: boolean; coordinatePrecision?: string; googleMapsUrl?: string; attributes?: { brand?: string } };
 const rows: (E & { mode: string })[] = [
   ...(read("data/hcmc-restaurants.json").restaurants as E[]).map((e) => ({ ...e, mode: "food" })),
-  ...["coffee", "bars", "spa", "sport"].flatMap((m) => (read(`data/experiences/${m}.json`).establishments as E[]).map((e) => ({ ...e, mode: m }))),
+  ...["coffee", "bars", "spa", "beauty", "shopping", "sport"].flatMap((m) => (read(`data/experiences/${m}.json`).establishments as E[]).map((e) => ({ ...e, mode: m }))),
 ].filter((e) => !e.isSample && !isGoogleMapsPlaceUrl(e.googleMapsUrl));
 
 const DISTRICT = /(quận \d|phú nhuận|bình thạnh|thủ đức|thảo điền|gò vấp|tân bình|tân phú|bình tân|nhà bè|bình chánh|thủ thiêm|an phú|củ chi|hóc môn|cần giờ)/i;
