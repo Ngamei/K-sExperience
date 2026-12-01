@@ -16,7 +16,7 @@ import { DishArt } from "./dish-art";
 export interface MediaPhoto { url: string; credit: string; license: string; sourceUrl?: string }
 
 /** Commons hot-links accept a width parameter; other sources are used as-is. */
-const sized = (url: string, w: number) => (url.includes("Special:FilePath") ? url.replace(/width=\d+/, `width=${w}`) : url);
+export const sized = (url: string, w: number) => (url.includes("Special:FilePath") ? url.replace(/width=\d+/, `width=${w}`) : url);
 
 export function PhotoThumb({ photo, alt, size = 64, className, fallback }: { photo?: MediaPhoto; alt: string; size?: number; className?: string; fallback: React.ReactNode }) {
   const [failed, setFailed] = useState(false);
@@ -24,7 +24,7 @@ export function PhotoThumb({ photo, alt, size = 64, className, fallback }: { pho
   return (
     // eslint-disable-next-line @next/next/no-img-element -- remote Commons images; static export has no image optimizer
     <img
-      src={sized(photo.url, size <= 80 ? 160 : 330)}
+      src={sized(photo.url, Math.min(960, Math.max(240, Math.ceil((size * 3) / 60) * 60)))}
       alt={alt}
       width={size}
       height={size}
@@ -60,8 +60,23 @@ export function HeroPhoto({ photo, alt, creditLabel, testid = "dish-photo", fall
   );
 }
 
-export function DishHeroPhoto({ dish, creditLabel }: { dish: Dish; creditLabel: string }) {
-  return <HeroPhoto photo={dish.photos[0]} alt={`${dish.nameVi} — ${dish.nameEn}`} creditLabel={creditLabel} />;
+export function DishHeroPhoto({ dish, creditLabel, fallback = null }: { dish: Dish; creditLabel: string; fallback?: React.ReactNode }) {
+  return <HeroPhoto photo={dish.photos[0]} alt={`${dish.nameVi} — ${dish.nameEn}`} creditLabel={creditLabel} fallback={fallback} />;
+}
+
+/**
+ * D128 — the photo slot for a dish without a photo (or whose photo fails): the same card as the hero photo,
+ * holding a large version of our own dish illustration, so every dish page has the same layout.
+ */
+export function DishHeroArt({ dish, caption }: { dish: Dish; caption: string }) {
+  return (
+    <figure className="overflow-hidden rounded-3xl border border-line/80 bg-paper" data-testid="dish-hero-art">
+      <div className="flex aspect-[4/3] w-full items-center justify-center bg-[radial-gradient(ellipse_at_center,#fffdf8,#efe9dc)]">
+        <DishArt type={dish.dishType} category={dish.category} size={210} className="shadow-[0_14px_40px_-18px_rgba(41,45,41,.45)]" />
+      </div>
+      <figcaption className="px-4 py-2 text-[11px] leading-snug text-muted">{caption}</figcaption>
+    </figure>
+  );
 }
 
 /**
@@ -82,7 +97,7 @@ export function VenueThumb({ image, alt, onError, fallback }: { image: VenueCard
   return (
     <span className={cn(box, "relative bg-ivory-deep")} data-testid="venue-thumb" data-kind={image.kind}>
       {/* eslint-disable-next-line @next/next/no-img-element -- remote images; static export has no image optimizer */}
-      <img src={sized(image.url, 160)} alt={alt} loading="lazy" onError={() => onError(image.url)} className="aspect-square size-full object-cover" data-testid="venue-thumb-img" />
+      <img src={sized(image.url, 320)} alt={alt} loading="lazy" onError={() => onError(image.url)} className="aspect-square size-full object-cover" data-testid="venue-thumb-img" />
     </span>
   );
 }

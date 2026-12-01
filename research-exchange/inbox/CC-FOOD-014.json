@@ -1,0 +1,3086 @@
+{
+  "batchId": "CC-FOOD-014",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-01",
+  "method": "PO request (2026-12-01): bánh canh cua venues in every former HCMC district. Sources: toplist.vn bánh canh cua lists (Sài Gòn, Quận 10, Bình Dương, Vũng Tàu) and its per-district 'Quán bánh canh ngon nhất' series (Q1, 3, 4, 5, 6, 7, 8, 11, 12, Phú Nhuận, Gò Vấp, Tân Bình, Tân Phú, Bình Tân, Bình Thạnh, Thủ Đức) plus the Bình Chánh / Bình Tân / Phú Nhuận / Gò Vấp breakfast lists (robots.txt allows crawling; <= 1 request / 1.5 s); Foody listings (open status checked) for Hóc Môn, Củ Chi, Nhà Bè, Cần Giờ, Bình Chánh and Quận 9 — where the geocoder could not place an outer-district address, the listing's own map pin is supplied (coordinateSource = the listing); mia.vn for the Cô Diệu Bình Thạnh branch. Kept only entries whose name says bánh canh cua or whose entry text says the venue serves it; dropped bánh canh ghẹ, riêu cua đồng and cua đồng places, entries matched only by the site's tag footer, and addresses without a house number + street (market stalls, apartment blocks, plots). Hours only when one same-day range is given for a single address. No prices, phones or photos. Status: source-listed — not yet verified on site.",
+  "venues": [
+    {
+      "name": "Bánh Canh Cua Bà Ba",
+      "address": "84/6 Nguyễn Biểu",
+      "district": "Quận 5",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+          "evidence": "toplist.vn list “Top 11 Địa chỉ ăn bánh canh ngon nhất tại TP. HCM” includes “Bánh Canh Cua Bà Ba” at 84/6 Nguyễn Biểu, Quận 5, TP. HCM. Entry text: “quán ăn nổi tiếng nhất nhì với hình thức bánh canh nồi, Bánh Canh Cua Bà Ba đã nhận được rất nhiều sự tò mò và hứng thú từ các tí”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua Bà Ba” at 84/6 Nguyễn Biểu, Quận 5, TP. HCM. Entry text: “u trong danh sách những quán bánh canh cua, ghẹ ngon nhất Sài Gòn lại bỏ sót quán Bánh Canh Cua Bà Ba”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận 5, TP. HCM” includes “Bánh Canh Cua Bà Ba” at 84/6 Nguyễn Biểu, Quận 5, TP. HCM. Entry text: “Nổi tiếng với hình thức bánh canh nồi, Bánh Canh Cua Bà Ba nhận được rất nhiều sự tò mò và hứng thú từ các tín đ”."
+        }
+      ],
+      "note": "Source address: 84/6 Nguyễn Biểu, Quận 5, TP. HCM · Source hours: 08:00 - 20:00",
+      "openingHours": {
+        "mon": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Nhà Hàng Nàng Cua",
+      "address": "56 Mạc Đĩnh Chi",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+          "evidence": "toplist.vn list “Top 11 Địa chỉ ăn bánh canh ngon nhất tại TP. HCM” includes “Nhà Hàng Nàng Cua” at 56 Mạc Đĩnh Chi, Dakao, Quận 1, TP. HCM. Entry text: “Bánh canh cua ở đây mang hương vị hết sức đặc biệt không thể trộn lẫn”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Nàng Cua” at 56 Mạc Đĩnh Chi, Quận 1, TP. HCM. Entry text: “Nàng Cua - Bánh Canh Cua là sự kết hợp hoàn hảo giữa vị bùi, béo của ghẹ, vị chua ca”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 1, TP. HCM” includes “Bánh Canh Cua - Nàng Cua” at 56 Mạc Đĩnh Chi, Quận 1, TP. HCM. Entry text: “Quán được biết đến với món bánh canh cua thơm ngon và đậm đà”."
+        }
+      ],
+      "note": "Source address: 56 Mạc Đĩnh Chi, Dakao, Quận 1, TP. HCM · Source hours: 10:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua 87 Trần Khắc Chân",
+      "address": "87 Trần Khắc Chân",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+          "evidence": "toplist.vn list “Top 11 Địa chỉ ăn bánh canh ngon nhất tại TP. HCM” includes “Bánh Canh Cua 87 Trần Khắc Chân” at 87 Trần Khắc Chân, Quận 1, TP. HCM. Entry text: “rong danh sách những địa chỉ bán bánh canh cua ngon và chất lượng tại TP”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua 87 Trần Khắc Chân” at 87 Trần Khắc Chân, Quận 1, TP. HCM. Entry text: “đến bánh cánh cua Sài Gòn vừa rẻ, vừa ngon không thể không nhắc đến Bánh Canh Cua 87 Trần Khắc Chân”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 1, TP. HCM” includes “Bánh Canh Cua 87 Trần Khắc Chân” at 87 Trần Khắc Chân, Quận 1, TP. HCM. Entry text: “Món bánh canh cua mà thiếu đi bánh phồng chiên quả là không thể tròn vị được”."
+        }
+      ],
+      "note": "Source address: 87 Trần Khắc Chân, Quận 1, TP. HCM · Source hours: 11:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Hoàng Lan",
+      "address": "484 Vĩnh Viễn",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+          "evidence": "toplist.vn list “Top 11 Địa chỉ ăn bánh canh ngon nhất tại TP. HCM” includes “Bánh Canh Cua Hoàng Lan” at 484 Vĩnh Viễn, Quận 10, TP. HCM. Entry text: “Với hơn 23 năm kinh nghiệm, quán bánh canh cua này đã để lại những dư vị khó quên trong lòng biết bao thực”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua Hoàng Lan” at 484 Vĩnh Viễn, Quận 10, TP. HCM. Entry text: “Nhân Bánh Canh Cua Hoàng Lan thường bao gồm 2 - 3 nguyên liệu, ví dụ: tôm - ch”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua Hoàng Lan” at 484 Vĩnh Viễn, Phường 8, Quận 10, TP. HCM. Entry text: “theo trong danh sách này mà Toplist muốn giới thiệu đến bạn là quán Bánh canh cua Hoàng Lan”."
+        }
+      ],
+      "note": "Source address: 484 Vĩnh Viễn, Quận 10, TP. HCM · Source hours: 10:30 - 22:30",
+      "openingHours": {
+        "mon": [
+          [
+            "10:30",
+            "22:30"
+          ]
+        ],
+        "tue": [
+          [
+            "10:30",
+            "22:30"
+          ]
+        ],
+        "wed": [
+          [
+            "10:30",
+            "22:30"
+          ]
+        ],
+        "thu": [
+          [
+            "10:30",
+            "22:30"
+          ]
+        ],
+        "fri": [
+          [
+            "10:30",
+            "22:30"
+          ]
+        ],
+        "sat": [
+          [
+            "10:30",
+            "22:30"
+          ]
+        ],
+        "sun": [
+          [
+            "10:30",
+            "22:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Cô Tư",
+      "address": "45 Bạch Vân",
+      "district": "Quận 5",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+          "evidence": "toplist.vn list “Top 11 Địa chỉ ăn bánh canh ngon nhất tại TP. HCM” includes “Bánh Canh Cua Cô Tư” at 45 Bạch Vân, Quận 5, TP. HCM. Entry text: “òn, quán Bánh Canh Cua Cô Tư đã là một địa điểm ăn uống không còn quá xa lạ”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận 5, TP. HCM” includes “Bánh Canh Cua Cô Tư” at 45 Bạch Vân, Quận 5, TP. HCM. Entry text: “Nước dùng ở Bánh Canh Cua Cô Tư đặc, màu nâu đỏ hấp dẫn, đầy chả cua, giò”."
+        }
+      ],
+      "note": "Source address: 45 Bạch Vân, Quận 5, TP. HCM · Source hours: 13:30 - 17:00",
+      "openingHours": {
+        "mon": [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        "sun": [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Út Thảo",
+      "address": "427 Hậu Giang",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua Út Thảo” at 427 Hậu Giang, Quận 6, TP. HCM 171 Lê Thánh Tôn, Quận 1, TP. HCM 294 Tên Lửa, Quận Bình Tân, TP. HCM Điện thoại: 0799 242 424. Entry text: “Bánh Canh Cua Út Thảo mang những nét đặc sắc của bánh canh miền Nam”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 6, TP. HCM” includes “Bánh Canh Cua Út Thảo” at 427 Hậu Giang, Quận 6, TP. HCM. Entry text: “h canh cua trứ danh - Bánh Canh Cua Út Thảo”."
+        }
+      ],
+      "note": "Source address: 427 Hậu Giang, Quận 6, TP. HCM 171 Lê Thánh Tôn, Quận 1, TP. HCM 294 Tên Lửa, Quận Bình Tân, TP. HCM Điện thoại: 0799 242 424 · Source hours: 08:00 - 22:30"
+    },
+    {
+      "name": "Bánh Canh Cua Út Thảo",
+      "address": "171 Lê Thánh Tôn",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua Út Thảo” at 427 Hậu Giang, Quận 6, TP. HCM 171 Lê Thánh Tôn, Quận 1, TP. HCM 294 Tên Lửa, Quận Bình Tân, TP. HCM Điện thoại: 0799 242 424. Entry text: “Bánh Canh Cua Út Thảo mang những nét đặc sắc của bánh canh miền Nam”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 1, TP. HCM” includes “Bánh Canh Cua Út Thảo” at 171 Lê Thánh Tôn, Quận 1, TP. HCM. Entry text: “Khác biệt hoàn toàn với những quán ở Sài Gòn, bánh canh cua Út Thảo sẽ mang lại cho bạn một khẩu vị mới lạ của món bánh”."
+        }
+      ],
+      "note": "Source address: 427 Hậu Giang, Quận 6, TP. HCM 171 Lê Thánh Tôn, Quận 1, TP. HCM 294 Tên Lửa, Quận Bình Tân, TP. HCM Điện thoại: 0799 242 424 · Source hours: 08:00 - 22:30"
+    },
+    {
+      "name": "Bánh Canh Cua Út Thảo",
+      "address": "294 Tên Lửa",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua Út Thảo” at 427 Hậu Giang, Quận 6, TP. HCM 171 Lê Thánh Tôn, Quận 1, TP. HCM 294 Tên Lửa, Quận Bình Tân, TP. HCM Điện thoại: 0799 242 424. Entry text: “Bánh Canh Cua Út Thảo mang những nét đặc sắc của bánh canh miền Nam”."
+        }
+      ],
+      "note": "Source address: 427 Hậu Giang, Quận 6, TP. HCM 171 Lê Thánh Tôn, Quận 1, TP. HCM 294 Tên Lửa, Quận Bình Tân, TP. HCM Điện thoại: 0799 242 424 · Source hours: 08:00 - 22:30"
+    },
+    {
+      "name": "Bánh Canh Cua 14",
+      "address": "221 Trần Bình Trọng",
+      "district": "Quận 5",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua 14” at 221 Trần Bình Trọng, Quận 5, TP. HCM. Entry text: “Mặc cho sự chi chít của hàng quán mọc lên tại thành phố mang tên Bác, quán Bánh Canh Cua 14 vẫn là một trong những địa chỉ yêu thích của giới trẻ Sà”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận 5, TP. HCM” includes “Bánh Canh Cua 14” at 221 Trần Bình Trọng, Quận 5, TP. HCM. Entry text: “h món bánh canh cua đậm đà hương vị”."
+        }
+      ],
+      "note": "Source address: 221 Trần Bình Trọng, Quận 5, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Lộc Vừng",
+      "address": "19/3 Bình Thới",
+      "district": "Quận 11",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-11-tp-hcm-55189.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua Lộc Vừng” at 19/3 Bình Thới, Quận 11, TP. HCM. Entry text: “Bánh canh cua Lộc Vừng mang những nét đặc sắc của bánh canh miền Nam”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-11-tp-hcm-55189.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 11, TP. HCM” includes “Hương Cua Việt” at 19/3 Bình Thới, Quận 11, TP. HCM. Entry text: “iện Nằm ở địa chỉ 19/3 Bình Thới, quận 11, Hương Cua Việt bán 1 món duy nhất là bánh canh cua”."
+        }
+      ],
+      "note": "Source address: 19/3 Bình Thới, Quận 11, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Dì Bình",
+      "address": "28 Xóm Chiếu",
+      "district": "Quận 4",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-4-tp-hcm-55183.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua Dì Bình” at 28 Xóm Chiếu, Quận 4, TP. HCM. Entry text: “Bánh Canh Cua Dì Bình là sự kết hợp hoàn hảo giữa vị bùi, béo của cua, vị”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-4-tp-hcm-55183.htm",
+          "evidence": "toplist.vn list “Top 6 Quán bánh canh ngon nhất Quận 4, TP. HCM” includes “Bánh Canh Cua Dì Bình” at 28 Xóm Chiếu, Quận 4, TP. HCM. Entry text: “Mặc cho sự chi chít của hàng quán mọc lên tại thành phố mang tên Bác, quán Bánh Canh Cua Dì Bình vẫn là một trong những địa chỉ yêu thích của giới t”."
+        }
+      ],
+      "note": "Source address: 28 Xóm Chiếu, Quận 4, TP. HCM · Source hours: 05:45 - 21:15",
+      "openingHours": {
+        "mon": [
+          [
+            "05:45",
+            "21:15"
+          ]
+        ],
+        "tue": [
+          [
+            "05:45",
+            "21:15"
+          ]
+        ],
+        "wed": [
+          [
+            "05:45",
+            "21:15"
+          ]
+        ],
+        "thu": [
+          [
+            "05:45",
+            "21:15"
+          ]
+        ],
+        "fri": [
+          [
+            "05:45",
+            "21:15"
+          ]
+        ],
+        "sat": [
+          [
+            "05:45",
+            "21:15"
+          ]
+        ],
+        "sun": [
+          [
+            "05:45",
+            "21:15"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Út Lệ",
+      "address": "210 Tô Hiến Thành",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua Út Lệ” at 204 - 210 Tô Hiến Thành, Quận 10, TP. HCM. Entry text: “Đến với thành phố xinh đẹp, hiện đại này nhất định bạn phải thưởng thức món bánh canh cua”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua Út Lệ” at 204 - 210 Tô Hiến Thành, Phường 15, Quận 10, TP. HCM. Entry text: “một địa chỉ bán bánh canh cua nổi tiếng và lâu đời thì chắc chắn đó chính là Bánh canh cua Út Lệ”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận 5, TP. HCM” includes “Bánh Canh Cua Út Lệ” at 210 Tô Hiến Thành, Quận 10, TP. HCM. Entry text: “Quán còn nổi tiếng với loại bánh canh cua giò heo, hương vị đậm đà, khó quên”."
+        }
+      ],
+      "note": "Source address: 204 - 210 Tô Hiến Thành, Quận 10, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua 46 Huỳnh Mẫn Đạt",
+      "address": "46 Huỳnh Mẫn Đạt",
+      "district": "Quận 5",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua 46 Huỳnh Mẫn Đạt” at 46 Huỳnh Mẫn Đạt, Quận 5, TP. HCM. Entry text: “Ngoài bánh canh, quán Bánh Canh Cua 46 Huỳnh Mẫn Đạt này còn phục vụ: rau câu lá dứa, sữa đậu n”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận 5, TP. HCM” includes “Bánh Canh Cua - Huỳnh Mẫn Đạt” at 46 Huỳnh Mẫn Đạt, Quận 5, TP. HCM. Entry text: “Nhiều người nói rằng tới Sài Gòn mà chưa qua quán ăn bánh canh ghẹ Bánh Canh Cua - Huỳnh Mẫn Đạt thì thực sự hối tiếc”."
+        }
+      ],
+      "note": "Source address: 46 Huỳnh Mẫn Đạt, Quận 5, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua 270",
+      "address": "266 Thích Quảng Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-nhat-tinh-binh-duong-56947.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-nhat-tinh-binh-duong-56947.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh cua ngon nhất tỉnh Bình Dương” includes “Bánh Canh Cua 270” at 266 Thích Quảng Đức, TP. Thủ Dầu Một, Bình Dương. Entry text: “Quán Bánh Canh Cua 270 tại Bình Dương là một trong những quán bánh canh cua nổi tiếng và được yêu thích bởi chất lượng đồ ăn và không g”."
+        }
+      ],
+      "note": "Source address: 266 Thích Quảng Đức, TP. Thủ Dầu Một, Bình Dương · Source hours: 07:00 - 22:00 · Former area: Thủ Dầu Một",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Tú",
+      "address": "124 Nguyễn An Ninh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-nhat-tinh-binh-duong-56947.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-nhat-tinh-binh-duong-56947.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh cua ngon nhất tỉnh Bình Dương” includes “Bánh Canh Cua Tú” at 124 Nguyễn An Ninh, TP. Dĩ An, Bình Dương. Entry text: “p chút gia vị và nấu chín trong nước dùng để tạo nên hương vị đặc trưng của món bánh canh cua”."
+        }
+      ],
+      "note": "Source address: 124 Nguyễn An Ninh, TP. Dĩ An, Bình Dương · Source hours: 06:30 - 21:00 · Former area: Dĩ An",
+      "openingHours": {
+        "mon": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua",
+      "address": "19 Nguyễn Trãi",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-nhat-tinh-binh-duong-56947.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-nhat-tinh-binh-duong-56947.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh cua ngon nhất tỉnh Bình Dương” includes “Bánh Canh Cua” at 19 Nguyễn Trãi, TP. Thủ Dầu Một, Bình Dương. Entry text: “Đến với quán Bánh Canh Cua , thực khách sẽ được thưởng thức bánh canh tô to, khẩu phần”."
+        }
+      ],
+      "note": "Source address: 19 Nguyễn Trãi, TP. Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    },
+    {
+      "name": "Bánh Canh Cua",
+      "address": "5A Châu Văn Tiếp",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-nhat-tinh-binh-duong-56947.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-nhat-tinh-binh-duong-56947.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh cua ngon nhất tỉnh Bình Dương” includes “Bánh Canh Cua” at 5A Châu Văn Tiếp, TP. Thuận An, Bình Dương. Entry text: “Bánh Canh Cua mang những nét đặc sắc của bánh canh miền Nam”."
+        }
+      ],
+      "note": "Source address: 5A Châu Văn Tiếp, TP. Thuận An, Bình Dương · Source hours: 07:00 - 22:00 · Former area: Thuận An"
+    },
+    {
+      "name": "Bánh Canh Cua - Tôm Tích 86",
+      "address": "325 Vĩnh Viễn",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua - Tôm Tích 86” at 325 Vĩnh Viễn, Phường 5, Quận 10, TP. HCM 252 Nguyễn Tri Phương, Phường 4, Quận 10, TP. HCM. Entry text: “a hè nhưng chất lượng của món ăn vẫn luôn được đảm bảo, mang đến cho bạn một tô bánh canh cua đậm vị đặc trưng”."
+        }
+      ],
+      "note": "Source address: 325 Vĩnh Viễn, Phường 5, Quận 10, TP. HCM 252 Nguyễn Tri Phương, Phường 4, Quận 10, TP. HCM · Source hours: 06:00 - 3:00"
+    },
+    {
+      "name": "Bánh Canh Cua - Tôm Tích 86",
+      "address": "252 Nguyễn Tri Phương",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua - Tôm Tích 86” at 325 Vĩnh Viễn, Phường 5, Quận 10, TP. HCM 252 Nguyễn Tri Phương, Phường 4, Quận 10, TP. HCM. Entry text: “a hè nhưng chất lượng của món ăn vẫn luôn được đảm bảo, mang đến cho bạn một tô bánh canh cua đậm vị đặc trưng”."
+        }
+      ],
+      "note": "Source address: 325 Vĩnh Viễn, Phường 5, Quận 10, TP. HCM 252 Nguyễn Tri Phương, Phường 4, Quận 10, TP. HCM · Source hours: 06:00 - 3:00"
+    },
+    {
+      "name": "Bánh Canh Cua Gánh",
+      "address": "25 Bắc Hải",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua Hải Cua” at 25 Bắc Hải, Phường 15, Quận 10, TP. HCM. Entry text: “ánh cua Sài Gòn vừa rẻ, vừa ngon không thể không nhắc đến Bánh Canh Cua Hải Cua”."
+        }
+      ],
+      "note": "Source address: 25 Bắc Hải, Phường 15, Quận 10, TP. HCM · The same list also names “Bánh Canh Cua Hải Cua” at this address; signed name to confirm on site."
+    },
+    {
+      "name": "Bánh Canh Cua Cô Châu",
+      "address": "568 Bà Hạt",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua Cô Châu” at 568 Bà Hạt, Phường 6, Quận 10, TP. HCM. Entry text: “m một quán bánh canh cua ngon và chất lượng nhưng giá thành rẻ thì hãy đến với Bánh canh cua Cô Châu”."
+        }
+      ],
+      "note": "Source address: 568 Bà Hạt, Phường 6, Quận 10, TP. HCM · Source hours: 10:30 – 19:30",
+      "openingHours": {
+        "mon": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "tue": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "wed": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "thu": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "fri": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "sat": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "sun": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Tứ Ký Quán",
+      "address": "112 Ngô Quyền",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Tứ Ký Quán” at 112 Ngô Quyền, Phường 5, Quận 10, TP. HCM. Entry text: “gay Tứ Ký Quán là một cái tên không thể nào vắng mặt trong danh sách những quán bánh canh cua ngon nhất tại quận 10”."
+        }
+      ],
+      "note": "Source address: 112 Ngô Quyền, Phường 5, Quận 10, TP. HCM · Source hours: 06:30 - 19:30",
+      "openingHours": {
+        "mon": [
+          [
+            "06:30",
+            "19:30"
+          ]
+        ],
+        "tue": [
+          [
+            "06:30",
+            "19:30"
+          ]
+        ],
+        "wed": [
+          [
+            "06:30",
+            "19:30"
+          ]
+        ],
+        "thu": [
+          [
+            "06:30",
+            "19:30"
+          ]
+        ],
+        "fri": [
+          [
+            "06:30",
+            "19:30"
+          ]
+        ],
+        "sat": [
+          [
+            "06:30",
+            "19:30"
+          ]
+        ],
+        "sun": [
+          [
+            "06:30",
+            "19:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Ngon - Bà Hạt",
+      "address": "64 Bà Hạt",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua Ngon - Bà Hạt” at 64 Bà Hạt, Phường 9, Quận 10, TP. HCM. Entry text: “Đến với quán Bánh canh cua Ngon - Bà Hạt, thực khách sẽ được thưởng thức bánh canh tô”."
+        }
+      ],
+      "note": "Source address: 64 Bà Hạt, Phường 9, Quận 10, TP. HCM · Source hours: 11:00 - 18:00",
+      "openingHours": {
+        "mon": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua 29",
+      "address": "206 Nguyễn Tri Phương",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua 29” at 206 Nguyễn Tri Phương, Phường 4, Quận 10, TP. HCM. Entry text: “Mặc cho sự chi chít của hàng quán mọc lên tại thành phố mang tên Bác, quán bánh canh cua 14 vẫn là một trong những địa chỉ yêu thích của giới trẻ Sà”."
+        }
+      ],
+      "note": "Source address: 206 Nguyễn Tri Phương, Phường 4, Quận 10, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Hưng Linh",
+      "address": "495/8/5 Tô Hiến Thành",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua Hưng Linh” at 495/8/5 Tô Hiến Thành, Phường 14, Quận 10, TP. HCM. Entry text: “Nếu là fan của bánh canh cua thì đây là một địa chỉ rất đáng để bạn ghé thăm”."
+        }
+      ],
+      "note": "Source address: 495/8/5 Tô Hiến Thành, Phường 14, Quận 10, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Cô Dung",
+      "address": "18 Thành Thái",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+          "evidence": "toplist.vn list “Top 13 Quán bánh canh cua ngon ở Quận 10, TP. HCM” includes “Bánh Canh Cua Cô Dung” at 18 Thành Thái, Phường 12, Quận 10, TP. HCM. Entry text: “Đến với thành phố xinh đẹp, hiện đại này nhất định bạn phải thưởng thức món bánh canh cua”."
+        }
+      ],
+      "note": "Source address: 18 Thành Thái, Phường 12, Quận 10, TP. HCM"
+    },
+    {
+      "name": "Bánh canh cua A.Rơm",
+      "address": "9 Hoàng Văn Thụ",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ghe-banh-canh-cua-ngon-va-chat-luong-nhat-vung-tau-30258.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ghe-banh-canh-cua-ngon-va-chat-luong-nhat-vung-tau-30258.htm",
+          "evidence": "toplist.vn list “Top 10 Quán bánh canh ghẹ, bánh canh cua ngon và chất lượng nhất Vũng Tàu” includes “Bánh canh cua A.Rơm” at Số 9 Hoàng Văn Thụ, TP. Vũng Tàu, Bà Rịa - Vũng Tàu. Entry text: “Bánh canh cua A”."
+        }
+      ],
+      "note": "Source address: Số 9 Hoàng Văn Thụ, TP. Vũng Tàu, Bà Rịa - Vũng Tàu · Source hours: 05:00 - 20:00 · Former area: Vũng Tàu",
+      "openingHours": {
+        "mon": [
+          [
+            "05:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "05:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "05:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "05:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "05:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "05:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "05:00",
+            "20:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua 123",
+      "address": "123 Nguyễn Trãi",
+      "district": "Quận 5",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận 5, TP. HCM” includes “Bánh Canh Cua 123” at 123 Nguyễn Trãi, Quận 5, TP. HCM. Entry text: “Tại Bánh Canh Cua 123 ở Quận 5, bánh canh được chế biến từ bột gạo, tôm, cua,”."
+        }
+      ],
+      "note": "Source address: 123 Nguyễn Trãi, Quận 5, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh JANG JI",
+      "address": "11 Trần Phú",
+      "district": "Quận 5",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận 5, TP. HCM” includes “Bánh Canh JANG JI” at 11 Trần Phú, Quận 5, TP. HCM. Entry text: “HCM, bánh canh cua được chế biến với những nguyên liệu tươi ngon, đảm bảo vệ s”."
+        }
+      ],
+      "note": "Source address: 11 Trần Phú, Quận 5, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Nguyên Gia",
+      "address": "5N Đường Số 6",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-tp-thu-duc-tp-hcm-55182.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-tp-thu-duc-tp-hcm-55182.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất TP. Thủ Đức, TP. HCM” includes “Bánh Canh Cua Nguyên Gia” at 5N Đường Số 6, TP. Thủ Đức, TP. HCM. Entry text: “Mặc cho sự chi chít của hàng quán mọc lên tại thành phố mang tên Bác, quán Bánh Canh Cua Nguyên Gia vẫn là một trong những địa chỉ yêu thích của giớ”."
+        }
+      ],
+      "note": "Source address: 5N Đường Số 6, TP. Thủ Đức, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Ngọc Thanh",
+      "address": "11 Lương Khải Siêu",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-tp-thu-duc-tp-hcm-55182.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-tp-thu-duc-tp-hcm-55182.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất TP. Thủ Đức, TP. HCM” includes “Bánh Canh Cua Ngọc Thanh” at 11 Lương Khải Siêu, TP. Thủ Đức, TP. HCM. Entry text: “Thưởng thức Bánh Canh Cua Ngọc Thanh một cách trọn vẹn nhất, đã miệng nhất, bạn nên g”."
+        }
+      ],
+      "note": "Source address: 11 Lương Khải Siêu, TP. Thủ Đức, TP. HCM · Source hours: 07:00 - 21:00"
+    },
+    {
+      "name": "Bánh Canh Cua Ngọc Trinh",
+      "address": "4 Tân Vĩnh",
+      "district": "Quận 4",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-4-tp-hcm-55183.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-4-tp-hcm-55183.htm",
+          "evidence": "toplist.vn list “Top 6 Quán bánh canh ngon nhất Quận 4, TP. HCM” includes “Bánh Canh Cua Ngọc Trinh” at 4 Tân Vĩnh, Quận 4, TP. HCM. Entry text: “Với giá cả phải chăng, Bánh Canh Cua Ngọc Trinh rất thích hợp để bạn chọn làm địa chỉ mời bạn bè”."
+        }
+      ],
+      "note": "Source address: 4 Tân Vĩnh, Quận 4, TP. HCM · Source hours: 07:30 – 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "07:30",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:30",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:30",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:30",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:30",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:30",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:30",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua 260",
+      "address": "32 Chợ Lớn",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 6, TP. HCM” includes “Bánh Canh Cua 260” at 32 Chợ Lớn, Quận 6, TP. HCM. Entry text: “ua Sài Gòn vừa rẻ, vừa ngon không thể không nhắc đến Bánh Canh Cua 260”."
+        }
+      ],
+      "note": "Source address: 32 Chợ Lớn, Quận 6, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Thảo",
+      "address": "27 Hẻm Cư Xá Phú Lâm",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 6, TP. HCM” includes “Bánh Canh Cua Thảo” at 27 Hẻm Cư Xá Phú Lâm, Quận 6, TP. HCM. Entry text: “rong danh sách này mà Toplist muốn giới thiệu đến bạn là quán Bánh Canh Cua Thảo”."
+        }
+      ],
+      "note": "Source address: 27 Hẻm Cư Xá Phú Lâm, Quận 6, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua 221",
+      "address": "221 Lê Quang Sung",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 6, TP. HCM” includes “Bánh Canh Cua 221” at 221 Lê Quang Sung, Quận 6, TP. HCM. Entry text: “Muốn ăn bánh canh cua vừa ngon, vừa rẻ thì bạn tham khảo ngay Bánh Canh Cua 221”."
+        }
+      ],
+      "note": "Source address: 221 Lê Quang Sung, Quận 6, TP. HCM · Source hours: 11:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua 360 Phạm Văn Chí",
+      "address": "360 Phạm Văn Chí",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 6, TP. HCM” includes “Bánh Canh Cua 360 Phạm Văn Chí” at 360 Phạm Văn Chí, Quận 6, TP. HCM. Entry text: “u chí đầu tiên và là “kim chỉ nam” để thu hút khách cũng như giữ khách của quán Bánh Canh Cua 360 Phạm Văn Chí này là đảm bảo vệ sinh an toàn thực phẩm,”."
+        }
+      ],
+      "note": "Source address: 360 Phạm Văn Chí, Quận 6, TP. HCM · Source hours: 16:00 - 20:00",
+      "openingHours": {
+        "mon": [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh canh cua Ngọc Trinh",
+      "address": "865 Trần Xuân Soạn",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-7-tp-hcm-55187.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-7-tp-hcm-55187.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 7, TP. HCM” includes “Bánh canh cua Ngọc Trinh” at 865 Trần Xuân Soạn, Quận 7, TP. HCM. Entry text: “Với giá cả phải chăng, Bánh Canh Cua Ngọc Trinh rất thích hợp để bạn chọn làm địa chỉ mời bạn bè”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+          "evidence": "toplist.vn list “Top 16 Quán bánh canh cua, ghẹ nổi tiếng nhất Sài Gòn” includes “Bánh Canh Cua Ngọc Trinh” at 867 Trần Xuân Soạn, Quận 7, TP. HCM. Entry text: “Thưởng thức Bánh Canh Cua Ngọc Trinh một cách trọn vẹn nhất, đã miệng nhất, bạn nên g”."
+        }
+      ],
+      "note": "Source address: 865 Trần Xuân Soạn, Quận 7, TP. HCM · Source hours: 07:00 – 21:30 · Another toplist list gives 867 Trần Xuân Soạn (adjacent number); house number to confirm.",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:30"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:30"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh canh cua 611",
+      "address": "611 Nguyễn Thị Thập",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-7-tp-hcm-55187.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-7-tp-hcm-55187.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 7, TP. HCM” includes “Bánh canh cua 611” at 611 Nguyễn Thị Thập, Quận 7, TP. HCM. Entry text: “Tô bánh canh cua đầy dinh dưỡng với thịt cua đã bóc sẵn vỏ, chả cua vàng tư”."
+        }
+      ],
+      "note": "Source address: 611 Nguyễn Thị Thập, Quận 7, TP. HCM · Source hours: 06:00 – 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua 56",
+      "address": "56C Đường Số 25",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-7-tp-hcm-55187.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-7-tp-hcm-55187.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 7, TP. HCM” includes “Bánh Canh Cua 56” at 56C Số 25, Quận 7, TP. HCM. Entry text: “list muốn giới thiệu đến bạn là Bánh Canh Cua 56”."
+        }
+      ],
+      "note": "Source address: 56C Số 25, Quận 7, TP. HCM · Source hours: 08:00 - 20:00"
+    },
+    {
+      "name": "Bánh canh cua Anh Hiệp",
+      "address": "490 Dương Bá Trạc",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 8, TP. HCM” includes “Bánh canh cua Anh Hiệp” at 490 Dương Bá Trạc, Quận 8, TP. HCM. Entry text: “hách Quận 8, quán Bánh canh cua Anh Hiệp đã là một địa điểm ăn uống không còn quá xa lạ”."
+        }
+      ],
+      "note": "Source address: 490 Dương Bá Trạc, Quận 8, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Bà Nga",
+      "address": "105 Nguyễn Chế Nghĩa",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 8, TP. HCM” includes “Bánh Canh Cua Bà Nga” at 105 Nguyễn Chế Nghĩa, Quận 8, TP. HCM. Entry text: “Để cho ra đời những nồi bánh canh cua ngon tuyệt vời, quán sử dụng những nguyên liệu được chuẩn b”."
+        }
+      ],
+      "note": "Source address: 105 Nguyễn Chế Nghĩa, Quận 8, TP. HCM · Source hours: 06:00 – 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Ngọc Thạch",
+      "address": "41 Âu Dương Lân",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 8, TP. HCM” includes “Bánh Canh Cua Ngọc Thạch” at 41 Âu Dương Lân, Quận 8, TP. HCM. Entry text: “Một tô bánh canh cua của quán có sự hấp dẫn khó cưỡng bởi rất nhiều loại topping”."
+        }
+      ],
+      "note": "Source address: 41 Âu Dương Lân, Quận 8, TP. HCM · Source hours: 17:00 – 23:30",
+      "openingHours": {
+        "mon": [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        "tue": [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        "wed": [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        "thu": [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        "fri": [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        "sat": [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        "sun": [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Bà Tư",
+      "address": "296 Bông Sao",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 8, TP. HCM” includes “Bánh Canh Cua Bà Tư” at 296 Bông Sao, Quận 8, TP. HCM. Entry text: “Cách chế biến tại Bánh Canh Cua Bà Tư luôn đảm bảo vệ sinh, an toàn thực phẩm và mang đến c”."
+        }
+      ],
+      "note": "Source address: 296 Bông Sao, Quận 8, TP. HCM · Source hours: 13:00 - 20:00",
+      "openingHours": {
+        "mon": [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh canh cua Dúng",
+      "address": "526A Hưng Phú",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 8, TP. HCM” includes “Bánh canh cua Dúng” at 526A Hưng Phú, Quận 8, TP. HCM. Entry text: “Tại đây bánh canh cua là vũ khí níu giữ tình cảm của thực khách, kể cả người dân”."
+        }
+      ],
+      "note": "Source address: 526A Hưng Phú, Quận 8, TP. HCM · Source hours: 16:00 - 03:30"
+    },
+    {
+      "name": "Bánh canh cua mẹ YUNA",
+      "address": "459 Lê Đại Hành",
+      "district": "Quận 11",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-11-tp-hcm-55189.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-11-tp-hcm-55189.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 11, TP. HCM” includes “Bánh canh cua mẹ YUNA” at 459 Lê Đại Hành, Quận 11, TP. HCM. Entry text: “ăn hiện đại, nhưng vẫn giữ được hương vị truyền thống thì bạn không thể bỏ qua Bánh canh cua Mẹ Yuna khi đến với TP”."
+        }
+      ],
+      "note": "Source address: 459 Lê Đại Hành, Quận 11, TP. HCM · Source hours: 6:30 - 13:00 | 16:30 - 21:00"
+    },
+    {
+      "name": "Bánh canh cua Ngọc Sang",
+      "address": "145 Lạc Long Quân",
+      "district": "Quận 11",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-11-tp-hcm-55189.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-11-tp-hcm-55189.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 11, TP. HCM” includes “Bánh canh cua Ngọc Sang” at 145 Lạc Long Quân, Quận 11, TP. HCM. Entry text: “Bánh canh cua Ngọc Sang luôn đảm bảo 3 tiêu chí ngon, sạch, giá hợp lý để”."
+        }
+      ],
+      "note": "Source address: 145 Lạc Long Quân, Quận 11, TP. HCM"
+    },
+    {
+      "name": "Bánh canh Bình Thới",
+      "address": "181M Bình Thới",
+      "district": "Quận 11",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-11-tp-hcm-55189.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-11-tp-hcm-55189.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận 11, TP. HCM” includes “Bánh canh Bình Thới” at 181M Bình Thới, Quận 11, TP. HCM. Entry text: “Món được nhiều thực khách ưa chuộng nhất là bánh canh cua”."
+        }
+      ],
+      "note": "Source address: 181M Bình Thới, Quận 11, TP. HCM · Source hours: 7:00 - 21:30"
+    },
+    {
+      "name": "Bánh Canh Cua Anh Vũ",
+      "address": "19 Calmette",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 1, TP. HCM” includes “Bánh Canh Cua Anh Vũ” at 19 Calmette, Quận 1, TP. HCM. Entry text: “HCM, là một quán ẩm thực đáng ghé thăm để thưởng thức món bánh canh cua ngon và độc đáo”."
+        }
+      ],
+      "note": "Source address: 19 Calmette, Quận 1, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Dì Năm - Bùi Viện",
+      "address": "198 Bùi Viện",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 1, TP. HCM” includes “Bánh Canh Cua Dì Năm - Bùi Viện” at 198 Bùi Viện, Quận 1, TP. HCM. Entry text: “cá thì đã đến lúc bạn nên đổi gió, thưởng thức hương vị hải sản mới lạ của món bánh canh cua tại quán bánh canh cua Dì Năm - Bùi Viện”."
+        }
+      ],
+      "note": "Source address: 198 Bùi Viện, Quận 1, TP. HCM · Source hours: 07:00 - 14:00",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua - Nguyễn Công Trứ",
+      "address": "16 Nguyễn Công Trứ",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 1, TP. HCM” includes “Bánh Canh Cua - Nguyễn Công Trứ” at 16 - 18 Nguyễn Công Trứ, Quận 1, TP. HCM. Entry text: “Món bánh canh cua tại quán Nguyễn Công Trứ được đánh giá cao với vị ngon đậm”."
+        }
+      ],
+      "note": "Source address: 16 - 18 Nguyễn Công Trứ, Quận 1, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Minh Khai",
+      "address": "18A/16 Nguyễn Thị Minh Khai",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 1, TP. HCM” includes “Bánh Canh Cua Minh Khai” at 18A/16 Nguyễn Thị Minh Khai, Quận 1, TP. HCM. Entry text: “Quán nổi tiếng với món Bánh Canh Cua truyền thống, được chế biến từ bột gạo tươi và nước dùng đậ”."
+        }
+      ],
+      "note": "Source address: 18A/16 Nguyễn Thị Minh Khai, Quận 1, TP. HCM · Source hours: 06:15 - 18:00"
+    },
+    {
+      "name": "Bánh Canh Cua - Cô Dần",
+      "address": "38 Cao Thắng",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-3-tp-hcm-55193.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-3-tp-hcm-55193.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 3, TP. HCM” includes “Bánh Canh Cua - Cô Dần” at 38 Cao Thắng, Phường 5, Quận 3, TP. HCM. Entry text: “Với không gian đơn giản và thoáng đãng, quán Bánh Canh Cua - Cô Dần mang đến cho khách hàng cảm giác thoải mái và ấm c”."
+        }
+      ],
+      "note": "Source address: 38 Cao Thắng, Phường 5, Quận 3, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua 194 Võ Văn Tần",
+      "address": "194 Võ Văn Tần",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-3-tp-hcm-55193.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-3-tp-hcm-55193.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 3, TP. HCM” includes “Bánh Canh Cua 194 Võ Văn Tần” at 194 Võ Văn Tần, Quận 3, TP. HCM. Entry text: “Nước dùng ở bánh canh cua 194 Võ Văn Tần đặc, màu nâu đỏ hấp dẫn, đầy chả cua, giò”."
+        }
+      ],
+      "note": "Source address: 194 Võ Văn Tần, Quận 3, TP. HCM · Source hours: 11:45 - 15:00 · Distinct from Quán Cơm tấm Hùng at 194/2 Võ Văn Tần (different house number, different business).",
+      "openingHours": {
+        "mon": [
+          [
+            "11:45",
+            "15:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:45",
+            "15:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:45",
+            "15:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:45",
+            "15:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:45",
+            "15:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:45",
+            "15:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:45",
+            "15:00"
+          ]
+        ]
+      },
+      "confirmDistinct": true
+    },
+    {
+      "name": "Bánh Canh Cua - Súp Cua Út Trang",
+      "address": "289 Nguyễn Đình Chiểu",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-3-tp-hcm-55193.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-3-tp-hcm-55193.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 3, TP. HCM” includes “Bánh Canh Cua - Súp Cua Út Trang” at 289 Nguyễn Đình Chiểu, Quận 3, TP. HCM. Entry text: “Quán nổi tiếng với món bánh canh cua và súp cua thơm ngon”."
+        }
+      ],
+      "note": "Source address: 289 Nguyễn Đình Chiểu, Quận 3, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Bùi Phát",
+      "address": "95 Lê Văn Sỹ",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-3-tp-hcm-55193.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-3-tp-hcm-55193.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận 3, TP. HCM” includes “Bánh Canh Cua Bùi Phát” at 95 Lê Văn Sỹ, Quận 3, TP. HCM. Entry text: “Quán được biết đến với món bánh canh cua ngon tuyệt”."
+        }
+      ],
+      "note": "Source address: 95 Lê Văn Sỹ, Quận 3, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Cô Diệu",
+      "address": "710 Nguyễn Kiệm",
+      "district": "Phú Nhuận",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-phu-nhuan-tp-hcm-55194.htm",
+        "https://toplist.vn/top-list/quan-an-sang-ngon-nhat-quan-phu-nhuan-tp-hcm-39858.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-phu-nhuan-tp-hcm-55194.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận Phú Nhuận, TP. HCM” includes “Bánh Canh Cua Cô Diệu” at 710 - 712 - 714 Nguyễn Kiệm, Quận Phú Nhuận, TP. HCM. Entry text: “Tô bánh canh cua đầy dinh dưỡng với thịt cua đã bóc sẵn vỏ, chả cua vàng tư”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-an-sang-ngon-nhat-quan-phu-nhuan-tp-hcm-39858.htm",
+          "evidence": "toplist.vn list “Top 12 Quán ăn sáng ở quận Phú Nhuận ngon nhất” includes “Bánh Canh Cua Cô Diệu” at 710 - 712 - 714 Nguyễn Kiệm, Quận Phú Nhuận, TP. HCM. Entry text: “Bánh canh cua tại quán Bánh Canh Cua Cô Diệu được chế biến tỉ mỉ từ các nguyên liệu tươi ngon, đ”."
+        }
+      ],
+      "note": "Source address: 710 - 712 - 714 Nguyễn Kiệm, Quận Phú Nhuận, TP. HCM · Source hours: 06:00 - 22:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Bà Dạng",
+      "address": "135 Đặng Văn Ngữ",
+      "district": "Phú Nhuận",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-phu-nhuan-tp-hcm-55194.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-phu-nhuan-tp-hcm-55194.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận Phú Nhuận, TP. HCM” includes “Bánh Canh Cua Bà Dạng” at 135 Đặng Văn Ngữ, Quận Phú Nhuận, TP. HCM. Entry text: “Còn về nồi nước dùng, Quán Bánh Canh Cua Bà Dạng đã sử dụng những con cua tươi, chất lượng nhất để c”."
+        }
+      ],
+      "note": "Source address: 135 Đặng Văn Ngữ, Quận Phú Nhuận, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Gia Truyền Quận 12",
+      "address": "20/2 Phan Văn Hớn",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-12-tp-hcm-55198.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-12-tp-hcm-55198.htm",
+          "evidence": "toplist.vn list “Top 10 Quán bánh canh ngon nhất Quận 12, TP. HCM” includes “Bánh Canh Cua Gia Truyền Quận 12” at 20/2 Phan Văn Hớn, Quận 12, TP. HCM. Entry text: “Tại đây bánh canh cua là vũ khí níu giữ tình cảm của thực khách, kể cả người dân”."
+        }
+      ],
+      "note": "Source address: 20/2 Phan Văn Hớn, Quận 12, TP. HCM · Source hours: 14:00 - 20:00",
+      "openingHours": {
+        "mon": [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Quận 12 & Gò Vấp",
+      "address": "524 Nguyễn Văn Quá",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-12-tp-hcm-55198.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-12-tp-hcm-55198.htm",
+          "evidence": "toplist.vn list “Top 10 Quán bánh canh ngon nhất Quận 12, TP. HCM” includes “Bánh Canh Cua Quận 12 & Gò Vấp” at 524 Đường Nguyễn Văn Quá, Quận 12, TP. HCM. Entry text: “một nơi để có thể thưởng thức món banh canh cua ngon nhất tại Quận 12 thì quán Bánh canh cua Quận 12 & Gò Vấp là lựa chọn không nên bỏ lỡ”."
+        }
+      ],
+      "note": "Source address: 524 Đường Nguyễn Văn Quá, Quận 12, TP. HCM · Source hours: 06:00 - 23:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "23:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "23:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "23:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "23:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "23:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "23:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "23:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh canh cua Quốc Bảo",
+      "address": "484 Tân Hòa Đông",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-binh-tan-tp-hcm-55199.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-binh-tan-tp-hcm-55199.htm",
+          "evidence": "toplist.vn list “Top 10 Quán bánh canh ngon nhất Quận Bình Tân, TP. HCM” includes “Bánh canh cua Quốc Bảo” at 484 Tân Hòa Đông, Quận Bình Tân, TP. HCM. Entry text: “g, bạn sẽ thấy một biển hiệu đề tên quán Bánh canh cua Quốc Bảo với tủ kính đồ ăn bắt mắt và bàn ghế được sắp xếp”."
+        }
+      ],
+      "note": "Source address: 484 Tân Hòa Đông, Quận Bình Tân, TP. HCM · Source hours: 06:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh canh cua Gia Linh",
+      "address": "238 Tên Lửa",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-binh-tan-tp-hcm-55199.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-binh-tan-tp-hcm-55199.htm",
+          "evidence": "toplist.vn list “Top 10 Quán bánh canh ngon nhất Quận Bình Tân, TP. HCM” includes “Bánh canh cua Gia Linh” at 238 Tên Lửa, Quận Bình Tân, TP. HCM. Entry text: “cá thì đã đến lúc bạn nên đổi gió, thưởng thức hương vị hải sản mới lạ của món bánh canh cua tại bánh canh cua Gia Linh”."
+        }
+      ],
+      "note": "Source address: 238 Tên Lửa, Quận Bình Tân, TP. HCM · Source hours: 07:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh canh cua Bà Bảy",
+      "address": "246 Bình Thành",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-binh-tan-tp-hcm-55199.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-binh-tan-tp-hcm-55199.htm",
+          "evidence": "toplist.vn list “Top 10 Quán bánh canh ngon nhất Quận Bình Tân, TP. HCM” includes “Bánh canh cua Bà Bảy” at 246 Bình Thành, Quận Bình Tân, TP. HCM. Entry text: “Bánh canh cua là một món ăn phổ biến trong ẩm thực miền Nam, và Bà Bảy là”."
+        }
+      ],
+      "note": "Source address: 246 Bình Thành, Quận Bình Tân, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Gia Truyền Cô Đào",
+      "address": "345 Tên Lửa",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-binh-tan-tp-hcm-55199.htm",
+        "https://toplist.vn/top-list/quan-an-sang-ngon-nhat-quan-binh-tan-tp-hcm-39855.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-binh-tan-tp-hcm-55199.htm",
+          "evidence": "toplist.vn list “Top 10 Quán bánh canh ngon nhất Quận Bình Tân, TP. HCM” includes “Bánh Canh Cua Gia Truyền Cô Đào” at 345 Tên Lửa, Quận Bình Tân, TP. HCM. Entry text: “Quán Cô Đào đã tồn tại và phục vụ món bánh canh cua này từ hàng thập kỷ, mang trong mình hương vị đậm đà và hấp”."
+        },
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-an-sang-ngon-nhat-quan-binh-tan-tp-hcm-39855.htm",
+          "evidence": "toplist.vn list “Top 15 Quán ăn sáng ngon nhất Quận Bình Tân, TP. HCM” includes “Bánh Canh Cua Gia Truyền Cô Đào” at 345 Tên Lửa, Quận Bình Tân, TP. HCM. Entry text: “Bánh canh của Bánh Canh Cua Gia Truyền Cô Đào cũng rất đa dạng với nhiều khẩu vị và nhi”."
+        }
+      ],
+      "note": "Source address: 345 Tên Lửa, Quận Bình Tân, TP. HCM · Source hours: 07:00 - 21:00"
+    },
+    {
+      "name": "Bánh canh cua Cô Năm Loan",
+      "address": "324 Thống Nhất",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-go-vap-tp-hcm-55202.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-go-vap-tp-hcm-55202.htm",
+          "evidence": "toplist.vn list “Top 9 Quán bánh canh ngon nhất Quận Gò Vấp, TP. HCM” includes “Bánh canh cua Cô Năm Loan” at 324 Đ. Thống Nhất, Phường 16, Gò Vấp, TP. HCM. Entry text: “ịa chỉ tiếp theo trong danh sách này mà Toplist muốn giới thiệu đến bạn là quán Bánh canh cua Cô Năm Loan”."
+        }
+      ],
+      "note": "Source address: 324 Đ. Thống Nhất, Phường 16, Gò Vấp, TP. HCM · Source hours: 07:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh canh Trí Nhị",
+      "address": "187/19 Nguyễn Thái Sơn",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-go-vap-tp-hcm-55202.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-go-vap-tp-hcm-55202.htm",
+          "evidence": "toplist.vn list “Top 9 Quán bánh canh ngon nhất Quận Gò Vấp, TP. HCM” includes “Bánh canh Trí Nhị” at 187/19 Nguyễn Thái Sơn, Quận Gò Vấp, TP. HCM. Entry text: “Thực đơn đa dạng với nhiều loại bánh canh hấp dẫn như bánh canh cua, bánh canh thịt heo, bánh canh mực, và nhiều món khác”."
+        }
+      ],
+      "note": "Source address: 187/19 Nguyễn Thái Sơn, Quận Gò Vấp, TP. HCM"
+    },
+    {
+      "name": "Bánh canh cua Kim Ngân Chợ Gò Vấp",
+      "address": "28 Trưng Nữ Vương",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-go-vap-tp-hcm-55202.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-go-vap-tp-hcm-55202.htm",
+          "evidence": "toplist.vn list “Top 9 Quán bánh canh ngon nhất Quận Gò Vấp, TP. HCM” includes “Bánh canh cua Kim Ngân Chợ Gò Vấp” at 28 Trưng Nữ Vương, Quận Gò Vấp, TP. HCM. Entry text: “Google Bánh canh cua Kim Ngân Chợ Gò Vấp là nơi có món bánh canh nổi tiếng, làm”."
+        }
+      ],
+      "note": "Source address: 28 Trưng Nữ Vương, Quận Gò Vấp, TP. HCM · Source hours: 07:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Cô Diệu",
+      "address": "22 Nguyễn Thượng Hiền",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-go-vap-tp-hcm-55202.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-go-vap-tp-hcm-55202.htm",
+          "evidence": "toplist.vn list “Top 9 Quán bánh canh ngon nhất Quận Gò Vấp, TP. HCM” includes “Bánh Canh Cua Cô Diệu” at 22 Nguyễn Thượng Hiền, Quận Gò Vấp, TP. HCM. Entry text: “Với hơn 10 năm kinh nghiệm trong việc chế biến món bánh canh cua truyền thống, quán đã nhanh chóng trở thành điểm đến yêu th”."
+        }
+      ],
+      "note": "Source address: 22 Nguyễn Thượng Hiền, Quận Gò Vấp, TP. HCM"
+    },
+    {
+      "name": "Bánh Canh Cua Cô Dần",
+      "address": "179B Ngô Thị Thu Minh",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-binh-tp-hcm-55203.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-binh-tp-hcm-55203.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận Tân Bình, TP. HCM” includes “Bánh Canh Cua Cô Dần” at 179B Ngô Thị Thu Minh, Quận Tân Bình, TP. HCM. Entry text: “HCM là một địa điểm nổi tiếng với món bánh canh cua thơm ngon và độc đáo”."
+        }
+      ],
+      "note": "Source address: 179B Ngô Thị Thu Minh, Quận Tân Bình, TP. HCM"
+    },
+    {
+      "name": "Quán Bánh Canh Cua Hai Dậu",
+      "address": "06 Tân Hải",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-binh-tp-hcm-55203.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-binh-tp-hcm-55203.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận Tân Bình, TP. HCM” includes “Quán Bánh Canh Cua Hai Dậu” at 06 Tân Hải, Quận Tân Bình, TP. HCM. Entry text: “HCM là một địa điểm nổi tiếng cho món bánh canh cua ngon và độc đáo”."
+        }
+      ],
+      "note": "Source address: 06 Tân Hải, Quận Tân Bình, TP. HCM"
+    },
+    {
+      "name": "Quán Bánh Canh Hoàng Ty",
+      "address": "03 Nguyễn Thái Bình",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-binh-tp-hcm-55203.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-binh-tp-hcm-55203.htm",
+          "evidence": "toplist.vn list “Top 8 Quán bánh canh ngon nhất Quận Tân Bình, TP. HCM” includes “Quán Bánh Canh Hoàng Ty” at 03 Nguyễn Thái Bình, Quận Tân Bình, TP. HCM. Entry text: “hàng có thể tìm thấy nhiều loại bánh canh khác nhau như bánh canh truyền thống, bánh canh cua, bánh canh cá lóc, đáp ứng nhu cầu ẩm thực của mọi khách hà”."
+        }
+      ],
+      "note": "Source address: 03 Nguyễn Thái Bình, Quận Tân Bình, TP. HCM · Source hours: 07:00 - 22:00"
+    },
+    {
+      "name": "Bánh Canh Cua Hiền",
+      "address": "395 Bùi Đình Túy",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-binh-thanh-tphcm-39438.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-binh-thanh-tphcm-39438.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận Bình Thạnh, TP. HCM” includes “Bánh Canh Cua Hiền” at 395 Bùi Đình Túy, Quận Bình Thạnh, TP. HCM. Entry text: “Đến với quán Bánh Canh Cua Hiền , một tô bánh canh cua nóng hổi, thơm và hài hoà hương vị chắc chắn có thể chiều l”."
+        }
+      ],
+      "note": "Source address: 395 Bùi Đình Túy, Quận Bình Thạnh, TP. HCM · Source hours: 06:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Bột Gạo - Súp Cua Chị Liên",
+      "address": "332/38 Phan Văn Trị",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-binh-thanh-tphcm-39438.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-binh-thanh-tphcm-39438.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận Bình Thạnh, TP. HCM” includes “Bánh Canh Cua Bột Gạo - Súp Cua Chị Liên” at 332/38 Phan Văn Trị, Quận Bình Thạnh, TP. HCM. Entry text: “ogle Quán Bánh Canh Cua Bột Gạo - Súp Cua Chị Liên là điểm đến lý tưởng cho những n”."
+        }
+      ],
+      "note": "Source address: 332/38 Phan Văn Trị, Quận Bình Thạnh, TP. HCM · Source hours: 06:00 - 11:30 Địa điểm chất lượng: 5/5 (7 đánh giá trên Google)"
+    },
+    {
+      "name": "Cô Diệu - Bánh Canh Cua",
+      "address": "216 Phan Văn Trị",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-binh-thanh-tphcm-39438.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-binh-thanh-tphcm-39438.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận Bình Thạnh, TP. HCM” includes “Cô Diệu - Bánh Canh Cua” at 216 Phan Văn Trị, Bình Thạnh, TP. HCM. Entry text: “Thưởng thức Cô Diệu - Bánh Canh Cua một cách trọn vẹn nhất, đã miệng nhất, bạn nên gọi một tô b”."
+        }
+      ],
+      "note": "Source address: 216 Phan Văn Trị, Bình Thạnh, TP. HCM · Source hours: 06:00 - 13:00 | 15:00 - 21:00"
+    },
+    {
+      "name": "Bánh Canh Cua Thuận Giang",
+      "address": "789 Xô Viết Nghệ Tĩnh",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-binh-thanh-tphcm-39438.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-binh-thanh-tphcm-39438.htm",
+          "evidence": "toplist.vn list “Top 11 Quán bánh canh ngon ở Quận Bình Thạnh, TP. HCM” includes “Bánh Canh Cua Thuận Giang” at 789 Xô Viết Nghệ Tĩnh, Quận Bình Thạnh, TP. HCM. Entry text: “Bánh Canh Cua Thuận Giang 27 Đặt giao ngay Bánh Canh Cua Thuận Giang là một trong những quán bánh canh cua có tiếng”."
+        }
+      ],
+      "note": "Source address: 789 Xô Viết Nghệ Tĩnh, Quận Bình Thạnh, TP. HCM · Source hours: 11:00 - 23:00",
+      "openingHours": {
+        "mon": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "tue": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Hủ Tiếu Nam Vang Ngọc Nhung",
+      "address": "534 Nguyễn Thái Sơn",
+      "district": "Gò Vấp",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-hu-tieu-ngon-o-quan-go-vap-tphcm-39860.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-hu-tieu-ngon-o-quan-go-vap-tphcm-39860.htm",
+          "evidence": "toplist.vn list “Top 7 Quán hủ tiếu ngon nhất Quận Gò Vấp, TP. HCM” includes “Hủ Tiếu Nam Vang Ngọc Nhung” at 534 Nguyễn Thái Sơn, Quận Gò Vấp, TP. HCM. Entry text: “iếu gia truyền 20 năm với các món ăn đậm vị miền Tây như: hủ tiếu, hoành thánh, bánh canh cua, bún mắm, bún thái”."
+        }
+      ],
+      "note": "Source address: 534 Nguyễn Thái Sơn, Quận Gò Vấp, TP. HCM"
+    },
+    {
+      "name": "Bánh canh cua Mẹ Yuna",
+      "address": "288 Thành Công",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-phu-tp-hcm-55242.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-phu-tp-hcm-55242.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận Tân Phú, TP. HCM” includes “Bánh canh cua Mẹ Yuna” at 288 Thành Công, Quận Tân Phú, TP. HCM. Entry text: “cua, ghẹ tươi, bột gạo và được chế biến cẩn thận từng tô một cho nên mỗi một tô bánh canh cua được mang ra bạn sẽ ngửi thấy hương vị thơm ngon của thịt c”."
+        }
+      ],
+      "note": "Source address: 288 Thành Công, Quận Tân Phú, TP. HCM · Source hours: 06:30 - 13:00 | 16:30 - 21:00"
+    },
+    {
+      "name": "Bánh canh cua nguyên Cà Mau",
+      "address": "48 Phan Đình Phùng",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-phu-tp-hcm-55242.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-phu-tp-hcm-55242.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận Tân Phú, TP. HCM” includes “Bánh canh cua nguyên Cà Mau” at 48 Phan Đình Phùng, Quận Tân Phú, TP. HCM. Entry text: “Cách chế biến tại bánh canh cua nguyên Cà Mau luôn đảm bảo vệ sinh, an toàn thực phẩm và ma”."
+        }
+      ],
+      "note": "Source address: 48 Phan Đình Phùng, Quận Tân Phú, TP. HCM · Source hours: 06:00 - 20:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Mẹ NaNa",
+      "address": "131 Độc Lập",
+      "district": "Tân Phú",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-phu-tp-hcm-55242.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-phu-tp-hcm-55242.htm",
+          "evidence": "toplist.vn list “Top 7 Quán bánh canh ngon nhất Quận Tân Phú, TP. HCM” includes “Bánh Canh Cua Mẹ NaNa” at 131 Độc Lập, Quận Tân Phú, TP. HCM. Entry text: “Với 100% nguyên liệu được hầm từ giò heo, xương ống thịt và thịt bắp, món bánh canh cua tại quán mẹ Nana mang đến hương vị ngon ngọt tự nhiên mà kh”."
+        }
+      ],
+      "note": "Source address: 131 Độc Lập, Quận Tân Phú, TP. HCM · Source hours: 06:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bánh Canh Cua Dì Ba",
+      "address": "3/111B Trần Thị Bốc",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-di-ba"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-di-ba",
+          "evidence": "Foody listing “Bánh Canh Cua Dì Ba” (open listing, checked 2026-12-01) at 3/111B Trần Thị Bốc, Xã Thới Tam Thôn, Huyện Hóc Môn, TP. HCM; the venue's name states bánh canh cua."
+        }
+      ],
+      "note": "Source address: 3/111B Trần Thị Bốc, Xã Thới Tam Thôn, Huyện Hóc Môn, TP. HCM · Former area: Hóc Môn"
+    },
+    {
+      "name": "Châu - Bánh Canh Cua & Tôm Tích",
+      "address": "217 Trung Mỹ Tân Xuân",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/chau-banh-canh-cua-tom-tich-trung-my-tan-xuan"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://www.foody.vn/ho-chi-minh/chau-banh-canh-cua-tom-tich-trung-my-tan-xuan",
+          "evidence": "Foody listing “Châu - Bánh Canh Cua & Tôm Tích” (open listing, checked 2026-12-01) at 217 Trung Mỹ Tân Xuân, Ấp Mỹ Hoà 3, X. Tân Xuân, Huyện Hóc Môn, TP. HCM; the venue's name states bánh canh cua."
+        }
+      ],
+      "note": "Source address: 217 Trung Mỹ Tân Xuân, Ấp Mỹ Hoà 3, X. Tân Xuân, Huyện Hóc Môn, TP. HCM · Former area: Hóc Môn"
+    },
+    {
+      "name": "Chị Trang - Bánh Canh Cua",
+      "address": "2/7 Song Hành",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/chi-trang-banh-canh-cua"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://www.foody.vn/ho-chi-minh/chi-trang-banh-canh-cua",
+          "evidence": "Foody listing “Chị Trang - Bánh Canh Cua” (open listing, checked 2026-12-01) at 2/7 Song Hành, Ấp Chánh Hai, Huyện Hóc Môn, TP. HCM; the venue's name states bánh canh cua."
+        }
+      ],
+      "note": "Source address: 2/7 Song Hành, Ấp Chánh Hai, Huyện Hóc Môn, TP. HCM · Former area: Hóc Môn"
+    },
+    {
+      "name": "Dũng Phượng - Bánh Canh Cua",
+      "address": "282 Quốc Lộ 22",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/dung-phuong-banh-canh-cua"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://www.foody.vn/ho-chi-minh/dung-phuong-banh-canh-cua",
+          "evidence": "Foody listing “Dũng Phượng - Bánh Canh Cua” (open listing, checked 2026-12-01) at 282 Quốc Lộ 22, Xã Tân Thông Hội, Huyện Củ Chi, TP. HCM; the venue's name states bánh canh cua."
+        }
+      ],
+      "note": "Source address: 282 Quốc Lộ 22, Xã Tân Thông Hội, Huyện Củ Chi, TP. HCM · Former area: Củ Chi · Coordinates: the Foody listing's own map pin (itemprop latitude/longitude), not geocoded.",
+      "lon": 106.509093,
+      "lat": 10.957296,
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.foody.vn/ho-chi-minh/dung-phuong-banh-canh-cua"
+    },
+    {
+      "name": "Bánh Canh Cua 442",
+      "address": "1942 Huỳnh Tấn Phát",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-442"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-442",
+          "evidence": "Foody listing “Bánh Canh Cua 442” (open listing, checked 2026-12-01) at 1942 Huỳnh Tấn Phát, Xã Phú Xuân, Huyện Nhà Bè, TP. HCM; the venue's name states bánh canh cua."
+        }
+      ],
+      "note": "Source address: 1942 Huỳnh Tấn Phát, Xã Phú Xuân, Huyện Nhà Bè, TP. HCM · Coordinates: the Foody listing's own map pin (itemprop latitude/longitude), not geocoded. · Former area: Nhà Bè",
+      "lon": 106.741449,
+      "lat": 10.690829,
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-442"
+    },
+    {
+      "name": "Bánh Canh Cua Katy",
+      "address": "165 Rừng Sác",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-katy"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-katy",
+          "evidence": "Foody listing “Bánh Canh Cua Katy” (open listing, checked 2026-12-01) at 165 Rừng Sác, Huyện Cần Giờ, TP. HCM; the venue's name states bánh canh cua."
+        }
+      ],
+      "note": "Source address: 165 Rừng Sác, Huyện Cần Giờ, TP. HCM · Former area: Cần Giờ · Coordinates: the Foody listing's own map pin (itemprop latitude/longitude), not geocoded.",
+      "lon": 106.78051,
+      "lat": 10.658352,
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-katy"
+    },
+    {
+      "name": "Quán Đường 24 - Bánh Canh Cua",
+      "address": "20 Đường Số 24",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/quan-duong-24-banh-canh-cua"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://www.foody.vn/ho-chi-minh/quan-duong-24-banh-canh-cua",
+          "evidence": "Foody listing “Quán Đường 24 - Bánh Canh Cua” (open listing, checked 2026-12-01) at 20 Đường Số 24, P. Long Thạnh Mỹ, Quận 9, TP. HCM; the venue's name states bánh canh cua."
+        }
+      ],
+      "note": "Source address: 20 Đường Số 24, P. Long Thạnh Mỹ, Quận 9, TP. HCM"
+    },
+    {
+      "name": "Quán bánh canh cua Cô Diệu",
+      "address": "149 Nguyễn Văn Đậu",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/quan-banh-canh-cua-sai-gon-2-17884"
+      ],
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://mia.vn/cam-nang-du-lich/quan-banh-canh-cua-sai-gon-2-17884",
+          "evidence": "mia.vn ““Xì xụp” thưởng thức 7 quán bánh canh cua Sài Gòn ngon quên lối về” lists “Quán bánh canh cua Cô Diệu” with branches at 710 - 712 - 714 Nguyễn Kiệm, Phường 4, Phú Nhuận and 149 Nguyễn Văn Đậu, Phường 5, Bình Thạnh."
+        }
+      ],
+      "note": "Source address: 149 Nguyễn Văn Đậu, Phường 5, Bình Thạnh (second branch of Cô Diệu)"
+    },
+    {
+      "name": "Bánh Canh Cua Bình Hưng",
+      "address": "203 Đường Số 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-binh-hung-banh-canh-cua-duong-so-1"
+      ],
+      "lon": 106.654565,
+      "lat": 10.731427,
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-binh-hung-banh-canh-cua-duong-so-1",
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-binh-hung-banh-canh-cua-duong-so-1",
+          "evidence": "Foody listing “Bánh Canh Cua Bình Hưng” (open listing, checked 2026-12-01) at 203 Đường Số 1, X. Bình Hưng, Huyện Bình Chánh, TP. HCM; the venue's name states bánh canh cua."
+        }
+      ],
+      "note": "Source address: 203 Đường Số 1, X. Bình Hưng, Huyện Bình Chánh, TP. HCM · Coordinates: the Foody listing's own map pin (itemprop latitude/longitude), not geocoded. · Former area: Bình Chánh"
+    },
+    {
+      "name": "Bánh Canh Cua 991",
+      "address": "D1/13 Quốc Lộ 50",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-991"
+      ],
+      "lon": 106.655063,
+      "lat": 10.692393,
+      "coordinatePrecision": "exact",
+      "coordinateSource": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-991",
+      "dishes": [
+        {
+          "dishId": "banh-canh-cua",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-canh-cua-991",
+          "evidence": "Foody listing “Bánh Canh Cua 991” (open listing, checked 2026-12-01) at D1/13 Quốc Lộ 50, Huyện Bình Chánh, TP. HCM; the venue's name states bánh canh cua."
+        }
+      ],
+      "note": "Source address: D1/13 Quốc Lộ 50, Huyện Bình Chánh, TP. HCM · Coordinates: the Foody listing's own map pin (itemprop latitude/longitude), not geocoded. · Former area: Bình Chánh"
+    }
+  ]
+}

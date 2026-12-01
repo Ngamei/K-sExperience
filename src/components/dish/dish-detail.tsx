@@ -12,11 +12,16 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ShareButton } from "@/components/ui/share-button";
 import { DishArt } from "@/components/food/dish-art";
-import { DishHeroPhoto } from "@/components/food/dish-image";
-import { OfferingRow } from "@/components/engine/offering-row";
+import { DishHeroArt, DishHeroPhoto } from "@/components/food/dish-image";
+import { OfferingPhotoCredits, OfferingRow } from "@/components/engine/offering-row";
+import { SearchElsewhere } from "@/components/engine/search-elsewhere";
+import { VideosPanel } from "@/components/media/videos-panel";
+import { videosForDish } from "@/lib/media/videos";
 import { DetailBlock, OfferingsSection } from "@/components/engine/detail";
 import { venueCardImage } from "@/lib/food/venue-photo";
 import { MyNotes } from "./my-notes";
+import { TriedStampButton } from "@/components/passport/tried-stamp-button";
+import { DishStamp, primaryRegion } from "@/components/passport/stamps";
 import { CategoryBadge } from "@/components/food/badges";
 import { DishCard } from "@/components/food/dish-card";
 import { useFoodData } from "@/components/food/food-data";
@@ -49,11 +54,12 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
   const saved = useUser((s) => s.saved.includes(id));
   const tried = useUser((s) => s.tried[id]);
   const toggleSaved = useUser((s) => s.toggleSaved);
-  const toggleTried = useUser((s) => s.toggleTried);
+  const triedAll = useUser((s) => s.tried);
+  const [justStamped, setJustStamped] = useState(false);
+  const region = primaryRegion(d);
   const showSamples = useShowSamples();
   const collections = useUser((s) => s.collections);
   const toggleInCollection = useUser((s) => s.toggleInCollection);
-  const override = useUser((s) => s.verificationOverrides[id]);
   const [colOpen, setColOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const replaceFilters = useFilters((s) => s.replace);
@@ -88,7 +94,6 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
       </ul>
     </Block>
   );
-  const verification = (override as typeof d.verification.status | undefined) ?? d.verification.status;
 
   return (
     <article className="mx-auto max-w-6xl px-4 pt-4 md:px-6 md:pt-8" data-testid="dish-detail" data-dish-id={d.id}>
@@ -96,13 +101,13 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
         <ArrowLeft className="size-4" /> {t("nav.catalogue")}
       </button>
 
-      <div className="mb-6 md:hidden"><DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} /></div>
+      <div className="mb-6 md:hidden"><DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} fallback={<DishHeroArt dish={d} caption={t("dish.photoPending")} />} /></div>
       <div className="grid gap-6 md:grid-cols-[1fr_360px]">
         <div className="paper-grain relative overflow-hidden rounded-3xl border border-line/80 bg-[radial-gradient(ellipse_at_top_left,#fffdf8,#efe9dc)] p-6 md:p-8">
+          {tried && <span className="pointer-events-none absolute right-3 top-3 z-10 md:right-5 md:top-5" aria-hidden><DishStamp dish={d} date={tried} size={96} animate={justStamped} /></span>}
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
             <div className="relative">
-              <DishArt type={d.dishType} category={d.category} size={d.photos.length ? 88 : 132} className="bg-paper shadow-[0_10px_30px_-14px_rgba(41,45,41,.45)]" />
-              {!d.photos.length && <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-paper/95 px-2 py-0.5 text-[9.5px] text-muted shadow-sm">{t("dish.photoPending")}</span>}
+              <DishArt type={d.dishType} category={d.category} size={88} className="bg-paper shadow-[0_10px_30px_-14px_rgba(41,45,41,.45)]" />
             </div>
             <div className="min-w-0">
               <div className="mb-2 flex flex-wrap gap-1.5">
@@ -110,7 +115,22 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
                 <Badge tone="outline">{lbl(DISH_TYPE_LABELS, d.dishType, locale)}</Badge>
                 {d.regionIds.map((r) => <Badge key={r} tone="forest">{regionById.get(r)?.nameVi}</Badge>)}
               </div>
-              <h1 className="font-display text-4xl leading-[1.05] text-charcoal md:text-5xl" data-testid="dish-title">{d.nameVi}</h1>
+              {/* D138: copy the Vietnamese name with a small icon next to it (no separate button). */}
+              <div className="flex items-start gap-2">
+                <h1 className="font-display text-4xl leading-[1.05] text-charcoal md:text-5xl" data-testid="dish-title">{d.nameVi}</h1>
+                <button
+                  type="button"
+                  onClick={async () => {
+                    try { await navigator.clipboard.writeText(d.nameVi); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { /* clipboard unavailable */ }
+                  }}
+                  className="mt-1.5 grid size-8 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-ivory-deep hover:text-forest md:mt-2.5"
+                  aria-label={copied ? t("dish.copied") : t("dish.copyName")}
+                  title={copied ? t("dish.copied") : t("dish.copyName")}
+                  data-testid="copy-dish-name"
+                >
+                  {copied ? <Check className="size-4 text-forest" /> : <Copy className="size-4" />}
+                </button>
+              </div>
               <p className="mt-1 text-lg text-muted">{d.nameEn}</p>
               {d.altNames.length > 0 && <p className="mt-1 text-sm text-muted">{d.altNames.join(" · ")}</p>}
             </div>
@@ -120,10 +140,26 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
             <Button variant={saved ? "accent" : "outline"} onClick={() => toggleSaved(id)} data-testid="save-dish" aria-pressed={saved}>
               <Bookmark className={saved ? "fill-current" : ""} /> {saved ? t("dish.saved") : t("dish.save")}
             </Button>
-            <Button variant={tried ? "primary" : "outline"} onClick={() => toggleTried(id)} data-testid="tried-dish" aria-pressed={Boolean(tried)}>
-              <Check /> {tried ? `${t("dish.tried")} · ${tried}` : t("dish.markTried")}
-            </Button>
+            {/* D150: "I tried" stamps the dish into the Food Passport (press and hold to remove). */}
+            <TriedStampButton dishId={id} regionId={region} onStamped={() => setJustStamped(true)} />
             <ShareButton title={`${d.nameVi} · ${d.nameEn}`} testid="share-dish" />
+            {/* D127: quick actions sit with Save / Mark as tried / Share. */}
+            {(() => {
+              const o = d.origins.find((x) => x.role === "primary" && x.provinceId) ?? d.origins.find((x) => x.provinceId);
+              const place = o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
+              return (
+                <Button
+                  variant="outline"
+                  onClick={() => {
+                    replaceFilters(o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
+                    router.push("/catalogue/");
+                  }}
+                  data-testid="more-from-origin"
+                >
+                  <Utensils /> {t("dish.moreFrom", { place: place ?? "" })}
+                </Button>
+              );
+            })()}
             {collections.length > 0 && (
               <div className="relative">
                 <Button variant="ghost" onClick={() => setColOpen((o) => !o)}><FolderPlus /> {t("dish.addToCollection")}</Button>
@@ -139,32 +175,58 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
               </div>
             )}
           </div>
+          {justStamped && tried && (() => {
+            const inRegion = dishes.filter((x) => x.regionIds.includes(region));
+            return (
+              <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm" role="status" data-testid="stamp-collected">
+                <span className="font-semibold">{t("stamp.collected", { n: inRegion.filter((x) => triedAll[x.id]).length, total: inRegion.length, region: regionById.get(region)?.nameVi ?? "" })}</span>
+                <a href="#my-notes" className="font-medium text-terracotta underline-offset-2 hover:underline">{t("stamp.addNote")}</a>
+              </p>
+            );
+          })()}
+          {/* D139: Find it elsewhere sits inside the title card, under Save / Mark as tried / Share / More from. */}
+          <SearchElsewhere query={mapsSearchTerm(d)} bare className="mt-5 border-t border-line/70 pt-4" />
         </div>
 
         {/* With a photo, the photo sits beside the title card (similar heights) and the origin map moves into the grid
             below; without one, the origin map keeps this slot. Avoids a half-empty title card stretched to a tall column. */}
-        {hasPhoto ? <div className="hidden md:block"><DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} /></div> : originBlock}
+        {/* D128: every dish has the same layout — photo (or our large illustration) beside the title card; origin below. */}
+        <div className="hidden md:block">
+          {hasPhoto
+            ? <DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} fallback={<DishHeroArt dish={d} caption={t("dish.photoPending")} />} />
+            : <DishHeroArt dish={d} caption={t("dish.photoPending")} />}
+        </div>
       </div>
 
-      <div className="mt-6 grid gap-6 md:grid-cols-2">
-        {hasPhoto && <div className="md:row-span-2">{originBlock}</div>}
-        <Block title={t("dish.ingredients")}>
-          <ul className="flex flex-wrap gap-1.5">{d.ingredients.map((i) => <li key={i}><Badge tone="neutral" className="text-xs">{i}</Badge></li>)}</ul>
+
+      {/* D143: videos of this dish at places we list (embedded, tap to play). */}
+      <VideosPanel videos={videosForDish(d.id)} showPlace className="mt-6" />
+
+      {/* D140: three panels — Culinary origin · About this dish · Regional variations. */}
+      <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div>{originBlock}</div>
+        {/* D129: ingredients, taste and dietary in one card. */}
+        <Block title={t("dish.profile")} testid="dish-profile">
+          <section data-testid="dish-ingredients">
+            <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">{t("dish.ingredients")}</h3>
+            <ul className="flex flex-wrap gap-1.5">{d.ingredients.map((i) => <li key={i}><Badge tone="neutral" className="text-xs">{i}</Badge></li>)}</ul>
+          </section>
+          <section className="mt-5 border-t border-line/70 pt-4" data-testid="dish-taste">
+            <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">{t("dish.taste")}</h3>
+            <div className="flex flex-wrap gap-1.5">{d.taste.map((x) => <Badge key={x} tone="terracotta" className="text-xs">{lbl(TASTE_LABELS, x, locale)}</Badge>)}</div>
+            <p className="mt-3 text-sm"><span className="text-muted">{t("dish.spice")}: </span>{d.spiceLevel === undefined ? <span data-testid="spice-unknown">{t("dish.spiceUnknown")}</span> : <>{"🌶".repeat(d.spiceLevel) || "○"} {lbl(SPICE_LABELS, String(d.spiceLevel), locale)}</>}</p>
+            <p className="mt-1 text-sm"><span className="text-muted">{t("dish.meal")}: </span>{d.mealTimes.map((m) => lbl(MEAL_LABELS, m, locale)).join(", ")}</p>
+          </section>
+          <section className="mt-5 border-t border-line/70 pt-4" data-testid="dish-dietary">
+            <h3 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">{t("dish.dietary")}</h3>
+            <div className="flex flex-wrap gap-1.5">{d.dietary.map((x) => <Badge key={x} tone="outline">{lbl(DIETARY_TAG_LABELS, x, locale)}</Badge>)}</div>
+            <p className="mt-3 text-xs text-muted">{t("dish.dietaryNote")}</p>
+          </section>
         </Block>
-        <Block title={t("dish.taste")}>
-          <div className="flex flex-wrap gap-1.5">{d.taste.map((x) => <Badge key={x} tone="terracotta" className="text-xs">{lbl(TASTE_LABELS, x, locale)}</Badge>)}</div>
-          <p className="mt-3 text-sm"><span className="text-muted">{t("dish.spice")}: </span>{d.spiceLevel === undefined ? <span data-testid="spice-unknown">{t("dish.spiceUnknown")}</span> : <>{"🌶".repeat(d.spiceLevel) || "○"} {lbl(SPICE_LABELS, String(d.spiceLevel), locale)}</>}</p>
-          <p className="mt-1 text-sm"><span className="text-muted">{t("dish.meal")}: </span>{d.mealTimes.map((m) => lbl(MEAL_LABELS, m, locale)).join(", ")}</p>
-        </Block>
-        <Block title={t("dish.dietary")}>
-          <div className="flex flex-wrap gap-1.5">{d.dietary.map((x) => <Badge key={x} tone="outline">{lbl(DIETARY_TAG_LABELS, x, locale)}</Badge>)}</div>
-          <p className="mt-3 text-xs text-muted">{t("dish.dietaryNote")}</p>
-        </Block>
-        <Block title={t("dish.sources")} testid="sources-block">
-          <Badge tone={verification === "verified" ? "forest" : "sample"} data-testid="verification-status">{t(`verif.${verification}`)}</Badge>
-          {d.sources.length ? (
-            <ul className="mt-3 space-y-1 text-sm">{d.sources.map((s, i) => <li key={i}>{s.url ? <a className="text-forest underline" href={s.url} target="_blank" rel="noreferrer">{s.title}</a> : s.title}</li>)}</ul>
-          ) : <p className="mt-3 text-sm text-muted">{t("dish.noSources")}</p>}
+        <Block title={t("dish.variants")} testid="variants">
+          {variants.length > 0
+            ? <div className="grid gap-2.5">{variants.map((v) => <DishCard key={v.id} dish={v} compact />)}</div>
+            : <p className="text-sm text-muted" data-testid="no-variants">{t("dish.noVariants")}</p>}
         </Block>
       </div>
 
@@ -176,38 +238,8 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
           rows={realLinks.map((l) => <VenueRow key={l.restaurantId} l={l} dish={d} restaurant={restaurants.find((x) => x.id === l.restaurantId)!} />)}
           status={realStatus}
           noneFoundBody={t("status.noneFoundBody")}
-          note={t("dish.hcmcNote")}
-          mapsQuery={mapsSearchTerm(d)}
+          credits={<OfferingPhotoCredits images={realLinks.map((l) => venueCardImage(d, l))} />}
         >
-          <div className="mt-2.5 flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={async () => {
-                try { await navigator.clipboard.writeText(d.nameVi); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { /* clipboard unavailable */ }
-              }}
-              className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line bg-paper px-3 text-xs font-medium hover:border-forest/40"
-              data-testid="copy-dish-name"
-            >
-              {copied ? <Check className="size-3.5 text-forest" /> : <Copy className="size-3.5" />} {copied ? t("dish.copied") : t("dish.copyName")}
-            </button>
-            {(() => {
-              const o = d.origins.find((x) => x.role === "primary" && x.provinceId) ?? d.origins.find((x) => x.provinceId);
-              const place = o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
-              return (
-                <button
-                  type="button"
-                  onClick={() => {
-                    replaceFilters(o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
-                    router.push("/catalogue/");
-                  }}
-                  className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line bg-paper px-3 text-xs font-medium hover:border-forest/40"
-                  data-testid="more-from-origin"
-                >
-                  <Utensils className="size-3.5" /> {t("dish.moreFrom", { place: place ?? "" })}
-                </button>
-              );
-            })()}
-          </div>
           {sampleLinks.length > 0 && (
             <div className="mt-4 rounded-2xl bg-[#fff8e1] p-3 ring-1 ring-[#efd98c]" data-testid="sample-venues">
               <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#6b4e00]">Sample venues — fictional, for interface preview only</p>
@@ -217,12 +249,6 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
         </OfferingsSection>
       </div>
 
-      {variants.length > 0 && (
-        <section className="mt-8" data-testid="variants">
-          <h2 className="mb-3 font-display text-2xl text-forest">{t("dish.variants")}</h2>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{variants.map((v) => <DishCard key={v.id} dish={v} compact />)}</div>
-        </section>
-      )}
     </article>
   );
 }

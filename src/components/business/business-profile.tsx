@@ -1,4 +1,5 @@
 "use client";
+import { GoogleMapPanel } from "./google-map-panel";
 /**
  * Business Profile Engine — shared public profile for every business type (KEX-BIZ-02).
  * HeroMedia · BranchIdentity · ContactFacts · ContactActions · OfferingList (+ PriceEntitlement, EvidenceLabel) ·
@@ -16,7 +17,7 @@ import { COPY } from "@/engine/copy";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ShareButton } from "@/components/ui/share-button";
-import { SampleBadge, StatusDot } from "@/components/food/badges";
+import { SampleBadge } from "@/components/food/badges";
 import { useAuth } from "@/components/shell/auth-provider";
 import { useVenuePhotos } from "./venue-photos";
 import { InfoStateLabel, restrictedText } from "./info-state-label";
@@ -114,28 +115,24 @@ function PriceEntitlement({ o, s }: { o: ProfileOffering; s: BusinessStrings }) 
   return <InfoStateLabel state="restricted" testid="offering-price" legacyState={access}>{restrictedText("completeMenuPrices", tier, s)}</InfoStateLabel>;
 }
 
-function OfferingList({ items, s, testid, thumb }: { items: ProfileOffering[]; s: BusinessStrings; testid: string; thumb?: (id: string) => React.ReactNode }) {
+/**
+ * D144 — the restaurant's Menu reads like a printed menu: dish name, a dotted leader, the price; the English name
+ * underneath. The evidence, status and last-checked details stay in the data and Admin, not on this list.
+ */
+function OfferingList({ items, s, testid }: { items: ProfileOffering[]; s: BusinessStrings; testid: string; thumb?: (id: string) => React.ReactNode }) {
   if (!items.length) return <p className="rounded-2xl bg-ivory p-4 text-sm text-muted" data-testid="offerings-empty">{s.noOfferings}</p>;
   return (
-    <ol className="divide-y divide-line/70" data-testid="offering-list">
-      {items.map((o, i) => {
-        const name = o.href ? <Link href={o.href} className="font-medium hover:text-forest hover:underline">{o.name}</Link> : <span className="font-medium">{o.name}</span>;
-        return (
-          <li key={o.id} className="flex gap-3 py-3" data-testid={testid} data-offering={o.id}>
-            {thumb ? <span className="shrink-0">{thumb(o.id)}</span> : <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-sage-soft text-sm font-semibold text-forest">{i + 1}</span>}
-            <div className="min-w-0 flex-1">
-              {name}
-              {o.detail && <p className="text-xs text-muted">{o.detail}</p>}
-              <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11.5px] text-muted">
-                <StatusDot status={o.status} />
-                {o.evidence && <span>{s.evidence}: {o.evidence.note}{o.evidence.url && <> <a href={o.evidence.url} target="_blank" rel="noreferrer" className="underline">↗</a></>}</span>}
-                {o.lastVerified && <span>· {s.lastChecked} {o.lastVerified}</span>}
-              </div>
-            </div>
-            <div className="shrink-0 text-right text-sm"><PriceEntitlement o={o} s={s} /></div>
-          </li>
-        );
-      })}
+    <ol className="mt-2 space-y-3" data-testid="offering-list">
+      {items.map((o) => (
+        <li key={o.id} data-testid={testid} data-offering={o.id} data-status={o.status}>
+          {o.href ? <Link href={o.href} className="font-display text-[16px] leading-snug text-charcoal hover:text-forest hover:underline">{o.name}</Link> : <span className="font-display text-[16px] leading-snug text-charcoal">{o.name}</span>}
+          <div className="flex items-baseline gap-2">
+            <span className="min-w-0 truncate text-xs italic text-muted">{o.detail}</span>
+            <span aria-hidden className="min-w-3 flex-1 translate-y-[-3px] border-b border-dotted border-charcoal/30" />
+            <span className="shrink-0 text-right text-[13px] [&_[data-info=unavailable]]:text-[11px] [&_[data-info=unavailable]]:text-muted"><PriceEntitlement o={o} s={s} /></span>
+          </div>
+        </li>
+      ))}
     </ol>
   );
 }
@@ -186,11 +183,15 @@ function PartnerOffers({ p, s, locale }: { p: NonNullable<BusinessProfileModel["
 export interface ProfileActions {
   saved: boolean; onSave: () => void; saveTestId: string;
   visitedOn?: string; onVisited: () => void; visitedTestId: string;
+  /** D150: replaces the plain "Visited" button (Food restaurants: "I tried here" with a dish picker and stamp). */
+  visitedSlot?: React.ReactNode;
   mapsTestId?: string;
 }
 
-export function BusinessProfile({ model: researched, back, actions, offeringTestId = "offering-row", testid, thumb, children }: {
+export function BusinessProfile({ model: researched, back, actions, offeringTestId = "offering-row", testid, thumb, children, media }: {
   model: BusinessProfileModel; back: { href: string; label: string }; actions: ProfileActions; offeringTestId?: string; testid: string; children?: React.ReactNode;
+  /** D145: the wide (2/3) slot beside the Menu — e.g. the place's videos. Without it the Google Map takes that slot. */
+  media?: React.ReactNode;
   /** Optional offering thumbnail (credited photo or illustration) in place of the row number. */
   thumb?: (offeringId: string) => React.ReactNode;
 }) {
@@ -241,58 +242,73 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
 
       <section className="space-y-4 rounded-3xl border border-line/80 bg-paper p-4 md:p-5">
         <HeroMedia def={def} s={s} venueId={m.id} name={m.name} mapsUrl={m.isSample ? undefined : m.mapsUrl} />
-        <header data-testid="branch-identity">
-          <h1 className="font-display text-3xl text-forest md:text-4xl">{m.name}</h1>
-          <p className="mt-1 text-sm text-muted">{[m.area, loc(def.label, locale)].filter(Boolean).join(" · ")}</p>
-          <p className="mt-0.5 flex items-center gap-1 text-xs text-muted" data-testid="profile-management" data-management={m.partner ? "partner" : "platform"}><Store className="size-3.5" aria-hidden /> {m.partner ? s.partnerManaged : s.managed}</p>
-          {m.partner && <p className="mt-2"><Badge tone="forest" data-testid="badge-contact-verified"><BadgeCheck className="size-3.5" aria-hidden /> {s.contactVerified}</Badge></p>}
-          {m.partner?.description && <p className="mt-3 max-w-prose text-sm" data-testid="partner-description">{m.partner.description}</p>}
-          {(m.priceRange || m.chips.length > 0 || m.isSample) && (
-            <ul className="mt-3 flex flex-wrap gap-1.5" data-testid="profile-chips">
-              {m.isSample && <li><SampleBadge /></li>}
-              {m.priceRange && <li><Badge tone="forest" data-testid="profile-price-range">{m.priceRange}</Badge></li>}
-              {m.chips.map((c) => <li key={c}><Badge tone="forest">{c}</Badge></li>)}
-            </ul>
+        {/* D147: under the photo, the details take 2/3 and "On the map" the right 1/3. */}
+        <div className="grid gap-5 md:grid-cols-3">
+          <div className="min-w-0 space-y-4 md:col-span-2">
+          <header data-testid="branch-identity">
+            <h1 className="font-display text-3xl text-forest md:text-4xl">{m.name}</h1>
+            <p className="mt-1 text-sm text-muted">{[m.area, loc(def.label, locale)].filter(Boolean).join(" · ")}</p>
+            <p className="mt-0.5 flex items-center gap-1 text-xs text-muted" data-testid="profile-management" data-management={m.partner ? "partner" : "platform"}><Store className="size-3.5" aria-hidden /> {m.partner ? s.partnerManaged : s.managed}</p>
+            {m.partner && <p className="mt-2"><Badge tone="forest" data-testid="badge-contact-verified"><BadgeCheck className="size-3.5" aria-hidden /> {s.contactVerified}</Badge></p>}
+            {m.partner?.description && <p className="mt-3 max-w-prose text-sm" data-testid="partner-description">{m.partner.description}</p>}
+            {(m.priceRange || m.chips.length > 0 || m.isSample) && (
+              <ul className="mt-3 flex flex-wrap gap-1.5" data-testid="profile-chips">
+                {m.isSample && <li><SampleBadge /></li>}
+                {m.priceRange && <li><Badge tone="forest" data-testid="profile-price-range">{m.priceRange}</Badge></li>}
+                {m.chips.map((c) => <li key={c}><Badge tone="forest">{c}</Badge></li>)}
+              </ul>
+            )}
+          </header>
+
+          <dl className="grid gap-3 border-t border-line/70 pt-4 sm:grid-cols-2" data-testid="contact-facts">
+            <Fact icon={MapPin} label={s.address} testid="fact-address" known>{m.address}</Fact>
+            <Fact icon={Phone} label={s.phone} testid="fact-phone" known={Boolean(m.phone)}>{m.phone ?? s.notPublished}</Fact>
+            <Fact icon={Clock} label={s.hours} testid="fact-hours" known={Boolean(m.hours)}>{m.hours ? (open === null ? s.hoursUnknown : open ? s.openNow : s.closedNow) : s.hoursUnknown}</Fact>
+            <Fact icon={Globe} label={s.web} testid="fact-web" known={Boolean(m.website || m.social)}>
+              {m.website || m.social ? <span className="flex flex-wrap gap-x-3">{m.website && <a href={m.website} target="_blank" rel="noreferrer" className="underline">{new URL(m.website).host}</a>}{m.social && <a href={m.social} target="_blank" rel="noreferrer" className="underline">{new URL(m.social).host}</a>}</span> : s.notPublished}
+            </Fact>
+          </dl>
+          {m.precision === "street" && <p className="text-xs text-[#8a6420]" data-testid="approx-location">{loc(COPY.approxLocation, locale)}</p>}
+          {m.precision === "building" && <p className="text-xs text-[#8a6420]" data-testid="building-location">{loc(COPY.buildingLocation, locale)}</p>}
+
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-4" data-testid="contact-actions">
+            {m.phone ? <Button asChild variant="subtle" className={action}><a href={`tel:${m.phone.replace(/\s/g, "")}`} data-testid="action-call"><Phone /> {s.call}</a></Button>
+              : <Button variant="subtle" className={action} disabled data-testid="action-call" title={s.noPhone}><Phone /> {s.noPhone}</Button>}
+            {m.isSample ? <Button variant="subtle" className={action} disabled><Navigation /> {s.directions}</Button>
+              : <Button asChild variant="subtle" className={action}><a href={m.mapsUrl} target="_blank" rel="noreferrer" data-testid={actions.mapsTestId ?? "action-directions"}><Navigation /> {s.directions}</a></Button>}
+            <Button variant={actions.saved ? "primary" : "subtle"} className={action} onClick={actions.onSave} aria-pressed={actions.saved} disabled={m.isSample} data-testid={actions.saveTestId}><Bookmark className={actions.saved ? "fill-current" : ""} /> {actions.saved ? s.saved : s.save}</Button>
+            <ShareButton title={m.name} variant="subtle" className={action} />
+          </div>
+          {m.links && m.links.length > 0 && (
+            <div className="flex flex-wrap gap-2" data-testid="profile-links">{m.links.map((l) => <Button key={l.url} asChild variant="outline" size="sm"><a href={l.url} target="_blank" rel="noreferrer"><ExternalLink /> {l.label}</a></Button>)}</div>
           )}
-        </header>
-
-        <dl className="grid gap-3 border-t border-line/70 pt-4 sm:grid-cols-2" data-testid="contact-facts">
-          <Fact icon={MapPin} label={s.address} testid="fact-address" known>{m.address}</Fact>
-          <Fact icon={Phone} label={s.phone} testid="fact-phone" known={Boolean(m.phone)}>{m.phone ?? s.notPublished}</Fact>
-          <Fact icon={Clock} label={s.hours} testid="fact-hours" known={Boolean(m.hours)}>{m.hours ? (open === null ? s.hoursUnknown : open ? s.openNow : s.closedNow) : s.hoursUnknown}</Fact>
-          <Fact icon={Globe} label={s.web} testid="fact-web" known={Boolean(m.website || m.social)}>
-            {m.website || m.social ? <span className="flex flex-wrap gap-x-3">{m.website && <a href={m.website} target="_blank" rel="noreferrer" className="underline">{new URL(m.website).host}</a>}{m.social && <a href={m.social} target="_blank" rel="noreferrer" className="underline">{new URL(m.social).host}</a>}</span> : s.notPublished}
-          </Fact>
-        </dl>
-        {m.precision === "street" && <p className="text-xs text-[#8a6420]" data-testid="approx-location">{loc(COPY.approxLocation, locale)}</p>}
-        {m.precision === "building" && <p className="text-xs text-[#8a6420]" data-testid="building-location">{loc(COPY.buildingLocation, locale)}</p>}
-
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4" data-testid="contact-actions">
-          {m.phone ? <Button asChild variant="subtle" className={action}><a href={`tel:${m.phone.replace(/\s/g, "")}`} data-testid="action-call"><Phone /> {s.call}</a></Button>
-            : <Button variant="subtle" className={action} disabled data-testid="action-call" title={s.noPhone}><Phone /> {s.noPhone}</Button>}
-          {m.isSample ? <Button variant="subtle" className={action} disabled><Navigation /> {s.directions}</Button>
-            : <Button asChild variant="subtle" className={action}><a href={m.mapsUrl} target="_blank" rel="noreferrer" data-testid={actions.mapsTestId ?? "action-directions"}><Navigation /> {s.directions}</a></Button>}
-          <Button variant={actions.saved ? "primary" : "subtle"} className={action} onClick={actions.onSave} aria-pressed={actions.saved} disabled={m.isSample} data-testid={actions.saveTestId}><Bookmark className={actions.saved ? "fill-current" : ""} /> {actions.saved ? s.saved : s.save}</Button>
-          <ShareButton title={m.name} variant="subtle" className={action} />
+          {!m.isSample && actions.visitedSlot}
+          {!m.isSample && !actions.visitedSlot && (
+            <Button variant={actions.visitedOn ? "primary" : "outline"} size="sm" onClick={actions.onVisited} aria-pressed={Boolean(actions.visitedOn)} data-testid={actions.visitedTestId}>
+              <Check /> {actions.visitedOn ? s.visitedOn.replace("{d}", actions.visitedOn) : s.visited}
+            </Button>
+          )}
+          </div>
+          {!m.isSample && <div className="min-w-0"><GoogleMapPanel name={m.name} address={m.address} /></div>}
         </div>
-        {m.links && m.links.length > 0 && (
-          <div className="flex flex-wrap gap-2" data-testid="profile-links">{m.links.map((l) => <Button key={l.url} asChild variant="outline" size="sm"><a href={l.url} target="_blank" rel="noreferrer"><ExternalLink /> {l.label}</a></Button>)}</div>
-        )}
-        {!m.isSample && (
-          <Button variant={actions.visitedOn ? "primary" : "outline"} size="sm" onClick={actions.onVisited} aria-pressed={Boolean(actions.visitedOn)} data-testid={actions.visitedTestId}>
-            <Check /> {actions.visitedOn ? s.visitedOn.replace("{d}", actions.visitedOn) : s.visited}
-          </Button>
-        )}
       </section>
 
-      <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_280px]">
-        <section className="rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="section-profile-offerings">
+      {/* D147: Videos 2/3 on the left, the Menu 1/3 on the right (under the map). */}
+      <div className="grid gap-5 md:grid-cols-3">
+        {media || children ? (
+          <div className="min-w-0 space-y-4 md:col-span-2" data-testid="profile-media">
+            {media}
+            {children}
+          </div>
+        ) : null}
+        <section className="min-w-0 self-start rounded-3xl border border-line/80 bg-paper p-4 md:col-start-3 md:p-5" data-testid="section-profile-offerings">
           <h2 className="mb-1 font-display text-2xl text-forest">{loc(def.offeringsTitle, locale)}</h2>
           {m.partner && (m.partner.offers.length > 0 || m.partner.walkIn || m.partner.zalo) && <PartnerOffers p={m.partner} s={s} locale={locale} />}
           <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} />
         </section>
-        <aside className="space-y-4">
-          {children}
+      </div>
+      <div className="grid gap-5 md:grid-cols-3" data-testid="profile-details">
+        <div className="min-w-0">
           <div className="rounded-3xl border border-line/80 bg-paper p-5" data-testid="hours-panel">
             <h3 className="mb-2 flex items-center gap-2 font-display text-lg"><Clock className="size-4" /> {s.openingHours}</h3>
             {m.hours ? (
@@ -302,18 +318,9 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
             ) : <p className="text-sm text-muted">{s.hoursUnknown}</p>}
             <p className="mt-2 text-[11px] text-muted">{s.timezone}</p>
           </div>
-          <div className="rounded-3xl border border-line/80 bg-paper p-5 text-sm" data-testid="source-freshness">
-            <h3 className="mb-1 font-display text-lg">{s.sources}</h3>
-            {m.partner ? (
-              <dl className="mt-1 grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-xs" data-testid="source-dates">
-                <dt className="text-muted">{s.sourceSystem}</dt><dd>{m.lastVerified ?? "—"}</dd>
-                <dt className="text-muted">{s.sourceBusiness}</dt><dd data-testid="source-business-date">{m.partner.publishedAt}</dd>
-              </dl>
-            ) : <p className="text-xs text-muted">{s.lastChecked}: {m.lastVerified ?? "—"}</p>}
-            <ul className="mt-2 space-y-1.5 text-xs text-muted" data-testid="place-sources">
-              {m.sources.map((src, i) => <li key={i}>{src.url ? <a href={src.url} target="_blank" rel="noreferrer" className="underline hover:text-forest">{src.title} <ExternalLink className="inline size-3" /></a> : src.title}{src.note ? ` — ${src.note}` : ""}</li>)}
-            </ul>
-          </div>
+        </div>
+        <div className="min-w-0 space-y-4">
+          {/* D148: no Sources panel on the page — sources and check dates stay in the data and Admin. */}
           <div className="space-y-2 rounded-3xl border border-line/80 bg-paper p-5 text-sm" data-testid="profile-footer-actions">
             {/* Fictional sample venues have nothing real to correct. */}
             <ReportButton target={{ establishmentId: m.id, establishmentName: m.name, experience: def.experience }} disabled={m.isSample} />
@@ -322,7 +329,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
               ? <Link href={`/partner/join/?id=${encodeURIComponent(m.id)}`} className="flex items-center justify-between gap-2 font-medium text-forest" data-testid="action-claim"><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><span aria-hidden>›</span></Link>
               : <div className="flex items-center justify-between gap-2 opacity-70" data-testid="action-claim" aria-disabled><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><Badge tone="outline">{s.soon}</Badge></div>}
           </div>
-        </aside>
+        </div>
       </div>
     </article>
   );

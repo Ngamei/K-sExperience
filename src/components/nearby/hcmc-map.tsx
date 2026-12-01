@@ -4,8 +4,9 @@ import type { Map as MLMap, Marker as MLMarker, StyleSpecification } from "mapli
 import type { Restaurant } from "@/lib/data/schema";
 import type { LngLat } from "@/lib/geo/geo";
 import { HCMC_CENTER } from "@/lib/food/hcmc";
-import { groupSharedPins } from "@/lib/geo/pin-groups";
+import { fanOffsets, groupSharedPins, isApproximatePin } from "@/lib/geo/pin-groups";
 import { useT } from "@/lib/i18n/use-t";
+import { dishSvg } from "@/components/food/illustrations";
 
 /**
  * HCMC establishment map. Uses an optional street basemap (NEXT_PUBLIC_BASEMAP_STYLE_URL,
@@ -32,10 +33,16 @@ async function loadStyle(): Promise<{ style: StyleSpecification | string; basema
 /** Shared HCMC establishment map (Food Nearby and every other module's map slot). */
 export interface MarkerVisual { svg: string; accent: string }
 
-export function HcmcMap({ venues, origin, selected, onSelect, marker }: {
-  venues: Pick<Restaurant, "id" | "name" | "isSample" | "coordinates">[]; origin: LngLat; selected: string | null; onSelect: (id: string) => void;
+export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art, radiusKm }: {
+  venues: Pick<Restaurant, "id" | "name" | "isSample" | "coordinates" | "coordinatePrecision">[]; origin: LngLat; selected: string | null; onSelect: (id: string) => void;
   /** Experience-specific marker art per venue (shared engine modules); Food keeps its dot markers. */
   marker?: (id: string) => MarkerVisual;
+  /** Food photo for a venue's pin (Food Nearby); a pin without one, or whose image fails, keeps the dot. */
+  photo?: (id: string) => { url: string; label: string } | null;
+  /** Our own dish illustration for a venue without a photo (Food Nearby); defaults to the noodle-bowl illustration. */
+  art?: (id: string) => string | null;
+  /** When set, the map frames this radius around the origin (Nearby's distance filter). */
+  radiusKm?: number | null;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
@@ -43,12 +50,12 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker }: {
   const markers = useRef<MLMarker[]>([]);
   const [ready, setReady] = useState(false);
   const [basemap, setBasemap] = useState(false);
-  // C6 (KEX-06): venues sharing a pin → one marker with a count; tapping it opens this picker.
-  const [picker, setPicker] = useState<{ id: string; name: string }[] | null>(null);
   const { locale } = useT();
   const onSelectRef = useRef(onSelect);
   const markerRef = useRef(marker);
-  useEffect(() => { onSelectRef.current = onSelect; markerRef.current = marker; });
+  const photoRef = useRef(photo);
+  const artRef = useRef(art);
+  useEffect(() => { onSelectRef.current = onSelect; markerRef.current = marker; photoRef.current = photo; artRef.current = art; });
 
   useEffect(() => {
     let cancelled = false;
@@ -65,7 +72,8 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker }: {
       const map = new ml.Map({ container: ref.current, style, center: basemap ? HCMC_CENTER : [106.75, 10.75], zoom: basemap ? 11.5 : 8.3, minZoom: 8, maxZoom: 17, attributionControl: { compact: true } });
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
       map.on("load", () => {
-        map.addSource("hcmc", { type: "geojson", data: boundary });
+        // CC BY 3.0 IGO credit for the district-level HCMC outline (D154).
+        map.addSource("hcmc", { type: "geojson", data: boundary, attribution: "HCMC boundary: OCHA / Government of Viet Nam via geoBoundaries (CC BY 3.0 IGO)" });
         map.addLayer({ id: "hcmc-fill", type: "fill", source: "hcmc", paint: { "fill-color": "#BAC8B5", "fill-opacity": basemap ? 0.12 : 0.55 } });
         map.addLayer({ id: "hcmc-line", type: "line", source: "hcmc", paint: { "line-color": "#294C3D", "line-width": 1.6, "line-dasharray": [2, 1.5] } });
         setReady(true);
@@ -83,54 +91,82 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker }: {
     const originEl = document.createElement("div");
     originEl.className = "size-4 rounded-full border-2 border-white bg-[#3b82f6] shadow";
     markers.current = [new ml.Marker({ element: originEl }).setLngLat(origin).addTo(map)];
-    for (const g of groupSharedPins(venues)) {
+    type V = (typeof venues)[number];
+    const approxLabel = locale === "vi" ? "vị trí gần đúng" : "approximate location";
+    // D119: a map-pin (teardrop) marker — white pin whose round head holds the food photo, or, with no photo, our own
+    // original dish illustration (src/components/food/illustrations.ts — no third-party map icons). Selected:
+    // terracotta pin, larger, on top. Street-level (approximate): dashed outline.
+    const single = (v: V, at: LngLat, offset: [number, number] = [0, 0]) => {
       const el = document.createElement("button");
       el.type = "button";
-      el.className = "dish-marker flex flex-col items-center";
-      if (g.venues.length > 1) {
-        const sel = g.venues.some((v) => v.id === selected);
-        el.dataset.testid = "venue-marker-group";
-        el.dataset.count = String(g.venues.length);
-        el.innerHTML = `<span class="relative flex size-9 items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[12px] font-bold shadow">${g.venues.length}</span>`;
-        el.title = g.venues.map((v) => v.name).join(" · ");
-        el.setAttribute("aria-label", `${g.venues.length} ${locale === "vi" ? "địa điểm cùng vị trí" : "places at this pin"}: ${el.title}`);
-        el.onclick = () => setPicker(g.venues.map((v) => ({ id: v.id, name: v.name })));
-      } else {
-        const v = g.venues[0];
-        el.dataset.testid = "venue-marker";
-        const sel = v.id === selected;
-        const vis = markerRef.current?.(v.id);
-        el.innerHTML = vis
-          ? `<span class="flex size-10 items-center justify-center rounded-full border-2 bg-[#FFFDF8] shadow" style="border-color:${sel ? "#B66B50" : vis.accent}" data-testid="venue-marker-art">${vis.svg}</span>`
-          : `<span class="flex size-8 items-center justify-center rounded-full border-2 ${sel ? "border-[#B66B50] bg-[#B66B50] text-white" : "border-[#294C3D] bg-[#FFFDF8] text-[#294C3D]"} text-[11px] font-bold shadow">${v.isSample ? "S" : "●"}</span>`;
+      el.className = "dish-marker block";
+      el.dataset.testid = "venue-marker";
+      el.dataset.id = v.id;
+      const sel = v.id === selected;
+      if (sel) { el.dataset.selected = "1"; el.style.zIndex = "3"; }
+      const approx = isApproximatePin(v);
+      if (approx) el.dataset.approx = "1";
+      // Inner wrapper carries the scale (MapLibre owns the button's own transform for positioning).
+      const pin = document.createElement("span");
+      pin.className = `relative block h-[72px] w-[56px] origin-bottom drop-shadow-md transition-transform ${sel ? "scale-125" : ""}`;
+      pin.innerHTML = `<svg class="absolute inset-0" width="56" height="72" viewBox="0 0 44 56" aria-hidden="true"><path d="M22 54 L9.5 36.5 A19 19 0 1 1 34.5 36.5 Z" fill="${sel ? "#B66B50" : "#FFFFFF"}" stroke="${approx ? "#294C3D" : sel ? "#B66B50" : "#E4DFD2"}" stroke-width="${approx ? 1.6 : 1}" ${approx ? 'stroke-dasharray="3 2.5"' : ""} stroke-linejoin="round"></path></svg>`;
+      const head = document.createElement("span");
+      head.className = "absolute left-[7.5px] top-[7.5px] flex size-[41px] items-center justify-center overflow-hidden rounded-full bg-[#FBF7EE] text-[11px] font-bold text-[#294C3D]";
+      const vis = markerRef.current?.(v.id);
+      const pic = !vis && !v.isSample ? photoRef.current?.(v.id) : null;
+      const fallback = () => { head.dataset.testid = "venue-marker-dish-art"; head.innerHTML = v.isSample ? "S" : artRef.current?.(v.id) ?? dishSvg("noodle-soup", 32); };
+      if (pic) {
+        // Built with DOM APIs (not markup) so a URL can never inject HTML; a failed image falls back to fork-and-knife.
+        head.dataset.testid = "venue-marker-photo";
+        const img = document.createElement("img");
+        img.src = pic.url; img.alt = ""; img.loading = "lazy"; img.decoding = "async";
+        img.className = "size-full object-cover";
+        img.onerror = fallback;
+        head.appendChild(img);
+        el.title = `${v.name} — ${pic.label}`;
+      } else if (vis) {
+        head.dataset.testid = "venue-marker-art";
+        head.style.boxShadow = `inset 0 0 0 2px ${vis.accent}`;
+        head.innerHTML = vis.svg;
         el.title = v.name;
-        el.onclick = () => onSelectRef.current(v.id);
+      } else {
+        fallback();
+        el.title = v.name;
       }
-      markers.current.push(new ml.Marker({ element: el }).setLngLat(g.coordinates).addTo(map));
+      pin.appendChild(head);
+      el.appendChild(pin);
+      if (approx) el.title += ` (${approxLabel})`;
+      el.setAttribute("aria-label", el.title);
+      el.onclick = () => onSelectRef.current(v.id);
+      markers.current.push(new ml.Marker({ element: el, anchor: "bottom", offset }).setLngLat(at).addTo(map));
+    };
+    // D119: every place has its own pin. Places on (almost) the same point — usually street-level geocodes of
+    // different house numbers — are spread on a small ring around that point instead of hiding behind a count.
+    for (const g of groupSharedPins(venues)) {
+      const offs = fanOffsets(g.venues.length, 62);
+      g.venues.forEach((v, i) => single(v, g.coordinates, offs[i]));
     }
   }, [ready, venues, origin, selected, locale]);
 
+  // A place chosen from the list whose pin is off-screen: glide the map to it (D119).
+  useEffect(() => {
+    const map = mapRef.current;
+    const v = selected ? venues.find((x) => x.id === selected) : undefined;
+    if (!ready || !map || !v) return;
+    if (!map.getBounds().contains(v.coordinates)) map.easeTo({ center: v.coordinates, duration: 500 });
+  }, [ready, selected, venues]);
+
+  // Frame the chosen radius around the origin (Nearby): ~1 km at street level, 3–5 km a few neighbourhoods.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!ready || !map || !radiusKm) return;
+    const dLat = radiusKm / 111.32, dLng = radiusKm / (111.32 * Math.cos((origin[1] * Math.PI) / 180));
+    map.fitBounds([[origin[0] - dLng, origin[1] - dLat], [origin[0] + dLng, origin[1] + dLat]], { padding: 24, maxZoom: 16.5, duration: 600 });
+  }, [ready, radiusKm, origin]);
+
   return (
-    <div className="relative h-full w-full" data-testid="hcmc-map" data-basemap={basemap ? "1" : "0"}>
+    <div className="relative h-full w-full" data-testid="hcmc-map" data-radius-km={radiusKm ?? ""} data-basemap={basemap ? "1" : "0"}>
       <div ref={ref} className="h-full w-full" />
-      {picker && (
-        <div className="absolute inset-x-3 bottom-3 z-10 max-h-[60%] overflow-y-auto rounded-2xl border border-line bg-paper p-3 shadow-lg sm:left-3 sm:right-auto sm:w-80"
-          role="dialog" aria-label={locale === "vi" ? "Chọn địa điểm" : "Choose a place"} data-testid="pin-picker"
-          onKeyDown={(e) => { if (e.key === "Escape") setPicker(null); }}>
-          <div className="mb-1.5 flex items-center justify-between gap-2">
-            <p className="text-xs font-semibold text-forest">{locale === "vi" ? `${picker.length} địa điểm ở cùng vị trí trên bản đồ` : `${picker.length} places share this map pin`}</p>
-            <button type="button" className="rounded-full px-2 text-sm text-muted hover:text-forest" onClick={() => setPicker(null)} aria-label={locale === "vi" ? "Đóng" : "Close"} data-testid="pin-picker-close">✕</button>
-          </div>
-          <ul className="grid gap-1">
-            {picker.map((v, i) => (
-              <li key={v.id}>
-                <button type="button" autoFocus={i === 0} className="w-full rounded-xl border border-line/70 px-3 py-2 text-left text-sm hover:border-forest/50"
-                  onClick={() => { setPicker(null); onSelectRef.current(v.id); }} data-testid="pin-picker-option" data-id={v.id}>{v.name}</button>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
       {ready && !basemap && (
         <p className="pointer-events-none absolute left-3 top-3 rounded-full bg-paper/90 px-3 py-1 text-[11px] text-muted shadow-sm">Offline map: HCMC boundary only (street basemap unavailable)</p>
       )}

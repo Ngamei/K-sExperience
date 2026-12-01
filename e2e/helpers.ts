@@ -10,7 +10,10 @@ const provincesRaw = readData("provinces.json");
 const provinces = (Array.isArray(provincesRaw) ? provincesRaw : provincesRaw.provinces) as { id: string; nameVi: string }[];
 const usedProvinces = new Set(catalogue.dishes.flatMap((d) => d.origins.map((o) => o.provinceId)));
 type CatDish = { id: string; nameVi: string; category: string; regionIds: string[]; origins: { provinceId?: string; role?: string }[] };
-const restaurantsData = readData("hcmc-restaurants.json").restaurants as { id: string; isSample?: boolean }[];
+const restaurantsData = readData("hcmc-restaurants.json").restaurants as { id: string; isSample?: boolean; closure?: unknown }[];
+/** Open real venues and closed ones kept as records (D67) — what Admin → Overview must show. */
+export const OPEN_VENUES = restaurantsData.filter((r) => !r.isSample && !r.closure).length;
+export const CLOSED_VENUES = restaurantsData.filter((r) => !r.isSample && r.closure).length;
 const realVenue = new Set(restaurantsData.filter((r) => !r.isSample).map((r) => r.id));
 const linksData = readData("dish-restaurant-mapping.json").links as { dishId: string; restaurantId: string; status: string }[];
 const dishesWithVenue = new Set(linksData.filter((l) => l.status !== "candidate" && realVenue.has(l.restaurantId)).map((l) => l.dishId));
@@ -35,6 +38,8 @@ export function dishWithoutVenueOrTerm() {
   if (!d) throw new Error("every dish has a venue or a search term — pick another way to test the Maps search fallback");
   return { id: d.id, nameVi: d.nameVi };
 }
+/** Dishes with no real, open HCMC venue (docs/food-coverage.json, the same rule as Admin → Data Quality). */
+export const DISHES_WITHOUT_VENUE = (readData("../docs/food-coverage.json").dishes as { venues: number }[]).filter((d) => d.venues === 0).length;
 /** Provinces no dish names as an origin (Admin → Quality → Review). */
 export const PROVINCES_WITHOUT_DISHES = provinces.filter((p) => !usedProvinces.has(p.id)).map((p) => p.nameVi);
 

@@ -180,3 +180,10 @@ canh-bo-nau-khe,Canh bò nấu khế,Beef and starfruit soup,,,savory,soup,regio
 nham-tram,Nham trám,Black olive salad,,,savory,salad,thai-nguyen,,,pending-review,master
 goi-ca-dang,Gỏi cà đắng,Bitter eggplant salad,,,savory,salad,dak-nong,,,pending-review,master
 banh-troi,Bánh trôi,Floating rice balls,,,sweet,dessert,ha-noi,afternoon,vegan,seed-unverified,master
+banh-canh-cua,Bánh canh cua,Crab thick-noodle soup,,,savory,noodle-soup,region:dong-nam-bo|ho-chi-minh,,contains-seafood,pending-review,master
+com-chay,Cơm chay,Vegetarian rice plate,,,savory,rice,ho-chi-minh,,vegetarian,pending-review,master
+lau-nam-chay,Lẩu nấm chay,Vegetarian mushroom hotpot,,,savory,hotpot,ho-chi-minh,,vegetarian,pending-review,master
+banh-xeo-chay,Bánh xèo chay,Vegetarian sizzling crêpe,,banh-xeo,savory,banh,ho-chi-minh,,vegetarian,pending-review,master
+goi-cuon-chay,Gỏi cuốn chay,Vegetarian fresh spring rolls,,,savory,rolls,ho-chi-minh,,vegetarian,pending-review,master
+com-tam-chay,Cơm tấm chay,Vegetarian broken rice,,,savory,rice,ho-chi-minh,,vegetarian,pending-review,master
+hu-tieu-chay,Hủ tiếu chay,Vegetarian clear noodle soup,,hu-tieu,savory,noodle-soup,ho-chi-minh,,vegetarian,pending-review,master

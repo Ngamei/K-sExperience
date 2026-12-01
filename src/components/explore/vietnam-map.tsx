@@ -7,11 +7,38 @@ import type { Dish } from "@/lib/data/schema";
 import { dishPositions, maxTierForZoom, regionAnchors, zoomLevelName } from "@/lib/food/map-points";
 import { VIETNAM_BBOX } from "@/lib/geo/svg";
 import { useT } from "@/lib/i18n/use-t";
+import { sized } from "@/components/food/dish-image";
 import { CATEGORY_COLORS, dishSvg } from "@/components/food/illustrations";
 import { useFoodData } from "@/components/food/food-data";
 import { SvgVietnamMap } from "./svg-vietnam-map";
 
 export type MapFocus = { kind: "all" } | { kind: "region"; id: string } | { kind: "province"; id: string };
+
+/**
+ * D132 — a dish medallion for the map: the dish's own licensed photo when it has one, else our illustration (also
+ * when the image fails to load). Built with DOM APIs so a photo URL can never inject markup.
+ */
+function medallion(d: Dish, size: number, ring: string): HTMLSpanElement {
+  const span = document.createElement("span");
+  span.className = "inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full bg-[#FFFDF8]";
+  span.style.width = `${size}px`;
+  span.style.height = `${size}px`;
+  span.style.boxShadow = ring;
+  const art = () => { span.dataset.kind = "illustration"; span.innerHTML = dishSvg(d.dishType, Math.round(size * 0.74)); };
+  const photo = d.photos[0];
+  if (photo?.url) {
+    span.dataset.kind = "photo";
+    const img = document.createElement("img");
+    img.src = sized(photo.url, Math.min(480, size * 4));
+    img.alt = "";
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.className = "size-full object-cover";
+    img.onerror = art;
+    span.appendChild(img);
+  } else art();
+  return span;
+}
 
 interface Props {
   dishes: Dish[];
@@ -21,6 +48,8 @@ interface Props {
   selectedRegion: string | null;
   onProvinceClick: (id: string) => void;
   onDishClick: (id: string) => void;
+  /** D134: the dish picked on the map or in the list — its marker is enlarged and ringed in terracotta. */
+  selectedDish?: string | null;
 }
 
 const fetchJson = (url: string) => fetch(url).then((r) => { if (!r.ok) throw new Error(url); return r.json(); });
@@ -234,7 +263,13 @@ export function VietnamMap(props: Props) {
         el.className = "dish-marker relative flex items-center";
         el.setAttribute("aria-label", `${count} dishes — zoom in`);
         el.dataset.testid = "dish-cluster";
-        el.innerHTML = `<span class="flex -space-x-3">${leaves.map((d) => `<span class="inline-flex size-9 items-center justify-center rounded-full bg-[#FFFDF8] shadow-[0_2px_6px_rgba(41,45,41,.25)]" style="box-shadow:0 0 0 2px ${CATEGORY_COLORS[d.category]},0 2px 6px rgba(41,45,41,.25)">${dishSvg(d.dishType, 26)}</span>`).join("")}</span><span class="absolute -right-2 -top-2 rounded-full bg-[#294C3D] px-1.5 text-[11px] font-semibold leading-5 text-[#F8F5EE]">${count}</span>`;
+        const row = document.createElement("span");
+        row.className = "flex -space-x-3";
+        for (const d of leaves) row.appendChild(medallion(d, 46, `0 0 0 2px ${CATEGORY_COLORS[d.category]},0 2px 6px rgba(41,45,41,.25)`));
+        const badge = document.createElement("span");
+        badge.className = "absolute -right-2 -top-2 rounded-full bg-[#294C3D] px-1.5 text-[11px] font-semibold leading-5 text-[#F8F5EE]";
+        badge.textContent = String(count);
+        el.replaceChildren(row, badge);
         el.onclick = (ev) => {
           ev.stopPropagation();
           const z = Math.min(index.getClusterExpansionZoom(clusterId) + 0.3, 10);
@@ -248,13 +283,31 @@ export function VietnamMap(props: Props) {
         el.dataset.dishId = d.id;
         el.setAttribute("aria-label", `${d.nameVi} — ${d.nameEn}`);
         el.title = `${d.nameVi} · ${d.nameEn}`;
-        const size = big ? 46 : 38;
-        el.innerHTML = `<span class="inline-flex items-center justify-center rounded-full bg-[#FFFDF8]" style="width:${size}px;height:${size}px;box-shadow:0 0 0 2.5px ${CATEGORY_COLORS[d.category]},0 3px 8px rgba(41,45,41,.28)">${dishSvg(d.dishType, Math.round(size * 0.74))}</span>${showNames || big ? `<span class="mt-1 rounded-full bg-[#FFFDF8]/95 px-1.5 text-[10.5px] font-medium leading-4 text-[#292D29] whitespace-nowrap shadow-sm">${esc(d.nameVi)}</span>` : ""}`;
+        const sel = d.id === props.selectedDish;
+        const size = sel ? 76 : big ? 60 : 50;
+        if (sel) { el.dataset.selected = "1"; el.style.zIndex = "5"; }
+        el.replaceChildren(medallion(d, size, sel ? "0 0 0 4px #B66B50,0 6px 16px rgba(41,45,41,.35)" : `0 0 0 2.5px ${CATEGORY_COLORS[d.category]},0 3px 8px rgba(41,45,41,.28)`));
+        if (showNames || big || sel) {
+          const name = document.createElement("span");
+          name.className = "mt-1 rounded-full bg-[#FFFDF8]/95 px-1.5 text-[10.5px] font-medium leading-4 text-[#292D29] whitespace-nowrap shadow-sm";
+          name.textContent = d.nameVi;
+          el.appendChild(name);
+        }
         el.onclick = (ev) => { ev.stopPropagation(); propsRef.current.onDishClick(d.id); };
       }
       return new ml.Marker({ element: el, anchor: "top", offset: [0, -20] }).setLngLat([lng, lat]).addTo(map);
     });
-  }, [ready, props.dishes, positions, tier, zInt, zoom - baseZoom >= 0.9]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [ready, props.dishes, props.selectedDish, positions, tier, zInt, zoom - baseZoom >= 0.9]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // D134: a dish picked from the list that is off-screen or hidden in a cluster — glide/zoom until it has its own marker.
+  useEffect(() => {
+    const map = mapRef.current;
+    const pos = props.selectedDish ? positions.get(props.selectedDish) : undefined;
+    if (!ready || !map || !pos) return;
+    const shown = containerRef.current?.querySelector(`[data-testid="dish-marker"][data-dish-id="${CSS.escape(props.selectedDish!)}"]`);
+    if (shown && map.getBounds().contains(pos)) return;
+    map.easeTo({ center: pos, zoom: Math.max(map.getZoom(), shown ? map.getZoom() : 8.5), duration: 600 });
+  }, [ready, props.selectedDish, positions]);
 
   const level = zoomLevelName(zoom, baseZoom);
 

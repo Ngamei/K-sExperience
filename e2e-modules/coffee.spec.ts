@@ -41,7 +41,7 @@ async function serveFixture(page: Page) {
 const navLabels = async (page: Page, isMobile: boolean) =>
   isMobile
     ? page.locator('[aria-label="Main mobile"] a').allInnerTexts()
-    : page.getByRole("navigation", { name: "Main" }).getByRole("link").allInnerTexts();
+    : page.getByRole("navigation", { name: "Main" }).getByRole("link").evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D126: full names (laptop widths show short labels) */;
 
 test("switching experience mode changes the navigation, and switching back restores Food", async ({ page, isMobile }) => {
   await serveFixture(page);
@@ -51,13 +51,13 @@ test("switching experience mode changes the navigation, and switching back resto
   await page.getByTestId("experience-coffee").click();
   await expect(page).toHaveURL(/\/coffee\/$/);
   await expect(page.getByTestId("module-page")).toHaveAttribute("data-experience", "coffee");
-  await expect.poll(() => navLabels(page, isMobile)).toEqual(isMobile ? ["Explore", "Catalogue", "Nearby", "Passport"] : ["Café Map", "Discover", "Coffee Catalogue", "Nearby", "Coffee Passport", "Saved"]);
+  await expect.poll(() => navLabels(page, isMobile)).toEqual(isMobile ? ["Explore", "Nearby", "Passport"] : ["Café Map", "Nearby", "Coffee Passport", "Saved"]);
 
   await page.goto("/settings/"); // shared page keeps the chosen mode's navigation
   await expect.poll(() => navLabels(page, isMobile)).toContain(isMobile ? "Explore" : "Café Map");
   await page.getByTestId("experience-food").click();
   await expect(page).toHaveURL(/localhost:3600\/$/);
-  await expect.poll(() => navLabels(page, isMobile)).toEqual(isMobile ? ["Explore", "Eat today", "Catalogue", "Nearby", "Passport"] : ["Food Map", "Discover", "What to eat", "Food Catalogue", "Nearby", "Food Passport", "Saved"]);
+  await expect.poll(() => navLabels(page, isMobile)).toEqual(isMobile ? ["Explore", "Inspo", "Nearby", "Passport"] : ["Food Map", "Inspo", "Nearby", "Food Passport", "Saved"]);
 });
 
 test("Coffee catalogue: module categories, attributes and accent-insensitive search; no Food filters", async ({ page }) => {
@@ -83,8 +83,8 @@ test("item detail: module sections, shared establishment card with offering phot
   await expect(rows).toHaveCount(1); // the [SAMPLE] café is excluded
   await expect(rows.getByTestId("venue-thumb")).toHaveAttribute("data-kind", "menu-photo");
   await expect(rows.getByTestId("venue-thumb-img")).toHaveAttribute("src", PHOTO);
-  await expect(rows.getByTestId("availability-status")).toHaveAttribute("data-status", "menu-confirmed");
-  await expect(rows.getByTestId("last-checked")).toContainText("2026-11-27");
+  await expect(rows).toHaveAttribute("data-status", "menu-confirmed");
+  await expect(rows).toHaveAttribute("data-last-checked", "2026-11-27");
   await expect(rows).toContainText("35.000–45.000 ₫ / cup");
   await expect(rows.getByTestId("venue-phone")).toBeVisible();
   await expect(rows.getByTestId("google-maps-link")).toBeVisible();
@@ -150,19 +150,13 @@ test("C4 + KEX-08: no chip for an unrecorded feature; a too-narrow combination s
   await expect(page.getByTestId("establishment-card")).toHaveCount(total);
 });
 
-test("C6 (KEX-06): venues sharing a map pin are chosen from a picker — both PickoLand and Bang Bang are reachable", async ({ page }) => {
+test("C6 (KEX-06) / D119: PickoLand and Bang Bang (same street point) each have their own pin and both are reachable", async ({ page }) => {
   for (const id of ["pickoland-thao-dien", "bang-bang-pickleball-club"]) {
     await page.goto("/sport/nearby/");
-    const group = page.locator('[data-testid="venue-marker-group"][data-count="2"]').filter({ has: page.locator("span") });
-    await expect.poll(() => group.count()).toBeGreaterThan(0);
-    let opened = false;
-    for (const g of await group.all()) {
-      await g.click();
-      const option = page.locator(`[data-testid="pin-picker-option"][data-id="${id}"]`);
-      if (await option.count()) { await option.click(); opened = true; break; }
-      await page.getByTestId("pin-picker-close").click();
-    }
-    expect(opened, `${id} offered in a shared-pin picker`).toBe(true);
+    const pin = page.locator(`[data-testid="venue-marker"][data-id="${id}"]`);
+    await expect(pin).toBeAttached();
+    await expect(page.getByTestId("venue-marker-group")).toHaveCount(0); // no shared "2" pin any more
+    await pin.evaluate((el: HTMLElement) => el.click());
     await expect(page).toHaveURL(new RegExp(`id=${id}`));
     await expect(page.getByTestId("establishment-detail")).toBeVisible();
   }

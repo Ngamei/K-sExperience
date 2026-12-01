@@ -3,6 +3,7 @@ import { Activity, BookOpen, Handshake, LayoutGrid, Building2, ClipboardList, Cr
 import type { LucideIcon } from "lucide-react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { buildAvailabilityIndex, venueCountsByDish } from "@/lib/food/availability";
 import type { User } from "@supabase/supabase-js";
 import { useT } from "@/lib/i18n/use-t";
 import { importCatalogue, parseCsv, type ImportResult } from "@/lib/data/importer";
@@ -45,7 +46,7 @@ type SectionId = "overview" | "business" | "partners" | "catalogue" | "menus" | 
 const SECTIONS: { id: SectionId; label: string; icon: LucideIcon; tabs?: { id: string; label: string }[]; module?: ModuleTab }[] = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
   { id: "business", label: "Business Directory", icon: Building2, tabs: [{ id: "establishments", label: "Establishments" }], module: "Establishments" },
-  { id: "partners", label: "Partners", icon: Handshake, tabs: [{ id: "requests", label: "Invitation requests" }, { id: "invitations", label: "Invitations" }, { id: "owners", label: "Branches" }, { id: "updates", label: "Studio updates" }, { id: "transfers", label: "Ownership transfers" }, { id: "disputes", label: "Ownership disputes" }] },
+  { id: "partners", label: "Partners", icon: Handshake, tabs: [{ id: "requests", label: "Invitation requests" }, { id: "new-business", label: "New businesses" }, { id: "invitations", label: "Invitations" }, { id: "owners", label: "Branches" }, { id: "updates", label: "Studio updates" }, { id: "transfers", label: "Ownership transfers" }, { id: "disputes", label: "Ownership disputes" }] },
   { id: "catalogue", label: "Catalogue Management", icon: BookOpen, tabs: [{ id: "dishes", label: "Dishes" }, { id: "photos", label: "Photos" }], module: "Items" },
   { id: "menus", label: "Menus & Pricing", icon: Tags, tabs: [{ id: "evidence", label: "Dish–venue evidence" }], module: "Offerings" },
   { id: "nutrition", label: "Nutrition Database", icon: Salad },
@@ -342,12 +343,13 @@ function ModuleOverview({ id }: { id: ExperienceId }) {
 /** Overview dashboard: live counts (real, sourced records only — no samples). */
 function Overview() {
   const { t } = useT();
-  const { dishes, regions, restaurants, links, catalogue } = useFoodData();
+  const { dishes, regions, restaurants, catalogue } = useFoodData();
   const { rows, unique } = usePlatformStats();
   const food = rows[0].stats!;
   const covered = new Set(dishes.flatMap((d) => d.origins.map((o) => o.provinceId)).filter(Boolean));
-  const real = restaurants.filter((r) => !r.isSample);
-  const realLinks = links.filter((l) => !l.isSample);
+  const closed = restaurants.filter((r) => !r.isSample && r.closure).length;
+  const masterDishes = dishes.filter((d) => d.dataset !== "seed").length;
+  const seedDishes = dishes.length - masterDishes;
   const pct = food.items ? ((food.itemsWithEstablishments / food.items) * 100).toFixed(1) : "0";
   const stat = (l: string, v: React.ReactNode, id?: string) => <div key={l} className="rounded-2xl border border-line/80 bg-paper p-4" data-testid={id}><dt className="text-xs text-muted">{l}</dt><dd className="font-display text-3xl text-forest">{v}</dd></div>;
   return (
@@ -370,10 +372,10 @@ function Overview() {
       </div>
       <div className="rounded-2xl border border-[#e9d9a6] bg-[#fbf3d9] p-3 text-sm text-[#5f4a0f]" data-testid="admin-data-quality">
         <p><strong>Data quality</strong> · dataset <Badge tone="sample">{catalogue.dataset}</Badge> · {catalogue.label}</p>
-        {catalogue.dataset !== "master" && (
+        {seedDishes > 0 && (
           <p className="mt-1" data-testid="admin-seed-notice">
-            {catalogue.seedCount ?? catalogue.recordCount} seed dishes authored from general culinary knowledge are not yet source-verified; the master catalogue will be merged
-            in with the non-destructive importer (IDs, photos and venue links preserved). Consumers see per-dish verification status, not this notice.
+            {dishes.length} dishes: {masterDishes} from the master catalogue and {seedDishes} seed dishes authored from general culinary knowledge that are not yet
+            source-verified (each dish page shows its own verification status). Merge master-catalogue rows with the non-destructive importer (IDs, photos and venue links preserved).
           </p>
         )}
       </div>
@@ -382,8 +384,9 @@ function Overview() {
         {CATEGORIES.map((c) => stat(t(`cat.${c}`), dishes.filter((d) => d.category === c).length))}
         {stat("Provinces with dishes", `${covered.size}/63`)}
         {stat("With photo", dishes.filter((d) => d.photos.length).length)}
-        {stat("Real HCMC venues", real.length)}
-        {stat("Dish–venue links", realLinks.length)}
+        {stat("Open HCMC venues", food.establishments, "kpi-open-venues")}
+        {stat("Closed venues (kept as records)", closed, "kpi-closed-venues")}
+        {stat("Public dish–venue links", food.offerings, "kpi-public-links")}
       </dl>
       <div className="grid gap-2 md:grid-cols-6">{regions.map((r) => <div key={r.id} className="rounded-xl bg-paper p-2 text-xs"><strong>{r.nameVi}</strong><br />{dishes.filter((d) => d.regionIds.includes(r.id)).length} dishes</div>)}</div>
     </section>
@@ -532,8 +535,8 @@ function SystemHealth({ gate, source, role, user }: { gate: AdminGate; source: s
 
 function Review() {
   const { dishes, provinces, restaurants, links } = useFoodData();
-  const venueCount = new Map<string, number>();
-  links.filter((l) => !l.isSample && l.status !== "candidate").forEach((l) => venueCount.set(l.dishId, (venueCount.get(l.dishId) ?? 0) + 1));
+  // Same rule as docs/food-coverage.json and the public site: real, open venues serving the dish now (D67).
+  const venueCount = useMemo(() => venueCountsByDish(buildAvailabilityIndex(restaurants, links, { includeSamples: false })), [restaurants, links]);
   const covered = new Set(dishes.flatMap((d) => d.origins.map((o) => o.provinceId)).filter(Boolean));
   const dupes = useMemo(() => {
     const m = new Map<string, string[]>();
@@ -553,8 +556,8 @@ function Review() {
   return (
     <section className="grid gap-3 md:grid-cols-2" data-testid="admin-review">
       {groups.map(([title, items]) => (
-        <details key={title} className="rounded-2xl border border-line/80 bg-paper p-4" open={items.length > 0 && items.length < 8}>
-          <summary className="cursor-pointer font-medium">{title} <Badge tone={items.length ? "warn" : "forest"}>{items.length}</Badge></summary>
+        <details key={title} className="rounded-2xl border border-line/80 bg-paper p-4" open={items.length > 0 && items.length < 8} data-testid={`review-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`}>
+          <summary className="cursor-pointer font-medium">{title} <Badge tone={items.length ? "warn" : "forest"}><span data-testid="review-count">{items.length}</span></Badge></summary>
           <ul className="mt-2 max-h-56 overflow-y-auto text-sm text-charcoal/80">{items.map((i) => <li key={i}>· {i}</li>)}</ul>
         </details>
       ))}

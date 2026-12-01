@@ -4,11 +4,14 @@
  *   serves a current copy at https://<site>/hub/snapshot.json)
  * Everything comes from files already in this public repo: registry + data (counts), docs/BACKLOG.md (open work),
  * docs/DECISIONS.md (decisions waiting for the Product Owner), research-exchange/queue.json (research in flight).
- * Shape: schema "ks-experience.hub-snapshot/1" — additive changes only; bump the version for breaking ones.
+ * Shape: schema "ks-experience.hub-snapshot/2" — additive changes only; bump the version for breaking ones.
+ *   /2 (S6-06): `metrics.modules[].status` is the module's release state as the app ships it — `releaseState()` in
+ *   the registry, the same value the Settings badges use: "live" | "pilot" | "planned" | "coming-soon".
+ *   (/1 published the registry's planned lifecycle, which said "coming-soon" for modules already open as pilots.)
  */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { EXPERIENCES, loc } from "../src/experiences/registry";
+import { EXPERIENCES, loc, releaseState } from "../src/experiences/registry";
 import { foodStats, moduleStats, uniqueEstablishments } from "../src/lib/data/platform-stats";
 
 const root = path.resolve(__dirname, "..");
@@ -23,10 +26,10 @@ const food = { dishes: json("data/vietnamese-dishes.json").dishes, restaurants: 
   regions: json("data/regions.json").regions ?? json("data/regions.json") };
 const fs = foodStats(food);
 const modules = EXPERIENCES.map((e) => {
-  if (e.id === "food") return { id: e.id, name: loc(e.name, "en"), status: e.status, items: fs.items, places: fs.establishments, itemsWithPlaces: fs.itemsWithEstablishments };
-  if (!e.implemented) return { id: e.id, name: loc(e.name, "en"), status: e.status, items: 0, places: 0, itemsWithPlaces: 0 };
+  if (e.id === "food") return { id: e.id, name: loc(e.name, "en"), status: releaseState(e), items: fs.items, places: fs.establishments, itemsWithPlaces: fs.itemsWithEstablishments };
+  if (!e.implemented) return { id: e.id, name: loc(e.name, "en"), status: releaseState(e), items: 0, places: 0, itemsWithPlaces: 0 };
   const s = moduleStats(json(`data/experiences/${e.id}.json`));
-  return { id: e.id, name: loc(e.name, "en"), status: e.status, items: s.items, places: s.establishments, itemsWithPlaces: s.itemsWithEstablishments };
+  return { id: e.id, name: loc(e.name, "en"), status: releaseState(e), items: s.items, places: s.establishments, itemsWithPlaces: s.itemsWithEstablishments };
 });
 const allPlaces = uniqueEstablishments([food.restaurants, ...EXPERIENCES.filter((e) => e.id !== "food" && e.implemented).map((e) => json(`data/experiences/${e.id}.json`).establishments)]);
 const coverage = json("docs/food-coverage.json");
@@ -53,7 +56,7 @@ const research = (Array.isArray(q) ? q : q.batches).filter((b: { status: string 
   .map((b: { batchId: string; experience: string; assignedTo: string; status: string; scope: string }) => ({ id: b.batchId, experience: b.experience, assignedTo: b.assignedTo, status: b.status, scope: short(plain(b.scope), 140) }));
 
 const snapshot = {
-  schema: "ks-experience.hub-snapshot/1",
+  schema: "ks-experience.hub-snapshot/2",
   generatedAt: new Date().toISOString(),
   commit: process.env.VERCEL_GIT_COMMIT_SHA?.slice(0, 12) ?? null,
   project: {

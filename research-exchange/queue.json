@@ -1470,6 +1470,267 @@
       "updatedAt": "2026-11-30"
     },
     {
+      "batchId": "S6-02-DISTRICT-1",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "Sprint 6 S6-02: enrich EXISTING District 1 – CBD venues (then Thảo Điền) to the pilot gate — exact pin, opening hours, one dated dish price (+unit) at the same branch. Closest to ready first. Brief: research-exchange/briefs/S6-02-DISTRICT-1.md; fill S6-02-DISTRICT-1.csv.",
+      "claims": {
+        "districts": [
+          "Quận 1",
+          "Thảo Điền"
+        ]
+      },
+      "assignedTo": "chatgpt",
+      "status": "planned",
+      "sources": [],
+      "importStatus": "not imported",
+      "updatedAt": "2026-12-01",
+      "notes": "Needs 17 more District 1 branches (3 of 47 ready on 2026-12-01). Pin import for existing venues to be added by Claude Code when the file arrives."
+    },
+    {
+      "batchId": "CC-CAT-002",
+      "experience": "food",
+      "kind": "catalogue",
+      "scope": "Add Bánh canh cua (Saigon crab thick-noodle soup) to the master catalogue (PO request 2026-12-01)",
+      "claims": {
+        "items": [
+          "banh-canh-cua"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://en.wikipedia.org/wiki/B%C3%A1nh_canh",
+        "https://vi.wikipedia.org/wiki/B%C3%A1nh_canh",
+        "https://vnexpress.net/banh-canh-cua-bien-dam-da-nuoc-dung-thich-hop-cho-ngay-lanh-3682200.html"
+      ],
+      "importStatus": "imported 2026-12-01 (1 venues)",
+      "validation": {
+        "at": "2026-12-01",
+        "accepted": 1,
+        "rejected": 0,
+        "warnings": 0,
+        "report": "research-exchange/reports/CC-CAT-002.md"
+      },
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "batchId": "CC-FOOD-014",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "Bánh canh cua venues, at least one per former HCMC district (PO request 2026-12-01): toplist.vn dish + per-district lists, Foody (outer districts), mia.vn",
+      "claims": {
+        "items": [
+          "banh-canh-cua"
+        ],
+        "districts": [
+          "Bình Chánh",
+          "Bình Thạnh",
+          "Bình Tân",
+          "Cần Giờ",
+          "Củ Chi",
+          "Dĩ An",
+          "Gò Vấp",
+          "Hóc Môn",
+          "Nhà Bè",
+          "Phú Nhuận",
+          "Quận 1",
+          "Quận 10",
+          "Quận 11",
+          "Quận 12",
+          "Quận 3",
+          "Quận 4",
+          "Quận 5",
+          "Quận 6",
+          "Quận 7",
+          "Quận 8",
+          "Thuận An",
+          "Thủ Dầu Một",
+          "Thủ Đức",
+          "Tân Bình",
+          "Tân Phú",
+          "Vũng Tàu"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tai-tphcm-30025.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ghe-noi-tieng-nhat-sai-gon-4439.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-5-tphcm-39450.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-1-tp-hcm-55192.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-o-quan-10-tp-hcm-36944.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-6-tp-hcm-55184.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-11-tp-hcm-55189.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-4-tp-hcm-55183.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-cua-ngon-nhat-tinh-binh-duong-56947.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ghe-banh-canh-cua-ngon-va-chat-luong-nhat-vung-tau-30258.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-tp-thu-duc-tp-hcm-55182.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-7-tp-hcm-55187.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-8-tp-hcm-55188.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-3-tp-hcm-55193.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-phu-nhuan-tp-hcm-55194.htm",
+        "https://toplist.vn/top-list/quan-an-sang-ngon-nhat-quan-phu-nhuan-tp-hcm-39858.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-12-tp-hcm-55198.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-binh-tan-tp-hcm-55199.htm",
+        "https://toplist.vn/top-list/quan-an-sang-ngon-nhat-quan-binh-tan-tp-hcm-39855.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-go-vap-tp-hcm-55202.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-binh-tp-hcm-55203.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-o-quan-binh-thanh-tphcm-39438.htm",
+        "https://toplist.vn/top-list/quan-hu-tieu-ngon-o-quan-go-vap-tphcm-39860.htm",
+        "https://toplist.vn/top-list/quan-banh-canh-ngon-nhat-quan-tan-phu-tp-hcm-55242.htm",
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-di-ba",
+        "https://www.foody.vn/ho-chi-minh/chau-banh-canh-cua-tom-tich-trung-my-tan-xuan",
+        "https://www.foody.vn/ho-chi-minh/chi-trang-banh-canh-cua",
+        "https://www.foody.vn/ho-chi-minh/dung-phuong-banh-canh-cua",
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-442",
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-katy",
+        "https://www.foody.vn/ho-chi-minh/quan-duong-24-banh-canh-cua",
+        "https://mia.vn/cam-nang-du-lich/quan-banh-canh-cua-sai-gon-2-17884",
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-binh-hung-banh-canh-cua-duong-so-1",
+        "https://www.foody.vn/ho-chi-minh/banh-canh-cua-991"
+      ],
+      "importStatus": "imported 2026-12-01 (74 venues)",
+      "validation": {
+        "at": "2026-12-01",
+        "accepted": 74,
+        "rejected": 14,
+        "warnings": 2,
+        "report": "research-exchange/reports/CC-FOOD-014.md"
+      },
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "batchId": "CC-CAT-003",
+      "experience": "food",
+      "kind": "catalogue",
+      "scope": "Add vegetarian (chay) dishes named in Vietnamese Wikipedia 'Ẩm thực chay' that HCMC venues serve (PO request 2026-12-01)",
+      "claims": {
+        "items": [
+          "com-chay",
+          "lau-nam-chay",
+          "banh-xeo-chay",
+          "goi-cuon-chay",
+          "com-tam-chay",
+          "hu-tieu-chay"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "importStatus": "imported 2026-12-01 (6 venues)",
+      "validation": {
+        "at": "2026-12-01",
+        "accepted": 6,
+        "rejected": 0,
+        "warnings": 0,
+        "report": "research-exchange/reports/CC-CAT-003.md"
+      },
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "batchId": "CC-FOOD-015",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "Vegetarian (chay) venues in HCMC from toplist.vn chay lists, linked to the chay dishes their entries name (PO request 2026-12-01)",
+      "claims": {
+        "items": [
+          "banh-mi-chay",
+          "banh-xeo-chay",
+          "bun-rieu-chay",
+          "com-chay",
+          "com-tam-chay",
+          "goi-cuon-chay",
+          "hu-tieu-chay",
+          "lau-nam-chay",
+          "pho-chay"
+        ],
+        "districts": [
+          "Bình Thạnh",
+          "Bình Tân",
+          "Quận 1",
+          "Quận 10",
+          "Quận 12",
+          "Quận 4",
+          "Quận 5",
+          "Quận 6",
+          "Quận 8",
+          "Thủ Đức"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-quan-binh-thanh-tp-hcm-55166.htm",
+        "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-thanh-pho-thu-duc-tp-hcm-55306.htm",
+        "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm",
+        "https://toplist.vn/top-list/nha-hang-chay-duoc-yeu-thich-nhat-tai-sai-gon-11301.htm",
+        "https://toplist.vn/top-list/quan-chay-ngon-noi-tieng-nhat-o-thanh-pho-ho-chi-minh-8272.htm",
+        "https://toplist.vn/top-list/nha-hang-mon-chay-ngon-nhat-o-sai-gon-10631.htm",
+        "https://toplist.vn/top-list/nha-hang-quan-an-chay-ngon-nhat-tai-vung-tau-32853.htm",
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-10-tp-hcm-38595.htm",
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-4-tp-hcm-38593.htm",
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm",
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-binh-thanh-tp-hcm-38605.htm",
+        "https://toplist.vn/top-list/quan-an-chay-ngon-noi-tieng-tai-quan-1-tp-hcm-30328.htm",
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-12-tp-hcm-54537.htm",
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-6-tp-hcm-54448.htm",
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-9-tp-hcm-54413.htm",
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-binh-tan-tp-hcm-54536.htm",
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-sai-gon-3981.htm",
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "importStatus": "imported 2026-12-01 (32 venues)",
+      "validation": {
+        "at": "2026-12-01",
+        "accepted": 32,
+        "rejected": 20,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-FOOD-015.md"
+      },
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "batchId": "CC-FOOD-016",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "Chay dish links on 4 existing venues whose names state the dish (PO request 2026-12-01)",
+      "claims": {
+        "items": [
+          "hu-tieu-chay",
+          "goi-cuon-chay",
+          "com-tam-chay"
+        ],
+        "districts": [
+          "Quận 11",
+          "Gò Vấp",
+          "Tân Phú",
+          "Bình Tân"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-11-tp-hcm-56114.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-go-vap-tp-hcm-56129.htm",
+        "https://toplist.vn/top-list/quan-goi-cuon-ngon-nhat-quan-tan-phu-tp-hcm-56143.htm",
+        "https://www.foody.vn/ho-chi-minh/so-nguyen-chay-bun-rieu-chay-com-tam-chay"
+      ],
+      "importStatus": "imported 2026-12-01 (4 venues)",
+      "validation": {
+        "at": "2026-12-01",
+        "accepted": 4,
+        "rejected": 0,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-FOOD-016.md"
+      },
+      "updatedAt": "2026-12-01"
+    },
+    {
       "batchId": "CC-BEAUTY-001",
       "experience": "beauty",
       "kind": "venues",

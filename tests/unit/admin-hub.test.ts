@@ -50,6 +50,14 @@ describe("D112 · diffLiveAgainstRepo", () => {
     ]));
     expect(changes).toHaveLength(6);
   });
+  it("source rows in another order are not a change (the database returns them unordered)", () => {
+    const live = clone(roundTrip(repo));
+    const v = live.restaurants.find((r) => r.sources.length > 1)!;
+    v.sources.reverse();
+    const d = live.dishes.find((x) => x.sources.length > 1);
+    d?.sources.reverse();
+    expect(diffLiveAgainstRepo(repo, live)).toEqual([]);
+  });
   it("repository candidate links are not removals (the public read cannot see them)", () => {
     const withCandidate = { ...repo, links: [...repo.links, { ...clone(repo.links[0]), restaurantId: repo.restaurants[5].id, status: "candidate" as const }] };
     expect(diffLiveAgainstRepo(withCandidate, roundTrip(repo))).toEqual([]);

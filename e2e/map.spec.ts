@@ -5,6 +5,8 @@ test.describe("Vietnam culinary map", () => {
   test("renders accurate boundaries, both archipelagos and representative dishes", async ({ page }) => {
     await page.goto("/");
     await waitForMap(page);
+    await visible(page, "region-all").click(); // D133: the map opens on Tây Nam Bộ; these checks start from all Vietnam
+    await waitForIdle(page);
     await expect(page.getByTestId("vietnam-map")).toHaveAttribute("data-zoom-level", "national");
     await expect(page.getByText("Quần đảo Hoàng Sa")).toBeVisible();
     await expect(page.getByText("Quần đảo Trường Sa")).toBeVisible();
@@ -18,6 +20,8 @@ test.describe("Vietnam culinary map", () => {
   test("selecting a region reveals more dishes; clicking a province selects it", async ({ page }) => {
     await page.goto("/");
     await waitForMap(page);
+    await visible(page, "region-all").click(); // D133: the map opens on Tây Nam Bộ; these checks start from all Vietnam
+    await waitForIdle(page);
     const before = await dishesShownOnMap(page);
     await visible(page, "region-mien-bac").click();
     await waitForIdle(page);

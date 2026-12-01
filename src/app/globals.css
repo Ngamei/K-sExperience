@@ -68,3 +68,25 @@ body {
 .maplibregl-ctrl-attrib { background: rgba(248,245,238,.85) !important; font-size: 10px; }
 .dish-marker { cursor: pointer; transition: transform .15s ease; }
 .dish-marker:hover { transform: scale(1.1); z-index: 5; }
+
+/* D150 — Food Passport stamps */
+.font-stamp { font-family: "Courier New", Courier, ui-monospace, monospace; }
+.stamp-ink { opacity: .92; mix-blend-mode: multiply; }
+@keyframes stamp-in {
+  0% { opacity: 0; transform: rotate(var(--tilt, 0deg)) scale(1.9); }
+  60% { opacity: 1; transform: rotate(var(--tilt, 0deg)) scale(.94); }
+  100% { opacity: .92; transform: rotate(var(--tilt, 0deg)) scale(1); }
+}
+.animate-stamp-in { animation: stamp-in .42s cubic-bezier(.2,.8,.3,1.2) both; }
+@media (prefers-reduced-motion: reduce) { .animate-stamp-in { animation: none; } }
+.passport-paper {
+  background-color: #F6EED9;
+  background-image: linear-gradient(rgba(140,115,70,.10) 1px, transparent 1px), linear-gradient(90deg, rgba(140,115,70,.10) 1px, transparent 1px);
+  background-size: 14px 14px;
+  box-shadow: inset 14px 0 16px -12px rgba(60,40,20,.35), 0 18px 34px -18px rgba(60,40,20,.45);
+}
+.passport-cover {
+  background: radial-gradient(circle at 50% 42%, #7A2333 0%, #5E1626 55%, #4A0F1D 100%);
+  box-shadow: inset 8px 0 0 rgba(0,0,0,.22), 0 24px 44px -18px rgba(60,10,20,.6);
+}
+@keyframes fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }

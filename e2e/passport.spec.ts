@@ -15,13 +15,59 @@ test.describe("Guest passport (local mode)", () => {
 
   test("visited establishments count towards the passport; passport modules show Food active", async ({ page }) => {
     await page.goto("/places/pho-hoa-pasteur/");
+    // D150: "I tried here" asks which dish you had (at least one), then stamps the dish and the restaurant.
     await page.getByTestId("visited-venue").click();
+    await expect(page.getByTestId("place-stamp-confirm")).toBeDisabled();
+    await page.getByTestId("place-pick-dish").first().click();
+    await page.getByTestId("place-stamp-confirm").click();
     await expect(page.getByTestId("visited-venue")).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByTestId("place-detail").getByTestId("place-stamp")).toBeVisible();
     await page.goto("/passport/");
     await expect(page.getByTestId("passport-visited")).toHaveText("1");
+    await expect(page.getByTestId("passport-tried")).toHaveText(/^1\//);
     await expect(page.getByTestId("passport-module-food")).toContainText("Food Passport");
     await expect(page.getByTestId("passport-module-coffee")).toContainText("Coffee Passport");
     await expect(page.getByTestId("passport-guest-cta")).toContainText("Make this passport yours");
+  });
+
+  test("D150: I tried stamps a dish; a tap on the stamp only explains; press and hold removes it", async ({ page }) => {
+    await page.goto("/dishes/bun-bo-hue/");
+    const btn = page.getByTestId("tried-dish");
+    await expect(btn).toHaveText(/I tried/);
+    await btn.click();
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByTestId("dish-detail").getByTestId("dish-stamp")).toBeVisible();
+    await expect(page.getByTestId("stamp-collected")).toContainText("Bắc Trung Bộ");
+    await btn.click(); // a tap never removes
+    await expect(page.getByTestId("stamp-hint")).toBeVisible();
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
+    await btn.hover();
+    await page.mouse.down();
+    await page.waitForTimeout(1000);
+    await page.mouse.up();
+    await expect(btn).toHaveAttribute("aria-pressed", "false");
+    await btn.click();
+    await btn.focus();
+    await page.keyboard.press("Delete"); // keyboard users remove with Delete
+    await expect(btn).toHaveAttribute("aria-pressed", "false");
+  });
+
+  test("D150: the Food Passport is a booklet — cover, identity, region stamp pages, visa, memories", async ({ page }) => {
+    await page.goto("/dishes/mi-quang/");
+    await page.getByTestId("tried-dish").click();
+    await page.goto("/passport/");
+    const book = page.getByTestId("passport-book");
+    await expect(book.getByTestId("passport-cover")).toBeVisible();
+    await book.getByTestId("passport-cover").click();
+    await expect(book).toHaveAttribute("data-page", "identity");
+    await expect(page.getByTestId("passport-page-label")).toContainText("2/10");
+    await expect(page.getByTestId("passport-identity")).toBeVisible();
+    for (let i = 0; i < 3; i++) await page.getByTestId("passport-next").click();
+    await expect(book).toHaveAttribute("data-page", "nam-trung-bo");
+    await expect(page.getByTestId("passport-region-nam-trung-bo").getByTestId("dish-stamp")).toHaveCount(1);
+    await expect(page.getByTestId("passport-region-nam-trung-bo").getByTestId("empty-stamp").first()).toBeVisible();
+    await page.getByTestId("passport-prev").click();
+    await expect(book).toHaveAttribute("data-page", "bac-trung-bo");
   });
 
   test("account pages explain accounts are not enabled in local mode; Settings shows Account", async ({ page }) => {

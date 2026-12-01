@@ -9,9 +9,9 @@ import { DISH_COUNT } from "../e2e/helpers";
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const stubCommons = (page: Page) => page.route(/wikimedia\.org/, (r) => r.fulfill({ status: 200, contentType: "image/png", body: PNG }));
 const navTexts = (page: Page, isMobile: boolean) =>
-  isMobile ? page.locator('[aria-label="Main mobile"] a').allInnerTexts() : page.getByRole("navigation", { name: "Main" }).getByRole("link").allInnerTexts();
-const FOOD = { desktop: ["Food Map", "Discover", "What to eat", "Food Catalogue", "Nearby", "Food Passport", "Saved"], mobile: ["Explore", "Eat today", "Catalogue", "Nearby", "Passport"] };
-const COFFEE = { desktop: ["Café Map", "Discover", "Coffee Catalogue", "Nearby", "Coffee Passport", "Saved"], mobile: ["Explore", "Catalogue", "Nearby", "Passport"] };
+  isMobile ? page.locator('[aria-label="Main mobile"] a').allInnerTexts() : page.getByRole("navigation", { name: "Main" }).getByRole("link").evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D126: full names (laptop widths show short labels) */;
+const FOOD = { desktop: ["Food Map", "Inspo", "Nearby", "Food Passport", "Saved"], mobile: ["Explore", "Inspo", "Nearby", "Passport"] };
+const COFFEE = { desktop: ["Café Map", "Nearby", "Coffee Passport", "Saved"], mobile: ["Explore", "Nearby", "Passport"] };
 
 test("switching repeatedly between Food and Coffee keeps navigation, data and URLs consistent", async ({ page, isMobile }) => {
   const k = isMobile ? "mobile" : "desktop";
@@ -55,13 +55,13 @@ test("real Coffee data: sourced cafés per drink, establishment filters, no unve
   const rows = page.getByTestId("section-offerings").getByTestId("venue-row");
   await expect(rows).toHaveCount(3) // Okkio, Góc Hà Nội, Runam (Ông Chú Cuội Hẻm is closed — D67)
   for (const r of await rows.all()) {
-    await expect(r.getByTestId("availability-status")).toHaveAttribute("data-status", "source-listed");
-    await expect(r.getByTestId("last-checked")).toBeVisible();
+    await expect(r).toHaveAttribute("data-status", "source-listed");
+    await expect(r.getByTestId("last-checked")).toHaveCount(0); // D125
     // no venue photo → the drink's reference photo, labelled as not from this venue (never a borrowed venue image)
     await expect(r.getByTestId("venue-thumb")).toHaveAttribute("data-kind", "generic-dish");
     await expect(r.getByTestId("venue-photo-credit")).toContainText("not from this venue");
   }
-  await expect(page.getByTestId("item-verification")).toContainText("not yet verified");
+  await expect(page.getByTestId("item-sources")).toHaveCount(0); // D125: no Sources & verification block
   // café characteristics are establishment filters: Speciality coffee shop → only drinks such a café offers
   await page.goto("/coffee/catalogue/");
   if (isMobile) await page.getByTestId("open-filters").click();
@@ -101,7 +101,7 @@ test("Nail & beauty (D109): sourced service catalogue; real salons from BEAUTY-0
   await expect(page.getByTestId("item-card")).toHaveCount(8);
   await expect(page.getByTestId("item-card").filter({ hasText: "Gel polish" })).toHaveCount(1);
   await page.goto("/beauty/item/?id=nails-gel-polish");
-  await expect(page.getByRole("link", { name: /Wikipedia — Gel nails/ })).toBeVisible();
+  await expect(page.getByTestId("item-sources")).toHaveCount(0); // D125: sources stay in the data, not on the page
   // the salons listed for gel polish are exactly those the data links to it (derived from the data, not hard-coded)
   const beauty = JSON.parse(readFileSync("data/experiences/beauty.json", "utf8"));
   const gel = beauty.offerings.filter((o: { itemId: string }) => o.itemId === "nails-gel-polish").length;
@@ -118,7 +118,7 @@ test("Shopping (D110): sourced catalogue of Vietnamese-made things to buy; real 
   await expect(page.getByTestId("item-card")).toHaveCount(8);
   await expect(page.getByTestId("item-card").filter({ hasText: "Áo dài" })).toHaveCount(1);
   await page.goto("/shopping/item/?id=non-la");
-  await expect(page.getByRole("link", { name: /Wikipedia — Asian conical hat/ })).toBeVisible();
+  await expect(page.getByTestId("item-sources")).toHaveCount(0); // D125: sources stay in the data, not on the page
   const shopping = JSON.parse(readFileSync("data/experiences/shopping.json", "utf8"));
   const aoDai = shopping.offerings.filter((o: { itemId: string }) => o.itemId === "ao-dai").length;
   expect(aoDai).toBeGreaterThan(0);

@@ -7,20 +7,20 @@
  * temporary changes. When nothing matches, the page says which filters restrict the results.
  */
 import Link from "next/link";
-import { Bookmark, Check, Info, MapPin, RefreshCw, Shuffle, SlidersHorizontal, Sparkles, ThumbsDown } from "lucide-react";
+import { Bookmark, Check, Info, MapPin, RefreshCw, SlidersHorizontal, ThumbsDown, X } from "lucide-react";
 import { useMemo, useRef, useState } from "react";
 import { create } from "zustand";
 import { TASTES, type Taste } from "@/lib/data/schema";
 import { DIET_PREFS, type DietPref } from "@/lib/food/filters";
 import {
-  BUDGET_PRESETS, DEFAULT_WTE, GOALS, OCCASIONS, PRICE_OVER_BUDGET, PRICE_UNCONFIRMED, UNVERIFIED_DESCRIPTION, dietCoverage, explainEmpty, recommend, surprise,
+  BUDGET_PRESETS, DEFAULT_WTE, GOALS, OCCASIONS, dietCoverage, explainEmpty, recommend,
   type Goal, type L as LT, type Meal, type Recommendation, type WhatToEatFilters,
 } from "@/lib/food/what-to-eat";
+import { ComingSoonBadge } from "./eat-today-coming-soon";
 import { COLLECTIONS, GOAL_L, MODES, OCCASION_L, applyPreset, type Preset } from "@/lib/food/what-to-eat-presets";
-import { OriginSelect } from "./origin-select";
-import { AtlasEntry } from "@/components/shell/entry-points";
+import { OriginSelect, useAutoLocate } from "./origin-select";
 import { useFilters } from "@/lib/store/filters";
-import { branchFacts, confirmFirst, pickBranch, type BranchFacts, type ConfirmItem } from "@/lib/food/branch";
+import { branchFacts, pickBranch, type BranchFacts } from "@/lib/food/branch";
 import { DIET_LABELS, MEAL_LABELS, lbl, SPICE_LABELS, TASTE_LABELS } from "@/lib/i18n/labels";
 import { useT } from "@/lib/i18n/use-t";
 import { useUser } from "@/lib/store/user";
@@ -74,7 +74,7 @@ const T = {
   dataNote: { en: "Data note: only {n} of {t} dishes in our catalogue are tagged {x}.", vi: "Lưu ý dữ liệu: chỉ {n}/{t} món trong danh mục được gắn nhãn {x}." },
   budgetNote: { en: "Few places have a recorded price yet, so budget is shown as unconfirmed instead of hiding dishes.", vi: "Ít quán có giá đã ghi nhận, nên ngân sách được ghi là chưa xác nhận thay vì ẩn món." },
   disclaimer: { en: "Suggestions use dish tags and HCMC places with a published source. Prices, opening hours, nutrition and allergens appear only when recorded — never assumed. Always check allergies with the venue.", vi: "Gợi ý dựa trên thành phần món và quán ở TP.HCM có nguồn. Giá, giờ mở cửa, dinh dưỡng và dị ứng chỉ hiện khi có dữ liệu — không phỏng đoán. Luôn hỏi quán về dị ứng." },
-  collections: { en: "Quick collections", vi: "Bộ sưu tập nhanh" }, modes: { en: "More ways to choose", vi: "Thêm cách chọn" }, apply: { en: "Show suggestions", vi: "Xem gợi ý" },
+  collections: { en: "Quick collections", vi: "Bộ sưu tập nhanh" }, modes: { en: "More ways to choose", vi: "Thêm cách chọn" }, filters: { en: "Filters", vi: "Bộ lọc" }, showAll: { en: "Show all ({n})", vi: "Xem tất cả ({n})" }, showFewer: { en: "Show fewer", vi: "Thu gọn" }, removeFilter: { en: "Remove filter", vi: "Bỏ lọc" }, apply: { en: "Show suggestions", vi: "Xem gợi ý" },
 } as const;
 const t = (k: keyof typeof T, l: Lc, v: Record<string, string | number> = {}) => Object.entries(v).reduce<string>((s, [a, b]) => s.replace(`{${a}}`, String(b)), T[k][l]);
 
@@ -146,6 +146,7 @@ export function WhatToEatView() {
   const resultsRef = useRef<HTMLElement>(null);
   // C3: one shared origin (Bến Thành by default, no GPS) — the same one Nearby and the Catalogue use.
   const origin = useFilters((s) => s.originCoords);
+  useAutoLocate(true);
 
   const { savedOff, spiceOff, budgetId, budgetMode, customBudget } = st;
   const filters: WhatToEatFilters = useMemo(() => {
@@ -168,9 +169,11 @@ export function WhatToEatView() {
   const res = useMemo(() => recommend(dishes, filters, ctx), [dishes, filters, ctx]);
   const blockers = useMemo(() => (res.eligible === 0 ? explainEmpty(dishes, filters, ctx) : []), [res.eligible, dishes, filters, ctx]);
   const pickedRec = st.picked ? res.results.concat(res.alternatives).find((x) => x.dish.id === st.picked) ?? null : null;
-  const [pickedState, setPickedState] = useState<Recommendation | null>(null);
+  const [pickedState] = useState<Recommendation | null>(null);
   const picked = st.picked ? pickedRec ?? (pickedState?.dish.id === st.picked ? pickedState : null) : null;
-  const shown: Recommendation[] = picked ? [picked] : st.showAlt ? res.alternatives : res.results;
+  // D163: the first three matches; "Show all" lists every match with a place (top picks first).
+  const [showAll, setShowAll] = useState(false);
+  const shown: Recommendation[] = picked ? [picked] : showAll ? res.allPlaced : res.results.slice(0, 3);
 
   const toggle = <V extends string>(xs: V[], v: V) => (xs.includes(v) ? xs.filter((x) => x !== v) : [...xs, v]);
   const scrollToResults = () => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -180,6 +183,13 @@ export function WhatToEatView() {
     if (prefs.diet.includes(d)) setUi({ savedOff: toggle(st.savedOff, d), showAlt: false, picked: null });
     else set({ diet: toggle(f.diet, d) });
   };
+  const chips: { key: string; label: string; remove: () => void }[] = [
+    ...(f.meal !== "any" ? [{ key: "meal", label: MEAL_L[f.meal as Exclude<Meal, "any">][l], remove: () => set({ meal: "any", strictMeal: false }) }] : []),
+    ...(f.occasion !== "everyday" ? [{ key: "occasion", label: OCCASION_L[f.occasion][l], remove: () => set({ occasion: "everyday" }) }] : []),
+    ...(st.budgetId !== "any" ? [{ key: "budget", label: st.budgetId === "custom" ? `≤ ${st.customBudget ? vnd(st.customBudget) : t("custom", l)}` : BUDGET_PRESETS.find((b) => b.id === st.budgetId)?.label[l] ?? "", remove: () => setUi({ budgetId: "any", customBudget: null }) }] : []),
+    ...f.goals.map((g) => ({ key: `goal-${g}`, label: GOAL_L[g][l], remove: () => set({ goals: f.goals.filter((x) => x !== g) }) })),
+    ...filters.diet.map((d) => ({ key: `diet-${d}`, label: d === "vegetarian" ? (l === "vi" ? "Ăn chay" : "Vegetarian") : lbl(DIET_LABELS, d, l), remove: () => toggleDiet(d) })),
+  ];
   const activeBasic = [f.occasion !== "everyday" ? 1 : 0, st.budgetId !== "any" ? 1 : 0, f.goals.length, filters.diet.length].reduce((a, b) => a + b, 0);
   const advancedCount = [filters.allergens.length, f.excludeIngredients.trim() ? 1 : 0, f.tastes.length, f.proteins.length, f.cooking.length, f.portion ? 1 : 0, f.moreVeg ? 1 : 0, f.maxSpice < 3 ? 1 : 0,
     f.maxDistanceKm ? 1 : 0, f.openNow ? 1 : 0, f.service !== "any" ? 1 : 0, f.atmosphere.length, f.excludeRecentDays ? 1 : 0, f.newOnly ? 1 : 0, f.savedOnly ? 1 : 0, f.people > 1 ? 1 : 0].reduce((a, b) => a + b, 0);
@@ -232,25 +242,63 @@ export function WhatToEatView() {
 
   const dietNote = filters.diet.find((d) => d === "vegan" || d === "vegetarian");
   return (
-    <div className="min-h-full bg-sage-soft/40" data-testid="what-to-eat">
-      <div className="mx-auto max-w-6xl px-4 pb-10 pt-5 md:px-6 md:pt-8">
-        <header className="mb-3 flex flex-wrap items-end justify-between gap-3 lg:mb-4">
-          <div>
-          <p className="hidden text-[11px] font-semibold uppercase tracking-[0.2em] text-forest/70 sm:block">{l === "vi" ? "Ẩm thực Việt · TP.HCM" : "Vietnamese Food · Ho Chi Minh City"}</p>
-          <h1 className="font-display text-3xl text-forest md:text-4xl">Hôm nay ăn gì?</h1>
-          <p className="mt-1 hidden text-sm text-charcoal/70 sm:block">{t("sub", l)}</p>
+    <div className="min-h-full" data-testid="what-to-eat">
+      <div className="mx-auto max-w-6xl px-4 pb-10 pt-4 md:px-6">
+        {/* D157 (PO): no big filter column, no "Suggestions for you" heading or counts — a filter icon (like the map
+            pages) opens every filter in a panel, and three suggestions show. */}
+        <section ref={resultsRef} className="scroll-mt-20" aria-live="polite" data-testid="wte-results-section">
+          <div className="flex flex-wrap items-center gap-2">
+            <Button variant="outline" size="sm" onClick={() => setOpen(true)} aria-label={t("filters", l)} data-testid="wte-filters-open">
+              <SlidersHorizontal /> <span className="sr-only sm:not-sr-only">{t("filters", l)}</span>
+              {activeBasic + advancedCount > 0 && <span className="rounded-full bg-forest px-1.5 text-[10px] text-ivory" data-testid="wte-filter-count">{activeBasic + advancedCount}</span>}
+            </Button>
+            {picked && <span className="font-display text-lg text-forest">{t("surprisePick", l)}</span>}
+            {/* D163: what you chose shows here as chips; tap one to remove it. */}
+            {chips.map((c) => (
+              <button key={c.key} type="button" onClick={() => { c.remove(); setShowAll(false); }} aria-label={`${t("removeFilter", l)}: ${c.label}`}
+                className="inline-flex h-8 items-center gap-1 rounded-full bg-sage-soft px-3 text-xs font-medium text-forest hover:bg-sage" data-testid={`wte-chip-${c.key}`}>
+                {c.label} <X className="size-3.5" aria-hidden />
+              </button>
+            ))}
+            {advancedCount > 0 && <button type="button" onClick={() => setOpen(true)} className="h-8 rounded-full border border-dashed border-line px-3 text-xs text-muted hover:text-forest" data-testid="wte-chip-more">+{advancedCount}</button>}
           </div>
-          {/* C5: the way to the Atlas; on phones the bottom nav's Explore tab is that door (first screen stays for options). */}
-          <AtlasEntry className="hidden w-full max-w-sm sm:flex" />
-        </header>
+          {filters.budgetMaxVnd !== null || filters.budgetMinVnd !== null ? <p className="mt-1 flex items-start gap-1 text-[11.5px] text-muted" data-testid="wte-budget-note"><Info className="mt-0.5 size-3.5 shrink-0" />{t("budgetNote", l)}</p> : null}
+            {res.eligible === 0 ? (
+              <EmptyState l={l} blockers={blockers} prefsDiet={prefs.diet} onRemove={removeBlocker}
+                dataNote={dietNote ? t("dataNote", l, { n: dietCoverage(dishes, dietNote), t: dishes.length, x: lbl(DIET_LABELS, dietNote, l) }) : null} />
+            ) : (
+              <>
+                {shown.length === 0
+                  ? <p className="mt-2 rounded-2xl border border-dashed border-line bg-paper p-4 text-sm text-muted" data-testid="wte-no-placed">{t("noPlacedMatch", l)}</p>
+                  : <div className="mt-3 grid gap-3 md:grid-cols-3" data-testid="wte-results">
+                      {shown.map((x) => <RecCard key={x.dish.id} rec={x} l={l} onNotInterested={() => setUi({ notInterested: [...st.notInterested, x.dish.id], picked: null })} />)}
+                    </div>}
+              </>
+            )}
+          <div className="mt-3 flex flex-wrap justify-center gap-2">
+            {picked ? <Button variant="outline" size="sm" onClick={() => setUi({ picked: null })}>{t("back", l)}</Button>
+              : res.allPlaced.length > 3 && <Button variant="outline" onClick={() => { setShowAll((v) => !v); if (showAll) scrollToResults(); }} aria-expanded={showAll} data-testid="wte-show-all">{showAll ? t("showFewer", l) : t("showAll", l, { n: res.allPlaced.length })}</Button>}
+          </div>
+          <p className="mt-3 text-[11px] text-muted" data-testid="wte-disclaimer">{t("disclaimer", l)}</p>
+        </section>
 
-        {/* C2 (Sprint 5): on phones the meal row comes first, then the results, then the other controls — so 2–3
-            actionable options are on the first screen. On desktop the controls stay in the left column. CSS order only:
-            every control is rendered once. */}
-        <div className="grid grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-3 lg:grid-cols-[400px_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:items-start lg:gap-y-0">
-          {/* ---- controls A: meal */}
-          <section className="order-1 min-w-0 rounded-3xl border border-line/80 bg-paper p-3 shadow-sm lg:col-start-1 lg:row-start-1 lg:rounded-b-none lg:border-b-0 lg:p-4 lg:pb-2 lg:shadow-none" data-testid="wte-controls">
-            <Row label={t("meal", l)} labelClassName="hidden lg:block">
+        <section className="mt-10">
+          <h2 className="flex flex-wrap items-center gap-2 font-display text-2xl text-forest">{t("collections", l)} <ComingSoonBadge /></h2>
+          <div className="mt-3 grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4" data-testid="wte-collections">
+            {COLLECTIONS.map((p) => <PresetCard key={p.id} p={p} l={l} onPick={scrollToResults} />)}
+          </div>
+          <h3 className="mt-6 flex flex-wrap items-center gap-2 font-display text-xl text-forest">{t("modes", l)} <ComingSoonBadge /></h3>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {MODES.map((p) => <Chip key={p.id} onClick={() => { useWte.setState({ f: applyPreset(p), picked: null, showAlt: false }); scrollToResults(); }} data-testid={`wte-mode-${p.id}`}><DishArt type={p.art} category="savory" size={20} ring={false} />{p.name[l]}</Chip>)}
+          </div>
+        </section>
+      </div>
+
+      <Sheet open={open} onOpenChange={setOpen} title={t("filters", l)} side="right">
+        <div className="space-y-4" data-testid="wte-controls">
+          {/* D159 (PO): "Distance from" lives in the filters; My location is the default (asked once per visit). */}
+          <OriginSelect testid="wte-origin" />
+            <Row label={t("meal", l)}>
               {MEALS.map((m) => <Pill key={m} active={f.meal === m} onClick={() => set({ meal: f.meal === m ? "any" : m })} testid={`wte-meal-${m}`}>{MEAL_L[m][l]}</Pill>)}
               {f.meal !== "any" && (
                 <button type="button" onClick={() => set({ strictMeal: !f.strictMeal })} aria-pressed={f.strictMeal} data-testid="wte-strict-meal"
@@ -259,12 +307,6 @@ export function WhatToEatView() {
                 </button>
               )}
             </Row>
-            <a href="#wte-filters" className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-forest underline lg:hidden" data-testid="wte-jump-filters">
-              <SlidersHorizontal className="size-3.5" /> {t("moreChoices", l)}{activeBasic + advancedCount > 0 ? ` (${activeBasic + advancedCount})` : ""}
-            </a>
-          </section>
-          {/* ---- controls B: occasion, budget, goals, dietary, actions (below the results on phones) */}
-          <section id="wte-filters" className="order-3 min-w-0 scroll-mt-20 space-y-4 rounded-3xl border border-line/80 bg-paper p-4 shadow-sm lg:col-start-1 lg:row-start-2 lg:rounded-t-none lg:border-t-0 lg:pt-2" data-testid="wte-controls-more">
             <Row label={t("occasion", l)}>
               {OCCASIONS.map((o) => <Pill key={o} active={f.occasion === o} onClick={() => set({ occasion: o, ...(o === "date" && f.people < 2 ? { people: 2 } : {}), ...(o === "family" && f.people < 3 ? { people: 4 } : {}) })} testid={`wte-occasion-${o}`}>{OCCASION_L[o][l]}</Pill>)}
             </Row>
@@ -310,77 +352,12 @@ export function WhatToEatView() {
                 </p>
               )}
             </div>
-            <div className="space-y-2 pt-1">
-              <Button className="h-11 w-full text-[15px]" onClick={() => { setUi({ showAlt: false, picked: null }); scrollToResults(); }} data-testid="wte-find"><Sparkles /> {t("find", l)}</Button>
-              <div className="flex flex-wrap gap-2">
-                <Button variant="outline" size="sm" onClick={() => {
-                  const s = surprise(dishes, filters, ctx, Math.random, [...st.seenSurprise, ...res.results.map((x) => x.dish.id), ...res.withoutPlaces.map((x) => x.dish.id)]);
-                  setPickedState(s); setUi({ picked: s?.dish.id ?? null, showAlt: false, seenSurprise: s ? [...st.seenSurprise, s.dish.id] : st.seenSurprise }); scrollToResults();
-                }} data-testid="wte-surprise"><Shuffle /> {t("surprise", l)}</Button>
-                <Button variant="outline" size="sm" onClick={() => setOpen(true)} data-testid="wte-more"><SlidersHorizontal /> {t("advanced", l)}{advancedCount > 0 && <span className="ml-0.5 rounded-full bg-forest px-1.5 text-[10px] text-ivory" data-testid="wte-advanced-count">{advancedCount}</span>}</Button>
-                <Button variant="ghost" size="sm" onClick={() => st.reset()} data-testid="wte-reset"><RefreshCw /> {t("reset", l)}</Button>
-              </div>
-            </div>
-          </section>
-
-          {/* ---- results */}
-          <section ref={resultsRef} className="order-2 min-w-0 scroll-mt-20 lg:col-start-2 lg:row-span-2 lg:row-start-1" aria-live="polite" data-testid="wte-results-section">
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className={cn("font-display text-2xl text-forest", !picked && "hidden sm:block")}>{picked ? t("surprisePick", l) : t("results", l)}</h2>
-            </div>
-            <dl className="mt-1 hidden flex-wrap gap-x-4 gap-y-1 text-xs text-muted sm:flex" data-testid="wte-counts">
-              <div><dt className="inline">{l === "vi" ? "Món phù hợp" : "Eligible dishes"}: </dt><dd className="inline font-semibold text-charcoal" data-testid="wte-count-eligible">{res.eligible}</dd></div>
-              <div><dt className="inline">{l === "vi" ? "Có quán" : "With HCMC places"}: </dt><dd className="inline font-semibold text-charcoal" data-testid="wte-count-placed">{res.withVenue}</dd></div>
-              <div><dt className="inline">{l === "vi" ? "Quán phù hợp" : "Matching places"}: </dt><dd className="inline font-semibold text-charcoal" data-testid="wte-count-places">{res.establishments}</dd></div>
-              <div><dt className="inline">{l === "vi" ? "Chưa có quán" : "Without listed places"}: </dt><dd className="inline font-semibold text-charcoal" data-testid="wte-count-unplaced">{res.withoutVenue}</dd></div>
-            </dl>
-            {filters.budgetMaxVnd !== null || filters.budgetMinVnd !== null ? <p className="mt-1 flex items-start gap-1 text-[11.5px] text-muted" data-testid="wte-budget-note"><Info className="mt-0.5 size-3.5 shrink-0" />{t("budgetNote", l)}</p> : null}
-            {res.eligible === 0 ? (
-              <EmptyState l={l} blockers={blockers} prefsDiet={prefs.diet} onRemove={removeBlocker}
-                dataNote={dietNote ? t("dataNote", l, { n: dietCoverage(dishes, dietNote), t: dishes.length, x: lbl(DIET_LABELS, dietNote, l) }) : null} />
-            ) : (
-              <>
-                {!picked && <OriginSelect testid="wte-origin" className="mt-1 sm:mt-3" />}
-                {!picked && <h3 className="mt-1 text-[11px] sm:mt-2 font-semibold uppercase tracking-[0.14em] text-forest" data-testid="wte-placed-heading">{t("withPlaces", l)} · {res.withVenue}</h3>}
-                {shown.length === 0
-                  ? <p className="mt-2 rounded-2xl border border-dashed border-line bg-paper p-4 text-sm text-muted" data-testid="wte-no-placed">{t("noPlacedMatch", l)}</p>
-                  : <div className="mt-2 grid gap-2 sm:grid-cols-2 sm:gap-3" data-testid="wte-results">
-                      {shown.map((x) => <RecCard key={x.dish.id} rec={x} l={l} onNotInterested={() => setUi({ notInterested: [...st.notInterested, x.dish.id], picked: null })} />)}
-                    </div>}
-              </>
-            )}
-            <div className="mt-3 flex flex-wrap gap-2">
-              {picked ? <Button variant="outline" size="sm" onClick={() => setUi({ picked: null })}>{t("back", l)}</Button>
-                : res.alternatives.length > 0 && <Button variant="outline" size="sm" onClick={() => setUi({ showAlt: !st.showAlt })} data-testid="wte-alternatives"><RefreshCw /> {st.showAlt ? t("back", l) : t("alternatives", l)}</Button>}
-            </div>
-            {!picked && res.withoutPlaces.length > 0 && (
-              <div className="mt-6" data-testid="wte-unplaced">
-                <h3 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">{t("noPlacesHead", l)} · {res.withoutVenue}</h3>
-                <p className="mt-0.5 text-[11.5px] text-muted">{t("noPlacesNote", l)}</p>
-                <div className="mt-2 grid gap-3 sm:grid-cols-2">
-                  {res.withoutPlaces.map((x) => <RecCard key={x.dish.id} rec={x} l={l} onNotInterested={() => setUi({ notInterested: [...st.notInterested, x.dish.id], picked: null })} />)}
-                </div>
-              </div>
-            )}
-            <p className="mt-3 text-[11px] text-muted" data-testid="wte-disclaimer">{t("disclaimer", l)}</p>
-          </section>
         </div>
-
-        <section className="mt-10">
-          <h2 className="font-display text-2xl text-forest">{t("collections", l)}</h2>
-          <div className="mt-3 grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4" data-testid="wte-collections">
-            {COLLECTIONS.map((p) => <PresetCard key={p.id} p={p} l={l} onPick={scrollToResults} />)}
-          </div>
-          <h3 className="mt-6 font-display text-xl text-forest">{t("modes", l)}</h3>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {MODES.map((p) => <Chip key={p.id} onClick={() => { useWte.setState({ f: applyPreset(p), picked: null, showAlt: false }); scrollToResults(); }} data-testid={`wte-mode-${p.id}`}><DishArt type={p.art} category="savory" size={20} ring={false} />{p.name[l]}</Chip>)}
-          </div>
-        </section>
-      </div>
-
-      <Sheet open={open} onOpenChange={setOpen} title={t("advanced", l)}>
-        <FilterDrawer defs={defs} testid="wte-filter-panel" />
-        <Button className="mt-4 w-full" onClick={() => { setOpen(false); setTimeout(scrollToResults, 50); }} data-testid="wte-apply">{t("apply", l)} ({res.eligible})</Button>
+        <div className="mt-4"><FilterDrawer defs={defs} testid="wte-filter-panel" /></div>
+        <div className="sticky bottom-0 -mx-1 mt-4 flex gap-2 bg-ivory px-1 pb-1 pt-2">
+          <Button variant="ghost" onClick={() => st.reset()} data-testid="wte-reset"><RefreshCw /> {t("reset", l)}</Button>
+          <Button className="flex-1" onClick={() => { setUi({ showAlt: false, picked: null }); setShowAll(false); setOpen(false); setTimeout(scrollToResults, 50); }} data-testid="wte-apply">{t("apply", l)} ({res.eligible})</Button>
+        </div>
       </Sheet>
     </div>
   );
@@ -449,9 +426,6 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
   // C1: every fact below comes from ONE branch (never a price from one place next to another place's name).
   const branch = pickBranch(rec.venues);
   const facts = branch ? branchFacts(branch, new Date()) : null;
-  const confirm = confirmFirst(facts, rec.allergenUnknown);
-  // A price caution is said once: under "Confirm first: price" when that box lists it (S6-01).
-  const cautions = confirm.some((i) => i.kind === "price") ? rec.cautions.filter((x) => x !== PRICE_UNCONFIRMED && x !== PRICE_OVER_BUDGET) : rec.cautions;
   const tags = [
     ...d.mealTimes.slice(0, 3).map((m) => lbl(MEAL_LABELS, m, l)),
     ...(d.dietary.includes("vegan") ? [lbl(DIET_LABELS, "vegan", l)] : d.dietary.includes("vegetarian") ? [l === "vi" ? "Chay" : "Vegetarian"] : d.dietary.includes("vegetarian-version-common") ? [l === "vi" ? "Có bản chay" : "Veg version common"] : []),
@@ -469,9 +443,8 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
           <div className="mt-1 hidden flex-wrap gap-1 sm:flex" data-testid="wte-tags">{tags.map((x) => <span key={x} className="rounded-full bg-sage-soft/70 px-2 py-0.5 text-[10.5px] text-forest">{x}</span>)}</div>
         </div>
       </div>
-      <ul className="mt-2 space-y-0.5 text-[12.5px] text-forest sm:mt-3" data-testid="wte-reasons" aria-label={t("why", l)}>{rec.reasons.slice(0, 3).map((x, i) => <li key={x.en} className={i > 0 ? "hidden sm:list-item" : undefined}>✓ {x[l]}</li>)}</ul>
-      <ConfirmFirst items={confirm} l={l} />
-      {cautions.length > 0 && <ul className={cn("mt-1.5 space-y-0.5 text-[11.5px] text-[#8a5a12]", cautions.every((x) => x === UNVERIFIED_DESCRIPTION) && "hidden sm:block")} data-testid="wte-cautions" aria-label={t("note", l)}>{cautions.slice(0, 3).map((x, i) => <li key={x.en} className={i > 0 || x === UNVERIFIED_DESCRIPTION ? "hidden sm:list-item" : undefined}>! {x[l]}</li>)}</ul>}
+      {/* D158 (PO): no reasons, "Confirm first" box or cautions on the card — the dish description instead. */}
+      <p className="mt-2 line-clamp-3 text-[13px] leading-snug text-charcoal/85 sm:mt-3" data-testid="wte-description">{d.description[l]}</p>
       {facts
         ? <BranchBlock facts={facts} others={rec.venues.length - 1} dishId={d.id} l={l} />
         : <p className="mt-2 text-xs text-muted" data-testid="wte-nearest"><MapPin className="mr-1 inline size-3.5" /><span data-testid="wte-no-place">{t("noPlace", l)}</span></p>}
@@ -525,20 +498,3 @@ function BranchBlock({ facts, others, dishId, l }: { facts: BranchFacts; others:
 }
 
 /** Sprint 5 C4: one "Confirm first" box per option — allergen status (safety) first, then this branch's unknowns. */
-function ConfirmFirst({ items, l }: { items: ConfirmItem[]; l: Lc }) {
-  if (!items.length) return null;
-  // One compact line (C2: the first phone screen must still show two full options).
-  return (
-    <p className="mt-1.5 rounded-xl bg-[#fff1c2] px-2.5 py-1 text-[11.5px] text-[#5f4a0f] ring-1 ring-[#e4c35a]" data-testid="wte-confirm-first" data-kinds={items.map((i) => i.kind).join(" ")}>
-      <span className="font-semibold">{t("confirmFirst", l)}:</span>{" "}
-      {items.map((i, n) => (
-        <span key={i.kind}>
-          {n > 0 && " · "}
-          {i.kind === "allergen"
-            ? <span className="font-medium" data-testid="wte-allergen-unknown" data-allergens={i.allergens.join(" ")}>{i.allergens.map((a) => ALLERGEN_L[a]?.[l] ?? a).join(", ")}: {l === "vi" ? "chưa rõ — hãy hỏi quán trước" : "unknown — confirm first"}</span>
-            : <span data-testid={`wte-confirm-${i.kind}`} data-over-budget={i.kind === "price" && i.overBudget ? "true" : undefined}>{t(i.kind === "price" ? (i.overBudget ? "cfPriceOver" : "cfPrice") : i.kind === "hours" ? "cfHours" : "cfLocation", l)}</span>}
-        </span>
-      ))}
-    </p>
-  );
-}

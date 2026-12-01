@@ -1,4 +1,4 @@
-# Partner Portal — independent test prompt (D99 · D100 · D101)
+# Partner Portal — independent test prompt (D99 · D100 · D101 · D117)
 
 Copy everything below the line into a fresh QA session (Codex / ChatGPT with a browser, or a person). It tests what is
 built so far end to end, on a phone and a laptop, and asks for evidence. Update it when the flows change.
@@ -99,6 +99,13 @@ their page. Report what works, what fails, and what is confusing. Do not fix cod
    says "You don't manage this business" and D gets a notification.
 4. Admin → Partners → Invitations: the form has a Role choice (owner / manager).
 
+### 7c · "My business isn't listed" (D117)
+1. Account B: Settings → **Manage another business** → search a made-up name → **My business isn't listed** → **Add my business**.
+2. Type the name of a real listing (e.g. "Cơm Tấm Ba Ghiền") → "Is it one of these?" appears; **This is mine** opens the normal claim; Send stays off until **Not one of these** is ticked. A Maps link that is not `https://` keeps Send off.
+3. Use a new name, fill address + name + phone, tick terms → **Send to K's** → "Sent to K's … Nothing is public yet". `/partner/` lists it as "Waiting for K's"; **Withdraw** works on an open one.
+4. Admin → Partners → **New businesses**: the row shows "possible duplicate" when it matches a listing; details, tap-to-call, checklist; **Link listing and send invite** needs a listing id and a ≥5-character note → one-time invite link. Decline with a reason → B sees the reason.
+5. B accepts the link → lands on the place page; Settings → Your business shows **Verified business** on the branch. Another account sees none of B's submissions.
+
 ### 8 · Ownership dispute (Flow 5)
 1. Account B (not a manager): Settings → **Manage another business** (or open `/partner/join/`) → search A's listing → open it. A listing that
    **has** an owner shows the ownership-review (dispute) form, not the request form. (Owned pages hide the claim link.)
@@ -129,7 +136,7 @@ and a list of confusing moments, worst first.
 | Invitations and notifications are **not emailed**; Admin sends the link by hand | Needs an email provider (PARTNER-03) |
 | Phone verification is off | Future channels: Zalo ZNS or WhatsApp (PARTNER-02, D105) — no SMS |
 | Photos and dispute evidence files | PARTNER-06 |
-| Registering a **new** business not on K's | PARTNER-04 |
+| A self-serve **draft listing** with its own public page before K's adds it (submissions work: D117) | PARTNER-04 |
 | K's Partner (MST + bank check, paid plan) | PARTNER-05 |
 | Partner terms wording | PARTNER-07 |
 | Brands grouping branches, shared menu | PARTNER-10 (deferred) |

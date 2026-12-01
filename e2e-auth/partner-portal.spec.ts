@@ -156,7 +156,6 @@ test("owner claims, Admin invites, owner publishes; the public page shows the up
   await expect(guest.getByTestId("partner-offer-public")).toContainText("Phở bò tái · Tái");
   await expect(guest.getByTestId("partner-offer-catalogue")).toHaveAttribute("href", "/dishes/pho-sai-gon/");
   await expect(guest.getByTestId("fact-phone")).toContainText("028 3829 7943");
-  await expect(guest.getByTestId("source-business-date")).toHaveText(/^\d{4}-\d{2}-\d{2}$/);
   await expect(guest.getByTestId("action-claim")).toHaveCount(0);
 
   // Flow 4 steps 15–17: Admin removes the update; the owner is told why

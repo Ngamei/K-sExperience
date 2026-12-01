@@ -1,5 +1,83 @@
 # QA report
 
+## HCMC boundary from districts — D154; D152/D153 approved (2026-12-01, branch `ccr-c7f17011-pwjj0v`, `main` @ `8b8a420`)
+
+| Check | Result |
+| --- | --- |
+| Boundary | `npm run data:geo`: only `data/hcmc-boundary.geojson` (41 ADM2 districts, 1.34 MB compact) and `public/geo/hcmc.json` (4%, 9.7 KB) change; provinces/regions/vietnam files byte-identical |
+| Existing establishments | 957 (food 897 + modules + samples) all inside the new boundary (point-in-polygon check before the switch); `data:validate` integration tests ✓ |
+| Previously rejected | Bánh Canh Cua 442 (Nhà Bè, 10.6908, 106.7414) and Katy (Cần Giờ, 10.6584, 106.7805) now inside → CC-FOOD-014 re-applied: 74 accepted / 14 rejected |
+| Data | 188 dishes, 899 restaurants, 921 links (`supabase/seed.sql`) |
+| `npm run qa` | exit 0 — typecheck ✓ · lint ✓ · 45 files / 310 tests ✓ · build ✓ · e2e 184 ✓ · e2e-auth 86 ✓ · e2e-modules 70 ✓ |
+| CI fix (PR #54) | `e2e (main)` failed on GitHub: `screens.spec.ts` D132 expected the first marker (a dish without a photo) to show the illustration but read "photo". Root cause: markers are rebuilt on every zoom step while the map eases to its opening region, and the test read a marker's dish id and its image through positional handles that could re-resolve to another dish in between. The test now reads id + image kind in one DOM snapshot (same rule). `--repeat-each 5`: 10/10 ✓ |
+
+Known issue: `npm run db:pull` not run (no Supabase public keys in this container) — run before merging (D112).
+
+## Bánh canh cua (D152) + vegetarian dishes and venues (D153) (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `8b8a420`)
+
+Data-only change through the intake (`npm run intake`, dry run then `--apply`): CC-CAT-002, CC-CAT-003, CC-FOOD-014, CC-FOOD-015, CC-FOOD-016; all generators re-run (`db:seed-sql`, `data:report`, `data:coverage`, `data:experiences`, `data:what-to-eat`, `exchange:export`, `data:food-coverage`, `data:gaps`, `data:gmaps-sessions`, `data:neighbourhoods`, `data:pilot`, `data:profile-completeness`).
+
+| Check | Result |
+| --- | --- |
+| Intake | CC-CAT-002 1/1 · CC-CAT-003 6/6 · CC-FOOD-014 72 accepted / 16 rejected (location checks) · CC-FOOD-015 32 / 20 (location checks) · CC-FOOD-016 4 merges / 0; no existing id lost |
+| Catalogue / links | 188 dishes, 897 restaurants, 919 links (`supabase/seed.sql`); bánh canh cua 72 links; chay: cơm chay 25, lẩu nấm chay 7, bún riêu chay 7, phở chay 5, hủ tiếu chay 3, bánh mì chay 2, gỏi cuốn chay 2, cơm tấm chay 2, bánh xèo chay 1 |
+| `npm run qa` | typecheck ✓ · lint ✓ · unit+integration 45 files / 310 tests ✓ · build ✓ · e2e 184 ✓ · e2e-auth 86 ✓ · e2e-modules 69 ✓ / 1 ✘ (`cache.spec.ts:13` desktop, 1 min timeout; same test passed on mobile in 2 s) |
+| Flake check | `npx playwright test -c playwright.modules.config.ts e2e-modules/cache.spec.ts --repeat-each 3` → 6/6 passed (2.1–2.2 s each) |
+
+Known issues (both resolved later the same day, see the D154 entry above): Nhà Bè and Cần Giờ venues rejected by the coarse boundary; Foody listing pins awaiting PO confirmation. `npm run db:pull` not run (no Supabase public keys in this container).
+
+## Admin portal reflects the live situation + PO browser QA fixes (2026-12-01, branch `claude/loving-bohr-8an5xz` from `main` @ `c61fdf4`)
+
+PO browser QA (Claude in Chrome, live site) found: a What-to-eat card without "Listed at N HCMC places"; every link "Last checked 2026-11-27"; the admin Maps-link error only in the summary box. Audit of every admin number against the data found closed venues counted in Overview ("Real HCMC venues" 793 vs 791 open; links 805 vs 803 public), in module stats (Coffee, Spa: 1 closed each) and in "Unique establishments", plus an outdated catalogue note ("the master catalogue will be merged in").
+
+| Fix | Evidence |
+| --- | --- |
+| What to eat: the place reason is always 2nd (cards show 3) | `what-to-eat.test.ts` new case fails without the fix, passes with it |
+| Link `lastVerified` = its batch's research date | 2026-11-27: 118 · 11-28: 348 · 11-29: 214 · 11-30: 125 (was 805 × 11-27) |
+| Admin Overview: Open HCMC venues · Closed venues (kept as records) · Public dish–venue links; catalogue note lists master + seed dishes | e2e "Overview counts what customers see"; `admin-venue-count.test.ts` (foodStats = coverage report; modules exclude closed) |
+| Maps-link error shown under the field | e2e `restaurant-maps-url-error` |
+| `db:pull`: source rows compared as a set | live check showed 1 false difference (same 2 sources, other order) → 0; unit test |
+
+| Command | Result |
+| --- | --- |
+| `npm run qa` | exit 0 — vitest 42 files / 300 tests, e2e 147, e2e-auth 84, e2e-modules 70 |
+| `npm run test:db` | ALL DB TESTS PASSED |
+| `npm run db:pull -- --check` (on `main` data) | 0 differences |
+
+Known, not fixed here: Quán bánh mì que BMQ (387 Lê Văn Lương, Q7) has a street-level pin at the Nhà Bè end of the street (ward shown "Xã Nhà Bè") — needs its Google Maps Share link; dish ingredients and venue evidence are English-only in VI; venue pages have no map.
+
+## Admin → Data Quality: venue counts match the coverage report (2026-12-01, branch `claude/loving-bohr-8an5xz` from `main` @ `5bbaad6`)
+
+Bug: "Dishes without an HCMC venue" showed 60 (coverage report: 61) and "Dishes with 1–4 venues" 75 (report: 74). The Review counted every public link, including links to closed venues (D67); Pa pỉnh tộp's only venue is temporarily closed. Fix: `venueCountsByDish()` (`src/lib/food/availability.ts`) on the shared availability index, the rule of `docs/food-coverage.json`.
+
+| Command | Result |
+| --- | --- |
+| `tests/unit/admin-venue-count.test.ts` | 3/3 — counts equal `docs/food-coverage.json` for all 181 dishes; a closed-only dish has none; samples, candidates and temporarily-unavailable links never count |
+| `e2e/screens.spec.ts` Review test | the "Dishes without an HCMC venue" badge shows 61 (from the coverage report) |
+| `npm run qa` | exit 0 — vitest 42 files / 296 tests, e2e 145, e2e-auth 84, e2e-modules 70 |
+
+## S6-04 "My business isn't listed" — D117, migration 0026 (2026-12-01, branch `claude/laughing-babbage-ohmvtv` from `main` @ `d5f4e1c`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (all migrations incl. 0026) | ✅ ALL DB TESTS PASSED — 26 new `N:` checks: anon and unverified refused; name/address and name/phone required; non-https Maps link refused; same-name listing flagged as a possible duplicate, a new name not, a generic "Quán" listing never; requester sees only own submissions, another account none; non-staff cannot link or tick checks; staff checks, note required, unknown listing refused; link → invitation for the requester's account email; decline reason reaches the requester; accept → owner (`my_partner_listings` role owner); withdraw; audited; helpers not executable by API roles |
+| 2 | `e2e-auth/partner-new-business.spec.ts` (desktop + Pixel 7) | ✅ 4 — not listed → "Is it one of these?" (This is mine → claim; submit waits for "Not one of these"; https-only Maps link) → sent → `/partner/` + Settings → stranger sees nothing, partner not staff → Admin: duplicate badge, details, checks persisted, listing prefilled, note required, invite link → owner notified, K's Partner card says optional, accepts → place page → Settings "Verified business"; second test: withdraw one, Admin declines the other (no duplicates for a new name) → reason shown |
+| 3 | Bug found by the test | The first duplicate rule flagged every "Quán …" name because a listing is called just "Quán"; a listing name must now be 6+ letters to match inside a new name (DB + mock + `N:` check) |
+| 4 | `npm run qa` | ✅ typecheck · lint · **293** unit/integration · build · e2e **145** + 1 skipped · auth e2e **84** · modules e2e **70** |
+| 5 | Hosted role test (owner / manager / unrelated / staff on one controlled listing) | ⬜ needs the QA environment (S5-B1) |
+
+## S6-06 one release state for the app and the status feed — D116 (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `06f285f`)
+
+Audit 30 Nov §4: Shopping opened with 8 products and 0 HCMC stores while `/hub/snapshot.json` labelled it `coming-soon` (as it did Coffee, Spa, Bars and Nail & beauty — all open pilots).
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `tests/unit/hub-snapshot.test.ts` | ✅ 5 — schema `/2`; every module's feed status = `releaseState()` and is live/pilot exactly when the app lets people open it; Shopping = `pilot`; the rule: Food live · PO-opened → pilot · flag on → pilot · closed → coming-soon · pilot-planned → planned · no screens → never selectable |
+| 2 | e2e `S6-06` (desktop + Pixel 7) | ✅ reads the served `/hub/snapshot.json`; Settings enables exactly the live/pilot modules and shows "Pilot" exactly for `pilot` |
+| 3 | Feed after build | Food `live`; Bars, Coffee, Spa, Nail & beauty, Shopping, Sport `pilot` |
+| 3b | CI `e2e (main)`: S6-06 got HTML, not JSON, from `/hub/snapshot.json` — the feed (git-ignored) was generated only by `prebuild`, not before `build:e2e` | ✅ `prebuild:e2e` generates it; reproduced from a clean tree (file deleted → fail), then passes desktop + mobile |
+| 4 | `npm run qa` | ✅ typecheck · lint (0 warnings) · **293** unit/integration · build · e2e **145** + 1 skipped · auth e2e **80** · modules e2e **70** |
+
 ## Service worker: outdated worker could re-create a deleted cache (2026-11-30, PR #47)
 
 CI `e2e (modules)` on PR #47 failed `cache.spec.ts`: after a new build activated, the old cache `ksx-local-…` was still listed. Cause: the old worker stores responses fire-and-forget (`caches.open(CACHE).then(put)`); a response still in flight after the new worker deleted the old cache re-created it. Fix (`public/sw.js`): an outdated worker (no longer `registration.active`) does not store, and deletes its own cache if a store raced the switch. `main` CI was green; the failure did not reproduce locally (old worker 15/15, fixed 15/15 with `--repeat-each=15`), so it is a timing race on the slower CI runner, fixed at the cause.

@@ -48,6 +48,8 @@ export const COPY = {
   photoMenu: { en: "From this venue's menu or service listing", vi: "Ảnh từ thực đơn / bảng dịch vụ của địa điểm" },
   photoDelivery: { en: "From this venue's delivery listing", vi: "Ảnh từ trang giao hàng của địa điểm" },
   photoReference: { en: "Reference photo of the {item} — not from this venue", vi: "Ảnh tham khảo {item} — không phải của địa điểm này" },
+  creditReference: { en: "Reference photo of the {item} (not from these places)", vi: "Ảnh tham khảo {item} (không phải ảnh của các quán)" },
+  creditVenue: { en: "Venue photo", vi: "Ảnh tại quán" },
   lastChecked: { en: "Last checked", vi: "Kiểm tra lần cuối" },
   offline: { en: "You're offline. Reconnect to load this page.", vi: "Bạn đang ngoại tuyến. Hãy kết nối lại để tải trang." },
   loadError: { en: "This page couldn't be loaded.", vi: "Không tải được trang này." },

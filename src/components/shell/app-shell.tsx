@@ -57,30 +57,43 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const fullBleed = path === "/" || path.startsWith("/explore") || path.startsWith("/nearby") ||
     Boolean(mod && (norm(path) === mod.routes.map || norm(path).startsWith(mod.routes.nearby))); // module establishment maps
 
+  // D146: Inspo is full screen — no app header and no tab bar; the feed draws its own transparent icons.
+  if (path.startsWith("/inspo") || path.startsWith("/watch"))
+    return <div className="h-dvh bg-black" style={vars as React.CSSProperties} data-experience={exp.id} data-immersive="1">{children}</div>;
+
   return (
     <div className={cn("flex flex-col bg-ivory", fullBleed ? "h-dvh" : "min-h-dvh")} style={vars as React.CSSProperties} data-experience={exp.id}>
       <header className="sticky top-0 z-40 border-b border-line/70 bg-ivory/90 backdrop-blur">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-4 px-4 md:h-16 md:px-6">
-          <Link href={exp.routes.map} className="flex items-baseline gap-2" aria-label="K's Experience home">
+          <Link href={exp.routes.map} className="flex shrink-0 items-baseline gap-2 whitespace-nowrap" aria-label="K's Experience home">
             <Wordmark />
-            <span className="hidden rounded-full bg-sage-soft px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-forest sm:inline">
+            <span className="hidden rounded-full bg-sage-soft px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-forest whitespace-nowrap sm:inline lg:hidden min-[1680px]:inline">
               {loc(exp.name, locale)}
             </span>
           </Link>
-          <nav className="ml-6 hidden items-center gap-1 lg:flex" aria-label="Main">
-            {nav.map((n) => (
-              <Link
-                key={n.slot}
-                href={n.href}
-                className={cn(
-                  "rounded-full px-3 py-1.5 text-sm transition-colors",
-                  isActive(path, n.href, exp.basePath) ? "bg-sage-soft font-medium text-forest" : "text-charcoal/80 hover:bg-ivory-deep",
-                )}
-                data-testid={`nav-${n.slot}`}
-              >
-                {loc(n.label, locale)}
-              </Link>
-            ))}
+          <nav className="ml-2 hidden items-center gap-0.5 lg:flex xl:ml-6 xl:gap-1" aria-label="Main">
+            {nav.map((n) => {
+              const Icon = NAV_ICONS[n.icon];
+              const active = isActive(path, n.href, exp.basePath);
+              return (
+                <Link
+                  key={n.slot}
+                  href={n.href}
+                  className={cn(
+                    "inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-1.5 text-sm transition-colors xl:px-3",
+                    active ? "bg-sage-soft font-medium text-forest" : "text-charcoal/80 hover:bg-ivory-deep",
+                  )}
+                  data-testid={`nav-${n.slot}`}
+                  aria-label={loc(n.label, locale)}
+                  aria-current={active ? "page" : undefined}
+                >
+                  {Icon && <Icon className={cn("size-4 shrink-0", active ? "text-forest" : "text-charcoal/60")} aria-hidden />}
+                  {/* Full label on wide screens; the short label (as on the phone bar) on laptop widths so it fits in one line. */}
+                  <span className="hidden min-[1440px]:inline">{loc(n.label, locale)}</span>
+                  <span className="min-[1440px]:hidden" title={loc(n.label, locale)}>{n.slot === "map" ? (locale === "vi" ? "Bản đồ" : "Map") : loc(n.short, locale)}</span>
+                </Link>
+              );
+            })}
           </nav>
           <div className="ml-auto flex items-center gap-1">
             <div className="flex h-8 items-center rounded-full border border-line p-0.5 text-xs font-semibold" role="group" aria-label="Language" data-testid="lang-toggle">
@@ -114,24 +127,24 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </div>
         )}
       </header>
-      {(onMap || onDiscover) && (
-        /* Mobile: Discover lives inside Explore — one switch between the map and the discovery feed. */
-        <div className="z-30 border-b border-line/70 bg-ivory/95 px-4 py-2 lg:hidden" data-testid="explore-switch">
-          <div className="mx-auto flex max-w-lg rounded-full border border-line bg-paper p-0.5 text-sm" role="tablist" aria-label={locale === "vi" ? "Khám phá" : "Explore"}>
-            {[{ id: "map", href: exp.routes.map, label: loc(exp.navLabels.map, locale), on: onMap }, { id: "discover", href: exp.routes.discover, label: loc(exp.navLabels.discover, locale), on: onDiscover }].map((x) => (
-              <Link key={x.id} href={x.href} role="tab" aria-selected={x.on} className={cn("flex-1 rounded-full py-1.5 text-center font-medium transition-colors", x.on ? "bg-sage-soft text-forest" : "text-charcoal/70")} data-testid={`explore-${x.id}`}>{x.label}</Link>
-            ))}
-          </div>
-        </div>
-      )}
+      {/* D153 (PO): no Map | Discover switch — Discover is not in the menu any more (its page still works from links). */}
 
-      {exp.id === "food" && (onMap || onDiscover) && (
+      {exp.id === "food" && onDiscover && (
         /* C5 (Sprint 5): the Atlas answers "where does this dish come from?"; today's meal has its own door. */
         <div className="z-30 border-b border-line/70 bg-ivory/95 px-4 py-2 md:px-6" data-testid="entry-near-bar">
           <div className="mx-auto max-w-lg lg:max-w-7xl"><NearMeEntry className="lg:max-w-md" /></div>
         </div>
       )}
-      <main className={cn("flex-1", fullBleed ? "min-h-0 pb-[calc(57px+env(safe-area-inset-bottom))] lg:pb-0" : "pb-24 lg:pb-12")}>{children}</main>
+      <main className={cn("group/main relative flex-1", fullBleed ? "min-h-0 pb-[calc(57px+env(safe-area-inset-bottom))] lg:pb-0" : "pb-24 lg:pb-12")}>
+        {/* D131: on the Food Map, "Find food near me" floats over the map's bottom-left corner (above the zoom hint, results button and tab bar on phones). */}
+        {exp.id === "food" && onMap && (
+          /* D149: hidden while a dish card is open so it never covers the food. */
+          <div className="pointer-events-none absolute bottom-[calc(57px+env(safe-area-inset-bottom)+7.25rem)] left-3 z-30 group-has-[[data-dish-open]]/main:hidden lg:bottom-4" data-testid="entry-near-bar">
+            <NearMeEntry compact className="pointer-events-auto shadow-[0_8px_24px_-10px_rgba(41,45,41,.55)]" />
+          </div>
+        )}
+        {children}
+      </main>
 
       <nav
         className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"

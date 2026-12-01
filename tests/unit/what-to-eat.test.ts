@@ -32,6 +32,16 @@ describe("Hôm nay ăn gì? — PO scenarios on the real dataset", () => {
     expect(r.establishments).toBe(linked.size); // deduplicated
   });
 
+  it("a dish with places always shows where to eat it among the 3 reasons on its card (QA 2026-12-01)", () => {
+    // Lunch + a highly rated similar dish + "new for you" used to push "Listed at N HCMC places" out of the shown three.
+    const rated = Object.fromEntries(data.dishes.slice(0, 40).map((d) => [d.id, 5]));
+    for (const filters of [f(), f({ meal: "lunch" }), f({ meal: "dinner", diet: ["vegetarian"] })]) {
+      for (const x of rankAll(data.dishes, filters, mk({ ratings: rated })).filter((y) => y.venues.length)) {
+        expect(x.reasons.slice(0, 3).some((y) => /^(Listed at \d+ HCMC place|Confirmed at an HCMC place)/.test(y.en)), x.dish.id).toBe(true);
+      }
+    }
+  });
+
   it("meal time ranks by default and is strict only when asked", () => {
     const soft = recommend(data.dishes, f({ meal: "breakfast" }), mk());
     expect(soft.eligible).toBe(data.dishes.length);

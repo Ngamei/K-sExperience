@@ -2,13 +2,13 @@
 import Link from "next/link";
 import { ArrowRight, List, SlidersHorizontal, X } from "lucide-react";
 import dynamic from "next/dynamic";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useT } from "@/lib/i18n/use-t";
 import { useFilters } from "@/lib/store/filters";
 import { Button } from "@/components/ui/button";
 import { Sheet } from "@/components/ui/sheet";
 import { DishCard } from "@/components/food/dish-card";
-import { DishArt } from "@/components/food/dish-art";
+import { DishThumb } from "@/components/food/dish-image";
 import { CategoryBadge } from "@/components/food/badges";
 import { useFoodData } from "@/components/food/food-data";
 import { ActiveChips, CategoryChips, FilterPanel, RegionChips, SearchBox } from "@/components/food/filter-panel";
@@ -18,13 +18,24 @@ import type { MapFocus } from "./vietnam-map";
 
 const VietnamMap = dynamic(() => import("./vietnam-map").then((m) => m.VietnamMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
+/** D133: the Food Map opens on Tây Nam Bộ (once per visit, only when nothing else is chosen); "Toàn quốc" shows all. */
+export const DEFAULT_REGION = "tay-nam-bo";
+let defaultRegionApplied = false;
+
 export function ExploreView() {
   const { t, locale } = useT();
   const { provinceById, regionById, dishById } = useFoodData();
   const { dishes, ctx } = useFilteredDishes();
   const filters = useFilters((s) => s.filters);
   const set = useFilters((s) => s.set);
-  const [focus, setFocus] = useState<MapFocus>({ kind: "all" });
+  // D133: decided once, at first render, whether this visit opens on the default region.
+  const [openOnDefault] = useState(() => {
+    if (defaultRegionApplied) return false;
+    defaultRegionApplied = true;
+    const f = useFilters.getState().filters;
+    return !f.query && !f.regions.length && !f.provinces.length && !f.categories.length && !f.dishTypes.length && !f.ingredient;
+  });
+  const [focus, setFocus] = useState<MapFocus>(openOnDefault ? { kind: "region", id: DEFAULT_REGION } : { kind: "all" });
   const [nonce, setNonce] = useState(0);
   const [selectedDish, setSelectedDish] = useState<string | null>(null);
   const [filtersOpen, setFiltersOpen] = useState(false);
@@ -36,6 +47,7 @@ export function ExploreView() {
   const region = selectedRegion ? regionById.get(selectedRegion) : null;
 
   const focusOn = (f: MapFocus) => { setFocus(f); setNonce((n) => n + 1); };
+  useEffect(() => { if (openOnDefault) set({ regions: [DEFAULT_REGION] }); }, [openOnDefault, set]);
   const onProvinceClick = (id: string) => {
     const p = provinceById.get(id)!;
     set({ provinces: [id], regions: [p.regionId] });
@@ -49,9 +61,13 @@ export function ExploreView() {
     return { title: t("explore.title"), sub: t("explore.subtitle") };
   })();
 
+  // D134/D149: picking a dish on the map or in the list opens its card over the map and highlights its marker;
+  // only "View dish" opens the dish page.
+  const listRef = useRef<HTMLDivElement>(null);
+  const pick = (id: string) => { setSelectedDish(id); setListOpen(false); };
   const list = (
     <div className="grid gap-2.5" data-testid="explore-list">
-      {dishes.map((d) => <DishCard key={d.id} dish={d} status={statusOf(ctx.availability, d.id)} compact />)}
+      {dishes.map((d) => <DishCard key={d.id} dish={d} status={statusOf(ctx.availability, d.id)} compact onSelect={pick} thumb={72} />)}
       {dishes.length === 0 && <p className="py-8 text-center text-sm text-muted">—</p>}
     </div>
   );
@@ -67,14 +83,16 @@ export function ExploreView() {
           selectedProvince={selectedProvince}
           selectedRegion={selectedRegion}
           onProvinceClick={onProvinceClick}
-          onDishClick={setSelectedDish}
+          onDishClick={pick}
+          selectedDish={selectedDish}
         />
         {/* Mobile overlays */}
-        <div className="pointer-events-none absolute inset-x-0 top-0 space-y-2 p-3 lg:hidden">
-          <div className="pointer-events-auto"><RegionChips onPick={(id) => focusOn(id ? { kind: "region", id } : { kind: "all" })} className="pb-0.5" /></div>
-          <div className="pointer-events-auto flex items-center gap-2">
-            <CategoryChips />
-            <Button variant="outline" size="sm" onClick={() => setFiltersOpen(true)} aria-label={t("common.filters")}><SlidersHorizontal /></Button>
+        {/* D136: phones — one compact swipeable strip (filters button, region, category) so the map gets the room. */}
+        <div className="pointer-events-none absolute inset-x-0 top-0 p-2 lg:hidden">
+          <div className="no-scrollbar pointer-events-auto flex items-center gap-1.5 overflow-x-auto">
+            <Button variant="outline" size="sm" className="shrink-0" onClick={() => setFiltersOpen(true)} aria-label={t("common.filters")}><SlidersHorizontal /></Button>
+            <RegionChips onPick={(id) => focusOn(id ? { kind: "region", id } : { kind: "all" })} className="shrink-0 gap-1.5 overflow-visible" />
+            <CategoryChips className="shrink-0 gap-1.5" />
           </div>
         </div>
         <div className="absolute inset-x-0 bottom-3 z-10 flex justify-center lg:hidden">
@@ -85,7 +103,8 @@ export function ExploreView() {
           )}
         </div>
         {dish && (
-          <div className="absolute inset-x-3 bottom-3 z-20 lg:hidden" data-testid="dish-preview">
+          /* D149: the selected dish's card floats over the map on phones and on the web (bottom-left there). */
+          <div className="absolute inset-x-3 bottom-3 z-20 lg:inset-x-auto lg:bottom-5 lg:left-5 lg:w-[27rem]" data-testid="dish-preview" data-dish-open="1">
             <DishPreview id={dish.id} onClose={() => setSelectedDish(null)} />
           </div>
         )}
@@ -93,13 +112,13 @@ export function ExploreView() {
 
       {/* Side panel (desktop) */}
       <aside className="hidden min-h-0 min-w-0 flex-1 flex-col lg:flex">
-        <div className="space-y-3 border-b border-line px-6 pb-4 pt-5">
+        <div className="space-y-2.5 border-b border-line px-6 pb-3 pt-4">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-terracotta">{province ? t("explore.selectedProvince") : region ? t("filters.region") : t("nav.explore")}</p>
-            <h1 className="font-display text-3xl text-forest" data-testid="explore-heading">{heading.title}</h1>
-            <p className="mt-1 max-w-prose text-sm text-muted">{heading.sub}</p>
+            <p className="text-[10.5px] font-semibold uppercase tracking-[0.18em] text-terracotta">{province ? t("explore.selectedProvince") : region ? t("filters.region") : t("nav.explore")}</p>
+            <h1 className="font-display text-2xl text-forest" data-testid="explore-heading">{heading.title}</h1>
+            <p className="mt-0.5 line-clamp-1 max-w-prose text-[13px] text-muted" title={heading.sub}>{heading.sub}</p>
           </div>
-          <SearchBox />
+          <SearchBox className="[&_input]:h-10" />
           <RegionChips onPick={(id) => focusOn(id ? { kind: "region", id } : { kind: "all" })} />
           <div className="flex items-center gap-2">
             <CategoryChips />
@@ -107,8 +126,7 @@ export function ExploreView() {
           </div>
           <ActiveChips count={dishes.length} />
         </div>
-        <div className="min-h-0 flex-1 overflow-y-auto px-6 py-4">
-          {dish && <div className="mb-4" data-testid="dish-preview"><DishPreview id={dish.id} onClose={() => setSelectedDish(null)} /></div>}
+        <div ref={listRef} className="min-h-0 flex-1 overflow-y-auto px-6 py-4">
           {list}
         </div>
       </aside>
@@ -132,9 +150,9 @@ function DishPreview({ id, onClose }: { id: string; onClose: () => void }) {
   const d = dishById.get(id)!;
   const o = d.origins.find((x) => x.role === "primary") ?? d.origins[0];
   return (
-    <div className="relative flex gap-3 rounded-2xl border border-line bg-paper p-3.5 shadow-[0_12px_32px_-12px_rgba(41,45,41,.35)]">
+    <div className="relative flex gap-3.5 rounded-2xl border-2 border-terracotta bg-paper p-3.5 shadow-[0_12px_32px_-12px_rgba(182,107,80,.35)]" data-selected="1">
       <button onClick={onClose} className="absolute right-2 top-2 rounded-full p-1.5 text-muted hover:bg-ivory-deep" aria-label={t("common.close")}><X className="size-4" /></button>
-      <DishArt type={d.dishType} category={d.category} size={72} className="bg-ivory" />
+      <DishThumb dish={d} size={112} className="bg-ivory" />
       <div className="min-w-0 flex-1 pr-6">
         <h3 className="font-display text-xl leading-tight">{d.nameVi}</h3>
         <p className="text-xs text-muted">{d.nameEn} · {o.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(o.regionId)?.nameVi}</p>

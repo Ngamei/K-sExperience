@@ -31,9 +31,17 @@ function EntryLink({ href, icon, title, sub, testid, className }: { href: string
   );
 }
 
-/** Shown on the Atlas (food map, Discover): the way to today's meal. */
-export function NearMeEntry({ className }: { className?: string }) {
+/** Shown on the Atlas (food map, Discover): the way to today's meal. `compact`: a small floating pill (Food Map, D131). */
+export function NearMeEntry({ className, compact }: { className?: string; compact?: boolean }) {
   const { locale: l } = useT();
+  if (compact)
+    return (
+      <Link href="/what-to-eat/" data-testid="entry-near" title={COPY.nearSub[l]}
+        className={cn("inline-flex h-9 items-center gap-1.5 rounded-full bg-forest pl-1.5 pr-3.5 text-[12.5px] font-semibold text-ivory transition-colors hover:bg-forest-soft", className)}>
+        <span className="grid size-6 place-items-center rounded-full bg-ivory/15"><Utensils className="size-3.5" /></span>
+        {COPY.near[l]}
+      </Link>
+    );
   return <EntryLink href="/what-to-eat/" icon={<Utensils className="size-4" />} title={COPY.near[l]} sub={COPY.nearSub[l]} testid="entry-near" className={className} />;
 }
 

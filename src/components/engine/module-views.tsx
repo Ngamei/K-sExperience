@@ -29,7 +29,8 @@ import { establishmentsEmptyState, filterEstablishments, filterItems, keepSuppli
 import { useModuleFilters, useModuleFilterState } from "@/lib/store/module-filters";
 import { StatusDot } from "@/components/food/badges";
 import { NAV_ICONS } from "@/components/shell/icons";
-import { OfferingRow } from "./offering-row";
+import { OfferingPhotoCredits, OfferingRow } from "./offering-row";
+import { SearchElsewhere } from "./search-elsewhere";
 import { ItemArt } from "./item-art";
 import { itemSvg } from "./item-illustrations";
 import { HeroPhoto, PhotoThumb, VenueThumb } from "@/components/food/dish-image";
@@ -259,9 +260,11 @@ export function ItemDetail({ d }: { d: ModuleData }) {
         <Button variant={p.tried[item.id] ? "primary" : "outline"} size="sm" onClick={() => toggleTried(item.id)} data-testid="item-tried"><Check /> {loc(m.terms.completed, locale)}</Button>
         <ShareButton title={`${item.nameVi} · ${item.nameEn}`} size="sm" testid="item-share" />
       </div>
+      <SearchElsewhere query={item.nameVi} />
       {m.detailSections.map((sec) =>
         sec.id === "offerings" ? (
-          <OfferingsSection key={sec.id} testid="section-offerings" title={loc(sec.title, locale)} status={status} noneFoundBody={loc(COPY.noneFound, locale)} mapsQuery={item.nameVi}
+          <OfferingsSection key={sec.id} testid="section-offerings" title={loc(sec.title, locale)} status={status} noneFoundBody={loc(COPY.noneFound, locale)}
+            credits={<OfferingPhotoCredits images={offerings.map((o) => offeringImage(item, o))} itemNoun={loc(m.terms.item, locale)} />}
             rows={offerings.map((o) => {
               const e = d.index.establishments.get(o.establishmentId)!;
               const vt = m.establishmentAttributes[0];
@@ -280,14 +283,6 @@ export function ItemDetail({ d }: { d: ModuleData }) {
           </DetailBlock>
         ),
       )}
-      <DetailBlock title={loc(COPY.sourcesTitle, locale)} testid="item-sources">
-        <p className="mb-2 text-sm" data-testid="item-verification">
-          {item.verification.status === "verified" ? loc(COPY.verifiedItem, locale) : loc(COPY.unverifiedItem, locale)}
-        </p>
-        <ul className="space-y-1 text-xs text-muted">
-          {item.sources.map((s) => <li key={s.title}>{s.url ? <a href={s.url} target="_blank" rel="noreferrer" className="underline">{s.title}</a> : s.title}</li>)}
-        </ul>
-      </DetailBlock>
     </article>
   );
 }

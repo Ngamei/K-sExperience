@@ -80,11 +80,24 @@ test("venue cards keep a clean layout (no overflow, square thumbnails)", async (
     expect(tb.width).toBeGreaterThanOrEqual(56);
     expect(tb.x).toBeGreaterThanOrEqual(rb.x);
     expect(tb.x + tb.width).toBeLessThanOrEqual(rb.x + rb.width);
-    // Name, evidence level and Google Maps CTA are all still present and inside the card.
-    for (const id of ["availability-status", "google-maps-link"]) {
+    // Name and Google Maps CTA are present and inside the card (D123: no evidence chip on the card).
+    for (const id of ["google-maps-link"]) {
       const b = (await r.getByTestId(id).boundingBox())!;
       expect(b.x + b.width).toBeLessThanOrEqual(rb.x + rb.width + 0.5);
     }
   }
   await page.screenshot({ path: `test-results/venue-cards-${page.viewportSize()!.width}.png`, fullPage: false });
+});
+
+test("D123: venue cards carry no per-card credit line, evidence note or status chip; credits appear once under the list", async ({ page }) => {
+  await page.goto("/dishes/banh-nam/");
+  const rows = page.getByTestId("venue-row");
+  await expect(rows.first()).toBeVisible();
+  for (const r of await rows.all()) {
+    await expect(r.getByTestId("venue-photo-credit")).toHaveClass(/sr-only/); // screen-reader only, not shown on the card
+    await expect(r.getByTestId("availability-status")).toHaveCount(0);
+    await expect(r).not.toContainText("Evidence:");
+  }
+  await expect(page.getByTestId("photo-credits")).toHaveCount(0); // the dish photo is credited under the main photo
+  await expect(page.getByTestId("dish-photo").filter({ visible: true })).toContainText("Wikimedia Commons"); // credited under the main photo
 });
