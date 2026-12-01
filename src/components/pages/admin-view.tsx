@@ -343,12 +343,13 @@ function ModuleOverview({ id }: { id: ExperienceId }) {
 /** Overview dashboard: live counts (real, sourced records only — no samples). */
 function Overview() {
   const { t } = useT();
-  const { dishes, regions, restaurants, links, catalogue } = useFoodData();
+  const { dishes, regions, restaurants, catalogue } = useFoodData();
   const { rows, unique } = usePlatformStats();
   const food = rows[0].stats!;
   const covered = new Set(dishes.flatMap((d) => d.origins.map((o) => o.provinceId)).filter(Boolean));
-  const real = restaurants.filter((r) => !r.isSample);
-  const realLinks = links.filter((l) => !l.isSample);
+  const closed = restaurants.filter((r) => !r.isSample && r.closure).length;
+  const masterDishes = dishes.filter((d) => d.dataset !== "seed").length;
+  const seedDishes = dishes.length - masterDishes;
   const pct = food.items ? ((food.itemsWithEstablishments / food.items) * 100).toFixed(1) : "0";
   const stat = (l: string, v: React.ReactNode, id?: string) => <div key={l} className="rounded-2xl border border-line/80 bg-paper p-4" data-testid={id}><dt className="text-xs text-muted">{l}</dt><dd className="font-display text-3xl text-forest">{v}</dd></div>;
   return (
@@ -371,10 +372,10 @@ function Overview() {
       </div>
       <div className="rounded-2xl border border-[#e9d9a6] bg-[#fbf3d9] p-3 text-sm text-[#5f4a0f]" data-testid="admin-data-quality">
         <p><strong>Data quality</strong> · dataset <Badge tone="sample">{catalogue.dataset}</Badge> · {catalogue.label}</p>
-        {catalogue.dataset !== "master" && (
+        {seedDishes > 0 && (
           <p className="mt-1" data-testid="admin-seed-notice">
-            {catalogue.seedCount ?? catalogue.recordCount} seed dishes authored from general culinary knowledge are not yet source-verified; the master catalogue will be merged
-            in with the non-destructive importer (IDs, photos and venue links preserved). Consumers see per-dish verification status, not this notice.
+            {dishes.length} dishes: {masterDishes} from the master catalogue and {seedDishes} seed dishes authored from general culinary knowledge that are not yet
+            source-verified (each dish page shows its own verification status). Merge master-catalogue rows with the non-destructive importer (IDs, photos and venue links preserved).
           </p>
         )}
       </div>
@@ -383,8 +384,9 @@ function Overview() {
         {CATEGORIES.map((c) => stat(t(`cat.${c}`), dishes.filter((d) => d.category === c).length))}
         {stat("Provinces with dishes", `${covered.size}/63`)}
         {stat("With photo", dishes.filter((d) => d.photos.length).length)}
-        {stat("Real HCMC venues", real.length)}
-        {stat("Dish–venue links", realLinks.length)}
+        {stat("Open HCMC venues", food.establishments, "kpi-open-venues")}
+        {stat("Closed venues (kept as records)", closed, "kpi-closed-venues")}
+        {stat("Public dish–venue links", food.offerings, "kpi-public-links")}
       </dl>
       <div className="grid gap-2 md:grid-cols-6">{regions.map((r) => <div key={r.id} className="rounded-xl bg-paper p-2 text-xs"><strong>{r.nameVi}</strong><br />{dishes.filter((d) => d.regionIds.includes(r.id)).length} dishes</div>)}</div>
     </section>

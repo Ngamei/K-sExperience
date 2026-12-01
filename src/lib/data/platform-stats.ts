@@ -44,7 +44,8 @@ export function foodStats(d: { dishes: Dish[]; restaurants: Restaurant[]; links:
 }
 
 export function moduleStats(d: ExperienceData): CoverageStats {
-  const real = new Set(d.establishments.filter((e) => !e.isSample).map((e) => e.id));
+  // D67: closed establishments stay as records but are not counted (same rule as Food and the shared index)
+  const real = new Set(d.establishments.filter((e) => !e.isSample && !e.closure).map((e) => e.id));
   const offs = d.offerings.filter((o) => !o.isSample && o.status !== "candidate" && real.has(o.establishmentId));
   const placesByItem = placesMap(offs.map((o) => ({ item: o.itemId, place: o.establishmentId })));
   return {
@@ -55,4 +56,5 @@ export function moduleStats(d: ExperienceData): CoverageStats {
 }
 
 /** Unique establishments across experiences (a venue tagged for two experiences counts once). */
-export const uniqueEstablishments = (lists: { id: string; isSample?: boolean }[][]) => new Set(lists.flat().filter((e) => !e.isSample).map((e) => e.id)).size;
+/** Distinct open, real establishments across experiences (D67: closed ones are records, not places to go). */
+export const uniqueEstablishments = (lists: { id: string; isSample?: boolean; closure?: unknown }[][]) => new Set(lists.flat().filter((e) => !e.isSample && !e.closure).map((e) => e.id)).size;

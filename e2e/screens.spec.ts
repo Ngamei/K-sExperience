@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { DISHES_WITHOUT_VENUE, PROVINCES_WITHOUT_DISHES, dishWithoutVenueOrTerm, enableSamples, stubCommonsPhotos } from "./helpers";
+import { CLOSED_VENUES, DISH_COUNT, DISHES_WITHOUT_VENUE, OPEN_VENUES, PROVINCES_WITHOUT_DISHES, dishWithoutVenueOrTerm, enableSamples, stubCommonsPhotos } from "./helpers";
 
 test("Vietnamese localisation", async ({ page }) => {
   await page.goto("/settings/");
@@ -115,6 +115,15 @@ test("Admin import validator rejects bad rows and accepts good ones", async ({ p
 });
 
 test.describe("Admin CMS (local mode)", () => {
+  test("Overview counts what customers see: open venues, closed ones apart, an accurate catalogue note", async ({ page }) => {
+    await page.goto("/admin/");
+    await page.getByTestId("admin-mode-food").click(); // D115: Admin opens on All experiences
+    await expect(page.getByTestId("kpi-open-venues")).toContainText(String(OPEN_VENUES));
+    await expect(page.getByTestId("kpi-closed-venues")).toContainText(String(CLOSED_VENUES));
+    await expect(page.getByTestId("admin-seed-notice")).toContainText(`${DISH_COUNT} dishes`);
+    await expect(page.getByTestId("admin-seed-notice")).not.toContainText("will be merged in");
+  });
+
   test("Review lists the provinces without dishes", async ({ page }) => {
     await page.goto("/admin/");
     await expect(page.getByTestId("admin-auth")).toContainText("Local mode");
@@ -160,8 +169,10 @@ test.describe("Admin CMS (local mode)", () => {
     // D112: an exact Google Maps place link can be pasted; anything else is refused with a hint.
     await page.getByTestId("restaurant-maps-url").fill("https://example.org/not-maps");
     await expect(issues).toContainText("Google Maps link");
+    await expect(page.getByTestId("restaurant-maps-url-error")).toBeVisible(); // shown next to the field too (QA 2026-12-01)
     await page.getByTestId("restaurant-maps-url").fill("https://maps.app.goo.gl/AbCdEf123");
     await expect(issues).toHaveCount(0);
+    await expect(page.getByTestId("restaurant-maps-url-error")).toHaveCount(0);
   });
 
   test("evidence editor only offers evidence types that can justify the chosen level", async ({ page }) => {

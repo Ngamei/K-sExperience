@@ -4,6 +4,8 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { buildAvailabilityIndex, venueCountsByDish } from "@/lib/food/availability";
 import { getFoodData } from "@/lib/data/catalogue";
+import { foodStats, moduleStats, uniqueEstablishments } from "@/lib/data/platform-stats";
+import { ExperienceDataSchema } from "@/engine/schema";
 
 const data = getFoodData();
 const coverage: { dishes: { id: string; venues: number }[] } = JSON.parse(readFileSync(path.resolve(__dirname, "../../docs/food-coverage.json"), "utf8"));
@@ -29,5 +31,24 @@ describe("venueCountsByDish", () => {
       { dishId: "c", restaurantId: sample.id, status: "menu-confirmed" as const, isSample: true, menuEvidence: { type: "sample" as const, note: "x" } },
     ];
     expect(venueCountsByDish(buildAvailabilityIndex(data.restaurants, links, { includeSamples: false })).size).toBe(0);
+  });
+});
+
+describe("admin KPIs follow the public rule (D67: closed venues are records, not places)", () => {
+  it("Food: open venues, dishes with places and public links match the coverage report", () => {
+    const s = foodStats(data as never);
+    const open = data.restaurants.filter((r) => !r.isSample && !r.closure);
+    expect(s.establishments).toBe(open.length);
+    expect(s.itemsWithEstablishments).toBe(coverage.dishes.filter((d) => d.venues > 0).length);
+    expect(uniqueEstablishments([data.restaurants])).toBe(open.length);
+  });
+  it("modules: a closed establishment is not counted", () => {
+    for (const id of ["coffee", "spa"]) {
+      const d = ExperienceDataSchema.parse(JSON.parse(readFileSync(path.resolve(__dirname, `../../data/experiences/${id}.json`), "utf8")));
+      const open = d.establishments.filter((e) => !e.isSample && !e.closure);
+      expect(d.establishments.some((e) => !e.isSample && e.closure), `${id} has no closed establishment to test`).toBe(true);
+      expect(moduleStats(d).establishments, id).toBe(open.length);
+      expect(uniqueEstablishments([d.establishments]), id).toBe(open.length);
+    }
   });
 });
