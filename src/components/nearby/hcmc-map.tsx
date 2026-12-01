@@ -18,6 +18,34 @@ const VIETMAP_KEY = process.env.NEXT_PUBLIC_VIETMAP_TILE_KEY ?? "";
 const BASEMAP = VIETMAP_KEY
   ? `https://maps.vietmap.vn/maps/styles/tm/style.json?apikey=${encodeURIComponent(VIETMAP_KEY)}`
   : process.env.NEXT_PUBLIC_BASEMAP_STYLE_URL ?? "https://tiles.openfreemap.org/styles/positron";
+/**
+ * A style fetched as JSON and passed as an object loses its own address, so relative URLs inside it (VietMap's
+ * sources, sprite, glyphs) would resolve against our site. Make them absolute against the style's URL.
+ * Keeps template braces ({z}, {fontstack}) intact.
+ */
+export function absolutizeStyle<T extends Record<string, unknown>>(style: T, styleUrl: string): T {
+  const base = new URL(styleUrl);
+  const dir = base.href.slice(0, base.href.lastIndexOf("/") + 1).replace(/\?.*$/, "");
+  const abs = (u: unknown) => {
+    if (typeof u !== "string" || /^[a-z][a-z0-9+.-]*:/i.test(u)) return u; // absolute (https:, data:, mapbox: …)
+    if (u.startsWith("//")) return `${base.protocol}${u}`;
+    if (u.startsWith("/")) return `${base.origin}${u}`;
+    return `${dir}${u}`;
+  };
+  const out = { ...style } as Record<string, unknown>;
+  if (typeof out.glyphs === "string") out.glyphs = abs(out.glyphs);
+  if (typeof out.sprite === "string") out.sprite = abs(out.sprite);
+  else if (Array.isArray(out.sprite)) out.sprite = out.sprite.map((sp: { url?: string }) => ({ ...sp, url: abs(sp.url) }));
+  if (out.sources && typeof out.sources === "object") {
+    out.sources = Object.fromEntries(Object.entries(out.sources as Record<string, Record<string, unknown>>).map(([k, src]) => [k, {
+      ...src,
+      ...(typeof src.url === "string" ? { url: abs(src.url) } : {}),
+      ...(Array.isArray(src.tiles) ? { tiles: src.tiles.map(abs) } : {}),
+    }]));
+  }
+  return out as T;
+}
+
 /** Adds the VietMap key to VietMap map requests that lack it (style sources, sprites, glyphs, tiles). */
 export function withVietmapKey(url: string, key = VIETMAP_KEY): { url: string } {
   if (!key || !/^https:\/\/maps\.vietmap\.vn\//.test(url) || /[?&]apikey=/.test(url)) return { url };
@@ -33,7 +61,7 @@ async function loadStyle(): Promise<{ style: StyleSpecification | string; basema
     const r = await fetch(BASEMAP, { signal: ctrl.signal });
     clearTimeout(timer);
     if (!r.ok) throw new Error();
-    return { style: (await r.json()) as StyleSpecification, basemap: true };
+    return { style: absolutizeStyle((await r.json()) as StyleSpecification & Record<string, unknown>, BASEMAP), basemap: true };
   } catch {
     return { style: local, basemap: false };
   }
