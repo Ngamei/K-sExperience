@@ -124,13 +124,13 @@ function OfferingList({ items, s, testid }: { items: ProfileOffering[]; s: Busin
   return (
     <ol className="mt-2 space-y-3" data-testid="offering-list">
       {items.map((o) => (
-        <li key={o.id} className="text-[15px]" data-testid={testid} data-offering={o.id} data-status={o.status}>
+        <li key={o.id} data-testid={testid} data-offering={o.id} data-status={o.status}>
+          {o.href ? <Link href={o.href} className="font-display text-[16px] leading-snug text-charcoal hover:text-forest hover:underline">{o.name}</Link> : <span className="font-display text-[16px] leading-snug text-charcoal">{o.name}</span>}
           <div className="flex items-baseline gap-2">
-            {o.href ? <Link href={o.href} className="shrink-0 font-display text-[17px] text-charcoal hover:text-forest hover:underline">{o.name}</Link> : <span className="shrink-0 font-display text-[17px] text-charcoal">{o.name}</span>}
-            <span aria-hidden className="min-w-4 flex-1 translate-y-[-3px] border-b border-dotted border-charcoal/30" />
-            <span className="shrink-0 text-right text-sm [&_[data-info=unavailable]]:text-xs [&_[data-info=unavailable]]:text-muted"><PriceEntitlement o={o} s={s} /></span>
+            <span className="min-w-0 truncate text-xs italic text-muted">{o.detail}</span>
+            <span aria-hidden className="min-w-3 flex-1 translate-y-[-3px] border-b border-dotted border-charcoal/30" />
+            <span className="shrink-0 text-right text-[13px] [&_[data-info=unavailable]]:text-[11px] [&_[data-info=unavailable]]:text-muted"><PriceEntitlement o={o} s={s} /></span>
           </div>
-          {o.detail && <p className="text-xs italic text-muted">{o.detail}</p>}
         </li>
       ))}
     </ol>
@@ -186,8 +186,10 @@ export interface ProfileActions {
   mapsTestId?: string;
 }
 
-export function BusinessProfile({ model: researched, back, actions, offeringTestId = "offering-row", testid, thumb, children }: {
+export function BusinessProfile({ model: researched, back, actions, offeringTestId = "offering-row", testid, thumb, children, media }: {
   model: BusinessProfileModel; back: { href: string; label: string }; actions: ProfileActions; offeringTestId?: string; testid: string; children?: React.ReactNode;
+  /** D145: the wide (2/3) slot beside the Menu — e.g. the place's videos. Without it the Google Map takes that slot. */
+  media?: React.ReactNode;
   /** Optional offering thumbnail (credited photo or illustration) in place of the row number. */
   thumb?: (offeringId: string) => React.ReactNode;
 }) {
@@ -282,15 +284,21 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
         )}
       </section>
 
-      <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_320px]">
-        <section className="self-start rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="section-profile-offerings">
+      {/* D145: Menu 1/3 · videos (or the Google Map when there are none) 2/3; then map, hours and sources in one row. */}
+      <div className="grid gap-5 md:grid-cols-3">
+        <section className="min-w-0 self-start rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="section-profile-offerings">
           <h2 className="mb-1 font-display text-2xl text-forest">{loc(def.offeringsTitle, locale)}</h2>
           {m.partner && (m.partner.offers.length > 0 || m.partner.walkIn || m.partner.zalo) && <PartnerOffers p={m.partner} s={s} locale={locale} />}
           <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} />
         </section>
-        <aside className="min-w-0 space-y-4">
+        <div className="min-w-0 space-y-4 md:col-span-2" data-testid="profile-media">
+          {media ?? (!m.isSample && <GoogleMapPanel name={m.name} address={m.address} />)}
           {children}
-          {!m.isSample && <GoogleMapPanel name={m.name} address={m.address} />}
+        </div>
+      </div>
+      <div className="grid gap-5 md:grid-cols-3" data-testid="profile-details">
+        {media && !m.isSample ? <div className="min-w-0"><GoogleMapPanel name={m.name} address={m.address} /></div> : null}
+        <div className="min-w-0">
           <div className="rounded-3xl border border-line/80 bg-paper p-5" data-testid="hours-panel">
             <h3 className="mb-2 flex items-center gap-2 font-display text-lg"><Clock className="size-4" /> {s.openingHours}</h3>
             {m.hours ? (
@@ -300,6 +308,8 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
             ) : <p className="text-sm text-muted">{s.hoursUnknown}</p>}
             <p className="mt-2 text-[11px] text-muted">{s.timezone}</p>
           </div>
+        </div>
+        <div className="min-w-0 space-y-4">
           <div className="rounded-3xl border border-line/80 bg-paper p-5 text-sm" data-testid="source-freshness">
             <h3 className="mb-1 font-display text-lg">{s.sources}</h3>
             {m.partner ? (
@@ -320,7 +330,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
               ? <Link href={`/partner/join/?id=${encodeURIComponent(m.id)}`} className="flex items-center justify-between gap-2 font-medium text-forest" data-testid="action-claim"><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><span aria-hidden>›</span></Link>
               : <div className="flex items-center justify-between gap-2 opacity-70" data-testid="action-claim" aria-disabled><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><Badge tone="outline">{s.soon}</Badge></div>}
           </div>
-        </aside>
+        </div>
       </div>
     </article>
   );

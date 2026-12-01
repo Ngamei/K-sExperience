@@ -17,6 +17,7 @@ export function PlaceView({ id }: { id: string }) {
   const toggleSavedVenue = useUser((s) => s.toggleSavedVenue);
   const toggleVisited = useUser((s) => s.toggleVisited);
   const r = restaurants.find((x) => x.id === id)!;
+  const videos = videosForPlace(id);
   const idx = buildAvailabilityIndex(restaurants, links, { includeSamples: r.isSample });
   // D67: a closed venue is not in the index (never recommended); its page still lists what it was known for.
   const ls = r.closure ? links.filter((l) => l.restaurantId === id && l.status !== "candidate" && l.isSample === r.isSample) : idx.linksByRestaurant.get(id) ?? [];
@@ -35,9 +36,7 @@ export function PlaceView({ id }: { id: string }) {
   };
   return (
     <BusinessProfile model={model} testid="place-detail" back={{ href: "/nearby/", label: t("nav.nearby") }} offeringTestId="place-offering"
-      actions={{ saved, onSave: () => toggleSavedVenue(id), saveTestId: "save-venue", visitedOn: visited, onVisited: () => toggleVisited(id), visitedTestId: "visited-venue", mapsTestId: "google-maps-link" }}>
-      {/* D143: videos filmed at this place. */}
-      <VideosPanel videos={videosForPlace(id)} className="p-4 md:p-4 [&_h2]:text-xl" testid="place-videos" />
-    </BusinessProfile>
+      actions={{ saved, onSave: () => toggleSavedVenue(id), saveTestId: "save-venue", visitedOn: visited, onVisited: () => toggleVisited(id), visitedTestId: "visited-venue", mapsTestId: "google-maps-link" }}
+      media={videos.length ? <VideosPanel videos={videos} testid="place-videos" /> : undefined} />
   );
 }
