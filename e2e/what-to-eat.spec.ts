@@ -369,7 +369,7 @@ test.describe("mobile navigation (PO decision: Discover inside Explore)", () => 
   test("Food: five tabs; Explore switches between Map and Discover; deep links keep working", async ({ page, isMobile }) => {
     test.skip(!isMobile, "mobile bottom bar");
     await page.goto("/catalogue/");
-    await expect(page.locator('[aria-label="Main mobile"] a')).toHaveText(["Explore", "Eat today", "Catalogue", "Nearby", "Passport"]);
+    await expect(page.locator('[aria-label="Main mobile"] a')).toHaveText(["Explore", "Eat today", "Inspo", "Catalogue", "Nearby", "Passport"]);
     await page.getByTestId("tab-map").click();
     await expect(page.getByTestId("explore-switch")).toBeVisible();
     await expect(page.getByTestId("explore-map")).toHaveAttribute("aria-selected", "true");

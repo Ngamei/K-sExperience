@@ -36,7 +36,7 @@ export function VideosPanel({ videos, className, showPlace = false, testid = "vi
     <section className={cn("rounded-3xl border border-line/80 bg-paper p-4 md:p-5", className)} data-testid={testid}>
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
         <h2 className="font-display text-2xl text-forest">{COPY.title[locale]}</h2>
-        <Link href={`/watch/?v=${encodeURIComponent(videos[0].id)}`} className="inline-flex items-center gap-1 text-sm font-medium text-forest hover:underline" data-testid="videos-open-feed">{COPY.feed[locale]} <ArrowRight className="size-4" /></Link>
+        <Link href={`/inspo/?v=${encodeURIComponent(videos[0].id)}`} className="inline-flex items-center gap-1 text-sm font-medium text-forest hover:underline" data-testid="videos-open-feed">{COPY.feed[locale]} <ArrowRight className="size-4" /></Link>
       </div>
       <div className="no-scrollbar -mx-1 flex snap-x gap-3 overflow-x-auto px-1 pb-1">
         {videos.map((v) => {

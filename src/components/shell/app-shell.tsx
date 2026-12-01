@@ -54,8 +54,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   useEffect(() => { applyTheme(exp.id); }, [exp.id]);
   const onMap = path === "/" || path.startsWith("/explore") || (mod ? norm(path) === mod.routes.map : false);
   const onDiscover = norm(path).startsWith(norm(exp.routes.discover));
-  const fullBleed = path === "/" || path.startsWith("/explore") || path.startsWith("/nearby") || path.startsWith("/watch") ||
+  const fullBleed = path === "/" || path.startsWith("/explore") || path.startsWith("/nearby") ||
     Boolean(mod && (norm(path) === mod.routes.map || norm(path).startsWith(mod.routes.nearby))); // module establishment maps
+
+  // D146: Inspo is full screen — no app header and no tab bar; the feed draws its own transparent icons.
+  if (path.startsWith("/inspo") || path.startsWith("/watch"))
+    return <div className="h-dvh bg-black" style={vars as React.CSSProperties} data-experience={exp.id} data-immersive="1">{children}</div>;
 
   return (
     <div className={cn("flex flex-col bg-ivory", fullBleed ? "h-dvh" : "min-h-dvh")} style={vars as React.CSSProperties} data-experience={exp.id}>

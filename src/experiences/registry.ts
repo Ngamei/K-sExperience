@@ -140,7 +140,7 @@ const nav = (map: L, catalogue: L, passport: L): Record<NavSlot, L> => ({
 export const EXPERIENCES: ExperienceModule[] = [
   {
     id: "food", labelKey: "exp.food", name: { en: "Vietnamese Food", vi: "Ẩm thực Việt Nam" }, status: "active", icon: "utensils",
-    implemented: true, featureFlag: null, accent: "#2F5A45", extraNav: [{ id: "what-to-eat", after: "discover", href: "/what-to-eat/", label: { en: "What to eat", vi: "Hôm nay ăn gì?" }, short: { en: "Eat today", vi: "Ăn gì?" }, icon: "sparkles" }], basePath: "/",
+    implemented: true, featureFlag: null, accent: "#2F5A45", extraNav: [{ id: "what-to-eat", after: "discover", href: "/what-to-eat/", label: { en: "What to eat", vi: "Hôm nay ăn gì?" }, short: { en: "Eat today", vi: "Ăn gì?" }, icon: "sparkles" }, { id: "inspo", after: "discover", href: "/inspo/", label: { en: "Inspo", vi: "Inspo" }, short: { en: "Inspo", vi: "Inspo" }, icon: "play" }], basePath: "/",
     navLabels: nav({ en: "Food Map", vi: "Bản đồ ẩm thực" }, { en: "Food Catalogue", vi: "Danh mục món ăn" }, { en: "Food Passport", vi: "Hộ chiếu ẩm thực" }),
     navShort: { map: { en: "Explore", vi: "Bản đồ" }, catalogue: { en: "Catalogue", vi: "Món ăn" }, passport: SHORT.passport },
     routes: { map: "/", discover: "/discover/", catalogue: "/catalogue/", nearby: "/nearby/", passport: "/passport/", saved: "/saved/", item: "/dishes/", establishment: "/places/" },

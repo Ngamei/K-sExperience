@@ -31,7 +31,7 @@ export const VIDEOS: Video[] = z.object({ videos: z.array(VideoSchema) }).parse(
 export function embedUrl(v: Pick<Video, "platform" | "videoId">, opts: { autoplay?: boolean; muted?: boolean } = {}): string {
   const a = opts.autoplay ? 1 : 0;
   if (v.platform === "youtube") return `https://www.youtube-nocookie.com/embed/${v.videoId}?autoplay=${a}&mute=${opts.muted ? 1 : 0}&playsinline=1&rel=0&modestbranding=1`;
-  if (v.platform === "tiktok") return `https://www.tiktok.com/player/v1/${v.videoId}?autoplay=${a}&music_info=1&description=1&rel=0`;
+  if (v.platform === "tiktok") return `https://www.tiktok.com/player/v1/${v.videoId}?autoplay=${a}&music_info=1&description=1&rel=0&muted=${opts.muted ? 1 : 0}`;
   return `https://www.instagram.com/reel/${v.videoId}/embed`;
 }
 

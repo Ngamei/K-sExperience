@@ -27,16 +27,23 @@ test("place page shows its own videos", async ({ page }) => {
   await expect(panel.locator('[data-platform="tiktok"]')).toHaveCount(1);
 });
 
-test("Watch feed: starts on tap, one player at a time, place bar opens the restaurant", async ({ page }) => {
+test("Inspo: full screen (no app header or tab bar), transparent icon menu, starts on tap, arrow opens the place", async ({ page }) => {
   const hits: string[] = [];
   await stubPlayers(page, hits);
-  await page.goto("/watch/?v=yt-nvjRGbZypGM");
+  await page.goto("/inspo/?v=yt-nvjRGbZypGM");
+  await expect(page.locator("header")).toHaveCount(0); // D146: no app header
+  await expect(page.getByTestId("inspo-nav")).toBeVisible();
+  await expect(page.getByTestId("inspo-tab-inspo")).toHaveAttribute("aria-current", "page");
+  await expect(page.getByTestId("inspo-tab-catalogue")).toHaveAttribute("aria-label", "Food Catalogue"); // icon only, named for screen readers
+  await expect(page.getByTestId("inspo-nav")).not.toContainText("Catalogue");
   const first = page.getByTestId("watch-slide").first();
   await expect(first).toHaveAttribute("data-video", "yt-nvjRGbZypGM");
   await expect(page.getByTestId("watch-frame")).toHaveCount(0);
+  expect(hits).toHaveLength(0);
   await first.getByTestId("watch-start").click();
-  await expect(page.getByTestId("watch-frame")).toHaveCount(1);
   await expect(page.getByTestId("watch-frame")).toHaveAttribute("src", /mute=1/);
+  await page.getByTestId("inspo-sound").click();
+  await expect(page.getByTestId("watch-frame")).toHaveAttribute("src", /mute=0/);
   await expect(first.getByTestId("watch-place")).toHaveAttribute("href", "/places/banh-mi-huynh-hoa/");
   await first.getByTestId("watch-place").click();
   await expect(page).toHaveURL(/\/places\/banh-mi-huynh-hoa\/$/);
