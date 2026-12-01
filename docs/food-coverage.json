@@ -10,13 +10,13 @@
   },
   "rules": "distinct non-sample venues inside the HCMC boundary with a public link (status ≠ candidate, ≠ temporarily-unavailable); buckets 0 · 1-4 · 5+",
   "reconciliation": {
-    "dishes": 181,
-    "bucketSum": 181,
-    "dishesWithVenue": 120,
-    "realVenues": 787,
+    "dishes": 188,
+    "bucketSum": 188,
+    "dishesWithVenue": 127,
+    "realVenues": 897,
     "realVenuesOutsideHcmc": 0,
-    "venuesWithAtLeastOneDish": 787,
-    "publicRealLinks": 799,
+    "venuesWithAtLeastOneDish": 897,
+    "publicRealLinks": 919,
     "candidateLinksExcluded": 0,
     "sampleLinksExcluded": 0,
     "temporarilyUnavailableLinksExcluded": 0,
@@ -24,8 +24,8 @@
   },
   "buckets": {
     "0": 61,
-    "1-4": 74,
-    "5+": 46
+    "1-4": 78,
+    "5+": 49
   },
   "scouting": [
     {
@@ -81,7 +81,7 @@
         {
           "id": "com-tam-sai-gon",
           "nameVi": "Cơm tấm Sài Gòn",
-          "citywideVenues": 64,
+          "citywideVenues": 65,
           "lunch": true,
           "prominence": 1
         },
@@ -196,7 +196,7 @@
         {
           "id": "com-tam-sai-gon",
           "nameVi": "Cơm tấm Sài Gòn",
-          "citywideVenues": 64,
+          "citywideVenues": 65,
           "lunch": true,
           "prominence": 1
         },
@@ -264,7 +264,7 @@
       "formerDistrict": "Quận 1",
       "researchOwner": "claude-code (CC-CBDFOOD-001)",
       "overlapsGptFood001": false,
-      "dishesWithVenueInArea": 27,
+      "dishesWithVenueInArea": 28,
       "topDishesToScout": [
         {
           "id": "banh-da-cua-hai-phong",
@@ -379,7 +379,7 @@
       "formerDistrict": "Quận 7",
       "researchOwner": "claude-code (proposed CC-PMHFOOD-001)",
       "overlapsGptFood001": false,
-      "dishesWithVenueInArea": 22,
+      "dishesWithVenueInArea": 23,
       "topDishesToScout": [
         {
           "id": "hu-tieu-my-tho",
@@ -605,8 +605,8 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": true,
-      "venues": 32,
-      "venuesIncludingTemporarilyUnavailable": 32,
+      "venues": 33,
+      "venuesIncludingTemporarilyUnavailable": 33,
       "bucket": "5+",
       "pricedVenues": 1,
       "byArea": {
@@ -1793,8 +1793,8 @@
       "dishType": "bread",
       "prominence": 3,
       "lunch": true,
-      "venues": 7,
-      "venuesIncludingTemporarilyUnavailable": 7,
+      "venues": 8,
+      "venuesIncludingTemporarilyUnavailable": 8,
       "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
@@ -2297,8 +2297,8 @@
       "dishType": "rice",
       "prominence": 1,
       "lunch": true,
-      "venues": 64,
-      "venuesIncludingTemporarilyUnavailable": 64,
+      "venues": 65,
+      "venuesIncludingTemporarilyUnavailable": 65,
       "bucket": "5+",
       "pricedVenues": 6,
       "byArea": {
@@ -2315,8 +2315,8 @@
       "dishType": "noodle-soup",
       "prominence": 2,
       "lunch": true,
-      "venues": 15,
-      "venuesIncludingTemporarilyUnavailable": 15,
+      "venues": 16,
+      "venuesIncludingTemporarilyUnavailable": 16,
       "bucket": "5+",
       "pricedVenues": 5,
       "byArea": {
@@ -2999,8 +2999,8 @@
       "dishType": "noodle-soup",
       "prominence": 3,
       "lunch": false,
-      "venues": 5,
-      "venuesIncludingTemporarilyUnavailable": 5,
+      "venues": 7,
+      "venuesIncludingTemporarilyUnavailable": 7,
       "bucket": "5+",
       "pricedVenues": 0,
       "byArea": {
@@ -3739,6 +3739,132 @@
       "lunch": false,
       "venues": 1,
       "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "banh-canh-cua",
+      "nameVi": "Bánh canh cua",
+      "nameEn": "Crab thick-noodle soup",
+      "dishType": "noodle-soup",
+      "prominence": 3,
+      "lunch": false,
+      "venues": 74,
+      "venuesIncludingTemporarilyUnavailable": 74,
+      "bucket": "5+",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 4,
+        "phu-my-hung": 2
+      }
+    },
+    {
+      "id": "com-chay",
+      "nameVi": "Cơm chay",
+      "nameEn": "Vegetarian rice plate",
+      "dishType": "rice",
+      "prominence": 3,
+      "lunch": false,
+      "venues": 25,
+      "venuesIncludingTemporarilyUnavailable": 25,
+      "bucket": "5+",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "lau-nam-chay",
+      "nameVi": "Lẩu nấm chay",
+      "nameEn": "Vegetarian mushroom hotpot",
+      "dishType": "hotpot",
+      "prominence": 3,
+      "lunch": false,
+      "venues": 7,
+      "venuesIncludingTemporarilyUnavailable": 7,
+      "bucket": "5+",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "banh-xeo-chay",
+      "nameVi": "Bánh xèo chay",
+      "nameEn": "Vegetarian sizzling crêpe",
+      "dishType": "banh",
+      "prominence": 3,
+      "lunch": false,
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "goi-cuon-chay",
+      "nameVi": "Gỏi cuốn chay",
+      "nameEn": "Vegetarian fresh spring rolls",
+      "dishType": "rolls",
+      "prominence": 3,
+      "lunch": false,
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "com-tam-chay",
+      "nameVi": "Cơm tấm chay",
+      "nameEn": "Vegetarian broken rice",
+      "dishType": "rice",
+      "prominence": 3,
+      "lunch": false,
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "hu-tieu-chay",
+      "nameVi": "Hủ tiếu chay",
+      "nameEn": "Vegetarian clear noodle soup",
+      "dishType": "noodle-soup",
+      "prominence": 3,
+      "lunch": false,
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
       "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {

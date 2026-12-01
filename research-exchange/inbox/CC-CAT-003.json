@@ -1,0 +1,133 @@
+{
+  "batchId": "CC-CAT-003",
+  "experience": "food",
+  "kind": "catalogue",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-01",
+  "method": "PO request (2026-12-01): enrich vegetarian (chay) dishes. New dishes are taken from Vietnamese Wikipedia 'Ẩm thực chay', whose list of common Vietnamese chay dishes names phở chay, hủ tíu chay, bún riêu chay, lẩu nấm, bánh xèo chay, gỏi cuốn chay, cơm tấm chay…; Cơm chay (the everyday rice plate of chay eateries) is additionally named by toplist.vn's cơm chay list for Bình Dương (part of HCMC since 2025) Only dishes that HCMC venue sources in CC-FOOD-015 also name are added. Dietary tag is 'vegetarian', not 'vegan': Vietnamese chay food is plant-based Buddhist cooking and usually egg- and dairy-free, but no source confirms that per dish or per venue. Chay variants of a dish family are separate dishes linked by family. Origin = association with HCMC (where the venues are), not a birthplace claim. Ingredients only as the sources name them; spice level, meal times and prices omitted.",
+  "dishes": [
+    {
+      "nameVi": "Cơm chay",
+      "nameEn": "Vegetarian rice plate",
+      "category": "savory",
+      "dishType": "rice",
+      "origins": "~Hồ Chí Minh",
+      "ingredients": "rice; tofu; mushrooms; vegetables",
+      "dietary": "vegetarian",
+      "descriptionVi": "Cơm ăn với các món chay — đậu hũ, nấm, rau củ, món giả mặn — món quen của các quán chay Sài Gòn, nhất là ngày rằm, mùng một.",
+      "descriptionEn": "Rice served with plant-based dishes — tofu, mushrooms, vegetables and mock meats — the everyday plate of Saigon's vegetarian (chay) eateries.",
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "Top 11 Quán cơm chay ngon nhất tại Bình Dương — toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verificationStatus": "pending-review"
+    },
+    {
+      "nameVi": "Lẩu nấm chay",
+      "nameEn": "Vegetarian mushroom hotpot",
+      "category": "savory",
+      "dishType": "hotpot",
+      "origins": "~Hồ Chí Minh",
+      "ingredients": "mushrooms; vegetable broth; vegetables; tofu",
+      "taste": "umami; light",
+      "dietary": "vegetarian",
+      "descriptionVi": "Lẩu nước dùng rau củ với nhiều loại nấm, đậu hũ và rau, món chính của nhiều nhà hàng chay.",
+      "descriptionEn": "A vegetable-broth hotpot loaded with mushrooms, tofu and greens — a centrepiece at many vegetarian restaurants.",
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verificationStatus": "pending-review"
+    },
+    {
+      "nameVi": "Bánh xèo chay",
+      "nameEn": "Vegetarian sizzling crêpe",
+      "category": "savory",
+      "dishType": "banh",
+      "family": "banh-xeo",
+      "origins": "~Hồ Chí Minh",
+      "ingredients": "rice flour batter; turmeric; mushrooms; tofu; bean sprouts",
+      "dietary": "vegetarian",
+      "descriptionVi": "Bánh xèo phiên bản chay, nhân nấm, đậu hũ và giá thay cho tôm thịt.",
+      "descriptionEn": "The vegetarian take on bánh xèo, filled with mushrooms, tofu and bean sprouts instead of shrimp and pork.",
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verificationStatus": "pending-review"
+    },
+    {
+      "nameVi": "Gỏi cuốn chay",
+      "nameEn": "Vegetarian fresh spring rolls",
+      "category": "savory",
+      "dishType": "rolls",
+      "origins": "~Hồ Chí Minh",
+      "ingredients": "rice paper; rice vermicelli; tofu; herbs; lettuce",
+      "taste": "fresh; herbal",
+      "dietary": "vegetarian",
+      "descriptionVi": "Gỏi cuốn nhân đậu hũ, bún và rau thơm, chấm tương — phiên bản chay của gỏi cuốn.",
+      "descriptionEn": "Fresh rice-paper rolls with tofu, vermicelli and herbs, dipped in bean sauce — the vegetarian version of gỏi cuốn.",
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verificationStatus": "pending-review"
+    },
+    {
+      "nameVi": "Cơm tấm chay",
+      "nameEn": "Vegetarian broken rice",
+      "category": "savory",
+      "dishType": "rice",
+      "origins": "~Hồ Chí Minh",
+      "ingredients": "broken rice; tofu; mock meat; pickled vegetables",
+      "dietary": "vegetarian",
+      "descriptionVi": "Cơm tấm phiên bản chay, ăn với sườn, bì, chả làm từ đậu hũ và nấm.",
+      "descriptionEn": "The vegetarian take on Saigon's broken-rice plate, with 'ribs', shredded 'skin' and 'egg meatloaf' made from tofu and mushrooms.",
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verificationStatus": "pending-review"
+    },
+    {
+      "nameVi": "Hủ tiếu chay",
+      "nameEn": "Vegetarian clear noodle soup",
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "family": "hu-tieu",
+      "origins": "~Hồ Chí Minh",
+      "ingredients": "rice noodles; vegetable broth; tofu; mushrooms",
+      "dietary": "vegetarian",
+      "descriptionVi": "Hủ tiếu nước dùng rau củ ngọt thanh với đậu hũ, nấm.",
+      "descriptionEn": "Clear rice-noodle soup in a sweet vegetable broth with tofu and mushrooms.",
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verificationStatus": "pending-review"
+    }
+  ]
+}

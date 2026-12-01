@@ -1,0 +1,2099 @@
+{
+  "batchId": "CC-FOOD-015",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-01",
+  "method": "PO request (2026-12-01): enrich vegetarian (chay) venues and dishes. toplist.vn HCMC vegetarian lists (quán chay / nhà hàng chay / buffet chay / cơm chay, city-wide and per former district, plus Bình Dương and Vũng Tàu; robots.txt allows crawling; <= 1 request / 1.5 s). A venue is linked to a chay dish only when its entry names that dish (phở chay, bún riêu chay, bánh mì chay, hủ tiếu chay, cơm tấm chay, gỏi cuốn chay, bánh xèo chay, lẩu nấm, cơm chay) or, for cơm chay, when the list itself is a cơm chay list. Venues described only as 'món chay' with no named dish are left out (no dish to link). Multi-branch addresses and addresses without a house number + street are skipped, never guessed. Hours only for one same-day range. No prices, phones or photos. Dietary claims stay at dish level ('vegetarian'); no venue is labelled vegan unless its own name says so. Status: source-listed — not yet verified on site.",
+  "venues": [
+    {
+      "name": "Cơm Chay Ngọc Ý",
+      "address": "117 Điện Biên Phủ",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-quan-binh-thanh-tp-hcm-55166.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-quan-binh-thanh-tp-hcm-55166.htm",
+          "evidence": "toplist.vn list “Top 8 Nhà hàng buffet chay ngon nhất Quận Bình Thạnh, TP. HCM” includes “Cơm Chay Ngọc Ý” at 117 Điện Biên Phủ, Quận Bình Thạnh, Thành phố Hồ Chí Minh. Entry text: “Cơm Chay Ngọc Ý”."
+        }
+      ],
+      "note": "Source address: 117 Điện Biên Phủ, Quận Bình Thạnh, Thành phố Hồ Chí Minh · Source hours: 06:00 - 20:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm Chay Thiện Tâm 2",
+      "address": "180 Ung Văn Khiêm",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-quan-binh-thanh-tp-hcm-55166.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-quan-binh-thanh-tp-hcm-55166.htm",
+          "evidence": "toplist.vn list “Top 8 Nhà hàng buffet chay ngon nhất Quận Bình Thạnh, TP. HCM” includes “Cơm Chay Thiện Tâm 2” at 180 Ung Văn Khiêm, Quận Bình Thạnh, Thành phố Hồ Chí Minh. Entry text: “Cơm Chay Thiện Tâm 2”."
+        }
+      ],
+      "note": "Source address: 180 Ung Văn Khiêm, Quận Bình Thạnh, Thành phố Hồ Chí Minh · Source hours: 08:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm chay An Nhiên",
+      "address": "673 Xô Viết Nghệ Tĩnh",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-quan-binh-thanh-tp-hcm-55166.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-rieu-chay",
+          "url": "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-quan-binh-thanh-tp-hcm-55166.htm",
+          "evidence": "toplist.vn list “Top 8 Nhà hàng buffet chay ngon nhất Quận Bình Thạnh, TP. HCM” includes “Cơm chay An Nhiên” at 673 Xô Viết Nghệ Tĩnh, Phường 26, Quận Bình Thạnh, Thành phố Hồ Chí Minh. Entry text: “ên cạnh các món cơm với đồ chay xào đơn giản khi tại Cơm chay An Nhiên còn phục vụ thêm các món như bún riêu chay, phở cuốn tươi, mì udon chay để khách hàng đổi khẩu vị”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-quan-binh-thanh-tp-hcm-55166.htm",
+          "evidence": "toplist.vn list “Top 8 Nhà hàng buffet chay ngon nhất Quận Bình Thạnh, TP. HCM” includes “Cơm chay An Nhiên” at 673 Xô Viết Nghệ Tĩnh, Phường 26, Quận Bình Thạnh, Thành phố Hồ Chí Minh. Entry text: “Cơm chay An Nhiên”."
+        }
+      ],
+      "note": "Source address: 673 Xô Viết Nghệ Tĩnh, Phường 26, Quận Bình Thạnh, Thành phố Hồ Chí Minh · Source hours: 08:30–21:00 Chỉ đường Cơm chay An Nhiên Cơm chay An Nhiên Cuối tuần cũng là dịp để cơ thể nghỉ xả hơi sau một tuần tất bật với công việc, vì vậy lựa chọn những địa chỉ phục vụ buffet chay là lựa chọn phù hợp để thoải mái thưởng thức ẩm thực. Ngoài ra, có thể cảm nhận và thả hồn theo không gian thanh tịnh, để tâm trạng thoải mái hơn sau một thời gian dài bận rộn với công việc. Vì vậy, trên đây là những địa điểm vô cùng thích hợp không chỉ cho những tín đồ Phật tử mà còn cho tất cả mọi người."
+    },
+    {
+      "name": "Chay Viên Dung",
+      "address": "14 Đặng Văn Bi",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-thanh-pho-thu-duc-tp-hcm-55306.htm",
+        "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/nha-hang-buffet-chay-ngon-nhat-thanh-pho-thu-duc-tp-hcm-55306.htm",
+          "evidence": "toplist.vn list “Top 6 Nhà hàng buffet chay ngon nhất Thành phố Thủ Đức, TP. HCM” includes “Chay Viên Dung” at 14 Đặng Văn Bi, Thủ Đức, TP. HCM. Entry text: “Viên Dung có nhiều loại lẩu chay để phục vụ thực khách nào là lẩu Hoa đồng nội, lẩu Thái, lẩu chao, lẩu nấm thập cẩm, lẩu nấm Miso, lẩu mắm, lẩu thập bảo,”."
+        },
+        {
+          "dishId": "banh-xeo-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm",
+          "evidence": "toplist.vn list “Top 12 Quán ăn chay ngon nhất Thủ Đức, TP. HCM” includes “Chay Viên Dung” at 14 Đặng Văn Bi, TP. Thủ Đức, TP. HCM. Entry text: “a, Viên Dung còn có các món chay hấp dẫn khác như: cơm hấp lá sen, đậu hủ chiên giòn, gỏi nấm, bánh xèo chay cho bạn tha hồ thưởng thức”."
+        }
+      ],
+      "note": "Source address: 14 Đặng Văn Bi, Thủ Đức, TP. HCM"
+    },
+    {
+      "name": "Phương Mai Chay Quán",
+      "address": "86F Võ Thị Sáu",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/nha-hang-chay-duoc-yeu-thich-nhat-tai-sai-gon-11301.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/nha-hang-chay-duoc-yeu-thich-nhat-tai-sai-gon-11301.htm",
+          "evidence": "toplist.vn list “Top 17 Nhà hàng chay được yêu thích nhất tại Sài Gòn” includes “Phương Mai Chay Quán” at 86F Võ Thị Sáu, Quận 1, TP. HCM. Entry text: “chay thơm ngon, tốt cho sức khỏe, được thực khách yêu thích như: cơm lá dứa, cơm hạt sen, gỏi nấm, lẩu nấm,”."
+        }
+      ],
+      "note": "Source address: 86F Võ Thị Sáu, Quận 1, TP. HCM · Source hours: 09:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Nhà Hàng Chay Bếp Xanh An Duyên",
+      "address": "10 Nguyễn Tri Phương",
+      "district": "Quận 5",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/nha-hang-chay-duoc-yeu-thich-nhat-tai-sai-gon-11301.htm",
+        "https://toplist.vn/top-list/quan-chay-ngon-noi-tieng-nhat-o-thanh-pho-ho-chi-minh-8272.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/nha-hang-chay-duoc-yeu-thich-nhat-tai-sai-gon-11301.htm",
+          "evidence": "toplist.vn list “Top 17 Nhà hàng chay được yêu thích nhất tại Sài Gòn” includes “Nhà Hàng Chay Bếp Xanh An Duyên” at 10 Nguyễn Tri Phương, Quận 5, TP. HCM. Entry text: “ửi gắm sức khỏe qua những món ăn mát lành, bổ dưỡng, có khi là thông điệp cho tâm hồn với những bữa cơm chay giúp tâm thanh tịnh… Trên hết là sự ân cần, chu đáo và lòng biết ơn thực khách”."
+        }
+      ],
+      "note": "Source address: 10 Nguyễn Tri Phương, Quận 5, TP. HCM · Source hours: 10:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Veggie Saigon",
+      "address": "35 Nguyễn Văn Tráng",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/nha-hang-mon-chay-ngon-nhat-o-sai-gon-10631.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "goi-cuon-chay",
+          "url": "https://toplist.vn/top-list/nha-hang-mon-chay-ngon-nhat-o-sai-gon-10631.htm",
+          "evidence": "toplist.vn list “Top 13 Nhà hàng món chay ngon nhất ở Sài Gòn” includes “Veggie Saigon” at 35 Nguyễn Văn Tráng, Quận 1, TP. HCM. Entry text: “ạng với các món ăn trong đó bao gồm: Thịt chay kho, rau củ xào nấm, đậu hủ kho sả ớt, canh khổ qua, gỏi cuốn chay,… Những món ăn chay nhưng thực khách sẽ thấy hương vị ngon không kém món ăn mặn”."
+        }
+      ],
+      "note": "Source address: 35 Nguyễn Văn Tráng, Quận 1, TP. HCM · Source hours: 08:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm chay Hương Trần",
+      "address": "266 Lê Hồng Phong",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/nha-hang-quan-an-chay-ngon-nhat-tai-vung-tau-32853.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/nha-hang-quan-an-chay-ngon-nhat-tai-vung-tau-32853.htm",
+          "evidence": "toplist.vn list “Top 6 Nhà hàng, quán ăn chay ngon nhất tại Vũng Tàu.” includes “Cơm chay Hương Trần” at 266 Lê Hồng Phong, Phường 4, TP. Vũng Tàu. Entry text: “Cơm chay Hương Trần”."
+        }
+      ],
+      "note": "Source address: 266 Lê Hồng Phong, Phường 4, TP. Vũng Tàu · Former area: Vũng Tàu"
+    },
+    {
+      "name": "Ẩm Thực Chay Bát Nhã",
+      "address": "113 Đào Duy Từ",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-10-tp-hcm-38595.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-10-tp-hcm-38595.htm",
+          "evidence": "toplist.vn list “Top 11 Quán ăn chay ngon nhất Quận 10, TP. HCM” includes “Ẩm Thực Chay Bát Nhã” at 113 Đào Duy Từ, Quận 10, TP. HCM. Entry text: “Nếu bạn là người theo đạo hay ưa thích văn hóa Phật giáo thì đây chắc chắn sẽ là quán cơm chay quận 10 mà bạn cần thử một lần”."
+        }
+      ],
+      "note": "Source address: 113 Đào Duy Từ, Quận 10, TP. HCM · Source hours: 06:00 – 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Nhà Hàng Chay Sân Mây",
+      "address": "771 Lê Hồng Phong",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-10-tp-hcm-38595.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-10-tp-hcm-38595.htm",
+          "evidence": "toplist.vn list “Top 11 Quán ăn chay ngon nhất Quận 10, TP. HCM” includes “Nhà Hàng Chay Sân Mây” at 771 Lê Hồng Phong, Quận 10, TP. HCM. Entry text: “ghĩa với việc đây là những món ăn được các thực khách ưu dùng, chẳng hạn như Lagim Luộc Chấm Ba Vị, Lẩu Nấm Sân Mây, hay Nấm Đùi Gà Cơm Dừa, Bánh Mì Pate có vị béo bùi bắt vị, Bún Bò Huế”."
+        }
+      ],
+      "note": "Source address: 771 Lê Hồng Phong, Quận 10, TP. HCM · Source hours: 07:30 - 22:00",
+      "openingHours": {
+        "mon": [
+          [
+            "07:30",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:30",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:30",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:30",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:30",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:30",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:30",
+            "22:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Quán Chay Diệu Lan",
+      "address": "11A Hoà Hưng",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-10-tp-hcm-38595.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-10-tp-hcm-38595.htm",
+          "evidence": "toplist.vn list “Top 11 Quán ăn chay ngon nhất Quận 10, TP. HCM” includes “Quán Chay Diệu Lan” at 11A Hoà Hưng, Quận 10, TP. HCM. Entry text: “Quán Chay Diệu Lan tuy chỉ là một quán cơm chay bình dân nhưng được rất nhiều người ủng hộ”."
+        }
+      ],
+      "note": "Source address: 11A Hoà Hưng, Quận 10, TP. HCM · Source hours: 06:30 – 20:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Quán Chay Tuệ Tâm",
+      "address": "40 Đường 46",
+      "district": "Quận 4",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-4-tp-hcm-38593.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-4-tp-hcm-38593.htm",
+          "evidence": "toplist.vn list “Top 13 Quán ăn chay ngon nhất Quận 4, TP. HCM” includes “Quán Chay Tuệ Tâm” at 40 Đường 46, Quận 4, TP. HCM. Entry text: “n từ các loại nguyên liệu này như: nộm bào ngư, súp nấm, bào ngư hấp sả, Lục Hỷ Ngư, bào ngư cà ri, lẩu nấm, đậu hũ cốm, đậu hũ non chà bông, đậu hũ um, hỷ lương nướng, đậu hũ sốt chao,…”."
+        }
+      ],
+      "note": "Source address: 40 Đường 46, Quận 4, TP. HCM · Source hours: 09:00 - 14:30",
+      "openingHours": {
+        "mon": [
+          [
+            "09:00",
+            "14:30"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "14:30"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "14:30"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "14:30"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "14:30"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "14:30"
+          ]
+        ],
+        "sun": [
+          [
+            "09:00",
+            "14:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm Chay Nhân Tâm",
+      "address": "65 Tôn Đản",
+      "district": "Quận 4",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-4-tp-hcm-38593.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-4-tp-hcm-38593.htm",
+          "evidence": "toplist.vn list “Top 13 Quán ăn chay ngon nhất Quận 4, TP. HCM” includes “Cơm Chay Nhân Tâm” at 65 Tôn Đản, Quận 4, TP. HCM. Entry text: “Cơm Chay Nhân Tâm”."
+        }
+      ],
+      "note": "Source address: 65 Tôn Đản, Quận 4, TP. HCM · Source hours: 08:00 - 22:00",
+      "openingHours": {
+        "mon": [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm chay Nguyên Hậu",
+      "address": "322 Đoàn Văn Bơ",
+      "district": "Quận 4",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-4-tp-hcm-38593.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-4-tp-hcm-38593.htm",
+          "evidence": "toplist.vn list “Top 13 Quán ăn chay ngon nhất Quận 4, TP. HCM” includes “Cơm chay Nguyên Hậu” at 322 Đoàn Văn Bơ, Quận 4, TP. HCM. Entry text: “Cơm chay Nguyên Hậu”."
+        }
+      ],
+      "note": "Source address: 322 Đoàn Văn Bơ, Quận 4, TP. HCM · Source hours: 06:30 - 20:30",
+      "openingHours": {
+        "mon": [
+          [
+            "06:30",
+            "20:30"
+          ]
+        ],
+        "tue": [
+          [
+            "06:30",
+            "20:30"
+          ]
+        ],
+        "wed": [
+          [
+            "06:30",
+            "20:30"
+          ]
+        ],
+        "thu": [
+          [
+            "06:30",
+            "20:30"
+          ]
+        ],
+        "fri": [
+          [
+            "06:30",
+            "20:30"
+          ]
+        ],
+        "sat": [
+          [
+            "06:30",
+            "20:30"
+          ]
+        ],
+        "sun": [
+          [
+            "06:30",
+            "20:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm Chay Minh Lộc",
+      "address": "31B Tôn Thất Thuyết",
+      "district": "Quận 4",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-4-tp-hcm-38593.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-quan-4-tp-hcm-38593.htm",
+          "evidence": "toplist.vn list “Top 13 Quán ăn chay ngon nhất Quận 4, TP. HCM” includes “Cơm Chay Minh Lộc” at 31B Tôn Thất Thuyết, Quận 4, TP. HCM. Entry text: “Cơm Chay Minh Lộc”."
+        }
+      ],
+      "note": "Source address: 31B Tôn Thất Thuyết, Quận 4, TP. HCM"
+    },
+    {
+      "name": "Bongensai Vegetarian and Tea",
+      "address": "49 Nguyễn Đăng Giai",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm",
+          "evidence": "toplist.vn list “Top 12 Nhà hàng, quán ăn chay ngon nhất tại Quận 2, TP. HCM” includes “Bongensai Vegetarian and Tea” at 49 Nguyễn Đăng Giai, Quận 2, TP. HCM. Entry text: “hẹ đậu hũ, thực đơn nhà hàng còn gây ấn tượng bởi 7 món lẩu chay độc đáo, gồm: lẩu chao khoai môn, lẩu nấm, lẩu sen, lẩu thái, lẩu khổ qua, lẩu kim chi, lẩu cháo và còn rất nhiều món ăn”."
+        }
+      ],
+      "note": "Source address: 49 Nguyễn Đăng Giai, Quận 2, TP. HCM"
+    },
+    {
+      "name": "Cơm chay Thanh Trai",
+      "address": "479 Nguyễn Thị Định",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "pho-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm",
+          "evidence": "toplist.vn list “Top 12 Nhà hàng, quán ăn chay ngon nhất tại Quận 2, TP. HCM” includes “Cơm chay Thanh Trai” at 479 Nguyễn Thị Định, Quận 2, TP. Thủ Đức, TP. HCM. Entry text: “Nhà hàng có nhiều món ăn đặc sản, bao gồm các món: Bánh xèo chay, bún chả giò, phở chay, gà xối mỡ, bánh cuốn chay, gỏi thịt chay, bánh bèo chay, chè chuối, bột chiên,”."
+        },
+        {
+          "dishId": "banh-mi-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm",
+          "evidence": "toplist.vn list “Top 12 Nhà hàng, quán ăn chay ngon nhất tại Quận 2, TP. HCM” includes “Cơm chay Thanh Trai” at 479 Nguyễn Thị Định, Quận 2, TP. Thủ Đức, TP. HCM. Entry text: “, phở chay, gà xối mỡ, bánh cuốn chay, gỏi thịt chay, bánh bèo chay, chè chuối, bột chiên, xôi xéo, bánh mì chay, canh củ cải chay và cơm chay”."
+        },
+        {
+          "dishId": "banh-xeo-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm",
+          "evidence": "toplist.vn list “Top 12 Nhà hàng, quán ăn chay ngon nhất tại Quận 2, TP. HCM” includes “Cơm chay Thanh Trai” at 479 Nguyễn Thị Định, Quận 2, TP. Thủ Đức, TP. HCM. Entry text: “Nhà hàng có nhiều món ăn đặc sản, bao gồm các món: Bánh xèo chay, bún chả giò, phở chay, gà xối mỡ, bánh cuốn chay, gỏi thịt chay, bánh bèo chay”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm",
+          "evidence": "toplist.vn list “Top 12 Nhà hàng, quán ăn chay ngon nhất tại Quận 2, TP. HCM” includes “Cơm chay Thanh Trai” at 479 Nguyễn Thị Định, Quận 2, TP. Thủ Đức, TP. HCM. Entry text: “Cơm chay Thanh Trai”."
+        }
+      ],
+      "note": "Source address: 479 Nguyễn Thị Định, Quận 2, TP. Thủ Đức, TP. HCM · Source hours: 08:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm chay Diệu Giác",
+      "address": "177 Trần Não",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-2-tp-hcm-38606.htm",
+          "evidence": "toplist.vn list “Top 12 Nhà hàng, quán ăn chay ngon nhất tại Quận 2, TP. HCM” includes “Cơm chay Diệu Giác” at 177 Trần Não, Quận 2, TP. HCM. Entry text: “Cơm chay Diệu Giác”."
+        }
+      ],
+      "note": "Source address: 177 Trần Não, Quận 2, TP. HCM · Source hours: 08:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm Chay Tịnh Độ",
+      "address": "140 Võ Duy Ninh",
+      "district": "Bình Thạnh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-binh-thanh-tp-hcm-38605.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-nhat-tai-quan-binh-thanh-tp-hcm-38605.htm",
+          "evidence": "toplist.vn list “Top 11 Quán ăn chay ngon nhất tại Quận Bình Thạnh, TP. HCM” includes “Cơm Chay Tịnh Độ” at 140 Võ Duy Ninh, Quận Bình Thạnh, TP. HCM. Entry text: “Cơm Chay Tịnh Độ”."
+        }
+      ],
+      "note": "Source address: 140 Võ Duy Ninh, Quận Bình Thạnh, TP. HCM · Source hours: 06:00 - 21:30",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:30"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:30"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Nhà hàng Chay An Nhiên",
+      "address": "126 Nguyễn Văn Thủ",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-noi-tieng-tai-quan-1-tp-hcm-30328.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-noi-tieng-tai-quan-1-tp-hcm-30328.htm",
+          "evidence": "toplist.vn list “Top 8 Quán ăn chay ngon nổi tiếng tại Quận 1, TP. HCM” includes “Nhà hàng Chay An Nhiên” at 126 Nguyễn Văn Thủ, Quận 1, TP. HCM. Entry text: “21 Mua ngay Chỉ đường Gọi điện Đánh giá Google Món ăn tại nhà hàng chay An Nhiên ngon, đặc biệt là lẩu nấm, trang trí đẹp, nêm nếm gia vị rất vừa miệng”."
+        }
+      ],
+      "note": "Source address: 126 Nguyễn Văn Thủ, Quận 1, TP. HCM · Source hours: 09:30 - 21:30",
+      "openingHours": {
+        "mon": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "sat": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ],
+        "sun": [
+          [
+            "09:30",
+            "21:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Lẩu chay Tâm Diệu",
+      "address": "76 Đường 16",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm",
+          "evidence": "toplist.vn list “Top 12 Quán ăn chay ngon nhất Thủ Đức, TP. HCM” includes “Lẩu chay Tâm Diệu” at 76 Đường 16, TP. Thủ Đức, TP. HCM. Entry text: “Tại đây, bạn sẽ được phục vụ các món từ lẩu như: Lẩu thái, Lẩu nấm, Lẩu khổ qua,”."
+        }
+      ],
+      "note": "Source address: 76 Đường 16, TP. Thủ Đức, TP. HCM"
+    },
+    {
+      "name": "Chay Kỳ Duyên",
+      "address": "120 Tô Ngọc Vân",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm",
+          "evidence": "toplist.vn list “Top 12 Quán ăn chay ngon nhất Thủ Đức, TP. HCM” includes “Chay Kỳ Duyên” at 120 Tô Ngọc Vân, TP. Thủ Đức, TP. HCM. Entry text: “Từ lâu Quán Cơm Chay Kỳ Duyên đã là quán chay quen thuộc được rất nhiều thực khách tận hưởng sự than”."
+        }
+      ],
+      "note": "Source address: 120 Tô Ngọc Vân, TP. Thủ Đức, TP. HCM · Source hours: 10:00 – 19:00",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Quán chay Tiên Xuân",
+      "address": "36 Đường Số 16",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-rieu-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm",
+          "evidence": "toplist.vn list “Top 12 Quán ăn chay ngon nhất Thủ Đức, TP. HCM” includes “Quán chay Tiên Xuân” at 36 Đường Số 16, TP. Thủ Đức, TP. HCM. Entry text: “Nếu tới quán, bạn nên thử bún riêu chay”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-an-chay-ngon-quan-thu-duc-tp-hcm-32434.htm",
+          "evidence": "toplist.vn list “Top 12 Quán ăn chay ngon nhất Thủ Đức, TP. HCM” includes “Quán chay Tiên Xuân” at 36 Đường Số 16, TP. Thủ Đức, TP. HCM. Entry text: “Được đánh giá là một trong những quán cơm chay ngon nhất và bình dân nhất ở quận Thủ Đức”."
+        }
+      ],
+      "note": "Source address: 36 Đường Số 16, TP. Thủ Đức, TP. HCM · Source hours: 06:30 - 20:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm Chay Minh Thiện - 504 Tô Ký",
+      "address": "504 Tô ký",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-12-tp-hcm-54537.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-12-tp-hcm-54537.htm",
+          "evidence": "toplist.vn list “Top 9 Quán chay ngon nhất Quận 12, TP. HCM” includes “Cơm Chay Minh Thiện - 504 Tô Ký” at 504 Tô ký, Quận 12, TP. HCM. Entry text: “Cơm Chay Minh Thiện - 504 Tô Ký”."
+        }
+      ],
+      "note": "Source address: 504 Tô ký, Quận 12, TP. HCM"
+    },
+    {
+      "name": "Cơm Chay Thiện Nhẫn",
+      "address": "63 Dương Thị Mười",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-12-tp-hcm-54537.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-12-tp-hcm-54537.htm",
+          "evidence": "toplist.vn list “Top 9 Quán chay ngon nhất Quận 12, TP. HCM” includes “Cơm Chay Thiện Nhẫn” at 63 Dương Thị Mười, Quận 12, TP. HCM. Entry text: “Cơm Chay Thiện Nhẫn”."
+        }
+      ],
+      "note": "Source address: 63 Dương Thị Mười, Quận 12, TP. HCM · Source hours: 06:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Quán Cơm Chay Thiên Nhiên 13000",
+      "address": "169 Nguyễn Thị Kiểu",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-12-tp-hcm-54537.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-12-tp-hcm-54537.htm",
+          "evidence": "toplist.vn list “Top 9 Quán chay ngon nhất Quận 12, TP. HCM” includes “Quán Cơm Chay Thiên Nhiên 13000” at 169 Nguyễn Thị Kiểu, Quận 12, TP. HCM. Entry text: “Quán Cơm Chay Thiên Nhiên 13000”."
+        }
+      ],
+      "note": "Source address: 169 Nguyễn Thị Kiểu, Quận 12, TP. HCM"
+    },
+    {
+      "name": "Quán cơm chay Cư Sĩ",
+      "address": "2797 QL1A",
+      "district": "Quận 12",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-12-tp-hcm-54537.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-12-tp-hcm-54537.htm",
+          "evidence": "toplist.vn list “Top 9 Quán chay ngon nhất Quận 12, TP. HCM” includes “Quán cơm chay Cư Sĩ” at 2797 QL1A, An Phú Đông, Quận 12, TP. HCM Số điện thoại: 0941 419 689 Giờ mở cửa: 07:00 - 21:00 Chỉ đường Gọi điện Đánh giá Google Quán cơm chay Cư Sĩ Quán cơm chay Cư Sĩ Ăn chay là một việc làm tốt, kể cả khi bạn không phải là một người ăn chay thì thỉnh thoảng một bữa ăn chay sẽ giúp bạn cân bằng dinh dưỡng trong cơ thể cũng như giúp tâm hồn bạn thêm thanh tịnh. Các địa điểm ăn chay trên nhận được nhiều phản hồi tốt, hy vọng giúp ích được bạn trong việc tìm kiếm quán ăn chay ngon tại Quận 12, TP. HCM.. Entry text: “Quán cơm chay Cư Sĩ”."
+        }
+      ],
+      "note": "Source address: 2797 QL1A, An Phú Đông, Quận 12, TP. HCM Số điện thoại: 0941 419 689 Giờ mở cửa: 07:00 - 21:00 Chỉ đường Gọi điện Đánh giá Google Quán cơm chay Cư Sĩ Quán cơm chay Cư Sĩ Ăn chay là một việc làm tốt, kể cả khi bạn không phải là một người ăn chay thì thỉnh thoảng một bữa ăn chay sẽ giúp bạn cân bằng dinh dưỡng trong cơ thể cũng như giúp tâm hồn bạn thêm thanh tịnh. Các địa điểm ăn chay trên nhận được nhiều phản hồi tốt, hy vọng giúp ích được bạn trong việc tìm kiếm quán ăn chay ngon tại Quận 12, TP. HCM. · Source hours: 07:00 - 21:00 Chỉ đường Gọi điện Đánh giá Google Quán cơm chay Cư Sĩ Quán cơm chay Cư Sĩ Ăn chay là một việc làm tốt, kể cả khi bạn không phải là một người ăn chay thì thỉnh thoảng một bữa ăn chay sẽ giúp bạn cân bằng dinh dưỡng trong cơ thể cũng như giúp tâm hồn bạn thêm thanh tịnh. Các địa điểm ăn chay trên nhận được nhiều phản hồi tốt, hy vọng giúp ích được bạn trong việc tìm kiếm quán ăn chay ngon tại Quận 12, TP. HCM."
+    },
+    {
+      "name": "Cơm tấm chay An Đông",
+      "address": "228 Hậu Giang",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-6-tp-hcm-54448.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-tam-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-6-tp-hcm-54448.htm",
+          "evidence": "toplist.vn list “Top 8 Quán chay ngon nhất Quận 6, TP. HCM” includes “Cơm tấm chay An Đông” at 228 Hậu Giang, Quận 6, TP. HCM. Entry text: “Cơm tấm chay An Đông”."
+        }
+      ],
+      "note": "Source address: 228 Hậu Giang, Quận 6, TP. HCM"
+    },
+    {
+      "name": "Quán chay Số 12",
+      "address": "12 Bình Tiên",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-6-tp-hcm-54448.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-6-tp-hcm-54448.htm",
+          "evidence": "toplist.vn list “Top 8 Quán chay ngon nhất Quận 6, TP. HCM” includes “Quán chay Số 12” at 12 Bình Tiên, Quận 6, TP. HCM. Entry text: “Nếu bạn là người theo đạo hay ưa thích văn hóa Phật giáo thì đây chắc chắn sẽ là quán cơm chay mà bạn cần thử một lần”."
+        }
+      ],
+      "note": "Source address: 12 Bình Tiên, Quận 6, TP. HCM"
+    },
+    {
+      "name": "Quán Chay Thảo",
+      "address": "30/11 Nguyễn Đình Chi",
+      "district": "Quận 6",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-6-tp-hcm-54448.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-6-tp-hcm-54448.htm",
+          "evidence": "toplist.vn list “Top 8 Quán chay ngon nhất Quận 6, TP. HCM” includes “Quán Chay Thảo” at 30/11 Nguyễn Đình Chi, Quận 6, TP. HCM. Entry text: “Điều mà nhiều người ghé Quán Chay Thảo ăn chay và ấn tượng tại quán cơm chay này là vừa ngoài chất lượng đồ ăn ngon ra thì còn là sự tiếp đãi của chủ quán v”."
+        }
+      ],
+      "note": "Source address: 30/11 Nguyễn Đình Chi, Quận 6, TP. HCM · Source hours: 07:00 - 22:00 Chỉ đường Gọi điện Mua ngay Đánh giá Google Quán Chay Thảo Quán Chay Thảo Trên đây là những quán chay hấp dẫn và thơm ngon mà Toplist muốn giới thiệu đến các cư dân của Quận 6. Hy vọng rằng các bạn đã có cho mình những sự lựa chọn cho các bữa ăn chay sắp tới. Chúc các bạn có những trải nghiệm thật thú vị tại nơi đây."
+    },
+    {
+      "name": "Quán Cơm Chay Hòa Hảo",
+      "address": "154 Phạm Hùng",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Quán Cơm Chay Hòa Hảo” at 154 Phạm Hùng, Quận 8, TP. HCM. Entry text: “lagim luộc thực đơn nhà hàng còn gây ấn tượng bởi 7 món lẩu chay độc đáo, gồm: lẩu chao khoai môn, lẩu nấm, lẩu sen, lẩu thái, lẩu khổ qua rừng, lẩu kim chi, lẩu cháo rau đắng”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Quán Cơm Chay Hòa Hảo” at 154 Phạm Hùng, Quận 8, TP. HCM. Entry text: “Quán Cơm Chay Hòa Hảo”."
+        }
+      ],
+      "note": "Source address: 154 Phạm Hùng, Quận 8, TP. HCM · Source hours: 06:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cơm Chay Diệu Hiền",
+      "address": "133 Bông Sao",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Cơm Chay Diệu Hiền” at 133 Bông Sao, Quận 8, TP. HCM. Entry text: “n từ các loại nguyên liệu này như: Nộm bào ngư, Súp nấm, Bào ngư hấp sả, Lục Hỷ Ngư, Bào ngư cà ri, Lẩu nấm, Đậu hũ cốm, Đậu hũ non chà bông, Đậu hũ um, Hỷ lương nướng, Đậu hũ sốt chao,…”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Cơm Chay Diệu Hiền” at 133 Bông Sao, Quận 8, TP. HCM. Entry text: “Cơm Chay Diệu Hiền”."
+        }
+      ],
+      "note": "Source address: 133 Bông Sao, Quận 8, TP. HCM · Source hours: 07:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Quán chay Sen Vàng",
+      "address": "397 Hưng Phú",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Quán chay Sen Vàng” at 397 Hưng Phú, Quận 8, TP. HCM. Entry text: “món ăn bán chạy của địa chỉ này là: phở áp chảo chiên giòn, bánh hỏi heo quay chay, gỏi củ hủ dừa, lẩu nấm, lẩu thái cay chay,”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Quán chay Sen Vàng” at 397 Hưng Phú, Quận 8, TP. HCM. Entry text: “Ngoài ra menu cơm chay của Quán chay Sen Vàng cũng rất đa dạng, chỉ vừa bước vào là đã thấy những khay”."
+        }
+      ],
+      "note": "Source address: 397 Hưng Phú, Quận 8, TP. HCM · Source hours: 08:00- 22:00 Website: https://quan-chay-sen-vang.business.site/"
+    },
+    {
+      "name": "Quán Cơm Chay Hoan Hỷ",
+      "address": "1605 Phạm Thế Hiển",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-tam-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Quán Cơm Chay Hoan Hỷ” at 1605 Phạm Thế Hiển, Quận 8, TP. HCM. Entry text: “Đến với Diệu Hiện, thật là thiếu sót nếu như bạn không thử qua các món: cơm tấm chay, chả giò, gỏi rau càng cua, canh rau má, xào ngũ sắc, nấm kho tiêu……”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Quán Cơm Chay Hoan Hỷ” at 1605 Phạm Thế Hiển, Quận 8, TP. HCM. Entry text: “Quán Cơm Chay Hoan Hỷ”."
+        }
+      ],
+      "note": "Source address: 1605 Phạm Thế Hiển, Quận 8, TP. HCM"
+    },
+    {
+      "name": "Quán chay Thiền Định",
+      "address": "204 An Dương Vương",
+      "district": "Quận 8",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-rieu-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Quán chay Thiền Định” at 204 An Dương Vương, Quận 8, TP. HCM. Entry text: “Có thể kể đến cơm chay sườn chả, bún riêu chay, bánh canh chay, cơm chay đậu phụ chiên sả, hủ tíu xào chay,… Những món ăn được”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-8-tp-hcm-54538.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất Quận 8, TP. HCM” includes “Quán chay Thiền Định” at 204 An Dương Vương, Quận 8, TP. HCM. Entry text: “Chỉ là một quán cơm chay bình dân nhưng món ăn nào của quán cũng ngon vô cùng”."
+        }
+      ],
+      "note": "Source address: 204 An Dương Vương, Quận 8, TP. HCM"
+    },
+    {
+      "name": "Quán Cơm Chay Thiện Duyên",
+      "address": "9 Man Thiện",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-9-tp-hcm-54413.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-9-tp-hcm-54413.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất quận 9, TP. HCM” includes “Quán Cơm Chay Thiện Duyên” at 9 Man Thiện, Quận 9, TP. HCM. Entry text: “Quán Cơm Chay Thiện Duyên”."
+        }
+      ],
+      "note": "Source address: 9 Man Thiện, Quận 9, TP. HCM · Source hours: 07:00 - 21:00",
+      "openingHours": {
+        "mon": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Lẩu Chay Hằng Thiện",
+      "address": "102 Đường 11",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-9-tp-hcm-54413.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-9-tp-hcm-54413.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất quận 9, TP. HCM” includes “Lẩu Chay Hằng Thiện” at 102 Đường 11, Quận 9, TP. HCM. Entry text: “Quán có món lẩu nấm là món lẩu chính bạn có thể gọi thêm các món kèm theo để phù hợp với khẩu phần”."
+        }
+      ],
+      "note": "Source address: 102 Đường 11, Quận 9, TP. HCM · Source hours: 10:00 - 21:30",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "21:30"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Quán Chay Diệu Tâm",
+      "address": "14/219 Lã Xuân Oai",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-9-tp-hcm-54413.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-9-tp-hcm-54413.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất quận 9, TP. HCM” includes “Quán Chay Diệu Tâm” at 14/219 Lã Xuân Oai, Quận 9, TP. HCM. Entry text: “Điều mà nhiều người ghé Quán Chay Diệu Tâm ăn chay và ấn tượng tại quán cơm chay này là vừa ngoài chất lượng đồ ăn ngon ra thì còn là sự tiếp đãi của chủ quán v”."
+        }
+      ],
+      "note": "Source address: 14/219 Lã Xuân Oai, Quận 9, TP. HCM · Source hours: 09:30 – 19:00",
+      "openingHours": {
+        "mon": [
+          [
+            "09:30",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:30",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:30",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:30",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:30",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "09:30",
+            "19:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Tiệm Cơm Chay Tâm Đức",
+      "address": "25 Nguyễn Văn Tăng",
+      "district": "Thủ Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-9-tp-hcm-54413.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-9-tp-hcm-54413.htm",
+          "evidence": "toplist.vn list “Top 10 Quán chay ngon nhất quận 9, TP. HCM” includes “Tiệm Cơm Chay Tâm Đức” at 25 Nguyễn Văn Tăng, Quận 9, TP. HCM. Entry text: “Tiệm Cơm Chay Tâm Đức”."
+        }
+      ],
+      "note": "Source address: 25 Nguyễn Văn Tăng, Quận 9, TP. HCM"
+    },
+    {
+      "name": "Tiệm chay Chế Mai",
+      "address": "2 Đường số 8A",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-binh-tan-tp-hcm-54536.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-binh-tan-tp-hcm-54536.htm",
+          "evidence": "toplist.vn list “Top 9 Quán chay ngon nhất Quận Bình Tân, TP. HCM” includes “Tiệm chay Chế Mai” at 2 Đường số 8A, Quận Bình Tân, TP. HCM. Entry text: “hẹ đậu hũ, thực đơn nhà hàng còn gây ấn tượng bởi 7 món lẩu chay độc đáo, gồm: lẩu chao khoai môn, lẩu nấm, lẩu sen, lẩu thái, lẩu khổ qua, lẩu kim chi, lẩu cháo và còn rất nhiều món ăn”."
+        }
+      ],
+      "note": "Source address: 2 Đường số 8A, Quận Bình Tân, TP. HCM · Source hours: 06:00 - 13:00",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "13:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "13:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "13:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "13:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "13:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "13:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "13:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Quán Cơm Chay Việt 8 4357",
+      "address": "4357 Nguyễn Cửu Phú",
+      "district": "Bình Tân",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-binh-tan-tp-hcm-54536.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-quan-binh-tan-tp-hcm-54536.htm",
+          "evidence": "toplist.vn list “Top 9 Quán chay ngon nhất Quận Bình Tân, TP. HCM” includes “Quán Cơm Chay Việt 8 4357” at 4357 Nguyễn Cửu Phú, Quận Bình Tân, TP. HCM. Entry text: “Quán Cơm Chay Việt 8 4357”."
+        }
+      ],
+      "note": "Source address: 4357 Nguyễn Cửu Phú, Quận Bình Tân, TP. HCM"
+    },
+    {
+      "name": "Nhà Hàng Chay Rôu Trần Hưng Đạo",
+      "address": "567A Trần Hưng Đạo",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-chay-ngon-nhat-sai-gon-3981.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-chay-ngon-nhat-sai-gon-3981.htm",
+          "evidence": "toplist.vn list “Top 13 Quán chay ngon nhất Sài Gòn” includes “Nhà Hàng Chay Rôu Trần Hưng Đạo” at 567A Trần Hưng Đạo, Quận 1, TP. HCM. Entry text: “Rou thường mang đến bữa cơm chay với các món được làm từ Sen, loại cây mà từ hoa, nhụy, củ, lá đều truyền nguồn”."
+        }
+      ],
+      "note": "Source address: 567A Trần Hưng Đạo, Quận 1, TP. HCM · Source hours: 10:00 - 22:00",
+      "openingHours": {
+        "mon": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Tàu Hủ Phố",
+      "address": "2 Lý Thường Kiệt",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Tàu Hủ Phố” at 2 Lý Thường Kiệt, TP. Thủ Dầu Một, Bình Dương. The list is about cơm chay."
+        }
+      ],
+      "note": "Source address: 2 Lý Thường Kiệt, TP. Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    },
+    {
+      "name": "Ẩm Thực Chay Gia Đình Đậu - Bean Family",
+      "address": "38 Đường D1",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Ẩm Thực Chay Gia Đình Đậu - Bean Family” at 38 Đường D1, KDC Phú Hòa 1, TP. Thủ Dầu Một, Bình Dương. The list is about cơm chay."
+        }
+      ],
+      "note": "Source address: 38 Đường D1, KDC Phú Hòa 1, TP. Thủ Dầu Một, Bình Dương · Source hours: 06:00 - 21:00 · Former area: Thủ Dầu Một",
+      "openingHours": {
+        "mon": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Quán Cơm Chay Khai Tâm",
+      "address": "98 Thích Quảng Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Quán Cơm Chay Khai Tâm” at 98 Thích Quảng Đức, TP. Thủ Dầu Một, Bình Dương. Entry text: “Quán Cơm Chay Khai Tâm”."
+        }
+      ],
+      "note": "Source address: 98 Thích Quảng Đức, TP. Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    },
+    {
+      "name": "Thuần Chay Quán",
+      "address": "779 Cách Mạng Tháng Tám",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Thuần Chay Quán” at 779 Cách Mạng Tháng Tám, TP. Thủ Dầu Một, Bình Dương. The list is about cơm chay."
+        }
+      ],
+      "note": "Source address: 779 Cách Mạng Tháng Tám, TP. Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    },
+    {
+      "name": "Cơm chay Tây Tạng",
+      "address": "151 Thích Quảng Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Cơm chay Tây Tạng” at 151 Thích Quảng Đức, Thủ Dầu Một, Bình Dương. Entry text: “Cơm chay Tây Tạng”."
+        }
+      ],
+      "note": "Source address: 151 Thích Quảng Đức, Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    },
+    {
+      "name": "Quán Chay Bồ Đề",
+      "address": "200 Thích Quảng Đức",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Quán Chay Bồ Đề” at 200 Thích Quảng Đức, TP. Thủ Dầu Một, Bình Dương. The list is about cơm chay."
+        }
+      ],
+      "note": "Source address: 200 Thích Quảng Đức, TP. Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    },
+    {
+      "name": "Cơm Chay Quốc Tế",
+      "address": "9 Trần Tử Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "bun-rieu-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Cơm Chay Quốc Tế” at 9 Trần Tử Bình, TP. Thủ Dầu Một, Bình Dương. Entry text: “Bên cạnh cơm chay, quán còn phục vụ các loại hủ tiếu chay, bún riêu chay có nước dùng ngon ngon, thực phẩm tươi ngon”."
+        },
+        {
+          "dishId": "hu-tieu-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Cơm Chay Quốc Tế” at 9 Trần Tử Bình, TP. Thủ Dầu Một, Bình Dương. Entry text: “Bên cạnh cơm chay, quán còn phục vụ các loại hủ tiếu chay, bún riêu chay có nước dùng ngon ngon, thực phẩm tươi ngon”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Cơm Chay Quốc Tế” at 9 Trần Tử Bình, TP. Thủ Dầu Một, Bình Dương. Entry text: “Cơm Chay Quốc Tế”."
+        }
+      ],
+      "note": "Source address: 9 Trần Tử Bình, TP. Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    },
+    {
+      "name": "Nhà Hàng Chay Tuệ Nguyên",
+      "address": "152 Bàu Bàng",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "lau-nam-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Nhà Hàng Chay Tuệ Nguyên” at 152 Bàu Bàng, TP. Thủ Dầu Một, Bình Dương. Entry text: “Và cả những phiên bản chay đặc biệt của vịt thuần chay quay, ba chỉ tàu xì, bún gạo xào Singapore, lẩu nấm, Lẩu Thái”."
+        },
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Nhà Hàng Chay Tuệ Nguyên” at 152 Bàu Bàng, TP. Thủ Dầu Một, Bình Dương. The list is about cơm chay."
+        }
+      ],
+      "note": "Source address: 152 Bàu Bàng, TP. Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    },
+    {
+      "name": "Nhà Hàng Chay An",
+      "address": "17 Đường Chùa Hội Khánh",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Nhà Hàng Chay An” at 17 Đường Chùa Hội Khánh, TP. Thủ Dầu Một, Bình Dương. The list is about cơm chay."
+        }
+      ],
+      "note": "Source address: 17 Đường Chùa Hội Khánh, TP. Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    },
+    {
+      "name": "Quán Chay Di Lặc",
+      "address": "54 Trần Tử Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm"
+      ],
+      "dishes": [
+        {
+          "dishId": "com-chay",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "evidence": "toplist.vn list “Top 11 Quán cơm chay ngon nhất tại Bình Dương” includes “Quán Chay Di Lặc” at 54 Trần Tử Bình, TP. Thủ Dầu Một, Bình Dương. Entry text: “Quán Chay Di Lặc 24 Gọi điện Quán Chay Di Lặc cũng là nơi có cơm chay ngon tại Bình Dương mà Toplist muốn gợi ý đến bạn đọc”."
+        }
+      ],
+      "note": "Source address: 54 Trần Tử Bình, TP. Thủ Dầu Một, Bình Dương · Former area: Thủ Dầu Một"
+    }
+  ]
+}

@@ -2,9 +2,9 @@
   "metadata": {
     "dataset": "mixed",
     "label": "Master catalogue merged with remaining seed dishes",
-    "generatedAt": "2026-11-29",
-    "sourceFile": "../../../tmp/intake-9frQ5M/dishes.json",
-    "recordCount": 181,
+    "generatedAt": "2026-12-01",
+    "sourceFile": "../../../tmp/intake-QsqGpt/dishes.json",
+    "recordCount": 188,
     "seedCount": 137
   },
   "dishes": [
@@ -9008,6 +9008,360 @@
       "sources": [],
       "verification": {
         "status": "seed-unverified"
+      },
+      "dataset": "master",
+      "prominence": 3
+    },
+    {
+      "id": "banh-canh-cua",
+      "nameVi": "Bánh canh cua",
+      "nameEn": "Crab thick-noodle soup",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "regionId": "dong-nam-bo",
+          "role": "associated"
+        },
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [
+        "thick tapioca-rice noodles",
+        "crab meat",
+        "crab cake",
+        "quail eggs"
+      ],
+      "taste": [
+        "umami",
+        "rich"
+      ],
+      "dietary": [
+        "contains-seafood"
+      ],
+      "mealTimes": [],
+      "description": {
+        "vi": "Sợi bánh canh trong nước dùng cua sánh đặc, ăn với thịt cua, chả cua và trứng cút — món quen của Sài Gòn.",
+        "en": "Thick noodles in a rich, thickened crab broth with crab meat, crab cake and quail eggs — a Saigon favourite."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Bánh canh — Wikipedia (English), variants",
+          "url": "https://en.wikipedia.org/wiki/B%C3%A1nh_canh",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "Bánh canh — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/B%C3%A1nh_canh",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "Bánh canh cua biển đậm đà nước dùng thích hợp cho ngày lạnh — VnExpress",
+          "url": "https://vnexpress.net/banh-canh-cua-bien-dam-da-nuoc-dung-thich-hop-cho-ngay-lanh-3682200.html",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verification": {
+        "status": "pending-review"
+      },
+      "dataset": "master",
+      "prominence": 3
+    },
+    {
+      "id": "com-chay",
+      "nameVi": "Cơm chay",
+      "nameEn": "Vegetarian rice plate",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [
+        "rice",
+        "tofu",
+        "mushrooms",
+        "vegetables"
+      ],
+      "taste": [],
+      "dietary": [
+        "vegetarian"
+      ],
+      "mealTimes": [],
+      "description": {
+        "vi": "Cơm ăn với các món chay — đậu hũ, nấm, rau củ, món giả mặn — món quen của các quán chay Sài Gòn, nhất là ngày rằm, mùng một.",
+        "en": "Rice served with plant-based dishes — tofu, mushrooms, vegetables and mock meats — the everyday plate of Saigon's vegetarian (chay) eateries."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        },
+        {
+          "title": "Top 11 Quán cơm chay ngon nhất tại Bình Dương — toplist.vn",
+          "url": "https://toplist.vn/top-list/quan-com-chay-ngon-nhat-tai-binh-duong-34876.htm",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verification": {
+        "status": "pending-review"
+      },
+      "dataset": "master",
+      "prominence": 3
+    },
+    {
+      "id": "lau-nam-chay",
+      "nameVi": "Lẩu nấm chay",
+      "nameEn": "Vegetarian mushroom hotpot",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "hotpot",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [
+        "mushrooms",
+        "vegetable broth",
+        "vegetables",
+        "tofu"
+      ],
+      "taste": [
+        "umami",
+        "light"
+      ],
+      "dietary": [
+        "vegetarian"
+      ],
+      "mealTimes": [],
+      "description": {
+        "vi": "Lẩu nước dùng rau củ với nhiều loại nấm, đậu hũ và rau, món chính của nhiều nhà hàng chay.",
+        "en": "A vegetable-broth hotpot loaded with mushrooms, tofu and greens — a centrepiece at many vegetarian restaurants."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verification": {
+        "status": "pending-review"
+      },
+      "dataset": "master",
+      "prominence": 3
+    },
+    {
+      "id": "banh-xeo-chay",
+      "nameVi": "Bánh xèo chay",
+      "nameEn": "Vegetarian sizzling crêpe",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "banh",
+      "family": "banh-xeo",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [
+        "rice flour batter",
+        "turmeric",
+        "mushrooms",
+        "tofu",
+        "bean sprouts"
+      ],
+      "taste": [],
+      "dietary": [
+        "vegetarian"
+      ],
+      "mealTimes": [],
+      "description": {
+        "vi": "Bánh xèo phiên bản chay, nhân nấm, đậu hũ và giá thay cho tôm thịt.",
+        "en": "The vegetarian take on bánh xèo, filled with mushrooms, tofu and bean sprouts instead of shrimp and pork."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verification": {
+        "status": "pending-review"
+      },
+      "dataset": "master",
+      "prominence": 3
+    },
+    {
+      "id": "goi-cuon-chay",
+      "nameVi": "Gỏi cuốn chay",
+      "nameEn": "Vegetarian fresh spring rolls",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "rolls",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [
+        "rice paper",
+        "rice vermicelli",
+        "tofu",
+        "herbs",
+        "lettuce"
+      ],
+      "taste": [
+        "fresh",
+        "herbal"
+      ],
+      "dietary": [
+        "vegetarian"
+      ],
+      "mealTimes": [],
+      "description": {
+        "vi": "Gỏi cuốn nhân đậu hũ, bún và rau thơm, chấm tương — phiên bản chay của gỏi cuốn.",
+        "en": "Fresh rice-paper rolls with tofu, vermicelli and herbs, dipped in bean sauce — the vegetarian version of gỏi cuốn."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verification": {
+        "status": "pending-review"
+      },
+      "dataset": "master",
+      "prominence": 3
+    },
+    {
+      "id": "com-tam-chay",
+      "nameVi": "Cơm tấm chay",
+      "nameEn": "Vegetarian broken rice",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [
+        "broken rice",
+        "tofu",
+        "mock meat",
+        "pickled vegetables"
+      ],
+      "taste": [],
+      "dietary": [
+        "vegetarian"
+      ],
+      "mealTimes": [],
+      "description": {
+        "vi": "Cơm tấm phiên bản chay, ăn với sườn, bì, chả làm từ đậu hũ và nấm.",
+        "en": "The vegetarian take on Saigon's broken-rice plate, with 'ribs', shredded 'skin' and 'egg meatloaf' made from tofu and mushrooms."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verification": {
+        "status": "pending-review"
+      },
+      "dataset": "master",
+      "prominence": 3
+    },
+    {
+      "id": "hu-tieu-chay",
+      "nameVi": "Hủ tiếu chay",
+      "nameEn": "Vegetarian clear noodle soup",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "family": "hu-tieu",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [
+        "rice noodles",
+        "vegetable broth",
+        "tofu",
+        "mushrooms"
+      ],
+      "taste": [],
+      "dietary": [
+        "vegetarian"
+      ],
+      "mealTimes": [],
+      "description": {
+        "vi": "Hủ tiếu nước dùng rau củ ngọt thanh với đậu hũ, nấm.",
+        "en": "Clear rice-noodle soup in a sweet vegetable broth with tofu and mushrooms."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
+          "url": "https://vi.wikipedia.org/wiki/%E1%BA%A8m_th%E1%BB%B1c_chay",
+          "accessed": "2026-12-01"
+        }
+      ],
+      "verification": {
+        "status": "pending-review"
       },
       "dataset": "master",
       "prominence": 3
