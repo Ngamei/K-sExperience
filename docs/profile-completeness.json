@@ -70,23 +70,23 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 844,
+    "total": 842,
     "fields": {
       "nameCategory": {
-        "count": 844,
+        "count": 842,
         "pct": 100
       },
       "address": {
-        "count": 841,
+        "count": 839,
         "pct": 99.6
       },
       "location": {
         "count": 239,
-        "pct": 28.3
+        "pct": 28.4
       },
       "status": {
         "count": 254,
-        "pct": 30.1
+        "pct": 30.2
       },
       "contact": {
         "count": 18,
@@ -94,7 +94,7 @@
       },
       "hours": {
         "count": 246,
-        "pct": 29.1
+        "pct": 29.2
       },
       "menu": {
         "count": 0,
@@ -113,7 +113,7 @@
         "pct": 2.1
       },
       "fresh90": {
-        "count": 844,
+        "count": 842,
         "pct": 100
       }
     },
@@ -291,23 +291,23 @@
       "label": "Q1 & Q3",
       "owner": "Claude Code",
       "rule": "address in former Quận 1 or Quận 3",
-      "total": 195,
+      "total": 194,
       "fields": {
         "nameCategory": {
-          "count": 195,
+          "count": 194,
           "pct": 100
         },
         "address": {
-          "count": 195,
+          "count": 194,
           "pct": 100
         },
         "location": {
           "count": 46,
-          "pct": 23.6
+          "pct": 23.7
         },
         "status": {
           "count": 84,
-          "pct": 43.1
+          "pct": 43.3
         },
         "contact": {
           "count": 15,
@@ -315,7 +315,7 @@
         },
         "hours": {
           "count": 79,
-          "pct": 40.5
+          "pct": 40.7
         },
         "menu": {
           "count": 0,
@@ -323,7 +323,7 @@
         },
         "prices": {
           "count": 23,
-          "pct": 11.8
+          "pct": 11.9
         },
         "photo": {
           "count": 1,
@@ -334,7 +334,7 @@
           "pct": 7.7
         },
         "fresh90": {
-          "count": 195,
+          "count": 194,
           "pct": 100
         }
       },
@@ -412,8 +412,8 @@
           "pct": 100
         },
         "location": {
-          "count": 43,
-          "pct": 11.7
+          "count": 44,
+          "pct": 11.9
         },
         "status": {
           "count": 133,
@@ -456,19 +456,19 @@
       "label": "District not in address",
       "owner": "unassigned",
       "rule": "address omits the district (pin-only)",
-      "total": 143,
+      "total": 142,
       "fields": {
         "nameCategory": {
-          "count": 143,
+          "count": 142,
           "pct": 100
         },
         "address": {
-          "count": 140,
+          "count": 139,
           "pct": 97.9
         },
         "location": {
-          "count": 124,
-          "pct": 86.7
+          "count": 123,
+          "pct": 86.6
         },
         "status": {
           "count": 1,
@@ -499,7 +499,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 143,
+          "count": 142,
           "pct": 100
         }
       },
@@ -510,14 +510,14 @@
   "byExperience": [
     {
       "experience": "food",
-      "total": 792,
+      "total": 790,
       "fields": {
         "nameCategory": {
-          "count": 792,
+          "count": 790,
           "pct": 100
         },
         "address": {
-          "count": 789,
+          "count": 787,
           "pct": 99.6
         },
         "location": {
@@ -526,7 +526,7 @@
         },
         "status": {
           "count": 252,
-          "pct": 31.8
+          "pct": 31.9
         },
         "contact": {
           "count": 18,
@@ -553,7 +553,7 @@
           "pct": 2.3
         },
         "fresh90": {
-          "count": 792,
+          "count": 790,
           "pct": 100
         }
       },
@@ -3077,19 +3077,6 @@
           ]
         },
         {
-          "id": "hu-tieu-nam-vang-hong-phat-391-vo-van-tan",
-          "experience": "food",
-          "name": "Hủ tiếu Nam Vang Hồng Phát",
-          "links": 1,
-          "missing": [
-            "location",
-            "status",
-            "contact",
-            "hours",
-            "menu"
-          ]
-        },
-        {
           "id": "hu-tieu-nam-vang-lien-hua-381-vo-van-tan",
           "experience": "food",
           "name": "Hủ Tiếu Nam Vang Liến Húa",
@@ -3823,17 +3810,6 @@
           ]
         },
         {
-          "id": "hu-tieu-hong-phat",
-          "experience": "food",
-          "name": "Hủ Tiếu Hồng Phát",
-          "links": 1,
-          "missing": [
-            "hours",
-            "menu",
-            "prices"
-          ]
-        },
-        {
           "id": "hu-tieu-nam-vang-nhan-quan-122d-cach-mang-thang-8",
           "experience": "food",
           "name": "Hủ tiếu Nam Vang Nhân quán",
@@ -4098,6 +4074,16 @@
           "missing": [
             "menu",
             "prices"
+          ]
+        },
+        {
+          "id": "hu-tieu-hong-phat",
+          "experience": "food",
+          "name": "Hủ Tiếu Hồng Phát",
+          "links": 1,
+          "missing": [
+            "hours",
+            "menu"
           ]
         },
         {

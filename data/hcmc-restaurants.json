@@ -375,18 +375,25 @@
           "accessed": "2026-11-27"
         },
         {
-          "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/",
-          "accessed": "2026-11-27"
-        },
-        {
           "title": "guide.michelin.com",
           "url": "https://guide.michelin.com/ar/es/ho-chi-minh/ho-chi-minh_2978179/restaurante/hong-phat-district-3",
           "accessed": "2026-11-28",
           "note": "Source for: phone (checked 2026-11-28)"
+        },
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/quan-hu-tieu-nam-vang-sai-gon-14993",
+          "accessed": "2026-11-28",
+          "note": "Source for: price range, price of hu-tieu-nam-vang (checked 2026-11-28)"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-27"
         }
       ],
-      "lastVerified": "2026-11-28"
+      "lastVerified": "2026-11-28",
+      "priceRange": "$$"
     },
     {
       "id": "bun-bo-hue-hanh-135-banh-van-tran",
@@ -8276,36 +8283,6 @@
           "url": "https://mia.vn/cam-nang-du-lich/quan-hu-tieu-nam-vang-sai-gon-14993",
           "accessed": "2026-11-28",
           "note": "Source for: opening hours, price range, price of hu-tieu-nam-vang (checked 2026-11-28)"
-        },
-        {
-          "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/",
-          "accessed": "2026-11-28"
-        }
-      ],
-      "lastVerified": "2026-11-28"
-    },
-    {
-      "id": "hu-tieu-nam-vang-hong-phat-391-vo-van-tan",
-      "name": "Hủ tiếu Nam Vang Hồng Phát",
-      "isSample": false,
-      "address": "391 Võ Văn Tần, Quận 3, TP. Hồ Chí Minh",
-      "neighbourhood": "Phường Bàn Cờ",
-      "coordinates": [
-        106.685605,
-        10.771487
-      ],
-      "coordinatePrecision": "street",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=H%E1%BB%A7%20ti%E1%BA%BFu%20Nam%20Vang%20H%E1%BB%93ng%20Ph%C3%A1t%2C%20391%20V%C3%B5%20V%C4%83n%20T%E1%BA%A7n%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
-      "venueType": "eatery",
-      "priceRange": "$$",
-      "deliveryLinks": [],
-      "sources": [
-        {
-          "title": "mia.vn",
-          "url": "https://mia.vn/cam-nang-du-lich/quan-hu-tieu-nam-vang-sai-gon-14993",
-          "accessed": "2026-11-28",
-          "note": "Source for: price range, price of hu-tieu-nam-vang (checked 2026-11-28)"
         },
         {
           "title": "OpenStreetMap / Nominatim (coordinates)",
@@ -27416,34 +27393,6 @@
       "lastVerified": "2026-11-30"
     },
     {
-      "id": "banh-mi-hoi-an-nang-ut-55-nguyen-van-cong-55-nguyen-van-cong",
-      "name": "Bánh Mì Hội An Nàng Út - 55 Nguyễn Văn Công",
-      "isSample": false,
-      "address": "55 Nguyễn Văn Công, Gò Vấp, TP. Hồ Chí Minh",
-      "neighbourhood": "Phường Hạnh Thông",
-      "coordinates": [
-        106.677091,
-        10.823028
-      ],
-      "coordinatePrecision": "street",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20M%C3%AC%20H%E1%BB%99i%20An%20N%C3%A0ng%20%C3%9At%20-%2055%20Nguy%E1%BB%85n%20V%C4%83n%20C%C3%B4ng%2C%2055%20Nguy%E1%BB%85n%20V%C4%83n%20C%C3%B4ng%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
-      "venueType": "eatery",
-      "deliveryLinks": [],
-      "sources": [
-        {
-          "title": "foody.vn",
-          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-nang-ut-55-nguyen-van-cong",
-          "accessed": "2026-11-30"
-        },
-        {
-          "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/",
-          "accessed": "2026-11-30"
-        }
-      ],
-      "lastVerified": "2026-11-30"
-    },
-    {
       "id": "tiem-banh-mi-hoi-an-duong-dinh-hoi-246-duong-dinh-hoi",
       "name": "Tiệm Bánh Mì Hội An - Dương Đình Hội",
       "isSample": false,
@@ -33136,7 +33085,7 @@
       "id": "banh-mi-hoi-an-nang-ut-55-d-nguyen-van-cong",
       "name": "Bánh Mì Hội An Nàng Út",
       "isSample": false,
-      "address": "55 Đ. Nguyễn Văn Công, TP. Hồ Chí Minh",
+      "address": "55 Nguyễn Văn Công, Gò Vấp, TP. Hồ Chí Minh",
       "neighbourhood": "TP. Hồ Chí Minh",
       "coordinates": [
         106.6774882,
@@ -33153,12 +33102,17 @@
           "accessed": "2026-11-28"
         },
         {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-nang-ut-55-nguyen-van-cong",
+          "accessed": "2026-11-30"
+        },
+        {
           "title": "OpenStreetMap / Nominatim (coordinates)",
           "url": "https://www.openstreetmap.org/",
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28"
+      "lastVerified": "2026-11-30"
     },
     {
       "id": "banh-mi-an-hoi-an-410b-duong-le-van-luong",

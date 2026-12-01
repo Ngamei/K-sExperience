@@ -62,10 +62,14 @@
       "isSample": false,
       "menuEvidence": {
         "type": "published-source",
-        "note": "Michelin: has been serving hủ tiếu Nam Vang to locals since 1975.",
+        "note": "Michelin: has been serving hủ tiếu Nam Vang to locals since 1975. Price 60.000–100.000 VND per mia.vn (https://mia.vn/cam-nang-du-lich/quan-hu-tieu-nam-vang-sai-gon-14993, checked 2026-11-28).",
         "url": "https://guide.michelin.com/kr/en/article/dining-out/behind-the-bib-hong-phat-khmer-noodle-shop-ho-chi-minh-city"
       },
-      "lastVerified": "2026-11-27"
+      "lastVerified": "2026-11-27",
+      "priceVnd": {
+        "min": 60000,
+        "max": 100000
+      }
     },
     {
       "dishId": "bun-bo-hue",
@@ -2348,22 +2352,6 @@
       "priceVnd": {
         "min": 25000,
         "max": 50000
-      },
-      "lastVerified": "2026-11-28"
-    },
-    {
-      "dishId": "hu-tieu-nam-vang",
-      "restaurantId": "hu-tieu-nam-vang-hong-phat-391-vo-van-tan",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "mia.vn guide “8 quán hủ tiếu Nam Vang ngon nức tiếng đất Sài thành” (2024-03-12) lists Hủ tiếu Nam Vang Hồng Phát at 389 - 391 Võ Văn Tần, phường 5, quận 3 for this dish. Price 60.000–100.000 VND per mia.vn (checked 2026-11-28).",
-        "url": "https://mia.vn/cam-nang-du-lich/quan-hu-tieu-nam-vang-sai-gon-14993"
-      },
-      "priceVnd": {
-        "min": 60000,
-        "max": 100000
       },
       "lastVerified": "2026-11-28"
     },
@@ -7152,18 +7140,6 @@
         "type": "published-source",
         "note": "Foody.vn listing name “Bánh Mì Hội An - A Bin” (open per its Foody page, checked 2026-11-30).",
         "url": "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-a-bin"
-      },
-      "lastVerified": "2026-11-30"
-    },
-    {
-      "dishId": "banh-mi-hoi-an",
-      "restaurantId": "banh-mi-hoi-an-nang-ut-55-nguyen-van-cong-55-nguyen-van-cong",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "Foody.vn listing name “Bánh Mì Hội An Nàng Út - 55 Nguyễn Văn Công” (open per its Foody page, checked 2026-11-30).",
-        "url": "https://www.foody.vn/ho-chi-minh/banh-mi-hoi-an-nang-ut-55-nguyen-van-cong"
       },
       "lastVerified": "2026-11-30"
     },
