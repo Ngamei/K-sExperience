@@ -70,39 +70,39 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 951,
+    "total": 983,
     "fields": {
       "nameCategory": {
-        "count": 951,
+        "count": 983,
         "pct": 100
       },
       "address": {
-        "count": 948,
+        "count": 980,
         "pct": 99.7
       },
       "location": {
-        "count": 263,
-        "pct": 27.7
+        "count": 274,
+        "pct": 27.9
       },
       "status": {
         "count": 300,
-        "pct": 31.5
+        "pct": 30.5
       },
       "contact": {
         "count": 18,
-        "pct": 1.9
+        "pct": 1.8
       },
       "hours": {
         "count": 292,
-        "pct": 30.7
+        "pct": 29.7
       },
       "menu": {
         "count": 0,
         "pct": 0
       },
       "prices": {
-        "count": 27,
-        "pct": 2.8
+        "count": 32,
+        "pct": 3.3
       },
       "photo": {
         "count": 1,
@@ -110,10 +110,10 @@
       },
       "phone": {
         "count": 18,
-        "pct": 1.9
+        "pct": 1.8
       },
       "fresh90": {
-        "count": 951,
+        "count": 983,
         "pct": 100
       }
     },
@@ -126,19 +126,19 @@
       "label": "Thảo Điền & An Phú",
       "owner": "ChatGPT",
       "rule": "inside the Thảo Điền or An Phú – An Khánh polygon",
-      "total": 11,
+      "total": 43,
       "fields": {
         "nameCategory": {
-          "count": 11,
+          "count": 43,
           "pct": 100
         },
         "address": {
-          "count": 11,
+          "count": 43,
           "pct": 100
         },
         "location": {
-          "count": 4,
-          "pct": 36.4
+          "count": 15,
+          "pct": 34.9
         },
         "status": {
           "count": 0,
@@ -157,8 +157,8 @@
           "pct": 0
         },
         "prices": {
-          "count": 0,
-          "pct": 0
+          "count": 5,
+          "pct": 11.6
         },
         "photo": {
           "count": 0,
@@ -169,12 +169,12 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 11,
+          "count": 43,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 3
+      "medianAgeDays": 0
     },
     {
       "id": "sala-thu-thiem",
@@ -510,39 +510,39 @@
   "byExperience": [
     {
       "experience": "food",
-      "total": 899,
+      "total": 931,
       "fields": {
         "nameCategory": {
-          "count": 899,
+          "count": 931,
           "pct": 100
         },
         "address": {
-          "count": 896,
+          "count": 928,
           "pct": 99.7
         },
         "location": {
-          "count": 244,
-          "pct": 27.1
+          "count": 255,
+          "pct": 27.4
         },
         "status": {
           "count": 298,
-          "pct": 33.1
+          "pct": 32
         },
         "contact": {
           "count": 18,
-          "pct": 2
+          "pct": 1.9
         },
         "hours": {
           "count": 292,
-          "pct": 32.5
+          "pct": 31.4
         },
         "menu": {
           "count": 0,
           "pct": 0
         },
         "prices": {
-          "count": 27,
-          "pct": 3
+          "count": 32,
+          "pct": 3.4
         },
         "photo": {
           "count": 1,
@@ -550,15 +550,15 @@
         },
         "phone": {
           "count": 18,
-          "pct": 2
+          "pct": 1.9
         },
         "fresh90": {
-          "count": 899,
+          "count": 931,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 3
+      "medianAgeDays": 2
     },
     {
       "experience": "coffee",
@@ -775,6 +775,60 @@
       "owner": "ChatGPT",
       "venues": [
         {
+          "id": "moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi-27-nguyen-quy-duc",
+          "experience": "food",
+          "name": "Mộc Gia - Bún Đậu, Bún Riêu & Bún Chả Hà Nội",
+          "links": 4,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "mai-coffee-restaurant-le-van-mien-18-le-van-mien",
+          "experience": "food",
+          "name": "Mai Coffee & Restaurant - Lê Văn Miến",
+          "links": 3,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pho-sol-thao-dien-37-xuan-thuy",
+          "experience": "food",
+          "name": "Phở SOL - Thảo Điền",
+          "links": 3,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "kiot-thao-dien-bun-cha-banh-cuon-cham-39-nguyen-duy-hieu",
+          "experience": "food",
+          "name": "KIỐT Thảo Điền - Bún Chả & Bánh Cuốn Chấm",
+          "links": 3,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu"
+          ]
+        },
+        {
           "id": "bang-bang-pickleball-club",
           "experience": "sport",
           "name": "Bang Bang Pickleball Club",
@@ -786,6 +840,60 @@
             "hours",
             "menu",
             "prices"
+          ]
+        },
+        {
+          "id": "kim-ke-pho-pho-ga-pho-tron-bun-thang-tran-ngoc-dien-19-tran-ngoc-dien",
+          "experience": "food",
+          "name": "Kim Kê Phở - Phở Gà, Phở Trộn, Bún Thang - Trần Ngọc Diện",
+          "links": 2,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "madame-lam-10-tran-ngoc-dien",
+          "experience": "food",
+          "name": "Madame Lam",
+          "links": 2,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "green-chay-com-chay-bun-chay-quoc-huong-33-12-quoc-huong",
+          "experience": "food",
+          "name": "Green Chay - Cơm Chay & Bún Chay - Quốc Hương",
+          "links": 2,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu"
+          ]
+        },
+        {
+          "id": "quan-pho-quynh-anh-nguyen-ba-huan-6-nguyen-ba-huan",
+          "experience": "food",
+          "name": "Quán Phở Quỳnh Anh - Nguyễn Bá Huân",
+          "links": 2,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu"
           ]
         },
         {
@@ -817,6 +925,132 @@
           ]
         },
         {
+          "id": "bun-bo-hue-o-mai-nguyen-van-huong-258-nguyen-van-huong",
+          "experience": "food",
+          "name": "Bún Bò Huế O Mai - Nguyễn Văn Hưởng",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "bun-bo-hue-trang-9-nguyen-ba-lan",
+          "experience": "food",
+          "name": "Bún Bò Huế Trang",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "bun-cha-ha-noi-huong-xua-xuan-thuy-19-xuan-thuy",
+          "experience": "food",
+          "name": "Bún Chả Hà Nội Hương Xưa - Xuân Thuỷ",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "bun-dau-homemade-quoc-huong-14r-quoc-huong",
+          "experience": "food",
+          "name": "Bún Đậu Homemade - Quốc Hương",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "bun-rieu-chi-lan-thai-ly-41-thai-ly",
+          "experience": "food",
+          "name": "Bún Riêu Chị Lan - Thái Ly",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "cao-lau-hoi-an-collective-le-van-mien-23c-le-van-mien",
+          "experience": "food",
+          "name": "Cao Lầu Hội An Collective - Lê Văn Miến",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "com-tam-ngon-thao-dien-xuan-thuy-54-xuan-thuy",
+          "experience": "food",
+          "name": "Cơm Tấm Ngon Thảo Điền - Xuân Thủy",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "huyen-banh-da-cua-15-nguyen-van-huong",
+          "experience": "food",
+          "name": "Huyền - Bánh Đa Cua",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "nha-hang-chay-soha-plant-based-39-tran-ngoc-dien",
+          "experience": "food",
+          "name": "Nhà Hàng Chay Soha Plant - Based",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "pasteur-street-craft-beer-thao-dien-120-xuan-thuy",
           "experience": "bars",
           "name": "Pasteur Street Craft Beer – Thảo Điền",
@@ -831,9 +1065,65 @@
           ]
         },
         {
+          "id": "pho-24-31-thao-dien-31-thao-dien",
+          "experience": "food",
+          "name": "Phở 24 - 31 Thảo Điền",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pho-hung-thao-dien-74-1b-nguyen-cu",
+          "experience": "food",
+          "name": "Phở Hùng - Thảo Điền",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pho-viet-nam-by-chef-vo-quoc-tran-ngoc-dien-18-tran-ngoc-dien",
+          "experience": "food",
+          "name": "Phở Việt Nam By Chef Vo Quoc - Trần Ngọc Diện",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "pickoland-thao-dien",
           "experience": "sport",
           "name": "PickoLand Thảo Điền Pickleball Club",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "quan-bui-garden-55a-ngo-quang-huy",
+          "experience": "food",
+          "name": "Quán Bụi Garden",
           "links": 1,
           "missing": [
             "location",
@@ -873,6 +1163,19 @@
           ]
         },
         {
+          "id": "ba-thao-bun-cha-gia-truyen-ha-noi-nguyen-cu-64-nguyen-cu",
+          "experience": "food",
+          "name": "Bà Thảo - Bún Chả Gia Truyền Hà Nội - Nguyễn Cừ",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "biacraft-thao-dien-90-xuan-thuy",
           "experience": "bars",
           "name": "BiaCraft – Thảo Điền",
@@ -886,9 +1189,74 @@
           ]
         },
         {
+          "id": "bun-bo-hue-co-do-thao-dien-13-nguyen-van-huong",
+          "experience": "food",
+          "name": "Bún Bò Huế - Cố Đô Thảo Điền",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu"
+          ]
+        },
+        {
           "id": "dac-san-keo-cu-do-ha-tinh-tai-tp-ho-chi-minh-rp7j-m2",
           "experience": "food",
           "name": "Đặc Sản Kẹo Cu Đơ Hà Tĩnh Tại Tp. Hồ Chí Minh",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "di-giao-bun-thit-nuong-43-xuan-thuy-43-xuan-thuy",
+          "experience": "food",
+          "name": "Dì Giao - Bún Thịt Nướng - 43 Xuân Thuỷ",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "hu-tieu-mi-a-lu-truc-duong-2-truc-duong",
+          "experience": "food",
+          "name": "Hủ Tiếu Mì A Lú - Trúc Đường",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "oc-nhien-duong-49b-8-duong-49b",
+          "experience": "food",
+          "name": "Ốc Nhiên - Đường 49B",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pho-bui-gia-56-xuan-thuy",
+          "experience": "food",
+          "name": "Phở Bùi Gia",
           "links": 1,
           "missing": [
             "status",
@@ -922,6 +1290,70 @@
             "hours",
             "menu",
             "prices"
+          ]
+        },
+        {
+          "id": "pho-thin-13-lo-duc-ha-noi-co-so-thao-dien-8-13-duong-49b",
+          "experience": "food",
+          "name": "Phở Thìn 13 Lò Đúc Hà Nội - Cơ Sở Thảo Điền",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "tao-banhmi-cafe-xuan-thuy-44-xuan-thuy",
+          "experience": "food",
+          "name": "TAO Banhmi Cafe - Xuân Thủy",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "tuyen-ky-banh-mi-heo-quay-xuan-thuy-56-xuan-thuy",
+          "experience": "food",
+          "name": "Tuyền Ký - Bánh Mì Heo Quay - Xuân Thủy",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "vua-banh-mi-thao-dien-81-thao-dien",
+          "experience": "food",
+          "name": "Vua Bánh Mì - Thảo Điền",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "bun-bo-hue-chimote-kitchen-thao-dien-28-thao-dien",
+          "experience": "food",
+          "name": "Bún Bò Huế Chimôtê Kitchen - Thảo Điền",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu"
           ]
         }
       ]

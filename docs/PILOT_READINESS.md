@@ -7,19 +7,19 @@ Pilot gate (plan D91): **20–25 featured branches in District 1 and 10–15 in 
 | Catchment | Venues | Featured-ready (pin + hours + price) | Target | Gap |
 | --- | ---: | ---: | ---: | ---: |
 | District 1 – CBD | 51 | **3** | 20–25 | 17 |
-| Thảo Điền | 3 | **0** | 10–15 | 10 |
+| Thảo Điền | 35 | **0** | 10–15 | 10 |
 
 ## Field coverage
 
 | Field | District 1 – CBD | Thảo Điền |
 | --- | ---: | ---: |
-| Validated pin (exact/building) *(gate)* | 16/51 (31 %) | 3/3 (100 %) |
-| Opening hours *(gate)* | 18/51 (35 %) | 0/3 (0 %) |
-| ≥ 1 confirmed dish price *(gate)* | 7/51 (14 %) | 0/3 (0 %) |
-| Google Maps share link | 7/51 (14 %) | 3/3 (100 %) |
-| Price unit | 0/51 (0 %) | 0/3 (0 %) |
-| Phone / contact | 3/51 (6 %) | 0/3 (0 %) |
-| Source date (lastVerified) | 51/51 (100 %) | 3/3 (100 %) |
+| Validated pin (exact/building) *(gate)* | 16/51 (31 %) | 14/35 (40 %) |
+| Opening hours *(gate)* | 18/51 (35 %) | 0/35 (0 %) |
+| ≥ 1 confirmed dish price *(gate)* | 7/51 (14 %) | 5/35 (14 %) |
+| Google Maps share link | 7/51 (14 %) | 3/35 (9 %) |
+| Price unit | 0/51 (0 %) | 0/35 (0 %) |
+| Phone / contact | 3/51 (6 %) | 0/35 (0 %) |
+| Source date (lastVerified) | 51/51 (100 %) | 35/35 (100 %) |
 
 ## Worklist — District 1 – CBD
 
@@ -86,7 +86,39 @@ Closest to ready first. ✓ = recorded · · = missing.
 
 | Venue | Dish links | Pin | Hours | Price | Share link | Unit | Contact | Source date | Missing |
 | --- | ---: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | --- |
+| KIỐT Thảo Điền - Bún Chả & Bánh Cuốn Chấm `kiot-thao-dien-bun-cha-banh-cuon-cham-39-nguyen-duy-hieu` | 3 | ✓ | · | ✓ | · | · | · | ✓ | hours, shareLink, priceUnit, contact |
+| Bún Bò Huế Chimôtê Kitchen - Thảo Điền `bun-bo-hue-chimote-kitchen-thao-dien-28-thao-dien` | 1 | ✓ | · | ✓ | · | · | · | ✓ | hours, shareLink, priceUnit, contact |
 | Đặc Sản Kẹo Cu Đơ Hà Tĩnh Tại Tp. Hồ Chí Minh `dac-san-keo-cu-do-ha-tinh-tai-tp-ho-chi-minh-rp7j-m2` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Phở gà Hà Nội 35K - Thảo Điền `pho-ga-ha-noi-35k-thao-dien-1-duong-so-49b` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Phở Gà Hà Nội - T3 Thảo Điền `pho-ga-ha-noi-t3-thao-dien-40-2-d10` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
+| Green Chay - Cơm Chay & Bún Chay - Quốc Hương `green-chay-com-chay-bun-chay-quoc-huong-33-12-quoc-huong` | 2 | · | · | ✓ | · | · | · | ✓ | pin, hours, shareLink, priceUnit, contact |
+| Quán Phở Quỳnh Anh - Nguyễn Bá Huân `quan-pho-quynh-anh-nguyen-ba-huan-6-nguyen-ba-huan` | 2 | · | · | ✓ | · | · | · | ✓ | pin, hours, shareLink, priceUnit, contact |
+| Bà Thảo - Bún Chả Gia Truyền Hà Nội - Nguyễn Cừ `ba-thao-bun-cha-gia-truyen-ha-noi-nguyen-cu-64-nguyen-cu` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Bún Bò Huế - Cố Đô Thảo Điền `bun-bo-hue-co-do-thao-dien-13-nguyen-van-huong` | 1 | · | · | ✓ | · | · | · | ✓ | pin, hours, shareLink, priceUnit, contact |
+| Dì Giao - Bún Thịt Nướng - 43 Xuân Thuỷ `di-giao-bun-thit-nuong-43-xuan-thuy-43-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Hủ Tiếu Mì A Lú - Trúc Đường `hu-tieu-mi-a-lu-truc-duong-2-truc-duong` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Ốc Nhiên - Đường 49B `oc-nhien-duong-49b-8-duong-49b` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Phở Bùi Gia `pho-bui-gia-56-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Phở Thìn 13 Lò Đúc Hà Nội - Cơ Sở Thảo Điền `pho-thin-13-lo-duc-ha-noi-co-so-thao-dien-8-13-duong-49b` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| TAO Banhmi Cafe - Xuân Thủy `tao-banhmi-cafe-xuan-thuy-44-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Tuyền Ký - Bánh Mì Heo Quay - Xuân Thủy `tuyen-ky-banh-mi-heo-quay-xuan-thuy-56-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Vua Bánh Mì - Thảo Điền `vua-banh-mi-thao-dien-81-thao-dien` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Mộc Gia - Bún Đậu, Bún Riêu & Bún Chả Hà Nội `moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi-27-nguyen-quy-duc` | 4 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Mai Coffee & Restaurant - Lê Văn Miến `mai-coffee-restaurant-le-van-mien-18-le-van-mien` | 3 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Phở SOL - Thảo Điền `pho-sol-thao-dien-37-xuan-thuy` | 3 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Kim Kê Phở - Phở Gà, Phở Trộn, Bún Thang - Trần Ngọc Diện `kim-ke-pho-pho-ga-pho-tron-bun-thang-tran-ngoc-dien-19-tran-ngoc-dien` | 2 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Madame Lam `madame-lam-10-tran-ngoc-dien` | 2 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bún Bò Huế O Mai - Nguyễn Văn Hưởng `bun-bo-hue-o-mai-nguyen-van-huong-258-nguyen-van-huong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bún Bò Huế Trang `bun-bo-hue-trang-9-nguyen-ba-lan` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bún Chả Hà Nội Hương Xưa - Xuân Thuỷ `bun-cha-ha-noi-huong-xua-xuan-thuy-19-xuan-thuy` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bún Đậu Homemade - Quốc Hương `bun-dau-homemade-quoc-huong-14r-quoc-huong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bún Riêu Chị Lan - Thái Ly `bun-rieu-chi-lan-thai-ly-41-thai-ly` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Cao Lầu Hội An Collective - Lê Văn Miến `cao-lau-hoi-an-collective-le-van-mien-23c-le-van-mien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Cơm Tấm Ngon Thảo Điền - Xuân Thủy `com-tam-ngon-thao-dien-xuan-thuy-54-xuan-thuy` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Huyền - Bánh Đa Cua `huyen-banh-da-cua-15-nguyen-van-huong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Nhà Hàng Chay Soha Plant - Based `nha-hang-chay-soha-plant-based-39-tran-ngoc-dien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Phở 24 - 31 Thảo Điền `pho-24-31-thao-dien-31-thao-dien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Phở Hùng - Thảo Điền `pho-hung-thao-dien-74-1b-nguyen-cu` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Phở Việt Nam By Chef Vo Quoc - Trần Ngọc Diện `pho-viet-nam-by-chef-vo-quoc-tran-ngoc-dien-18-tran-ngoc-dien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Quán Bụi Garden `quan-bui-garden-55a-ngo-quang-huy` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 
