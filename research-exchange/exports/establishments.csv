@@ -771,6 +771,38 @@ bep-ha-noi-banh-goi-ha-noi-574-1-8-huynh-thi-hai,food,Bếp Hà Nội - Bánh G�
 an-vat-heo-thy-nem-chua-ran-banh-goi-bo-vien-1-duong-so-1,food,"Ăn Vặt Heo Thỳ - Nem Chua Rán, Bánh Gối & Bò Viên","1 Đường Số 1, Thủ Đức, TP. Hồ Chí Minh",Phường Phước Long,106.772459,10.820445,exact,eatery,1,2026-11-30
 chao-trang-ca-loc-kho-tieu-656-quang-trung,food,Cháo Trắng & Cá Lóc Kho Tiêu,"656 Quang Trung, Gò Vấp, TP. Hồ Chí Minh",Phường Gò Vấp,106.673176,10.828843,street,eatery,1,2026-11-30
 3-chim-7-noi-banh-troi-nuoc-hat-sen-14-nguyen-van-bao,food,3 Chìm 7 Nổi - Bánh Trôi Nước Hạt Sen,"14 Nguyễn Văn Bảo, Gò Vấp, TP. Hồ Chí Minh",Phường Hạnh Thông,106.686755,10.822176,street,street-stall,1,2026-11-30
+pho-sol-thao-dien-37-xuan-thuy,food,Phở SOL - Thảo Điền,"37 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.734706,10.803753,street,eatery,3,2026-12-01
+pho-thin-13-lo-duc-ha-noi-co-so-thao-dien-8-13-duong-49b,food,Phở Thìn 13 Lò Đúc Hà Nội - Cơ Sở Thảo Điền,"8/13 Đường 49B, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.728694,10.801586,exact,eatery,1,2026-12-01
+pho-viet-nam-by-chef-vo-quoc-tran-ngoc-dien-18-tran-ngoc-dien,food,Phở Việt Nam By Chef Vo Quoc - Trần Ngọc Diện,"18 Trần Ngọc Diện, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.73997,10.804815,street,eatery,1,2026-12-01
+kim-ke-pho-pho-ga-pho-tron-bun-thang-tran-ngoc-dien-19-tran-ngoc-dien,food,"Kim Kê Phở - Phở Gà, Phở Trộn, Bún Thang - Trần Ngọc Diện","19 Trần Ngọc Diện, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.73997,10.804815,street,eatery,2,2026-12-01
+quan-pho-quynh-anh-nguyen-ba-huan-6-nguyen-ba-huan,food,Quán Phở Quỳnh Anh - Nguyễn Bá Huân,"6 Nguyễn Bá Huân, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.729071,10.804055,street,eatery,2,2026-12-01
+pho-hung-thao-dien-74-1b-nguyen-cu,food,Phở Hùng - Thảo Điền,"74/1B Nguyễn Cừ, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.728167,10.804095,street,eatery,1,2026-12-01
+pho-24-31-thao-dien-31-thao-dien,food,Phở 24 - 31 Thảo Điền,"31 Thảo Điền, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.738253,10.801316,street,eatery,1,2026-12-01
+pho-bui-gia-56-xuan-thuy,food,Phở Bùi Gia,"56 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.731826,10.803083,exact,eatery,1,2026-12-01
+bun-bo-hue-chimote-kitchen-thao-dien-28-thao-dien,food,Bún Bò Huế Chimôtê Kitchen - Thảo Điền,"28 Thảo Điền, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.738853,10.8063,exact,eatery,1,2026-12-01
+bun-bo-hue-co-do-thao-dien-13-nguyen-van-huong,food,Bún Bò Huế - Cố Đô Thảo Điền,"13 Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.725718,10.806729,street,eatery,1,2026-12-01
+bun-bo-hue-o-mai-nguyen-van-huong-258-nguyen-van-huong,food,Bún Bò Huế O Mai - Nguyễn Văn Hưởng,"258 Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.728262,10.81642,street,eatery,1,2026-12-01
+bun-bo-hue-trang-9-nguyen-ba-lan,food,Bún Bò Huế Trang,"9 Nguyễn Bá Lân, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.736372,10.802593,street,eatery,1,2026-12-01
+bun-cha-ha-noi-huong-xua-xuan-thuy-19-xuan-thuy,food,Bún Chả Hà Nội Hương Xưa - Xuân Thuỷ,"19 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.730746,10.803054,street,eatery,1,2026-12-01
+moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi-27-nguyen-quy-duc,food,"Mộc Gia - Bún Đậu, Bún Riêu & Bún Chả Hà Nội","27 Nguyễn Quý Đức, Thảo Điền, TP. Hồ Chí Minh",Phường Bình Trưng,106.738455,10.7992,street,eatery,4,2026-12-01
+kiot-thao-dien-bun-cha-banh-cuon-cham-39-nguyen-duy-hieu,food,KIỐT Thảo Điền - Bún Chả & Bánh Cuốn Chấm,"39 Nguyễn Duy Hiệu, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.736507,10.80298,exact,eatery,3,2026-12-01
+ba-thao-bun-cha-gia-truyen-ha-noi-nguyen-cu-64-nguyen-cu,food,Bà Thảo - Bún Chả Gia Truyền Hà Nội - Nguyễn Cừ,"64 Nguyễn Cừ, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.728212,10.804104,exact,eatery,1,2026-12-01
+bun-dau-homemade-quoc-huong-14r-quoc-huong,food,Bún Đậu Homemade - Quốc Hương,"14R Quốc Hương, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.73245,10.802776,street,eatery,1,2026-12-01
+di-giao-bun-thit-nuong-43-xuan-thuy-43-xuan-thuy,food,Dì Giao - Bún Thịt Nướng - 43 Xuân Thuỷ,"43 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.731709,10.80327,exact,eatery,1,2026-12-01
+com-tam-ngon-thao-dien-xuan-thuy-54-xuan-thuy,food,Cơm Tấm Ngon Thảo Điền - Xuân Thủy,"54 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.730746,10.803054,street,eatery,1,2026-12-01
+tuyen-ky-banh-mi-heo-quay-xuan-thuy-56-xuan-thuy,food,Tuyền Ký - Bánh Mì Heo Quay - Xuân Thủy,"56 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.731826,10.803083,exact,eatery,1,2026-12-01
+tao-banhmi-cafe-xuan-thuy-44-xuan-thuy,food,TAO Banhmi Cafe - Xuân Thủy,"44 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.730351,10.802925,exact,eatery,1,2026-12-01
+green-chay-com-chay-bun-chay-quoc-huong-33-12-quoc-huong,food,Green Chay - Cơm Chay & Bún Chay - Quốc Hương,"33/12 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.73245,10.802776,street,eatery,2,2026-12-01
+nha-hang-chay-soha-plant-based-39-tran-ngoc-dien,food,Nhà Hàng Chay Soha Plant - Based,"39 Trần Ngọc Diện, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.73997,10.804815,street,restaurant,1,2026-12-01
+hu-tieu-mi-a-lu-truc-duong-2-truc-duong,food,Hủ Tiếu Mì A Lú - Trúc Đường,"2 Trúc Đường, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.733143,10.808696,exact,eatery,1,2026-12-01
+huyen-banh-da-cua-15-nguyen-van-huong,food,Huyền - Bánh Đa Cua,"15 Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.727362,10.803233,street,eatery,1,2026-12-01
+oc-nhien-duong-49b-8-duong-49b,food,Ốc Nhiên - Đường 49B,"8 Đường 49B, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.728892,10.801534,exact,eatery,1,2026-12-01
+mai-coffee-restaurant-le-van-mien-18-le-van-mien,food,Mai Coffee & Restaurant - Lê Văn Miến,"18 Lê Văn Miến, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.73333,10.805222,street,restaurant,3,2026-12-01
+cao-lau-hoi-an-collective-le-van-mien-23c-le-van-mien,food,Cao Lầu Hội An Collective - Lê Văn Miến,"23C Lê Văn Miến, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.73333,10.805222,street,restaurant,1,2026-12-01
+madame-lam-10-tran-ngoc-dien,food,Madame Lam,"10 Trần Ngọc Diện, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.73997,10.804815,street,restaurant,2,2026-12-01
+quan-bui-garden-55a-ngo-quang-huy,food,Quán Bụi Garden,"55A Ngô Quang Huy, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.734087,10.804356,street,restaurant,1,2026-12-01
+vua-banh-mi-thao-dien-81-thao-dien,food,Vua Bánh Mì - Thảo Điền,"81 Thảo Điền, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.734739,10.806448,exact,eatery,1,2026-12-01
+bun-rieu-chi-lan-thai-ly-41-thai-ly,food,Bún Riêu Chị Lan - Thái Ly,"41 Thái Ly, Thảo Điền, TP. Hồ Chí Minh",Phường An Khánh,106.72949,10.804753,street,eatery,1,2026-12-01
 banh-mi-que-pate-gia-truyen-quan-mau-hai-phong-154-duong-so-2,food,Bánh mì que - Pate gia truyền Quán Mau Hải Phòng,"154 Đường Số 2, Gò Vấp, TP. Hồ Chí Minh",Gò Vấp,106.6621091,10.8499385,exact,eatery,1,2026-11-28
 banh-mi-que-pate-hai-phong-me-nam-291-45-nguyen-hong-dao,food,Bánh mì que pate Hải Phòng Mẹ Nấm,"291/45 Nguyễn Hồng Đào, Tân Bình, TP. Hồ Chí Minh",Tân Bình,106.6433419,10.7954887,exact,eatery,1,2026-11-28
 the-bready-banh-mi-pate-que-hai-phong-686-6-cach-mang-thang-8,food,The Bready - Bánh Mì Pate Que Hải Phòng,"686/6 Cách Mạng Tháng 8, Tân Bình, TP. Hồ Chí Minh",Tân Bình,106.6639547,10.7875303,exact,eatery,1,2026-11-28

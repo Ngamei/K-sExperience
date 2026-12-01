@@ -9640,6 +9640,570 @@
       "lastVerified": "2026-11-30"
     },
     {
+      "dishId": "pho-sai-gon",
+      "restaurantId": "pho-sol-thao-dien-37-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Phở SOL - Thảo Điền” at 37 Xuân Thủy, P. Thảo Điền (999+ reviews) shows a beef phở menu (phở nạm, phở gầu, wagyu tái). Regional style not confirmed.",
+        "url": "https://shopeefood.vn/ho-chi-minh/pho-sol-thao-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-chay",
+      "restaurantId": "pho-sol-thao-dien-37-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Phở SOL - Thảo Điền” (37 Xuân Thủy) has a “Phở Chay Thanh Lành” menu section.",
+        "url": "https://shopeefood.vn/ho-chi-minh/pho-thin-by-sol-thao-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-cuon",
+      "restaurantId": "pho-sol-thao-dien-37-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn “Phở SOL - Thảo Điền” at 37 Xuân Thủy, P. Thảo Điền lists phở cuốn alongside phở, nem and bún.",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-sol-thao-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-bo-ha-noi",
+      "restaurantId": "pho-thin-13-lo-duc-ha-noi-co-so-thao-dien-8-13-duong-49b",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Phở Thìn 13 Lò Đúc Hà Nội - Cơ Sở Thảo Điền” at 8/13 Đường 49B, P. Thảo Điền (100+ reviews, 06:15–21:00); the venue's name names the Hà Nội phở brand (Phở Thìn Lò Đúc).",
+        "url": "https://shopeefood.vn/ho-chi-minh/pho-thin-13-lo-duc-ha-noi-co-so-thao-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-sai-gon",
+      "restaurantId": "pho-viet-nam-by-chef-vo-quoc-tran-ngoc-dien-18-tran-ngoc-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Phở Việt Nam By Chef Vo Quoc - Trần Ngọc Diện” at 18 Trần Ngọc Diện, P. Thảo Điền; the venue's name names phở. Regional style not confirmed.",
+        "url": "https://shopeefood.vn/ho-chi-minh/pho-viet-nam-by-chef-vo-quoc-tran-ngoc-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-ga-ha-noi",
+      "restaurantId": "kim-ke-pho-pho-ga-pho-tron-bun-thang-tran-ngoc-dien-19-tran-ngoc-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Kim Kê Phở - Phở Gà, Phở Trộn, Bún Thang” at 19 Trần Ngọc Diện, P. Thảo Điền (500+ reviews, “Quán Yêu Thích”); the venue's name names phở gà. Regional style not confirmed.",
+        "url": "https://shopeefood.vn/ho-chi-minh/kim-ke-pho-tran-ngoc-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-thang",
+      "restaurantId": "kim-ke-pho-pho-ga-pho-tron-bun-thang-tran-ngoc-dien-19-tran-ngoc-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Kim Kê Phở - Phở Gà, Phở Trộn, Bún Thang” at 19 Trần Ngọc Diện, P. Thảo Điền; the venue's name names bún thang.",
+        "url": "https://shopeefood.vn/ho-chi-minh/kim-ke-pho-tran-ngoc-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-sai-gon",
+      "restaurantId": "quan-pho-quynh-anh-nguyen-ba-huan-6-nguyen-ba-huan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Quán Phở Quỳnh Anh - Nguyễn Bá Huân” at 6 Nguyễn Bá Huân, P. Thảo Điền; the venue's name names phở. Regional style not confirmed.",
+        "url": "https://shopeefood.vn/ho-chi-minh/quan-pho-quynh-anh-duong-268"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "hu-tieu-bo-kho",
+      "restaurantId": "quan-pho-quynh-anh-nguyen-ba-huan-6-nguyen-ba-huan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Quán Phở Quỳnh Anh - Nguyễn Bá Huân” (6 Nguyễn Bá Huân) lists hủ tiếu sườn bò kho at 62.000đ.",
+        "url": "https://shopeefood.vn/ho-chi-minh/quan-pho-quynh-anh-duong-268"
+      },
+      "priceVnd": {
+        "min": 62000,
+        "max": 62000
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-sai-gon",
+      "restaurantId": "pho-hung-thao-dien-74-1b-nguyen-cu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn “Phở Hùng - Thảo Điền” at 74/1B Nguyễn Cừ (Khu Thảo Điền), P. Thảo Điền (08:00–20:00); the venue's name names phở. Regional style not confirmed.",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-hung-thao-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-sai-gon",
+      "restaurantId": "pho-24-31-thao-dien-31-thao-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn “Phở 24 - 31 Thảo Điền” at 31 Thảo Điền, P. Thảo Điền (06:00–22:00); the venue's name names phở. Regional style not confirmed.",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-24-31-thao-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-sai-gon",
+      "restaurantId": "pho-bui-gia-56-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "mia.vn “Lưu ngay top 8 quán ăn Thảo Điền ngon quên lối về” lists Phở Bùi Gia at 56 Xuân Thủy, Thảo Điền (6:00–13:30, 16:30–22:00) with phở tái, nạm and bò viên; foody reviewers call it phở Bắc. Regional style not confirmed.",
+        "url": "https://mia.vn/cam-nang-du-lich/top-quan-an-thao-dien-17021"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-bo-hue",
+      "restaurantId": "bun-bo-hue-chimote-kitchen-thao-dien-28-thao-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Bún Bò Huế Chimôtê Kitchen - Thảo Điền” at 28 Thảo Điền, P. Thảo Điền lists bún bò Huế from 80.000đ (giò heo) to 119.000đ (full topping).",
+        "url": "https://shopeefood.vn/ho-chi-minh/bun-bo-hue-chimote-kitchen-thao-dien"
+      },
+      "priceVnd": {
+        "min": 80000,
+        "max": 119000
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-bo-hue",
+      "restaurantId": "bun-bo-hue-co-do-thao-dien-13-nguyen-van-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Bún Bò Huế - Cố Đô Thảo Điền” at 13 Nguyễn Văn Hưởng, P. Thảo Điền lists bún bò at 60.000đ and bún bò cố đô at 75.000đ.",
+        "url": "https://shopeefood.vn/ho-chi-minh/bun-bo-hue-co-do-thao-dien"
+      },
+      "priceVnd": {
+        "min": 60000,
+        "max": 75000
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-bo-hue",
+      "restaurantId": "bun-bo-hue-o-mai-nguyen-van-huong-258-nguyen-van-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Bún Bò Huế O Mai - Nguyễn Văn Hưởng” at 258 Nguyễn Văn Hưởng, P. Thảo Điền; the venue's name names bún bò Huế.",
+        "url": "https://shopeefood.vn/ho-chi-minh/bun-bo-hue-o-mai-nguyen-van-huong"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-bo-hue",
+      "restaurantId": "bun-bo-hue-trang-9-nguyen-ba-lan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Bún Bò Huế Trang” at 9 Nguyễn Bá Lân, P. Thảo Điền; the venue's name names bún bò Huế (special bowl listed at 80.000đ).",
+        "url": "https://shopeefood.vn/ho-chi-minh/bun-bo-hue-trang"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-cha-ha-noi",
+      "restaurantId": "bun-cha-ha-noi-huong-xua-xuan-thuy-19-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Bún Chả Hà Nội Hương Xưa - Xuân Thuỷ” at 19 Xuân Thuỷ, P. Thảo Điền; the venue's name names bún chả Hà Nội.",
+        "url": "https://shopeefood.vn/ho-chi-minh/huyen-anh-bun-rieu-cua-top-mo-xuan-thuy"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-cha-ha-noi",
+      "restaurantId": "moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi-27-nguyen-quy-duc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Mộc Gia - Bún Đậu, Bún Riêu & Bún Chả Hà Nội” at 27 Nguyễn Quý Đức, P. Thảo Điền; menu lists bún chả.",
+        "url": "https://shopeefood.vn/ho-chi-minh/moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-rieu-cua",
+      "restaurantId": "moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi-27-nguyen-quy-duc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Mộc Gia” (27 Nguyễn Quý Đức) menu lists bún riêu with extra riêu cua add-on.",
+        "url": "https://shopeefood.vn/ho-chi-minh/moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-dau-mam-tom",
+      "restaurantId": "moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi-27-nguyen-quy-duc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Mộc Gia” (27 Nguyễn Quý Đức) has a bún đậu mắm tôm menu section.",
+        "url": "https://shopeefood.vn/ho-chi-minh/moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "banh-cuon-thanh-tri",
+      "restaurantId": "moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi-27-nguyen-quy-duc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Mộc Gia” (27 Nguyễn Quý Đức) menu lists bánh cuốn. Regional style not confirmed.",
+        "url": "https://shopeefood.vn/ho-chi-minh/moc-gia-bun-dau-bun-rieu-bun-cha-ha-noi"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-cha-ha-noi",
+      "restaurantId": "kiot-thao-dien-bun-cha-banh-cuon-cham-39-nguyen-duy-hieu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “KIỐT Thảo Điền - Bún Chả & Bánh Cuốn Chấm” at 39 Nguyễn Duy Hiệu, P. Thảo Điền lists Bún Chả (regular) 72.000đ and Special 95.000đ.",
+        "url": "https://shopeefood.vn/ho-chi-minh/kiot-thao-dien-bun-cha-banh-cuon-cham"
+      },
+      "priceVnd": {
+        "min": 72000,
+        "max": 95000
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "banh-cuon-thanh-tri",
+      "restaurantId": "kiot-thao-dien-bun-cha-banh-cuon-cham-39-nguyen-duy-hieu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “KIỐT Thảo Điền” (39 Nguyễn Duy Hiệu) lists Bánh Cuốn and Bánh Cuốn Trứng (bánh cuốn chấm 68.000–72.000đ). Regional style not confirmed.",
+        "url": "https://shopeefood.vn/ho-chi-minh/kiot-thao-dien-bun-cha-banh-cuon-cham"
+      },
+      "priceVnd": {
+        "min": 68000,
+        "max": 72000
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-thang",
+      "restaurantId": "kiot-thao-dien-bun-cha-banh-cuon-cham-39-nguyen-duy-hieu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “KIỐT Thảo Điền” (39 Nguyễn Duy Hiệu) menu lists Bún Thang.",
+        "url": "https://shopeefood.vn/ho-chi-minh/kiot-thao-dien-bun-cha-banh-cuon-cham"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-cha-ha-noi",
+      "restaurantId": "ba-thao-bun-cha-gia-truyen-ha-noi-nguyen-cu-64-nguyen-cu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Bà Thảo - Bún Chả Gia Truyền Hà Nội - Nguyễn Cừ” at 64 Nguyễn Cừ, P. Thảo Điền (07:00–21:00); the venue's name names bún chả Hà Nội.",
+        "url": "https://shopeefood.vn/ho-chi-minh/ba-thao-bun-cha-gia-truyen-ha-noi-nguyen-cu"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-dau-mam-tom",
+      "restaurantId": "bun-dau-homemade-quoc-huong-14r-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Bún Đậu Homemade - Quốc Hương” at 14R Quốc Hương, P. Thảo Điền lists bún đậu sets (each with a jar of mắm tôm), plain bún đậu 55.000đ.",
+        "url": "https://shopeefood.vn/ho-chi-minh/bun-dau-homemade-quoc-huong"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-thit-nuong",
+      "restaurantId": "di-giao-bun-thit-nuong-43-xuan-thuy-43-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Dì Giao - Bún Thịt Nướng - 43 Xuân Thuỷ” at 43 Xuân Thuỷ, P. Thảo Điền; the venue's name names bún thịt nướng.",
+        "url": "https://shopeefood.vn/ho-chi-minh/di-giao-bun-thit-nuong-43-xuan-thuy"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "com-tam-sai-gon",
+      "restaurantId": "com-tam-ngon-thao-dien-xuan-thuy-54-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Cơm Tấm Ngon Thảo Điền - Xuân Thủy” at 54 Xuân Thủy, P. Thảo Điền; the venue's name names cơm tấm.",
+        "url": "https://shopeefood.vn/ho-chi-minh/com-tam-ngon-thao-dien-xuan-thuy"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "banh-mi-sai-gon",
+      "restaurantId": "tuyen-ky-banh-mi-heo-quay-xuan-thuy-56-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Tuyền Ký - Bánh Mì Heo Quay - Xuân Thủy” at 56 Xuân Thủy, P. Thảo Điền; toplist.vn “Top 5 Quán bánh mì ngon nhất Quận 2” also lists Bánh Mì Heo Quay Tuyền Ký at 56 Xuân Thủy. The venue's name names bánh mì.",
+        "url": "https://shopeefood.vn/ho-chi-minh/tuyen-ky-banh-mi-heo-quay-xuan-thuy"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "banh-mi-sai-gon",
+      "restaurantId": "tao-banhmi-cafe-xuan-thuy-44-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “TAO Banhmi Cafe - Xuân Thủy” at 44 Xuân Thủy, P. Thảo Điền sells bánh mì (plus tea and coffee).",
+        "url": "https://shopeefood.vn/ho-chi-minh/tao-banhmi-cafe-xuan-thuy"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "com-chay",
+      "restaurantId": "green-chay-com-chay-bun-chay-quoc-huong-33-12-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Green Chay - Cơm Chay & Bún Chay - Quốc Hương” at 33/12 Quốc Hương, P. Thảo Điền; the venue's name names cơm chay.",
+        "url": "https://shopeefood.vn/ho-chi-minh/quan-chay-happy-veggie-thao-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-rieu-chay",
+      "restaurantId": "green-chay-com-chay-bun-chay-quoc-huong-33-12-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Green Chay” (33/12 Quốc Hương) lists Bún Riêu Chay at 49.000đ.",
+        "url": "https://shopeefood.vn/ho-chi-minh/quan-chay-happy-veggie-thao-dien"
+      },
+      "priceVnd": {
+        "min": 49000,
+        "max": 49000
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "goi-cuon-chay",
+      "restaurantId": "nha-hang-chay-soha-plant-based-39-tran-ngoc-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Nhà Hàng Chay Soha Plant - Based” at 39 Trần Ngọc Diện, P. Thảo Điền lists vegetarian spring rolls (gỏi cuốn chay).",
+        "url": "https://shopeefood.vn/ho-chi-minh/nha-hang-chay-soha-plant-based"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "hu-tieu-nam-vang",
+      "restaurantId": "hu-tieu-mi-a-lu-truc-duong-2-truc-duong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Hủ Tiếu Mì A Lú - Trúc Đường” at 2 Trúc Đường, P. Thảo Điền lists Nam Vang-style hủ tiếu.",
+        "url": "https://shopeefood.vn/ho-chi-minh/hu-tieu-mi-a-lu-truc-duong"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "banh-da-cua-hai-phong",
+      "restaurantId": "huyen-banh-da-cua-15-nguyen-van-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Huyền - Bánh Đa Cua” at 15 Nguyễn Văn Hưởng, P. Thảo Điền (15.000–45.000đ; 06:30–14:00, 16:15–21:00); the venue's name names bánh đa cua. Regional style not confirmed.",
+        "url": "https://shopeefood.vn/ho-chi-minh/huyen-banh-da-cua"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "oc-sai-gon",
+      "restaurantId": "oc-nhien-duong-49b-8-duong-49b",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Ốc Nhiên - Đường 49B” at 8 Đường Số 49B, P. Thảo Điền lists snail and shellfish dishes (ốc) plus a hotpot section.",
+        "url": "https://shopeefood.vn/ho-chi-minh/oc-nhien-duong-49b"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-rieu-cua",
+      "restaurantId": "mai-coffee-restaurant-le-van-mien-18-le-van-mien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Mai Coffee & Restaurant - Lê Văn Miến” at 18 Lê Văn Miến, P. Thảo Điền has a Vietnamese lunch section listing bún riêu cua.",
+        "url": "https://shopeefood.vn/ho-chi-minh/mai-juices-smoothies"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "mien-ga",
+      "restaurantId": "mai-coffee-restaurant-le-van-mien-18-le-van-mien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Mai Coffee & Restaurant” (18 Lê Văn Miến) lunch section lists miến gà.",
+        "url": "https://shopeefood.vn/ho-chi-minh/mai-juices-smoothies"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "rau-muong-xao-toi",
+      "restaurantId": "mai-coffee-restaurant-le-van-mien-18-le-van-mien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Mai Coffee & Restaurant” (18 Lê Văn Miến) lunch section lists rau muống xào tỏi.",
+        "url": "https://shopeefood.vn/ho-chi-minh/mai-juices-smoothies"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "cao-lau-hoi-an",
+      "restaurantId": "cao-lau-hoi-an-collective-le-van-mien-23c-le-van-mien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Cao Lầu Hội An Collective - Lê Văn Miến” at 23C Lê Văn Miến, P. Thảo Điền; the venue's name names cao lầu Hội An.",
+        "url": "https://shopeefood.vn/ho-chi-minh/hoi-an-collective-cafe-thao-dien.cu551u"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "pho-sai-gon",
+      "restaurantId": "madame-lam-10-tran-ngoc-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "amthuchiendai.vn review of Madame Lam (Michelin Guide: 10 Tran Ngoc Dien, Thao Dien) says the menu includes classics such as Phở, Cơm tấm, Bò lúc lắc. Regional style not confirmed.",
+        "url": "https://amthuchiendai.vn/en/madame-lam"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "com-tam-sai-gon",
+      "restaurantId": "madame-lam-10-tran-ngoc-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "amthuchiendai.vn review of Madame Lam (Michelin Guide: 10 Tran Ngoc Dien, Thao Dien) says the menu includes Cơm tấm.",
+        "url": "https://amthuchiendai.vn/en/madame-lam"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "quan-bui-garden-55a-ngo-quang-huy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wanderlog page for Quán Bụi Garden (55A–55B Ngô Quang Huy per the ShopeeFood brand page) — a reviewer praises the fresh spring rolls (gỏi cuốn) with sweet-sour dipping sauce.",
+        "url": "https://wanderlog.com/place/details/1122173/qun-bi-garden"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "banh-mi-sai-gon",
+      "restaurantId": "vua-banh-mi-thao-dien-81-thao-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn “Vua Bánh Mì - Thảo Điền” at 81 Thảo Điền, P. Thảo Điền (06:30–22:30); the venue's name names bánh mì.",
+        "url": "https://www.foody.vn/ho-chi-minh/vua-banh-mi-thao-dien"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
+      "dishId": "bun-rieu-cua",
+      "restaurantId": "bun-rieu-chi-lan-thai-ly-41-thai-ly",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn “Bún Riêu_ Chị Lan - Thái Ly” (Quán ăn - Món Miền Nam) at 41 Thái Ly, P. Thảo Điền (16:00–21:00); the venue's name names bún riêu.",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-rieu-chi-lan-thai-ly.x2kxbk"
+      },
+      "lastVerified": "2026-12-01"
+    },
+    {
       "dishId": "banh-mi-que-hai-phong",
       "restaurantId": "banh-mi-que-pate-gia-truyen-quan-mau-hai-phong-154-duong-so-2",
       "status": "source-listed",
