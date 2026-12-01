@@ -37,6 +37,8 @@ export function PrivacyPolicy() {
       <p>Dữ liệu được lưu trên Supabase (máy chủ tại Tokyo, Nhật Bản), bảo vệ bằng phân quyền theo từng người dùng. Đăng nhập Google/Facebook và mã SMS do các nhà cung cấp đó xử lý theo chính sách của họ.</p>
       <h2>Bản đồ Google trên trang quán</h2>
       <p>Trang của mỗi quán có thể hiển thị bản đồ Google, nhưng chỉ tải khi bạn bấm “Tải bản đồ Google”. Khi đó Google nhận yêu cầu và có thể đặt cookie theo chính sách quyền riêng tư của Google. Chúng tôi không lưu dữ liệu nào từ bản đồ đó.</p>
+      <h2>Video</h2>
+      <p>Video về món ăn và quán được nhúng từ YouTube, TikTok và Instagram; chúng tôi chỉ lưu đường dẫn. Trình phát của nền tảng chỉ tải khi bạn bấm phát (hoặc bấm “Bắt đầu xem” trong mục Xem), và nền tảng đó có thể đặt cookie theo chính sách của họ.</p>
       <h2>Quyền của bạn</h2>
       <p>Bạn có thể xem và sửa hồ sơ, và xóa vĩnh viễn tài khoản cùng toàn bộ dữ liệu cá nhân bất cứ lúc nào — xem <Link className="text-forest underline" href="/data-deletion/">Xóa dữ liệu</Link>.</p>
       {CONTACT && <p>Liên hệ: <a className="text-forest underline" href={`mailto:${CONTACT}`}>{CONTACT}</a></p>}
@@ -58,6 +60,8 @@ export function PrivacyPolicy() {
       <p>On Supabase (servers in Tokyo, Japan), protected per user. Google and Facebook sign-in and SMS codes are handled by those providers under their own policies.</p>
       <h2>Google Maps on place pages</h2>
       <p>A place page can show a Google Map, but it loads only when you tap “Load Google Map”. Google then receives the request and may set cookies under Google’s privacy policy. We store nothing from that map.</p>
+      <h2>Videos</h2>
+      <p>Food and place videos are embedded from YouTube, TikTok and Instagram; we store only the link. The platform’s player loads only when you press play (or “Start watching” in Watch), and that platform may set cookies under its own policy.</p>
       <h2>Your choices</h2>
       <p>You can view and edit your profile, and permanently delete your account and all personal data at any time — see <Link className="text-forest underline" href="/data-deletion/">Data deletion</Link>.</p>
       {CONTACT && <p>Contact: <a className="text-forest underline" href={`mailto:${CONTACT}`}>{CONTACT}</a></p>}

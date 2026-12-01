@@ -15,6 +15,8 @@ import { DishArt } from "@/components/food/dish-art";
 import { DishHeroArt, DishHeroPhoto } from "@/components/food/dish-image";
 import { OfferingPhotoCredits, OfferingRow } from "@/components/engine/offering-row";
 import { SearchElsewhere } from "@/components/engine/search-elsewhere";
+import { VideosPanel } from "@/components/media/videos-panel";
+import { videosForDish } from "@/lib/media/videos";
 import { DetailBlock, OfferingsSection } from "@/components/engine/detail";
 import { venueCardImage } from "@/lib/food/venue-photo";
 import { MyNotes } from "./my-notes";
@@ -183,6 +185,9 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
         </div>
       </div>
 
+
+      {/* D143: videos of this dish at places we list (embedded, tap to play). */}
+      <VideosPanel videos={videosForDish(d.id)} showPlace className="mt-6" />
 
       {/* D140: three panels — Culinary origin · About this dish · Regional variations. */}
       <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

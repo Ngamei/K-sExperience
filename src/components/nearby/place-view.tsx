@@ -5,6 +5,8 @@ import { buildAvailabilityIndex } from "@/lib/food/availability";
 import { useFoodData } from "@/components/food/food-data";
 import { BusinessProfile } from "@/components/business/business-profile";
 import type { BusinessProfileModel } from "@/lib/business/profile";
+import { VideosPanel } from "@/components/media/videos-panel";
+import { videosForPlace } from "@/lib/media/videos";
 
 /** Food establishment page — the shared Business Profile Engine with a Food (restaurant) model. */
 export function PlaceView({ id }: { id: string }) {
@@ -33,6 +35,9 @@ export function PlaceView({ id }: { id: string }) {
   };
   return (
     <BusinessProfile model={model} testid="place-detail" back={{ href: "/nearby/", label: t("nav.nearby") }} offeringTestId="place-offering"
-      actions={{ saved, onSave: () => toggleSavedVenue(id), saveTestId: "save-venue", visitedOn: visited, onVisited: () => toggleVisited(id), visitedTestId: "visited-venue", mapsTestId: "google-maps-link" }} />
+      actions={{ saved, onSave: () => toggleSavedVenue(id), saveTestId: "save-venue", visitedOn: visited, onVisited: () => toggleVisited(id), visitedTestId: "visited-venue", mapsTestId: "google-maps-link" }}>
+      {/* D143: videos filmed at this place. */}
+      <VideosPanel videos={videosForPlace(id)} className="p-4 md:p-4 [&_h2]:text-xl" testid="place-videos" />
+    </BusinessProfile>
   );
 }

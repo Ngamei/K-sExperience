@@ -54,7 +54,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   useEffect(() => { applyTheme(exp.id); }, [exp.id]);
   const onMap = path === "/" || path.startsWith("/explore") || (mod ? norm(path) === mod.routes.map : false);
   const onDiscover = norm(path).startsWith(norm(exp.routes.discover));
-  const fullBleed = path === "/" || path.startsWith("/explore") || path.startsWith("/nearby") ||
+  const fullBleed = path === "/" || path.startsWith("/explore") || path.startsWith("/nearby") || path.startsWith("/watch") ||
     Boolean(mod && (norm(path) === mod.routes.map || norm(path).startsWith(mod.routes.nearby))); // module establishment maps
 
   return (
