@@ -8,6 +8,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { siGooglemaps, siInstagram, siTiktok, siX } from "simple-icons";
 import { useT } from "@/lib/i18n/use-t";
+import { cn } from "@/lib/utils";
 
 /** "Bánh chuối nướng" → "banhchuoinuong" (Instagram hashtags have no spaces or diacritics). */
 export function hashtagOf(name: string): string {
@@ -37,7 +38,11 @@ function BrandIcon({ icon, bg }: { icon: Brand; bg: string }) {
 }
 const IG_GRADIENT = "radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%)";
 
-export function SearchElsewhere({ query, children, testid = "search-elsewhere" }: { query: string; children?: React.ReactNode; testid?: string }) {
+export function SearchElsewhere({ query, children, testid = "search-elsewhere", bare, className }: {
+  query: string; children?: React.ReactNode; testid?: string;
+  /** Inside another card (dish title card): no own border/background, smaller heading. */
+  bare?: boolean; className?: string;
+}) {
   const { t } = useT();
   const l = searchLinks(query);
   const items = [
@@ -47,9 +52,9 @@ export function SearchElsewhere({ query, children, testid = "search-elsewhere" }
     { id: "search-x", href: l.x, icon: siX, bg: `#${siX.hex}`, name: "X", label: t("search.x") },
   ];
   return (
-    <section className="rounded-3xl border border-line/80 bg-paper p-4 md:p-6" data-testid={testid}>
-      <h2 className="font-display text-xl text-forest">{t("search.title")}</h2>
-      <div className="mt-3 grid grid-cols-2 gap-1.5 sm:gap-2 lg:grid-cols-4">
+    <section className={cn(bare ? "" : "rounded-3xl border border-line/80 bg-paper p-4 md:p-6", className)} data-testid={testid}>
+      <h2 className={bare ? "text-[11px] font-semibold uppercase tracking-[0.14em] text-muted" : "font-display text-xl text-forest"}>{t("search.title")}</h2>
+      <div className={cn("grid grid-cols-2 gap-1.5 sm:gap-2", bare ? "mt-2" : "mt-3 lg:grid-cols-4")}>
         {/* D137: just the app name and an arrow (the full "Search on …" stays as the accessible name). */}
         {items.map(({ id, href, icon, bg, name, label }) => (
           <a key={id} href={href} target="_blank" rel="noreferrer" data-testid={id} aria-label={label} title={`${label} — ${query}`}

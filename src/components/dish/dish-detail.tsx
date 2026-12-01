@@ -169,6 +169,8 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
               </div>
             )}
           </div>
+          {/* D139: Find it elsewhere sits inside the title card, under Save / Mark as tried / Share / More from. */}
+          <SearchElsewhere query={mapsSearchTerm(d)} bare className="mt-5 border-t border-line/70 pt-4" />
         </div>
 
         {/* With a photo, the photo sits beside the title card (similar heights) and the origin map moves into the grid
@@ -181,12 +183,9 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
         </div>
       </div>
 
-      {/* D124: second row — search the dish elsewhere (Google Maps, TikTok, Instagram, X). */}
-      <div className="mt-6">
-        <SearchElsewhere query={mapsSearchTerm(d)} />
-      </div>
 
-      <div className="mt-6 grid gap-6 md:grid-cols-2">
+      {/* D140: three panels — Culinary origin · About this dish · Regional variations. */}
+      <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         <div>{originBlock}</div>
         {/* D129: ingredients, taste and dietary in one card. */}
         <Block title={t("dish.profile")} testid="dish-profile">
@@ -205,6 +204,11 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
             <div className="flex flex-wrap gap-1.5">{d.dietary.map((x) => <Badge key={x} tone="outline">{lbl(DIETARY_TAG_LABELS, x, locale)}</Badge>)}</div>
             <p className="mt-3 text-xs text-muted">{t("dish.dietaryNote")}</p>
           </section>
+        </Block>
+        <Block title={t("dish.variants")} testid="variants">
+          {variants.length > 0
+            ? <div className="grid gap-2.5">{variants.map((v) => <DishCard key={v.id} dish={v} compact />)}</div>
+            : <p className="text-sm text-muted" data-testid="no-variants">{t("dish.noVariants")}</p>}
         </Block>
       </div>
 
@@ -227,12 +231,6 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
         </OfferingsSection>
       </div>
 
-      {variants.length > 0 && (
-        <section className="mt-8" data-testid="variants">
-          <h2 className="mb-3 font-display text-2xl text-forest">{t("dish.variants")}</h2>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{variants.map((v) => <DishCard key={v.id} dish={v} compact />)}</div>
-        </section>
-      )}
     </article>
   );
 }
