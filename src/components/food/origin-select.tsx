@@ -18,19 +18,24 @@ import { cn } from "@/lib/utils";
 let autoLocateTried = false;
 const IN_CITY_KM = 40;
 
-export function OriginSelect({ className, testid = "origin-select", autoLocate = false, compact = false }: { className?: string; testid?: string; autoLocate?: boolean; /** Phones: hide the "Distance from" words (the pin icon stays). */ compact?: boolean }) {
-  const { t } = useT();
-  const originId = useFilters((s) => s.originId);
-  const setOrigin = useFilters((s) => s.pickOrigin);
+/** D120/D159 — ask once per visit for "My location" as the default starting point (never overrides a person's pick). */
+export function useAutoLocate(enabled = true) {
   useEffect(() => {
-    if (!autoLocate || autoLocateTried || useFilters.getState().originPicked || !navigator.geolocation) return;
+    if (!enabled || autoLocateTried || useFilters.getState().originPicked || !navigator.geolocation) return;
     autoLocateTried = true;
     navigator.geolocation.getCurrentPosition((p) => {
       const here: [number, number] = [p.coords.longitude, p.coords.latitude];
       if (useFilters.getState().originPicked || haversineKm(here, HCMC_CENTER) > IN_CITY_KM) return;
       useFilters.getState().setOrigin("me", here);
     }, () => { /* refused or unavailable: keep Bến Thành */ }, { timeout: 10000, maximumAge: 300000 });
-  }, [autoLocate]);
+  }, [enabled]);
+}
+
+export function OriginSelect({ className, testid = "origin-select", autoLocate = false, compact = false }: { className?: string; testid?: string; autoLocate?: boolean; /** Phones: hide the "Distance from" words (the pin icon stays). */ compact?: boolean }) {
+  const { t } = useT();
+  const originId = useFilters((s) => s.originId);
+  const setOrigin = useFilters((s) => s.pickOrigin);
+  useAutoLocate(autoLocate);
   return (
     <label className={cn("inline-flex shrink-0 items-center gap-1 text-xs text-muted", className)} data-testid={testid}>
       <MapPin className="size-3.5 text-forest" aria-hidden />

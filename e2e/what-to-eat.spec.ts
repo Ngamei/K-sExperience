@@ -358,27 +358,33 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page.getByTestId("wte-filter-count")).toHaveText("1");
   });
 
-  test("C3: distances say where they are measured from — Bến Thành by default, no GPS prompt; one shared origin", async ({ page, context }) => {
-    let asked = false;
-    await context.exposeFunction("__gpsAsked", () => { asked = true; });
-    await context.addInitScript(() => {
-      const g = navigator.geolocation;
-      if (g) g.getCurrentPosition = () => { (window as unknown as { __gpsAsked: () => void }).__gpsAsked(); };
-    });
+  test("C3/D159: Distance from lives in the filters; My location is the default when allowed and in the city; one shared origin", async ({ page, context }) => {
+    await context.grantPermissions(["geolocation"]);
+    await context.setGeolocation({ latitude: 10.7769, longitude: 106.7009 }); // District 1
     await page.goto("/what-to-eat/");
     await results(page).first().waitFor();
-    const origin = page.getByTestId("wte-origin");
-    await expect(origin).toBeVisible();
+    await expect(page.getByTestId("wte-results-section").getByTestId("wte-origin")).toHaveCount(0); // not on the page any more
+    await openFilters(page);
+    const origin = page.getByTestId("wte-controls").getByTestId("wte-origin");
     await expect(origin).toContainText("Distance from");
-    await expect(page.getByTestId("wte-origin-input").locator("option:checked")).toHaveText("Bến Thành");
+    await expect(page.getByTestId("wte-origin-input").locator("option:checked")).toHaveText("My location");
     // choosing another area changes the distances and is the same origin on Nearby
+    await apply(page);
     const km = async () => (await results(page).first().getByTestId("wte-nearest").textContent())!;
     const before = await km();
+    await openFilters(page);
     await page.getByTestId("wte-origin-input").selectOption("thao-dien");
+    await apply(page);
     await expect.poll(km).not.toBe(before);
     await page.getByRole("link", { name: /Nearby/ }).first().click();
     await expect(page.getByTestId("nearby-origin-input").locator("option:checked")).toHaveText("Thảo Điền");
-    expect(asked, "no GPS request without choosing My location").toBe(false);
+  });
+
+  test("D159: without location permission the starting point stays Bến Thành", async ({ page }) => {
+    await page.goto("/what-to-eat/");
+    await results(page).first().waitFor();
+    await openFilters(page);
+    await expect(page.getByTestId("wte-origin-input").locator("option:checked")).toHaveText("Bến Thành");
   });
 
   test("C5 (D157): 'Find food near me' leads to the lunch shortlist; the main navigation leads back (no Atlas card on the page)", async ({ page, isMobile }) => {

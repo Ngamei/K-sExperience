@@ -18,7 +18,7 @@ import {
 } from "@/lib/food/what-to-eat";
 import { ComingSoonBadge } from "./eat-today-coming-soon";
 import { COLLECTIONS, GOAL_L, MODES, OCCASION_L, applyPreset, type Preset } from "@/lib/food/what-to-eat-presets";
-import { OriginSelect } from "./origin-select";
+import { OriginSelect, useAutoLocate } from "./origin-select";
 import { useFilters } from "@/lib/store/filters";
 import { branchFacts, pickBranch, type BranchFacts } from "@/lib/food/branch";
 import { DIET_LABELS, MEAL_LABELS, lbl, SPICE_LABELS, TASTE_LABELS } from "@/lib/i18n/labels";
@@ -146,6 +146,7 @@ export function WhatToEatView() {
   const resultsRef = useRef<HTMLElement>(null);
   // C3: one shared origin (Bến Thành by default, no GPS) — the same one Nearby and the Catalogue use.
   const origin = useFilters((s) => s.originCoords);
+  useAutoLocate(true);
 
   const { savedOff, spiceOff, budgetId, budgetMode, customBudget } = st;
   const filters: WhatToEatFilters = useMemo(() => {
@@ -243,7 +244,6 @@ export function WhatToEatView() {
               {activeBasic + advancedCount > 0 && <span className="rounded-full bg-forest px-1.5 text-[10px] text-ivory" data-testid="wte-filter-count">{activeBasic + advancedCount}</span>}
             </Button>
             {picked && <span className="font-display text-lg text-forest">{t("surprisePick", l)}</span>}
-            {!picked && res.eligible > 0 && <OriginSelect testid="wte-origin" compact />}
           </div>
           {filters.budgetMaxVnd !== null || filters.budgetMinVnd !== null ? <p className="mt-1 flex items-start gap-1 text-[11.5px] text-muted" data-testid="wte-budget-note"><Info className="mt-0.5 size-3.5 shrink-0" />{t("budgetNote", l)}</p> : null}
             {res.eligible === 0 ? (
@@ -279,6 +279,8 @@ export function WhatToEatView() {
 
       <Sheet open={open} onOpenChange={setOpen} title={t("filters", l)} side="right">
         <div className="space-y-4" data-testid="wte-controls">
+          {/* D159 (PO): "Distance from" lives in the filters; My location is the default (asked once per visit). */}
+          <OriginSelect testid="wte-origin" />
             <Row label={t("meal", l)}>
               {MEALS.map((m) => <Pill key={m} active={f.meal === m} onClick={() => set({ meal: f.meal === m ? "any" : m })} testid={`wte-meal-${m}`}>{MEAL_L[m][l]}</Pill>)}
               {f.meal !== "any" && (
