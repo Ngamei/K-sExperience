@@ -16,7 +16,7 @@ import { DishArt } from "./dish-art";
 export interface MediaPhoto { url: string; credit: string; license: string; sourceUrl?: string }
 
 /** Commons hot-links accept a width parameter; other sources are used as-is. */
-const sized = (url: string, w: number) => (url.includes("Special:FilePath") ? url.replace(/width=\d+/, `width=${w}`) : url);
+export const sized = (url: string, w: number) => (url.includes("Special:FilePath") ? url.replace(/width=\d+/, `width=${w}`) : url);
 
 export function PhotoThumb({ photo, alt, size = 64, className, fallback }: { photo?: MediaPhoto; alt: string; size?: number; className?: string; fallback: React.ReactNode }) {
   const [failed, setFailed] = useState(false);

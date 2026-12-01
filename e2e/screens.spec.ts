@@ -304,3 +304,23 @@ test("D130: Settings lists countries & cities — Ho Chi Minh City active; Kuala
     await expect(page.getByTestId(`destination-${id}`)).toContainText("Coming soon");
   }
 });
+
+test("D132: Food Map markers show the dish photo when there is one, else our illustration", async ({ page }) => {
+  await stubCommonsPhotos(page);
+  await page.goto("/");
+  await expect(page.getByTestId("vietnam-map")).toHaveAttribute("data-ready", "1");
+  await expect(page.locator('[data-testid="dish-marker"] [data-kind="photo"] img').first()).toBeAttached();
+  const dishes = (await (await page.request.get("/data/food.json")).json()).dishes as { id: string; photos: unknown[] }[];
+  const noPhoto = new Set(dishes.filter((d) => !d.photos.length).map((d) => d.id));
+  for (const m of await page.getByTestId("dish-marker").all()) {
+    const id = (await m.getAttribute("data-dish-id"))!;
+    await expect(m.locator("[data-kind]").first()).toHaveAttribute("data-kind", noPhoto.has(id) ? "illustration" : /photo|illustration/);
+  }
+});
+
+test("D133: the Food Map opens on Tây Nam Bộ; All Vietnam shows every dish", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByTestId("region-tay-nam-bo").filter({ visible: true }).first()).toHaveAttribute("aria-pressed", "true");
+  await page.getByTestId("region-all").filter({ visible: true }).first().click();
+  await expect(page.getByTestId("region-all").filter({ visible: true }).first()).toHaveAttribute("aria-pressed", "true");
+});

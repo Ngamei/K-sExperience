@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { ArrowRight, List, SlidersHorizontal, X } from "lucide-react";
 import dynamic from "next/dynamic";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useT } from "@/lib/i18n/use-t";
 import { useFilters } from "@/lib/store/filters";
 import { Button } from "@/components/ui/button";
@@ -18,13 +18,24 @@ import type { MapFocus } from "./vietnam-map";
 
 const VietnamMap = dynamic(() => import("./vietnam-map").then((m) => m.VietnamMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
+/** D133: the Food Map opens on Tây Nam Bộ (once per visit, only when nothing else is chosen); "Toàn quốc" shows all. */
+export const DEFAULT_REGION = "tay-nam-bo";
+let defaultRegionApplied = false;
+
 export function ExploreView() {
   const { t, locale } = useT();
   const { provinceById, regionById, dishById } = useFoodData();
   const { dishes, ctx } = useFilteredDishes();
   const filters = useFilters((s) => s.filters);
   const set = useFilters((s) => s.set);
-  const [focus, setFocus] = useState<MapFocus>({ kind: "all" });
+  // D133: decided once, at first render, whether this visit opens on the default region.
+  const [openOnDefault] = useState(() => {
+    if (defaultRegionApplied) return false;
+    defaultRegionApplied = true;
+    const f = useFilters.getState().filters;
+    return !f.query && !f.regions.length && !f.provinces.length && !f.categories.length && !f.dishTypes.length && !f.ingredient;
+  });
+  const [focus, setFocus] = useState<MapFocus>(openOnDefault ? { kind: "region", id: DEFAULT_REGION } : { kind: "all" });
   const [nonce, setNonce] = useState(0);
   const [selectedDish, setSelectedDish] = useState<string | null>(null);
   const [filtersOpen, setFiltersOpen] = useState(false);
@@ -36,6 +47,7 @@ export function ExploreView() {
   const region = selectedRegion ? regionById.get(selectedRegion) : null;
 
   const focusOn = (f: MapFocus) => { setFocus(f); setNonce((n) => n + 1); };
+  useEffect(() => { if (openOnDefault) set({ regions: [DEFAULT_REGION] }); }, [openOnDefault, set]);
   const onProvinceClick = (id: string) => {
     const p = provinceById.get(id)!;
     set({ provinces: [id], regions: [p.regionId] });
