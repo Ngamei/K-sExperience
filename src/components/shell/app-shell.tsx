@@ -141,10 +141,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
       )}
       <main className={cn("relative flex-1", fullBleed ? "min-h-0 pb-[calc(57px+env(safe-area-inset-bottom))] lg:pb-0" : "pb-24 lg:pb-12")}>
-        {/* D131: on the Food Map, "Find food near me" floats over the map's top-left corner. */}
+        {/* D131: on the Food Map, "Find food near me" floats over the map's bottom-left corner (above the zoom hint, results button and tab bar on phones). */}
         {exp.id === "food" && onMap && (
-          <div className="pointer-events-none absolute left-3 top-3 z-30 w-[min(20rem,calc(100%-4.5rem))]" data-testid="entry-near-bar">
-            <NearMeEntry className="pointer-events-auto shadow-[0_8px_24px_-10px_rgba(41,45,41,.45)]" />
+          <div className="pointer-events-none absolute bottom-[calc(57px+env(safe-area-inset-bottom)+7.25rem)] left-3 z-30 lg:bottom-4" data-testid="entry-near-bar">
+            <NearMeEntry compact className="pointer-events-auto shadow-[0_8px_24px_-10px_rgba(41,45,41,.55)]" />
           </div>
         )}
         {children}
