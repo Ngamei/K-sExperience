@@ -3,6 +3,7 @@ import { Activity, BookOpen, Handshake, LayoutGrid, Building2, ClipboardList, Cr
 import type { LucideIcon } from "lucide-react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { buildAvailabilityIndex, venueCountsByDish } from "@/lib/food/availability";
 import type { User } from "@supabase/supabase-js";
 import { useT } from "@/lib/i18n/use-t";
 import { importCatalogue, parseCsv, type ImportResult } from "@/lib/data/importer";
@@ -532,8 +533,8 @@ function SystemHealth({ gate, source, role, user }: { gate: AdminGate; source: s
 
 function Review() {
   const { dishes, provinces, restaurants, links } = useFoodData();
-  const venueCount = new Map<string, number>();
-  links.filter((l) => !l.isSample && l.status !== "candidate").forEach((l) => venueCount.set(l.dishId, (venueCount.get(l.dishId) ?? 0) + 1));
+  // Same rule as docs/food-coverage.json and the public site: real, open venues serving the dish now (D67).
+  const venueCount = useMemo(() => venueCountsByDish(buildAvailabilityIndex(restaurants, links, { includeSamples: false })), [restaurants, links]);
   const covered = new Set(dishes.flatMap((d) => d.origins.map((o) => o.provinceId)).filter(Boolean));
   const dupes = useMemo(() => {
     const m = new Map<string, string[]>();
@@ -553,8 +554,8 @@ function Review() {
   return (
     <section className="grid gap-3 md:grid-cols-2" data-testid="admin-review">
       {groups.map(([title, items]) => (
-        <details key={title} className="rounded-2xl border border-line/80 bg-paper p-4" open={items.length > 0 && items.length < 8}>
-          <summary className="cursor-pointer font-medium">{title} <Badge tone={items.length ? "warn" : "forest"}>{items.length}</Badge></summary>
+        <details key={title} className="rounded-2xl border border-line/80 bg-paper p-4" open={items.length > 0 && items.length < 8} data-testid={`review-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}`}>
+          <summary className="cursor-pointer font-medium">{title} <Badge tone={items.length ? "warn" : "forest"}><span data-testid="review-count">{items.length}</span></Badge></summary>
           <ul className="mt-2 max-h-56 overflow-y-auto text-sm text-charcoal/80">{items.map((i) => <li key={i}>· {i}</li>)}</ul>
         </details>
       ))}

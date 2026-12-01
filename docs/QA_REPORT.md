@@ -1,5 +1,15 @@
 # QA report
 
+## Admin → Data Quality: venue counts match the coverage report (2026-12-01, branch `claude/loving-bohr-8an5xz` from `main` @ `5bbaad6`)
+
+Bug: "Dishes without an HCMC venue" showed 60 (coverage report: 61) and "Dishes with 1–4 venues" 75 (report: 74). The Review counted every public link, including links to closed venues (D67); Pa pỉnh tộp's only venue is temporarily closed. Fix: `venueCountsByDish()` (`src/lib/food/availability.ts`) on the shared availability index, the rule of `docs/food-coverage.json`.
+
+| Command | Result |
+| --- | --- |
+| `tests/unit/admin-venue-count.test.ts` | 3/3 — counts equal `docs/food-coverage.json` for all 181 dishes; a closed-only dish has none; samples, candidates and temporarily-unavailable links never count |
+| `e2e/screens.spec.ts` Review test | the "Dishes without an HCMC venue" badge shows 61 (from the coverage report) |
+| `npm run qa` | exit 0 — vitest 42 files / 296 tests, e2e 145, e2e-auth 84, e2e-modules 70 |
+
 ## S6-04 "My business isn't listed" — D117, migration 0026 (2026-12-01, branch `claude/laughing-babbage-ohmvtv` from `main` @ `d5f4e1c`)
 
 | # | Check | Result |
