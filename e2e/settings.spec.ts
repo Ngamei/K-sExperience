@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 
 /** KEX-SET-01 — customer Settings structure, Privacy & Data (guest), Membership, localisation; Admin Portal modules. */
@@ -121,7 +122,10 @@ test.describe("Admin Portal (local mode)", () => {
     await expect(page.getByTestId("admin-context")).toHaveText("All experiences › Overview");
     await page.getByTestId("coverage-beauty").click();
     await expect(page.getByTestId("admin-context")).toHaveText("Nail & beauty › Overview");
-    await expect(page.getByTestId("admin-next-empty")).toBeVisible();
+    // The experience's own counts, read from the canonical data (BEAUTY-03 added the first salons): empty note only at 0.
+    const beautyPlaces = (JSON.parse(readFileSync("data/experiences/beauty.json", "utf8")).establishments as { isSample?: boolean }[]).filter((e) => !e.isSample).length;
+    await expect(page.getByTestId("kpi-module-places")).toContainText(String(beautyPlaces));
+    await expect(page.getByTestId("admin-next-empty")).toHaveCount(beautyPlaces === 0 ? 1 : 0);
     await expect(page.getByTestId("admin-section-nutrition")).toBeDisabled();
     await page.getByTestId("admin-mode-food").click();
     await expect(page.getByTestId("kpi-provinces")).toContainText(/\d+\/63/);
