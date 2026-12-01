@@ -22,7 +22,7 @@ for (const [url, type, section, art] of CASES) {
     await expect(page.getByTestId("hero-default-image")).toHaveAttribute("src", `/images/business-defaults/${type}.webp`);
     expect(await page.getByTestId("hero-default-image").evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth)).toBeGreaterThan(0);
     await expect(page.getByTestId("establishment-offering").first()).toBeVisible();
-    for (const id of ["branch-identity", "contact-facts", "contact-actions", "hours-panel", "source-freshness", "profile-footer-actions"]) await expect(page.getByTestId(id)).toBeVisible();
+    for (const id of ["branch-identity", "contact-facts", "contact-actions", "hours-panel", "profile-footer-actions"]) await expect(page.getByTestId(id)).toBeVisible();
     await expect(page.getByTestId("fact-phone")).toContainText("Not published yet"); // no phone recorded for any venue yet
   });
 }

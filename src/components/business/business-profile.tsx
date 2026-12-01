@@ -317,18 +317,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
           </div>
         </div>
         <div className="min-w-0 space-y-4">
-          <div className="rounded-3xl border border-line/80 bg-paper p-5 text-sm" data-testid="source-freshness">
-            <h3 className="mb-1 font-display text-lg">{s.sources}</h3>
-            {m.partner ? (
-              <dl className="mt-1 grid grid-cols-[auto_1fr] gap-x-3 gap-y-0.5 text-xs" data-testid="source-dates">
-                <dt className="text-muted">{s.sourceSystem}</dt><dd>{m.lastVerified ?? "—"}</dd>
-                <dt className="text-muted">{s.sourceBusiness}</dt><dd data-testid="source-business-date">{m.partner.publishedAt}</dd>
-              </dl>
-            ) : <p className="text-xs text-muted">{s.lastChecked}: {m.lastVerified ?? "—"}</p>}
-            <ul className="mt-2 space-y-1.5 text-xs text-muted" data-testid="place-sources">
-              {m.sources.map((src, i) => <li key={i}>{src.url ? <a href={src.url} target="_blank" rel="noreferrer" className="underline hover:text-forest">{src.title} <ExternalLink className="inline size-3" /></a> : src.title}{src.note ? ` — ${src.note}` : ""}</li>)}
-            </ul>
-          </div>
+          {/* D148: no Sources panel on the page — sources and check dates stay in the data and Admin. */}
           <div className="space-y-2 rounded-3xl border border-line/80 bg-paper p-5 text-sm" data-testid="profile-footer-actions">
             {/* Fictional sample venues have nothing real to correct. */}
             <ReportButton target={{ establishmentId: m.id, establishmentName: m.name, experience: def.experience }} disabled={m.isSample} />

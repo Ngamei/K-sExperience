@@ -24,7 +24,7 @@ test("restaurant profile: shared components, unknown contact shown honestly, onl
   await expect(priced.getByTestId("offering-price")).toHaveAttribute("data-state", "shown");
   await expect(page.getByTestId("action-claim")).toContainText("Coming soon");
   await expect(page.getByTestId("action-report")).toContainText("Report incorrect information"); // KEX-BIZ-04: live (e2e/report-info.spec.ts)
-  await expect(page.getByTestId("place-sources")).not.toBeEmpty();
+  await expect(page.getByTestId("source-freshness")).toHaveCount(0); // D148
   await page.getByTestId("save-venue").click();
   await expect(page.getByTestId("save-venue")).toHaveAttribute("aria-pressed", "true");
 });

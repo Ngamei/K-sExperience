@@ -145,7 +145,7 @@ test("dish page lists real HCMC venues with Google Maps links and a licensed pho
   await row.getByRole("link", { name: "Cơm Tấm Ba Ghiền" }).click();
   await expect(page.getByTestId("place-detail")).toBeVisible();
   await expect(page.getByTestId("approx-location")).toBeVisible();
-  await expect(page.getByTestId("place-sources")).toContainText("MICHELIN Guide");
+  await expect(page.getByTestId("place-sources")).toHaveCount(0); // D148: sources stay in the data, not on the page
 });
 
 test("Admin import validator rejects bad rows and accepts good ones", async ({ page }) => {
