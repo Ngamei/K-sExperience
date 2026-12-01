@@ -432,11 +432,15 @@ test("D151: Eat today is for signed-in members — guests get the sign-in dialog
   await page.goto("/what-to-eat/");
   await expect(page.getByTestId("eat-today-locked")).toBeVisible();
   await expect(gate(page)).toContainText("Sign in to get today's food suggestions");
-  await expect(page.getByTestId("wte-find")).toHaveCount(0); // nothing behind the gate
+  await expect(page.getByTestId("eat-surprise")).toHaveCount(0); // nothing behind the gate
   await gate(page).getByTestId("auth-dialog-close").click();
   await expect(page).not.toHaveURL(/what-to-eat/);
   await signup(page, unique("eat"));
   await page.goto("/what-to-eat/");
-  await expect(page.getByTestId("wte-find")).toBeVisible();
   await expect(page.getByTestId("eat-today-locked")).toHaveCount(0);
+  // D152: the live site shows only "Surprise me" (a savory dish); filters and categories are staging-only.
+  await page.getByTestId("eat-surprise").click();
+  await expect(page.getByTestId("eat-surprise-card")).toHaveAttribute("data-category", "savory");
+  await expect(page.getByTestId("eat-today-staging")).toHaveCount(0);
+  await expect(page.getByTestId("wte-find")).toHaveCount(0);
 });

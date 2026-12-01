@@ -16,12 +16,33 @@ test.describe("Hôm nay ăn gì?", () => {
   // The default meal follows the HCMC clock; pin it to 12:00 (lunch).
   test.beforeEach(async ({ page }) => { await page.clock.setFixedTime(new Date("2026-11-27T12:00:00+07:00")); });
 
+  test("D152: Surprise me gives one savory dish with places; Another one picks a different savory dish", async ({ page }) => {
+    await page.goto("/what-to-eat/");
+    await expect(page.getByTestId("eat-surprise-card")).toHaveCount(0);
+    await page.getByTestId("eat-surprise").click();
+    const card = page.getByTestId("eat-surprise-card");
+    await expect(card).toHaveAttribute("data-category", "savory");
+    await expect(card.getByTestId("eat-surprise-places")).toBeVisible();
+    const seen = new Set<string>();
+    for (let i = 0; i < 6; i++) {
+      const id = (await card.getAttribute("data-dish-id"))!;
+      expect(seen.has(id) && seen.size === 1, "never the same dish twice in a row").toBe(false);
+      seen.add(id);
+      await expect(card).toHaveAttribute("data-category", "savory");
+      await page.getByTestId("eat-surprise-again").click();
+      await expect(card).not.toHaveAttribute("data-dish-id", id);
+    }
+    const id = (await card.getAttribute("data-dish-id"))!;
+    await page.getByTestId("eat-surprise-view").click();
+    await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
+  });
+
   test("guest: nav entry, default lunch suggestions with reasons, primary action scrolls to results", async ({ page, isMobile }) => {
     await page.goto("/discover/");
     if (isMobile) await page.getByRole("link", { name: /Eat today/ }).first().click();
     else await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "What to eat" }).click();
     await expect(page).toHaveURL(/\/what-to-eat\/$/);
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hôm nay ăn gì?");
+    await expect(page.getByTestId("eat-today-staging").getByRole("heading", { level: 1 })).toHaveText("Hôm nay ăn gì?"); // D152: staging-only filters
     await expect(page.getByTestId("wte-meal-lunch")).toHaveAttribute("aria-pressed", "true");
     await page.getByTestId("wte-find").click();
     await expect(page.getByTestId("wte-results-section")).toBeInViewport();
@@ -254,8 +275,10 @@ test.describe("Hôm nay ăn gì?", () => {
     await page.goto("/what-to-eat/");
     const cards = page.getByTestId("wte-results").getByTestId("wte-card");
     await cards.first().waitFor();
+    // D152: the filter screen is staging-only, under "Surprise me" — measure from where it starts.
+    await page.getByTestId("eat-today-staging").evaluate((e) => window.scrollTo(0, e.getBoundingClientRect().top + window.scrollY));
     if (isMobile) {
-      // without scrolling: the first two options' Maps links sit above the bottom navigation
+      // from the top of the filter screen: the first two options' Maps links sit above the bottom navigation
       const navTop = (await page.getByRole("navigation", { name: "Main mobile" }).boundingBox())!.y;
       for (const i of [0, 1]) {
         const maps = (await cards.nth(i).getByTestId("wte-branch-maps").boundingBox())!;
