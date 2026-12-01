@@ -12,7 +12,17 @@ import { useT } from "@/lib/i18n/use-t";
  * default OpenFreeMap Positron — free, no key). If it can't be reached (offline preview),
  * falls back to a local style showing the HCMC administrative boundary only.
  */
-const BASEMAP = process.env.NEXT_PUBLIC_BASEMAP_STYLE_URL ?? "https://tiles.openfreemap.org/styles/positron";
+// D112 (preview): with NEXT_PUBLIC_VIETMAP_TILE_KEY (VietMap's browser "public tile" key, visible by design) the map
+// uses VietMap's street style; their map requests get the key and the map credits VietMap. Unset = unchanged.
+const VIETMAP_KEY = process.env.NEXT_PUBLIC_VIETMAP_TILE_KEY ?? "";
+const BASEMAP = VIETMAP_KEY
+  ? `https://maps.vietmap.vn/maps/styles/tm/style.json?apikey=${encodeURIComponent(VIETMAP_KEY)}`
+  : process.env.NEXT_PUBLIC_BASEMAP_STYLE_URL ?? "https://tiles.openfreemap.org/styles/positron";
+/** Adds the VietMap key to VietMap map requests that lack it (style sources, sprites, glyphs, tiles). */
+export function withVietmapKey(url: string, key = VIETMAP_KEY): { url: string } {
+  if (!key || !/^https:\/\/maps\.vietmap\.vn\//.test(url) || /[?&]apikey=/.test(url)) return { url };
+  return { url: `${url}${url.includes("?") ? "&" : "?"}apikey=${encodeURIComponent(key)}` };
+}
 
 async function loadStyle(): Promise<{ style: StyleSpecification | string; basemap: boolean }> {
   const local: StyleSpecification = { version: 8, sources: {}, layers: [{ id: "bg", type: "background", paint: { "background-color": "#EEF1EA" } }] };
@@ -62,7 +72,11 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker }: {
       ml.setWorkerUrl("/vendor/maplibre-gl-worker.mjs");
       mlRef.current = ml;
       setBasemap(basemap);
-      const map = new ml.Map({ container: ref.current, style, center: basemap ? HCMC_CENTER : [106.75, 10.75], zoom: basemap ? 11.5 : 8.3, minZoom: 8, maxZoom: 17, attributionControl: { compact: true } });
+      const map = new ml.Map({
+        container: ref.current, style, center: basemap ? HCMC_CENTER : [106.75, 10.75], zoom: basemap ? 11.5 : 8.3, minZoom: 8, maxZoom: 17,
+        attributionControl: { compact: true, ...(VIETMAP_KEY && basemap ? { customAttribution: "© VietMap" } : {}) },
+        ...(VIETMAP_KEY ? { transformRequest: (url: string) => withVietmapKey(url) } : {}),
+      });
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
       map.on("load", () => {
         map.addSource("hcmc", { type: "geojson", data: boundary });
