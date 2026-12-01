@@ -1,6 +1,8 @@
 "use client";
 import { MapPin } from "lucide-react";
-import { HCMC_NEIGHBOURHOODS } from "@/lib/food/hcmc";
+import { useEffect } from "react";
+import { HCMC_CENTER, HCMC_NEIGHBOURHOODS } from "@/lib/food/hcmc";
+import { haversineKm } from "@/lib/geo/geo";
 import { useT } from "@/lib/i18n/use-t";
 import { useFilters } from "@/lib/store/filters";
 import { cn } from "@/lib/utils";
@@ -9,11 +11,26 @@ import { cn } from "@/lib/utils";
  * Sprint 5 C3 — the one "Distance from …" control (What to eat, Nearby, Catalogue filters share it and its state).
  * Defaults to Bến Thành, shown as text, so distances work with no GPS. "My location" is last and asks the browser for
  * a position only when chosen; if that is refused the previous area stays selected.
+ * D120 — with `autoLocate` (Nearby) "My location" is the default: the browser is asked once per visit; if the person
+ * allows it and is within the city, distances start from where they are; otherwise Bến Thành stays. A starting point
+ * the person picked themselves is never overridden.
  */
-export function OriginSelect({ className, testid = "origin-select" }: { className?: string; testid?: string }) {
+let autoLocateTried = false;
+const IN_CITY_KM = 40;
+
+export function OriginSelect({ className, testid = "origin-select", autoLocate = false }: { className?: string; testid?: string; autoLocate?: boolean }) {
   const { t } = useT();
   const originId = useFilters((s) => s.originId);
-  const setOrigin = useFilters((s) => s.setOrigin);
+  const setOrigin = useFilters((s) => s.pickOrigin);
+  useEffect(() => {
+    if (!autoLocate || autoLocateTried || useFilters.getState().originPicked || !navigator.geolocation) return;
+    autoLocateTried = true;
+    navigator.geolocation.getCurrentPosition((p) => {
+      const here: [number, number] = [p.coords.longitude, p.coords.latitude];
+      if (useFilters.getState().originPicked || haversineKm(here, HCMC_CENTER) > IN_CITY_KM) return;
+      useFilters.getState().setOrigin("me", here);
+    }, () => { /* refused or unavailable: keep Bến Thành */ }, { timeout: 10000, maximumAge: 300000 });
+  }, [autoLocate]);
   return (
     <label className={cn("inline-flex items-center gap-1 text-xs text-muted", className)} data-testid={testid}>
       <MapPin className="size-3.5 text-forest" aria-hidden />

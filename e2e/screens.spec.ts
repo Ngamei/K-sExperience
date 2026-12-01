@@ -243,3 +243,18 @@ test("all primary screens render without errors", async ({ page }) => {
   }
   expect(errors).toEqual([]);
 });
+
+test.describe("Nearby starts from My location when the browser allows it (D120)", () => {
+  test.use({ geolocation: { longitude: 106.7009, latitude: 10.7769 }, permissions: ["geolocation"] }); // near Đồng Khởi, Q1
+  test("allowed and in the city → My location", async ({ page }) => {
+    await page.goto("/nearby/");
+    await expect(page.getByTestId("nearby-origin-input")).toHaveValue("me");
+    await expect(page.getByTestId("venue-card").first()).toBeVisible();
+  });
+});
+
+test("Nearby keeps Bến Thành when location is not allowed (D120)", async ({ page }) => {
+  await page.goto("/nearby/");
+  await expect(page.getByTestId("venue-card").first()).toBeVisible();
+  await expect(page.getByTestId("nearby-origin-input")).toHaveValue("ben-thanh");
+});

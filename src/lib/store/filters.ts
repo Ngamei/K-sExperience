@@ -14,6 +14,9 @@ interface FilterState {
   replace: (f: DishFilters) => void;
   clear: () => void;
   setOrigin: (id: string, coords?: LngLat) => void;
+  /** True once the person picks a starting point themselves; automatic "My location" never overrides that. */
+  originPicked: boolean;
+  pickOrigin: (id: string, coords?: LngLat) => void;
 }
 
 export const useFilters = create<FilterState>()((set, get) => ({
@@ -24,4 +27,6 @@ export const useFilters = create<FilterState>()((set, get) => ({
   replace: (filters) => set({ filters }),
   clear: () => set({ filters: EMPTY_FILTERS }),
   setOrigin: (id, coords) => set({ originId: id, originCoords: coords ?? HCMC_NEIGHBOURHOODS.find((n) => n.id === id)?.center ?? get().originCoords }),
+  originPicked: false,
+  pickOrigin: (id, coords) => { set({ originPicked: true }); get().setOrigin(id, coords); },
 }));

@@ -77,7 +77,7 @@ export function NearbyView() {
         <p className="mt-1 text-sm text-muted">{t("nearby.subtitle")}</p>
         <div className="mt-4 space-y-2">
           <div className="flex flex-wrap items-center gap-2">
-            <OriginSelect testid="nearby-origin" />
+            <OriginSelect testid="nearby-origin" autoLocate />
             {[1, 3, 5].map((km) => <Chip key={km} active={radiusKm === km} onClick={() => setChosenKm(km)} data-testid={`nearby-km-${km}`}>≤ {km} km</Chip>)}
             <Chip active={radiusKm === null} onClick={() => setChosenKm(null)} data-testid="nearby-km-all">{locale === "vi" ? "Tất cả" : "All"}</Chip>
             <Chip active={filters.openNow} onClick={() => set({ openNow: !filters.openNow })}>{t("filters.openNow")}</Chip>
