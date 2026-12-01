@@ -36,7 +36,8 @@ test("priority journey: explore → region + category → dish → HCMC availabi
   // Open a dish from the filtered list — one that still has no real HCMC venue (picked from the data)
   const pick = dishWithoutVenue("bac-trung-bo", "sweet");
   const target = cards.filter({ hasText: pick.nameVi });
-  await target.click();
+  await target.click(); // D134: selects the dish (larger card on top), the page opens from "View dish"
+  await page.getByTestId("dish-preview").filter({ visible: true }).getByTestId("preview-view-dish").click();
   await expect(page).toHaveURL(new RegExp(`/dishes/${pick.id}/?$`));
   await expect(page.getByTestId("dish-title")).toHaveText(pick.nameVi);
   if (pick.provinceVi) await expect(page.getByTestId("origin-block")).toContainText(pick.provinceVi);
