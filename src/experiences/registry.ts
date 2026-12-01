@@ -112,6 +112,9 @@ export const themeVars = (id: string): Record<string, string> => {
   return { "--forest": t.accent, "--forest-soft": t.accentSoft, "--ivory": t.tint, "--ivory-deep": t.tintDeep, "--sage-soft": t.soft, "--sage": t.mid, "--line": t.line, "--sea": t.tintDeep };
 };
 
+/** Slots kept in the module model (routes, labels) but not shown in the menu. */
+export const HIDDEN_NAV_SLOTS: readonly NavSlot[] = ["discover", "catalogue"];
+
 export interface ExtraNav { id: string; after: NavSlot; href: string; label: L; short: L; icon: string }
 const SLOT_ICON: Record<NavSlot, string> = { map: "map", discover: "compass", catalogue: "book", nearby: "pin", passport: "stamp", saved: "bookmark" };
 
@@ -120,7 +123,8 @@ export const navFor = (m: ExperienceModule): NavItem[] =>
   NAV_SLOTS.flatMap((slot) => [
     // Mobile (PO decision): Discover lives inside Explore (Map | Discover switch), so the bottom bar is
     // Explore · [module extras, e.g. Eat today] · Catalogue · Nearby · Passport. Desktop keeps every slot.
-    { slot, href: m.routes[slot], label: m.navLabels[slot], short: slot === "map" ? EXPLORE_SHORT : m.navShort[slot] ?? m.navLabels[slot], icon: SLOT_ICON[slot], mobile: slot !== "saved" && slot !== "discover" },
+    // D153 (PO): Discover and the Catalogue are not in the menu any more (its pages still work from links).
+    ...(HIDDEN_NAV_SLOTS.includes(slot) ? [] : [{ slot, href: m.routes[slot], label: m.navLabels[slot], short: slot === "map" ? EXPLORE_SHORT : m.navShort[slot] ?? m.navLabels[slot], icon: SLOT_ICON[slot], mobile: slot !== "saved" && slot !== "discover" }]),
     ...(m.extraNav ?? []).filter((x) => x.after === slot).map((x) => ({ slot: x.id, href: x.href, label: x.label, short: x.short, icon: x.icon, mobile: true })),
   ]);
 
@@ -140,7 +144,7 @@ const nav = (map: L, catalogue: L, passport: L): Record<NavSlot, L> => ({
 export const EXPERIENCES: ExperienceModule[] = [
   {
     id: "food", labelKey: "exp.food", name: { en: "Vietnamese Food", vi: "Ẩm thực Việt Nam" }, status: "active", icon: "utensils",
-    implemented: true, featureFlag: null, accent: "#2F5A45", extraNav: [{ id: "what-to-eat", after: "discover", href: "/what-to-eat/", label: { en: "What to eat", vi: "Hôm nay ăn gì?" }, short: { en: "Eat today", vi: "Ăn gì?" }, icon: "sparkles" }, { id: "inspo", after: "discover", href: "/inspo/", label: { en: "Inspo", vi: "Inspo" }, short: { en: "Inspo", vi: "Inspo" }, icon: "play" }], basePath: "/",
+    implemented: true, featureFlag: null, accent: "#2F5A45", /* D154: Eat today is not in the menu (its page works from links, e.g. "Find food near me") */ extraNav: [{ id: "inspo", after: "discover", href: "/inspo/", label: { en: "Inspo", vi: "Inspo" }, short: { en: "Inspo", vi: "Inspo" }, icon: "play" }], basePath: "/",
     navLabels: nav({ en: "Food Map", vi: "Bản đồ ẩm thực" }, { en: "Food Catalogue", vi: "Danh mục món ăn" }, { en: "Food Passport", vi: "Hộ chiếu ẩm thực" }),
     navShort: { map: { en: "Explore", vi: "Bản đồ" }, catalogue: { en: "Catalogue", vi: "Món ăn" }, passport: SHORT.passport },
     routes: { map: "/", discover: "/discover/", catalogue: "/catalogue/", nearby: "/nearby/", passport: "/passport/", saved: "/saved/", item: "/dishes/", establishment: "/places/" },

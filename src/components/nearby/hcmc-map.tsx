@@ -72,7 +72,7 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
       const map = new ml.Map({ container: ref.current, style, center: basemap ? HCMC_CENTER : [106.75, 10.75], zoom: basemap ? 11.5 : 8.3, minZoom: 8, maxZoom: 17, attributionControl: { compact: true } });
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
       map.on("load", () => {
-        // CC BY 3.0 IGO credit for the district-level HCMC outline (D154).
+        // CC BY 3.0 IGO credit for the district-level HCMC outline (D166).
         map.addSource("hcmc", { type: "geojson", data: boundary, attribution: "HCMC boundary: OCHA / Government of Viet Nam via geoBoundaries (CC BY 3.0 IGO)" });
         map.addLayer({ id: "hcmc-fill", type: "fill", source: "hcmc", paint: { "fill-color": "#BAC8B5", "fill-opacity": basemap ? 0.12 : 0.55 } });
         map.addLayer({ id: "hcmc-line", type: "line", source: "hcmc", paint: { "line-color": "#294C3D", "line-width": 1.6, "line-dasharray": [2, 1.5] } });

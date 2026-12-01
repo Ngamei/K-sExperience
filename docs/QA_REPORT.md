@@ -1,6 +1,6 @@
 # QA report
 
-## D155 bánh canh family + map framing (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `f3af4c5`)
+## D167 bánh canh family + map framing (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `f3af4c5`)
 
 | Check | Result |
 | --- | --- |
@@ -11,7 +11,7 @@
 
 Known issue: Bánh canh cua still has no photo — Wikimedia (API and upload host) returned HTTP 429 to every request from this environment, so the Commons candidate could not be checked visually.
 
-## HCMC boundary from districts — D154; D152/D153 approved (2026-12-01, branch `ccr-c7f17011-pwjj0v`, `main` @ `8b8a420`)
+## HCMC boundary from districts — D166; D164/D165 approved (2026-12-01, branch `ccr-c7f17011-pwjj0v`, `main` @ `8b8a420`)
 
 | Check | Result |
 | --- | --- |
@@ -24,7 +24,7 @@ Known issue: Bánh canh cua still has no photo — Wikimedia (API and upload hos
 
 Known issue: `npm run db:pull` not run (no Supabase public keys in this container) — run before merging (D112).
 
-## Bánh canh cua (D152) + vegetarian dishes and venues (D153) (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `8b8a420`)
+## Bánh canh cua (D164) + vegetarian dishes and venues (D165) (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `8b8a420`)
 
 Data-only change through the intake (`npm run intake`, dry run then `--apply`): CC-CAT-002, CC-CAT-003, CC-FOOD-014, CC-FOOD-015, CC-FOOD-016; all generators re-run (`db:seed-sql`, `data:report`, `data:coverage`, `data:experiences`, `data:what-to-eat`, `exchange:export`, `data:food-coverage`, `data:gaps`, `data:gmaps-sessions`, `data:neighbourhoods`, `data:pilot`, `data:profile-completeness`).
 
@@ -35,7 +35,7 @@ Data-only change through the intake (`npm run intake`, dry run then `--apply`): 
 | `npm run qa` | typecheck ✓ · lint ✓ · unit+integration 45 files / 310 tests ✓ · build ✓ · e2e 184 ✓ · e2e-auth 86 ✓ · e2e-modules 69 ✓ / 1 ✘ (`cache.spec.ts:13` desktop, 1 min timeout; same test passed on mobile in 2 s) |
 | Flake check | `npx playwright test -c playwright.modules.config.ts e2e-modules/cache.spec.ts --repeat-each 3` → 6/6 passed (2.1–2.2 s each) |
 
-Known issues (both resolved later the same day, see the D154 entry above): Nhà Bè and Cần Giờ venues rejected by the coarse boundary; Foody listing pins awaiting PO confirmation. `npm run db:pull` not run (no Supabase public keys in this container).
+Known issues (both resolved later the same day, see the D166 entry above): Nhà Bè and Cần Giờ venues rejected by the coarse boundary; Foody listing pins awaiting PO confirmation. `npm run db:pull` not run (no Supabase public keys in this container).
 
 ## Admin portal reflects the live situation + PO browser QA fixes (2026-12-01, branch `claude/loving-bohr-8an5xz` from `main` @ `c61fdf4`)
 

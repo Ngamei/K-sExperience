@@ -428,15 +428,13 @@ test("B2: signing out while the account is still loading never puts that account
   await expect(page.getByTestId("tried-dish")).toHaveAttribute("aria-pressed", "false");
 });
 
-test("D151: Eat today is for signed-in members — guests get the sign-in dialog, members get suggestions", async ({ page }) => {
+test("D156: Eat today is open to everyone — Surprise me, the full filters and Coming soon badges, no sign-in", async ({ page }) => {
   await page.goto("/what-to-eat/");
-  await expect(page.getByTestId("eat-today-locked")).toBeVisible();
-  await expect(gate(page)).toContainText("Sign in to get today's food suggestions");
-  await expect(page.getByTestId("wte-find")).toHaveCount(0); // nothing behind the gate
-  await gate(page).getByTestId("auth-dialog-close").click();
-  await expect(page).not.toHaveURL(/what-to-eat/);
-  await signup(page, unique("eat"));
-  await page.goto("/what-to-eat/");
-  await expect(page.getByTestId("wte-find")).toBeVisible();
   await expect(page.getByTestId("eat-today-locked")).toHaveCount(0);
+  await expect(gate(page)).toHaveCount(0);
+  await page.getByTestId("eat-surprise").click();
+  await expect(page.locator('[data-testid="eat-surprise-card"][data-active="1"]')).toHaveAttribute("data-category", "savory");
+  await expect(page.getByTestId("wte-filters-open")).toBeVisible(); // D157: filters behind one icon, 3 suggestions
+  await expect(page.getByTestId("wte-results").getByTestId("wte-card")).toHaveCount(3);
+  await expect(page.getByTestId("coming-soon")).toHaveCount(2); // Quick collections + More ways to choose
 });
