@@ -38,7 +38,7 @@ com-tam-hong-calmette-134-hoang-dieu,food,Cơm Tấm Hồng Calmette,"134 Hoàng
 com-tam-bai-rac-73-le-van-linh,food,Cơm Tấm Bài Rác,"73 Lê Văn Linh, Quận 4, TP. Hồ Chí Minh",Phường Xóm Chiếu,106.706983,10.764103,street,eatery,1,2026-11-27
 pho-cao-van-25-mac-dinh-chi,food,Phở Cao Vân,"25 Mạc Đĩnh Chi, Quận 1, TP. Hồ Chí Minh",Phường Sài Gòn,106.699443,10.784722,exact,eatery,1,2026-11-28
 pho-trang-since-1936-420-pham-thai-buong,food,Phở Trang Since 1936,"420 Phạm Thái Bường, Quận 7, TP. Hồ Chí Minh",Phường Tân Hưng,106.707584,10.727498,exact,eatery,1,2026-11-27
-pho-le-415-nguyen-trai,food,Phở Lệ,"415 Nguyễn Trãi, Quận 5, TP. Hồ Chí Minh",Phường An Đông,106.673528,10.755249,exact,eatery,1,2026-11-27
+pho-le-415-nguyen-trai,food,Phở Lệ,"413-415 Nguyễn Trãi, Quận 5, TP. Hồ Chí Minh",Phường An Đông,106.673528,10.755249,exact,eatery,1,2026-11-28
 pho-dau-288-m1-nam-ky-khoi-nghia,food,Phở Dậu,"288 M1 Nam Kỳ Khởi Nghĩa, Quận 3, TP. Hồ Chí Minh",Phường Xuân Hòa,106.683988,10.789617,street,eatery,1,2026-11-27
 pho-minh-63-6-pasteur,food,Phở Minh,"63/6 Pasteur, Quận 1, TP. Hồ Chí Minh",Phường Sài Gòn,106.699399,10.777292,street,eatery,2,2026-11-28
 banh-mi-nhu-lan-68-ham-nghi,food,Bánh Mì Như Lan,"68 Hàm Nghi, Quận 1, TP. Hồ Chí Minh",Phường Bến Thành,106.700189,10.770865,street,eatery,1,2026-11-27
@@ -421,7 +421,6 @@ bun-bo-o-he-315-30-le-van-sy,food,Bún Bò O Hè,"315/30 Lê Văn Sỹ, Quận 3
 canh-bun-bun-rieu-153-nam-ky-khoi-nghia,food,Canh Bún & Bún Riêu,"153 Nam Kỳ Khởi Nghĩa, Quận 3, TP. Hồ Chí Minh",Phường Xuân Hòa,106.684051,10.789715,street,eatery,1,2026-11-28
 oc-chi-em-6b-cong-truong-quoc-te,food,Ốc Chị Em,"6B Công Trường Quốc Tế, Quận 3, TP. Hồ Chí Minh",Phường Xuân Hòa,106.695613,10.783312,exact,eatery,1,2026-11-28
 oc-tuan-cho-cao-dat-da-dang-cac-mon-197-cao-dat,food,Ốc Tuấn Chợ Cao Đạt đa dạng các món,"197 Cao Đạt, Quận 5, TP. Hồ Chí Minh",Phường Chợ Quán,106.682279,10.754176,street,eatery,1,2026-11-28
-pho-le-dat-sao-michelin-danh-tieng-413-415-nguyen-trai,food,Phở Lệ đạt sao Michelin danh tiếng,"413-415 Nguyễn Trãi, Quận 5, TP. Hồ Chí Minh",Phường An Đông,106.673528,10.755249,exact,eatery,1,2026-11-28
 bun-bo-hue-ma-nau-192-tran-binh-trong,food,Bún bò Huế Má Nấu,"192 Trần Bình Trọng, Quận 5, TP. Hồ Chí Minh",Phường Chợ Quán,106.679718,10.760947,street,eatery,1,2026-11-28
 com-tam-an-duong-vuong-502-an-duong-vuong,food,Cơm tấm An Dương Vương,"502 An Dương Vương, Quận 5, TP. Hồ Chí Minh",Phường An Đông,106.66715,10.756157,street,eatery,1,2026-11-28
 banh-xeo-co-nga-39-van-an,food,Bánh Xèo Cô Nga,"39 Văn An, Thủ Đức, TP. Hồ Chí Minh",Phường Tăng Nhơn Phú,106.775061,10.840409,exact,eatery,1,2026-11-28

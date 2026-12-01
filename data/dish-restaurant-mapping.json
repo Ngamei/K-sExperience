@@ -5320,18 +5320,6 @@
       "lastVerified": "2026-11-28"
     },
     {
-      "dishId": "pho-sai-gon",
-      "restaurantId": "pho-le-dat-sao-michelin-danh-tieng-413-415-nguyen-trai",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "mia.vn guide “Top 13 quán ăn quận 5 nổi tiếng với người dân địa phương” (2024-12-29) lists “Phở Lệ đạt sao Michelin danh tiếng” at 413-415 Nguyễn Trãi, Phường 7, Quận 5, TP. Hồ Chí Minh; the venue's name names this dish. Regional style not confirmed.",
-        "url": "https://mia.vn/cam-nang-du-lich/top-quan-an-quan-5-17520"
-      },
-      "lastVerified": "2026-11-28"
-    },
-    {
       "dishId": "bun-bo-hue",
       "restaurantId": "bun-bo-hue-ma-nau-192-tran-binh-trong",
       "status": "source-listed",

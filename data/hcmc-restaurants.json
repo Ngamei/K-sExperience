@@ -1450,7 +1450,7 @@
       "id": "pho-le-415-nguyen-trai",
       "name": "Phở Lệ",
       "isSample": false,
-      "address": "415 Nguyễn Trãi, Quận 5, TP. Hồ Chí Minh",
+      "address": "413-415 Nguyễn Trãi, Quận 5, TP. Hồ Chí Minh",
       "neighbourhood": "Phường An Đông",
       "coordinates": [
         106.673528,
@@ -1463,6 +1463,11 @@
       "sources": [
         {
           "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/top-quan-an-quan-5-17520",
+          "accessed": "2026-11-28"
+        },
+        {
+          "title": "mia.vn",
           "url": "https://mia.vn/cam-nang-du-lich/pho-le-sai-gon-16052",
           "accessed": "2026-11-27"
         },
@@ -1472,7 +1477,7 @@
           "accessed": "2026-11-27"
         }
       ],
-      "lastVerified": "2026-11-27"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pho-dau-288-m1-nam-ky-khoi-nghia",
@@ -20470,34 +20475,6 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E1%BB%90c%20Tu%E1%BA%A5n%20Ch%E1%BB%A3%20Cao%20%C4%90%E1%BA%A1t%20%C4%91a%20d%E1%BA%A1ng%20c%C3%A1c%20m%C3%B3n%2C%20197%20Cao%20%C4%90%E1%BA%A1t%2C%20Qu%E1%BA%ADn%205%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
-      "venueType": "eatery",
-      "deliveryLinks": [],
-      "sources": [
-        {
-          "title": "mia.vn",
-          "url": "https://mia.vn/cam-nang-du-lich/top-quan-an-quan-5-17520",
-          "accessed": "2026-11-28"
-        },
-        {
-          "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/",
-          "accessed": "2026-11-28"
-        }
-      ],
-      "lastVerified": "2026-11-28"
-    },
-    {
-      "id": "pho-le-dat-sao-michelin-danh-tieng-413-415-nguyen-trai",
-      "name": "Phở Lệ đạt sao Michelin danh tiếng",
-      "isSample": false,
-      "address": "413-415 Nguyễn Trãi, Quận 5, TP. Hồ Chí Minh",
-      "neighbourhood": "Phường An Đông",
-      "coordinates": [
-        106.673528,
-        10.755249
-      ],
-      "coordinatePrecision": "exact",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20L%E1%BB%87%20%C4%91%E1%BA%A1t%20sao%20Michelin%20danh%20ti%E1%BA%BFng%2C%20413-415%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%205%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
       "venueType": "eatery",
       "deliveryLinks": [],
       "sources": [
