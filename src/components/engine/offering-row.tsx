@@ -82,7 +82,8 @@ export function OfferingPhotoCredits({ images, itemNoun }: { images: (OfferingIm
   const { locale } = useT();
   const noun = itemNoun ?? (locale === "vi" ? "món" : "dish");
   const seen = new Map<string, OfferingImage>();
-  for (const img of images) if (img) seen.set(`${img.kind}|${img.attribution}|${img.license}|${img.sourceUrl ?? ""}`, img);
+  // The item's own reference photo is credited under the page's main photo already — only list the others (PO 2026-12-01).
+  for (const img of images) if (img && img.kind !== "generic-dish") seen.set(`${img.kind}|${img.attribution}|${img.license}|${img.sourceUrl ?? ""}`, img);
   if (!seen.size) return null;
   const caption = (k: OfferingImage["kind"]) => fill(loc(k === "generic-dish" ? COPY.creditReference : COPY.creditVenue, locale), { item: noun });
   return (
