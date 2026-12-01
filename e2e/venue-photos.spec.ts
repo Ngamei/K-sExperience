@@ -94,7 +94,7 @@ test("D123: venue cards carry no per-card credit line, evidence note or status c
   const rows = page.getByTestId("venue-row");
   await expect(rows.first()).toBeVisible();
   for (const r of await rows.all()) {
-    await expect(r.getByTestId("venue-photo-credit")).toBeHidden(); // screen-reader only
+    await expect(r.getByTestId("venue-photo-credit")).toHaveClass(/sr-only/); // screen-reader only, not shown on the card
     await expect(r.getByTestId("availability-status")).toHaveCount(0);
     await expect(r).not.toContainText("Evidence:");
   }
