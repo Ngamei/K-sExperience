@@ -5,7 +5,7 @@ Generated 2026-12-01 by `npm run data:what-to-eat`. Do not edit by hand.
 Provenance: **sourced** = recorded with a citation (catalogue tags count as sourced); **estimate** = recorded, marked as an estimate;
 **derived** = inferred from existing tags (e.g. proteins from `contains-*`, cooking method from dish type); **unknown** = not recorded — the engine never assumes a value.
 
-Dishes recommendable with at least one real HCMC venue: **127 / 188**. All 188 dishes can be suggested; the other 61 appear only as "no HCMC place listed yet".
+Dishes recommendable with at least one real HCMC venue: **128 / 188**. All 188 dishes can be suggested; the other 60 appear only as "no HCMC place listed yet".
 
 ## Dish attributes
 
@@ -29,11 +29,11 @@ Dishes recommendable with at least one real HCMC venue: **127 / 188**. All 188 d
 
 | Attribute | Known | Coverage |
 | --- | ---: | ---: |
-| Price range | 22 / 899 | 2% |
-| Opening hours | 292 / 899 | 32% |
-| Delivery links | 0 / 899 | 0% |
-| Dining attributes (atmosphere, occasions) | 0 / 899 | 0% |
-| Dish price at venue (link) | 27 / 921 | 3% |
+| Price range | 22 / 931 | 2% |
+| Opening hours | 292 / 931 | 31% |
+| Delivery links | 0 / 931 | 0% |
+| Dining attributes (atmosphere, occasions) | 0 / 931 | 0% |
+| Dish price at venue (link) | 33 / 966 | 3% |
 
 Unknown venue values never exclude a dish: budget, open-now, delivery and atmosphere filters add a caution instead.
 
@@ -48,27 +48,27 @@ Unknown venue values never exclude a dish: budget, open-now, delivery and atmosp
 | meal | late-night | 11 | 10 |  |
 | diet | vegetarian | 40 | 23 | includes dishes with a common vegetarian version |
 | diet | vegan | 22 | 7 |  |
-| diet | no-pork | 130 | 81 |  |
-| diet | no-beef | 175 | 118 |  |
-| diet | no-seafood | 129 | 79 |  |
-| diet | no-peanut | 175 | 119 |  |
-| diet | no-offal | 182 | 124 |  |
+| diet | no-pork | 130 | 82 |  |
+| diet | no-beef | 175 | 119 |  |
+| diet | no-seafood | 129 | 80 |  |
+| diet | no-peanut | 175 | 120 |  |
+| diet | no-offal | 182 | 125 |  |
 | goal | balanced | 75 | 58 | derived from taste/cooking tags |
 | goal | weight | 65 | 50 | derived; no calorie data |
 | goal | protein | 126 | 100 | derived from contains-* tags |
 | goal | quick | 91 | 65 |  |
 | goal | budget | 113 | 90 | dish type only — prices mostly unknown |
 | budget | u30 | 6 | 6 | dishes with a RECORDED price in range |
-| budget | u50 | 8 | 8 | dishes with a RECORDED price in range |
-| budget | u100 | 10 | 10 | dishes with a RECORDED price in range |
-| budget | 100-300 | 2 | 2 | dishes with a RECORDED price in range |
+| budget | u50 | 9 | 9 | dishes with a RECORDED price in range |
+| budget | u100 | 13 | 13 | dishes with a RECORDED price in range |
+| budget | 100-300 | 3 | 3 | dishes with a RECORDED price in range |
 | budget | 300+ | 0 | 0 | dishes with a RECORDED price in range |
 | spice | recorded (0–3) | 139 | 102 |  |
 | spice | no spice (0) | 79 | 55 | unknown intensity never matches |
-| spice | unknown | 49 | 26 | excluded by any spice limit below 'any' |
-| allergens | known (derived) | 188 | 128 |  |
+| spice | unknown | 49 | 27 | excluded by any spice limit below 'any' |
+| allergens | known (derived) | 188 | 129 |  |
 | allergens | complete (sourced) | 0 | 0 |  |
-| occasion | special dining (needs a place) | 128 | 128 |  |
+| occasion | special dining (needs a place) | 129 | 129 |  |
 | atmosphere | recorded | 0 | 0 |  |
 | nutrition | recorded | 0 | 0 |  |
 
@@ -94,15 +94,15 @@ By default meal time only ranks, so these combinations still return dishes; they
 | Bữa ăn giàu protein (`giau-protein`) | 188 | 6 |
 | Cơm nhà (`com-nha`) | 188 | 6 |
 | Hôm nay ăn chay (`an-chay`) | 40 | 6 |
-| Hẹn hò tối nay (`hen-ho`) | 127 | 6 |
+| Hẹn hò tối nay (`hen-ho`) | 128 | 6 |
 | Đi ăn cùng bạn bè (`ban-be`) | 188 | 6 |
-| Tự thưởng cho mình (`tu-thuong`) | 127 | 6 |
+| Tự thưởng cho mình (`tu-thuong`) | 128 | 6 |
 | Hôm nay ăn món lạ (`mon-la`) | 188 | 6 |
 | Ăn khuya Sài Gòn (`an-khuya`) | 188 | 6 |
 | Món ăn nhẹ nhàng (`nhe-nhang`) | 133 | 6 |
 | Ăn hằng ngày (`hang-ngay`) | 188 | 6 |
 | Ăn nhanh (`nhanh-gon`) | 188 | 6 |
 | Giữ dáng lành mạnh (`giu-dang`) | 188 | 6 |
-| Ăn cùng gia đình (`gia-dinh`) | 127 | 6 |
-| Ăn sang (`cao-cap`) | 127 | 6 |
+| Ăn cùng gia đình (`gia-dinh`) | 128 | 6 |
+| Ăn sang (`cao-cap`) | 128 | 6 |
 | Khám phá vùng miền (`vung-mien`) | 112 | 6 |

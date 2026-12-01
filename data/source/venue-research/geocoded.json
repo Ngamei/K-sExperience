@@ -7852,5 +7852,229 @@
   "Quán Chay Di Lặc|54 Trần Tử Bình|": {
     "failed": true,
     "reason": "ambiguous street name, no district in source"
+  },
+  "Phở SOL - Thảo Điền|37 Xuân Thủy|Thảo Điền": {
+    "lon": 106.734706,
+    "lat": 10.803753,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Xuân Thủy, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Phở Thìn 13 Lò Đúc Hà Nội - Cơ Sở Thảo Điền|8/13 Đường 49B|Thảo Điền": {
+    "lon": 106.728694,
+    "lat": 10.801586,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "Parkhaus Thao Dien, 8/13A, Đường 49B, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Phở Việt Nam By Chef Vo Quoc - Trần Ngọc Diện|18 Trần Ngọc Diện|Thảo Điền": {
+    "lon": 106.73997,
+    "lat": 10.804815,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Trần Ngọc Diện, Khu phố 3, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Kim Kê Phở - Phở Gà, Phở Trộn, Bún Thang - Trần Ngọc Diện|19 Trần Ngọc Diện|Thảo Điền": {
+    "lon": 106.73997,
+    "lat": 10.804815,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Trần Ngọc Diện, Khu phố 3, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Quán Phở Quỳnh Anh - Nguyễn Bá Huân|6 Nguyễn Bá Huân|Thảo Điền": {
+    "lon": 106.729071,
+    "lat": 10.804055,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Nguyễn Bá Huân, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Phở Hùng - Thảo Điền|74/1B Nguyễn Cừ|Thảo Điền": {
+    "lon": 106.728167,
+    "lat": 10.804095,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Đường Nguyễn Cừ, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Phở 24 - 31 Thảo Điền|31 Thảo Điền|Thảo Điền": {
+    "lon": 106.738253,
+    "lat": 10.801316,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Thảo Điền, Khu phố 3, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Phở Bùi Gia|56 Xuân Thủy|Thảo Điền": {
+    "lon": 106.731826,
+    "lat": 10.803083,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "Phở Bùi Gia Thảo Điền, 56, Xuân Thủy, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Bún Bò Huế Chimôtê Kitchen - Thảo Điền|28 Thảo Điền|Thảo Điền": {
+    "lon": 106.738853,
+    "lat": 10.8063,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "108 eatery, 28, Thảo Điền, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Bún Bò Huế - Cố Đô Thảo Điền|13 Nguyễn Văn Hưởng|Thảo Điền": {
+    "lon": 106.725718,
+    "lat": 10.806729,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Nguyễn Văn Hưởng, Khu phố 13, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Bún Bò Huế O Mai - Nguyễn Văn Hưởng|258 Nguyễn Văn Hưởng|Thảo Điền": {
+    "lon": 106.728262,
+    "lat": 10.81642,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Nguyễn Văn Hưởng, Khu phố 10, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Bún Bò Huế Trang|9 Nguyễn Bá Lân|Thảo Điền": {
+    "lon": 106.736372,
+    "lat": 10.802593,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Nguyễn Bá Lân, Khu phố 5, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Bún Chả Hà Nội Hương Xưa - Xuân Thuỷ|19 Xuân Thủy|Thảo Điền": {
+    "lon": 106.730746,
+    "lat": 10.803054,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Xuân Thủy, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Mộc Gia - Bún Đậu, Bún Riêu & Bún Chả Hà Nội|27 Nguyễn Quý Đức|Thảo Điền": {
+    "lon": 106.738455,
+    "lat": 10.7992,
+    "precision": "street",
+    "ward": "Phường Bình Trưng",
+    "displayName": "Nguyễn Quý Đức, Khu phố 2, Phường Bình Trưng, Thành phố Hồ Chí Minh, 71322, Việt Nam"
+  },
+  "KIỐT Thảo Điền - Bún Chả & Bánh Cuốn Chấm|39 Nguyễn Duy Hiệu|Thảo Điền": {
+    "lon": 106.736507,
+    "lat": 10.80298,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "Raku Ramen Bar, 39, Nguyễn Duy Hiệu, Khu phố 5, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Bà Thảo - Bún Chả Gia Truyền Hà Nội - Nguyễn Cừ|64 Nguyễn Cừ|Thảo Điền": {
+    "lon": 106.728212,
+    "lat": 10.804104,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "64, Đường Nguyễn Cừ, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Bún Đậu Homemade - Quốc Hương|14R Quốc Hương|Thảo Điền": {
+    "lon": 106.73245,
+    "lat": 10.802776,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Quốc Hương, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Dì Giao - Bún Thịt Nướng - 43 Xuân Thuỷ|43 Xuân Thủy|Thảo Điền": {
+    "lon": 106.731709,
+    "lat": 10.80327,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "Be Nuts, 43, Xuân Thủy, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Cơm Tấm Ngon Thảo Điền - Xuân Thủy|54 Xuân Thủy|Thảo Điền": {
+    "lon": 106.730746,
+    "lat": 10.803054,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Xuân Thủy, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Tuyền Ký - Bánh Mì Heo Quay - Xuân Thủy|56 Xuân Thủy|Thảo Điền": {
+    "lon": 106.731826,
+    "lat": 10.803083,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "Phở Bùi Gia Thảo Điền, 56, Xuân Thủy, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "TAO Banhmi Cafe - Xuân Thủy|44 Xuân Thủy|Thảo Điền": {
+    "lon": 106.730351,
+    "lat": 10.802925,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "TAO BANH MI CAFE, 44, Xuân Thủy, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Green Chay - Cơm Chay & Bún Chay - Quốc Hương|33/12 Quốc Hương|Thảo Điền": {
+    "lon": 106.73245,
+    "lat": 10.802776,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Quốc Hương, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Nhà Hàng Chay Soha Plant - Based|39 Trần Ngọc Diện|Thảo Điền": {
+    "lon": 106.73997,
+    "lat": 10.804815,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Trần Ngọc Diện, Khu phố 3, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Hủ Tiếu Mì A Lú - Trúc Đường|2 Trúc Đường|Thảo Điền": {
+    "lon": 106.733143,
+    "lat": 10.808696,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "Hủ Tiếu Nam Vang A - Lú, 2, Trúc Đường, Khu phố 8, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Huyền - Bánh Đa Cua|15 Nguyễn Văn Hưởng|Thảo Điền": {
+    "lon": 106.727362,
+    "lat": 10.803233,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Nguyễn Văn Hưởng, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Ốc Nhiên - Đường 49B|8 Đường 49B|Thảo Điền": {
+    "lon": 106.728892,
+    "lat": 10.801534,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "Night Life Bar, 8/21, Đường 49B, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 70000, Việt Nam"
+  },
+  "Mai Coffee & Restaurant - Lê Văn Miến|18 Lê Văn Miến|Thảo Điền": {
+    "lon": 106.73333,
+    "lat": 10.805222,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Lê Văn Miến, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Cao Lầu Hội An Collective - Lê Văn Miến|23C Lê Văn Miến|Thảo Điền": {
+    "lon": 106.73333,
+    "lat": 10.805222,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Lê Văn Miến, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Madame Lam|10 Trần Ngọc Diện|Thảo Điền": {
+    "lon": 106.73997,
+    "lat": 10.804815,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Trần Ngọc Diện, Khu phố 3, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Quán Bụi Garden|55A Ngô Quang Huy|Thảo Điền": {
+    "lon": 106.734087,
+    "lat": 10.804356,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Ngô Quang Huy, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Vua Bánh Mì - Thảo Điền|81 Thảo Điền|Thảo Điền": {
+    "lon": 106.734739,
+    "lat": 10.806448,
+    "precision": "exact",
+    "ward": "Phường An Khánh",
+    "displayName": "81, Thảo Điền, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Bún Riêu Chị Lan - Thái Ly|41 Thái Ly|Thảo Điền": {
+    "lon": 106.72949,
+    "lat": 10.804753,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Thái Ly, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
   }
 }
