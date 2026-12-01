@@ -183,6 +183,8 @@ function PartnerOffers({ p, s, locale }: { p: NonNullable<BusinessProfileModel["
 export interface ProfileActions {
   saved: boolean; onSave: () => void; saveTestId: string;
   visitedOn?: string; onVisited: () => void; visitedTestId: string;
+  /** D150: replaces the plain "Visited" button (Food restaurants: "I tried here" with a dish picker and stamp). */
+  visitedSlot?: React.ReactNode;
   mapsTestId?: string;
 }
 
@@ -280,7 +282,8 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
           {m.links && m.links.length > 0 && (
             <div className="flex flex-wrap gap-2" data-testid="profile-links">{m.links.map((l) => <Button key={l.url} asChild variant="outline" size="sm"><a href={l.url} target="_blank" rel="noreferrer"><ExternalLink /> {l.label}</a></Button>)}</div>
           )}
-          {!m.isSample && (
+          {!m.isSample && actions.visitedSlot}
+          {!m.isSample && !actions.visitedSlot && (
             <Button variant={actions.visitedOn ? "primary" : "outline"} size="sm" onClick={actions.onVisited} aria-pressed={Boolean(actions.visitedOn)} data-testid={actions.visitedTestId}>
               <Check /> {actions.visitedOn ? s.visitedOn.replace("{d}", actions.visitedOn) : s.visited}
             </Button>

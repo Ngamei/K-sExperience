@@ -14,7 +14,7 @@ export function MyNotes({ dishId }: { dishId: string }) {
   const [draft, setDraft] = useState<string | null>(null);
   const text = draft ?? note?.note ?? "";
   return (
-    <section className="rounded-3xl border border-line/80 bg-paper p-5 md:p-6" data-testid="my-notes">
+    <section id="my-notes" className="scroll-mt-24 rounded-3xl border border-line/80 bg-paper p-5 md:p-6" data-testid="my-notes">
       <h2 className="mb-1 font-display text-xl text-forest">{t("notes.title")}</h2>
       <p className="mb-3 text-xs text-muted">{status === "signed-in" ? t("notes.account") : t("notes.device")}</p>
       <div className="flex gap-1" role="radiogroup" aria-label={t("notes.rating")}>

@@ -352,7 +352,8 @@ test.describe("Hôm nay ăn gì?", () => {
     await page.keyboard.press("Escape");
     await page.goto("/passport/");
     await expect(page.getByTestId("passport-more-stats")).toContainText("Ghi chú nếm thử");
-    await expect(page.getByText("Con dấu", { exact: true })).toBeVisible();
+    await expect(page.getByTestId("passport-cover")).toContainText("CHẠM ĐỂ MỞ"); // D150: the booklet
+    await expect(page.getByTestId("passport-page-label")).toContainText("Bìa");
     await expect(page.locator("main")).not.toContainText(/\b(Stamps|Tasting notes|Venues visited)\b/);
   });
 

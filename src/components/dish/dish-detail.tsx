@@ -20,6 +20,8 @@ import { videosForDish } from "@/lib/media/videos";
 import { DetailBlock, OfferingsSection } from "@/components/engine/detail";
 import { venueCardImage } from "@/lib/food/venue-photo";
 import { MyNotes } from "./my-notes";
+import { TriedStampButton } from "@/components/passport/tried-stamp-button";
+import { DishStamp, primaryRegion } from "@/components/passport/stamps";
 import { CategoryBadge } from "@/components/food/badges";
 import { DishCard } from "@/components/food/dish-card";
 import { useFoodData } from "@/components/food/food-data";
@@ -52,7 +54,9 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
   const saved = useUser((s) => s.saved.includes(id));
   const tried = useUser((s) => s.tried[id]);
   const toggleSaved = useUser((s) => s.toggleSaved);
-  const toggleTried = useUser((s) => s.toggleTried);
+  const triedAll = useUser((s) => s.tried);
+  const [justStamped, setJustStamped] = useState(false);
+  const region = primaryRegion(d);
   const showSamples = useShowSamples();
   const collections = useUser((s) => s.collections);
   const toggleInCollection = useUser((s) => s.toggleInCollection);
@@ -100,6 +104,7 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
       <div className="mb-6 md:hidden"><DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} fallback={<DishHeroArt dish={d} caption={t("dish.photoPending")} />} /></div>
       <div className="grid gap-6 md:grid-cols-[1fr_360px]">
         <div className="paper-grain relative overflow-hidden rounded-3xl border border-line/80 bg-[radial-gradient(ellipse_at_top_left,#fffdf8,#efe9dc)] p-6 md:p-8">
+          {tried && <span className="pointer-events-none absolute right-3 top-3 z-10 md:right-5 md:top-5" aria-hidden><DishStamp dish={d} date={tried} size={96} animate={justStamped} /></span>}
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
             <div className="relative">
               <DishArt type={d.dishType} category={d.category} size={88} className="bg-paper shadow-[0_10px_30px_-14px_rgba(41,45,41,.45)]" />
@@ -135,9 +140,8 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
             <Button variant={saved ? "accent" : "outline"} onClick={() => toggleSaved(id)} data-testid="save-dish" aria-pressed={saved}>
               <Bookmark className={saved ? "fill-current" : ""} /> {saved ? t("dish.saved") : t("dish.save")}
             </Button>
-            <Button variant={tried ? "primary" : "outline"} onClick={() => toggleTried(id)} data-testid="tried-dish" aria-pressed={Boolean(tried)}>
-              <Check /> {tried ? `${t("dish.tried")} · ${tried}` : t("dish.markTried")}
-            </Button>
+            {/* D150: "I tried" stamps the dish into the Food Passport (press and hold to remove). */}
+            <TriedStampButton dishId={id} regionId={region} onStamped={() => setJustStamped(true)} />
             <ShareButton title={`${d.nameVi} · ${d.nameEn}`} testid="share-dish" />
             {/* D127: quick actions sit with Save / Mark as tried / Share. */}
             {(() => {
@@ -171,6 +175,15 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
               </div>
             )}
           </div>
+          {justStamped && tried && (() => {
+            const inRegion = dishes.filter((x) => x.regionIds.includes(region));
+            return (
+              <p className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm" role="status" data-testid="stamp-collected">
+                <span className="font-semibold">{t("stamp.collected", { n: inRegion.filter((x) => triedAll[x.id]).length, total: inRegion.length, region: regionById.get(region)?.nameVi ?? "" })}</span>
+                <a href="#my-notes" className="font-medium text-terracotta underline-offset-2 hover:underline">{t("stamp.addNote")}</a>
+              </p>
+            );
+          })()}
           {/* D139: Find it elsewhere sits inside the title card, under Save / Mark as tried / Share / More from. */}
           <SearchElsewhere query={mapsSearchTerm(d)} bare className="mt-5 border-t border-line/70 pt-4" />
         </div>
