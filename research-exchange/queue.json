@@ -1468,6 +1468,24 @@
         "report": "research-exchange/reports/CC-FOODY-001.md"
       },
       "updatedAt": "2026-11-30"
+    },
+    {
+      "batchId": "S6-02-DISTRICT-1",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "Sprint 6 S6-02: enrich EXISTING District 1 – CBD venues (then Thảo Điền) to the pilot gate — exact pin, opening hours, one dated dish price (+unit) at the same branch. Closest to ready first. Brief: research-exchange/briefs/S6-02-DISTRICT-1.md; fill S6-02-DISTRICT-1.csv.",
+      "assignedTo": "chatgpt",
+      "status": "planned",
+      "sources": [],
+      "claims": {
+        "districts": [
+          "Quận 1",
+          "Thảo Điền"
+        ]
+      },
+      "importStatus": "not imported",
+      "notes": "Needs 17 more District 1 branches (3 of 47 ready on 2026-12-01). Pin import for existing venues to be added by Claude Code when the file arrives.",
+      "updatedAt": "2026-12-01"
     }
   ]
 }
