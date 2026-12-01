@@ -311,12 +311,14 @@ export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recomme
   if (liked.some((x) => x.id !== d.id && (x.dishType === d.dishType || (x.family && x.family === d.family)))) { s += 0.8; reasons.push(r("Similar to a dish you rated highly", "Giống món bạn đánh giá cao")); }
 
   // places, occasion, budget
+  let placeReason: ReturnType<typeof r> | undefined;
   if (venues.length) {
     const best = Math.max(...venues.map((v) => STATUS_RANK[v.status as keyof typeof STATUS_RANK] ?? 0));
     s += best >= 4 ? 2.5 : 2;
-    reasons.push(best >= 4
+    placeReason = best >= 4
       ? r("Confirmed at an HCMC place", "Đã xác nhận có tại quán ở TP.HCM")
-      : r(`Listed at ${venues.length} HCMC place${venues.length > 1 ? "s" : ""} by published sources`, `${venues.length} quán ở TP.HCM được nguồn uy tín giới thiệu`));
+      : r(`Listed at ${venues.length} HCMC place${venues.length > 1 ? "s" : ""} by published sources`, `${venues.length} quán ở TP.HCM được nguồn uy tín giới thiệu`);
+    reasons.push(placeReason);
     s += Math.max(0, 5 - Math.min(venues[0].km, 5)) * 0.3;
     if (f.maxDistanceKm !== null) reasons.push(r(`Within ${f.maxDistanceKm} km (${venues[0].km.toFixed(1)} km)`, `Trong bán kính ${f.maxDistanceKm} km (${venues[0].km.toFixed(1)} km)`));
     // S6-01: judged on the branch the card shows, never on another branch of the same dish.
@@ -348,6 +350,8 @@ export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recomme
   if ((f.occasion === "family" || f.people >= 4) && SHARE_TYPES.includes(d.dishType)) { s += 1; reasons.push(r("Good for sharing", "Hợp ăn chung")); }
   if (d.verification.status !== "verified") cautions.push(UNVERIFIED_DESCRIPTION);
   s += (4 - d.prominence) * 0.2;
+  // The card shows the first 3 reasons: where to eat it is always one of them, right after the top reason (QA 2026-12-01).
+  if (placeReason && reasons.indexOf(placeReason) > 1) reasons.splice(1, 0, ...reasons.splice(reasons.indexOf(placeReason), 1));
   return { dish: d, score: s, reasons: reasons.slice(0, 4), cautions, venues, allergenUnknown };
 }
 

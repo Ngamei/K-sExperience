@@ -49,7 +49,9 @@ for (const f of batchFiles) {
       dishId: d,
       evidence: `Listed for this dish by a published HCMC food guide${v.styleNote ? " (regional style not confirmed)" : ""}.${v.note ? " " + v.note : ""}`,
       url: v.sources[0],
-    } : { ...d, evidence: d.evidence ?? `Listed for this dish by a published source.${v.note ? " " + v.note : ""}`, url: d.url ?? v.sources[0] });
+    } : { ...d, evidence: d.evidence ?? `Listed for this dish by a published source.${v.note ? " " + v.note : ""}`, url: d.url ?? v.sources[0] })
+      // A link was last checked when its batch was researched (QA 2026-12-01: every link used to say 2026-11-27).
+      .map((d) => ({ ...d, checkedOn: batch.researchedOn }));
     if (existing) { existing.dishes.push(...dishes.filter((d) => !existing.dishes.some((e) => e.dishId === d.dishId))); continue; }
     byId.set(id, {
       id,
@@ -115,7 +117,7 @@ for (const r of src.restaurants) {
       menuEvidence: { type: d.evidenceType ?? "published-source", note: d.evidence, url: d.url },
       priceVnd: d.priceVnd,
       ...(d.priceVnd && d.priceUnit ? { priceUnit: d.priceUnit } : {}),
-      lastVerified: date,
+      lastVerified: (d as { checkedOn?: string }).checkedOn ?? date,
       // Optional dish-at-place photo (LinkPhotoSchema): must show this exact dish; licence + source required.
       ...((d as { photo?: unknown }).photo ? { photo: (d as { photo?: unknown }).photo } : {}),
     });

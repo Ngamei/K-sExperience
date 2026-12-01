@@ -40,6 +40,8 @@ function canon(v: unknown): unknown {
   return v;
 }
 const same = (a: unknown, b: unknown) => JSON.stringify(canon(a)) === JSON.stringify(canon(b));
+/** Source rows have no order in the database (no sort column): compare them as a set. Photos keep their sort_order. */
+const unordered = (rows: unknown[]) => rows.map((r) => JSON.stringify(canon(r))).sort();
 
 /** Field names (database columns + child tables) that differ between two records with the same key. */
 export function changedFields(kind: "dish", a: Dish, b: Dish): string[];
@@ -48,8 +50,8 @@ export function changedFields(kind: "link", a: DishRestaurantLink, b: DishRestau
 export function changedFields(kind: "dish" | "venue" | "link", a: Dish | Restaurant | DishRestaurantLink, b: Dish | Restaurant | DishRestaurantLink): string[] {
   const out: string[] = [];
   const rows = (x: typeof a): Record<string, unknown> =>
-    kind === "dish" ? { ...toDishRow(x as Dish), origins: toOriginRows(x as Dish), photos: toPhotoRows(x as Dish), sources: toDishSourceRows(x as Dish) }
-      : kind === "venue" ? { ...toRestaurantRow(x as Restaurant), sources: toRestaurantSourceRows(x as Restaurant) }
+    kind === "dish" ? { ...toDishRow(x as Dish), origins: toOriginRows(x as Dish), photos: toPhotoRows(x as Dish), sources: unordered(toDishSourceRows(x as Dish)) }
+      : kind === "venue" ? { ...toRestaurantRow(x as Restaurant), sources: unordered(toRestaurantSourceRows(x as Restaurant)) }
         : { ...toLinkRow(x as DishRestaurantLink) };
   const ra = rows(a), rb = rows(b);
   for (const k of new Set([...Object.keys(ra), ...Object.keys(rb)])) if (!same(ra[k], rb[k])) out.push(k);
