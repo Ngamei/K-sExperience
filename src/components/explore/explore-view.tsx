@@ -61,13 +61,13 @@ export function ExploreView() {
     return { title: t("explore.title"), sub: t("explore.subtitle") };
   })();
 
-  // D134 (like Nearby): picking a dish on the map or in the list puts a larger card first and highlights its marker;
+  // D134/D149: picking a dish on the map or in the list opens its card over the map and highlights its marker;
   // only "View dish" opens the dish page.
   const listRef = useRef<HTMLDivElement>(null);
-  const pick = (id: string) => { setSelectedDish(id); setListOpen(false); listRef.current?.scrollTo({ top: 0, behavior: "smooth" }); };
+  const pick = (id: string) => { setSelectedDish(id); setListOpen(false); };
   const list = (
     <div className="grid gap-2.5" data-testid="explore-list">
-      {dishes.filter((d) => d.id !== selectedDish).map((d) => <DishCard key={d.id} dish={d} status={statusOf(ctx.availability, d.id)} compact onSelect={pick} thumb={72} />)}
+      {dishes.map((d) => <DishCard key={d.id} dish={d} status={statusOf(ctx.availability, d.id)} compact onSelect={pick} thumb={72} />)}
       {dishes.length === 0 && <p className="py-8 text-center text-sm text-muted">—</p>}
     </div>
   );
@@ -103,7 +103,8 @@ export function ExploreView() {
           )}
         </div>
         {dish && (
-          <div className="absolute inset-x-3 bottom-3 z-20 lg:hidden" data-testid="dish-preview">
+          /* D149: the selected dish's card floats over the map on phones and on the web (bottom-left there). */
+          <div className="absolute inset-x-3 bottom-3 z-20 lg:inset-x-auto lg:bottom-5 lg:left-5 lg:w-[27rem]" data-testid="dish-preview" data-dish-open="1">
             <DishPreview id={dish.id} onClose={() => setSelectedDish(null)} />
           </div>
         )}
@@ -126,7 +127,6 @@ export function ExploreView() {
           <ActiveChips count={dishes.length} />
         </div>
         <div ref={listRef} className="min-h-0 flex-1 overflow-y-auto px-6 py-4">
-          {dish && <div className="mb-4" data-testid="dish-preview"><DishPreview id={dish.id} onClose={() => setSelectedDish(null)} /></div>}
           {list}
         </div>
       </aside>

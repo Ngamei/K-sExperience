@@ -325,7 +325,7 @@ test("D133: the Food Map opens on Tây Nam Bộ; All Vietnam shows every dish", 
   await expect(page.getByTestId("region-all").filter({ visible: true }).first()).toHaveAttribute("aria-pressed", "true");
 });
 
-test("D134: on the Food Map, clicking a dish in the list puts a larger card first and highlights its marker; only View dish opens the page", async ({ page, isMobile }) => {
+test("D134/D149: on the Food Map, clicking a dish in the list opens its card over the map and highlights its marker; only View dish opens the page", async ({ page, isMobile }) => {
   test.skip(isMobile, "desktop side list");
   await page.goto("/");
   await expect(page.getByTestId("vietnam-map")).toHaveAttribute("data-ready", "1");
@@ -335,7 +335,9 @@ test("D134: on the Food Map, clicking a dish in the list puts a larger card firs
   await expect(page).toHaveURL(/\/$/); // stayed on the map
   const preview = page.getByTestId("dish-preview").filter({ visible: true });
   await expect(preview).toBeVisible();
-  await expect(page.getByTestId("explore-list").locator(`[data-dish-id="${id}"]`)).toHaveCount(0); // it moved to the top card
+  const [m, c] = [await page.getByTestId("vietnam-map").boundingBox(), await preview.boundingBox()];
+  expect(c!.x + c!.width).toBeLessThanOrEqual(m!.x + m!.width); // D149: floats over the map, not in the side list
+  await expect(page.getByTestId("entry-near-bar").filter({ visible: true })).toHaveCount(0); // never covers the card
   await expect(page.locator(`[data-testid="dish-marker"][data-dish-id="${id}"]`)).toHaveAttribute("data-selected", "1", { timeout: 15000 });
   await preview.getByTestId("preview-view-dish").click();
   await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
