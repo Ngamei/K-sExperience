@@ -434,6 +434,7 @@ test("D156: Eat today is open to everyone — Surprise me, the full filters and 
   await expect(gate(page)).toHaveCount(0);
   await page.getByTestId("eat-surprise").click();
   await expect(page.getByTestId("eat-surprise-card")).toHaveAttribute("data-category", "savory");
-  await expect(page.getByTestId("wte-find")).toBeVisible(); // the full filters are on the live page again
+  await expect(page.getByTestId("wte-filters-open")).toBeVisible(); // D157: filters behind one icon, 3 suggestions
+  await expect(page.getByTestId("wte-results").getByTestId("wte-card")).toHaveCount(3);
   await expect(page.getByTestId("coming-soon")).toHaveCount(2); // Quick collections + More ways to choose
 });
