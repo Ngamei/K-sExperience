@@ -392,9 +392,11 @@ test.describe("Hôm nay ăn gì?", () => {
     const id = await page.getByTestId("wte-card").first().getAttribute("data-dish-id");
     const card = page.locator(`[data-testid="wte-card"][data-dish-id="${id}"]`);
     await card.getByTestId("wte-eaten").click();
-    await expect(card.getByTestId("wte-eaten")).toHaveAttribute("aria-pressed", "true");
+    await expect(page.getByTestId("wte-card").first()).not.toHaveAttribute("data-dish-id", id!); // a dish just eaten ranks lower…
     await openFilters(page);
+    const before = await eligible(page);
     await page.getByTestId("wte-recent-7").click();
+    await expect.poll(() => eligible(page)).toBe(before - 1); // …and skip-recent removes it from the eligible dishes
     await apply(page);
     await expect(page.locator(`[data-testid="wte-card"][data-dish-id="${id}"]`)).toHaveCount(0);
   });
