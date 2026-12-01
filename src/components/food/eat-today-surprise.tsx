@@ -3,7 +3,7 @@
  * D152 — Eat today: "Surprise me" picks savory dishes (never sweet or a snack) you can eat in Ho Chi Minh City today
  * (each has at least one listed place).
  * D160 — the picks are a carousel: one shuffled deck of those dishes; swipe left/right (phones) or use the arrows
- * (computers, ←/→ keys) to move between them. Neighbouring cards peek at the sides so it reads as swipeable.
+ * (computers, ←/→ keys) to move between them. D162: no per-card "next" button. Neighbouring cards peek at the sides so it reads as swipeable.
  */
 import Link from "next/link";
 import { ArrowRight, ChevronLeft, ChevronRight, MapPin, Shuffle, Sparkles } from "lucide-react";
@@ -41,39 +41,60 @@ export function EatTodaySurprise() {
   const idx = useMemo(() => buildAvailabilityIndex(restaurants, links, { includeSamples: false }), [restaurants, links]);
   const pool = useMemo(() => dishes.filter((d) => d.category === "savory" && (idx.linksByDish.get(d.id)?.length ?? 0) > 0), [dishes, idx]);
   const [deck, setDeck] = useState<Dish[]>([]);
+  // D162: endless — the deck is laid out three times; we stay in the middle copy and quietly jump back to it after
+  // a swipe or glide ends in the first or last copy, so there is no first or last card.
+  const n = deck.length;
+  const slides = useMemo(() => [...deck, ...deck, ...deck], [deck]);
   const [active, setActive] = useState(0);
   const track = useRef<HTMLDivElement>(null);
   const cards = useRef<(HTMLElement | null)[]>([]);
-
-  const start = () => { setDeck(shuffle(pool)); setActive(0); track.current?.scrollTo({ left: 0 }); };
-  // While an arrow/key/"next" glide runs, cards passing the middle must not change the active one.
   const gliding = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const go = (i: number) => {
-    const n = Math.max(0, Math.min(deck.length - 1, i));
+  const settle = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const center = (k: number, smooth: boolean) => {
+    const el = track.current, c = cards.current[k];
+    if (!el || !c) return;
+    el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.clientWidth) / 2, behavior: smooth ? "smooth" : "instant" });
+  };
+  const recenter = (k: number) => {
+    if (!n || (k >= n && k < 2 * n)) return;
+    const m = ((k % n) + n) % n + n;
+    center(m, false);
+    setActive(m);
+  };
+  const start = () => { const d = shuffle(pool); setDeck(d); setActive(d.length); };
+  useEffect(() => { if (n) requestAnimationFrame(() => center(n, false)); }, [deck]); // eslint-disable-line react-hooks/exhaustive-deps
+  // While an arrow/key glide runs, cards passing the middle must not change the active one.
+  const go = (k: number) => {
     if (gliding.current) clearTimeout(gliding.current);
-    gliding.current = setTimeout(() => { gliding.current = null; }, 700);
-    cards.current[n]?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
-    setActive(n);
+    gliding.current = setTimeout(() => { gliding.current = null; recenter(k); }, 700);
+    center(k, true);
+    setActive(k);
   };
 
   // The card in the middle of the track is the active one (swipes, arrows and keys all end there).
   useEffect(() => {
     const el = track.current;
-    if (!el || !deck.length) return;
+    if (!el || !n) return;
     const io = new IntersectionObserver((es) => {
       if (gliding.current) return;
-      for (const e of es) if (e.isIntersecting && e.intersectionRatio > 0.6) setActive(Number((e.target as HTMLElement).dataset.index));
+      for (const e of es) if (e.isIntersecting && e.intersectionRatio > 0.6) {
+        const k = Number((e.target as HTMLElement).dataset.slide);
+        setActive(k);
+        if (settle.current) clearTimeout(settle.current);
+        settle.current = setTimeout(() => recenter(k), 450); // after a swipe comes to rest
+      }
     }, { root: el, threshold: [0.6] });
     cards.current.forEach((c) => c && io.observe(c));
     return () => io.disconnect();
-  }, [deck]);
+  }, [slides]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const placesOf = (d: Dish) => [...new Map((idx.linksByDish.get(d.id) ?? []).map((l) => [l.restaurantId, restaurants.find((r) => r.id === l.restaurantId)])).values()].filter(Boolean) as Restaurant[];
 
   return (
     <section className="py-6 text-center md:py-10" data-testid="eat-today" aria-roledescription="carousel">
       <h1 className="px-4 font-display text-3xl text-forest md:text-5xl">{L("title")}</h1>
-      {!deck.length && (
+      {!n && (
         <>
           <p className="mx-auto mt-2 max-w-md px-4 text-muted">{L("lead")}</p>
           <Button className="mt-8 h-14 rounded-full px-8 text-lg shadow-lg" onClick={start} disabled={!pool.length} data-testid="eat-surprise">
@@ -82,27 +103,27 @@ export function EatTodaySurprise() {
         </>
       )}
 
-      {deck.length > 0 && (
+      {n > 0 && (
         <div className="relative mx-auto mt-5 max-w-5xl">
           <div
             ref={track}
-            className="no-scrollbar flex snap-x snap-mandatory gap-0 overflow-x-auto scroll-smooth px-[9%] py-4 sm:-mx-0 sm:px-[calc(50%-17rem)]"
+            className="no-scrollbar flex snap-x snap-mandatory gap-0 overflow-x-auto px-[9%] py-4 sm:px-[calc(50%-17rem)]"
             tabIndex={0}
             aria-label={L("swipe")}
             onKeyDown={(e) => { if (e.key === "ArrowRight") { e.preventDefault(); go(active + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); go(active - 1); } }}
             data-testid="eat-surprise-track"
           >
-            {deck.map((dish, i) => (
-              <SurpriseCard key={dish.id} dish={dish} index={i} total={deck.length} active={i === active} places={placesOf(dish)}
-                ref={(el) => { cards.current[i] = el; }} onNext={() => go(i + 1)} L={L} />
+            {slides.map((dish, k) => (
+              <SurpriseCard key={`${dish.id}-${k}`} dish={dish} slide={k} index={k % n} total={n} active={k === active} places={placesOf(dish)}
+                ref={(el) => { cards.current[k] = el; }} L={L} />
             ))}
           </div>
-          <button type="button" onClick={() => go(active - 1)} disabled={active === 0} aria-label={L("prev")} data-testid="eat-surprise-prev"
+          <button type="button" onClick={() => go(active - 1)} aria-label={L("prev")} data-testid="eat-surprise-prev"
             className="absolute left-2 top-[38%] hidden size-12 place-items-center rounded-full border border-line bg-paper/95 text-forest shadow-md disabled:opacity-30 sm:grid"><ChevronLeft className="size-6" /></button>
-          <button type="button" onClick={() => go(active + 1)} disabled={active === deck.length - 1} aria-label={L("next")} data-testid="eat-surprise-next"
+          <button type="button" onClick={() => go(active + 1)} aria-label={L("next")} data-testid="eat-surprise-next"
             className="absolute right-2 top-[38%] hidden size-12 place-items-center rounded-full border border-line bg-paper/95 text-forest shadow-md disabled:opacity-30 sm:grid"><ChevronRight className="size-6" /></button>
           <p className="mt-2 flex items-center justify-center gap-3 text-xs text-muted">
-            <span aria-live="polite" data-testid="eat-surprise-count">{active + 1} / {deck.length}</span>
+            <span aria-live="polite" data-testid="eat-surprise-count">{(active % n) + 1} / {n}</span>
             <span className="sm:hidden">· {L("swipe")}</span>
             <button type="button" onClick={start} className="inline-flex items-center gap-1 font-medium text-forest underline-offset-2 hover:underline" data-testid="eat-surprise-shuffle"><Shuffle className="size-3.5" /> {L("shuffle")}</button>
           </p>
@@ -112,8 +133,8 @@ export function EatTodaySurprise() {
   );
 }
 
-function SurpriseCard({ dish, index, total, active, places, ref, onNext, L }: {
-  dish: Dish; index: number; total: number; active: boolean; places: Restaurant[]; ref: (el: HTMLElement | null) => void; onNext: () => void;
+function SurpriseCard({ dish, slide, index, total, active, places, ref, L }: {
+  dish: Dish; slide: number; index: number; total: number; active: boolean; places: Restaurant[]; ref: (el: HTMLElement | null) => void;
   L: (k: keyof typeof C) => string;
 }) {
   const { locale } = useT();
@@ -122,15 +143,15 @@ function SurpriseCard({ dish, index, total, active, places, ref, onNext, L }: {
   const origin = dish.origins.find((o) => o.role === "primary") ?? dish.origins[0];
   const photo = dish.photos[0];
   return (
-    <article ref={ref} data-index={index} aria-roledescription="slide" aria-label={`${index + 1} / ${total}: ${dish.nameVi}`}
-      className={cn("relative w-[82%] shrink-0 snap-center overflow-hidden rounded-3xl border border-line/80 bg-paper text-left transition-[transform,box-shadow] duration-300 sm:w-[34rem]",
+    <article ref={ref} data-slide={slide} data-index={index} aria-roledescription="slide" aria-label={`${index + 1} / ${total}: ${dish.nameVi}`}
+      className={cn("relative -mx-[3%] w-[82%] shrink-0 sm:-mx-8 snap-center overflow-hidden rounded-3xl border border-line/80 bg-paper text-left transition-[transform,box-shadow] duration-300 sm:w-[34rem]",
         // D161: the middle card is the big one with a deep shadow; the side cards are smaller and dimmed.
-        active ? "z-10 scale-100 shadow-[0_28px_60px_-22px_rgba(20,30,25,.55)]" : "scale-[.84] shadow-[0_10px_24px_-14px_rgba(20,30,25,.35)]")}
+        active ? "z-10 scale-100 shadow-[0_28px_60px_-22px_rgba(20,30,25,.55)]" : "scale-[.72] shadow-none")}
       data-testid="eat-surprise-card" data-dish-id={dish.id} data-category={dish.category} data-active={active ? "1" : undefined}>
-      {!active && <span className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-charcoal/35 to-charcoal/55 transition-opacity" aria-hidden data-testid="eat-surprise-dim" />}
+      {!active && <span className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-charcoal/50 to-charcoal/70 transition-opacity" aria-hidden data-testid="eat-surprise-dim" />}
       <div className="relative aspect-[16/9] w-full bg-ivory-deep">
         {/* eslint-disable-next-line @next/next/no-img-element -- licensed Commons photo; static export */}
-        {photo && !failed ? <img src={sized(photo.url, 960)} alt={`${dish.nameVi} — ${dish.nameEn}`} className="size-full object-cover" loading={index < 3 ? "eager" : "lazy"} onError={() => setFailed(true)} />
+        {photo && !failed ? <img src={sized(photo.url, 960)} alt={`${dish.nameVi} — ${dish.nameEn}`} className="size-full object-cover" loading="lazy" onError={() => setFailed(true)} />
           : <span className="grid size-full place-items-center"><DishArt type={dish.dishType} category={dish.category} size={140} /></span>}
       </div>
       <div className="space-y-3 p-5">
@@ -144,7 +165,7 @@ function SurpriseCard({ dish, index, total, active, places, ref, onNext, L }: {
             <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">{L("where")}</p>
             <ul className="mt-1.5 space-y-1">
               {places.slice(0, 2).map((r) => (
-                <li key={r.id}><Link href={`/places/${r.id}/`} className="inline-flex items-center gap-1.5 text-sm font-medium text-forest hover:underline"><MapPin className="size-4" />{r.name}<span className="font-normal text-muted">· {r.neighbourhood}</span></Link></li>
+                <li key={r.id}><Link href={`/places/${r.id}/`} className="group flex items-start gap-1.5 text-sm"><MapPin className="mt-0.5 size-4 shrink-0 text-forest" /><span className="min-w-0"><span className="block font-medium text-forest group-hover:underline">{r.name}</span><span className="block text-xs text-muted">{r.neighbourhood}</span></span></Link></li>
               ))}
             </ul>
             {places.length > 2 && <Link href={`/dishes/${dish.id}/#hcmc-block`} className="mt-1 inline-block text-xs text-muted underline">{L("more").replace("{n}", String(places.length - 2))}</Link>}
@@ -152,7 +173,6 @@ function SurpriseCard({ dish, index, total, active, places, ref, onNext, L }: {
         )}
         <div className="flex flex-wrap gap-2 pt-1">
           <Button asChild><Link href={`/dishes/${dish.id}/`} data-testid="eat-surprise-view">{L("view")} <ArrowRight /></Link></Button>
-          {index < total - 1 && <Button variant="outline" onClick={onNext} data-testid="eat-surprise-again" aria-label={L("next")}><ChevronRight /> <span className="sm:hidden">{L("next")}</span></Button>}
           <TriedStampButton dishId={dish.id} regionId={primaryRegion(dish)} testid="eat-surprise-tried" />
         </div>
       </div>

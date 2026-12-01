@@ -28,39 +28,45 @@ test.describe("Hôm nay ăn gì?", () => {
   // The default meal follows the HCMC clock; pin it to 12:00 (lunch).
   test.beforeEach(async ({ page }) => { await page.clock.setFixedTime(new Date("2026-11-27T12:00:00+07:00")); });
 
-  test("D152/D160: Surprise me opens a carousel of savory dishes with places; next/prev, keys and swipe move between them", async ({ page, isMobile }) => {
+  test("D152/D160/D162: Surprise me opens an endless carousel of savory dishes with places; arrows, keys and swipe move between them", async ({ page, isMobile }) => {
     await page.goto("/what-to-eat/");
     await expect(page.getByTestId("eat-surprise-card")).toHaveCount(0);
     await page.getByTestId("eat-surprise").click();
     const cards = page.getByTestId("eat-surprise-card");
-    expect(await cards.count()).toBeGreaterThan(5);
-    for (const cat of await cards.evaluateAll((els) => els.map((e) => e.getAttribute("data-category")))) expect(cat).toBe("savory");
-    const ids = await cards.evaluateAll((els) => els.map((e) => e.getAttribute("data-dish-id")));
-    expect(new Set(ids).size, "no dish twice in the deck").toBe(ids.length);
+    const all = await cards.evaluateAll((els) => els.map((e) => [e.getAttribute("data-dish-id"), e.getAttribute("data-category"), e.getAttribute("data-index")]));
+    const n = all.length / 3; // D162: laid out three times so it has no end
+    expect(Number.isInteger(n) && n > 5).toBe(true);
+    for (const [, cat] of all) expect(cat).toBe("savory");
+    const deck = all.slice(0, n).map(([id]) => id);
+    expect(new Set(deck).size, "no dish twice in the deck").toBe(n);
     const active = page.locator('[data-testid="eat-surprise-card"][data-active="1"]');
+    const count = page.getByTestId("eat-surprise-count");
     await expect(active).toHaveAttribute("data-index", "0");
     await expect(active.getByTestId("eat-surprise-places")).toBeVisible();
-    await expect(page.getByTestId("eat-surprise-count")).toHaveText(`1 / ${ids.length}`);
-    await active.getByTestId("eat-surprise-again").click(); // "next"
-    await expect(active).toHaveAttribute("data-index", "1");
+    await expect(count).toHaveText(`1 / ${n}`);
+    await expect(page.getByTestId("eat-surprise-again")).toHaveCount(0); // D162: no › button on the cards
     if (!isMobile) {
+      await page.getByTestId("eat-surprise-prev").click(); // no start: back from the first is the last
+      await expect(count).toHaveText(`${n} / ${n}`);
+      await expect(active).toHaveAttribute("data-dish-id", deck[n - 1]!);
       await page.getByTestId("eat-surprise-next").click();
-      await expect(active).toHaveAttribute("data-index", "2");
-      await page.getByTestId("eat-surprise-prev").click();
-      await expect(active).toHaveAttribute("data-index", "1");
+      await expect(count).toHaveText(`1 / ${n}`);
+      await page.getByTestId("eat-surprise-next").click();
+      await expect(count).toHaveText(`2 / ${n}`);
       await page.getByTestId("eat-surprise-track").focus();
       await page.keyboard.press("ArrowRight");
-      await expect(active).toHaveAttribute("data-index", "2");
+      await expect(count).toHaveText(`3 / ${n}`);
     } else {
-      // swipe: scroll the track one card to the left
-      await page.waitForTimeout(600); // let the "next" glide finish
-      await page.getByTestId("eat-surprise-track").evaluate((el) => {
-        const c = el.querySelector<HTMLElement>('[data-index="2"]')!;
-        el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.clientWidth) / 2 });
-      });
-      await expect(active).toHaveAttribute("data-index", "2");
+      // swipe: bring the next cards to the middle of the track
+      for (const i of [1, 2]) {
+        await page.getByTestId("eat-surprise-track").evaluate((el, k) => {
+          const c = el.querySelector<HTMLElement>(`[data-slide="${k}"]`)!;
+          el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.clientWidth) / 2 });
+        }, n + i);
+        await expect(count).toHaveText(`${i + 1} / ${n}`);
+      }
     }
-    await expect(page.getByTestId("eat-surprise-count")).toHaveText(`3 / ${ids.length}`);
+    await expect(active).toHaveAttribute("data-dish-id", deck[2]!);
     const id = (await active.getAttribute("data-dish-id"))!;
     await active.getByTestId("eat-surprise-view").click();
     await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
