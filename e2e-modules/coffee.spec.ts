@@ -150,19 +150,13 @@ test("C4 + KEX-08: no chip for an unrecorded feature; a too-narrow combination s
   await expect(page.getByTestId("establishment-card")).toHaveCount(total);
 });
 
-test("C6 (KEX-06): venues sharing a map pin are chosen from a picker — both PickoLand and Bang Bang are reachable", async ({ page }) => {
+test("C6 (KEX-06) / D119: PickoLand and Bang Bang (same street point) each have their own pin and both are reachable", async ({ page }) => {
   for (const id of ["pickoland-thao-dien", "bang-bang-pickleball-club"]) {
     await page.goto("/sport/nearby/");
-    const group = page.locator('[data-testid="venue-marker-group"][data-count="2"]').filter({ has: page.locator("span") });
-    await expect.poll(() => group.count()).toBeGreaterThan(0);
-    let opened = false;
-    for (const g of await group.all()) {
-      await g.click();
-      const option = page.locator(`[data-testid="pin-picker-option"][data-id="${id}"]`);
-      if (await option.count()) { await option.click(); opened = true; break; }
-      await page.getByTestId("pin-picker-close").click();
-    }
-    expect(opened, `${id} offered in a shared-pin picker`).toBe(true);
+    const pin = page.locator(`[data-testid="venue-marker"][data-id="${id}"]`);
+    await expect(pin).toBeAttached();
+    await expect(page.getByTestId("venue-marker-group")).toHaveCount(0); // no shared "2" pin any more
+    await pin.evaluate((el: HTMLElement) => el.click());
     await expect(page).toHaveURL(new RegExp(`id=${id}`));
     await expect(page.getByTestId("establishment-detail")).toBeVisible();
   }
