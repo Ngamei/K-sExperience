@@ -292,7 +292,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
           {m.partner && (m.partner.offers.length > 0 || m.partner.walkIn || m.partner.zalo) && <PartnerOffers p={m.partner} s={s} locale={locale} />}
           <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} />
         </section>
-        <aside className="space-y-4">
+        <aside className="min-w-0 space-y-4">
           {children}
           {!m.isSample && <GoogleMapPanel name={m.name} address={m.address} />}
           <div className="rounded-3xl border border-line/80 bg-paper p-5" data-testid="hours-panel">
