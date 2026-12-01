@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Bell, Bookmark, Check, CircleHelp, FileText, Flag, Gem, Globe, Home, Info, Lock, MessageSquare, Palette, ShieldCheck, SlidersHorizontal, Stamp } from "lucide-react";
+import { Bell, Bookmark, Check, CircleHelp, MapPin, FileText, Flag, Gem, Globe, Home, Info, Lock, MessageSquare, Palette, ShieldCheck, SlidersHorizontal, Stamp } from "lucide-react";
 import { EXPERIENCES, loc, releaseState, themeVars } from "@/experiences/registry";
 import { NAV_ICONS } from "@/components/shell/icons";
 import { useT } from "@/lib/i18n/use-t";
@@ -16,6 +16,7 @@ import { ItemArt } from "@/components/engine/item-art";
 import { LOWEST_PAID_MONTHLY, PLANS, usd } from "@/lib/membership/plans";
 import { SettingsBlock, SettingsRow, SettingsSection } from "@/components/settings/settings-ui";
 import { YourBusinessSettings } from "@/components/partner/your-business-settings";
+import { DESTINATIONS } from "@/lib/places/destinations";
 
 /**
  * Customer Settings (KEX-SET-01): Account → Membership → Your business (owners only, D101) → Your experience → App preferences → Help & information.
@@ -41,6 +42,35 @@ export function SettingsView() {
       <YourBusinessSettings />
 
       <SettingsSection title={s.yourExperience} id="your-experience">
+        {/* D130: country & city. Only Ho Chi Minh City has researched data; the others are listed as coming soon. */}
+        <SettingsBlock id="destination">
+          <h3 className="mb-1 font-medium">{s.destination}</h3>
+          <p className="mb-3 text-xs text-muted">{s.destinationIntro}</p>
+          <ul className="grid gap-2 sm:grid-cols-2">
+            {DESTINATIONS.map((dst) => {
+              const active = dst.status === "active";
+              return (
+                <li key={dst.id}>
+                  <div
+                    className={cn("flex items-center gap-3 rounded-2xl border p-3.5", active ? "border-forest bg-sage-soft/60" : "cursor-not-allowed border-line bg-ivory opacity-60")}
+                    data-testid={`destination-${dst.id}`}
+                    aria-disabled={!active}
+                    aria-current={active ? "true" : undefined}
+                  >
+                    <span className={cn("flex size-10 shrink-0 items-center justify-center rounded-full text-xs font-bold", active ? "bg-forest text-ivory" : "bg-sage-soft text-forest")}>
+                      {active ? <MapPin className="size-5" aria-hidden /> : dst.countryCode}
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-medium">{loc(dst.city, locale)}</span>
+                      <span className="block text-xs text-muted">{loc(dst.country, locale)}</span>
+                    </span>
+                    <span className="shrink-0">{active ? <Badge tone="forest"><Check className="size-3" /> {t("settings.active")}</Badge> : <Badge tone="outline"><Lock className="size-3" /> {t("settings.soon")}</Badge>}</span>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </SettingsBlock>
         <SettingsBlock id="experience-mode">
           <h3 className="mb-1 font-medium">{s.experienceMode}</h3>
           <p className="mb-3 text-xs text-muted">{t("settings.experienceIntro")}</p>

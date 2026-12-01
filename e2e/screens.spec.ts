@@ -293,3 +293,13 @@ test("D129: ingredients, taste profile and dietary sit in one card", async ({ pa
   await expect(card).toBeVisible();
   for (const id of ["dish-ingredients", "dish-taste", "dish-dietary"]) await expect(card.getByTestId(id)).toBeVisible();
 });
+
+test("D130: Settings lists countries & cities — Ho Chi Minh City active; Kuala Lumpur and Bangkok coming soon", async ({ page }) => {
+  await page.goto("/settings/");
+  await expect(page.getByTestId("destination-vn-hcmc")).toContainText("Ho Chi Minh City");
+  await expect(page.getByTestId("destination-vn-hcmc")).toContainText("Active");
+  for (const id of ["my-kl", "th-bkk"]) {
+    await expect(page.getByTestId(`destination-${id}`)).toHaveAttribute("aria-disabled", "true");
+    await expect(page.getByTestId(`destination-${id}`)).toContainText("Coming soon");
+  }
+});
