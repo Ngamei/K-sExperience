@@ -56,14 +56,20 @@ export function AuthDialog({ open, onOpenChange, initialMode = "login", next, on
  * (same URL, same experience) while AuthProvider migrates guest progress. Local demo builds without an
  * account service keep the on-device guest passport (accounts cannot exist there).
  */
-export function PassportGate({ children }: { children: React.ReactNode }) {
+export function PassportGate({ children, feature = "passport" }: { children: React.ReactNode; feature?: "passport" | "eat-today" }) {
   if (!supabaseEnabled) return <>{children}</>;
-  return <Gate>{children}</Gate>;
+  return <Gate feature={feature}>{children}</Gate>;
 }
 
-function Gate({ children }: { children: React.ReactNode }) {
+/** D151: "Eat today" (Hôm nay ăn gì?) is for signed-in members only — same gate, its own words. */
+export function EatTodayGate({ children }: { children: React.ReactNode }) {
+  return <PassportGate feature="eat-today">{children}</PassportGate>;
+}
+
+function Gate({ children, feature }: { children: React.ReactNode; feature: "passport" | "eat-today" }) {
   const { locale } = useT();
-  const a = authDict(locale);
+  const d = authDict(locale);
+  const a = feature === "eat-today" ? { ...d, gateTitle: d.eatGateTitle, gateBody: d.eatGateBody } : d;
   const { status } = useAuth();
   const router = useRouter();
   const path = usePathname() ?? "/passport/";
@@ -84,7 +90,7 @@ function Gate({ children }: { children: React.ReactNode }) {
     else router.push(getExperience(moduleForPath(path)?.id ?? "food").routes.map);
   };
   return (
-    <div className="mx-auto max-w-md px-4 py-16 text-center" data-testid="passport-locked">
+    <div className="mx-auto max-w-md px-4 py-16 text-center" data-testid={feature === "eat-today" ? "eat-today-locked" : "passport-locked"}>
       <Lock className="mx-auto size-8 text-muted" />
       <p className="mt-3 font-display text-2xl text-forest">{a.gateTitle}</p>
       <p className="mt-1 text-sm text-muted">{status === "loading" ? a.wait : a.gateBody}</p>

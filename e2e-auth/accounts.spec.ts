@@ -427,3 +427,16 @@ test("B2: signing out while the account is still loading never puts that account
   await page.goto("/dishes/bun-cha-ha-noi/");
   await expect(page.getByTestId("tried-dish")).toHaveAttribute("aria-pressed", "false");
 });
+
+test("D151: Eat today is for signed-in members — guests get the sign-in dialog, members get suggestions", async ({ page }) => {
+  await page.goto("/what-to-eat/");
+  await expect(page.getByTestId("eat-today-locked")).toBeVisible();
+  await expect(gate(page)).toContainText("Sign in to get today's food suggestions");
+  await expect(page.getByTestId("wte-find")).toHaveCount(0); // nothing behind the gate
+  await gate(page).getByTestId("auth-dialog-close").click();
+  await expect(page).not.toHaveURL(/what-to-eat/);
+  await signup(page, unique("eat"));
+  await page.goto("/what-to-eat/");
+  await expect(page.getByTestId("wte-find")).toBeVisible();
+  await expect(page.getByTestId("eat-today-locked")).toHaveCount(0);
+});
