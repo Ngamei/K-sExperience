@@ -1,5 +1,25 @@
 # QA report
 
+## Admin portal reflects the live situation + PO browser QA fixes (2026-12-01, branch `claude/loving-bohr-8an5xz` from `main` @ `c61fdf4`)
+
+PO browser QA (Claude in Chrome, live site) found: a What-to-eat card without "Listed at N HCMC places"; every link "Last checked 2026-11-27"; the admin Maps-link error only in the summary box. Audit of every admin number against the data found closed venues counted in Overview ("Real HCMC venues" 793 vs 791 open; links 805 vs 803 public), in module stats (Coffee, Spa: 1 closed each) and in "Unique establishments", plus an outdated catalogue note ("the master catalogue will be merged in").
+
+| Fix | Evidence |
+| --- | --- |
+| What to eat: the place reason is always 2nd (cards show 3) | `what-to-eat.test.ts` new case fails without the fix, passes with it |
+| Link `lastVerified` = its batch's research date | 2026-11-27: 118 · 11-28: 348 · 11-29: 214 · 11-30: 125 (was 805 × 11-27) |
+| Admin Overview: Open HCMC venues · Closed venues (kept as records) · Public dish–venue links; catalogue note lists master + seed dishes | e2e "Overview counts what customers see"; `admin-venue-count.test.ts` (foodStats = coverage report; modules exclude closed) |
+| Maps-link error shown under the field | e2e `restaurant-maps-url-error` |
+| `db:pull`: source rows compared as a set | live check showed 1 false difference (same 2 sources, other order) → 0; unit test |
+
+| Command | Result |
+| --- | --- |
+| `npm run qa` | exit 0 — vitest 42 files / 300 tests, e2e 147, e2e-auth 84, e2e-modules 70 |
+| `npm run test:db` | ALL DB TESTS PASSED |
+| `npm run db:pull -- --check` (on `main` data) | 0 differences |
+
+Known, not fixed here: Quán bánh mì que BMQ (387 Lê Văn Lương, Q7) has a street-level pin at the Nhà Bè end of the street (ward shown "Xã Nhà Bè") — needs its Google Maps Share link; dish ingredients and venue evidence are English-only in VI; venue pages have no map.
+
 ## Admin → Data Quality: venue counts match the coverage report (2026-12-01, branch `claude/loving-bohr-8an5xz` from `main` @ `5bbaad6`)
 
 Bug: "Dishes without an HCMC venue" showed 60 (coverage report: 61) and "Dishes with 1–4 venues" 75 (report: 74). The Review counted every public link, including links to closed venues (D67); Pa pỉnh tộp's only venue is temporarily closed. Fix: `venueCountsByDish()` (`src/lib/food/availability.ts`) on the shared availability index, the rule of `docs/food-coverage.json`.

@@ -117,6 +117,7 @@ test("Admin import validator rejects bad rows and accepts good ones", async ({ p
 test.describe("Admin CMS (local mode)", () => {
   test("Overview counts what customers see: open venues, closed ones apart, an accurate catalogue note", async ({ page }) => {
     await page.goto("/admin/");
+    await page.getByTestId("admin-mode-food").click(); // D115: Admin opens on All experiences
     await expect(page.getByTestId("kpi-open-venues")).toContainText(String(OPEN_VENUES));
     await expect(page.getByTestId("kpi-closed-venues")).toContainText(String(CLOSED_VENUES));
     await expect(page.getByTestId("admin-seed-notice")).toContainText(`${DISH_COUNT} dishes`);
