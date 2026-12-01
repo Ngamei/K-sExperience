@@ -29,3 +29,16 @@ export function buildAvailabilityIndex(
 
 export const statusOf = (idx: AvailabilityIndex, dishId: string): AvailabilityStatus =>
   idx.statusByDish.get(dishId) ?? "none-found";
+
+/**
+ * Distinct real HCMC venues per dish that serve it now: the same rule as `docs/food-coverage.json`
+ * (no samples, candidates, closed venues (D67) or temporarily-unavailable links). Used by Admin → Data Quality.
+ */
+export function venueCountsByDish(idx: AvailabilityIndex): Map<string, number> {
+  const out = new Map<string, number>();
+  for (const [dishId, ls] of idx.linksByDish) {
+    const n = new Set(ls.filter((l) => l.status !== "temporarily-unavailable" && idx.restaurants.get(l.restaurantId) && !idx.restaurants.get(l.restaurantId)!.isSample).map((l) => l.restaurantId)).size;
+    if (n) out.set(dishId, n);
+  }
+  return out;
+}

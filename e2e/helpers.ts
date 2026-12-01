@@ -35,6 +35,8 @@ export function dishWithoutVenueOrTerm() {
   if (!d) throw new Error("every dish has a venue or a search term — pick another way to test the Maps search fallback");
   return { id: d.id, nameVi: d.nameVi };
 }
+/** Dishes with no real, open HCMC venue (docs/food-coverage.json, the same rule as Admin → Data Quality). */
+export const DISHES_WITHOUT_VENUE = (readData("../docs/food-coverage.json").dishes as { venues: number }[]).filter((d) => d.venues === 0).length;
 /** Provinces no dish names as an origin (Admin → Quality → Review). */
 export const PROVINCES_WITHOUT_DISHES = provinces.filter((p) => !usedProvinces.has(p.id)).map((p) => p.nameVi);
 

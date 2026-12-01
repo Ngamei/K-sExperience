@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { PROVINCES_WITHOUT_DISHES, dishWithoutVenueOrTerm, enableSamples, stubCommonsPhotos } from "./helpers";
+import { DISHES_WITHOUT_VENUE, PROVINCES_WITHOUT_DISHES, dishWithoutVenueOrTerm, enableSamples, stubCommonsPhotos } from "./helpers";
 
 test("Vietnamese localisation", async ({ page }) => {
   await page.goto("/settings/");
@@ -122,6 +122,8 @@ test.describe("Admin CMS (local mode)", () => {
     const review = page.getByTestId("admin-review");
     expect(PROVINCES_WITHOUT_DISHES.length).toBeGreaterThan(0);
     for (const p of PROVINCES_WITHOUT_DISHES) await expect(review).toContainText(p);
+    // Same count as docs/food-coverage.json: closed venues do not count (D67).
+    await expect(review.getByTestId("review-dishes-without-an-hcmc-venue").getByTestId("review-count")).toHaveText(String(DISHES_WITHOUT_VENUE));
   });
 
   test("dish editor validates and downloads a valid record", async ({ page }) => {
