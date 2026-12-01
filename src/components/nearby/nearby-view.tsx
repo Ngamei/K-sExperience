@@ -2,7 +2,7 @@
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { ArrowRight, Bookmark, MapPin, Map as MapIcon, Share2, Store } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useT } from "@/lib/i18n/use-t";
 import { useShowSamples, useUser } from "@/lib/store/user";
 import { DEV_DATA } from "@/lib/env";
@@ -60,10 +60,11 @@ export function NearbyView() {
     const d = (availability.linksByRestaurant.get(id) ?? []).map((l) => dishById.get(l.dishId)).find(Boolean);
     return dishSvg(d?.dishType ?? "noodle-soup", px);
   }, [availability, dishById]);
-  // Tapping a pin brings its card (now first in the list) into view; on phones the list sits under the map.
+  // Selecting a place (pin or card) puts its card first; bring the top of the list back into view.
+  const listRef = useRef<HTMLElement>(null);
   useEffect(() => {
     if (!selected) return;
-    document.querySelector(`[data-venue-id="${CSS.escape(selected)}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    listRef.current?.scrollTo({ top: 0, behavior: "smooth" });
   }, [selected]);
 
   return (
@@ -71,7 +72,7 @@ export function NearbyView() {
       <div className="relative h-[42%] shrink-0 lg:h-full lg:flex-1 lg:border-r lg:border-line">
         <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} photo={photoFor} art={artFor} radiusKm={radiusKm} />
       </div>
-      <section className="min-h-0 flex-1 overflow-y-auto px-4 py-4 lg:max-w-xl lg:px-6 lg:py-6">
+      <section ref={listRef} className="min-h-0 flex-1 overflow-y-auto px-4 py-4 lg:max-w-xl lg:px-6 lg:py-6">
         <h1 className="font-display text-3xl text-forest">{t("nearby.title")}</h1>
         <p className="mt-1 text-sm text-muted">{t("nearby.subtitle")}</p>
         <div className="mt-4 space-y-2">
@@ -110,23 +111,25 @@ export function NearbyView() {
               return (
                 <li key={r.id} data-venue-id={r.id}>
                   {selected === r.id ? <SelectedCard r={r} km={km} open={open} photo={photoFor(r.id)} art={artFor(r.id, 64)} dishes={ls.map((l) => dishById.get(l.dishId)?.nameVi).filter((x): x is string => !!x)} /> : (
-                  <Link href={`/places/${r.id}/`}
-                    className="block rounded-2xl border border-line/80 bg-paper p-3.5 transition hover:border-forest/30" data-testid="venue-card">
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="min-w-0">
-                        <div className="flex flex-wrap items-center gap-1.5"><span className="font-medium">{r.name}</span>{r.isSample && <SampleBadge />}</div>
-                        <p className="text-xs text-muted"><MapPin className="mr-0.5 inline size-3" />{r.neighbourhood} · {lbl(VENUE_LABELS, r.venueType, locale)}{r.priceRange ? ` · ${r.priceRange}` : ""}</p>
+                  <button type="button" onClick={() => setSelected(r.id)} aria-label={`${r.name} — ${t("nearby.showOnMap")}`}
+                    className="flex w-full gap-3 rounded-2xl border border-line/80 bg-paper p-3 text-left transition hover:border-forest/30" data-testid="venue-card">
+                    <Thumb photo={photoFor(r.id)} art={artFor(r.id, 48)} />
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-center gap-1.5"><span className="font-medium">{r.name}</span>{r.isSample && <SampleBadge />}</div>
+                          <p className="text-xs text-muted"><MapPin className="mr-0.5 inline size-3" />{r.neighbourhood} · {lbl(VENUE_LABELS, r.venueType, locale)}{r.priceRange ? ` · ${r.priceRange}` : ""}</p>
+                        </div>
+                        <div className="shrink-0 text-right text-xs">
+                          <div className="font-semibold">{t("nearby.km", { n: km.toFixed(1) })}</div>
+                          <div className={open ? "text-forest" : "text-muted"}>{open === null ? t("place.hoursUnknown") : open ? t("place.openNow") : t("place.closed")}</div>
+                        </div>
                       </div>
-                      <div className="text-right text-xs">
-                        <div className="font-semibold">{t("nearby.km", { n: km.toFixed(1) })}</div>
-                        <div className={open ? "text-forest" : "text-muted"}>{open === null ? t("place.hoursUnknown") : open ? t("place.openNow") : t("place.closed")}</div>
+                      <div className="mt-1.5 flex flex-wrap gap-1">
+                        {ls.map((l) => <Badge key={l.dishId} tone={l.status === "source-listed" ? "ochre" : l.status === "temporarily-unavailable" ? "warn" : "forest"}>{dishById.get(l.dishId)?.nameVi}</Badge>)}
                       </div>
                     </div>
-                    {r.highlights?.length ? <p className="mt-1 text-xs text-forest">{r.highlights[0]}</p> : null}
-                    <div className="mt-2 flex flex-wrap gap-1">
-                      {ls.map((l) => <Badge key={l.dishId} tone={l.status === "source-listed" ? "ochre" : l.status === "temporarily-unavailable" ? "warn" : "forest"}>{dishById.get(l.dishId)?.nameVi}</Badge>)}
-                    </div>
-                  </Link>
+                  </button>
                   )}
                 </li>
               );
@@ -146,7 +149,6 @@ function SelectedCard({ r, km, open, photo, art, dishes }: {
   const saved = useUser((s) => s.savedVenues.includes(r.id));
   const toggleSavedVenue = useUser((s) => s.toggleSavedVenue);
   const [copied, setCopied] = useState(false);
-  const [photoOk, setPhotoOk] = useState(true);
   const mapsUrl = r.googleMapsUrl ?? `https://www.google.com/maps/search/?api=1&query=${r.coordinates[1]},${r.coordinates[0]}`;
   const share = async () => {
     const url = `${window.location.origin}/places/${r.id}/`;
@@ -159,10 +161,7 @@ function SelectedCard({ r, km, open, photo, art, dishes }: {
   const quiet = `${pill} border border-line text-forest hover:border-forest/50`;
   return (
     <article className="flex gap-3.5 rounded-2xl border-2 border-terracotta bg-paper p-3.5 shadow-[0_6px_18px_rgba(182,107,80,0.18)]" data-testid="venue-card" data-selected="1">
-      <div className="size-24 shrink-0 overflow-hidden rounded-xl bg-sea" title={photo?.label}>
-        {/* eslint-disable-next-line @next/next/no-img-element -- remote licensed photo, same as the map pins */}
-        {photo && photoOk ? <img src={photo.url} alt="" className="size-full object-cover" onError={() => setPhotoOk(false)} /> : <span className="flex size-full items-center justify-center bg-[#FBF7EE]" data-testid="selected-dish-art" dangerouslySetInnerHTML={{ __html: art }} />}
-      </div>
+      <Thumb photo={photo} art={art} big />
       <div className="min-w-0 flex-1">
         <div className="flex items-baseline justify-between gap-2">
           <h2 className="truncate text-lg font-semibold">{r.name}</h2>
@@ -182,5 +181,17 @@ function SelectedCard({ r, km, open, photo, art, dishes }: {
         </div>
       </div>
     </article>
+  );
+}
+
+/** A venue's picture in the list: its food photo, or our own dish illustration when there is none. */
+function Thumb({ photo, art, big }: { photo: { url: string; label: string } | null; art: string; big?: boolean }) {
+  const [ok, setOk] = useState(true);
+  return (
+    <span className={`block shrink-0 overflow-hidden rounded-xl bg-[#FBF7EE] ${big ? "size-24" : "size-16"}`} title={photo?.label} data-testid="venue-thumb">
+      {/* eslint-disable-next-line @next/next/no-img-element -- remote licensed photo, same as the map pins */}
+      {photo && ok ? <img src={photo.url} alt="" loading="lazy" className="size-full object-cover" onError={() => setOk(false)} />
+        : <span className="flex size-full items-center justify-center" data-testid="venue-thumb-art" dangerouslySetInnerHTML={{ __html: art }} />}
+    </span>
   );
 }

@@ -147,6 +147,14 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
     }
   }, [ready, venues, origin, selected, locale]);
 
+  // A place chosen from the list whose pin is off-screen: glide the map to it (D119).
+  useEffect(() => {
+    const map = mapRef.current;
+    const v = selected ? venues.find((x) => x.id === selected) : undefined;
+    if (!ready || !map || !v) return;
+    if (!map.getBounds().contains(v.coordinates)) map.easeTo({ center: v.coordinates, duration: 500 });
+  }, [ready, selected, venues]);
+
   // Frame the chosen radius around the origin (Nearby): ~1 km at street level, 3–5 km a few neighbourhoods.
   useEffect(() => {
     const map = mapRef.current;

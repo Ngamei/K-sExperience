@@ -91,6 +91,14 @@ test("Nearby: tapping a pin opens that place's card in the list, with View, Maps
   await expect(card.getByTestId("selected-save")).toHaveAttribute("aria-pressed", "true");
   await expect(card.getByTestId("selected-share")).toBeVisible();
   await expect(page.locator('[data-testid="venue-marker"][data-selected="1"]')).toHaveCount(1);
+  // Clicking another place in the list expands it, moves it to the top and highlights its pin.
+  const next = page.locator('[data-testid="venue-card"]:not([data-selected])').first();
+  const nextId = await next.locator("xpath=..").getAttribute("data-venue-id");
+  await expect(next.getByTestId("venue-thumb")).toBeVisible(); // list cards have a picture too
+  await next.click();
+  await expect(page.locator("[data-venue-id]").first()).toHaveAttribute("data-venue-id", nextId!);
+  await expect(page.locator("[data-venue-id]").first().getByTestId("selected-view")).toBeVisible();
+  await expect(page.locator('[data-testid="venue-marker"][data-selected="1"]')).toHaveAttribute("data-id", nextId!);
 });
 
 test("Nearby: street-level places that share a point each get their own pin (D119)", async ({ page }) => {
