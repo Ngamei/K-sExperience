@@ -46,7 +46,7 @@ test("Food navigation and passport are unchanged; all seven passports listed", a
   if (!isMobile) {
     const nav = page.getByRole("navigation", { name: "Main" });
     // D126: laptop widths show short labels with icons; each link keeps its full name for screen readers.
-    const names = ["Food Map", "Discover", "What to eat", "Inspo", "Food Catalogue", "Nearby", "Food Passport", "Saved"];
+    const names = ["Food Map", "What to eat", "Inspo", "Nearby", "Food Passport", "Saved"];
     await expect(nav.getByRole("link")).toHaveCount(names.length);
     for (const [i, n] of names.entries()) await expect(nav.getByRole("link").nth(i)).toHaveAccessibleName(n);
   }

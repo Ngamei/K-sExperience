@@ -34,8 +34,9 @@ test("Inspo: full screen (no app header or tab bar), transparent icon menu, star
   await expect(page.locator("header")).toHaveCount(0); // D146: no app header
   await expect(page.getByTestId("inspo-nav")).toBeVisible();
   await expect(page.getByTestId("inspo-tab-inspo")).toHaveAttribute("aria-current", "page");
-  await expect(page.getByTestId("inspo-tab-catalogue")).toHaveAttribute("aria-label", "Food Catalogue"); // icon only, named for screen readers
-  await expect(page.getByTestId("inspo-nav")).not.toContainText("Catalogue");
+  await expect(page.getByTestId("inspo-tab-nearby")).toHaveAttribute("aria-label", "Nearby"); // icon only, named for screen readers
+  await expect(page.getByTestId("inspo-nav")).not.toContainText("Nearby");
+  await expect(page.getByTestId("inspo-tab-catalogue")).toHaveCount(0); // D153: no Catalogue in the menu
   const first = page.getByTestId("watch-slide").first();
   await expect(first).toHaveAttribute("data-video", "yt-nvjRGbZypGM");
   await expect(page.getByTestId("watch-frame")).toHaveCount(0);

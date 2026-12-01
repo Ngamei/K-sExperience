@@ -389,20 +389,16 @@ test.describe("Hôm nay ăn gì?", () => {
   });
 });
 
-test.describe("mobile navigation (PO decision: Discover inside Explore)", () => {
-  test("Food: five tabs; Explore switches between Map and Discover; deep links keep working", async ({ page, isMobile }) => {
+test.describe("mobile navigation (D153: no Discover or Catalogue in the menu)", () => {
+  test("Food: five tabs, no Map | Discover switch; Discover and Catalogue deep links keep working", async ({ page, isMobile }) => {
     test.skip(!isMobile, "mobile bottom bar");
+    await page.goto("/");
+    await expect(page.locator('[aria-label="Main mobile"] a')).toHaveText(["Explore", "Eat today", "Inspo", "Nearby", "Passport"]);
+    await expect(page.getByTestId("explore-switch")).toHaveCount(0);
+    await page.goto("/discover/"); // direct deep link still works
+    await expect(page.getByTestId("tab-map")).toHaveAttribute("aria-current", "page");
     await page.goto("/catalogue/");
-    await expect(page.locator('[aria-label="Main mobile"] a')).toHaveText(["Explore", "Eat today", "Inspo", "Catalogue", "Nearby", "Passport"]);
-    await page.getByTestId("tab-map").click();
-    await expect(page.getByTestId("explore-switch")).toBeVisible();
-    await expect(page.getByTestId("explore-map")).toHaveAttribute("aria-selected", "true");
-    await page.getByTestId("explore-discover").click();
-    await expect(page).toHaveURL(/\/discover\/$/);
-    await expect(page.getByTestId("explore-discover")).toHaveAttribute("aria-selected", "true");
-    await expect(page.getByTestId("tab-map")).toHaveAttribute("aria-current", "page"); // Explore stays active on Discover
-    await page.goto("/discover/"); // direct deep link
-    await expect(page.getByTestId("explore-discover")).toHaveAttribute("aria-selected", "true");
+    await expect(page.getByTestId("result-count").filter({ visible: true }).first()).toBeVisible();
   });
   test("pastel theme follows the experience", async ({ page }) => {
     await page.goto("/");
