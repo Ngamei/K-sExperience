@@ -9,7 +9,7 @@ import { DISH_COUNT } from "../e2e/helpers";
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const stubCommons = (page: Page) => page.route(/wikimedia\.org/, (r) => r.fulfill({ status: 200, contentType: "image/png", body: PNG }));
 const navTexts = (page: Page, isMobile: boolean) =>
-  isMobile ? page.locator('[aria-label="Main mobile"] a').allInnerTexts() : page.getByRole("navigation", { name: "Main" }).getByRole("link").allInnerTexts();
+  isMobile ? page.locator('[aria-label="Main mobile"] a').allInnerTexts() : page.getByRole("navigation", { name: "Main" }).getByRole("link").evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D126: full names (laptop widths show short labels) */;
 const FOOD = { desktop: ["Food Map", "Discover", "What to eat", "Food Catalogue", "Nearby", "Food Passport", "Saved"], mobile: ["Explore", "Eat today", "Catalogue", "Nearby", "Passport"] };
 const COFFEE = { desktop: ["Café Map", "Discover", "Coffee Catalogue", "Nearby", "Coffee Passport", "Saved"], mobile: ["Explore", "Catalogue", "Nearby", "Passport"] };
 
@@ -103,7 +103,7 @@ test("Nail & beauty (D109): sourced service catalogue; no venues yet shows an ho
   await page.goto("/beauty/nearby/");
   await expect(page.getByTestId("establishment-empty")).toHaveAttribute("data-kind", "no-venues");
   await page.goto("/beauty/item/?id=nails-gel-polish");
-  await expect(page.getByRole("link", { name: /Wikipedia — Gel nails/ })).toBeVisible();
+  await expect(page.getByTestId("item-sources")).toHaveCount(0); // D125: sources stay in the data, not on the page
 });
 
 test("Shopping (D110): sourced catalogue of Vietnamese-made things to buy; no stores yet shows an honest empty state", async ({ page }) => {
@@ -114,7 +114,7 @@ test("Shopping (D110): sourced catalogue of Vietnamese-made things to buy; no st
   await page.goto("/shopping/nearby/");
   await expect(page.getByTestId("establishment-empty")).toHaveAttribute("data-kind", "no-venues");
   await page.goto("/shopping/item/?id=non-la");
-  await expect(page.getByRole("link", { name: /Wikipedia — Asian conical hat/ })).toBeVisible();
+  await expect(page.getByTestId("item-sources")).toHaveCount(0); // D125: sources stay in the data, not on the page
 });
 
 test("production-like build: no fictional venues, no sample toggle, no development banners", async ({ page, request }) => {

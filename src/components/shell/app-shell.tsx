@@ -80,6 +80,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     active ? "bg-sage-soft font-medium text-forest" : "text-charcoal/80 hover:bg-ivory-deep",
                   )}
                   data-testid={`nav-${n.slot}`}
+                  aria-label={loc(n.label, locale)}
+                  aria-current={active ? "page" : undefined}
                 >
                   {Icon && <Icon className={cn("size-4 shrink-0", active ? "text-forest" : "text-charcoal/60")} aria-hidden />}
                   {/* Full label on wide screens; the short label (as on the phone bar) on laptop widths so it fits in one line. */}

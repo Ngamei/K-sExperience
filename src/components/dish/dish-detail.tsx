@@ -123,6 +123,32 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
               <Check /> {tried ? `${t("dish.tried")} · ${tried}` : t("dish.markTried")}
             </Button>
             <ShareButton title={`${d.nameVi} · ${d.nameEn}`} testid="share-dish" />
+            {/* D127: quick actions sit with Save / Mark as tried / Share. */}
+            <Button
+              variant="outline"
+              onClick={async () => {
+                try { await navigator.clipboard.writeText(d.nameVi); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { /* clipboard unavailable */ }
+              }}
+              data-testid="copy-dish-name"
+            >
+              {copied ? <Check className="text-forest" /> : <Copy />} {copied ? t("dish.copied") : t("dish.copyName")}
+            </Button>
+            {(() => {
+              const o = d.origins.find((x) => x.role === "primary" && x.provinceId) ?? d.origins.find((x) => x.provinceId);
+              const place = o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
+              return (
+                <Button
+                  variant="outline"
+                  onClick={() => {
+                    replaceFilters(o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
+                    router.push("/catalogue/");
+                  }}
+                  data-testid="more-from-origin"
+                >
+                  <Utensils /> {t("dish.moreFrom", { place: place ?? "" })}
+                </Button>
+              );
+            })()}
             {collections.length > 0 && (
               <div className="relative">
                 <Button variant="ghost" onClick={() => setColOpen((o) => !o)}><FolderPlus /> {t("dish.addToCollection")}</Button>
@@ -145,39 +171,9 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
         {hasPhoto ? <div className="hidden md:block"><DishHeroPhoto dish={d} creditLabel={t("dish.photoCredit")} /></div> : originBlock}
       </div>
 
-      {/* D124: second row — search the dish elsewhere (Google Maps, TikTok, Instagram, X) + quick actions. */}
+      {/* D124: second row — search the dish elsewhere (Google Maps, TikTok, Instagram, X). */}
       <div className="mt-6">
-        <SearchElsewhere query={mapsSearchTerm(d)}>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <button
-              type="button"
-              onClick={async () => {
-                try { await navigator.clipboard.writeText(d.nameVi); setCopied(true); setTimeout(() => setCopied(false), 1800); } catch { /* clipboard unavailable */ }
-              }}
-              className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line bg-paper px-3 text-xs font-medium hover:border-forest/40"
-              data-testid="copy-dish-name"
-            >
-              {copied ? <Check className="size-3.5 text-forest" /> : <Copy className="size-3.5" />} {copied ? t("dish.copied") : t("dish.copyName")}
-            </button>
-            {(() => {
-              const o = d.origins.find((x) => x.role === "primary" && x.provinceId) ?? d.origins.find((x) => x.provinceId);
-              const place = o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
-              return (
-                <button
-                  type="button"
-                  onClick={() => {
-                    replaceFilters(o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
-                    router.push("/catalogue/");
-                  }}
-                  className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line bg-paper px-3 text-xs font-medium hover:border-forest/40"
-                  data-testid="more-from-origin"
-                >
-                  <Utensils className="size-3.5" /> {t("dish.moreFrom", { place: place ?? "" })}
-                </button>
-              );
-            })()}
-          </div>
-        </SearchElsewhere>
+        <SearchElsewhere query={mapsSearchTerm(d)} />
       </div>
 
       <div className="mt-6 grid gap-6 md:grid-cols-2">
