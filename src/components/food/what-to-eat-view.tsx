@@ -13,14 +13,14 @@ import { create } from "zustand";
 import { TASTES, type Taste } from "@/lib/data/schema";
 import { DIET_PREFS, type DietPref } from "@/lib/food/filters";
 import {
-  BUDGET_PRESETS, DEFAULT_WTE, GOALS, OCCASIONS, PRICE_OVER_BUDGET, PRICE_UNCONFIRMED, UNVERIFIED_DESCRIPTION, dietCoverage, explainEmpty, recommend,
+  BUDGET_PRESETS, DEFAULT_WTE, GOALS, OCCASIONS, dietCoverage, explainEmpty, recommend,
   type Goal, type L as LT, type Meal, type Recommendation, type WhatToEatFilters,
 } from "@/lib/food/what-to-eat";
 import { ComingSoonBadge } from "./eat-today-coming-soon";
 import { COLLECTIONS, GOAL_L, MODES, OCCASION_L, applyPreset, type Preset } from "@/lib/food/what-to-eat-presets";
 import { OriginSelect } from "./origin-select";
 import { useFilters } from "@/lib/store/filters";
-import { branchFacts, confirmFirst, pickBranch, type BranchFacts, type ConfirmItem } from "@/lib/food/branch";
+import { branchFacts, pickBranch, type BranchFacts } from "@/lib/food/branch";
 import { DIET_LABELS, MEAL_LABELS, lbl, SPICE_LABELS, TASTE_LABELS } from "@/lib/i18n/labels";
 import { useT } from "@/lib/i18n/use-t";
 import { useUser } from "@/lib/store/user";
@@ -407,9 +407,6 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
   // C1: every fact below comes from ONE branch (never a price from one place next to another place's name).
   const branch = pickBranch(rec.venues);
   const facts = branch ? branchFacts(branch, new Date()) : null;
-  const confirm = confirmFirst(facts, rec.allergenUnknown);
-  // A price caution is said once: under "Confirm first: price" when that box lists it (S6-01).
-  const cautions = confirm.some((i) => i.kind === "price") ? rec.cautions.filter((x) => x !== PRICE_UNCONFIRMED && x !== PRICE_OVER_BUDGET) : rec.cautions;
   const tags = [
     ...d.mealTimes.slice(0, 3).map((m) => lbl(MEAL_LABELS, m, l)),
     ...(d.dietary.includes("vegan") ? [lbl(DIET_LABELS, "vegan", l)] : d.dietary.includes("vegetarian") ? [l === "vi" ? "Chay" : "Vegetarian"] : d.dietary.includes("vegetarian-version-common") ? [l === "vi" ? "Có bản chay" : "Veg version common"] : []),
@@ -427,9 +424,8 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
           <div className="mt-1 hidden flex-wrap gap-1 sm:flex" data-testid="wte-tags">{tags.map((x) => <span key={x} className="rounded-full bg-sage-soft/70 px-2 py-0.5 text-[10.5px] text-forest">{x}</span>)}</div>
         </div>
       </div>
-      <ul className="mt-2 space-y-0.5 text-[12.5px] text-forest sm:mt-3" data-testid="wte-reasons" aria-label={t("why", l)}>{rec.reasons.slice(0, 3).map((x, i) => <li key={x.en} className={i > 0 ? "hidden sm:list-item" : undefined}>✓ {x[l]}</li>)}</ul>
-      <ConfirmFirst items={confirm} l={l} />
-      {cautions.length > 0 && <ul className={cn("mt-1.5 space-y-0.5 text-[11.5px] text-[#8a5a12]", cautions.every((x) => x === UNVERIFIED_DESCRIPTION) && "hidden sm:block")} data-testid="wte-cautions" aria-label={t("note", l)}>{cautions.slice(0, 3).map((x, i) => <li key={x.en} className={i > 0 || x === UNVERIFIED_DESCRIPTION ? "hidden sm:list-item" : undefined}>! {x[l]}</li>)}</ul>}
+      {/* D158 (PO): no reasons, "Confirm first" box or cautions on the card — the dish description instead. */}
+      <p className="mt-2 line-clamp-3 text-[13px] leading-snug text-charcoal/85 sm:mt-3" data-testid="wte-description">{d.description[l]}</p>
       {facts
         ? <BranchBlock facts={facts} others={rec.venues.length - 1} dishId={d.id} l={l} />
         : <p className="mt-2 text-xs text-muted" data-testid="wte-nearest"><MapPin className="mr-1 inline size-3.5" /><span data-testid="wte-no-place">{t("noPlace", l)}</span></p>}
@@ -483,20 +479,3 @@ function BranchBlock({ facts, others, dishId, l }: { facts: BranchFacts; others:
 }
 
 /** Sprint 5 C4: one "Confirm first" box per option — allergen status (safety) first, then this branch's unknowns. */
-function ConfirmFirst({ items, l }: { items: ConfirmItem[]; l: Lc }) {
-  if (!items.length) return null;
-  // One compact line (C2: the first phone screen must still show two full options).
-  return (
-    <p className="mt-1.5 rounded-xl bg-[#fff1c2] px-2.5 py-1 text-[11.5px] text-[#5f4a0f] ring-1 ring-[#e4c35a]" data-testid="wte-confirm-first" data-kinds={items.map((i) => i.kind).join(" ")}>
-      <span className="font-semibold">{t("confirmFirst", l)}:</span>{" "}
-      {items.map((i, n) => (
-        <span key={i.kind}>
-          {n > 0 && " · "}
-          {i.kind === "allergen"
-            ? <span className="font-medium" data-testid="wte-allergen-unknown" data-allergens={i.allergens.join(" ")}>{i.allergens.map((a) => ALLERGEN_L[a]?.[l] ?? a).join(", ")}: {l === "vi" ? "chưa rõ — hãy hỏi quán trước" : "unknown — confirm first"}</span>
-            : <span data-testid={`wte-confirm-${i.kind}`} data-over-budget={i.kind === "price" && i.overBudget ? "true" : undefined}>{t(i.kind === "price" ? (i.overBudget ? "cfPriceOver" : "cfPrice") : i.kind === "hours" ? "cfHours" : "cfLocation", l)}</span>}
-        </span>
-      ))}
-    </p>
-  );
-}
