@@ -99,5 +99,5 @@ test("D123: venue cards carry no per-card credit line, evidence note or status c
     await expect(r).not.toContainText("Evidence:");
   }
   await expect(page.getByTestId("photo-credits")).toHaveCount(0); // the dish photo is credited under the main photo
-  await expect(page.getByTestId("dish-photo").filter({ visible: true })).toContainText("CC BY");
+  await expect(page.getByTestId("dish-photo").filter({ visible: true })).toContainText("Wikimedia Commons"); // credited under the main photo
 });

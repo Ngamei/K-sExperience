@@ -29,7 +29,7 @@ function medallion(d: Dish, size: number, ring: string): HTMLSpanElement {
   if (photo?.url) {
     span.dataset.kind = "photo";
     const img = document.createElement("img");
-    img.src = sized(photo.url, 120);
+    img.src = sized(photo.url, Math.min(480, size * 4));
     img.alt = "";
     img.loading = "lazy";
     img.decoding = "async";
@@ -265,7 +265,7 @@ export function VietnamMap(props: Props) {
         el.dataset.testid = "dish-cluster";
         const row = document.createElement("span");
         row.className = "flex -space-x-3";
-        for (const d of leaves) row.appendChild(medallion(d, 36, `0 0 0 2px ${CATEGORY_COLORS[d.category]},0 2px 6px rgba(41,45,41,.25)`));
+        for (const d of leaves) row.appendChild(medallion(d, 46, `0 0 0 2px ${CATEGORY_COLORS[d.category]},0 2px 6px rgba(41,45,41,.25)`));
         const badge = document.createElement("span");
         badge.className = "absolute -right-2 -top-2 rounded-full bg-[#294C3D] px-1.5 text-[11px] font-semibold leading-5 text-[#F8F5EE]";
         badge.textContent = String(count);
@@ -284,7 +284,7 @@ export function VietnamMap(props: Props) {
         el.setAttribute("aria-label", `${d.nameVi} — ${d.nameEn}`);
         el.title = `${d.nameVi} · ${d.nameEn}`;
         const sel = d.id === props.selectedDish;
-        const size = sel ? 58 : big ? 46 : 38;
+        const size = sel ? 76 : big ? 60 : 50;
         if (sel) { el.dataset.selected = "1"; el.style.zIndex = "5"; }
         el.replaceChildren(medallion(d, size, sel ? "0 0 0 4px #B66B50,0 6px 16px rgba(41,45,41,.35)" : `0 0 0 2.5px ${CATEGORY_COLORS[d.category]},0 3px 8px rgba(41,45,41,.28)`));
         if (showNames || big || sel) {

@@ -67,7 +67,7 @@ export function ExploreView() {
   const pick = (id: string) => { setSelectedDish(id); setListOpen(false); listRef.current?.scrollTo({ top: 0, behavior: "smooth" }); };
   const list = (
     <div className="grid gap-2.5" data-testid="explore-list">
-      {dishes.filter((d) => d.id !== selectedDish).map((d) => <DishCard key={d.id} dish={d} status={statusOf(ctx.availability, d.id)} compact onSelect={pick} />)}
+      {dishes.filter((d) => d.id !== selectedDish).map((d) => <DishCard key={d.id} dish={d} status={statusOf(ctx.availability, d.id)} compact onSelect={pick} thumb={72} />)}
       {dishes.length === 0 && <p className="py-8 text-center text-sm text-muted">—</p>}
     </div>
   );
@@ -151,7 +151,7 @@ function DishPreview({ id, onClose }: { id: string; onClose: () => void }) {
   return (
     <div className="relative flex gap-3.5 rounded-2xl border-2 border-terracotta bg-paper p-3.5 shadow-[0_12px_32px_-12px_rgba(182,107,80,.35)]" data-selected="1">
       <button onClick={onClose} className="absolute right-2 top-2 rounded-full p-1.5 text-muted hover:bg-ivory-deep" aria-label={t("common.close")}><X className="size-4" /></button>
-      <DishThumb dish={d} size={88} className="bg-ivory" />
+      <DishThumb dish={d} size={112} className="bg-ivory" />
       <div className="min-w-0 flex-1 pr-6">
         <h3 className="font-display text-xl leading-tight">{d.nameVi}</h3>
         <p className="text-xs text-muted">{d.nameEn} · {o.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(o.regionId)?.nameVi}</p>

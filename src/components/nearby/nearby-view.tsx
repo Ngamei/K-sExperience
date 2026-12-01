@@ -56,7 +56,7 @@ export function NearbyView() {
   }, [venues, selected]);
   const photoFor = useMemo(() => (id: string) => venuePinPhoto(availability.linksByRestaurant.get(id) ?? [], dishById), [availability, dishById]);
   // No photo → our own illustration of the venue's first dish (never a third-party map icon).
-  const artFor = useMemo(() => (id: string, px = 26) => {
+  const artFor = useMemo(() => (id: string, px = 32) => {
     const d = (availability.linksByRestaurant.get(id) ?? []).map((l) => dishById.get(l.dishId)).find(Boolean);
     return dishSvg(d?.dishType ?? "noodle-soup", px);
   }, [availability, dishById]);
@@ -110,10 +110,10 @@ export function NearbyView() {
               const open = isOpenAt(r.openingHours, now);
               return (
                 <li key={r.id} data-venue-id={r.id}>
-                  {selected === r.id ? <SelectedCard r={r} km={km} open={open} photo={photoFor(r.id)} art={artFor(r.id, 64)} dishes={ls.map((l) => dishById.get(l.dishId)?.nameVi).filter((x): x is string => !!x)} /> : (
+                  {selected === r.id ? <SelectedCard r={r} km={km} open={open} photo={photoFor(r.id)} art={artFor(r.id, 84)} dishes={ls.map((l) => dishById.get(l.dishId)?.nameVi).filter((x): x is string => !!x)} /> : (
                   <button type="button" onClick={() => setSelected(r.id)} aria-label={`${r.name} — ${t("nearby.showOnMap")}`}
                     className="flex w-full gap-3 rounded-2xl border border-line/80 bg-paper p-3 text-left transition hover:border-forest/30" data-testid="venue-card">
-                    <Thumb photo={photoFor(r.id)} art={artFor(r.id, 48)} />
+                    <Thumb photo={photoFor(r.id)} art={artFor(r.id, 64)} />
                     <div className="min-w-0 flex-1">
                       <div className="flex items-start justify-between gap-2">
                         <div className="min-w-0">
@@ -188,7 +188,7 @@ function SelectedCard({ r, km, open, photo, art, dishes }: {
 function Thumb({ photo, art, big }: { photo: { url: string; label: string } | null; art: string; big?: boolean }) {
   const [ok, setOk] = useState(true);
   return (
-    <span className={`block shrink-0 overflow-hidden rounded-xl bg-[#FBF7EE] ${big ? "size-24" : "size-16"}`} title={photo?.label} data-testid="venue-thumb">
+    <span className={`block shrink-0 overflow-hidden rounded-xl bg-[#FBF7EE] ${big ? "size-28" : "size-20"}`} title={photo?.label} data-testid="venue-thumb">
       {/* eslint-disable-next-line @next/next/no-img-element -- remote licensed photo, same as the map pins */}
       {photo && ok ? <img src={photo.url} alt="" loading="lazy" className="size-full object-cover" onError={() => setOk(false)} />
         : <span className="flex size-full items-center justify-center" data-testid="venue-thumb-art" dangerouslySetInnerHTML={{ __html: art }} />}

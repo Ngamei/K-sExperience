@@ -18,7 +18,7 @@ export function venuePinPhoto(links: Pick<DishRestaurantLink, "dishId" | "photo"
       if (!dish) continue;
       const img = venueCardImage(dish, l);
       if (!img || (own ? img.kind === "generic-dish" : img.kind !== "generic-dish")) continue;
-      return { url: img.url.includes("Special:FilePath") ? img.url.replace(/width=\d+/, "width=120") : img.url, label: own ? dish.nameVi : `${dish.nameVi} (reference photo)` };
+      return { url: img.url.includes("Special:FilePath") ? img.url.replace(/width=\d+/, "width=360") : img.url, label: own ? dish.nameVi : `${dish.nameVi} (reference photo)` };
     }
   }
   return null;

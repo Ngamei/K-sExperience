@@ -107,13 +107,13 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
       if (approx) el.dataset.approx = "1";
       // Inner wrapper carries the scale (MapLibre owns the button's own transform for positioning).
       const pin = document.createElement("span");
-      pin.className = `relative block h-[56px] w-[44px] origin-bottom drop-shadow-md transition-transform ${sel ? "scale-125" : ""}`;
-      pin.innerHTML = `<svg class="absolute inset-0" width="44" height="56" viewBox="0 0 44 56" aria-hidden="true"><path d="M22 54 L9.5 36.5 A19 19 0 1 1 34.5 36.5 Z" fill="${sel ? "#B66B50" : "#FFFFFF"}" stroke="${approx ? "#294C3D" : sel ? "#B66B50" : "#E4DFD2"}" stroke-width="${approx ? 1.6 : 1}" ${approx ? 'stroke-dasharray="3 2.5"' : ""} stroke-linejoin="round"></path></svg>`;
+      pin.className = `relative block h-[72px] w-[56px] origin-bottom drop-shadow-md transition-transform ${sel ? "scale-125" : ""}`;
+      pin.innerHTML = `<svg class="absolute inset-0" width="56" height="72" viewBox="0 0 44 56" aria-hidden="true"><path d="M22 54 L9.5 36.5 A19 19 0 1 1 34.5 36.5 Z" fill="${sel ? "#B66B50" : "#FFFFFF"}" stroke="${approx ? "#294C3D" : sel ? "#B66B50" : "#E4DFD2"}" stroke-width="${approx ? 1.6 : 1}" ${approx ? 'stroke-dasharray="3 2.5"' : ""} stroke-linejoin="round"></path></svg>`;
       const head = document.createElement("span");
-      head.className = "absolute left-[6px] top-[6px] flex size-8 items-center justify-center overflow-hidden rounded-full bg-[#FBF7EE] text-[11px] font-bold text-[#294C3D]";
+      head.className = "absolute left-[7.5px] top-[7.5px] flex size-[41px] items-center justify-center overflow-hidden rounded-full bg-[#FBF7EE] text-[11px] font-bold text-[#294C3D]";
       const vis = markerRef.current?.(v.id);
       const pic = !vis && !v.isSample ? photoRef.current?.(v.id) : null;
-      const fallback = () => { head.dataset.testid = "venue-marker-dish-art"; head.innerHTML = v.isSample ? "S" : artRef.current?.(v.id) ?? dishSvg("noodle-soup", 26); };
+      const fallback = () => { head.dataset.testid = "venue-marker-dish-art"; head.innerHTML = v.isSample ? "S" : artRef.current?.(v.id) ?? dishSvg("noodle-soup", 32); };
       if (pic) {
         // Built with DOM APIs (not markup) so a URL can never inject HTML; a failed image falls back to fork-and-knife.
         head.dataset.testid = "venue-marker-photo";
@@ -142,7 +142,7 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
     // D119: every place has its own pin. Places on (almost) the same point — usually street-level geocodes of
     // different house numbers — are spread on a small ring around that point instead of hiding behind a count.
     for (const g of groupSharedPins(venues)) {
-      const offs = fanOffsets(g.venues.length);
+      const offs = fanOffsets(g.venues.length, 62);
       g.venues.forEach((v, i) => single(v, g.coordinates, offs[i]));
     }
   }, [ready, venues, origin, selected, locale]);

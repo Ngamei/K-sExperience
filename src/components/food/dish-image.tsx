@@ -24,7 +24,7 @@ export function PhotoThumb({ photo, alt, size = 64, className, fallback }: { pho
   return (
     // eslint-disable-next-line @next/next/no-img-element -- remote Commons images; static export has no image optimizer
     <img
-      src={sized(photo.url, size <= 80 ? 160 : 330)}
+      src={sized(photo.url, Math.min(960, Math.max(240, Math.ceil((size * 3) / 60) * 60)))}
       alt={alt}
       width={size}
       height={size}
@@ -97,7 +97,7 @@ export function VenueThumb({ image, alt, onError, fallback }: { image: VenueCard
   return (
     <span className={cn(box, "relative bg-ivory-deep")} data-testid="venue-thumb" data-kind={image.kind}>
       {/* eslint-disable-next-line @next/next/no-img-element -- remote images; static export has no image optimizer */}
-      <img src={sized(image.url, 160)} alt={alt} loading="lazy" onError={() => onError(image.url)} className="aspect-square size-full object-cover" data-testid="venue-thumb-img" />
+      <img src={sized(image.url, 320)} alt={alt} loading="lazy" onError={() => onError(image.url)} className="aspect-square size-full object-cover" data-testid="venue-thumb-img" />
     </span>
   );
 }

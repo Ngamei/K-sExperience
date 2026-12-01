@@ -10,10 +10,12 @@ import { DishThumb } from "./dish-image";
 import { useFoodData } from "./food-data";
 import { CategoryBadge, StatusDot } from "./badges";
 
-export function DishCard({ dish, status, compact, places, onSelect }: {
+export function DishCard({ dish, status, compact, places, onSelect, thumb }: {
   dish: Dish; status?: AvailabilityStatus; compact?: boolean; /** Unique real HCMC establishments offering this dish. */ places?: number;
   /** D134 (Food Map): select the dish instead of opening its page; the page opens from "View dish". */
   onSelect?: (id: string) => void;
+  /** Thumbnail size in px (default 52 compact / 64). */
+  thumb?: number;
 }) {
   const { t, locale } = useT();
   const { provinceById, regionById } = useFoodData();
@@ -28,7 +30,7 @@ export function DishCard({ dish, status, compact, places, onSelect }: {
   );
   const body = (
     <>
-      <DishThumb dish={dish} size={compact ? 52 : 64} className="bg-ivory" />
+      <DishThumb dish={dish} size={thumb ?? (compact ? 52 : 64)} className="bg-ivory" />
       <div className="min-w-0 flex-1">
         <div className="flex items-start justify-between gap-2">
           <h3 className="font-display text-[17px] leading-tight text-charcoal group-hover:text-forest">{dish.nameVi}</h3>
