@@ -73,3 +73,17 @@ test("a venue photo that fails to load falls back to the illustration", async ({
   await page.goto("/places/pho-hoa-pasteur/");
   await expect(page.getByTestId("hero-media")).toHaveAttribute("data-media", "illustration");
 });
+
+test("D142: place page shows a Google Map only after the tap (no request to Google before)", async ({ page }) => {
+  const google: string[] = [];
+  await page.route(/google\.com\/maps/, (r) => { google.push(r.request().url()); return r.fulfill({ status: 200, contentType: "text/html", body: "<p>map</p>" }); });
+  await page.goto("/places/pho-hoa-pasteur/");
+  const panel = page.getByTestId("google-map-panel");
+  await expect(panel).toBeVisible();
+  await expect(panel.getByTestId("google-map-frame")).toHaveCount(0);
+  expect(google).toHaveLength(0);
+  await panel.getByTestId("load-google-map").click();
+  const frame = panel.getByTestId("google-map-frame");
+  await expect(frame).toHaveAttribute("src", /^https:\/\/www\.google\.com\/maps\?q=Ph%E1%BB%9F%20H%C3%B2a%20Pasteur%2C%20.+&output=embed$/);
+  await expect.poll(() => google.length).toBeGreaterThan(0);
+});

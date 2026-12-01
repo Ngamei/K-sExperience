@@ -1,4 +1,5 @@
 "use client";
+import { GoogleMapPanel } from "./google-map-panel";
 /**
  * Business Profile Engine — shared public profile for every business type (KEX-BIZ-02).
  * HeroMedia · BranchIdentity · ContactFacts · ContactActions · OfferingList (+ PriceEntitlement, EvidenceLabel) ·
@@ -285,7 +286,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
         )}
       </section>
 
-      <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_280px]">
+      <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_320px]">
         <section className="rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="section-profile-offerings">
           <h2 className="mb-1 font-display text-2xl text-forest">{loc(def.offeringsTitle, locale)}</h2>
           {m.partner && (m.partner.offers.length > 0 || m.partner.walkIn || m.partner.zalo) && <PartnerOffers p={m.partner} s={s} locale={locale} />}
@@ -293,6 +294,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
         </section>
         <aside className="space-y-4">
           {children}
+          {!m.isSample && <GoogleMapPanel name={m.name} address={m.address} />}
           <div className="rounded-3xl border border-line/80 bg-paper p-5" data-testid="hours-panel">
             <h3 className="mb-2 flex items-center gap-2 font-display text-lg"><Clock className="size-4" /> {s.openingHours}</h3>
             {m.hours ? (
