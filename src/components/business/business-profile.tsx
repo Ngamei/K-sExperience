@@ -17,7 +17,7 @@ import { COPY } from "@/engine/copy";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ShareButton } from "@/components/ui/share-button";
-import { SampleBadge, StatusDot } from "@/components/food/badges";
+import { SampleBadge } from "@/components/food/badges";
 import { useAuth } from "@/components/shell/auth-provider";
 import { useVenuePhotos } from "./venue-photos";
 import { InfoStateLabel, restrictedText } from "./info-state-label";
@@ -115,28 +115,24 @@ function PriceEntitlement({ o, s }: { o: ProfileOffering; s: BusinessStrings }) 
   return <InfoStateLabel state="restricted" testid="offering-price" legacyState={access}>{restrictedText("completeMenuPrices", tier, s)}</InfoStateLabel>;
 }
 
-function OfferingList({ items, s, testid, thumb }: { items: ProfileOffering[]; s: BusinessStrings; testid: string; thumb?: (id: string) => React.ReactNode }) {
+/**
+ * D144 — the restaurant's Menu reads like a printed menu: dish name, a dotted leader, the price; the English name
+ * underneath. The evidence, status and last-checked details stay in the data and Admin, not on this list.
+ */
+function OfferingList({ items, s, testid }: { items: ProfileOffering[]; s: BusinessStrings; testid: string; thumb?: (id: string) => React.ReactNode }) {
   if (!items.length) return <p className="rounded-2xl bg-ivory p-4 text-sm text-muted" data-testid="offerings-empty">{s.noOfferings}</p>;
   return (
-    <ol className="divide-y divide-line/70" data-testid="offering-list">
-      {items.map((o, i) => {
-        const name = o.href ? <Link href={o.href} className="font-medium hover:text-forest hover:underline">{o.name}</Link> : <span className="font-medium">{o.name}</span>;
-        return (
-          <li key={o.id} className="flex gap-3 py-3" data-testid={testid} data-offering={o.id}>
-            {thumb ? <span className="shrink-0">{thumb(o.id)}</span> : <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-sage-soft text-sm font-semibold text-forest">{i + 1}</span>}
-            <div className="min-w-0 flex-1">
-              {name}
-              {o.detail && <p className="text-xs text-muted">{o.detail}</p>}
-              <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11.5px] text-muted">
-                <StatusDot status={o.status} />
-                {o.evidence && <span>{s.evidence}: {o.evidence.note}{o.evidence.url && <> <a href={o.evidence.url} target="_blank" rel="noreferrer" className="underline">↗</a></>}</span>}
-                {o.lastVerified && <span>· {s.lastChecked} {o.lastVerified}</span>}
-              </div>
-            </div>
-            <div className="shrink-0 text-right text-sm"><PriceEntitlement o={o} s={s} /></div>
-          </li>
-        );
-      })}
+    <ol className="mt-2 space-y-3" data-testid="offering-list">
+      {items.map((o) => (
+        <li key={o.id} className="text-[15px]" data-testid={testid} data-offering={o.id} data-status={o.status}>
+          <div className="flex items-baseline gap-2">
+            {o.href ? <Link href={o.href} className="shrink-0 font-display text-[17px] text-charcoal hover:text-forest hover:underline">{o.name}</Link> : <span className="shrink-0 font-display text-[17px] text-charcoal">{o.name}</span>}
+            <span aria-hidden className="min-w-4 flex-1 translate-y-[-3px] border-b border-dotted border-charcoal/30" />
+            <span className="shrink-0 text-right text-sm [&_[data-info=unavailable]]:text-xs [&_[data-info=unavailable]]:text-muted"><PriceEntitlement o={o} s={s} /></span>
+          </div>
+          {o.detail && <p className="text-xs italic text-muted">{o.detail}</p>}
+        </li>
+      ))}
     </ol>
   );
 }
@@ -287,7 +283,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
       </section>
 
       <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_320px]">
-        <section className="rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="section-profile-offerings">
+        <section className="self-start rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="section-profile-offerings">
           <h2 className="mb-1 font-display text-2xl text-forest">{loc(def.offeringsTitle, locale)}</h2>
           {m.partner && (m.partner.offers.length > 0 || m.partner.walkIn || m.partner.zalo) && <PartnerOffers p={m.partner} s={s} locale={locale} />}
           <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} />
