@@ -16,6 +16,7 @@ import {
   BUDGET_PRESETS, DEFAULT_WTE, GOALS, OCCASIONS, PRICE_OVER_BUDGET, PRICE_UNCONFIRMED, UNVERIFIED_DESCRIPTION, dietCoverage, explainEmpty, recommend, surprise,
   type Goal, type L as LT, type Meal, type Recommendation, type WhatToEatFilters,
 } from "@/lib/food/what-to-eat";
+import { ComingSoonBadge } from "./eat-today-coming-soon";
 import { COLLECTIONS, GOAL_L, MODES, OCCASION_L, applyPreset, type Preset } from "@/lib/food/what-to-eat-presets";
 import { OriginSelect } from "./origin-select";
 import { AtlasEntry } from "@/components/shell/entry-points";
@@ -367,11 +368,11 @@ export function WhatToEatView() {
         </div>
 
         <section className="mt-10">
-          <h2 className="font-display text-2xl text-forest">{t("collections", l)}</h2>
+          <h2 className="flex flex-wrap items-center gap-2 font-display text-2xl text-forest">{t("collections", l)} <ComingSoonBadge /></h2>
           <div className="mt-3 grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-4" data-testid="wte-collections">
             {COLLECTIONS.map((p) => <PresetCard key={p.id} p={p} l={l} onPick={scrollToResults} />)}
           </div>
-          <h3 className="mt-6 font-display text-xl text-forest">{t("modes", l)}</h3>
+          <h3 className="mt-6 flex flex-wrap items-center gap-2 font-display text-xl text-forest">{t("modes", l)} <ComingSoonBadge /></h3>
           <div className="mt-3 flex flex-wrap gap-2">
             {MODES.map((p) => <Chip key={p.id} onClick={() => { useWte.setState({ f: applyPreset(p), picked: null, showAlt: false }); scrollToResults(); }} data-testid={`wte-mode-${p.id}`}><DishArt type={p.art} category="savory" size={20} ring={false} />{p.name[l]}</Chip>)}
           </div>

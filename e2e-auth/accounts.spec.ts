@@ -442,5 +442,8 @@ test("D151: Eat today is for signed-in members — guests get the sign-in dialog
   await page.getByTestId("eat-surprise").click();
   await expect(page.getByTestId("eat-surprise-card")).toHaveAttribute("data-category", "savory");
   await expect(page.getByTestId("eat-today-staging")).toHaveCount(0);
+  // D155: Quick collections and More ways to choose are previews marked Coming soon (not tappable).
+  await expect(page.getByTestId("eat-today-coming-soon").getByTestId("coming-soon")).toHaveCount(2);
+  await expect(page.getByTestId("eat-today-coming-soon").getByRole("button")).toHaveCount(0);
   await expect(page.getByTestId("wte-find")).toHaveCount(0);
 });
