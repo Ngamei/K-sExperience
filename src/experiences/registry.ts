@@ -44,7 +44,7 @@ export interface ExperienceModule {
   labelKey: DictKey;
   name: L;
   status: ExperienceStatus;
-  /** D176: folded into another module (Coffee → Vietnamese Food). Hidden everywhere unless its flag is on (test builds). */
+  /** D180: folded into another module (Coffee → Vietnamese Food). Hidden everywhere unless its flag is on (test builds). */
   retired?: boolean;
   icon: string;
   /** true once the module's screens exist. Unimplemented modules are never selectable, whatever the flag says. */
@@ -218,7 +218,7 @@ export const EXPERIENCES: ExperienceModule[] = [
   {
     id: "coffee", labelKey: "exp.coffee", name: { en: "Coffee", vi: "Cà phê" }, status: "coming-soon", icon: "coffee",
     // Reference pilot of the shared engine: screens exist; selectable only with NEXT_PUBLIC_FEATURE_COFFEE=1.
-    // D176 (PO): coffee is now part of Vietnamese Food (Drinks); this module is retired on the live site.
+    // D180 (PO): coffee is now part of Vietnamese Food (Drinks); this module is retired on the live site.
     implemented: true, featureFlag: "NEXT_PUBLIC_FEATURE_COFFEE", enabledByDefault: false, retired: true, accent: "#6E4F35", basePath: "/coffee/",
     navLabels: nav({ en: "Café Map", vi: "Bản đồ cà phê" }, { en: "Coffee Catalogue", vi: "Danh mục cà phê" }, { en: "Coffee Passport", vi: "Hộ chiếu cà phê" }),
     navShort: SHORT,
@@ -453,7 +453,7 @@ export const releaseState = (e: ExperienceModule, flags: (name: string | null) =
 export const moduleForPath = (path: string) => EXPERIENCES.find((e) => e.basePath !== "/" && path.startsWith(e.basePath));
 
 /** The module to render: falls back to Food if the stored id is unknown or not selectable. */
-/** D176: retired modules are not listed anywhere unless switched on by their flag. */
+/** D180: retired modules are not listed anywhere unless switched on by their flag. */
 export const isListed = (e: ExperienceModule, flags: (name: string | null) => boolean = flagOn) => !e.retired || isSelectable(e, flags);
 
 export const getExperience = (id: ExperienceId | string) => {

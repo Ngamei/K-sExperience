@@ -1,5 +1,18 @@
 # QA report
 
+## D181 Food rebuilds from its sources again; Coffee decision renumbered D176 → D180 (2026-12-02, branch `claude/blissful-bardeen-euyn3v`)
+
+| Check | Result |
+| --- | --- |
+| Before, `main` @ `6ab595d`: `npm run data:restaurants` | 1,007 venues / 1,055 links rebuilt vs 1,042 / 1,091 canonical: 35 venues (6 cafés, 29 beer places) and 36 links lost; every Food `intake --apply` restored from backup |
+| After: `npm run data:restaurants` | 1,042 venues / 1,091 links, same order; `dish-restaurant-mapping.json` byte-identical; `hcmc-restaurants.json`: same ids, coordinates, precision, sources, links. Only data change: 25 beer-place addresses gain district + "TP. Hồ Chí Minh" (Google Maps links unchanged); key order inside 35 records |
+| Food intake | `npm run intake -- research-exchange/inbox/CC-FOOD-016.json --apply` → "4 accepted … applied" (no rollback); queue/report side effects reverted |
+| New guard `tests/unit/restaurants-rebuild.test.ts` | passes; fails (2/2) when `batch-drinks-*.json` are removed |
+| Generators | `db:seed-sql`, `data:report`, `data:coverage`, `data:what-to-eat`, `data:neighbourhoods`, `data:food-coverage`, `data:gaps`, `data:profile-completeness`, `data:pilot`, `data:experiences`, `exchange:export` re-run after merging `main` @ `62df625`: no further changes |
+| `npm run qa` (after merging `main`) | exit 0 — 384 unit/integration · e2e 213 ✓ (3 skipped) · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+| Known issue | First run (before the merge) had 1 failure: `business-profile.spec.ts:56` [desktop], Phở Hòa Pasteur hero photo fell back to the illustration. The photo is hot-linked from Commons and falls back on load error; the mobile run passed and the re-run passed. Not related to this change |
+| Not run | `npm run db:pull` (D112): no Supabase public env in this session |
+
 ## D176 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
 
 | Check | Result |

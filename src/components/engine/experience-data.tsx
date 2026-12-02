@@ -78,7 +78,7 @@ export function ModuleGate({ id, children }: { id: ExperienceId; children: (d: M
   const setExperience = useUser((s) => s.setExperience);
   const hydrated = useUser((s) => s.hydrated);
   useEffect(() => { if (selectable && hydrated) setExperience(id); }, [selectable, hydrated, id, setExperience]);
-  // D176: a retired module (Coffee → Vietnamese Food) sends old links to the matching Food page.
+  // D180: a retired module (Coffee → Vietnamese Food) sends old links to the matching Food page.
   const router = useRouter();
   const path = usePathname() ?? "";
   const retiredTo = !selectable && mod.retired ? retiredTarget(mod.basePath, path) : null;
