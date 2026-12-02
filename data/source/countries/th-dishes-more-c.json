@@ -1,0 +1,2967 @@
+[
+  {
+    "id": "khanom-chan",
+    "nameLocal": "ขนมชั้น",
+    "nameRomanized": "Khanom chan",
+    "nameEn": "Khanom chan (layered pandan coconut dessert)",
+    "altNames": [
+      "Kanom chan"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Traced to the Sukhothai period; one of the nine auspicious Thai desserts, served at ceremonies.",
+    "ingredients": [
+      "tapioca flour",
+      "rice flour",
+      "coconut milk",
+      "sugar",
+      "pandan",
+      "jasmine-scented water"
+    ],
+    "taste": [
+      "sweet",
+      "fragrant",
+      "chewy",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Steamed layered pudding of rice and tapioca flour with coconut milk, scented with pandan or jasmine; symbolises advancement."
+    },
+    "sources": [
+      {
+        "title": "Khanom chan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_chan"
+      },
+      {
+        "title": "Nine auspicious Thai desserts - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts"
+      }
+    ]
+  },
+  {
+    "id": "khanom-thuai",
+    "nameLocal": "ขนมถ้วยตะไล",
+    "nameRomanized": "Khanom thuai talai",
+    "nameEn": "Khanom thuai (coconut cream cups)",
+    "altNames": [
+      "Khanom thuai"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Named after the small ceramic thuai talai cups it is steamed and served in.",
+    "ingredients": [
+      "rice flour",
+      "coconut milk",
+      "sugar",
+      "salt",
+      "pandan"
+    ],
+    "taste": [
+      "sweet",
+      "salty",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Steamed cups with a sweet rice-flour base and a salty coconut-cream top; often eaten alongside boat noodles."
+    },
+    "sources": [
+      {
+        "title": "Khanom thuai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_thuai"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khanom-tako",
+    "nameLocal": "ขนมตะโก้",
+    "nameRomanized": "Khanom tako",
+    "nameEn": "Khanom tako (coconut pudding in pandan cups)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Traditional Thai sweet set in folded pandan-leaf cups.",
+    "ingredients": [
+      "coconut milk",
+      "rice flour",
+      "sugar",
+      "pandan leaf",
+      "jasmine water"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Jasmine-scented coconut pudding set in little cups of fragrant pandan leaf."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khanom-mo-kaeng",
+    "nameLocal": "ขนมหม้อแกง",
+    "nameRomanized": "Khanom mo kaeng",
+    "nameEn": "Khanom mo kaeng (Thai baked custard)",
+    "altNames": [
+      "Kanom mor gang"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Attributed to Maria Guyomar de Pinha at the Ayutthaya court of King Narai (17th c.).",
+    "ingredients": [
+      "coconut milk",
+      "eggs",
+      "palm sugar",
+      "taro or mung bean",
+      "fried shallots"
+    ],
+    "taste": [
+      "sweet",
+      "rich",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Flan-like baked custard of coconut milk, egg and palm sugar, often with taro or mung bean, topped with fried shallots."
+    },
+    "sources": [
+      {
+        "title": "Khanom mo kaeng - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_mo_kaeng"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "thong-yip",
+    "nameLocal": "ทองหยิบ",
+    "nameRomanized": "Thong yip",
+    "nameEn": "Thong yip (pinched golden egg-yolk flowers)",
+    "altNames": [
+      "Pinched gold egg yolks"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Introduced at Ayutthaya by Maria Guyomar de Pinha; derived from the Portuguese trouxas das caldas.",
+    "ingredients": [
+      "egg yolks",
+      "sugar syrup",
+      "flour",
+      "jasmine water"
+    ],
+    "taste": [
+      "sweet",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Egg yolk cooked in jasmine syrup and pinched into golden flower shapes; an auspicious sweet for weddings."
+    },
+    "sources": [
+      {
+        "title": "Thong yip - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thong_yip"
+      },
+      {
+        "title": "Nine auspicious Thai desserts - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts"
+      }
+    ]
+  },
+  {
+    "id": "thong-yot",
+    "nameLocal": "ทองหยอด",
+    "nameRomanized": "Thong yot",
+    "nameEn": "Thong yot (golden egg-yolk drops)",
+    "altNames": [
+      "Gold egg-yolk drops"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Adapted from Portugal's ovos moles de Aveiro by Maria Guyomar de Pinha in King Narai's reign.",
+    "ingredients": [
+      "egg yolks",
+      "flour",
+      "sugar syrup"
+    ],
+    "taste": [
+      "sweet",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Golden teardrops of egg yolk and flour boiled in syrup; one of the nine auspicious desserts, wishing wealth."
+    },
+    "sources": [
+      {
+        "title": "Thong yot - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thong_yot"
+      },
+      {
+        "title": "Nine auspicious Thai desserts - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts"
+      }
+    ]
+  },
+  {
+    "id": "thong-ek",
+    "nameLocal": "ทองเอก",
+    "nameRomanized": "Thong ek",
+    "nameEn": "Thong ek (gold-leaf egg-yolk sweet)",
+    "altNames": [
+      "Dara thong",
+      "Thong ek krachang"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "central",
+    "province": null,
+    "originNote": "Egg-based sweet of the Ayutthaya court tradition introduced by Maria Guyomar de Pinha.",
+    "ingredients": [
+      "wheat flour",
+      "egg yolks",
+      "coconut milk",
+      "sugar",
+      "gold leaf"
+    ],
+    "taste": [
+      "sweet",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Flower-shaped golden egg-yolk dumpling topped with gold leaf; an auspicious gift for career success."
+    },
+    "sources": [
+      {
+        "title": "Thong ek - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thong_ek"
+      },
+      {
+        "title": "Nine auspicious Thai desserts - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts"
+      }
+    ]
+  },
+  {
+    "id": "sangkhaya-fak-thong",
+    "nameLocal": "สังขยาฟักทอง",
+    "nameRomanized": "Sangkhaya fak thong",
+    "nameEn": "Pumpkin-coconut custard",
+    "altNames": [
+      "Sangkaya fak tong"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Attributed to Maria Guyomar de Pinha, adapting a Portuguese egg dessert in 17th-century Ayutthaya.",
+    "ingredients": [
+      "pumpkin",
+      "eggs",
+      "coconut milk",
+      "palm sugar"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Whole pumpkin steamed with an egg-and-coconut custard inside, sold by the slice at markets."
+    },
+    "sources": [
+      {
+        "title": "Pumpkin-coconut custard - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pumpkin-coconut_custard"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "thapthim-krop",
+    "nameLocal": "ทับทิมกรอบ",
+    "nameRomanized": "Thapthim krop",
+    "nameEn": "Tub tim krob (crispy rubies in coconut milk)",
+    "altNames": [
+      "Tub tim krob",
+      "Crispy rubies"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Named 'crispy rubies' for its look; listed by CNN Travel among the world's 50 best desserts.",
+    "ingredients": [
+      "water chestnut",
+      "tapioca flour",
+      "grenadine or red colouring",
+      "coconut milk",
+      "ice"
+    ],
+    "taste": [
+      "sweet",
+      "crunchy",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Water chestnut cubes coated in red-tinted tapioca, served in sweet coconut milk over ice."
+    },
+    "sources": [
+      {
+        "title": "Thapthim krop - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thapthim_krop"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "lot-chong-nam-kathi",
+    "nameLocal": "ลอดช่องน้ำกะทิ",
+    "nameRomanized": "Lot chong nam kathi",
+    "nameEn": "Lod chong (pandan noodles in coconut milk)",
+    "altNames": [
+      "Lod chong",
+      "Lot chong Singapore"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Long-documented Thai sweet; a 'Singapore lot chong' version grew popular near Yaowarat, Bangkok.",
+    "ingredients": [
+      "rice flour",
+      "pandan",
+      "coconut milk",
+      "palm sugar",
+      "ice"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Green pandan rice-flour strands in sweet coconut milk over ice; Thailand's version of cendol."
+    },
+    "sources": [
+      {
+        "title": "Cendol - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cendol"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "kluai-buat-chi",
+    "nameLocal": "กล้วยบวชชี",
+    "nameRomanized": "Kluai buat chi",
+    "nameEn": "Kluai buat chi (bananas in coconut milk)",
+    "altNames": [
+      "Banana in coconut milk"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Name evokes the white robes of a woman entering a nunhood, like the white coconut milk.",
+    "ingredients": [
+      "banana",
+      "coconut milk",
+      "coconut cream",
+      "sugar",
+      "salt"
+    ],
+    "taste": [
+      "sweet",
+      "salty",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Bananas simmered in sweet-salty coconut milk and cream, served warm or cold."
+    },
+    "sources": [
+      {
+        "title": "Kluai buat chi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kluai_buat_chi"
+      },
+      {
+        "title": "List of Thai desserts and snacks - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_desserts_and_snacks"
+      }
+    ]
+  },
+  {
+    "id": "khao-lam",
+    "nameLocal": "ข้าวหลาม",
+    "nameRomanized": "Khao lam",
+    "nameEn": "Khao lam (sticky rice roasted in bamboo)",
+    "altNames": [
+      "Sticky rice in bamboo"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Roasted in bamboo tubes; an OTOP product, also offered to monks for merit.",
+    "ingredients": [
+      "glutinous rice",
+      "black beans",
+      "coconut milk",
+      "sugar",
+      "salt",
+      "bamboo tube"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "smoky",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Sticky rice with beans, coconut milk and sugar roasted in bamboo tubes; peel and eat as a snack."
+    },
+    "sources": [
+      {
+        "title": "Sticky rice in bamboo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sticky_rice_in_bamboo"
+      }
+    ]
+  },
+  {
+    "id": "khanom-tan",
+    "nameLocal": "ขนมตาล",
+    "nameRomanized": "Khanom tan",
+    "nameEn": "Khanom tan (toddy palm cakes)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "central",
+    "province": "Phetchaburi",
+    "originNote": "Dates from the Sukhothai period; common where sugar palm grows (Phetchaburi, Nakhon Pathom, Suphanburi).",
+    "ingredients": [
+      "toddy palm fruit",
+      "rice flour",
+      "coconut milk",
+      "sugar",
+      "grated coconut",
+      "banana leaf"
+    ],
+    "taste": [
+      "sweet",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Small fluffy steamed cakes flavoured with toddy palm and coconut milk, topped with grated coconut."
+    },
+    "sources": [
+      {
+        "title": "Khanom tan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_tan"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khanom-piak-pun",
+    "nameLocal": "ขนมเปียกปูน",
+    "nameRomanized": "Khanom piak pun",
+    "nameEn": "Khanom piak pun (coconut-ash pudding)",
+    "altNames": [
+      "Kanom piakpoon"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Thought to be adapted from stirred sweets like kalamae; often made for merit-making on holy days.",
+    "ingredients": [
+      "rice flour",
+      "tapioca flour",
+      "coconut milk",
+      "sugar",
+      "coconut ash"
+    ],
+    "taste": [
+      "sweet",
+      "smoky",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Jet-black, smoky stirred pudding of rice and tapioca flour coloured with coconut-husk ash."
+    },
+    "sources": [
+      {
+        "title": "Khanom piak pun - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanom_piakpoon"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "sakhu-sai-mu",
+    "nameLocal": "สาคูไส้หมู",
+    "nameRomanized": "Sakhu sai mu",
+    "nameEn": "Sakhu sai mu (tapioca balls with pork)",
+    "altNames": [
+      "Saku sai moo"
+    ],
+    "category": "snack",
+    "dishType": "rolls",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Traditionally sago-based (sakhu); tapioca is now more common.",
+    "ingredients": [
+      "tapioca flour",
+      "minced pork",
+      "peanuts",
+      "palm sugar",
+      "fish sauce",
+      "chili",
+      "coriander"
+    ],
+    "taste": [
+      "savory",
+      "sweet",
+      "chewy",
+      "nutty"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-pork",
+      "contains-peanut",
+      "contains-fish"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "breakfast"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Translucent tapioca dumplings stuffed with sweet-savoury pork and peanut, eaten with lettuce and chili."
+    },
+    "sources": [
+      {
+        "title": "Sakhu sai mu - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sakhu_sai_mu"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "miang-kham",
+    "nameLocal": "เมี่ยงคำ",
+    "nameRomanized": "Miang kham",
+    "nameEn": "Miang kham (one-bite leaf wraps)",
+    "altNames": [
+      "Miang"
+    ],
+    "category": "snack",
+    "dishType": "rolls",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Originated in northern Thailand; introduced to King Rama V's court by Princess Dara Rasmi.",
+    "ingredients": [
+      "lolot pepper leaves",
+      "toasted coconut",
+      "shallot",
+      "bird's eye chili",
+      "ginger",
+      "lime",
+      "peanuts",
+      "dried shrimp",
+      "sweet sauce"
+    ],
+    "taste": [
+      "sweet",
+      "sour",
+      "spicy",
+      "salty",
+      "herbal",
+      "crunchy"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-seafood",
+      "contains-peanut"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Leaf wraps filled with toasted coconut, lime, ginger, shallot, chili, peanuts and dried shrimp, eaten in one bite."
+    },
+    "sources": [
+      {
+        "title": "Miang kham - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Miang_kham"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khanom-chip",
+    "nameLocal": "ขนมจีบ",
+    "nameRomanized": "Khanom chip",
+    "nameEn": "Khanom jeeb (Thai siu mai)",
+    "altNames": [
+      "Kanom jeeb"
+    ],
+    "category": "snack",
+    "dishType": "rolls",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Thai version of the Cantonese steamed dumpling siu mai.",
+    "ingredients": [
+      "wheat wrapper",
+      "minced pork",
+      "crab meat",
+      "garlic oil",
+      "soy sauce"
+    ],
+    "taste": [
+      "savory",
+      "umami"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-pork",
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Steamed dumplings of minced pork, sometimes with crab, drizzled with fried garlic and dipped in sweet soy."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "thot-man-pla",
+    "nameLocal": "ทอดมันปลา",
+    "nameRomanized": "Thot man pla",
+    "nameEn": "Tod mun pla (Thai fish cakes)",
+    "altNames": [
+      "Tod mun",
+      "Pla het"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Classic Thai fried starter; knife fish (pla krai) is popular.",
+    "ingredients": [
+      "minced fish",
+      "red curry paste",
+      "yardlong beans",
+      "kaffir lime leaves",
+      "cucumber relish"
+    ],
+    "taste": [
+      "savory",
+      "spicy",
+      "herbal",
+      "chewy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Springy fried patties of minced fish, red curry paste, long beans and lime leaves with cucumber relish."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "thot-man-kung",
+    "nameLocal": "ทอดมันกุ้ง",
+    "nameRomanized": "Thot man kung",
+    "nameEn": "Tod mun goong (fried prawn cakes)",
+    "altNames": [
+      "Tod mun goong"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A popular variety of thot man using minced shrimp.",
+    "ingredients": [
+      "minced shrimp",
+      "breadcrumbs",
+      "garlic",
+      "pepper",
+      "plum sauce"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "sweet"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Crisp golden cakes of minced shrimp or prawn, served with sweet plum sauce."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "pla-muek-yang",
+    "nameLocal": "ปลาหมึกย่าง",
+    "nameRomanized": "Pla muek yang",
+    "nameEn": "Pla muek yang (grilled squid)",
+    "altNames": [
+      "Grilled cuttlefish"
+    ],
+    "category": "snack",
+    "dishType": "grilled",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Street-stall favourite.",
+    "ingredients": [
+      "squid or cuttlefish",
+      "seafood dipping sauce"
+    ],
+    "taste": [
+      "savory",
+      "smoky",
+      "chewy",
+      "spicy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Squid or cuttlefish grilled on the street and eaten with spicy-sour seafood sauce."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "luk-chin-ping",
+    "nameLocal": "ลูกชิ้นปิ้ง",
+    "nameRomanized": "Luk chin ping",
+    "nameEn": "Luk chin ping (grilled meatball skewers)",
+    "altNames": [
+      "Look chin ping"
+    ],
+    "category": "snack",
+    "dishType": "skewer",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Ubiquitous street-stall snack.",
+    "ingredients": [
+      "pork, beef, chicken or fish balls",
+      "sweet chili dipping sauce"
+    ],
+    "taste": [
+      "savory",
+      "sweet",
+      "spicy",
+      "smoky"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-pork",
+      "contains-beef"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "late-night"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Meatballs of pork, beef, chicken or fish grilled on sticks with a spicy, tangy dipping sauce."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "mu-daet-diao",
+    "nameLocal": "หมูแดดเดียว",
+    "nameRomanized": "Mu daet diao",
+    "nameEn": "Moo dad deaw (fried sun-dried pork)",
+    "altNames": [
+      "Moo tod",
+      "Moo dad deaw"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "'One-sun pork' - dried in the sun for a day before frying.",
+    "ingredients": [
+      "pork",
+      "sesame seeds",
+      "sriracha sauce"
+    ],
+    "taste": [
+      "savory",
+      "chewy",
+      "salty"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-pork"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Strips of sun-dried pork deep-fried, often with sesame, and served with sriracha; a drinking snack."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "o-aew",
+    "nameLocal": "โอ๋เอ๋ว",
+    "nameRomanized": "O-aew",
+    "nameEn": "O-aew (Phuket shaved-ice jelly)",
+    "altNames": [
+      "O-eo",
+      "Oh-aew"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "south",
+    "province": "Phuket",
+    "originNote": "Brought to Phuket by Hokkien tin-mining immigrants; related to Taiwanese aiyu jelly, via Penang.",
+    "ingredients": [
+      "o-aew (creeping fig seed) jelly",
+      "red kidney beans",
+      "shaved ice",
+      "syrup"
+    ],
+    "taste": [
+      "sweet",
+      "light",
+      "fresh"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Phuket shaved ice with jelly from creeping-fig seeds, red beans and syrup; a Hokkien legacy."
+    },
+    "sources": [
+      {
+        "title": "O-aew - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/O-aew"
+      }
+    ]
+  },
+  {
+    "id": "chaokuai",
+    "nameLocal": "เฉาก๊วย",
+    "nameRomanized": "Chaokuai",
+    "nameEn": "Chao kuai (grass jelly)",
+    "altNames": [
+      "Chao guay",
+      "Grass jelly"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Name from Teochew tsháu-kué.",
+    "ingredients": [
+      "grass jelly",
+      "brown sugar",
+      "shaved ice"
+    ],
+    "taste": [
+      "sweet",
+      "herbal",
+      "bitter",
+      "light"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Dark herbal grass jelly served on shaved ice with brown sugar, sometimes with milk or fruit."
+    },
+    "sources": [
+      {
+        "title": "Grass jelly - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grass_jelly"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "nom-yen",
+    "nameLocal": "นมเย็น",
+    "nameRomanized": "Nom yen",
+    "nameEn": "Nom yen (Thai pink milk)",
+    "altNames": [
+      "Nom chompoo",
+      "Pink milk"
+    ],
+    "category": "drink",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Pink from sala (salak) syrup, notably the Hale's Blue Boy brand.",
+    "ingredients": [
+      "milk",
+      "sweetened condensed milk",
+      "sala syrup",
+      "ice"
+    ],
+    "taste": [
+      "sweet",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-dairy",
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Bright pink iced milk sweetened with sala syrup and condensed milk, sold by street vendors."
+    },
+    "sources": [
+      {
+        "title": "Nom yen - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nom_yen"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "kafae-boran",
+    "nameLocal": "กาแฟโบราณ",
+    "nameRomanized": "Kafae boran",
+    "nameEn": "Kafae boran (traditional Thai coffee)",
+    "altNames": [
+      "Ancient coffee"
+    ],
+    "category": "drink",
+    "dishType": "coffee",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "'Ancient/traditional coffee', similar to the kopi of Malaysian and Singaporean kopi tiam.",
+    "ingredients": [
+      "strong coffee",
+      "sweetened condensed milk"
+    ],
+    "taste": [
+      "sweet",
+      "bitter",
+      "rich"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-dairy",
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Old-style strong coffee served with sweetened condensed milk, hot or iced."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "cha-dam-yen",
+    "nameLocal": "ชาดำเย็น",
+    "nameRomanized": "Cha dam yen",
+    "nameEn": "Cha dam yen (Thai black iced tea)",
+    "altNames": [
+      "Thai black tea"
+    ],
+    "category": "drink",
+    "dishType": "tea",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Iced, milk-free variant of Thai tea made from strongly brewed black tea.",
+    "ingredients": [
+      "strongly brewed black tea",
+      "sugar",
+      "ice"
+    ],
+    "taste": [
+      "sweet",
+      "bitter",
+      "fresh"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Strong Thai black tea sweetened with sugar and poured over ice, no milk."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "cha-ron",
+    "nameLocal": "ชาร้อน",
+    "nameRomanized": "Cha ron",
+    "nameEn": "Cha ron (Thai hot milk tea)",
+    "altNames": [
+      "Thai hot tea"
+    ],
+    "category": "drink",
+    "dishType": "tea",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Hot counterpart of cha yen, sweetened with condensed milk.",
+    "ingredients": [
+      "strongly brewed black tea",
+      "sugar",
+      "sweetened condensed milk"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "rich"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-dairy",
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Hot version of Thai tea: strong black tea sweetened with sugar and condensed milk."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "nam-takhrai",
+    "nameLocal": "น้ำตะไคร้",
+    "nameRomanized": "Nam takhrai",
+    "nameEn": "Nam takhrai (lemongrass tea)",
+    "altNames": [
+      "Lemongrass drink"
+    ],
+    "category": "drink",
+    "dishType": "tea",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Common Thai herbal drink brewed from lemongrass.",
+    "ingredients": [
+      "lemongrass",
+      "sugar",
+      "water"
+    ],
+    "taste": [
+      "herbal",
+      "fresh",
+      "fragrant",
+      "light"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Refreshing lemongrass infusion served hot or over ice."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "nam-dok-anchan",
+    "nameLocal": "น้ำดอกอัญชัน",
+    "nameRomanized": "Nam dok anchan",
+    "nameEn": "Nam dok anchan (butterfly pea drink)",
+    "altNames": [
+      "Butterfly pea flower tea"
+    ],
+    "category": "drink",
+    "dishType": "tea",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Brewed from Clitoria ternatea (butterfly pea) flowers, which also colour Thai sweets blue.",
+    "ingredients": [
+      "butterfly pea flowers",
+      "sugar",
+      "ice"
+    ],
+    "taste": [
+      "herbal",
+      "sweet",
+      "light"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Deep-blue iced drink brewed from butterfly pea flowers and sweetened with sugar."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khanom-tom",
+    "nameLocal": "ขนมต้ม",
+    "nameRomanized": "Khanom tom",
+    "nameEn": "Khanom tom (coconut-filled rice balls)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "central",
+    "province": null,
+    "originNote": "Central Thai counterpart of southern khanom kho.",
+    "ingredients": [
+      "glutinous rice flour",
+      "grated coconut",
+      "palm sugar",
+      "coconut cream"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Boiled glutinous-rice balls with caramelised coconut filling, rolled in grated coconut."
+    },
+    "sources": [
+      {
+        "title": "Khanom tom and khanom kho - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_kho"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khanom-kho",
+    "nameLocal": "ขนมโค",
+    "nameRomanized": "Khanom kho",
+    "nameEn": "Khanom kho (palm-sugar rice balls)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "south",
+    "province": null,
+    "originNote": "Southern Thai sweet served at ceremonies, festivals and weddings.",
+    "ingredients": [
+      "glutinous rice flour",
+      "palmyra palm sugar",
+      "grated coconut",
+      "butterfly pea",
+      "pandan"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Colourful boiled rice dumplings with a molten palm-sugar centre, rolled in shredded coconut."
+    },
+    "sources": [
+      {
+        "title": "Khanom tom and khanom kho - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_kho"
+      }
+    ]
+  },
+  {
+    "id": "khanom-wun",
+    "nameLocal": "ขนมวุ้น",
+    "nameRomanized": "Khanom wun",
+    "nameEn": "Khanom wun (Thai agar jelly)",
+    "altNames": [
+      "Wun"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Agar-based jelly sweets; colours denote different flavours.",
+    "ingredients": [
+      "agar",
+      "sugar",
+      "coconut milk",
+      "flavourings"
+    ],
+    "taste": [
+      "sweet",
+      "light"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Colourful agar jellies, often layered or moulded, each colour a different flavour."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khao-niao-sangkhaya",
+    "nameLocal": "ข้าวเหนียวสังขยา",
+    "nameRomanized": "Khao niao sangkhaya",
+    "nameEn": "Sticky rice with coconut custard",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Pairs sticky rice with sangkhaya, the egg-coconut custard of Ayutthaya-era egg sweets.",
+    "ingredients": [
+      "sticky rice",
+      "coconut milk",
+      "eggs",
+      "palm sugar"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Sweet coconut sticky rice topped with egg-and-coconut custard (sangkhaya)."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      },
+      {
+        "title": "Coconut jam - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coconut_jam"
+      }
+    ]
+  },
+  {
+    "id": "khao-tom-mat",
+    "nameLocal": "ข้าวต้มมัด",
+    "nameRomanized": "Khao tom mat",
+    "nameEn": "Khao tom mat (banana sticky rice parcels)",
+    "altNames": [
+      "Khao tom"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Tied in pairs; offered to monks on Khao Phansa day at the start of Buddhist Lent.",
+    "ingredients": [
+      "sticky rice",
+      "banana",
+      "coconut milk",
+      "black beans",
+      "banana leaf"
+    ],
+    "taste": [
+      "sweet",
+      "chewy",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Sticky rice, coconut milk and banana wrapped in banana leaf and steamed; the banana turns pink."
+    },
+    "sources": [
+      {
+        "title": "Khao tom - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khao_tom"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "krayasat",
+    "nameLocal": "กระยาสารท",
+    "nameRomanized": "Krayasat",
+    "nameEn": "Krayasat (rice and peanut sweet bar)",
+    "altNames": [
+      "Kraya sat"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Made for the Sat festival of offerings to the dead at the end of the tenth lunar month.",
+    "ingredients": [
+      "puffed sticky rice",
+      "peanuts",
+      "sesame",
+      "coconut",
+      "sugar cane sugar"
+    ],
+    "taste": [
+      "sweet",
+      "nutty",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-peanut",
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Sticky granola-like bar of rice, peanuts, sesame and coconut, offered to monks at the Sat festival."
+    },
+    "sources": [
+      {
+        "title": "Krayasat - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krayasat"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "ruam-mit",
+    "nameLocal": "รวมมิตร",
+    "nameRomanized": "Ruam mit",
+    "nameEn": "Ruam mit (mixed sweets in coconut milk)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Name means 'gathering of friends', reflecting its mix of ingredients.",
+    "ingredients": [
+      "water chestnut",
+      "jackfruit",
+      "lotus root",
+      "tapioca",
+      "lot chong",
+      "coconut milk",
+      "ice"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Chilled mix of jackfruit, lotus root, tapioca, lot chong and more in sweet coconut milk."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "sakhu-thua-dam",
+    "nameLocal": "สาคูถั่วดำ",
+    "nameRomanized": "Sakhu thua dam",
+    "nameEn": "Tapioca pearls with black beans",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Coconut-milk dessert of tapioca pearls and black beans.",
+    "ingredients": [
+      "tapioca pearls",
+      "black beans",
+      "coconut milk",
+      "young coconut"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Tapioca pearls and black beans in sweet coconut milk with young coconut flesh."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khanom-farang-kudi-chin",
+    "nameLocal": "ขนมฝรั่งกุฎีจีน",
+    "nameRomanized": "Khanom farang kudi chin",
+    "nameEn": "Kudi Chin Portuguese cupcakes",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "central",
+    "province": "Bangkok",
+    "originNote": "Thai-Portuguese recipe from the Kudi Chin community in Thonburi, dating to Ayutthaya influence.",
+    "ingredients": [
+      "duck eggs",
+      "sugar",
+      "wheat flour",
+      "raisins",
+      "candied gourd"
+    ],
+    "taste": [
+      "sweet"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Yeast-free little cakes topped with raisins and candied gourd, baked by a few Thai-Portuguese families."
+    },
+    "sources": [
+      {
+        "title": "Khanom farang kudi chin - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_farang_kudi_chin"
+      }
+    ]
+  },
+  {
+    "id": "khanom-tokyo",
+    "nameLocal": "ขนมโตเกียว",
+    "nameRomanized": "Khanom Tokyo",
+    "nameEn": "Khanom Tokyo (Thai rolled pancake)",
+    "altNames": [
+      "Khanom Tokiao"
+    ],
+    "category": "snack",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Believed first sold in 1967 at Bangkok's Thai-Daimaru store; inspired by Japanese dorayaki.",
+    "ingredients": [
+      "wheat batter",
+      "custard cream",
+      "or sausage and sweet chili sauce"
+    ],
+    "taste": [
+      "sweet",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "contains-dairy"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Thin pancake rolled around sweet custard or a savoury sausage filling; a school-gate street snack."
+    },
+    "sources": [
+      {
+        "title": "Khanom Tokyo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_Tokyo"
+      }
+    ]
+  },
+  {
+    "id": "karipap",
+    "nameLocal": "กะหรี่ปั๊บ",
+    "nameRomanized": "Karipap",
+    "nameEn": "Karipap (Thai curry puff)",
+    "altNames": [
+      "Curry puff"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Thought to be adapted from the Portuguese pastel at the Ayutthaya court of King Narai.",
+    "ingredients": [
+      "pastry",
+      "chicken",
+      "potato",
+      "onion",
+      "curry powder"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "rich"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Crimped pastry filled with curried chicken, potato and onion."
+    },
+    "sources": [
+      {
+        "title": "Curry puff - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Curry_puff"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khaep-mu",
+    "nameLocal": "แคบหมู",
+    "nameRomanized": "Khaep mu",
+    "nameEn": "Khaep mu (crispy pork rinds)",
+    "altNames": [
+      "Cap moo"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "north",
+    "province": null,
+    "originNote": "Northern Thai staple eaten with chili dips.",
+    "ingredients": [
+      "pork skin",
+      "salt"
+    ],
+    "taste": [
+      "savory",
+      "salty",
+      "crunchy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-pork"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Puffy deep-fried pork rinds, eaten with nam phrik noom and other northern dips."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "thung-thong",
+    "nameLocal": "ถุงทอง",
+    "nameRomanized": "Thung thong",
+    "nameEn": "Thung thong (golden money bags)",
+    "altNames": [
+      "Money bags"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Name means 'gold bag', for its purse shape.",
+    "ingredients": [
+      "pastry",
+      "minced chicken or pork",
+      "minced prawn",
+      "mushroom",
+      "water chestnut",
+      "plum sauce"
+    ],
+    "taste": [
+      "savory",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-pork",
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Crisp fried pastry purses filled with minced meat, prawn and water chestnut, with sweet plum sauce."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "mamuang-nam-pla-wan",
+    "nameLocal": "มะม่วงน้ำปลาหวาน",
+    "nameRomanized": "Mamuang nam pla wan",
+    "nameEn": "Green mango with sweet fish sauce",
+    "altNames": [
+      "Mamuang nampla wan"
+    ],
+    "category": "snack",
+    "dishType": "salad",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Long-standing snack, promoted as an OTOP product.",
+    "ingredients": [
+      "unripe mango",
+      "fish sauce",
+      "palm sugar",
+      "shallots",
+      "dried chili",
+      "dried shrimp"
+    ],
+    "taste": [
+      "sour",
+      "sweet",
+      "salty",
+      "spicy",
+      "crunchy"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-fish",
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Tart green mango dipped in a sticky sweet-salty-spicy fish sauce with shallots and dried shrimp."
+    },
+    "sources": [
+      {
+        "title": "Mamuang nampla wan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamuang_nampla_wan"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "kung-sarong",
+    "nameLocal": "กุ้งโสร่ง",
+    "nameRomanized": "Kung sarong",
+    "nameEn": "Kung sarong (noodle-wrapped fried prawns)",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "'Sarong' refers to the noodles wrapped around each prawn.",
+    "ingredients": [
+      "prawns",
+      "egg noodles",
+      "egg",
+      "coriander",
+      "garlic",
+      "pepper"
+    ],
+    "taste": [
+      "savory",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-seafood",
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Prawns wrapped in fine noodles and deep-fried, served as an appetiser with chili or plum sauce."
+    },
+    "sources": [
+      {
+        "title": "Kung sarong - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kung_sarong"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "chingrit-thot",
+    "nameLocal": "จิ้งหรีดทอด",
+    "nameRomanized": "Chingrit thot",
+    "nameEn": "Chingrit thot (fried crickets)",
+    "altNames": [
+      "Fried crickets"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Insect snack, typically eaten with drinks.",
+    "ingredients": [
+      "crickets",
+      "oil",
+      "salt"
+    ],
+    "taste": [
+      "savory",
+      "salty",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [],
+    "alcohol": false,
+    "mealTimes": [
+      "late-night",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Crunchy deep-fried crickets, a popular bar snack eaten with drinks."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khanom-kuichai",
+    "nameLocal": "ขนมกุยช่าย",
+    "nameRomanized": "Khanom kuichai",
+    "nameEn": "Khanom kuichai (chive dumplings)",
+    "altNames": [
+      "Kui chai"
+    ],
+    "category": "snack",
+    "dishType": "rolls",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "From the Teochew gu chai gue.",
+    "ingredients": [
+      "rice flour",
+      "garlic chives",
+      "sweet soy dipping sauce"
+    ],
+    "taste": [
+      "savory",
+      "chewy",
+      "herbal"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Chewy rice-flour dumplings stuffed with garlic chives, steamed or pan-fried, with sweet soy sauce."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "khanom-babin",
+    "nameLocal": "ขนมบ้าบิ่น",
+    "nameRomanized": "Khanom babin",
+    "nameEn": "Khanom babin (coconut cake)",
+    "altNames": [
+      "Kanom babin"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "central",
+    "province": "Phra Nakhon Si Ayutthaya",
+    "originNote": "Linked to Tha Ruea, Ayutthaya; may derive from Portugal's queijada de Coimbra.",
+    "ingredients": [
+      "young coconut",
+      "rice flour",
+      "coconut milk",
+      "sugar",
+      "egg"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Griddled cake of young coconut, rice flour, coconut milk and egg, crisp outside and chewy inside."
+    },
+    "sources": [
+      {
+        "title": "Khanom babin - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_babin"
+      }
+    ]
+  },
+  {
+    "id": "khanom-thang-taek",
+    "nameLocal": "ขนมถังแตก",
+    "nameRomanized": "Khanom thang taek",
+    "nameEn": "Khanom thang taek (poor man's pancake)",
+    "altNames": [
+      "Poor man's pancake"
+    ],
+    "category": "snack",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Name means 'broken bucket', an idiom for being broke; once sold only at temple fairs.",
+    "ingredients": [
+      "rice flour",
+      "coconut milk",
+      "shredded coconut",
+      "sugar",
+      "sesame"
+    ],
+    "taste": [
+      "sweet",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Bubbly folded pancake topped with shredded coconut, sugar and sesame; a temple-fair favourite."
+    },
+    "sources": [
+      {
+        "title": "Khanom thang taek - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_thang_taek"
+      }
+    ]
+  },
+  {
+    "id": "khanom-sot-sai",
+    "nameLocal": "ขนมสอดไส้",
+    "nameRomanized": "Khanom sot sai",
+    "nameEn": "Khanom sot sai (coconut-filled banana-leaf parcels)",
+    "altNames": [
+      "Khanom sai sai"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Used at Thai wedding ceremonies in the past.",
+    "ingredients": [
+      "rice flour",
+      "coconut cream",
+      "grated coconut",
+      "palm sugar",
+      "banana leaf"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Coconut and palm-sugar filling under steamed rice-flour coconut cream, wrapped in banana leaf."
+    },
+    "sources": [
+      {
+        "title": "Khanom sot sai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_sot_sai"
+      }
+    ]
+  },
+  {
+    "id": "khanom-thian",
+    "nameLocal": "ขนมเทียน",
+    "nameRomanized": "Khanom thian",
+    "nameEn": "Khanom thian (candle-shaped pudding)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "north",
+    "province": null,
+    "originNote": "From northern Thailand; offered by Chinese Thais to ancestors at New Year.",
+    "ingredients": [
+      "rice flour",
+      "coconut milk",
+      "brown sugar",
+      "sesame",
+      "banana leaf"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Sweet rice-flour pudding steamed in cone-shaped banana-leaf packets, used as a ceremonial offering."
+    },
+    "sources": [
+      {
+        "title": "Khanom thian - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_thian"
+      }
+    ]
+  },
+  {
+    "id": "khanom-phing",
+    "nameLocal": "ขนมผิง",
+    "nameRomanized": "Khanom phing",
+    "nameEn": "Khanom phing (coconut cookies)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Believed introduced by the Portuguese in the 17th century.",
+    "ingredients": [
+      "tapioca flour",
+      "coconut milk",
+      "egg yolk"
+    ],
+    "taste": [
+      "sweet",
+      "crunchy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Small round cookies of tapioca flour, coconut milk and egg yolk that melt in the mouth."
+    },
+    "sources": [
+      {
+        "title": "Khanom phing - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_phing"
+      }
+    ]
+  },
+  {
+    "id": "cha-mongkut",
+    "nameLocal": "จ่ามงกุฎ",
+    "nameRomanized": "Cha mongkut",
+    "nameEn": "Cha mongkut (royal stirred sweet)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "central",
+    "province": null,
+    "originNote": "Mentioned in King Rama II's verse on foods; recipe credited to Queen Sri Suriyendra.",
+    "ingredients": [
+      "rice flour",
+      "glutinous rice flour",
+      "mung bean flour",
+      "coconut milk",
+      "sugar",
+      "peanuts"
+    ],
+    "taste": [
+      "sweet",
+      "chewy",
+      "nutty"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-peanut",
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Sticky stirred sweet of rice and mung-bean flour with coconut milk, topped with peanuts."
+    },
+    "sources": [
+      {
+        "title": "Cha mongkut - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cha_mongkut"
+      }
+    ]
+  },
+  {
+    "id": "khanom-sane-chan",
+    "nameLocal": "ขนมเสน่ห์จันทร์",
+    "nameRomanized": "Khanom sane chan",
+    "nameEn": "Khanom sane chan (nutmeg-scented cake)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "central",
+    "province": null,
+    "originNote": "One of the nine auspicious desserts, named after the luk chan (nutmeg) fruit.",
+    "ingredients": [
+      "flour",
+      "eggs",
+      "coconut milk",
+      "sugar",
+      "nutmeg"
+    ],
+    "taste": [
+      "sweet",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Nutmeg-scented little cake of flour, egg and coconut milk, given at weddings for love and charm."
+    },
+    "sources": [
+      {
+        "title": "Nine auspicious Thai desserts - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts"
+      }
+    ]
+  },
+  {
+    "id": "thuai-fu",
+    "nameLocal": "ถ้วยฟู",
+    "nameRomanized": "Thuai fu",
+    "nameEn": "Thuai fu (rising-bowl cake)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "central",
+    "province": null,
+    "originNote": "One of the nine auspicious desserts; name means 'rising bowl', symbolising a rising career.",
+    "ingredients": [
+      "flour",
+      "sugar",
+      "yeast",
+      "jasmine-scented water"
+    ],
+    "taste": [
+      "sweet",
+      "light",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Fluffy steamed cup cake scented with jasmine water; its rise symbolises improvement in life."
+    },
+    "sources": [
+      {
+        "title": "Nine auspicious Thai desserts - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts"
+      }
+    ]
+  },
+  {
+    "id": "khanom-khai-pla",
+    "nameLocal": "ขนมไข่ปลา",
+    "nameRomanized": "Khanom khai pla",
+    "nameEn": "Khanom khai pla (toddy palm 'fish roe' sweets)",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "central",
+    "province": null,
+    "originNote": "Rare; sold at a few old markets such as Ko Kret and Sam Chuk.",
+    "ingredients": [
+      "toddy palm fruit",
+      "rice flour",
+      "sugar",
+      "shredded coconut"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Rare toddy-palm dumplings shaped like fish roe, boiled and sprinkled with coconut."
+    },
+    "sources": [
+      {
+        "title": "Khanom khai pla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_khai_pla"
+      }
+    ]
+  },
+  {
+    "id": "la-tiang",
+    "nameLocal": "ล่าเตียง",
+    "nameRomanized": "La tiang",
+    "nameEn": "La tiang (egg-net shrimp parcels)",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "rolls",
+    "region": "central",
+    "province": null,
+    "originNote": "Ancient royal snack, known from a poem by the crown prince who became King Rama II.",
+    "ingredients": [
+      "egg",
+      "shrimp",
+      "pork",
+      "peanuts",
+      "garlic",
+      "coriander",
+      "palm sugar"
+    ],
+    "taste": [
+      "savory",
+      "sweet",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "contains-seafood",
+      "contains-pork",
+      "contains-peanut"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Shrimp, pork and peanut filling wrapped in a lacy omelette net, folded into squares."
+    },
+    "sources": [
+      {
+        "title": "La tiang - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/La_tiang"
+      },
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "sate",
+    "nameLocal": "สะเต๊ะ",
+    "nameRomanized": "Sate",
+    "nameEn": "Thai satay",
+    "altNames": [
+      "Satay",
+      "Moo satay"
+    ],
+    "category": "snack",
+    "dishType": "skewer",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Southeast Asian skewered grilled meat, served Thai-style with peanut sauce and achat.",
+    "ingredients": [
+      "pork, chicken or beef",
+      "peanut sauce",
+      "pickled cucumber (achat)"
+    ],
+    "taste": [
+      "savory",
+      "sweet",
+      "smoky",
+      "nutty"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-pork",
+      "contains-poultry",
+      "contains-peanut"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Marinated meat grilled on bamboo skewers with peanut sauce and pickled cucumber."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      },
+      {
+        "title": "Satay - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satay"
+      }
+    ]
+  },
+  {
+    "id": "tua-mai-thot",
+    "nameLocal": "ตัวไหมทอด",
+    "nameRomanized": "Tua mai thot",
+    "nameEn": "Fried silkworm pupae",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Uses silkworm pupae; typically eaten as a drinking snack.",
+    "ingredients": [
+      "silkworm pupae",
+      "oil",
+      "salt"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "nutty"
+    ],
+    "spiceLevel": 0,
+    "dietary": [],
+    "alcohol": false,
+    "mealTimes": [
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Crispy deep-fried silkworm pupae, a snack to go with drinks."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "mamuang-dong",
+    "nameLocal": "มะม่วงดอง",
+    "nameRomanized": "Mamuang dong",
+    "nameEn": "Pickled green mango",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "cured",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Pickled green mango eaten as a semi-sweet snack.",
+    "ingredients": [
+      "green mango",
+      "brine",
+      "sugar"
+    ],
+    "taste": [
+      "sour",
+      "sweet",
+      "salty",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Pickled green mango eaten as a tangy, semi-sweet snack."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "that-khai",
+    "nameLocal": "ทาร์ตไข่",
+    "nameRomanized": "That khai",
+    "nameEn": "Thai egg tart",
+    "altNames": [
+      "Egg tart"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Thai version of the Portuguese pastel de nata.",
+    "ingredients": [
+      "pastry",
+      "eggs",
+      "sugar",
+      "milk"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "contains-dairy",
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Thai take on the Portuguese custard tart, sold at bakeries."
+    },
+    "sources": [
+      {
+        "title": "List of Thai dishes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+      }
+    ]
+  },
+  {
+    "id": "thua-khiao-tom-namtan",
+    "nameLocal": "ถั่วเขียวต้มน้ำตาล",
+    "nameRomanized": "Thua khiao tom namtan",
+    "nameEn": "Mung beans in sweet syrup",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Listed among traditional Thai khanom; name means 'mung beans boiled with sugar'.",
+    "ingredients": [
+      "mung beans",
+      "sugar",
+      "water"
+    ],
+    "taste": [
+      "sweet",
+      "light"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Simple sweet soup of mung beans boiled with sugar."
+    },
+    "sources": [
+      {
+        "title": "List of Thai desserts and snacks - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Thai_desserts_and_snacks"
+      }
+    ]
+  },
+  {
+    "id": "archa",
+    "nameRomanized": "Archa",
+    "nameEn": "Archa (Thai lager)",
+    "altNames": [],
+    "category": "drink",
+    "dishType": "beer",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Thai Beverage's mass-market lager.",
+    "ingredients": [
+      "malt",
+      "hops",
+      "rice"
+    ],
+    "taste": [
+      "light",
+      "bitter"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": true,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Thai Beverage's mass-market, non-premium lager."
+    },
+    "sources": [
+      {
+        "title": "Beer in Thailand - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beer_in_Thailand"
+      }
+    ]
+  },
+  {
+    "id": "cheers-beer",
+    "nameRomanized": "Cheers",
+    "nameEn": "Cheers (Thai lager)",
+    "altNames": [
+      "Cheers X-Tra"
+    ],
+    "category": "drink",
+    "dishType": "beer",
+    "region": "central",
+    "province": "Nonthaburi",
+    "originNote": "Brewed by Thai Asia Pacific Brewery at its Nonthaburi plant.",
+    "ingredients": [
+      "malt",
+      "hops"
+    ],
+    "taste": [
+      "light",
+      "bitter"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": true,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Thai lager brewed by Thai Asia Pacific Brewery in Nonthaburi; the X-Tra version is 6.5% ABV."
+    },
+    "sources": [
+      {
+        "title": "Beer in Thailand - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beer_in_Thailand"
+      }
+    ]
+  },
+  {
+    "id": "phuket-beer",
+    "nameRomanized": "Phuket Beer",
+    "nameEn": "Phuket Lager",
+    "altNames": [
+      "Phuket Lager Beer"
+    ],
+    "category": "drink",
+    "dishType": "beer",
+    "region": "south",
+    "province": "Phuket",
+    "originNote": "Launched 2002 as a premium lager tied to Phuket; hornbill mascot; first Thai beer to win Monde Selection gold (2006).",
+    "ingredients": [
+      "malt",
+      "German hops",
+      "jasmine rice"
+    ],
+    "taste": [
+      "light",
+      "bitter",
+      "fresh"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": true,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Premium 5% lager brewed with German hops and Thai jasmine rice; first Thai beer with Monde Selection gold."
+    },
+    "sources": [
+      {
+        "title": "Phuket Beer - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Phuket_Beer"
+      },
+      {
+        "title": "Beer in Thailand - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beer_in_Thailand"
+      }
+    ]
+  },
+  {
+    "id": "federbrau",
+    "nameRomanized": "Federbräu",
+    "nameEn": "Federbräu (Thai pure-malt lager)",
+    "altNames": [],
+    "category": "drink",
+    "dishType": "beer",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "One of only two Thai beers brewed to the German Reinheitsgebot purity law.",
+    "ingredients": [
+      "malt",
+      "hops",
+      "water",
+      "yeast"
+    ],
+    "taste": [
+      "light",
+      "bitter"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": true,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Thai lager brewed to the German Reinheitsgebot purity law."
+    },
+    "sources": [
+      {
+        "title": "Beer in Thailand - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beer_in_Thailand"
+      }
+    ]
+  }
+]

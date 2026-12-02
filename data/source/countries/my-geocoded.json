@@ -949,5 +949,164 @@
 "osm": "https://www.openstreetmap.org/way/771947687"
 }
 ],
-"Fatimah Corner (Lorong Ceylon), Kuala Lumpur": []
+"Fatimah Corner (Lorong Ceylon), Kuala Lumpur": [],
+"Lorong Ceylon, Bukit Ceylon Kuala Lumpur, Kuala Lumpur": [],
+"Limapulo: Baba Can Cook, Kuala Lumpur": [
+{
+"lon": 101.6995656,
+"lat": 3.1582712,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Limapulo: Baba Can Cook",
+"osm": "https://www.openstreetmap.org/node/5377810723"
+}
+],
+"Restoran Yong Len, Kuala Lumpur": [],
+"2 Jalan Tun Mohd Fuad 1, Taman Tun Dr Ismail Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6291793,
+"lat": 3.141416,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Tun Mohd Fuad 1",
+"osm": "https://www.openstreetmap.org/way/760234566"
+}
+],
+"Asam Laksa Petaling Street, Kuala Lumpur": [
+{
+"lon": 101.6976447,
+"lat": 3.1437143,
+"class": "amenity",
+"type": "fast_food",
+"addresstype": "amenity",
+"name": "Petaling Street Asam Laksa",
+"osm": "https://www.openstreetmap.org/node/6708905085"
+}
+],
+"Aik Prawn Mee & Asam Laksa, Kuala Lumpur": [],
+"57 Jalan Raja Chulan, Bukit Ceylon Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Raja Chulan, Bukit Ceylon Kuala Lumpur, Kuala Lumpur": [],
+"Restoran Red Leaf (Penang Prawn Mee Stall), Kuala Lumpur": [],
+"Ground Floor, 61 & 63 Jalan Loke Yew Kuala Lumpur, Kuala Lumpur": [],
+"Soon Lee Prawn Mee, Kuala Lumpur": [],
+"34 Jalan Batu Ambar, Taman Kok Lian Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6738368,
+"lat": 3.2025561,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Batu Ambar",
+"osm": "https://www.openstreetmap.org/way/773872010"
+}
+],
+"Setapak Breakfast Asam Laksa etc Inside House, Kuala Lumpur": [],
+"27 Jalan 6C/6, Taman Setapak Indah Kuala Lumpur, Kuala Lumpur": [],
+"Jalan 6C/6, Taman Setapak Indah Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7176893,
+"lat": 3.2115673,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan 4B/6",
+"osm": "https://www.openstreetmap.org/way/217744856"
+},
+{
+"lon": 101.7199609,
+"lat": 3.2117899,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan 3C/6",
+"osm": "https://www.openstreetmap.org/way/39912226"
+},
+{
+"lon": 101.7212354,
+"lat": 3.2137914,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan 1/23E",
+"osm": "https://www.openstreetmap.org/way/586192068"
+}
+],
+"So Good Kolo Mee, Kuala Lumpur": [],
+"1 Jalan Koop Cuepacs 4A, Taman Cheras Pertama, Cheras Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Koop Cuepacs 4A, Taman Cheras Pertama, Cheras Kuala Lumpur, Kuala Lumpur": [],
+"Lin Li Xiang (Cheras Business Centre), Kuala Lumpur": [],
+"20-1-3, Block C, Jalan 2/101C, Batu 5 Jalan Cheras, Cheras Business Centre Kuala Lumpur, Kuala Lumpur": [],
+"Block C, Jalan 2/101C, Batu 5 Jalan Cheras, Cheras Business Centre Kuala Lumpur, Kuala Lumpur": [],
+"Yeong's Curry Puff Stall, Kuala Lumpur": [],
+"Alleyway off Jalan Tun HS Lee and Jalan Hang Lekiu (near SEGi KL campus) Kuala Lumpur, Kuala Lumpur": [],
+"Cute Cute Angku, Kuala Lumpur": [],
+"No. 101, Block P/F, Lorong Kaskas, Taman Cheras Kuala Lumpur, Kuala Lumpur": [],
+"Block P/F, Lorong Kaskas, Taman Cheras Kuala Lumpur, Kuala Lumpur": [],
+"Wannah's TTDI, Kuala Lumpur": [
+{
+"lon": 101.6306457,
+"lat": 3.1462644,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Wannah's Bakti",
+"osm": "https://www.openstreetmap.org/node/7833874785"
+}
+],
+"Kecur, Kuala Lumpur": [],
+"64 Jalan Setiakasih, Bukit Damansara Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6486044,
+"lat": 3.1533503,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Setiakasih",
+"osm": "https://www.openstreetmap.org/way/39896888"
+}
+],
+"Katie's Stove, Kuala Lumpur": [],
+"Unit G-1, 241B Hyde @ Hock Choon, Lorong Nibong, off Jalan Ampang Kuala Lumpur, Kuala Lumpur": [],
+"Lado Podeh, Kuala Lumpur": [],
+"Lot A-01-02 & A-01-03, Aurora Place, Persiaran Jalil 1, Bukit Jalil Kuala Lumpur, Kuala Lumpur": [],
+"Rosli Mee Rebus, Kuala Lumpur": [],
+"Medan Selera, Pusat Perdagangan Lorong Bunus, off Jalan Masjid India Kuala Lumpur, Kuala Lumpur": [],
+"Restoran San Hong Hong Chicken Rice Shop, Kuala Lumpur": [],
+"3-56A, Jalan Desa 2/1, Desa Aman Puri, Kepong Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Desa 2/1, Desa Aman Puri, Kepong Kuala Lumpur, Kuala Lumpur": [],
+"Restoran Ipoh Delicious, Kuala Lumpur": [],
+"270-G, Ground Floor, Wisma Mutiara Genting, Jalan Genting Kelang, Taman Ayer Panas, Setapak Kuala Lumpur, Kuala Lumpur": [],
+"Ground Floor, Wisma Mutiara Genting, Jalan Genting Kelang, Taman Ayer Panas, Setapak Kuala Lumpur, Kuala Lumpur": [],
+"Hussain Pasembur King (KL outlet), Kuala Lumpur": [],
+"No 11, Ground Floor, Jalan Dwitasik, Cheras Kuala Lumpur, Kuala Lumpur": [],
+"Ground Floor, Jalan Dwitasik, Cheras Kuala Lumpur, Kuala Lumpur": [],
+"Satay Station (Kampung Pandan), Kuala Lumpur": [],
+"55 Jalan Pandan Kemajuan A, Kampung Pandan Dalam Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Pandan Kemajuan A, Kampung Pandan Dalam Kuala Lumpur, Kuala Lumpur": [],
+"Nasi Kandar Mohd Yaseen, Kuala Lumpur": [],
+"351 Jalan Tuanku Abdul Rahman Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6977324,
+"lat": 3.1610942,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1152723736"
+}
+],
+"Lobby Lounge, Shangri-La Kuala Lumpur, Kuala Lumpur": [],
+"Shangri-La Kuala Lumpur, 11 Jalan Sultan Ismail Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7064587,
+"lat": 3.1541698,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Shangri-La Hotel",
+"osm": "https://www.openstreetmap.org/node/2021291518"
+}
+]
 }

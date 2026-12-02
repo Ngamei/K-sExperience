@@ -1,0 +1,445 @@
+{
+"Thipsamai, Bangkok": [],
+"ทิพย์สมัย, Bangkok": [
+{
+"lon": 100.5048237,
+"lat": 13.7527631,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ทิพย์สมัย",
+"osm": "https://www.openstreetmap.org/node/1868781115"
+}
+],
+"Baan Phadthai, Bangkok": [
+{
+"lon": 100.5153873,
+"lat": 13.7207752,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Baan Phadthai 泰菜餐廳",
+"osm": "https://www.openstreetmap.org/node/4472852391"
+}
+],
+"Jeh O Chula, Bangkok": [
+{
+"lon": 100.5225067,
+"lat": 13.7425427,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ร้านเจ๊โอว - Jeh O Chula",
+"osm": "https://www.openstreetmap.org/way/402138695"
+}
+],
+"เจ๊โอว, Bangkok": [
+{
+"lon": 100.5225067,
+"lat": 13.7425427,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ร้านเจ๊โอว - Jeh O Chula",
+"osm": "https://www.openstreetmap.org/way/402138695"
+}
+],
+"P'Aor, Bangkok": [
+{
+"lon": 100.5293573,
+"lat": 13.7554862,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "P'Aor Restaurant",
+"osm": "https://www.openstreetmap.org/node/3237436683"
+}
+],
+"ร้านพี่อ้อ, Bangkok": [
+{
+"lon": 100.6580066,
+"lat": 13.8804432,
+"class": "landuse",
+"type": "residential",
+"addresstype": "residential",
+"name": "นันทวัน รามอินทรา-วัชรพล",
+"osm": "https://www.openstreetmap.org/way/1408718817"
+},
+{
+"lon": 100.654848,
+"lat": 13.9016689,
+"class": "landuse",
+"type": "residential",
+"addresstype": "residential",
+"name": "วรารมย์ วัชรพล-เพิ่มสิน",
+"osm": "https://www.openstreetmap.org/way/1408722574"
+},
+{
+"lon": 100.6892019,
+"lat": 13.8935355,
+"class": "landuse",
+"type": "residential",
+"addresstype": "residential",
+"name": "เอเวอร์ซิตี้ รามอินทรา-ทางด่วนจตุโชติ",
+"osm": "https://www.openstreetmap.org/way/1450435741"
+}
+],
+"Somtum Der (Sala Daeng), Bangkok": [
+{
+"lon": 100.5364211,
+"lat": 13.7276708,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ส้มตำเด้อ",
+"osm": "https://www.openstreetmap.org/way/1224696637"
+}
+],
+"5/5 Sala Daeng Rd, Si Lom, Bang Rak, Bangkok": [
+{
+"lon": 100.5364211,
+"lat": 13.7276708,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ส้มตำเด้อ",
+"osm": "https://www.openstreetmap.org/way/1224696637"
+}
+],
+"Hai Somtam Convent, Bangkok": [
+{
+"lon": 100.5332908,
+"lat": 13.7272849,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "HAI ส้มตำคอนแวนต์",
+"osm": "https://www.openstreetmap.org/way/1234233846"
+}
+],
+"2, 4-5 Convent Rd, Si Lom, Bang Rak, Bangkok": [],
+"4-5 Convent Rd, Si Lom, Bang Rak, Bangkok": [
+{
+"lon": 100.5341587,
+"lat": 13.7257345,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ถนนคอนแวนต์",
+"osm": "https://www.openstreetmap.org/way/25505639"
+}
+],
+"Som Tam Jay So, Bangkok": [
+{
+"lon": 100.5326103,
+"lat": 13.7250865,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ส้มตำเจ๊โส",
+"osm": "https://www.openstreetmap.org/node/4715286702"
+}
+],
+"ส้มตำเจ๊โส, Bangkok": [
+{
+"lon": 100.5326103,
+"lat": 13.7250865,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ส้มตำเจ๊โส",
+"osm": "https://www.openstreetmap.org/node/4715286702"
+}
+],
+"Go-Ang Pratunam Chicken Rice, Bangkok": [
+{
+"lon": 100.5420858,
+"lat": 13.7496404,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Go-Ang Pratunam Chicken Rice",
+"osm": "https://www.openstreetmap.org/node/10784310507"
+},
+{
+"lon": 100.5426577,
+"lat": 13.7480487,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "โกอ่างข้าวมันไก่ประตูน้ำ",
+"osm": "https://www.openstreetmap.org/node/6773776285"
+}
+],
+"โกอ่าง ข้าวมันไก่ประตูน้ำ, Bangkok": [
+{
+"lon": 100.5426577,
+"lat": 13.7480487,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "โกอ่างข้าวมันไก่ประตูน้ำ",
+"osm": "https://www.openstreetmap.org/node/6773776285"
+}
+],
+"Kuang Heng Pratunam Chicken Rice, Bangkok": [],
+"930 Phetchaburi Rd, Makkasan, Ratchathewi, Bangkok": [
+{
+"lon": 100.5607252,
+"lat": 13.7492586,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเพชรบุรี",
+"osm": "https://www.openstreetmap.org/way/178872802"
+},
+{
+"lon": 100.5497133,
+"lat": 13.7497798,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเพชรบุรี",
+"osm": "https://www.openstreetmap.org/way/241729939"
+}
+],
+"Ongtong Khaosoi (Ari), Bangkok": [
+{
+"lon": 100.5444506,
+"lat": 13.7811037,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Ongtong Khaosoi",
+"osm": "https://www.openstreetmap.org/node/5674261823"
+}
+],
+"Hom Duan, Bangkok": [
+{
+"lon": 100.585077,
+"lat": 13.7236592,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "หอมด่วน",
+"osm": "https://www.openstreetmap.org/node/12479874543"
+}
+],
+"ห้อมเดือน, Bangkok": [],
+"70/2 Soi Ekkamai 2, Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok": [],
+"Soi Ekkamai 2, Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok": [
+{
+"lon": 100.5859933,
+"lat": 13.7233191,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเอกมัย 2",
+"osm": "https://www.openstreetmap.org/way/156261322"
+}
+],
+"16/54 Vibhavadi Rangsit Soi 58, Bangkok": [],
+"Vibhavadi Rangsit Soi 58, Bangkok": [
+{
+"lon": 100.5584402,
+"lat": 13.7763174,
+"class": "building",
+"type": "apartments",
+"addresstype": "building",
+"name": "At bed.",
+"osm": "https://www.openstreetmap.org/way/1363077897"
+},
+{
+"lon": 100.5574721,
+"lat": 13.7766836,
+"class": "building",
+"type": "apartments",
+"addresstype": "building",
+"name": "สะอาด",
+"osm": "https://www.openstreetmap.org/way/1363875477"
+}
+],
+"Khao (Ekkamai), Bangkok": [
+{
+"lon": 100.5878571,
+"lat": 13.729092,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Khao",
+"osm": "https://www.openstreetmap.org/way/603632563"
+}
+],
+"15 Soi Ekkamai 10, Khlong Tan Nuea, Watthana, Bangkok": [
+{
+"lon": 100.5878571,
+"lat": 13.729092,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Khao",
+"osm": "https://www.openstreetmap.org/way/603632563"
+}
+],
+"Mae Varee, Bangkok": [
+{
+"lon": 100.5793295,
+"lat": 13.7239719,
+"class": "amenity",
+"type": "fast_food",
+"addresstype": "amenity",
+"name": "แม่วารี",
+"osm": "https://www.openstreetmap.org/node/4223362890"
+}
+],
+"แม่วารี, Bangkok": [
+{
+"lon": 100.5793295,
+"lat": 13.7239719,
+"class": "amenity",
+"type": "fast_food",
+"addresstype": "amenity",
+"name": "แม่วารี",
+"osm": "https://www.openstreetmap.org/node/4223362890"
+}
+],
+"Kor Panich, Bangkok": [
+{
+"lon": 100.4984305,
+"lat": 13.7530241,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Kor Panich",
+"osm": "https://www.openstreetmap.org/node/10205432117"
+}
+],
+"ก.พานิช, Bangkok": [
+{
+"lon": 100.4983823,
+"lat": 13.7520842,
+"class": "amenity",
+"type": "ice_cream",
+"addresstype": "amenity",
+"name": "ก.พานิช",
+"osm": "https://www.openstreetmap.org/way/1458115319"
+}
+],
+"Boonsap Thai Desserts, Bangkok": [
+{
+"lon": 100.5159815,
+"lat": 13.720684,
+"class": "shop",
+"type": "confectionery",
+"addresstype": "shop",
+"name": "Boonsap Thai Desserts",
+"osm": "https://www.openstreetmap.org/node/4801455621"
+}
+],
+"บุญทรัพย์, Bangkok": [
+{
+"lon": 100.5763713,
+"lat": 13.722662,
+"class": "building",
+"type": "apartments",
+"addresstype": "building",
+"name": "บุญทรัพย์ แมนชั่น",
+"osm": "https://www.openstreetmap.org/way/1251934131"
+}
+],
+"Krua Apsorn (Sam Sen), Bangkok": [
+{
+"lon": 100.5062486,
+"lat": 13.7740652,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ครัวอัปษร",
+"osm": "https://www.openstreetmap.org/node/4532223605"
+}
+],
+"ครัวอัปษร, Bangkok": [
+{
+"lon": 100.501761,
+"lat": 13.7552412,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ครัวอัปษร",
+"osm": "https://www.openstreetmap.org/way/1525165266"
+},
+{
+"lon": 100.5062486,
+"lat": 13.7740652,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ครัวอัปษร",
+"osm": "https://www.openstreetmap.org/node/4532223605"
+},
+{
+"lon": 100.5467034,
+"lat": 13.7259618,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ครัวอัปษร",
+"osm": "https://www.openstreetmap.org/node/12648108168"
+}
+],
+"Jay Fai, Bangkok": [
+{
+"lon": 100.5047365,
+"lat": 13.7525335,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ร้านเจ๊ไฝ",
+"osm": "https://www.openstreetmap.org/node/4438022589"
+}
+],
+"เจ๊ไฝ, Bangkok": [],
+"327 Maha Chai Rd, Samran Rat, Phra Nakhon, Bangkok": [
+{
+"lon": 100.5041368,
+"lat": 13.7506605,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนมหาไชย",
+"osm": "https://www.openstreetmap.org/way/709211465"
+},
+{
+"lon": 100.5033964,
+"lat": 13.7478407,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนมหาไชย",
+"osm": "https://www.openstreetmap.org/way/628452269"
+},
+{
+"lon": 100.50495,
+"lat": 13.753921,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนมหาไชย",
+"osm": "https://www.openstreetmap.org/way/626876098"
+}
+],
+"Nai Mong Hoi Thod, Bangkok": [],
+"นายหมงหอยทอด, Bangkok": [
+{
+"lon": 100.5106525,
+"lat": 13.7420413,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Nai Mong Hoy Tod",
+"osm": "https://www.openstreetmap.org/node/4148053090"
+}
+],
+"Hoy Tod Chaw Lae, Bangkok": [],
+"หอยทอดชาวเล, Bangkok": []
+}
