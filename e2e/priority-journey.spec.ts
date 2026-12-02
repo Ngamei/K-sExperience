@@ -53,7 +53,8 @@ test("priority journey: explore → region + category → dish → HCMC availabi
   await page.getByTestId("nav-settings").click();
   await expect(page).toHaveURL(/\/settings\/?$/);
   await expect(page.getByTestId("experience-food")).toHaveAttribute("aria-pressed", "true");
-  for (const id of ["bars", "coffee", "spa", "sport"]) await expect(page.getByTestId(`pilot-badge-${id}`)).toHaveText("Pilot");
+  for (const id of ["bars", "spa", "sport"]) await expect(page.getByTestId(`pilot-badge-${id}`)).toHaveText("Pilot");
+  await expect(page.getByTestId("experience-coffee")).toHaveCount(0); // D176: Coffee retired into Food
   await expect(page.getByTestId("experience-shopping")).toBeEnabled(); // D110: Shopping is an open pilot
 });
 
