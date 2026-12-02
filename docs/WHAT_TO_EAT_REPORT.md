@@ -29,11 +29,11 @@ Dishes recommendable with at least one real HCMC venue: **128 / 188**. All 188 d
 
 | Attribute | Known | Coverage |
 | --- | ---: | ---: |
-| Price range | 22 / 931 | 2% |
-| Opening hours | 292 / 931 | 31% |
-| Delivery links | 0 / 931 | 0% |
-| Dining attributes (atmosphere, occasions) | 0 / 931 | 0% |
-| Dish price at venue (link) | 33 / 966 | 3% |
+| Price range | 22 / 982 | 2% |
+| Opening hours | 292 / 982 | 30% |
+| Delivery links | 0 / 982 | 0% |
+| Dining attributes (atmosphere, occasions) | 0 / 982 | 0% |
+| Dish price at venue (link) | 39 / 1023 | 4% |
 
 Unknown venue values never exclude a dish: budget, open-now, delivery and atmosphere filters add a caution instead.
 
@@ -58,10 +58,10 @@ Unknown venue values never exclude a dish: budget, open-now, delivery and atmosp
 | goal | protein | 126 | 100 | derived from contains-* tags |
 | goal | quick | 91 | 65 |  |
 | goal | budget | 113 | 90 | dish type only — prices mostly unknown |
-| budget | u30 | 6 | 6 | dishes with a RECORDED price in range |
-| budget | u50 | 9 | 9 | dishes with a RECORDED price in range |
-| budget | u100 | 13 | 13 | dishes with a RECORDED price in range |
-| budget | 100-300 | 3 | 3 | dishes with a RECORDED price in range |
+| budget | u30 | 7 | 7 | dishes with a RECORDED price in range |
+| budget | u50 | 10 | 10 | dishes with a RECORDED price in range |
+| budget | u100 | 16 | 16 | dishes with a RECORDED price in range |
+| budget | 100-300 | 4 | 4 | dishes with a RECORDED price in range |
 | budget | 300+ | 0 | 0 | dishes with a RECORDED price in range |
 | spice | recorded (0–3) | 139 | 102 |  |
 | spice | no spice (0) | 79 | 55 | unknown intensity never matches |
