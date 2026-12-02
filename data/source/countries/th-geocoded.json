@@ -695,5 +695,110 @@
 "osm": "https://www.openstreetmap.org/node/2628801057"
 }
 ],
-"Saneh Jaan, Bangkok": []
+"Saneh Jaan, Bangkok": [],
+"เสน่ห์จันทน์, Bangkok": [],
+"Glasshouse, Sindhorn Tower, 130-132 Wireless Rd, Lumphini, Pathum Wan, Bangkok": [],
+"Khua Kling Pak Sod (Thonglor), Bangkok": [],
+"คั่วกลิ้งผักสด, Bangkok": [],
+"98/1 Thonglor Soi 5, Sukhumvit 55, Khlong Tan Nuea, Watthana, Bangkok": [],
+"Thonglor Soi 5, Sukhumvit 55, Khlong Tan Nuea, Watthana, Bangkok": [],
+"Janhom, Bangkok": [],
+"273/4 Soi Ramkhamhaeng 21, Ramkhamhaeng Rd, Wang Thonglang, Bangkok": [],
+"Soi Ramkhamhaeng 21, Ramkhamhaeng Rd, Wang Thonglang, Bangkok": [],
+"Polo Fried Chicken (Soi Polo), Bangkok": [],
+"ไก่ทอดเจ๊กี, Bangkok": [],
+"137/1-3 Soi Sanam Khli (Soi Polo), Lumphini, Pathum Wan, Bangkok": [],
+"Soi Sanam Khli (Soi Polo), Lumphini, Pathum Wan, Bangkok": [],
+"Haroy, Bangkok": [],
+"Soi Chulalongkorn 14, Wang Mai, Pathum Wan, Bangkok": [
+{
+"lon": 100.5234879,
+"lat": 13.7429748,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยจุฬาลงกรณ์ 14",
+"osm": "https://www.openstreetmap.org/way/33071174"
+},
+{
+"lon": 100.5240921,
+"lat": 13.7428935,
+"class": "highway",
+"type": "cycleway",
+"addresstype": "road",
+"name": "ซอยจุฬาลงกรณ์ 14",
+"osm": "https://www.openstreetmap.org/way/1081191348"
+},
+{
+"lon": 100.5241913,
+"lat": 13.7428784,
+"class": "highway",
+"type": "cycleway",
+"addresstype": "road",
+"name": "ซอยจุฬาลงกรณ์ 14",
+"osm": "https://www.openstreetmap.org/way/1169246518"
+}
+],
+"Sorn, Bangkok": [
+{
+"lon": 100.4661529,
+"lat": 13.7378253,
+"class": "leisure",
+"type": "garden",
+"addresstype": "garden",
+"name": "สวนลุงสรณ์",
+"osm": "https://www.openstreetmap.org/way/1227092303"
+}
+],
+"ศรณ์, Bangkok": [
+{
+"lon": 100.4975784,
+"lat": 13.7392779,
+"class": "man_made",
+"type": "bridge",
+"addresstype": "man_made",
+"name": "สะพานพระพุทธยอดฟ้า",
+"osm": "https://www.openstreetmap.org/way/965036665"
+},
+{
+"lon": 100.4974719,
+"lat": 13.7389964,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "สะพานพระพุทธยอดฟ้า",
+"osm": "https://www.openstreetmap.org/way/25706395"
+},
+{
+"lon": 100.6279898,
+"lat": 13.6561441,
+"class": "landuse",
+"type": "residential",
+"addresstype": "residential",
+"name": "บัวรอดอนุสรณ์ 1",
+"osm": "https://www.openstreetmap.org/way/1408713110"
+}
+],
+"56 Soi Sukhumvit 26, Khlong Tan, Khlong Toei, Bangkok": [
+{
+"lon": 100.57006,
+"lat": 13.7272898,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ซอยสุขุมวิท 26",
+"osm": "https://www.openstreetmap.org/way/156261434"
+},
+{
+"lon": 100.571106,
+"lat": 13.7294739,
+"class": "highway",
+"type": "primary_link",
+"addresstype": "road",
+"name": "ซอยสุขุมวิท 26",
+"osm": "https://www.openstreetmap.org/way/410572414"
+}
+],
+"71 Moo Krata, Bangkok": [],
+"89 Suan Luang Soi 4, Wang Mai, Pathum Wan, Bangkok": []
 }

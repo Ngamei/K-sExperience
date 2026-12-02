@@ -56,7 +56,16 @@ def build(cc):
                 else:
                     print(f"  {it['id']}: unknown province {where!r} — origin kept at region level")
                     prov = None
-        if prov:
+        if cc == "my" and (it.get("myRegion") or it.get("states")):
+            # Sources name a region ("northern Peninsula") or several states, not one state.
+            if it.get("states"):
+                ps = [f"my-{slug(x)}" for x in it["states"]]
+                origins = [{"provinceId": p, "regionId": provinces[p]["regionId"], "role": "primary" if i == 0 else "associated"} for i, p in enumerate(ps)]
+            else:
+                origins = [{"regionId": it["myRegion"], "role": "primary"}]
+            region = origins[0]["regionId"]
+            regions_of = sorted({o["regionId"] for o in origins})
+        elif prov:
             region = provinces[prov]["regionId"]
             if cc == "th" and not nationwide and TH_REGION[it["region"]] != region:
                 raise SystemExit(f"{it['id']}: {where} is not in {it['region']}")
@@ -79,7 +88,7 @@ def build(cc):
         d = {
             "id": it["id"], "nameVi": name, "nameEn": it["nameEn"], "altNames": alt,
             "category": it["category"], "dishType": it["dishType"],
-            "origins": origins, "regionIds": all_regions if nationwide else [region],
+            "origins": origins, "regionIds": all_regions if nationwide else (regions_of if cc == "my" and (it.get("myRegion") or it.get("states")) else [region]),
             "ingredients": it.get("ingredients", []), "taste": it.get("taste", []),
             "dietary": it.get("dietary", []), "mealTimes": it.get("mealTimes", []),
             # English UI for these countries (D179): the Vietnamese text falls back to English.

@@ -1,0 +1,3783 @@
+[
+  {
+    "id": "roti-tisu",
+    "nameLocal": "Roti tisu",
+    "nameEn": "Paper-thin crispy flatbread",
+    "altNames": [
+      "roti tissue",
+      "roti helikopter"
+    ],
+    "category": "sweet",
+    "dishType": "bread",
+    "state": "nationwide",
+    "originNote": "Mamak (Indian Muslim) stall speciality, a thinner variant of roti canai; mamak outlets are typically halal.",
+    "ingredients": [
+      "flour dough",
+      "ghee or margarine",
+      "sugar",
+      "condensed milk"
+    ],
+    "taste": [
+      "sweet",
+      "crunchy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-dairy"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Roti canai stretched paper-thin, crisped and folded into a tall cone, usually glazed with sugar or condensed milk."
+    },
+    "sources": [
+      {
+        "title": "Roti tissue – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roti_tissue"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "thosai",
+    "nameLocal": "Thosai",
+    "nameEn": "Fermented rice-and-lentil crepe",
+    "altNames": [
+      "dosa",
+      "dosai",
+      "thosai masala"
+    ],
+    "category": "savory",
+    "dishType": "bread",
+    "state": "nationwide",
+    "originNote": "South Indian (Tamil) dosai, spelled thosai in Malaysian English; vegetarian and sold at Indian and mamak eateries.",
+    "ingredients": [
+      "rice",
+      "urad dal (black gram)",
+      "ghee or oil"
+    ],
+    "taste": [
+      "savory",
+      "sour",
+      "crunchy",
+      "light"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Thin fermented rice-and-black-gram crepe, soft or crisp, served with coconut chutney, sambar and dhal curry."
+    },
+    "sources": [
+      {
+        "title": "Dosa (food) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dosa_(food)"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "idli",
+    "nameLocal": "Idli",
+    "nameEn": "Steamed rice-and-lentil cakes",
+    "altNames": [
+      "idly"
+    ],
+    "category": "savory",
+    "dishType": "bread",
+    "state": "nationwide",
+    "originNote": "South Indian (Tamil) breakfast staple of the Malaysian Indian community; vegetarian.",
+    "ingredients": [
+      "rice",
+      "urad dal (black gram)"
+    ],
+    "taste": [
+      "savory",
+      "light",
+      "sour"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Soft steamed cakes of fermented rice and black lentil, served in pairs with chutney, sambar and vadai."
+    },
+    "sources": [
+      {
+        "title": "Idli – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Idli"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "vadai",
+    "nameLocal": "Vadai",
+    "nameEn": "Lentil fritter",
+    "altNames": [
+      "vada",
+      "vade"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "South Indian savoury fritter popular across Malaysia's Indian community and at roadside stalls; vegetarian.",
+    "ingredients": [
+      "lentils",
+      "onion",
+      "chilli",
+      "curry leaves"
+    ],
+    "taste": [
+      "savory",
+      "spicy",
+      "crunchy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Crisp, often doughnut-shaped fritter of mashed lentils with onion, chilli and curry leaves; eaten with chutney."
+    },
+    "sources": [
+      {
+        "title": "Vada (food) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vada_(food)"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "putu-mayam",
+    "nameLocal": "Putu mayam",
+    "nameEn": "String hoppers with coconut and jaggery",
+    "altNames": [
+      "idiyappam",
+      "string hoppers"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Tamil idiyappam sold as Malaysian street food from carts; homemade versions accompany curries.",
+    "ingredients": [
+      "rice flour noodles",
+      "grated coconut",
+      "jaggery or gula melaka"
+    ],
+    "taste": [
+      "sweet",
+      "light",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Nests of steamed rice-flour vermicelli topped with grated coconut and orange jaggery or palm sugar."
+    },
+    "sources": [
+      {
+        "title": "Idiyappam – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Idiyappam"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "nasi-briyani",
+    "nameLocal": "Nasi briyani",
+    "nameEn": "Spiced basmati rice with meat",
+    "altNames": [
+      "nasi beriani",
+      "biryani",
+      "dum briyani"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "nationwide",
+    "originNote": "Indian Muslim and Indian rice dish adapted in Malaysia; Malay-run and mamak versions are halal.",
+    "ingredients": [
+      "basmati rice",
+      "spices",
+      "ghee",
+      "yoghurt",
+      "chicken or mutton"
+    ],
+    "taste": [
+      "savory",
+      "fragrant",
+      "rich",
+      "spicy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-poultry",
+      "contains-dairy"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Basmati rice layered or cooked with spices, yoghurt and chicken or mutton; served with curry and pickles."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      },
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kari-kepala-ikan",
+    "nameLocal": "Kari kepala ikan",
+    "nameEn": "Fish head curry",
+    "altNames": [
+      "fish head curry"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "nationwide",
+    "originNote": "Malaysian Indian dish with Chinese and Malay influences; served by Indian, mamak and Chinese eateries.",
+    "ingredients": [
+      "red snapper head",
+      "curry spices",
+      "tamarind",
+      "coconut milk",
+      "okra",
+      "brinjal"
+    ],
+    "taste": [
+      "spicy",
+      "sour",
+      "rich",
+      "savory"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "A whole red snapper head stewed in tangy, spicy curry with okra and brinjal; eaten with rice or bread."
+    },
+    "sources": [
+      {
+        "title": "Fish head curry – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fish_head_curry"
+      },
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "maggi-goreng",
+    "nameLocal": "Maggi goreng",
+    "nameEn": "Stir-fried instant noodles",
+    "altNames": [
+      "mi goreng maggi"
+    ],
+    "category": "savory",
+    "dishType": "noodles",
+    "state": "nationwide",
+    "originNote": "Mamak-style variant of mee goreng using Maggi instant noodles; mamak stalls are typically halal.",
+    "ingredients": [
+      "Maggi instant noodles",
+      "egg",
+      "bean sprouts",
+      "chilli",
+      "greens",
+      "tofu",
+      "chicken",
+      "calamansi lime"
+    ],
+    "taste": [
+      "savory",
+      "spicy",
+      "umami"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-egg",
+      "contains-poultry"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Instant noodles wok-tossed mamak-style with egg, greens, chilli and meat, finished with a squeeze of calamansi."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      },
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "appam",
+    "nameLocal": "Appam",
+    "nameEn": "Fermented rice-and-coconut pancake",
+    "altNames": [
+      "apam"
+    ],
+    "category": "savory",
+    "dishType": "bread",
+    "state": "nationwide",
+    "originNote": "South Indian (Kerala/Tamil) pancake eaten by the Malaysian Indian community.",
+    "ingredients": [
+      "fermented rice batter",
+      "coconut milk"
+    ],
+    "taste": [
+      "light",
+      "sour",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Bowl-shaped pancake of fermented rice batter and coconut milk, lacy at the edges and soft in the centre."
+    },
+    "sources": [
+      {
+        "title": "Appam – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Appam"
+      },
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "murukku",
+    "nameLocal": "Murukku",
+    "nameEn": "Crunchy lentil-rice spirals",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Tamil savoury snack traditionally made for Deepavali; vegetarian.",
+    "ingredients": [
+      "rice flour",
+      "urad dal flour",
+      "chilli",
+      "cumin or ajwain",
+      "asafoetida"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "spicy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Deep-fried spirals of rice and urad dal flour with spices; a crunchy Deepavali favourite also sold year-round."
+    },
+    "sources": [
+      {
+        "title": "Murukku – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Murukku"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "varuval",
+    "nameLocal": "Varuval",
+    "nameEn": "Dry-fried spiced meat",
+    "altNames": [
+      "mutton varuval",
+      "chicken varuval"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "nationwide",
+    "originNote": "Malaysian Indian (Chettinad-style) dry preparation, commonly chicken or mutton.",
+    "ingredients": [
+      "mutton or chicken",
+      "whole and ground spices",
+      "curry leaves",
+      "onion"
+    ],
+    "taste": [
+      "spicy",
+      "savory",
+      "rich",
+      "fragrant"
+    ],
+    "spiceLevel": 3,
+    "dietary": [],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Pre-cooked chicken or mutton sautéed dry in oil with liberal whole and ground spices, Chettinad style."
+    },
+    "sources": [
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "puttu",
+    "nameLocal": "Puttu",
+    "nameEn": "Steamed rice-and-coconut cylinders",
+    "altNames": [
+      "pittu"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "nationwide",
+    "originNote": "Speciality of the Ceylonese (Sri Lankan / Jaffna Tamil) community in Malaysia.",
+    "ingredients": [
+      "ground rice",
+      "grated coconut",
+      "banana",
+      "brown sugar"
+    ],
+    "taste": [
+      "light",
+      "sweet",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Steamed cylinder of ground rice layered with coconut, eaten with banana and sugar or tamarind stew and sambal."
+    },
+    "sources": [
+      {
+        "title": "Puttu – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Puttu"
+      },
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "satti-sorru",
+    "nameLocal": "Satti sorru",
+    "nameEn": "Indian claypot rice",
+    "altNames": [
+      "Indian claypot rice"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "nationwide",
+    "originNote": "Tamil claypot rice found in Malaysian Indian homes and restaurants.",
+    "ingredients": [
+      "rice",
+      "spices",
+      "vegetables",
+      "meat or seafood"
+    ],
+    "taste": [
+      "savory",
+      "fragrant",
+      "spicy"
+    ],
+    "spiceLevel": 2,
+    "dietary": [],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Rice cooked with spices, vegetables and meat or seafood in a clay pot over low heat; Tamil for 'claypot rice'."
+    },
+    "sources": [
+      {
+        "title": "Satti sorru – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satti_sorru"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "fish-molee",
+    "nameLocal": "Fish molee",
+    "nameEn": "Fish in spiced coconut gravy",
+    "altNames": [
+      "meen moilee"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "nationwide",
+    "originNote": "Kerala dish, perhaps the best-known dish of the Malaysian Malayalee community.",
+    "ingredients": [
+      "fish",
+      "coconut milk",
+      "spices",
+      "curry leaves"
+    ],
+    "taste": [
+      "creamy",
+      "savory",
+      "fragrant",
+      "light"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Kerala-style fish gently cooked in a spiced coconut-milk gravy, signature of Malaysia's Malayalee community."
+    },
+    "sources": [
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "chapati",
+    "nameLocal": "Chapati",
+    "nameEn": "Whole-wheat flatbread",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "bread",
+    "state": "nationwide",
+    "originNote": "North Indian-style flatbread widely sold at Malaysian Indian and mamak eateries.",
+    "ingredients": [
+      "atta (whole-wheat flour)",
+      "water",
+      "salt"
+    ],
+    "taste": [
+      "light",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Unleavened whole-wheat discs browned on a dry griddle, torn to scoop up vegetable curry and dhal."
+    },
+    "sources": [
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "pongal",
+    "nameLocal": "Pongal",
+    "nameEn": "Festival rice dish",
+    "altNames": [
+      "ven pongal",
+      "sakkarai pongal"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "nationwide",
+    "originNote": "Tamil rice dish cooked for the Thai Pongal harvest festival; sweet and savoury versions.",
+    "ingredients": [
+      "rice",
+      "milk",
+      "jaggery",
+      "lentils",
+      "ghee"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian",
+      "contains-dairy"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Boiled rice dish, sweet with milk and jaggery or savoury; the pot boiling over at Thai Pongal symbolises plenty."
+    },
+    "sources": [
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "tandoori-chicken",
+    "nameLocal": "Ayam tandoori",
+    "nameEn": "Tandoori chicken",
+    "altNames": [
+      "tandoori chicken"
+    ],
+    "category": "savory",
+    "dishType": "grilled",
+    "state": "nationwide",
+    "originNote": "North Indian dish listed among Malaysian Indian restaurant fare.",
+    "ingredients": [
+      "chicken",
+      "yoghurt",
+      "spices"
+    ],
+    "taste": [
+      "smoky",
+      "spicy",
+      "savory"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-poultry",
+      "contains-dairy"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Chicken marinated in yoghurt and spices, roasted in a clay tandoor oven; served at Malaysian Indian restaurants."
+    },
+    "sources": [
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      },
+      {
+        "title": "Tandoori chicken – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tandoori_chicken"
+      }
+    ]
+  },
+  {
+    "id": "kacang-putih",
+    "nameLocal": "Kacang putih",
+    "nameEn": "Indian roasted snack mix",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Collective term for flour, nut and legume snacks sold by Malaysian Indian street vendors.",
+    "ingredients": [
+      "chickpeas",
+      "peanuts",
+      "lentils",
+      "flour",
+      "spices"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "spicy",
+      "nutty"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "vegetarian",
+      "contains-peanut"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Assorted roasted or fried nuts, legumes and flour snacks, sold in paper cones from street vendors' carts."
+    },
+    "sources": [
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "ladoo",
+    "nameLocal": "Ladoo",
+    "nameEn": "Indian sweet balls",
+    "altNames": [
+      "laddu"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "state": "nationwide",
+    "originNote": "The most popular Indian sweetmeat in Malaysia, especially during Deepavali.",
+    "ingredients": [
+      "chickpea flour",
+      "semolina",
+      "ground coconut",
+      "ghee",
+      "sugar"
+    ],
+    "taste": [
+      "sweet",
+      "rich",
+      "nutty"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian",
+      "contains-dairy"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Ball-shaped festive sweets of chickpea flour, semolina and coconut cooked in ghee; ubiquitous at Deepavali."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      },
+      {
+        "title": "Laddu – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laddu"
+      }
+    ]
+  },
+  {
+    "id": "payasam",
+    "nameLocal": "Payasam",
+    "nameEn": "South Indian sweet pudding",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Integral sweet of South Indian culture, made by Malaysian Indians for festivals.",
+    "ingredients": [
+      "rice or vermicelli",
+      "milk",
+      "sugar or jaggery",
+      "spices"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian",
+      "contains-dairy"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Sweet spiced pudding of rice or vermicelli, served at South Indian festivals and celebrations."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      },
+      {
+        "title": "Kheer – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kheer"
+      }
+    ]
+  },
+  {
+    "id": "teh-halia",
+    "nameLocal": "Teh halia",
+    "nameEn": "Ginger milk tea",
+    "altNames": [],
+    "category": "drink",
+    "dishType": "tea",
+    "state": "nationwide",
+    "originNote": "Mamak/kopitiam tea variant; most common in the cool Cameron Highlands of Pahang.",
+    "ingredients": [
+      "black tea",
+      "ginger",
+      "sugar",
+      "condensed milk"
+    ],
+    "taste": [
+      "sweet",
+      "spicy",
+      "creamy"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-dairy"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Strong sweet black tea brewed with ginger and milk or condensed milk, with or without the tarik pull."
+    },
+    "sources": [
+      {
+        "title": "Ginger tea – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ginger_tea"
+      },
+      {
+        "title": "Teh tarik – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teh_tarik"
+      }
+    ]
+  },
+  {
+    "id": "teh-o",
+    "nameLocal": "Teh O",
+    "nameEn": "Black tea (sweetened)",
+    "altNames": [
+      "teh kosong",
+      "teh O ais",
+      "teh O ais limau"
+    ],
+    "category": "drink",
+    "dishType": "tea",
+    "state": "nationwide",
+    "originNote": "Standard kopitiam/mamak order; 'O' means no milk. Teh O ais is the iced version.",
+    "ingredients": [
+      "black tea",
+      "sugar"
+    ],
+    "taste": [
+      "sweet",
+      "light",
+      "bitter"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Black tea without milk, sweetened unless ordered 'kosong'; teh O ais adds ice."
+    },
+    "sources": [
+      {
+        "title": "Teh tarik – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teh_tarik"
+      }
+    ]
+  },
+  {
+    "id": "kopi-o",
+    "nameLocal": "Kopi O",
+    "nameEn": "Black coffee (sweetened)",
+    "altNames": [
+      "kopi O kosong",
+      "kopi O peng"
+    ],
+    "category": "drink",
+    "dishType": "coffee",
+    "state": "nationwide",
+    "originNote": "Kopitiam coffee of Hainanese roots; 'O' means no milk, 'kosong' no sugar, 'peng' iced.",
+    "ingredients": [
+      "dark-roasted coffee",
+      "sugar"
+    ],
+    "taste": [
+      "bitter",
+      "sweet",
+      "smoky"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Strong dark-roasted kopitiam coffee served black with sugar; order 'kosong' for none, 'peng' for iced."
+    },
+    "sources": [
+      {
+        "title": "Kopi (drink) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kopi_(drink)"
+      }
+    ]
+  },
+  {
+    "id": "kopi-tarik",
+    "nameLocal": "Kopi tarik",
+    "nameEn": "Pulled coffee",
+    "altNames": [],
+    "category": "drink",
+    "dishType": "coffee",
+    "state": "nationwide",
+    "originNote": "Coffee counterpart to teh tarik at mamak stalls.",
+    "ingredients": [
+      "dark-roasted coffee",
+      "condensed milk"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "bitter"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-dairy"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon",
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Local dark-roasted coffee sweetened with condensed milk and pulled between jugs into a frothy top."
+    },
+    "sources": [
+      {
+        "title": "Teh tarik – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teh_tarik"
+      },
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "ngiu-chap",
+    "nameLocal": "Ngiu chap",
+    "nameEn": "Sabah mixed beef noodle soup",
+    "altNames": [
+      "ngau chap",
+      "sup daging kerbau campur"
+    ],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Sabah",
+    "originNote": "Chinese (Hainanese, then Hakka) beef noodle dish from Kota Kinabalu and Penampang; pork-free but not necessarily halal.",
+    "ingredients": [
+      "beef broth",
+      "sliced beef",
+      "beef balls",
+      "tendon",
+      "tripe and offal",
+      "rice vermicelli or yellow noodles",
+      "daikon"
+    ],
+    "taste": [
+      "savory",
+      "rich",
+      "herbal",
+      "umami"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-beef",
+      "contains-offal"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Iconic Sabah bowl of noodles in long-simmered beef broth with sliced beef, balls, tendon and assorted offal."
+    },
+    "sources": [
+      {
+        "title": "Ngiu chap – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ngiu_chap"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sang-nyuk-mee",
+    "nameLocal": "Sang nyuk mee",
+    "nameEn": "Tawau raw-pork noodles",
+    "altNames": [
+      "sang nyuk mian"
+    ],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Sabah",
+    "originNote": "Created in 1979 by Chinese brothers in Tawau; Hakka for 'raw meat'. Pork-based, not halal.",
+    "ingredients": [
+      "yellow noodles",
+      "marinated pork slices",
+      "pork broth",
+      "fried lard",
+      "meatballs",
+      "offal"
+    ],
+    "taste": [
+      "savory",
+      "rich",
+      "umami"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-pork",
+      "contains-offal"
+    ],
+    "halalCommon": false,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Tawau noodles with tender poached pork slices in lard-scented pork broth, served dry or in soup."
+    },
+    "sources": [
+      {
+        "title": "Sang nyuk mee – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sang_nyuk_mee"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "beaufort-mee",
+    "nameLocal": "Beaufort mee",
+    "nameEn": "Beaufort gravy noodles",
+    "altNames": [
+      "mee Beaufort"
+    ],
+    "category": "savory",
+    "dishType": "noodles",
+    "state": "Sabah",
+    "originNote": "Chinese speciality of Beaufort town; typically uses char siu pork.",
+    "ingredients": [
+      "smoked handmade noodles",
+      "char siu",
+      "chicken",
+      "choy sum",
+      "garlic gravy"
+    ],
+    "taste": [
+      "savory",
+      "smoky",
+      "umami"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-pork",
+      "contains-poultry"
+    ],
+    "halalCommon": false,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Smoked handmade noodles wok-fried with char siu, chicken and choy sum, finished with a thick gravy."
+    },
+    "sources": [
+      {
+        "title": "Beaufort mee – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beaufort_mee"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "mee-tauhu",
+    "nameLocal": "Mee tauhu",
+    "nameEn": "Tawau tofu noodles",
+    "altNames": [
+      "tofu mee"
+    ],
+    "category": "savory",
+    "dishType": "noodles",
+    "state": "Sabah",
+    "originNote": "Tawau breakfast dish mixing local Chinese and regional influences.",
+    "ingredients": [
+      "yellow noodles",
+      "taucu (fermented soybean)",
+      "fried tofu puffs",
+      "white tofu",
+      "garlic"
+    ],
+    "taste": [
+      "savory",
+      "umami",
+      "fermented"
+    ],
+    "spiceLevel": 0,
+    "dietary": [],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Stir-fried yellow noodles in savoury taucu gravy with several kinds of tofu; a Tawau breakfast favourite."
+    },
+    "sources": [
+      {
+        "title": "Mee tauhu – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mee_tauhu"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "bosou",
+    "nameLocal": "Bosou",
+    "nameEn": "Kadazan-Dusun fermented meat or fish",
+    "altNames": [
+      "noonsom",
+      "tonsom",
+      "nonsom"
+    ],
+    "category": "savory",
+    "dishType": "cured",
+    "state": "Sabah",
+    "originNote": "Traditional Kadazan-Dusun ferment; pork or wild boar versions are not halal.",
+    "ingredients": [
+      "fish or meat",
+      "rice",
+      "salt",
+      "pangi (Pangium edule) fruit"
+    ],
+    "taste": [
+      "sour",
+      "salty",
+      "fermented"
+    ],
+    "spiceLevel": 0,
+    "dietary": [],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Tangy jar-fermented fish or meat preserved with rice, salt and pangi fruit; eaten raw as relish or cooked."
+    },
+    "sources": [
+      {
+        "title": "Bosou – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bosou"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "pinasakan",
+    "nameLocal": "Pinasakan",
+    "nameEn": "Kadazan-Dusun soured simmered fish",
+    "altNames": [
+      "pinaasakan sada",
+      "pinarasakan"
+    ],
+    "category": "savory",
+    "dishType": "stew",
+    "state": "Sabah",
+    "originNote": "Kadazan-Dusun home-style dish cooked without oil.",
+    "ingredients": [
+      "mackerel scad",
+      "takob-akob (Garcinia) skin",
+      "turmeric",
+      "salt"
+    ],
+    "taste": [
+      "sour",
+      "salty",
+      "herbal"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Fish simmered dry with sour takob-akob fruit skin and turmeric; paired with rice, linopot or ambuyat."
+    },
+    "sources": [
+      {
+        "title": "Pinaasakan sada – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pinaasakan_sada"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "linopot",
+    "nameLocal": "Linopot",
+    "nameEn": "Leaf-wrapped hill rice",
+    "altNames": [
+      "linongot",
+      "sinamazan"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "Sabah",
+    "originNote": "Kadazan-Dusun, Murut and Rungus field food popular at Kaamatan.",
+    "ingredients": [
+      "hill rice or sticky rice",
+      "sweet potato or yam",
+      "tarap or doringin leaves"
+    ],
+    "taste": [
+      "light",
+      "savory",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian",
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Hill rice, often mixed with sweet potato or yam, wrapped in tarap or banana leaves; a Kaamatan staple."
+    },
+    "sources": [
+      {
+        "title": "Linopot – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Linopot"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sinalau-bakas",
+    "nameLocal": "Sinalau bakas",
+    "nameEn": "Kadazan-Dusun smoked wild boar",
+    "altNames": [
+      "sinalau",
+      "salau"
+    ],
+    "category": "savory",
+    "dishType": "grilled",
+    "state": "Sabah",
+    "originNote": "Kadazan-Dusun/Murut smoking tradition; boar version not halal (deer used for halal).",
+    "ingredients": [
+      "wild boar",
+      "salt",
+      "firewood smoke"
+    ],
+    "taste": [
+      "smoky",
+      "savory",
+      "salty"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-pork"
+    ],
+    "halalCommon": false,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Wild boar smoked over firewood and charcoal, then grilled and eaten with rice and dipping sauces."
+    },
+    "sources": [
+      {
+        "title": "Sinalau – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sinalau"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "tuhau",
+    "nameLocal": "Tuhau",
+    "nameEn": "Pickled wild ginger relish",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "cured",
+    "state": "Sabah",
+    "originNote": "Kadazan-Dusun and Murut relish gazetted as a Malaysian heritage food in 2024.",
+    "ingredients": [
+      "tuhau wild ginger stems (Etlingera coccinea)",
+      "lime juice or vinegar",
+      "chilli",
+      "salt"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "herbal",
+      "fresh"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Chopped wild ginger stems pickled with lime or vinegar and chilli; a pungent sambal-like relish with rice."
+    },
+    "sources": [
+      {
+        "title": "Tuhau – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tuhau"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "hinompuka",
+    "nameLocal": "Hinompuka",
+    "nameEn": "Kadazan sticky rice cake",
+    "altNames": [
+      "lompuka",
+      "bintanok"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "Sabah",
+    "originNote": "Kadazan-Dusun (esp. Penampang) dessert served at the Kaamatan harvest festival.",
+    "ingredients": [
+      "white glutinous rice",
+      "black glutinous rice",
+      "palm or brown sugar",
+      "banana leaves"
+    ],
+    "taste": [
+      "sweet",
+      "chewy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Steamed cake of pounded white and black glutinous rice sweetened with palm sugar, wrapped in banana leaf."
+    },
+    "sources": [
+      {
+        "title": "Hinompuka – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hinompuka"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "amplang",
+    "nameLocal": "Amplang",
+    "nameEn": "Mackerel fish crackers",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "Sabah",
+    "originNote": "Fish cracker of Borneo (also Indonesia), listed among Sabah specialities.",
+    "ingredients": [
+      "Spanish mackerel",
+      "tapioca starch",
+      "seasonings"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "umami"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Puffy deep-fried crackers of Spanish mackerel and tapioca starch, sold in bags as a Sabah souvenir snack."
+    },
+    "sources": [
+      {
+        "title": "Amplang – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amplang"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kopi-tenom",
+    "nameLocal": "Kopi Tenom",
+    "nameEn": "Tenom coffee",
+    "altNames": [
+      "Tenom coffee"
+    ],
+    "category": "drink",
+    "dishType": "coffee",
+    "state": "Sabah",
+    "originNote": "Robusta grown around Tenom, Sabah, roasted with firewood and drum rotation.",
+    "ingredients": [
+      "Tenom robusta coffee",
+      "sugar"
+    ],
+    "taste": [
+      "bitter",
+      "smoky",
+      "rich"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Sabah robusta from Tenom, traditionally firewood drum-roasted; drunk across the state and in Brunei."
+    },
+    "sources": [
+      {
+        "title": "Kopi (drink) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kopi_(drink)"
+      },
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "teh-madras",
+    "nameLocal": "Teh madras",
+    "nameEn": "Layered milk tea",
+    "altNames": [],
+    "category": "drink",
+    "dishType": "tea",
+    "state": "Sabah",
+    "originNote": "Teh tarik variant popular in Sabah and Labuan.",
+    "ingredients": [
+      "black tea",
+      "milk"
+    ],
+    "taste": [
+      "sweet",
+      "creamy"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-dairy"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Frothed milky tea poured over hot milk to create distinct layers; a Sabah and Labuan favourite."
+    },
+    "sources": [
+      {
+        "title": "Teh tarik – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teh_tarik"
+      },
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "ufo-tart",
+    "nameLocal": "UFO tart",
+    "nameEn": "Sandakan custard-meringue tart",
+    "altNames": [
+      "cow-dung tart"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "Sabah",
+    "originNote": "Popularised by a Hainanese bakery in Sandakan in the 1950s.",
+    "ingredients": [
+      "butter sponge base",
+      "egg custard",
+      "meringue",
+      "cream"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "contains-dairy"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Mini butter sponge topped with egg custard and a caramelised meringue swirl; a Sandakan bakery icon."
+    },
+    "sources": [
+      {
+        "title": "Sabahan cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "nanggiu",
+    "nameLocal": "Nanggiu",
+    "nameEn": "Sago jelly noodles in coconut milk",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "Sabah",
+    "originNote": "Kadazandusun dessert.",
+    "ingredients": [
+      "fresh sago flour",
+      "coconut milk",
+      "palm sugar"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Jelly-like noodles of fresh sago flour in palm-sugar-sweetened coconut milk soup."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kuih-cincin",
+    "nameLocal": "Kuih cincin",
+    "nameEn": "Fried ring pastry",
+    "altNames": [
+      "cincin"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "Sabah",
+    "originNote": "Bruneian Malay kuih popular with Muslim communities in Sabah and East Malaysia.",
+    "ingredients": [
+      "flour dough",
+      "sugar",
+      "oil"
+    ],
+    "taste": [
+      "sweet",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Deep-fried ring-shaped dough pastry, a classic festive snack of East Malaysia's Muslim communities."
+    },
+    "sources": [
+      {
+        "title": "Cincin – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cincin"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "kuih-jala",
+    "nameLocal": "Kuih jala",
+    "nameEn": "Lattice rice-flour crisp",
+    "altNames": [
+      "sarang semut"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "Sabah",
+    "originNote": "Traditional kuih of Sabah, Sarawak and Brunei; Iban call it sarang semut.",
+    "ingredients": [
+      "rice flour",
+      "sugar",
+      "oil"
+    ],
+    "taste": [
+      "sweet",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Rice batter drizzled from a perforated coconut shell into hot oil, frying into a crisp lacy lattice."
+    },
+    "sources": [
+      {
+        "title": "Jala (kuih) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jala_(kuih)"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "kuih-pinjaram",
+    "nameLocal": "Kuih pinjaram",
+    "nameEn": "Saucer-shaped fritter",
+    "altNames": [
+      "penyaram",
+      "kuih UFO",
+      "kuih telinga tikus"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "Sabah",
+    "originNote": "Bajau, Iranun, Bruneian Malay and Kadazan-Dusun kuih, also Melanau and Iban in Sarawak.",
+    "ingredients": [
+      "rice flour",
+      "corn flour",
+      "coconut milk",
+      "sugar"
+    ],
+    "taste": [
+      "sweet",
+      "chewy",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Saucer-shaped fried fritter, crisp at the edges and dense and chewy at the centre; East Malaysian market snack."
+    },
+    "sources": [
+      {
+        "title": "Pinjaram – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pinjaram"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "umai",
+    "nameLocal": "Umai",
+    "nameEn": "Melanau raw fish salad",
+    "altNames": [
+      "umai jeb"
+    ],
+    "category": "savory",
+    "dishType": "salad",
+    "state": "Sarawak",
+    "originNote": "Melanau coastal dish; national heritage dish (2009).",
+    "ingredients": [
+      "raw fish (e.g. mackerel, pomfret)",
+      "calamansi lime juice",
+      "onion",
+      "chilli",
+      "salt",
+      "ground peanuts"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "fresh",
+      "salty"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-fish",
+      "contains-peanut"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Thinly sliced raw fish cured in lime juice with onion and chilli; eaten with toasted sago pearls."
+    },
+    "sources": [
+      {
+        "title": "Umai (food) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Umai_(food)"
+      },
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "midin-goreng-belacan",
+    "nameLocal": "Midin goreng belacan",
+    "nameEn": "Stir-fried midin fern",
+    "altNames": [
+      "sayur midin",
+      "midin"
+    ],
+    "category": "savory",
+    "dishType": "fried",
+    "state": "Sarawak",
+    "originNote": "Popular Sarawak jungle fern dish; belacan version contains shrimp paste.",
+    "ingredients": [
+      "midin fern shoots (Stenochlaena palustris)",
+      "garlic",
+      "belacan",
+      "dried shrimp"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "umami"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Crunchy young midin fern fronds stir-fried with garlic and belacan or dried shrimp."
+    },
+    "sources": [
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "linut",
+    "nameLocal": "Linut",
+    "nameEn": "Sago starch paste",
+    "altNames": [
+      "ambuyat",
+      "pinantung"
+    ],
+    "category": "savory",
+    "dishType": "porridge",
+    "state": "Sarawak",
+    "originNote": "Melanau staple; known as ambuyat in Brunei and parts of Sabah.",
+    "ingredients": [
+      "sago starch",
+      "hot water"
+    ],
+    "taste": [
+      "light",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Bland, glue-like sago starch twirled on bamboo forks and dipped into sour soups and sambal."
+    },
+    "sources": [
+      {
+        "title": "Ambuyat – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ambuyat"
+      },
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "tebaloi",
+    "nameLocal": "Tebaloi",
+    "nameEn": "Melanau sago biscuit",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "confection",
+    "state": "Sarawak",
+    "originNote": "Traditionally associated with the Melanau people of Sarawak.",
+    "ingredients": [
+      "sago flour"
+    ],
+    "taste": [
+      "sweet",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Thin crisp sago biscuit, a traditional Melanau snack from Sarawak."
+    },
+    "sources": [
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kek-lapis-sarawak",
+    "nameLocal": "Kek lapis Sarawak",
+    "nameEn": "Sarawak layer cake",
+    "altNames": [
+      "Sarawak layer cake",
+      "kek lapis"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "Sarawak",
+    "originNote": "Sarawak Malay festive speciality with GI protection since 2010; eaten across communities.",
+    "ingredients": [
+      "butter or margarine",
+      "eggs",
+      "flour",
+      "milk",
+      "flavourings"
+    ],
+    "taste": [
+      "sweet",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "contains-dairy"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Dense multicoloured cake built layer by layer into intricate patterns; GI-protected and gifted at festivals."
+    },
+    "sources": [
+      {
+        "title": "Sarawak layer cake – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawak_layer_cake"
+      },
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "bubur-pedas",
+    "nameLocal": "Bubur pedas",
+    "nameEn": "Spiced Sarawak porridge",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "porridge",
+    "state": "Sarawak",
+    "originNote": "Sarawak Malay congee prepared during Ramadan for breaking fast.",
+    "ingredients": [
+      "ground rice",
+      "grated coconut",
+      "spice paste (turmeric, lemongrass, galangal, chilli)",
+      "meat or chicken stock",
+      "vegetables"
+    ],
+    "taste": [
+      "spicy",
+      "savory",
+      "herbal",
+      "rich"
+    ],
+    "spiceLevel": 2,
+    "dietary": [],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Rice congee cooked with a spice paste of turmeric, lemongrass and galangal plus vegetables; a Ramadan dish."
+    },
+    "sources": [
+      {
+        "title": "Bubur pedas – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bubur_pedas"
+      },
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kasam-ensabi",
+    "nameLocal": "Kasam ensabi",
+    "nameEn": "Iban fermented mustard greens",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "cured",
+    "state": "Sarawak",
+    "originNote": "Iban fermented vegetable side dish.",
+    "ingredients": [
+      "ensabi mustard greens",
+      "salt"
+    ],
+    "taste": [
+      "sour",
+      "salty",
+      "fermented"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Indigenous mustard greens brined, pressed and jar-fermented for weeks; an everyday Iban side dish."
+    },
+    "sources": [
+      {
+        "title": "Kasam ensabi – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kasam_ensabi"
+      },
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "nasi-aruk",
+    "nameLocal": "Nasi aruk",
+    "nameEn": "Sarawak oil-free fried rice",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "Sarawak",
+    "originNote": "Sarawakian Malay fried rice common in Malay coffee shops.",
+    "ingredients": [
+      "rice",
+      "garlic",
+      "onion",
+      "anchovies"
+    ],
+    "taste": [
+      "savory",
+      "smoky"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Rice dry-fried with garlic, onion and anchovies with almost no oil until smoky and slightly charred."
+    },
+    "sources": [
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "belacan-bihun",
+    "nameLocal": "Belacan bihun",
+    "nameEn": "Shrimp-paste gravy vermicelli",
+    "altNames": [
+      "belacan bee hoon"
+    ],
+    "category": "savory",
+    "dishType": "noodles",
+    "state": "Sarawak",
+    "originNote": "Kuching noodle dish.",
+    "ingredients": [
+      "rice vermicelli",
+      "belacan",
+      "chilli",
+      "tamarind",
+      "dried shrimp",
+      "cured cuttlefish",
+      "century egg",
+      "cucumber"
+    ],
+    "taste": [
+      "spicy",
+      "sour",
+      "umami"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-seafood",
+      "contains-egg"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Rice vermicelli in chilli-belacan-tamarind gravy, topped with cuttlefish, century egg and cucumber."
+    },
+    "sources": [
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "mee-sapi",
+    "nameLocal": "Mee sapi",
+    "nameEn": "Sarawak beef noodles",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Sarawak",
+    "originNote": "Halal beef take on kolo-style noodles.",
+    "ingredients": [
+      "kolo-style noodles",
+      "beef broth",
+      "beef slices",
+      "bean sprouts"
+    ],
+    "taste": [
+      "savory",
+      "umami"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-beef"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Springy kolo-style noodles served with beef broth, sliced beef and plenty of bean sprouts."
+    },
+    "sources": [
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "tomato-mee",
+    "nameLocal": "Tomato mee",
+    "nameEn": "Sarawak tomato noodles",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "noodles",
+    "state": "Sarawak",
+    "originNote": "Popular Sarawak noodle dish.",
+    "ingredients": [
+      "noodles",
+      "tomato sauce"
+    ],
+    "taste": [
+      "sweet",
+      "sour",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "A popular Sarawak noodle dish served in tomato sauce."
+    },
+    "sources": [
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "asam-siok",
+    "nameLocal": "Asam siok",
+    "nameEn": "Bidayuh bamboo chicken rice",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "Sarawak",
+    "originNote": "Bidayuh festive dish for Gawai and gatherings.",
+    "ingredients": [
+      "whole chicken",
+      "rice",
+      "ginger",
+      "lemongrass",
+      "tapioca leaves",
+      "salt"
+    ],
+    "taste": [
+      "savory",
+      "herbal",
+      "smoky"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Chicken and rice cooked in bamboo with ginger, lemongrass and tapioca leaves; a Bidayuh Gawai dish."
+    },
+    "sources": [
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sup-terung-dayak",
+    "nameLocal": "Sup terung Dayak",
+    "nameEn": "Sour Dayak eggplant soup",
+    "altNames": [
+      "terung asam"
+    ],
+    "category": "savory",
+    "dishType": "soup",
+    "state": "Sarawak",
+    "originNote": "Native Sarawak soup.",
+    "ingredients": [
+      "terung Dayak (sour eggplant)",
+      "fish or prawns",
+      "dried or smoked fish"
+    ],
+    "taste": [
+      "sour",
+      "light",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Tart soup of a native round orange eggplant cooked with fish, prawns or smoked fish."
+    },
+    "sources": [
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "daun-ubi-tumbuk",
+    "nameLocal": "Daun ubi tumbuk",
+    "nameEn": "Pounded cassava leaves",
+    "altNames": [
+      "pucuk ubi tumbuk",
+      "empasak"
+    ],
+    "category": "savory",
+    "dishType": "stew",
+    "state": "Sarawak",
+    "originNote": "Widely eaten among Sarawak's native communities (Iban: empasak).",
+    "ingredients": [
+      "cassava leaves",
+      "anchovies",
+      "chilli",
+      "shallots"
+    ],
+    "taste": [
+      "savory",
+      "herbal"
+    ],
+    "spiceLevel": 1,
+    "dietary": [],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Cassava leaves pounded to a pesto-like mash, then sautéed, boiled or roasted in bamboo."
+    },
+    "sources": [
+      {
+        "title": "Daun ubi tumbuk – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daun_ubi_tumbuk"
+      },
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "white-lady",
+    "nameLocal": "White Lady",
+    "nameEn": "Kuching mango-milk ice drink",
+    "altNames": [],
+    "category": "drink",
+    "dishType": "dessert",
+    "state": "Sarawak",
+    "originNote": "Invented in 1975 by a Kuching hawker.",
+    "ingredients": [
+      "evaporated milk",
+      "mango juice",
+      "longan",
+      "pineapple",
+      "shaved ice"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "fresh"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-dairy"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Chilled Kuching drink of milk, mango juice, longan and pineapple over shaved ice, invented in 1975."
+    },
+    "sources": [
+      {
+        "title": "Sarawakian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kuih-seri-muka",
+    "nameLocal": "Kuih seri muka",
+    "nameEn": "Pandan custard on glutinous rice",
+    "altNames": [
+      "seri muka",
+      "sri muka"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Banjar-origin kuih; Malaysian national heritage food (2009).",
+    "ingredients": [
+      "glutinous rice",
+      "pandan custard",
+      "coconut milk",
+      "eggs",
+      "sugar"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Two-layer kuih: steamed coconut glutinous rice base topped with a silky green pandan custard."
+    },
+    "sources": [
+      {
+        "title": "Seri muka – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Seri_muka"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "kuih-talam",
+    "nameLocal": "Kuih talam",
+    "nameEn": "Two-layer tray cake",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay/Nyonya tray kuih.",
+    "ingredients": [
+      "rice flour",
+      "coconut milk",
+      "green pea flour",
+      "pandan"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Steamed tray kuih with a white coconut-milk rice-flour layer over a green pandan layer."
+    },
+    "sources": [
+      {
+        "title": "Kue talam – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kue_talam"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "kuih-koci",
+    "nameLocal": "Kuih koci",
+    "nameEn": "Pyramid glutinous rice dumpling",
+    "altNames": [
+      "kuih kochi"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay and Peranakan kuih.",
+    "ingredients": [
+      "glutinous rice flour",
+      "grated coconut",
+      "palm sugar",
+      "banana leaf"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Glutinous rice dough filled with palm-sugar coconut, shaped into a pyramid and steamed in banana leaf."
+    },
+    "sources": [
+      {
+        "title": "Kue kochi – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kue_kochi"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "kuih-bahulu",
+    "nameLocal": "Kuih bahulu",
+    "nameEn": "Mini sponge cakes",
+    "altNames": [
+      "baulu"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Traditional Malay cake baked for festive occasions.",
+    "ingredients": [
+      "eggs",
+      "flour",
+      "sugar"
+    ],
+    "taste": [
+      "sweet",
+      "light"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Tiny crusty sponge cakes baked in button or goldfish moulds; made for festive occasions."
+    },
+    "sources": [
+      {
+        "title": "Bahulu – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahulu"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "kuih-ketayap",
+    "nameLocal": "Kuih ketayap",
+    "nameEn": "Pandan crepe with coconut",
+    "altNames": [
+      "kuih dadar",
+      "kuih gulung",
+      "kuih lenggang"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay kuih.",
+    "ingredients": [
+      "flour",
+      "pandan",
+      "grated coconut",
+      "palm sugar"
+    ],
+    "taste": [
+      "sweet",
+      "fragrant",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Green pandan crepe rolled around grated coconut sweetened with palm sugar."
+    },
+    "sources": [
+      {
+        "title": "Dadar gulung – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dadar_gulung"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "putu-piring",
+    "nameLocal": "Putu piring",
+    "nameEn": "Steamed palm-sugar rice cake",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay kuih, also popular in Singapore.",
+    "ingredients": [
+      "rice flour",
+      "gula melaka",
+      "grated coconut or peanuts"
+    ],
+    "taste": [
+      "sweet",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Round steamed rice-flour cake with a palm-sugar-sweetened coconut or peanut filling."
+    },
+    "sources": [
+      {
+        "title": "Putu piring – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Putu_piring"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "kuih-kapit",
+    "nameLocal": "Kuih kapit",
+    "nameEn": "Love letter wafers",
+    "altNames": [
+      "kuih sepit",
+      "love letters"
+    ],
+    "category": "snack",
+    "dishType": "confection",
+    "state": "nationwide",
+    "originNote": "Chinese New Year and Hari Raya biscuit of Dutch-influenced origin.",
+    "ingredients": [
+      "eggs",
+      "coconut milk",
+      "flour",
+      "sugar"
+    ],
+    "taste": [
+      "sweet",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Crisp coconut-egg wafers pressed in iron moulds and folded; nicknamed 'love letters'."
+    },
+    "sources": [
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      },
+      {
+        "title": "Kue semprong – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kue_semprong"
+      }
+    ]
+  },
+  {
+    "id": "dodol",
+    "nameLocal": "Dodol",
+    "nameEn": "Coconut palm-sugar toffee",
+    "altNames": [
+      "dodol durian"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "state": "nationwide",
+    "originNote": "Festive Malay sweet for Hari Raya; durian dodol is popular.",
+    "ingredients": [
+      "coconut milk",
+      "palm sugar",
+      "rice flour or glutinous rice"
+    ],
+    "taste": [
+      "sweet",
+      "chewy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Sticky toffee-like sweet of coconut milk, palm sugar and rice flour stirred for hours; durian versions popular."
+    },
+    "sources": [
+      {
+        "title": "Dodol – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dodol"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "wajik",
+    "nameLocal": "Wajik",
+    "nameEn": "Palm-sugar glutinous rice",
+    "altNames": [
+      "wajid",
+      "pulut manis"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "state": "nationwide",
+    "originNote": "Malay kuih, especially popular in Sabah.",
+    "ingredients": [
+      "glutinous rice",
+      "coconut milk",
+      "gula melaka"
+    ],
+    "taste": [
+      "sweet",
+      "chewy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Compressed glutinous rice cooked in coconut milk and palm sugar until glossy and dark."
+    },
+    "sources": [
+      {
+        "title": "Wajik – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wajik"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "bubur-cha-cha",
+    "nameLocal": "Bubur cha cha",
+    "nameEn": "Coconut milk dessert soup",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Nyonya/Malay dessert.",
+    "ingredients": [
+      "sweet potato",
+      "taro",
+      "banana",
+      "sago pearls",
+      "black-eyed beans",
+      "coconut milk",
+      "pandan"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Cubes of sweet potato and taro with banana and sago in pandan coconut milk, served hot or cold."
+    },
+    "sources": [
+      {
+        "title": "Bubur cha cha – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bubur_cha_cha"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "pengat-pisang",
+    "nameLocal": "Pengat pisang",
+    "nameEn": "Banana in palm-sugar coconut milk",
+    "altNames": [
+      "serawa",
+      "pengat"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay dessert; the reduced version is a dip for glutinous rice, roti jala or lempeng.",
+    "ingredients": [
+      "banana",
+      "coconut milk",
+      "gula melaka",
+      "pandan"
+    ],
+    "taste": [
+      "sweet",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Bananas simmered in gula melaka and coconut milk; also made with jackfruit, durian or sweet potato."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sago-gula-melaka",
+    "nameLocal": "Sago gula melaka",
+    "nameEn": "Sago pudding with palm sugar",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay/Nyonya dessert.",
+    "ingredients": [
+      "sago pearls",
+      "gula melaka syrup",
+      "coconut milk"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Set pudding of translucent sago pearls drenched in gula melaka syrup and thick coconut milk."
+    },
+    "sources": [
+      {
+        "title": "Sago pudding – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sago_pudding"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "tau-fu-fa",
+    "nameLocal": "Tau fu fa",
+    "nameEn": "Silken tofu pudding",
+    "altNames": [
+      "tau hua",
+      "tau huay",
+      "pati soya"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Chinese dessert; called tau hua in Penang and pati soya in Kelantan.",
+    "ingredients": [
+      "soybeans",
+      "brown sugar syrup"
+    ],
+    "taste": [
+      "sweet",
+      "light",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Velvety silken tofu pudding with brown sugar syrup, served warm or chilled."
+    },
+    "sources": [
+      {
+        "title": "Douhua – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Douhua"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "pulut-inti",
+    "nameLocal": "Pulut inti",
+    "nameEn": "Glutinous rice with coconut topping",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay kuih.",
+    "ingredients": [
+      "glutinous rice",
+      "coconut milk",
+      "grated coconut",
+      "palm sugar",
+      "banana leaf"
+    ],
+    "taste": [
+      "sweet",
+      "chewy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Glutinous rice topped with grated coconut candied in palm sugar, wrapped in a banana-leaf pyramid."
+    },
+    "sources": [
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "kuih-bingka-ubi",
+    "nameLocal": "Kuih bingka ubi",
+    "nameEn": "Baked cassava cake",
+    "altNames": [
+      "bingka ubi"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay kuih also found in Brunei and Indonesia.",
+    "ingredients": [
+      "grated cassava",
+      "eggs",
+      "sugar",
+      "coconut milk"
+    ],
+    "taste": [
+      "sweet",
+      "chewy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Dense baked cake of grated cassava, eggs, sugar and coconut milk with a browned top."
+    },
+    "sources": [
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      },
+      {
+        "title": "Kue bingka – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kue_bingka"
+      }
+    ]
+  },
+  {
+    "id": "kuih-kosui",
+    "nameLocal": "Kuih kosui",
+    "nameEn": "Palm-sugar steamed cake",
+    "altNames": [
+      "kuih lompang"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay kuih.",
+    "ingredients": [
+      "tapioca flour",
+      "rice flour",
+      "palm sugar",
+      "pandan",
+      "grated coconut"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Steamed tapioca-rice cake flavoured with palm sugar and pandan, eaten with grated coconut."
+    },
+    "sources": [
+      {
+        "title": "Kuih kosui – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih_kosui"
+      },
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      }
+    ]
+  },
+  {
+    "id": "kuih-keria",
+    "nameLocal": "Kuih keria",
+    "nameEn": "Sweet potato doughnut",
+    "altNames": [
+      "keria gula melaka"
+    ],
+    "category": "sweet",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Malay kuih for breakfast or teatime.",
+    "ingredients": [
+      "sweet potato",
+      "flour",
+      "sugar or gula melaka"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Sweet potato doughnuts fried and coated in caster sugar or glazed with smoky gula melaka."
+    },
+    "sources": [
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      },
+      {
+        "title": "Keria gula melaka – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Keria_gula_melaka"
+      }
+    ]
+  },
+  {
+    "id": "kek-batik",
+    "nameLocal": "Kek batik",
+    "nameEn": "Marie biscuit chocolate cake",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "No-bake cake inspired by Scottish tiffin; popular across East and West Malaysia.",
+    "ingredients": [
+      "Marie biscuits",
+      "chocolate or cocoa",
+      "butter",
+      "egg",
+      "condensed milk"
+    ],
+    "taste": [
+      "sweet",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-dairy",
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "No-bake fridge cake of broken Marie biscuits set in chocolate sauce, sliced to show a batik-like pattern."
+    },
+    "sources": [
+      {
+        "title": "Batik cake – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Batik_cake"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "bubur-kacang-hijau",
+    "nameLocal": "Bubur kacang hijau",
+    "nameEn": "Mung bean sweet porridge",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay dessert; Kristang version is canje mungoo.",
+    "ingredients": [
+      "mung beans",
+      "coconut milk",
+      "palm sugar",
+      "pandan"
+    ],
+    "taste": [
+      "sweet",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Mung beans simmered soft with coconut milk and palm sugar, served warm or iced."
+    },
+    "sources": [
+      {
+        "title": "Bubur kacang hijau – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bubur_kacang_hijau"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "bubur-pulut-hitam",
+    "nameLocal": "Bubur pulut hitam",
+    "nameEn": "Black glutinous rice porridge",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malay/Nyonya dessert.",
+    "ingredients": [
+      "black glutinous rice",
+      "palm sugar",
+      "pandan",
+      "coconut milk"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "nutty"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Black glutinous rice cooked with palm sugar and pandan, served hot with coconut milk."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kuih-akok",
+    "nameLocal": "Kuih akok",
+    "nameEn": "Caramel egg cake",
+    "altNames": [
+      "akok"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "Kelantan",
+    "originNote": "Malay kuih of Kelantan and Terengganu.",
+    "ingredients": [
+      "eggs",
+      "coconut milk",
+      "flour",
+      "brown sugar"
+    ],
+    "taste": [
+      "sweet",
+      "rich",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Rich little cakes of eggs, coconut milk and brown sugar with a caramelised crust."
+    },
+    "sources": [
+      {
+        "title": "Kuih – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuih"
+      },
+      {
+        "title": "Akok (food) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Akok_(food)"
+      }
+    ]
+  },
+  {
+    "id": "cek-mek-molek",
+    "nameLocal": "Cek mek molek",
+    "nameEn": "Sweet potato fritter",
+    "altNames": [],
+    "category": "sweet",
+    "dishType": "fried",
+    "state": "Kelantan",
+    "originNote": "Malay snack of Kelantan and Terengganu.",
+    "ingredients": [
+      "sweet potato",
+      "flour",
+      "sugar"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Oval fritters of mashed sweet potato dough with a sugar filling; a Kelantan and Terengganu snack."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "puding-diraja",
+    "nameLocal": "Puding diraja",
+    "nameEn": "Royal pudding",
+    "altNames": [
+      "royal pudding"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "Pahang",
+    "originNote": "Created for the Pahang royal family.",
+    "ingredients": [
+      "pisang lemak manis bananas",
+      "evaporated milk",
+      "prunes",
+      "candied cherries",
+      "cashew nuts",
+      "jala emas"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-dairy",
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Pahang royal dessert of bananas, prunes, cherries and cashews with jala emas and a cold milk sauce."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      },
+      {
+        "title": "Puding diraja – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Puding_diraja"
+      }
+    ]
+  },
+  {
+    "id": "leng-chee-kang",
+    "nameLocal": "Leng chee kang",
+    "nameEn": "Lotus seed sweet soup",
+    "altNames": [
+      "lai chi kang"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "state": "nationwide",
+    "originNote": "Malaysian Chinese tong sui.",
+    "ingredients": [
+      "lotus seeds",
+      "longan",
+      "sweet syrup"
+    ],
+    "taste": [
+      "sweet",
+      "light",
+      "fresh"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": null,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Chilled sweet soup of lotus seeds, longan and assorted cooked ingredients; often misnamed lai chi kang."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "rempeyek",
+    "nameLocal": "Rempeyek",
+    "nameEn": "Crispy peanut cracker",
+    "altNames": [
+      "peyek"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Javanese-origin cracker popular in Malaysia.",
+    "ingredients": [
+      "rice flour",
+      "peanuts",
+      "spices"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "nutty"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-peanut"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Lacy deep-fried rice-flour cracker studded with peanuts or anchovies; popular across Malaysia."
+    },
+    "sources": [
+      {
+        "title": "Rempeyek – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rempeyek"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kerepek-ubi",
+    "nameLocal": "Kerepek ubi",
+    "nameEn": "Tapioca chips",
+    "altNames": [
+      "kerepek ubi kayu"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Malaysian snack, also listed among Malaysian Indian snacks.",
+    "ingredients": [
+      "cassava",
+      "oil",
+      "salt or chilli"
+    ],
+    "taste": [
+      "salty",
+      "crunchy",
+      "spicy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Thin deep-fried cassava chips, salted or spiced with chilli."
+    },
+    "sources": [
+      {
+        "title": "Tapioca chips – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tapioca_chips"
+      },
+      {
+        "title": "Malaysian Indian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine"
+      }
+    ]
+  }
+]
