@@ -90,3 +90,50 @@ body {
   box-shadow: inset 8px 0 0 rgba(0,0,0,.22), 0 24px 44px -18px rgba(60,10,20,.6);
 }
 @keyframes fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+/* D179 — Appearance: Dark and Neon ------------------------------------------------------------
+   The shell and <html> carry the colour variables (app-shell applyTheme). In Dark/Neon the shell's own inline
+   (light) variables give way to <html>'s, which the early script paints before React loads — no cream flash. */
+html[data-appearance="dark"] [data-shell], html[data-appearance="neon"] [data-shell] {
+  --ivory: inherit !important; --ivory-deep: inherit !important; --paper: inherit !important; --sea: inherit !important;
+  --charcoal: inherit !important; --muted: inherit !important; --line: inherit !important;
+  --forest: inherit !important; --forest-soft: inherit !important; --sage: inherit !important; --sage-soft: inherit !important;
+  --terracotta: inherit !important; --terracotta-soft: inherit !important; --ochre: inherit !important;
+}
+html[data-appearance="dark"], html[data-appearance="neon"] { color-scheme: dark; }
+/* The map's raster/vector tiles are light: darken them (markers and controls are HTML and keep their colours). */
+html[data-appearance="dark"] .maplibregl-canvas { filter: invert(.9) hue-rotate(180deg) saturate(.55) brightness(.95); }
+html[data-appearance="neon"] .maplibregl-canvas { filter: invert(.95) hue-rotate(180deg) saturate(.35) brightness(.8) contrast(1.1); }
+html[data-appearance="dark"] .maplibregl-ctrl-attrib, html[data-appearance="neon"] .maplibregl-ctrl-attrib { background: rgba(20,22,21,.8) !important; color: #c9ccc4; }
+html[data-appearance="dark"] .maplibregl-ctrl-attrib a, html[data-appearance="neon"] .maplibregl-ctrl-attrib a { color: #e6e3da; }
+html[data-appearance="dark"] .maplibregl-ctrl-group, html[data-appearance="neon"] .maplibregl-ctrl-group { background: var(--paper); }
+html[data-appearance="dark"] .maplibregl-ctrl-group button .maplibregl-ctrl-icon, html[data-appearance="neon"] .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(1); }
+/* Passport stamps are printed with "multiply", which vanishes on dark paper. */
+html[data-appearance="dark"] .stamp-ink, html[data-appearance="neon"] .stamp-ink { mix-blend-mode: normal; }
+/* Neon: one soft glow on the accent outlines that matter (cards keep plain edges; text never glows). */
+html[data-appearance="neon"] .neon-glow { box-shadow: 0 0 0 1px color-mix(in srgb, var(--neon) 55%, transparent), 0 0 18px color-mix(in srgb, var(--neon) 28%, transparent); }
+html[data-appearance="neon"] .paper-grain { background-image: none; }
+
+/* D179 — rimless phone menus (like Inspo): no bar, no rim; icons sit on a soft fade of the page colour. */
+.rimless-fade-b { background: linear-gradient(to bottom, color-mix(in srgb, var(--ivory) 0%, transparent), color-mix(in srgb, var(--ivory) 92%, transparent) 55%); }
+.rimless-fade-t { background: linear-gradient(to top, color-mix(in srgb, var(--ivory) 0%, transparent), color-mix(in srgb, var(--ivory) 90%, transparent) 60%); }
+.rimless-halo { filter: drop-shadow(0 0 2px color-mix(in srgb, var(--ivory) 95%, transparent)) drop-shadow(0 0 1px var(--ivory)); }
+
+/* D179 — hard-coded notice/warning colours made readable on Dark and Neon paper. */
+html[data-appearance="dark"] .text-\[\#8a3f26\], html[data-appearance="neon"] .text-\[\#8a3f26\] { color: #f0a98f; }
+html[data-appearance="dark"] .text-\[\#5f4a0f\], html[data-appearance="neon"] .text-\[\#5f4a0f\] { color: #e9cf7a; }
+html[data-appearance="dark"] .bg-\[\#fff1c2\], html[data-appearance="neon"] .bg-\[\#fff1c2\] { background-color: #3a3216; }
+html[data-appearance="dark"] .bg-\[\#fbf3d9\], html[data-appearance="neon"] .bg-\[\#fbf3d9\] { background-color: #2f2a17; }
+html[data-appearance="dark"] .bg-\[\#f6e3dc\], html[data-appearance="neon"] .bg-\[\#f6e3dc\] { background-color: #3a2620; }
+html[data-appearance="dark"] .border-\[\#e9d9a6\], html[data-appearance="neon"] .border-\[\#e9d9a6\] { border-color: #6b5a2a; }
+html[data-appearance="dark"] .text-\[\#8a6420\], html[data-appearance="neon"] .text-\[\#8a6420\] { color: #e2b765; }
+html[data-appearance="dark"] .text-\[\#7a2e1f\], html[data-appearance="neon"] .text-\[\#7a2e1f\] { color: #f0a08a; }
+html[data-appearance="dark"] .text-\[\#6E5A45\], html[data-appearance="neon"] .text-\[\#6E5A45\] { color: #cdb79f; }
+html[data-appearance="dark"] .text-\[\#4B3E33\], html[data-appearance="neon"] .text-\[\#4B3E33\] { color: #d9cbbb; }
+html[data-appearance="dark"] .border-\[\#8C7346\], html[data-appearance="neon"] .border-\[\#8C7346\] { border-color: #b39a6a; }
+html[data-appearance="dark"] .bg-\[\#fde8e4\], html[data-appearance="neon"] .bg-\[\#fde8e4\] { background-color: #3d2420; }
+html[data-appearance="dark"] .text-\[\#6b4e00\], html[data-appearance="neon"] .text-\[\#6b4e00\] { color: #e9c766; }
+html[data-appearance="dark"] .text-\[\#a04a2e\], html[data-appearance="neon"] .text-\[\#a04a2e\] { color: #f0a98f; }
+html[data-appearance="dark"] .text-\[\#7A2333\], html[data-appearance="neon"] .text-\[\#7A2333\] { color: #f09aa8; }
+/* Phones: the header has no bar or rim — a soft fade of the page colour (desktop keeps its bar). */
+@media (max-width: 1023.98px) { .rimless-header { background: linear-gradient(to bottom, color-mix(in srgb, var(--ivory) 94%, transparent) 55%, color-mix(in srgb, var(--ivory) 0%, transparent)); } }

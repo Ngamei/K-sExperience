@@ -9,7 +9,7 @@ import { DISH_COUNT } from "../e2e/helpers";
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const stubCommons = (page: Page) => page.route(/wikimedia\.org/, (r) => r.fulfill({ status: 200, contentType: "image/png", body: PNG }));
 const navTexts = (page: Page, isMobile: boolean) =>
-  isMobile ? page.locator('[aria-label="Main mobile"] a').allInnerTexts() : page.getByRole("navigation", { name: "Main" }).getByRole("link").evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D126: full names (laptop widths show short labels) */;
+  isMobile ? page.locator('[aria-label="Main mobile"] a').evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D179: icon-only, named for screen readers */ : page.getByRole("navigation", { name: "Main" }).getByRole("link").evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D126: full names (laptop widths show short labels) */;
 const FOOD = { desktop: ["Food Map", "Inspo", "Nearby", "Food Passport", "Saved"], mobile: ["Explore", "Inspo", "Nearby", "Passport"] };
 const COFFEE = { desktop: ["Café Map", "Nearby", "Coffee Passport", "Saved"], mobile: ["Explore", "Nearby", "Passport"] };
 

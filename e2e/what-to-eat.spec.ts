@@ -522,7 +522,7 @@ test.describe("mobile navigation (D153: no Discover or Catalogue in the menu)", 
   test("Food: four tabs (D154: no Eat today), no Map | Discover switch; Discover and Catalogue deep links keep working", async ({ page, isMobile }) => {
     test.skip(!isMobile, "mobile bottom bar");
     await page.goto("/");
-    await expect(page.locator('[aria-label="Main mobile"] a')).toHaveText(["Explore", "Inspo", "Nearby", "Passport"]);
+    expect(await page.locator('[aria-label="Main mobile"] a').evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D179: icon-only, named for screen readers */).toEqual(["Explore", "Inspo", "Nearby", "Passport"]);
     await expect(page.getByTestId("explore-switch")).toHaveCount(0);
     await page.goto("/discover/"); // direct deep link still works
     await expect(page.getByTestId("tab-map")).toHaveAttribute("aria-current", "page");
