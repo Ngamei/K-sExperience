@@ -9,7 +9,7 @@ export const MEAT_FISH_TAGS = ["contains-pork", "contains-beef", "contains-poult
 
 /**
  * Dietary preference filters (a preference may exclude several tags). Vegetarian and vegan are STRICT (PO 2026-12-02,
- * D170): a dish is shown only when it is vegetarian/vegan as normally served — never a meat dish that merely has a
+ * D171): a dish is shown only when it is vegetarian/vegan as normally served — never a meat dish that merely has a
  * common vegetarian version — and the exclude list guards against a dish carrying a contradicting tag.
  */
 export const DIET_PREFS = {

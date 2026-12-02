@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import type { Dish } from "@/lib/data/schema";
 
 /**
- * D170 (PO 2026-12-02): vegetarian and vegan must never contain anything against their standard. The filters trust the
+ * D171 (PO 2026-12-02): vegetarian and vegan must never contain anything against their standard. The filters trust the
  * dietary tags, so the tags themselves are checked against each dish's ingredient list here: a dish tagged vegetarian
  * or vegan that lists an animal ingredient fails the build until the data is corrected.
  */
@@ -14,7 +14,7 @@ const PLANT = /(?<!\p{L})(mock|plant[- ]based|vegetarian|vegan|chay|coconut|soy|
 
 const offending = (d: Dish, rx: RegExp) => d.ingredients.filter((i) => rx.test(i) && !PLANT.test(i));
 
-describe("dietary tags agree with ingredients (D170)", () => {
+describe("dietary tags agree with ingredients (D171)", () => {
   it("no vegetarian or vegan dish lists meat, fish or seafood", () => {
     const bad = dishes.filter((d) => d.dietary.includes("vegetarian") || d.dietary.includes("vegan"))
       .map((d) => ({ id: d.id, found: offending(d, FLESH) })).filter((x) => x.found.length);
