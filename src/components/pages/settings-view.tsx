@@ -8,6 +8,7 @@ import { useT } from "@/lib/i18n/use-t";
 import { settingsDict } from "@/lib/i18n/settings-dict";
 import { useUser } from "@/lib/store/user";
 import { Badge } from "@/components/ui/badge";
+import { APPEARANCES, NEON_COLOURS, NEON_ORDER, type Appearance } from "@/lib/appearance";
 import { Chip } from "@/components/ui/chip";
 import { AccountCard } from "@/components/auth/account-card";
 import { useAuth } from "@/components/shell/auth-provider";
@@ -129,7 +130,7 @@ export function SettingsView() {
           </span>
         </SettingsBlock>
         <SettingsRow icon={Bell} title={s.notifications} subtitle={s.notificationsSub} soon soonLabel={s.soon} testId="settings-notifications" />
-        <SettingsRow icon={Palette} title={s.appearance} subtitle={s.appearanceSub} soon soonLabel={s.soon} testId="settings-appearance" />
+        <AppearancePicker />
       </SettingsSection>
 
       <SettingsSection title={s.help} id="help-information">
@@ -171,5 +172,59 @@ function MembershipCard() {
       </span>
       <span className="hidden rounded-full border border-line bg-paper px-3 py-1.5 text-sm sm:inline">{s.viewPlans}</span>
     </Link>
+  );
+}
+
+/** D177: Light · Dark · Neon in one row; Neon adds its colour family (one hue each, never mixed pairs). */
+const PREVIEW: Record<Appearance, string> = {
+  light: "linear-gradient(160deg, #f8f5ee 55%, #dfe6da 55%)",
+  dark: "linear-gradient(160deg, #161917 55%, #2b332e 55%)",
+  neon: "linear-gradient(160deg, #07070d 55%, #12121e 55%)",
+};
+function AppearancePicker() {
+  const { locale } = useT();
+  const s = settingsDict(locale);
+  const appearance = useUser((st) => st.appearance) ?? "light";
+  const neon = useUser((st) => st.neon) ?? "aqua";
+  const setAppearance = useUser((st) => st.setAppearance);
+  const setNeon = useUser((st) => st.setNeon);
+  return (
+    <SettingsBlock id="settings-appearance" className="space-y-3">
+      <span className="flex items-center gap-3">
+        <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-sage-soft text-forest"><Palette className="size-[18px]" aria-hidden /></span>
+        <span className="flex-1 font-medium">{s.appearance}</span>
+      </span>
+      <div role="radiogroup" aria-label={s.appearance} className="grid grid-cols-3 gap-2.5">
+        {APPEARANCES.map((a) => {
+          const on = appearance === a;
+          return (
+            <button key={a} type="button" role="radio" aria-checked={on} onClick={() => setAppearance(a)} data-testid={`appearance-${a}`}
+              className={cn("flex flex-col items-center gap-2 rounded-2xl bg-paper p-2 pb-2.5 transition-shadow", on ? "font-semibold text-forest ring-2 ring-forest neon-glow" : "text-charcoal ring-1 ring-line hover:ring-forest/50")}>
+              <span className="relative h-14 w-full overflow-hidden rounded-xl ring-1 ring-black/10" style={{ background: PREVIEW[a] }} aria-hidden>
+                {a === "neon" && <span className="absolute inset-x-3 bottom-2.5 h-1 rounded-full" style={{ background: NEON_COLOURS[neon].accent, boxShadow: `0 0 8px ${NEON_COLOURS[neon].accent}` }} />}
+              </span>
+              <span className="text-sm">{s[a]}</span>
+            </button>
+          );
+        })}
+      </div>
+      {appearance === "neon" && (
+        <div className="space-y-2" data-testid="neon-colours">
+          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">{s.neonColour} · {loc(NEON_COLOURS[neon].name, locale)}</p>
+          <div className="grid grid-cols-3 gap-2 sm:grid-cols-6">
+            {NEON_ORDER.map((n) => {
+              const c = NEON_COLOURS[n];
+              const on = neon === n;
+              return (
+                <button key={n} type="button" aria-pressed={on} onClick={() => setNeon(n)} data-testid={`neon-${n}`} className="flex flex-col items-center gap-1.5 py-1 text-xs text-charcoal">
+                  <span className="size-10 rounded-full" style={{ background: `linear-gradient(135deg, ${c.accent} 50%, ${c.tint} 50%)`, boxShadow: on ? `0 0 0 2px var(--ivory), 0 0 0 4px ${c.accent}, 0 0 14px ${c.accent}` : "0 0 0 1px rgba(255,255,255,.2)" }} aria-hidden />
+                  <span className={on ? "font-semibold" : undefined}>{loc(c.name, locale)}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+    </SettingsBlock>
   );
 }

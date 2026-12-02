@@ -9,6 +9,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { ArrowLeft, BadgeCheck, Bookmark, Images, Check, Clock, ExternalLink, Globe, Lock, MapPin, Navigation, Phone, Store, TriangleAlert } from "lucide-react";
 import { loc, themeVars } from "@/experiences/registry";
+import { useUser } from "@/lib/store/user";
 import { BUSINESS_TYPE_DEFS, formatVnd, priceAccess, type BusinessProfileModel, type BusinessTypeDef, type ProfileOffering } from "@/lib/business/profile";
 import { businessDict, type BusinessStrings } from "@/lib/i18n/business-dict";
 import { isOpenAt } from "@/lib/food/hours";
@@ -215,8 +216,10 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
   const def = BUSINESS_TYPE_DEFS[m.type];
   const open = isOpenAt(m.hours, new Date());
   const action = "h-11 justify-center rounded-xl";
+  const appearance = useUser((st) => st.appearance) ?? "light"; // D177
+  const neon = useUser((st) => st.neon) ?? "aqua";
   return (
-    <article className="mx-auto max-w-4xl space-y-5 px-4 py-6 md:px-6 md:py-10" style={themeVars(def.experience) as React.CSSProperties} data-testid={testid} data-business-type={m.type}>
+    <article className="mx-auto max-w-4xl space-y-5 px-4 py-6 md:px-6 md:py-10" style={themeVars(def.experience, appearance, neon) as React.CSSProperties} data-testid={testid} data-business-type={m.type}>
       <Link href={back.href} className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-forest"><ArrowLeft className="size-4" /> {back.label}</Link>
       {previewing && (
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-forest px-4 py-2.5 text-sm text-paper" data-testid="owner-preview-bar">
