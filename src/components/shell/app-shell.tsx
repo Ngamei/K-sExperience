@@ -69,7 +69,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className={cn("flex flex-col bg-ivory", fullBleed ? "h-dvh" : "min-h-dvh")} style={vars as React.CSSProperties} data-experience={exp.id} data-shell="">
-      <header className={cn("top-0 z-40 rimless-header lg:sticky lg:border-b lg:border-line/70 lg:bg-ivory/90 lg:backdrop-blur", fullBleed ? "max-lg:absolute max-lg:inset-x-0" : "sticky")} data-testid="app-header">
+      {/* D179: rimless on phones (no bar or border, a soft fade); it stays in the flow so it never covers the map's own controls. */}
+      <header className="rimless-header sticky top-0 z-40 lg:border-b lg:border-line/70 lg:bg-ivory/90 lg:backdrop-blur" data-testid="app-header">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-4 px-4 md:h-16 md:px-6">
           <Link href={exp.routes.map} className="flex shrink-0 items-baseline gap-2 whitespace-nowrap" aria-label="K's Experience home">
             <Wordmark />
