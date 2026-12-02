@@ -441,5 +441,68 @@
 }
 ],
 "Hoy Tod Chaw Lae, Bangkok": [],
-"หอยทอดชาวเล, Bangkok": []
+"หอยทอดชาวเล, Bangkok": [],
+"25 Soi Sukhumvit 55 (Thong Lo), Khlong Tan Nuea, Watthana, Bangkok": [],
+"Soi Sukhumvit 55 (Thong Lo), Khlong Tan Nuea, Watthana, Bangkok": [
+{
+"lon": 100.5816777,
+"lat": 13.7306926,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "MUU Bangkok, Small Luxury Hotels of the World",
+"osm": "https://www.openstreetmap.org/node/12339892701"
+},
+{
+"lon": 100.5822908,
+"lat": 13.7335349,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "Kurasu Bangkok Stand",
+"osm": "https://www.openstreetmap.org/node/10685524661"
+},
+{
+"lon": 100.5813645,
+"lat": 13.7307973,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Joke Bangkok",
+"osm": "https://www.openstreetmap.org/node/5176508621"
+}
+],
+"Charoen Saeng Silom, Bangkok": [
+{
+"lon": 100.5169096,
+"lat": 13.72279,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "เจริญแสงสีลม",
+"osm": "https://www.openstreetmap.org/way/1232066255"
+}
+],
+"เจริญแสง สีลม, Bangkok": [
+{
+"lon": 100.5169096,
+"lat": 13.72279,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "เจริญแสงสีลม",
+"osm": "https://www.openstreetmap.org/way/1232066255"
+}
+],
+"492/6 Soi Charoen Krung 49, Suriyawong, Bang Rak, Bangkok": [
+{
+"lon": 100.5172213,
+"lat": 13.7232564,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเจริญกรุง 49",
+"osm": "https://www.openstreetmap.org/way/156241541"
+}
+]
 }
