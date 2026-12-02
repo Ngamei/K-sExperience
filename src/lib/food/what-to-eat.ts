@@ -373,7 +373,7 @@ function diverse(sorted: Recommendation[], n: number, skip = new Set<string>()) 
 }
 
 export function rankAll(dishes: Dish[], f: WhatToEatFilters, ctx: WteContext) {
-  // D176: drinks (coffee, tea) are part of Food but not meal suggestions.
+  // D179: drinks (coffee, tea) are part of Food but not meal suggestions.
   return dishes.filter((d) => d.category !== "drink").map((d) => evaluate(d, f, ctx)).filter((x): x is Recommendation => x !== null)
     .sort((a, b) => b.score - a.score || a.dish.nameVi.localeCompare(b.dish.nameVi, "vi"));
 }

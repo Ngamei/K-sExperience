@@ -43,7 +43,7 @@ test("saved dishes, tried dishes and passport progress", async ({ page }) => {
   await expect(visible(page, "result-count")).toHaveText(`1 of ${DISH_COUNT} dishes`);
 });
 
-test("dish pages (incl. D176 drinks) and every listed module's item pages have a Share button that copies the link", async ({ page, context }) => {
+test("dish pages (incl. D179 drinks) and every listed module's item pages have a Share button that copies the link", async ({ page, context }) => {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
   await page.addInitScript(() => { Object.defineProperty(navigator, "share", { value: undefined, configurable: true }); });
   await page.goto("/dishes/mi-quang/");
@@ -51,7 +51,7 @@ test("dish pages (incl. D176 drinks) and every listed module's item pages have a
   await expect(share).toBeVisible();
   await share.click();
   await expect(share).toContainText(/Link copied|Đã sao chép liên kết/);
-  // D176: coffee drinks are Food dishes now.
+  // D179: coffee drinks are Food dishes now.
   await page.goto("/dishes/ca-phe-sua-da/");
   await expect(page.getByTestId("share-dish")).toBeVisible();
   for (const [m, id] of [["bars", "espresso-martini"], ["spa", "goi-dau-duong-sinh"], ["beauty", "nails-manicure"], ["shopping", "ao-dai"], ["sport", "pickleball-court-rental"]]) {

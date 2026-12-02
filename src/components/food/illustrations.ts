@@ -29,7 +29,7 @@ const ART: Record<string, string> = {
   fried: `<ellipse cx="32" cy="42" rx="26" ry="10" fill="#FBF7EE" ${W}/><path d="M10 40c0-12 10-20 22-20s22 8 22 20c-8 4-36 4-44 0z" fill="#E9B44C" ${W}/><path d="M18 34c3-2 6 2 9 0M32 30c3-2 6 2 9 0M38 36c2-1 4 1 6 0" fill="none" stroke="#B66B50" stroke-width="2.2" stroke-linecap="round"/><path d="M22 38l3-6" stroke="#9DB596" stroke-width="3" stroke-linecap="round"/>`,
   cured: `<path d="M14 22h36v28H14z" fill="#9DB596" ${W}/><path d="M14 22l18 12 18-12M14 50l18-12 18 12" fill="none" ${W} opacity=".7"/><rect x="26" y="30" width="12" height="12" rx="2" fill="#D79D86" ${W}/><path d="M32 22v-8M28 14h8" ${W}/>`,
   seafood: `<path d="M12 44c0-14 10-24 20-24s20 10 20 24z" fill="#F0D2B8" ${W}/><path d="M32 20v24M22 26l4 18M42 26l-4 18M14 36l12 8M50 36l-12 8" fill="none" ${W} opacity=".7"/><path d="M8 46h48" ${W}/><circle cx="50" cy="16" r="3" fill="#BAC8B5" ${W}/>`,
-  // D176: drinks — a phin glass of coffee, and a teacup with a lotus petal.
+  // D179: drinks — a phin glass of coffee, and a teacup with a lotus petal.
   coffee: steam + `<path d="M20 26h24l-3 26c0 2-2 4-4 4H27c-2 0-4-2-4-4z" fill="#FFFDF8" ${W}/><path d="M21.3 36h21.4l-1.8 16c0 1.6-1.4 2.6-3 2.6H26c-1.6 0-3-1-3-2.6z" fill="#7A4B2E"/><path d="M21.6 32h20.8l-.5 4H22.1z" fill="#E8D3B5"/><rect x="22" y="18" width="20" height="8" rx="1.5" fill="#B9BCB4" ${W}/><path d="M18 26h28" ${W}/>`,
   tea: steam + `<path d="M12 30h36c0 12-8 20-18 20s-18-8-18-20z" fill="#FFFDF8" ${W}/><path d="M48 34c6 0 6 8 0 8" fill="none" ${W}/><ellipse cx="30" cy="31" rx="15" ry="2.5" fill="#C9A85C"/><path d="M26 30c2-4 6-5 8-4-1 3-4 5-8 4z" fill="#E8A5A0" ${W}/><path d="M8 54h44" ${W}/>`,
   // D178: a beer mug with foam.
