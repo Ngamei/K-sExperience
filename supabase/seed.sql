@@ -5216,43 +5216,33 @@ insert into experience_items (id, experience_id, name_vi, name_en, alt_names, ca
 on conflict (id) do update set name_vi = excluded.name_vi, name_en = excluded.name_en, alt_names = excluded.alt_names, category = excluded.category, attributes = excluded.attributes, description_vi = excluded.description_vi, description_en = excluded.description_en, photos = excluded.photos, sources = excluded.sources, verification_status = excluded.verification_status, dataset = excluded.dataset;
 
 insert into restaurants (id, name, is_sample, address, neighbourhood, location, coordinate_precision, google_maps_url, closure, highlights, venue_type, price_range, opening_hours, contact, delivery_links, last_verified, attributes) values
-('cong-caphe-ly-tu-trong', 'Cộng Cà Phê (Lý Tự Trọng)', false, '26 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh', 'Phường Sài Gòn', extensions.st_setsrid(extensions.st_makepoint(106.701026, 10.778168), 4326)::extensions.geography, 'exact', 'https://www.google.com/maps/search/?api=1&query=C%E1%BB%99ng%20C%C3%A0%20Ph%C3%AA%2C%2026%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh', null, '{}'::text[], 'café', null, null, null, '[]'::jsonb, '2026-11-27', '{}'::jsonb),
-('okkio-caffe-le-loi', 'Okkio Caffe (Lê Lợi)', false, '122 Lê Lợi, Quận 1, TP. Hồ Chí Minh', 'Phường Bến Thành', extensions.st_setsrid(extensions.st_makepoint(106.698948, 10.772524), 4326)::extensions.geography, 'exact', 'https://www.google.com/maps/search/?api=1&query=Okkio%20Caffe%2C%20122%20L%C3%AA%20L%E1%BB%A3i%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh', null, '{}'::text[], 'café', null, null, null, '[]'::jsonb, '2026-11-27', '{}'::jsonb),
 ('the-workshop-coffee', 'The Workshop Coffee', false, '27 Ngô Đức Kế, Quận 1, TP. Hồ Chí Minh', 'Phường Sài Gòn', extensions.st_setsrid(extensions.st_makepoint(106.705539, 10.773406), 4326)::extensions.geography, 'exact', 'https://www.google.com/maps/search/?api=1&query=The%20Workshop%20Coffee%2C%2027%20Ng%C3%B4%20%C4%90%E1%BB%A9c%20K%E1%BA%BF%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh', null, '{}'::text[], 'café', null, null, null, '[]'::jsonb, '2026-11-27', '{"cafeTypes":["specialty","working"]}'::jsonb),
-('goc-ha-noi-nguyen-van-thu', 'Góc Hà Nội', false, '102 Nguyễn Văn Thủ, Quận 1, TP. Hồ Chí Minh', 'Phường Tân Định', extensions.st_setsrid(extensions.st_makepoint(106.701032, 10.792089), 4326)::extensions.geography, 'street', 'https://www.google.com/maps/search/?api=1&query=G%C3%B3c%20H%C3%A0%20N%E1%BB%99i%2C%20102%20Nguy%E1%BB%85n%20V%C4%83n%20Th%E1%BB%A7%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh', null, '{}'::text[], 'café', null, null, null, '[]'::jsonb, '2026-11-27', '{}'::jsonb),
 ('japanit-matcha-tran-hung-dao', 'Japanit Matcha & Coffee (Trần Hưng Đạo)', false, '130 Trần Hưng Đạo, Quận 1, TP. Hồ Chí Minh', 'Phường Cầu Ông Lãnh', extensions.st_setsrid(extensions.st_makepoint(106.693386, 10.76566), 4326)::extensions.geography, 'street', 'https://www.google.com/maps/search/?api=1&query=Japanit%20Matcha%20%26%20Coffee%2C%20130%20Tr%E1%BA%A7n%20H%C6%B0ng%20%C4%90%E1%BA%A1o%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh', null, '{}'::text[], 'café', null, null, null, '[]'::jsonb, '2026-11-27', '{"cafeTypes":["concept"]}'::jsonb),
-('tra-viet-hai-trieu', 'Trà Việt — Tea Experience & Boutique', false, '19 Hải Triều, Quận 1, TP. Hồ Chí Minh', 'Phường Sài Gòn', extensions.st_setsrid(extensions.st_makepoint(106.704876, 10.771668), 4326)::extensions.geography, 'street', 'https://www.google.com/maps/search/?api=1&query=Tr%C3%A0%20Vi%E1%BB%87t%20%E2%80%94%20Tea%20Experience%20%26%20Boutique%2C%2019%20H%E1%BA%A3i%20Tri%E1%BB%81u%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh', null, '{}'::text[], 'tea house', null, null, null, '[]'::jsonb, '2026-11-27', '{"cafeTypes":["traditional"]}'::jsonb),
-('ong-chu-cuoi-hem-cong-quynh', 'Ông Chú Cuội Hẻm', false, '117/28A Cống Quỳnh, Quận 1, TP. Hồ Chí Minh', 'Phường Cầu Ông Lãnh', extensions.st_setsrid(extensions.st_makepoint(106.689818, 10.765738), 4326)::extensions.geography, 'street', 'https://maps.app.goo.gl/g7jBZwhJoZGJh3148', '{"status":"permanently-closed","reportedOn":"2026-11-28","source":"Google Maps listing shows \"Permanently closed\" (https://maps.app.goo.gl/g7jBZwhJoZGJh3148); checked by the PO''s operator"}'::jsonb, '{}'::text[], 'café', null, null, null, '[]'::jsonb, '2026-11-28', '{"cafeTypes":["traditional"]}'::jsonb),
-('runam-bistro-dong-khoi', 'Runam Bistro (Đồng Khởi)', false, '2-4-6 Đồng Khởi, Quận 1, TP. Hồ Chí Minh', 'Phường Sài Gòn', extensions.st_setsrid(extensions.st_makepoint(106.702866, 10.77624), 4326)::extensions.geography, 'street', 'https://www.google.com/maps/search/?api=1&query=Runam%20Bistro%2C%202-4-6%20%C4%90%E1%BB%93ng%20Kh%E1%BB%9Fi%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh', null, '{}'::text[], 'café', null, null, null, '[]'::jsonb, '2026-11-28', '{"cafeTypes":["concept"]}'::jsonb),
 ('anh-coffee-matcha-bar-37-thao-dien', 'Anh Coffee Matcha Bar', false, '37 Thảo Điền', 'Phường An Khánh', extensions.st_setsrid(extensions.st_makepoint(106.738253, 10.801316), 4326)::extensions.geography, 'street', 'https://www.google.com/maps/search/?api=1&query=Anh%20Coffee%20Matcha%20Bar%2C%2037%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh', null, '{}'::text[], 'café', null, null, null, '[]'::jsonb, '2026-11-28', '{"cafeTypes":["specialty"]}'::jsonb)
 on conflict (id) do update set name = excluded.name, address = excluded.address, neighbourhood = excluded.neighbourhood, location = excluded.location, coordinate_precision = excluded.coordinate_precision, google_maps_url = excluded.google_maps_url, closure = excluded.closure, highlights = excluded.highlights, venue_type = excluded.venue_type, price_range = excluded.price_range, opening_hours = excluded.opening_hours, contact = excluded.contact, delivery_links = excluded.delivery_links, last_verified = excluded.last_verified, attributes = excluded.attributes;
 
+update restaurants set attributes = '{}'::jsonb where id = 'cong-caphe-ly-tu-trong';
+
+update restaurants set attributes = '{}'::jsonb where id = 'okkio-caffe-le-loi';
+
+update restaurants set attributes = '{}'::jsonb where id = 'goc-ha-noi-nguyen-van-thu';
+
+update restaurants set attributes = '{"cafeTypes":["traditional"]}'::jsonb where id = 'tra-viet-hai-trieu';
+
+update restaurants set attributes = '{"cafeTypes":["traditional"]}'::jsonb where id = 'ong-chu-cuoi-hem-cong-quynh';
+
+update restaurants set attributes = '{"cafeTypes":["concept"]}'::jsonb where id = 'runam-bistro-dong-khoi';
+
 insert into establishment_experiences (establishment_id, experience_id) values ('cong-caphe-ly-tu-trong', 'coffee'), ('okkio-caffe-le-loi', 'coffee'), ('the-workshop-coffee', 'coffee'), ('goc-ha-noi-nguyen-van-thu', 'coffee'), ('japanit-matcha-tran-hung-dao', 'coffee'), ('tra-viet-hai-trieu', 'coffee'), ('ong-chu-cuoi-hem-cong-quynh', 'coffee'), ('runam-bistro-dong-khoi', 'coffee'), ('anh-coffee-matcha-bar-37-thao-dien', 'coffee') on conflict do nothing;
 
-delete from restaurant_sources where restaurant_id in ('cong-caphe-ly-tu-trong','okkio-caffe-le-loi','the-workshop-coffee','goc-ha-noi-nguyen-van-thu','japanit-matcha-tran-hung-dao','tra-viet-hai-trieu','ong-chu-cuoi-hem-cong-quynh','runam-bistro-dong-khoi','anh-coffee-matcha-bar-37-thao-dien');
+delete from restaurant_sources where restaurant_id in ('the-workshop-coffee','japanit-matcha-tran-hung-dao','anh-coffee-matcha-bar-37-thao-dien');
 
 insert into restaurant_sources (restaurant_id, title, url, accessed, note) values
-('cong-caphe-ly-tu-trong', 'trvlogue.com', 'https://www.trvlogue.com/en/cong-caphe-ho-chi-minh-review', '2026-11-27', null),
-('cong-caphe-ly-tu-trong', 'foody.vn', 'https://www.foody.vn/ho-chi-minh/cong-ca-phe-saigon-ly-tu-trong/binh-luan', '2026-11-27', null),
-('cong-caphe-ly-tu-trong', 'OpenStreetMap / Nominatim (coordinates)', 'https://www.openstreetmap.org/', '2026-11-27', null),
-('okkio-caffe-le-loi', 'wanderingwheatleys.com', 'https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/', '2026-11-27', null),
-('okkio-caffe-le-loi', 'tablejourney.com', 'https://tablejourney.com/vietnam/ho-chi-minh-city/cafes/okkio-caffe/', '2026-11-27', null),
-('okkio-caffe-le-loi', 'OpenStreetMap / Nominatim (coordinates)', 'https://www.openstreetmap.org/', '2026-11-27', null),
 ('the-workshop-coffee', 'silverkris.singaporeair.com', 'https://silverkris.singaporeair.com/guide/vietnam/sgn/eat-ho-chi-minh-city/the-workshop-coffee/', '2026-11-27', null),
 ('the-workshop-coffee', 'freakingnomads.com', 'https://freakingnomads.com/workspace/the-workshop-coffee', '2026-11-27', null),
 ('the-workshop-coffee', 'OpenStreetMap / Nominatim (coordinates)', 'https://www.openstreetmap.org/', '2026-11-27', null),
-('goc-ha-noi-nguyen-van-thu', 'wanderingwheatleys.com', 'https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/', '2026-11-27', null),
-('goc-ha-noi-nguyen-van-thu', 'vietnamescapetours.com', 'https://www.vietnamescapetours.com/travel-blog/where-to-drink-egg-coffee-in-saigon.html', '2026-11-27', null),
-('goc-ha-noi-nguyen-van-thu', 'OpenStreetMap / Nominatim (coordinates)', 'https://www.openstreetmap.org/', '2026-11-27', null),
 ('japanit-matcha-tran-hung-dao', 'thesmartlocal.com', 'https://thesmartlocal.com/vietnam/japanit-matcha-coffee/', '2026-11-27', null),
 ('japanit-matcha-tran-hung-dao', 'OpenStreetMap / Nominatim (coordinates)', 'https://www.openstreetmap.org/', '2026-11-27', null),
-('tra-viet-hai-trieu', 'en.traviet.com', 'https://en.traviet.com/p/lotus-tea-experience/', '2026-11-27', null),
-('tra-viet-hai-trieu', 'OpenStreetMap / Nominatim (coordinates)', 'https://www.openstreetmap.org/', '2026-11-27', null),
-('ong-chu-cuoi-hem-cong-quynh', 'wanderingwheatleys.com', 'https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/', '2026-11-28', null),
-('ong-chu-cuoi-hem-cong-quynh', 'OpenStreetMap / Nominatim (coordinates)', 'https://www.openstreetmap.org/', '2026-11-28', null),
-('runam-bistro-dong-khoi', 'vietnamairlines.com', 'https://www.vietnamairlines.com/en/useful-information/travel-guide/egg-coffee-saigon', '2026-11-28', null),
-('runam-bistro-dong-khoi', 'wanderingwheatleys.com', 'https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/', '2026-11-28', null),
-('runam-bistro-dong-khoi', 'OpenStreetMap / Nominatim (coordinates)', 'https://www.openstreetmap.org/', '2026-11-28', null),
 ('anh-coffee-matcha-bar-37-thao-dien', 'matchaplaces.com', 'https://matchaplaces.com/places/plc_016b5fb361-anh-coffee-matcha-bar-wx9hk8', '2026-11-28', null),
 ('anh-coffee-matcha-bar-37-thao-dien', 'OpenStreetMap / Nominatim (coordinates)', 'https://www.openstreetmap.org/', '2026-11-28', null);
 
