@@ -1,6 +1,6 @@
 # QA report
 
-## Pilates studio editor + page — D184 (2026-12-02, branch `claude/pilates-portal`, `main` @ `52d21be` merged in)
+## Pilates studio editor + page — D184 (2026-12-02, branch `claude/pilates-portal`, `main` @ `51b8fd6` merged in)
 
 | # | Check | Result |
 | --- | --- | --- |
@@ -8,7 +8,8 @@
 | 2 | `tests/unit/partner-content.test.ts` | ✅ 14 (4 new): schema, `offerMissing` / `pageMissing` Pilates rule, `cleanContent` drops empty facts/slots, overlay carries studio/photos/videos |
 | 3 | `e2e-auth/partner-portal.spec.ts` "Pilates studio … (D184)" | ✅ desktop + mobile: Admin invites → owner accepts → editor: dropdown facts + own value, photo upload (own folder), video link (foreign host refused), + Add trial/class/package, week calendar add/remove, format rule blocks Publish until fixed, package price per session → publish → public page: trial highlighted, week grid, packages, facts ("Not published yet" for empty), video link, banner photo, 2/3 + 1/3 on desktop |
 | 4 | Screenshots (editor + public, desktop + phone) | Checked by eye; the phone calendar fits 7 columns without sideways scrolling (fixed during the run) |
-| 5 | `npm run qa` | ✅ exit 0 — typecheck · lint · **398** unit/integration · build · e2e **213** + 3 skipped · auth e2e **88** · modules e2e **74** |
+| 5 | `npm run qa` | ✅ exit 0 — typecheck · lint · **398** unit/integration · build · e2e **213** + 3 skipped · auth e2e **88** · modules e2e **74** (before the second merge) |
+| 6 | `npm run qa` after merging `main` @ `51b8fd6` (Thailand & Malaysia D183; this decision renumbered D183 → D184) | ✅ exit 0 — **408** unit/integration · e2e **227** + 3 skipped · auth e2e **88** · modules e2e **74** |
 | Not run | `npm run db:pull` (D112): this PR does not touch `data/` |
 
 ## S6-02 pin import + regenerated pilot brief — D182 (2026-12-02, branch `claude/laughing-babbage-ohmvtv` from `main` @ `6ab595d`)
