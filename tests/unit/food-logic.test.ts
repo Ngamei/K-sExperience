@@ -48,7 +48,7 @@ describe("dish filters", () => {
     const veg = filterDishes(data.dishes, { ...EMPTY_FILTERS, diet: ["vegetarian"] }, ctx);
     expect(veg.map((d) => d.id)).toContain("keo-dua-ben-tre");
   });
-  // D171 (PO 2026-12-02): "vegetarian is not supposed to have pâté, shrimp and pork" — both filters are strict.
+  // D175 (PO 2026-12-02): "vegetarian is not supposed to have pâté, shrimp and pork" — both filters are strict.
   it("dietary: vegetarian never shows meat, fish or seafood — not even dishes that only have a common vegetarian version", () => {
     const veg = filterDishes(data.dishes, { ...EMPTY_FILTERS, diet: ["vegetarian"] }, ctx);
     const ids = veg.map((d) => d.id);

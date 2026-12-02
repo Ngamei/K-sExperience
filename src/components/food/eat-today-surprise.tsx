@@ -54,7 +54,9 @@ export function EatTodaySurprise() {
   const center = (k: number, smooth: boolean) => {
     const el = track.current, c = cards.current[k];
     if (!el || !c) return;
-    el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.clientWidth) / 2, behavior: smooth ? "smooth" : "instant" });
+    // D172: phones line the card up on the left (only the next card peeks on the right); computers centre it.
+    const phone = window.matchMedia("(max-width: 639px)").matches;
+    el.scrollTo({ left: phone ? c.offsetLeft - 16 : c.offsetLeft - (el.clientWidth - c.clientWidth) / 2, behavior: smooth ? "smooth" : "instant" });
   };
   const recenter = (k: number) => {
     if (!n || (k >= n && k < 2 * n)) return;
@@ -92,8 +94,8 @@ export function EatTodaySurprise() {
   const placesOf = (d: Dish) => [...new Map((idx.linksByDish.get(d.id) ?? []).map((l) => [l.restaurantId, restaurants.find((r) => r.id === l.restaurantId)])).values()].filter(Boolean) as Restaurant[];
 
   return (
-    <section className="py-6 text-center md:py-10" data-testid="eat-today" aria-roledescription="carousel">
-      <h1 className="px-4 font-display text-3xl text-forest md:text-5xl">{L("title")}</h1>
+    <section className="py-3 text-center md:py-10" data-testid="eat-today" aria-roledescription="carousel">
+      <h1 className="px-4 font-display text-lg leading-tight text-forest md:text-4xl">{L("title")}</h1>
       {!n && (
         <>
           <p className="mx-auto mt-2 max-w-md px-4 text-muted">{L("lead")}</p>
@@ -104,10 +106,15 @@ export function EatTodaySurprise() {
       )}
 
       {n > 0 && (
-        <div className="relative mx-auto mt-5 max-w-5xl">
+        <div className="relative mx-auto mt-2 max-w-5xl sm:mt-5">
+          <p className="mb-1 flex items-center justify-center gap-3 text-xs text-muted sm:mt-2">
+            <span aria-live="polite" data-testid="eat-surprise-count">{(active % n) + 1} / {n}</span>
+            <span className="sm:hidden">· {L("swipe")}</span>
+            <button type="button" onClick={start} className="inline-flex items-center gap-1 font-medium text-forest underline-offset-2 hover:underline" data-testid="eat-surprise-shuffle"><Shuffle className="size-3.5" /> {L("shuffle")}</button>
+          </p>
           <div
             ref={track}
-            className="no-scrollbar flex snap-x snap-mandatory gap-0 overflow-x-auto px-[9%] py-4 sm:px-[calc(50%-17rem)]"
+            className="no-scrollbar flex items-start snap-x snap-mandatory gap-3 overflow-x-auto scroll-pl-4 px-4 py-2 sm:py-4 sm:gap-0 sm:scroll-pl-0 sm:px-[calc(50%-17rem)]"
             tabIndex={0}
             aria-label={L("swipe")}
             onKeyDown={(e) => { if (e.key === "ArrowRight") { e.preventDefault(); go(active + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); go(active - 1); } }}
@@ -122,11 +129,6 @@ export function EatTodaySurprise() {
             className="absolute left-2 top-[38%] hidden size-12 place-items-center rounded-full border border-line bg-paper/95 text-forest shadow-md disabled:opacity-30 sm:grid"><ChevronLeft className="size-6" /></button>
           <button type="button" onClick={() => go(active + 1)} aria-label={L("next")} data-testid="eat-surprise-next"
             className="absolute right-2 top-[38%] hidden size-12 place-items-center rounded-full border border-line bg-paper/95 text-forest shadow-md disabled:opacity-30 sm:grid"><ChevronRight className="size-6" /></button>
-          <p className="mt-2 flex items-center justify-center gap-3 text-xs text-muted">
-            <span aria-live="polite" data-testid="eat-surprise-count">{(active % n) + 1} / {n}</span>
-            <span className="sm:hidden">· {L("swipe")}</span>
-            <button type="button" onClick={start} className="inline-flex items-center gap-1 font-medium text-forest underline-offset-2 hover:underline" data-testid="eat-surprise-shuffle"><Shuffle className="size-3.5" /> {L("shuffle")}</button>
-          </p>
         </div>
       )}
     </section>
@@ -144,36 +146,37 @@ function SurpriseCard({ dish, slide, index, total, active, places, ref, L }: {
   const photo = dish.photos[0];
   return (
     <article ref={ref} data-slide={slide} data-index={index} aria-roledescription="slide" aria-label={`${index + 1} / ${total}: ${dish.nameVi}`}
-      className={cn("relative -mx-[3%] w-[82%] shrink-0 sm:-mx-8 snap-center overflow-hidden rounded-3xl border border-line/80 bg-paper text-left transition-[transform,box-shadow] duration-300 sm:w-[34rem]",
+      className={cn("relative w-[calc(100%-3rem)] shrink-0 snap-start overflow-hidden sm:-mx-8 sm:snap-center rounded-3xl border border-line/80 bg-paper text-left transition-[transform,box-shadow] duration-300 sm:w-[34rem]",
         // D161: the middle card is the big one with a deep shadow; the side cards are smaller and dimmed.
-        active ? "z-10 scale-100 shadow-[0_28px_60px_-22px_rgba(20,30,25,.55)]" : "scale-[.72] shadow-none")}
+        active ? "z-10 scale-100 shadow-[0_28px_60px_-22px_rgba(20,30,25,.55)]" : "origin-left scale-[.9] shadow-none sm:origin-center sm:scale-[.72]")}
       data-testid="eat-surprise-card" data-dish-id={dish.id} data-category={dish.category} data-active={active ? "1" : undefined}>
       {!active && <span className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-charcoal/50 to-charcoal/70 transition-opacity" aria-hidden data-testid="eat-surprise-dim" />}
-      <div className="relative aspect-[16/9] w-full bg-ivory-deep">
+      <div className="relative h-[clamp(130px,calc(100dvh-484px),340px)] w-full bg-ivory-deep sm:aspect-[4/3] sm:h-auto">
         {/* eslint-disable-next-line @next/next/no-img-element -- licensed Commons photo; static export */}
         {photo && !failed ? <img src={sized(photo.url, 960)} alt={`${dish.nameVi} — ${dish.nameEn}`} className="size-full object-cover" loading="lazy" onError={() => setFailed(true)} />
-          : <span className="grid size-full place-items-center"><DishArt type={dish.dishType} category={dish.category} size={140} /></span>}
+          : <span className="grid size-full place-items-center"><DishArt type={dish.dishType} category={dish.category} size={160} /></span>}
       </div>
-      <div className="space-y-3 p-5">
+      <div className="space-y-2 p-3.5 sm:space-y-2.5 sm:p-4">
         <div>
-          <h2 className="font-display text-3xl leading-tight" data-testid="eat-surprise-name">{dish.nameVi}</h2>
-          <p className="text-muted">{dish.nameEn} · {origin.provinceId ? provinceById.get(origin.provinceId)?.nameVi : regionById.get(origin.regionId)?.nameVi}</p>
+          <h2 className="font-display text-xl leading-tight sm:text-2xl" data-testid="eat-surprise-name">{dish.nameVi}</h2>
+          <p className="truncate text-xs text-muted">{dish.nameEn} · {origin.provinceId ? provinceById.get(origin.provinceId)?.nameVi : regionById.get(origin.regionId)?.nameVi}</p>
         </div>
-        <p className="line-clamp-3 text-[15px] leading-relaxed text-charcoal/85">{dish.description[locale]}</p>
+        <p className="line-clamp-2 text-[13px] leading-snug text-charcoal/85">{dish.description[locale]}</p>
         {places.length > 0 && (
           <div data-testid="eat-surprise-places">
-            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">{L("where")}</p>
-            <ul className="mt-1.5 space-y-1">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">{L("where")}</p>
+            <ul className="mt-1 space-y-0.5">
               {places.slice(0, 2).map((r) => (
-                <li key={r.id}><Link href={`/places/${r.id}/`} className="group flex items-start gap-1.5 text-sm"><MapPin className="mt-0.5 size-4 shrink-0 text-forest" /><span className="min-w-0"><span className="block font-medium text-forest group-hover:underline">{r.name}</span><span className="block text-xs text-muted">{r.neighbourhood}</span></span></Link></li>
+                <li key={r.id}><Link href={`/places/${r.id}/`} className="group flex items-start gap-1 text-[13px]"><MapPin className="mt-0.5 size-3.5 shrink-0 text-forest" /><span className="min-w-0"><span className="block truncate font-medium text-forest group-hover:underline">{r.name}</span><span className="block truncate text-[11px] text-muted">{r.neighbourhood}</span></span></Link></li>
               ))}
             </ul>
-            {places.length > 2 && <Link href={`/dishes/${dish.id}/#hcmc-block`} className="mt-1 inline-block text-xs text-muted underline">{L("more").replace("{n}", String(places.length - 2))}</Link>}
+            {places.length > 2 && <Link href={`/dishes/${dish.id}/#hcmc-block`} className="mt-0.5 inline-block text-[11px] text-muted underline">{L("more").replace("{n}", String(places.length - 2))}</Link>}
           </div>
         )}
-        <div className="flex flex-wrap gap-2 pt-1">
-          <Button asChild><Link href={`/dishes/${dish.id}/`} data-testid="eat-surprise-view">{L("view")} <ArrowRight /></Link></Button>
-          <TriedStampButton dishId={dish.id} regionId={primaryRegion(dish)} testid="eat-surprise-tried" />
+        {/* D173: both actions on one row */}
+        <div className="flex flex-nowrap items-center gap-2 pt-0.5">
+          <Button asChild size="sm" className="h-9 shrink-0"><Link href={`/dishes/${dish.id}/`} data-testid="eat-surprise-view">{L("view")} <ArrowRight /></Link></Button>
+          <TriedStampButton dishId={dish.id} regionId={primaryRegion(dish)} testid="eat-surprise-tried" compact className="shrink-0" />
         </div>
       </div>
     </article>

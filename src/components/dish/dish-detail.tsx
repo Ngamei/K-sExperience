@@ -20,6 +20,7 @@ import { videosForDish } from "@/lib/media/videos";
 import { DetailBlock, OfferingsSection } from "@/components/engine/detail";
 import { venueCardImage } from "@/lib/food/venue-photo";
 import { MyNotes } from "./my-notes";
+import { VegBadge, useVegLevels } from "@/components/food/veg-badge";
 import { TriedStampButton } from "@/components/passport/tried-stamp-button";
 import { DishStamp, primaryRegion } from "@/components/passport/stamps";
 import { CategoryBadge } from "@/components/food/badges";
@@ -43,6 +44,7 @@ function VenueRow({ l, dish: d, restaurant: r }: { l: DishRestaurantLink; dish: 
       image={venueCardImage(d, l)}
       itemName={d.nameVi}
       fallback={<DishArt type={d.dishType} category={d.category} size={52} />}
+      badge={<VegBadge level={useVegLevels().get(r.id)} />}
     />
   );
 }

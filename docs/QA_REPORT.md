@@ -1,6 +1,6 @@
 # QA report
 
-## D172 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
+## D176 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
 
 | Check | Result |
 | --- | --- |
@@ -15,7 +15,7 @@ CI `e2e (main)` failed intermittently on `passport.spec.ts:33` (also on `main` a
 
 Follow-up: the new layout-shift test still failed once on CI (`36c57d2`), so the hold no longer listens to `pointerleave` at all: it ends only on release, cancel, or a real pointer move of more than 12 px (pointer still captured). New e2e: sliding the pointer away keeps the stamp. Passport hold tests `--repeat-each 4`: 32/32 ✓; `npm run qa`: exit 0 (e2e 196 ✓).
 
-## D171 strict vegetarian / vegan filters (2026-12-02, branch `ccr-c7f17011-pwjj0v`, PR #57)
+## D175 strict vegetarian / vegan filters (2026-12-02, branch `ccr-c7f17011-pwjj0v`, PR #57)
 
 | Check | Result |
 | --- | --- |

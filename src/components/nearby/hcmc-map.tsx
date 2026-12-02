@@ -151,7 +151,7 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
       const offs = fanOffsets(g.venues.length, 62);
       g.venues.forEach((v, i) => single(v, g.coordinates, offs[i]));
     };
-    // D172: zoomed out, pins that would overlap on screen merge into one cluster (count + up to 3 photos); tapping it
+    // D176: zoomed out, pins that would overlap on screen merge into one cluster (count + up to 3 photos); tapping it
     // zooms in until they separate. From CLUSTER_MAX_ZOOM + 1 every place has its own pin again. The group holding
     // the selected place is never clustered.
     const groups = groupSharedPins(venues);

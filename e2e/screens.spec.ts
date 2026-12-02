@@ -101,7 +101,7 @@ test("Nearby: tapping a pin opens that place's card in the list, with View, Maps
   await expect(page.locator('[data-testid="venue-marker"][data-selected="1"]')).toHaveAttribute("data-id", nextId!);
 });
 
-test("Nearby: zoomed out, overlapping pins merge into a cluster; tapping it zooms in until places separate (D172)", async ({ page }) => {
+test("Nearby: zoomed out, overlapping pins merge into a cluster; tapping it zooms in until places separate (D176)", async ({ page }) => {
   await page.goto("/nearby/");
   await page.getByTestId("nearby-km-all").click(); // whole city: hundreds of places
   const cluster = page.getByTestId("venue-cluster").first();
@@ -118,7 +118,7 @@ test("Nearby: zoomed out, overlapping pins merge into a cluster; tapping it zoom
 test("Nearby: street-level places that share a point each get their own pin (D119)", async ({ page }) => {
   await page.goto("/nearby/");
   await page.getByTestId("nearby-km-all").click();
-  // Zoomed out they sit in a cluster (D172); choosing the place from the list shows its own pin and its neighbours'.
+  // Zoomed out they sit in a cluster (D176); choosing the place from the list shows its own pin and its neighbours'.
   await page.locator('[data-venue-id="diem-tam-134-144-ky-con"] [data-testid="venue-card"]').click();
   await expect(page.locator('[data-testid="venue-marker"][data-id="diem-tam-134-144-ky-con"]')).toBeAttached();
   await expect(page.locator('[data-testid="venue-marker"][data-id="diem-tam-134-144-ky-con"]')).toHaveAttribute("data-approx", "1");
@@ -359,4 +359,25 @@ test("D134/D149: on the Food Map, clicking a dish in the list opens its card ove
   await expect(page.locator(`[data-testid="dish-marker"][data-dish-id="${id}"]`)).toHaveAttribute("data-selected", "1", { timeout: 15000 });
   await preview.getByTestId("preview-view-dish").click();
   await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
+});
+
+test("D171: vegetarian badges and Nearby filters — vegetarian only vs vegetarian options", async ({ page }) => {
+  await page.goto("/nearby/");
+  await page.getByTestId("nearby-km-all").click();
+  const cards = page.getByTestId("venue-card");
+  await cards.first().waitFor();
+  const all = await cards.count();
+  await page.getByTestId("nearby-veg-only").click();
+  await expect.poll(() => cards.count()).toBeLessThan(all);
+  const only = await cards.count();
+  expect(only).toBeGreaterThan(0);
+  for (const c of (await cards.all()).slice(0, 8)) await expect(c.getByTestId("veg-only")).toBeVisible();
+  await page.getByTestId("nearby-veg-any").click(); // vegetarian restaurants + places with vegetarian dishes
+  await expect.poll(() => cards.count()).toBeGreaterThan(only);
+  for (const c of (await cards.all()).slice(0, 12)) await expect(c.locator('[data-testid="veg-only"], [data-testid="veg-options"]')).toHaveCount(1);
+  // a vegetarian restaurant's page says so; a mixed restaurant with a chay dish says "options"
+  await page.goto("/places/pho-sol-thao-dien-37-xuan-thuy/");
+  await expect(page.getByTestId("place-detail").getByTestId("veg-options")).toBeVisible();
+  await page.goto("/places/pho-hoa-pasteur/");
+  await expect(page.getByTestId("place-detail").locator('[data-testid^="veg-"]')).toHaveCount(0);
 });
