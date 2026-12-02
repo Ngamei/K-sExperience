@@ -70,23 +70,23 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 1117,
+    "total": 1123,
     "fields": {
       "nameCategory": {
-        "count": 1117,
+        "count": 1123,
         "pct": 100
       },
       "address": {
-        "count": 1114,
-        "pct": 99.7
+        "count": 1119,
+        "pct": 99.6
       },
       "location": {
-        "count": 312,
-        "pct": 27.9
+        "count": 315,
+        "pct": 28
       },
       "status": {
         "count": 301,
-        "pct": 26.9
+        "pct": 26.8
       },
       "contact": {
         "count": 18,
@@ -94,7 +94,7 @@
       },
       "hours": {
         "count": 292,
-        "pct": 26.1
+        "pct": 26
       },
       "menu": {
         "count": 0,
@@ -113,7 +113,7 @@
         "pct": 1.6
       },
       "fresh90": {
-        "count": 1117,
+        "count": 1123,
         "pct": 100
       }
     },
@@ -126,19 +126,19 @@
       "label": "Thảo Điền & An Phú",
       "owner": "ChatGPT",
       "rule": "inside the Thảo Điền or An Phú – An Khánh polygon",
-      "total": 126,
+      "total": 127,
       "fields": {
         "nameCategory": {
-          "count": 126,
+          "count": 127,
           "pct": 100
         },
         "address": {
-          "count": 126,
+          "count": 127,
           "pct": 100
         },
         "location": {
           "count": 35,
-          "pct": 27.8
+          "pct": 27.6
         },
         "status": {
           "count": 0,
@@ -158,7 +158,7 @@
         },
         "prices": {
           "count": 12,
-          "pct": 9.5
+          "pct": 9.4
         },
         "photo": {
           "count": 0,
@@ -169,7 +169,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 126,
+          "count": 127,
           "pct": 100
         }
       },
@@ -456,23 +456,23 @@
       "label": "District not in address",
       "owner": "unassigned",
       "rule": "address omits the district (pin-only)",
-      "total": 192,
+      "total": 197,
       "fields": {
         "nameCategory": {
-          "count": 192,
+          "count": 197,
           "pct": 100
         },
         "address": {
-          "count": 189,
-          "pct": 98.4
+          "count": 193,
+          "pct": 98
         },
         "location": {
-          "count": 144,
-          "pct": 75
+          "count": 147,
+          "pct": 74.6
         },
         "status": {
           "count": 3,
-          "pct": 1.6
+          "pct": 1.5
         },
         "contact": {
           "count": 0,
@@ -499,7 +499,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 192,
+          "count": 197,
           "pct": 100
         }
       },
@@ -770,19 +770,19 @@
     },
     {
       "experience": "shopping",
-      "total": 9,
+      "total": 15,
       "fields": {
         "nameCategory": {
-          "count": 9,
+          "count": 15,
           "pct": 100
         },
         "address": {
-          "count": 9,
-          "pct": 100
+          "count": 14,
+          "pct": 93.3
         },
         "location": {
-          "count": 3,
-          "pct": 33.3
+          "count": 6,
+          "pct": 40
         },
         "status": {
           "count": 0,
@@ -813,12 +813,12 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 9,
+          "count": 15,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 1
+      "medianAgeDays": 0
     },
     {
       "experience": "sport",
@@ -896,6 +896,20 @@
           "id": "mai-coffee-restaurant-le-van-mien-18-le-van-mien",
           "experience": "food",
           "name": "Mai Coffee & Restaurant - Lê Văn Miến",
+          "links": 3,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "my-nghe-viet-212-bui-ta-han",
+          "experience": "shopping",
+          "name": "Mỹ Nghệ Việt",
           "links": 3,
           "missing": [
             "location",

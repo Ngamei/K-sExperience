@@ -2143,6 +2143,47 @@
       },
       "updatedAt": "2026-12-02",
       "notes": "Validated by dry run; apply only after BEAUTY-02 adds hair-salon and lash-studio page types."
+    },
+    {
+      "batchId": "CC-SHOP-003",
+      "experience": "shopping",
+      "kind": "venues",
+      "scope": "SHOP-02 · Bến Thành Market (áo dài, nón lá, Vietnamese coffee), lacquer paintings (Ngọc Lan stall, Mỹ Nghệ Việt An Phú) and Vietnamese ceramics in Quận 3 / Tân Phú, named with address + product by Mytour guides",
+      "claims": {
+        "items": [
+          "ao-dai",
+          "non-la",
+          "ca-phe-viet",
+          "son-mai",
+          "gom-viet-nam"
+        ],
+        "districts": [
+          "Quận 1",
+          "Quận 3",
+          "Tân Phú",
+          "An Phú"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/kham-pha-cho-ben-thanh-bieu-tuong-lich-su-cua-van-hoa-sai-gon.html",
+        "https://mytour.vn/vi/blog/bai-viet/chia-se-thong-tin-huu-ich-ve-cho-ben-thanh-ban-da-biet-gi-chua.html",
+        "https://www.openstreetmap.org/way/39514795",
+        "https://mytour.vn/vi/blog/bai-viet/top-4-nha-cung-cap-tranh-son-mai-tai-tp-ho-chi-minh-chat-luong-va-doi-moi-mytour.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-10-nha-cung-cap-do-son-mai-tai-tp-ho-chi-minh-mytour.html",
+        "https://mytour.vn/en/blog/bai-viet/top-3-most-beautiful-ceramic-stores-in-district-3-ho-chi-minh-city.html",
+        "https://mytour.vn/en/blog/bai-viet/top-7-trusted-and-high-quality-ceramic-shops-in-ho-chi-minh-city.html"
+      ],
+      "importStatus": "imported 2026-12-02 (6 venues)",
+      "validation": {
+        "at": "2026-12-02",
+        "accepted": 6,
+        "rejected": 0,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-SHOP-003.md"
+      },
+      "updatedAt": "2026-12-02"
     }
   ]
 }
