@@ -1,0 +1,2158 @@
+{
+  "metadata": {
+    "note": "D183 — real Bangkok venues from research batch CC-BKK-001 (sourced; pins from OpenStreetMap).",
+    "coverage": "Bangkok (administrative area). Real, sourced venues only."
+  },
+  "restaurants": [
+    {
+      "id": "bkk-thipsamai",
+      "name": "Thipsamai",
+      "isSample": false,
+      "address": "313-315 Maha Chai Rd, Samran Rat, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.5048237,
+        13.7527631
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Thipsamai%2C%20313-315%20Maha%20Chai%20Rd%2C%20Samran%20Rat%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/thipsamai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "joinpearl.co",
+          "url": "https://joinpearl.co/restaurants/thipsamai-bangkok-restaurant",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Thipsamai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/1868781115",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery",
+      "highlights": [
+        "Opened 1950s as a street stall; shophouse since 1966"
+      ]
+    },
+    {
+      "id": "bkk-baan-phadthai",
+      "name": "Baan Phadthai",
+      "isSample": false,
+      "address": "21-23 Charoen Krung Soi 44, Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.5160141,
+        13.7342699
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Baan%20Phadthai%2C%2021-23%20Charoen%20Krung%20Soi%2044%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/baan-phadthai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "thethaiger.com",
+          "url": "https://thethaiger.com/guides/best-of/10-best-places-to-go-for-delicious-pad-thai-in-bangkok",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/393871907",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-p-aor",
+      "name": "P'Aor",
+      "isSample": false,
+      "address": "68/51 Soi Phetchaburi 5, Thung Phaya Thai, Ratchathewi, Bangkok 10400",
+      "neighbourhood": "Ratchathewi",
+      "coordinates": [
+        100.5293573,
+        13.7554862
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=P%27Aor%2C%2068/51%20Soi%20Phetchaburi%205%2C%20Thung%20Phaya%20Thai%2C%20Ratchathewi%2C%20Bangkok%2010400",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "eatingthaifood.com",
+          "url": "https://www.eatingthaifood.com/the-best-tom-yum-goong-noodles-in-bangkok/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "sethlui.com",
+          "url": "https://sethlui.com/paor-best-tom-yum-bangkok/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/3237436683",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-somtum-der-sala-daeng",
+      "name": "Somtum Der (Sala Daeng)",
+      "isSample": false,
+      "address": "5/5 Sala Daeng Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.5364211,
+        13.7276708
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Somtum%20Der%20%28Sala%20Daeng%29%2C%205/5%20Sala%20Daeng%20Rd%2C%20Si%20Lom%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/somtum-der-si-lom",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "visitthailandtoday.com",
+          "url": "https://www.visitthailandtoday.com/restaurants/bangkok/somtum-der-sala-daeng",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1224696637",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Guide Thailand listed (Isan cuisine)"
+      ],
+      "priceRange": "$$"
+    },
+    {
+      "id": "bkk-hai-somtam-convent",
+      "name": "Hai Somtam Convent",
+      "isSample": false,
+      "address": "2, 4-5 Convent Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.5341587,
+        13.7257345
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hai%20Somtam%20Convent%2C%202%2C%204-5%20Convent%20Rd%2C%20Si%20Lom%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/hai-som-tam-convent",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "atlasobscura.com",
+          "url": "https://www.atlasobscura.com/places/hai-som-tam-convent",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "eatingthaifood.com",
+          "url": "https://www.eatingthaifood.com/restaurants/hai-som-tam-convent-thai-food-silom/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "bk.asia-city.com",
+          "url": "https://bk.asia-city.com/node/79766",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/25505639",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-som-tam-jay-so",
+      "name": "Som Tam Jay So",
+      "isSample": false,
+      "address": "146 Soi Phiphat 2, Si Lom, Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.5326103,
+        13.7250865
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Som%20Tam%20Jay%20So%2C%20146%20Soi%20Phiphat%202%2C%20Si%20Lom%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/som-tam-jay-so",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "afar.com",
+          "url": "https://www.afar.com/places/som-tam-jay-so-bangkok",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/4715286702",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall"
+    },
+    {
+      "id": "bkk-go-ang-pratunam-chicken-rice",
+      "name": "Go-Ang Pratunam Chicken Rice",
+      "isSample": false,
+      "address": "962 Phetchaburi Rd, Makkasan, Ratchathewi, Bangkok 10400",
+      "neighbourhood": "Ratchathewi",
+      "coordinates": [
+        100.5420858,
+        13.7496404
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Go-Ang%20Pratunam%20Chicken%20Rice%2C%20962%20Phetchaburi%20Rd%2C%20Makkasan%2C%20Ratchathewi%2C%20Bangkok%2010400",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/go-ang-pratu-nam-chicken-rice",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "thesmartlocal.com",
+          "url": "https://thesmartlocal.com/thailand/go-ang-pratunam",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/10784310507",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery",
+      "highlights": [
+        "Michelin Bib Gourmand (Bangkok 2018 edition)"
+      ]
+    },
+    {
+      "id": "bkk-kuang-heng-pratunam-chicken-rice",
+      "name": "Kuang Heng Pratunam Chicken Rice",
+      "isSample": false,
+      "address": "930 Phetchaburi Rd, Makkasan, Ratchathewi, Bangkok 10400",
+      "neighbourhood": "Ratchathewi",
+      "coordinates": [
+        100.5607252,
+        13.7492586
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kuang%20Heng%20Pratunam%20Chicken%20Rice%2C%20930%20Phetchaburi%20Rd%2C%20Makkasan%2C%20Ratchathewi%2C%20Bangkok%2010400",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "thailand.tripcanvas.co",
+          "url": "https://thailand.tripcanvas.co/bangkok/pratunam-local-food/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "trazy.com",
+          "url": "https://www.trazy.com/spot/3212/kuang-heng-kaiton-pratunam-restaurant-cafe",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/178872802",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-hom-duan",
+      "name": "Hom Duan",
+      "isSample": false,
+      "address": "70/2 Soi Ekkamai 2, Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5859933,
+        13.7233191
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hom%20Duan%2C%2070/2%20Soi%20Ekkamai%202%2C%20Sukhumvit%2063%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "bk.asia-city.com",
+          "url": "https://bk.asia-city.com/node/114510",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "idealmagazine.co.uk",
+          "url": "https://idealmagazine.co.uk/?p=177807",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/156261322",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-khao-soi-lamduan-fah-ham-bangkok",
+      "name": "Khao Soi Lamduan Fah Ham (Bangkok)",
+      "isSample": false,
+      "address": "16/54 Vibhavadi Rangsit Soi 58, Bangkok",
+      "neighbourhood": "Lak Si",
+      "coordinates": [
+        100.5584402,
+        13.7763174
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Khao%20Soi%20Lamduan%20Fah%20Ham%20%28Bangkok%29%2C%2016/54%20Vibhavadi%20Rangsit%20Soi%2058%2C%20Bangkok",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "idealmagazine.co.uk",
+          "url": "https://idealmagazine.co.uk/?p=177807",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1363077897",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-khao-ekkamai",
+      "name": "Khao (Ekkamai)",
+      "isSample": false,
+      "address": "15 Soi Ekkamai 10, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5878571,
+        13.729092
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Khao%20%28Ekkamai%29%2C%2015%20Soi%20Ekkamai%2010%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/best-of/the-best-places-for-khao-soi-in-thailand",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/khao",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/603632563",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Guide Thailand selection"
+      ]
+    },
+    {
+      "id": "bkk-mae-varee",
+      "name": "Mae Varee",
+      "isSample": false,
+      "address": "1 Thong Lo Rd (Sukhumvit Soi 55), Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5839593,
+        13.7388165
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mae%20Varee%2C%201%20Thong%20Lo%20Rd%20%28Sukhumvit%20Soi%2055%29%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/mae-varee-mango-sticky-rice",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "visitthailandtoday.com",
+          "url": "https://www.visitthailandtoday.com/restaurants/bangkok/mae-varee-mango-sticky-rice",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/323690980",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-kor-panich",
+      "name": "Kor Panich",
+      "isSample": false,
+      "address": "431-433 Tanao Rd, Sao Chingcha, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.4984305,
+        13.7530241
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kor%20Panich%2C%20431-433%20Tanao%20Rd%2C%20Sao%20Chingcha%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/k-panich",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Kor_Panich",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/kor-panich",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/the-secret-behind-bangkok-s-90-year-old-mango-sticky-rice-shop-k-panich",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/10205432117",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert",
+      "highlights": [
+        "Michelin Bib Gourmand (since 2019)",
+        "Founded 1932"
+      ]
+    },
+    {
+      "id": "bkk-boonsap-thai-desserts",
+      "name": "Boonsap Thai Desserts",
+      "isSample": false,
+      "address": "1478 Charoen Krung Rd (Soi Charoen Krung 46), Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.510332,
+        13.7419489
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Boonsap%20Thai%20Desserts%2C%201478%20Charoen%20Krung%20Rd%20%28Soi%20Charoen%20Krung%2046%29%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/boonsap-thai-desserts",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "achefstour.com",
+          "url": "https://achefstour.com/blog/best-mango-sticky-rice-bangkok",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/911126529",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-krua-apsorn-sam-sen",
+      "name": "Krua Apsorn (Sam Sen)",
+      "isSample": false,
+      "address": "503-505 Sam Sen Rd, Wachira Phayaban, Dusit, Bangkok 10300",
+      "neighbourhood": "Dusit",
+      "coordinates": [
+        100.5062486,
+        13.7740652
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Krua%20Apsorn%20%28Sam%20Sen%29%2C%20503-505%20Sam%20Sen%20Rd%2C%20Wachira%20Phayaban%2C%20Dusit%2C%20Bangkok%2010300",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/krua-apsorn-sam-sen",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/krua-apsorn",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/4532223605",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ]
+    },
+    {
+      "id": "bkk-jay-fai",
+      "name": "Jay Fai",
+      "isSample": false,
+      "address": "327 Maha Chai Rd, Samran Rat, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.5041368,
+        13.7506605
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jay%20Fai%2C%20327%20Maha%20Chai%20Rd%2C%20Samran%20Rat%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/jay-fai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Jay_Fai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "afar.com",
+          "url": "https://www.afar.com/places/raan-jay-fai-bangkok",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "thesmartlocal.com",
+          "url": "https://thesmartlocal.com/thailand/jay-fai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/709211465",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery",
+      "highlights": [
+        "One Michelin Star (since Bangkok 2018 guide)"
+      ],
+      "priceRange": "$$$"
+    },
+    {
+      "id": "bkk-hoy-tod-chaw-lae",
+      "name": "Hoy Tod Chaw Lae",
+      "isSample": false,
+      "address": "25 Soi Sukhumvit 55 (Thong Lo), Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5816777,
+        13.7306926
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hoy%20Tod%20Chaw%20Lae%2C%2025%20Soi%20Sukhumvit%2055%20%28Thong%20Lo%29%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/hoy-tod-chaw-lae",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/12339892701",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-charoen-saeng-silom",
+      "name": "Charoen Saeng Silom",
+      "isSample": false,
+      "address": "492/6 Soi Charoen Krung 49, Suriyawong, Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.5172213,
+        13.7232564
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Charoen%20Saeng%20Silom%2C%20492/6%20Soi%20Charoen%20Krung%2049%2C%20Suriyawong%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/charoen-saeng-silom",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/features/why-bangkok-is-a-street-food-capital-and-these-are-street-bites-to-try",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/156241541",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall",
+      "highlights": [
+        "Michelin Bib Gourmand (2023)"
+      ]
+    },
+    {
+      "id": "bkk-jok-prince",
+      "name": "Jok Prince",
+      "isSample": false,
+      "address": "1391 Charoen Krung Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.5162387,
+        13.7209761
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jok%20Prince%2C%201391%20Charoen%20Krung%20Rd%2C%20Si%20Lom%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/features/why-bangkok-is-a-street-food-capital-and-these-are-street-bites-to-try",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "sethlui.com",
+          "url": "https://sethlui.com/?p=185064",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/video-bib-gourmand-journey-in-charoen-krung-bangkok",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/4294801791",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall",
+      "highlights": [
+        "Michelin Bib Gourmand (2019-2023)"
+      ]
+    },
+    {
+      "id": "bkk-nai-ek-roll-noodles",
+      "name": "Nai Ek Roll Noodles",
+      "isSample": false,
+      "address": "442 Soi Yaowarat 9, Samphanthawong, Bangkok 10100",
+      "neighbourhood": "Samphanthawong",
+      "coordinates": [
+        100.5129371,
+        13.7367322
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nai%20Ek%20Roll%20Noodles%2C%20442%20Soi%20Yaowarat%209%2C%20Samphanthawong%2C%20Bangkok%2010100",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/nai-ek-roll-noodles",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1359066333",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery",
+      "highlights": [
+        "MICHELIN Plate / Michelin Guide selected (2019)"
+      ]
+    },
+    {
+      "id": "bkk-guay-jub-ouan-pochana",
+      "name": "Guay Jub Ouan Pochana",
+      "isSample": false,
+      "address": "408 Yaowarat Rd, Chakkrawat, Samphanthawong, Bangkok 10100",
+      "neighbourhood": "Samphanthawong",
+      "coordinates": [
+        100.5091948,
+        13.7406252
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Guay%20Jub%20Ouan%20Pochana%2C%20408%20Yaowarat%20Rd%2C%20Chakkrawat%2C%20Samphanthawong%2C%20Bangkok%2010100",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/guay-chub-auan-phochana",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/11300240869",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ]
+    },
+    {
+      "id": "bkk-pa-tong-go-savoey",
+      "name": "Pa Tong Go Savoey",
+      "isSample": false,
+      "address": "489 Song Sawat Rd, Yaowarat, Samphanthawong, Bangkok 10100",
+      "neighbourhood": "Samphanthawong",
+      "coordinates": [
+        100.5114665,
+        13.7394799
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pa%20Tong%20Go%20Savoey%2C%20489%20Song%20Sawat%20Rd%2C%20Yaowarat%2C%20Samphanthawong%2C%20Bangkok%2010100",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/10772408005",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall",
+      "highlights": [
+        "Featured in Michelin Guide Yaowarat street food article (2019)"
+      ]
+    },
+    {
+      "id": "bkk-joke-sam-yan",
+      "name": "Joke Sam Yan",
+      "isSample": false,
+      "address": "241 Soi Chula 11, Wang Mai, Pathum Wan, Bangkok 10330",
+      "neighbourhood": "Pathum Wan",
+      "coordinates": [
+        100.5246051,
+        13.7454438
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Joke%20Sam%20Yan%2C%20241%20Soi%20Chula%2011%2C%20Wang%20Mai%2C%20Pathum%20Wan%2C%20Bangkok%2010330",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "wongnai.com",
+          "url": "https://www.wongnai.com/restaurants/jokesamyaan",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "eatingthaifood.com",
+          "url": "https://www.eatingthaifood.com/thai-congee-rice-porridge-at-joke-samyan/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/jok-sam-yan",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/319158846",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-home-cuisine-islamic-restaurant",
+      "name": "Home Cuisine Islamic Restaurant",
+      "isSample": false,
+      "address": "186 Soi Charoen Krung 36, Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.5148031,
+        13.7250282
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Home%20Cuisine%20Islamic%20Restaurant%2C%20186%20Soi%20Charoen%20Krung%2036%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "eatingthaifood.com",
+          "url": "https://www.eatingthaifood.com/home-cooked-thai-muslim-food-and-khao-mok-gai-in-bangkok/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "fodors.fodors.com",
+          "url": "https://fodors.fodors.com/world/asia/thailand/bangkok/restaurants/reviews/home-cuisine-islamic-restaurant-588637",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "tablejourney.com",
+          "url": "https://tablejourney.com/thailand/bangkok/dietary/halal/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1232432174",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-karim-roti-mataba",
+      "name": "Karim Roti Mataba",
+      "isSample": false,
+      "address": "136 Phra Athit Rd, Chana Songkhram, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.4957448,
+        13.7636087
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Karim%20Roti%20Mataba%2C%20136%20Phra%20Athit%20Rd%2C%20Chana%20Songkhram%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "lonelyplanet.com",
+          "url": "https://www.lonelyplanet.com/pois/407354",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "gurulist.net",
+          "url": "https://gurulist.net/en/bangkok/theme-restaurants/karim-roti-mataba-17108.htm",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/2628801057",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-saneh-jaan",
+      "name": "Saneh Jaan",
+      "isSample": false,
+      "address": "Glasshouse, Sindhorn Tower, 130-132 Wireless Rd, Lumphini, Pathum Wan, Bangkok 10330",
+      "neighbourhood": "Pathum Wan",
+      "coordinates": [
+        100.5467881,
+        13.7396819
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Saneh%20Jaan%2C%20Glasshouse%2C%20Sindhorn%20Tower%2C%20130-132%20Wireless%20Rd%2C%20Lumphini%2C%20Pathum%20Wan%2C%20Bangkok%2010330",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/saneh-jaan",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/saneh-jaan",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/156985378",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "One Michelin Star"
+      ]
+    },
+    {
+      "id": "bkk-janhom",
+      "name": "Janhom",
+      "isSample": false,
+      "address": "273/4 Soi Ramkhamhaeng 21, Ramkhamhaeng Rd, Wang Thonglang, Bangkok 10310",
+      "neighbourhood": "Wang Thonglang",
+      "coordinates": [
+        100.605057,
+        13.7595828
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Janhom%2C%20273/4%20Soi%20Ramkhamhaeng%2021%2C%20Ramkhamhaeng%20Rd%2C%20Wang%20Thonglang%2C%20Bangkok%2010310",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/janhom",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "enprimeurclub.com",
+          "url": "https://www.enprimeurclub.com/restaurants/janhom-bangkok-restaurant",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/410709939",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Bib Gourmand (2025)"
+      ]
+    },
+    {
+      "id": "bkk-haroy",
+      "name": "Haroy",
+      "isSample": false,
+      "address": "Soi Chulalongkorn 14, Wang Mai, Pathum Wan, Bangkok 10330",
+      "neighbourhood": "Pathum Wan",
+      "coordinates": [
+        100.5234879,
+        13.7429748
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Haroy%2C%20Soi%20Chulalongkorn%2014%2C%20Wang%20Mai%2C%20Pathum%20Wan%2C%20Bangkok%2010330",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/haroy",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/hat-yai-fried-chicken-spots-in-bangkok",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/33071174",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-sorn",
+      "name": "Sorn",
+      "isSample": false,
+      "address": "56 Soi Sukhumvit 26, Khlong Tan, Khlong Toei, Bangkok 10110",
+      "neighbourhood": "Khlong Toei",
+      "coordinates": [
+        100.57006,
+        13.7272898
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sorn%2C%2056%20Soi%20Sukhumvit%2026%2C%20Khlong%20Tan%2C%20Khlong%20Toei%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/sorn",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "silverkris.singaporeair.com",
+          "url": "https://silverkris.singaporeair.com/guide/thailand/bkk/eat-bangkok/sorn/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/article/dining-out/the-inspectors-reveal-all-sorn-thailand-first-three-michelin-star",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/156261434",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Three Michelin Stars (first Thai restaurant with three stars)"
+      ],
+      "priceRange": "$$$$"
+    },
+    {
+      "id": "bkk-watsana-khao-man-gai",
+      "name": "Watsana Khao Man Gai",
+      "isSample": false,
+      "address": "9/275 Phuttha Bucha Rd, Bang Mot, Chom Thong, Bangkok 10150",
+      "neighbourhood": "Chom Thong",
+      "coordinates": [
+        100.4720265,
+        13.6736962
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Watsana%20Khao%20Man%20Gai%2C%209/275%20Phuttha%20Bucha%20Rd%2C%20Bang%20Mot%2C%20Chom%20Thong%2C%20Bangkok%2010150",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/watsana-khao-man-gai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-khao-man-gai-thai-chicken-rice",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/154579816",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery",
+      "highlights": [
+        "Michelin Bib Gourmand (2024)"
+      ]
+    },
+    {
+      "id": "bkk-nai-berm-boat-noodles",
+      "name": "Nai Berm Boat Noodles",
+      "isSample": false,
+      "address": "573/10 Samsen Rd, Dusit, Bangkok 10300",
+      "neighbourhood": "Dusit",
+      "coordinates": [
+        100.503832,
+        13.7697864
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nai%20Berm%20Boat%20Noodles%2C%20573/10%20Samsen%20Rd%2C%20Dusit%2C%20Bangkok%2010300",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "thesmartlocal.com",
+          "url": "https://thesmartlocal.com/thailand/best-boat-noodles-in-bangkok/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/832948810",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-lung-pratunam-boat-noodles",
+      "name": "Lung Pratunam Boat Noodles",
+      "isSample": false,
+      "address": "30 Phetchaburi Rd, Ratchathewi, Bangkok 10400",
+      "neighbourhood": "Ratchathewi",
+      "coordinates": [
+        100.5379068,
+        13.751271
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lung%20Pratunam%20Boat%20Noodles%2C%2030%20Phetchaburi%20Rd%2C%20Ratchathewi%2C%20Bangkok%2010400",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "thesmartlocal.com",
+          "url": "https://thesmartlocal.com/thailand/best-boat-noodles-in-bangkok/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/555997866",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-doy-kuay-teow-reua",
+      "name": "Doy Kuay Teow Reua",
+      "isSample": false,
+      "address": "Soi Ratchawithi 18 (Wat Makok), Ratchawithi Rd, Bangkok 10400",
+      "neighbourhood": "Ratchathewi",
+      "coordinates": [
+        100.5361594,
+        13.7687132
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Doy%20Kuay%20Teow%20Reua%2C%20Soi%20Ratchawithi%2018%20%28Wat%20Makok%29%2C%20Ratchawithi%20Rd%2C%20Bangkok%2010400",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "eatingthaifood.com",
+          "url": "https://eatingthaifood.com/restaurants/thai-boat-noodles-doy-kuay-teow-reua",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/627055040",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-thong-smith-central-embassy",
+      "name": "Thong Smith (Central Embassy)",
+      "isSample": false,
+      "address": "5th Floor, Central Embassy, 1031 Ploenchit Rd, Lumphini, Pathum Wan, Bangkok 10330",
+      "neighbourhood": "Pathum Wan",
+      "coordinates": [
+        100.5468416,
+        13.7423026
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Thong%20Smith%20%28Central%20Embassy%29%2C%205th%20Floor%2C%20Central%20Embassy%2C%201031%20Ploenchit%20Rd%2C%20Lumphini%2C%20Pathum%20Wan%2C%20Bangkok%2010330",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://timeout.com/bangkok/restaurants/thong-smith-central-embassy",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "phuket101.net",
+          "url": "https://www.phuket101.net/thong-smith-central-embassy/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/331967770",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-ek-teng-phu-ki",
+      "name": "Ek Teng Phu Ki",
+      "isSample": false,
+      "address": "163 Phat Sai Rd, Samphanthawong, Bangkok 10100",
+      "neighbourhood": "Samphanthawong",
+      "coordinates": [
+        100.5109732,
+        13.7391568
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ek%20Teng%20Phu%20Ki%2C%20163%20Phat%20Sai%20Rd%2C%20Samphanthawong%2C%20Bangkok%2010100",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/ek-teng-phu-ki",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "coconuts.co",
+          "url": "https://coconuts.co/bangkok/food-drink/after-a-century-of-coffee-chinatown-family-remakes-cafe-for-the-selfie-generation",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/3096836174",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-kope-hya-tai-kee",
+      "name": "Kope Hya Tai Kee",
+      "isSample": false,
+      "address": "Siri Phong Rd (by the Giant Swing), Samran Rat, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.3361026,
+        13.6932533
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kope%20Hya%20Tai%20Kee%2C%20Siri%20Phong%20Rd%20%28by%20the%20Giant%20Swing%29%2C%20Samran%20Rat%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://timeout.com/bangkok/restaurants/kope-hya-tai-kee",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "eatingthaifood.com",
+          "url": "https://www.eatingthaifood.com/restaurants/bangkok-coffee-shop-kope-hya-tai-ke/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "theworldofstreetfood.com",
+          "url": "https://www.theworldofstreetfood.com/2020/08/o-liang-or-traditional-thai-iced-coffee.html",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/388518992",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-chatramue-yaowarat",
+      "name": "ChaTraMue (Yaowarat)",
+      "isSample": false,
+      "address": "451 Yaowarat Rd, Samphanthawong, Bangkok 10100",
+      "neighbourhood": "Samphanthawong",
+      "coordinates": [
+        100.5038701,
+        13.7444035
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=ChaTraMue%20%28Yaowarat%29%2C%20451%20Yaowarat%20Rd%2C%20Samphanthawong%2C%20Bangkok%2010100",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "spinach.guide",
+          "url": "https://spinach.guide/venues/cha-tra-mue-yaowarat-1795/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/ChaTraMue",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "thethaiger.com",
+          "url": "https://thethaiger.com/guides/best-of/a-taste-of-tradition-discover-bangkoks-authentic-thai-tea-shops",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/242165656",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-mont-nomsod-dinso",
+      "name": "Mont Nomsod (Dinso)",
+      "isSample": false,
+      "address": "160/1-3 Dinso Rd, Sao Chingcha, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.5011392,
+        13.7541585
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mont%20Nomsod%20%28Dinso%29%2C%20160/1-3%20Dinso%20Rd%2C%20Sao%20Chingcha%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "thethaiger.com",
+          "url": "https://thethaiger.com/guides/best-of/a-taste-of-tradition-discover-bangkoks-authentic-thai-tea-shops",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1524460621",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-bangkok-trading-post-137-pillars-suites",
+      "name": "Bangkok Trading Post (137 Pillars Suites)",
+      "isSample": false,
+      "address": "59/1 Soi Sukhumvit 39, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5719124,
+        13.7376581
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bangkok%20Trading%20Post%20%28137%20Pillars%20Suites%29%2C%2059/1%20Soi%20Sukhumvit%2039%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/hotels-stays/bangkok/137-pillars-suites-residences-bangkok-9162",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/5110591821",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-the-lounge-four-seasons-hotel-bangkok-at-chao-phraya-river",
+      "name": "The Lounge, Four Seasons Hotel Bangkok at Chao Phraya River",
+      "isSample": false,
+      "address": "300/1 Charoen Krung Rd, Yan Nawa, Sathon, Bangkok 10120",
+      "neighbourhood": "Sathon",
+      "coordinates": [
+        100.5143333,
+        13.7167888
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Lounge%2C%20Four%20Seasons%20Hotel%20Bangkok%20at%20Chao%20Phraya%20River%2C%20300/1%20Charoen%20Krung%20Rd%2C%20Yan%20Nawa%2C%20Sathon%2C%20Bangkok%2010120",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "fourseasons.com",
+          "url": "https://www.fourseasons.com/bangkok/getting-here",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/730920874",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-mocha-muffins-anantara-siam-bangkok",
+      "name": "Mocha & Muffins, Anantara Siam Bangkok",
+      "isSample": false,
+      "address": "155 Ratchadamri Rd, Lumphini, Pathum Wan, Bangkok 10330",
+      "neighbourhood": "Pathum Wan",
+      "coordinates": [
+        100.5403109,
+        13.7409187
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mocha%20%26%20Muffins%2C%20Anantara%20Siam%20Bangkok%2C%20155%20Ratchadamri%20Rd%2C%20Lumphini%2C%20Pathum%20Wan%2C%20Bangkok%2010330",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/183158650",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-nattaporn-ice-cream",
+      "name": "Nattaporn Ice Cream",
+      "isSample": false,
+      "address": "94 Phraeng Phuthon Rd, San Chao Pho Suea, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.4974153,
+        13.7519243
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nattaporn%20Ice%20Cream%2C%2094%20Phraeng%20Phuthon%20Rd%2C%20San%20Chao%20Pho%20Suea%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/nattaporn-ice-cream",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Nattaporn_Ice_Cream",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "thecitylane.com",
+          "url": "https://thecitylane.com/natthaphon-coconut-ice-cream-phra-nakhon/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/28151680",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-khanom-bueang-wan-phueng-noi-chok-chai-4",
+      "name": "Khanom Bueang Wan Phueng Noi (Chok Chai 4)",
+      "isSample": false,
+      "address": "134 Chok Chai 4, Soi 54 Yaek 5, Lat Phrao, Bangkok 10230",
+      "neighbourhood": "Lat Phrao",
+      "coordinates": [
+        100.5692819,
+        13.8384136
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Khanom%20Bueang%20Wan%20Phueng%20Noi%20%28Chok%20Chai%204%29%2C%20134%20Chok%20Chai%204%2C%20Soi%2054%20Yaek%205%2C%20Lat%20Phrao%2C%20Bangkok%2010230",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/khanom-bueang-wan-phueng-noi-chok-chai-4",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/157213483",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ]
+    },
+    {
+      "id": "bkk-khanom-beung-thai-talad-plu-sirinthip",
+      "name": "Khanom Beung Thai Talad Plu (Sirinthip)",
+      "isSample": false,
+      "address": "894 Thoet Thai Rd, Talat Phlu, Thon Buri, Bangkok 10600",
+      "neighbourhood": "Thon Buri",
+      "coordinates": [
+        100.4712188,
+        13.7185688
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Khanom%20Beung%20Thai%20Talad%20Plu%20%28Sirinthip%29%2C%20894%20Thoet%20Thai%20Rd%2C%20Talat%20Phlu%2C%20Thon%20Buri%2C%20Bangkok%2010600",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/khanom-beung-thai-talad-plu-sirinthip",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/best-things-to-eat-in-talad-plu",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/629375655",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall"
+    },
+    {
+      "id": "bkk-here-hai",
+      "name": "Here Hai",
+      "isSample": false,
+      "address": "112/1 Soi Sukhumvit 63 (Ekkamai), Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5888095,
+        13.7392742
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Here%20Hai%2C%20112/1%20Soi%20Sukhumvit%2063%20%28Ekkamai%29%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/here-hai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/hear-hai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/5719147484",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ]
+    },
+    {
+      "id": "bkk-phed-mark",
+      "name": "Phed Mark",
+      "isSample": false,
+      "address": "300 Sukhumvit Rd (opposite Ekkamai Bus Terminal), Phra Khanong, Khlong Toei, Bangkok 10110",
+      "neighbourhood": "Khlong Toei",
+      "coordinates": [
+        100.6005537,
+        13.7067924
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Phed%20Mark%2C%20300%20Sukhumvit%20Rd%20%28opposite%20Ekkamai%20Bus%20Terminal%29%2C%20Phra%20Khanong%2C%20Khlong%20Toei%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "phedmark.com",
+          "url": "https://phedmark.com/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "bkmagazine.com",
+          "url": "https://bkmagazine.com/restaurants/bangkok-restaurant/phed-mark",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "theworldofstreetfood.com",
+          "url": "https://www.theworldofstreetfood.com/2021/02/phed-mark-spiciest-pad-kaprao-in.html",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/863729996",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-methavalai-sorndaeng",
+      "name": "Methavalai Sorndaeng",
+      "isSample": false,
+      "address": "78/2 Ratchadamnoen Klang Rd, Bowon Niwet, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.4949936,
+        13.7571139
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Methavalai%20Sorndaeng%2C%2078/2%20Ratchadamnoen%20Klang%20Rd%2C%20Bowon%20Niwet%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/methavalai-sorndaeng",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://timeout.com/bangkok/restaurants/methavalai-sorndaeng",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/175803646",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Guide Thailand listed",
+        "Opened 1957"
+      ]
+    },
+    {
+      "id": "bkk-nusara",
+      "name": "Nusara",
+      "isSample": false,
+      "address": "336 Maha Rat Rd, Phra Borom Maha Ratchawang, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.489995,
+        13.7484578
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nusara%2C%20336%20Maha%20Rat%20Rd%2C%20Phra%20Borom%20Maha%20Ratchawang%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/nusara-1192382",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "tablecheck.com",
+          "url": "https://www.tablecheck.com/en/blog/5-things-to-know-nusara-bangkok/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "tablejourney.com",
+          "url": "https://tablejourney.com/thailand/bangkok/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/25888142",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "One Michelin Star",
+        "Asia's 50 Best Restaurants"
+      ],
+      "priceRange": "$$$$"
+    },
+    {
+      "id": "bkk-charmgang",
+      "name": "Charmgang",
+      "isSample": false,
+      "address": "14 Soi Charoen Krung 35 (Soi Nakhon Kasem 5), Talat Noi, Samphanthawong, Bangkok 10100",
+      "neighbourhood": "Samphanthawong",
+      "coordinates": [
+        100.5151113,
+        13.7325963
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Charmgang%2C%2014%20Soi%20Charoen%20Krung%2035%20%28Soi%20Nakhon%20Kasem%205%29%2C%20Talat%20Noi%2C%20Samphanthawong%2C%20Bangkok%2010100",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/charmgang",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/charmgang",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/393871924",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Bib Gourmand (2024, 2025)"
+      ],
+      "priceRange": "$$"
+    },
+    {
+      "id": "bkk-jek-pui-curry",
+      "name": "Jek Pui Curry",
+      "isSample": false,
+      "address": "25 Mangkon Rd (corner of Charoen Krung), Pom Prap, Pom Prap Sattru Phai, Bangkok 10100",
+      "neighbourhood": "Pom Prap Sattru Phai",
+      "coordinates": [
+        100.5095491,
+        13.7407486
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jek%20Pui%20Curry%2C%2025%20Mangkon%20Rd%20%28corner%20of%20Charoen%20Krung%29%2C%20Pom%20Prap%2C%20Pom%20Prap%20Sattru%20Phai%2C%20Bangkok%2010100",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "coconuts.co",
+          "url": "https://coconuts.co/bangkok/food-drink/jek-pui-curry-streetside-curry-cart-fans-lining-daily-despite-eat-laps",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "visitthailandtoday.com",
+          "url": "https://www.visitthailandtoday.com/restaurants/bangkok/jek-pui",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "bestdishesat.com",
+          "url": "https://bestdishesat.com/bangkok/best/panang-curry",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/6121274401",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall"
+    },
+    {
+      "id": "bkk-chakrabongse-dining",
+      "name": "Chakrabongse Dining",
+      "isSample": false,
+      "address": "396/1 Maha Rat Rd, Phra Borom Maha Ratchawang, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.489995,
+        13.7484578
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chakrabongse%20Dining%2C%20396/1%20Maha%20Rat%20Rd%2C%20Phra%20Borom%20Maha%20Ratchawang%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/chakrabongse-dining",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/best-of/the-best-places-for-thai-curry-dishes-in-bangkok",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/25888142",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Guide Thailand selection"
+      ]
+    },
+    {
+      "id": "bkk-cabbages-condoms",
+      "name": "Cabbages & Condoms",
+      "isSample": false,
+      "address": "10 Sukhumvit Soi 12, Khlong Toei, Bangkok 10110",
+      "neighbourhood": "Khlong Toei",
+      "coordinates": [
+        100.557891,
+        13.7364794
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cabbages%20%26%20Condoms%2C%2010%20Sukhumvit%20Soi%2012%2C%20Khlong%20Toei%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/cabbages-condoms",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "theculturetrip.com",
+          "url": "https://theculturetrip.com/asia/thailand/articles/10-places-to-get-the-best-thai-curry-in-bangkok",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/776745930",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-baan-somtum-sathorn",
+      "name": "Baan Somtum (Sathorn)",
+      "isSample": false,
+      "address": "9/1 Si Wiang Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.5204597,
+        13.7205292
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Baan%20Somtum%20%28Sathorn%29%2C%209/1%20Si%20Wiang%20Rd%2C%20Si%20Lom%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "phuket101.net",
+          "url": "https://www.phuket101.net/bangkok/baan-somtum-sathorn/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/1418211602",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Bib Gourmand (per Phuket101 listing)"
+      ]
+    },
+    {
+      "id": "bkk-lay-lao",
+      "name": "Lay Lao",
+      "isSample": false,
+      "address": "65 Soi Phahon Yothin 7, Sam Sen Nai, Phaya Thai, Bangkok 10400",
+      "neighbourhood": "Phaya Thai",
+      "coordinates": [
+        100.5437808,
+        13.781734
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lay%20Lao%2C%2065%20Soi%20Phahon%20Yothin%207%2C%20Sam%20Sen%20Nai%2C%20Phaya%20Thai%2C%20Bangkok%2010400",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/lay-lao",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "joinpearl.co",
+          "url": "https://joinpearl.co/restaurants/bangkok/lay-lao-phaya-thai",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/4279265777",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Bib Gourmand (2024, 2025)"
+      ],
+      "priceRange": "$$"
+    },
+    {
+      "id": "bkk-kai-yang-sua-yai-sukhumvit-39",
+      "name": "Kai Yang Sua Yai (Sukhumvit 39)",
+      "isSample": false,
+      "address": "86 Soi Sukhumvit 39, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5712012,
+        13.7331713
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kai%20Yang%20Sua%20Yai%20%28Sukhumvit%2039%29%2C%2086%20Soi%20Sukhumvit%2039%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/kai-yang-sua-yai-soi-sukhumvit-39",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "bk.asia-city.com",
+          "url": "https://bk.asia-city.com/node/91477",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/156261446",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-north",
+      "name": "North",
+      "isSample": false,
+      "address": "8 Soi Sukhumvit 33, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5678783,
+        13.7340521
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=North%2C%208%20Soi%20Sukhumvit%2033%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/north",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/north-restaurant",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/best-of/the-best-places-for-khao-soi-in-thailand",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/10740468828",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Guide Thailand selection"
+      ]
+    },
+    {
+      "id": "bkk-gedhawa",
+      "name": "Gedhawa",
+      "isSample": false,
+      "address": "78/2 Taweewan Place, Sukhumvit Soi 33, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5680121,
+        13.7358206
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Gedhawa%2C%2078/2%20Taweewan%20Place%2C%20Sukhumvit%20Soi%2033%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/gedhawa",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "bk.asia-city.com",
+          "url": "https://bk.asia-city.com/node/2978",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "coconuts.co",
+          "url": "https://coconuts.co/bangkok/food-drink/khao-soi-soul-home-style-thai-cuisine-gedhawa",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "coconuts.co",
+          "url": "https://coconuts.co/bangkok/food-drink/taste-chiang-mai-authentic-lanna-dishes-offer-gedhawa",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/324280518",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-le-du",
+      "name": "Le Du",
+      "isSample": false,
+      "address": "399/3 Silom Soi 7, Si Lom, Bang Rak, Bangkok 10500",
+      "neighbourhood": "Bang Rak",
+      "coordinates": [
+        100.529305,
+        13.7250578
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Du%2C%20399/3%20Silom%20Soi%207%2C%20Si%20Lom%2C%20Bang%20Rak%2C%20Bangkok%2010500",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "tablejourney.com",
+          "url": "https://tablejourney.com/thailand/bangkok/restaurants/le-du/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/le-du",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1239108445",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin-starred"
+      ],
+      "priceRange": "$$$$"
+    },
+    {
+      "id": "bkk-pa-lek-pa-yai-mango-sticky-rice",
+      "name": "Pa Lek-Pa Yai Mango Sticky Rice",
+      "isSample": false,
+      "address": "164 Santiphap Rd, Pom Prap Sattru Phai, Bangkok 10100",
+      "neighbourhood": "Pom Prap Sattru Phai",
+      "coordinates": [
+        100.511563,
+        13.742376
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pa%20Lek-Pa%20Yai%20Mango%20Sticky%20Rice%2C%20164%20Santiphap%20Rd%2C%20Pom%20Prap%20Sattru%20Phai%2C%20Bangkok%2010100",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Pa_Lek-Pa_Yai_mango_sticky_rice",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/12571711201",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert",
+      "highlights": [
+        "Established 1940"
+      ]
+    },
+    {
+      "id": "bkk-ji-jong-hwo",
+      "name": "Ji Jong Hwo",
+      "isSample": false,
+      "address": "872 Phiraphong Rd, Wang Burapha Phirom, Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.5012903,
+        13.7458955
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ji%20Jong%20Hwo%2C%20872%20Phiraphong%20Rd%2C%20Wang%20Burapha%20Phirom%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Ji_Jong_Hwo",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/175257890",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "Open since 1950"
+      ]
+    },
+    {
+      "id": "bkk-mit-ko-yuan",
+      "name": "Mit Ko Yuan",
+      "isSample": false,
+      "address": "Dinso Rd, opposite Bangkok City Hall (near the Giant Swing), Phra Nakhon, Bangkok 10200",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.5010936,
+        13.7537846
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mit%20Ko%20Yuan%2C%20Dinso%20Rd%2C%20opposite%20Bangkok%20City%20Hall%20%28near%20the%20Giant%20Swing%29%2C%20Phra%20Nakhon%2C%20Bangkok%2010200",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Mit_Ko_Yuan",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1524460893",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant",
+      "highlights": [
+        "In operation for over 80 years"
+      ]
+    }
+  ]
+}

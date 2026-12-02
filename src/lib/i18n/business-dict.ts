@@ -14,7 +14,7 @@ const en = {
   partnerManaged: "Updated by the business", contactVerified: "Contact verified", fromBusiness: "From the business", sourceSystem: "K's Experience", sourceBusiness: "Business", bookVia: "Book via the business", walkIn: "Walk-ins welcome", zaloBook: "Book on Zalo", min: "min", addOn: "Add-on", inCatalogue: "See the dish in the catalogue",
   timezone: "Times in Ho Chi Minh City (GMT+7)", photo: "Photo", mapsPhotos: "See photos on Google Maps",
   photoKinds: { exterior: "Outside the venue", interior: "Inside the venue", signage: "The venue sign", "served-here": "Served at this venue" },
-  // D183 Pilates studio page (Partner Portal)
+  // D184 Pilates studio page (Partner Portal)
   pilates: {
     classes: "Classes & packages", updated: "Published by the studio · {date}", trialKicker: "Trial for new customers", trial: "Trial class",
     classGroup: "Classes", packageGroup: "Packages", byAppointment: "By appointment", noTimes: "Times not published",
@@ -43,7 +43,7 @@ const vi: typeof en = {
   partnerManaged: "Cơ sở tự cập nhật", contactVerified: "Đã xác minh liên hệ", fromBusiness: "Từ cơ sở", sourceSystem: "Hệ thống", sourceBusiness: "Cơ sở", bookVia: "Đặt qua cơ sở", walkIn: "Nhận khách vãng lai", zaloBook: "Đặt qua Zalo", min: "phút", addOn: "Dịch vụ thêm", inCatalogue: "Xem món trong Danh mục",
   timezone: "Giờ TP. Hồ Chí Minh (GMT+7)", photo: "Ảnh", mapsPhotos: "Xem ảnh trên Google Maps",
   photoKinds: { exterior: "Bên ngoài cơ sở", interior: "Bên trong cơ sở", signage: "Biển hiệu", "served-here": "Phục vụ tại đây" },
-  // D183 Trang studio Pilates (Partner Portal)
+  // D184 Trang studio Pilates (Partner Portal)
   pilates: {
     classes: "Lớp học & gói tập", updated: "Studio tự đăng · {date}", trialKicker: "Buổi tập thử cho khách mới", trial: "Buổi tập thử",
     classGroup: "Lớp học", packageGroup: "Gói tập", byAppointment: "Theo lịch hẹn", noTimes: "Chưa công bố giờ",

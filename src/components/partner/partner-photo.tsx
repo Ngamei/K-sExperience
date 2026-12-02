@@ -1,5 +1,5 @@
 "use client";
-/** D183: a partner-uploaded photo (public `partner-media` bucket), or K's labelled default illustration when absent. */
+/** D184: a partner-uploaded photo (public `partner-media` bucket), or K's labelled default illustration when absent. */
 import { useState } from "react";
 import { getSupabase } from "@/lib/supabase/client";
 import { partnerPhotoUrl } from "@/lib/partner/api";

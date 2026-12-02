@@ -1,6 +1,6 @@
 "use client";
 /**
- * D183 · a Pilates studio's own page content (mockup L8 / L8m): "Classes & packages" takes the left 2/3 (the trial
+ * D184 · a Pilates studio's own page content (mockup L8 / L8m): "Classes & packages" takes the left 2/3 (the trial
  * highlighted on top, then classes, then packages; each row photo on the left, details on the right), and the right
  * 1/3 holds the studio facts and "Videos & photos". Only what the studio published is shown; empty facts read
  * "Not published yet" and a row without a photo gets K's labelled default illustration (rule 1: nothing invented).

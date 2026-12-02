@@ -93,7 +93,7 @@ describe("D107 nail services + D108 dish links", () => {
   });
 });
 
-describe("D183 Pilates studio content (mirrors migration 0030)", () => {
+describe("D184 Pilates studio content (mirrors migration 0030)", () => {
   const pilates = { address: "3/38 Quốc Hương", hasHours: true, sport: true, pilates: true };
   const book = { booking_url: "https://ufitu.example.com/book" };
 

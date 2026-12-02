@@ -1,12 +1,12 @@
 # QA report
 
-## Pilates studio editor + page — D183 (2026-12-02, branch `claude/pilates-portal`, `main` @ `52d21be` merged in)
+## Pilates studio editor + page — D184 (2026-12-02, branch `claude/pilates-portal`, `main` @ `52d21be` merged in)
 
 | # | Check | Result |
 | --- | --- | --- |
 | 1 | `npm run test:db` (local PostgreSQL 16 + PostGIS) | ✅ ALL DB TESTS PASSED (286), 7 new `P:` checks for 0030: content accepts studio facts / photos / videos / class fields; bad slots, unknown studio keys, foreign video hosts, odd photo paths and >6 photos refused; Pilates trial/class needs a format, a package needs no schedule, by appointment counts as a time; pickleball keeps the 0020 rule; another branch's photo path → `foreign_photo`; `partner-media` uploads only into a branch the user manages |
 | 2 | `tests/unit/partner-content.test.ts` | ✅ 14 (4 new): schema, `offerMissing` / `pageMissing` Pilates rule, `cleanContent` drops empty facts/slots, overlay carries studio/photos/videos |
-| 3 | `e2e-auth/partner-portal.spec.ts` "Pilates studio … (D183)" | ✅ desktop + mobile: Admin invites → owner accepts → editor: dropdown facts + own value, photo upload (own folder), video link (foreign host refused), + Add trial/class/package, week calendar add/remove, format rule blocks Publish until fixed, package price per session → publish → public page: trial highlighted, week grid, packages, facts ("Not published yet" for empty), video link, banner photo, 2/3 + 1/3 on desktop |
+| 3 | `e2e-auth/partner-portal.spec.ts` "Pilates studio … (D184)" | ✅ desktop + mobile: Admin invites → owner accepts → editor: dropdown facts + own value, photo upload (own folder), video link (foreign host refused), + Add trial/class/package, week calendar add/remove, format rule blocks Publish until fixed, package price per session → publish → public page: trial highlighted, week grid, packages, facts ("Not published yet" for empty), video link, banner photo, 2/3 + 1/3 on desktop |
 | 4 | Screenshots (editor + public, desktop + phone) | Checked by eye; the phone calendar fits 7 columns without sideways scrolling (fixed during the run) |
 | 5 | `npm run qa` | ✅ exit 0 — typecheck · lint · **398** unit/integration · build · e2e **213** + 3 skipped · auth e2e **88** · modules e2e **74** |
 | Not run | `npm run db:pull` (D112): this PR does not touch `data/` |

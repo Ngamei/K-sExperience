@@ -139,7 +139,7 @@ export async function saveDraft(sb: SupabaseClient, id: string, content: Partner
   const clean = PartnerContentSchema.parse(cleanContent(content));
   const { error } = await sb.from("partner_drafts").upsert({ establishment_id: id, content: clean }, { onConflict: "establishment_id" }); fail(error);
 }
-/** D183: partner photos live in the public `partner-media` bucket, under the branch's own folder (RLS: its team only). */
+/** D184: partner photos live in the public `partner-media` bucket, under the branch's own folder (RLS: its team only). */
 export const PARTNER_MEDIA_BUCKET = "partner-media";
 const PHOTO_EXT: Record<string, "jpg" | "png" | "webp"> = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" };
 export const PARTNER_PHOTO_MAX_BYTES = 5 * 1024 * 1024;

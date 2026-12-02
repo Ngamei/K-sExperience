@@ -109,7 +109,7 @@ const en = {
   ownDish: "Shop's own dish (not in the catalogue)", variant: "Your version (e.g. Tái, Chín)", linkedTo: "Catalogue: {name}", unlink: "Unlink",
   viewInCatalogue: "See the dish in the catalogue",
   noPublicPage: "Your public page opens when this section of K's Experience launches.", publishedNoPage: "Published. Customers will see it when this section launches.",
-  // D183 Pilates studios
+  // D184 Pilates studios
   pilates: {
     studio: "Studio", studioHint: "Customers see this on your page. Empty items show “Not published”; K's never fills them in.",
     languages: "Teaching languages", equipment: "Studio equipment", audience: "Classes for", amenities: "Amenities", bring: "What to bring",
@@ -266,7 +266,7 @@ const vi: typeof en = {
   ownDish: "Món riêng của quán (không có trong danh mục)", variant: "Kiểu của quán (vd. Tái, Chín)", linkedTo: "Danh mục: {name}", unlink: "Bỏ liên kết",
   viewInCatalogue: "Xem món trong Danh mục",
   noPublicPage: "Trang công khai sẽ mở khi mục này của K’s Experience ra mắt.", publishedNoPage: "Đã đăng. Khách sẽ thấy khi mục này ra mắt.",
-  // D183 Studio Pilates
+  // D184 Studio Pilates
   pilates: {
     studio: "Thông tin studio", studioHint: "Khách xem phần này trên trang. Mục để trống hiện “Chưa công bố”, K’s không tự điền.",
     languages: "Ngôn ngữ giảng dạy", equipment: "Thiết bị của studio", audience: "Lớp dành cho", amenities: "Tiện ích", bring: "Cần mang theo",

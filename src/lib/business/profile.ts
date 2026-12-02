@@ -111,7 +111,7 @@ export interface BusinessProfileModel {
     /** D107: how to book (walk-in, Zalo); phone and booking link are the main facts. */
     walkIn?: boolean;
     zalo?: string;
-    /** D183 (Pilates): studio facts, the studio's own photos (storage paths) and video links. */
+    /** D184 (Pilates): studio facts, the studio's own photos (storage paths) and video links. */
     studio?: import("@/lib/partner/content").PartnerContent["studio"];
     photos?: string[];
     videos?: { url: string; title?: string }[];

@@ -1,7 +1,9 @@
 "use client";
 import { MapPin } from "lucide-react";
 import { useEffect } from "react";
-import { HCMC_CENTER, HCMC_NEIGHBOURHOODS } from "@/lib/food/hcmc";
+import { getDestination } from "@/lib/places/destinations";
+import { useDestination } from "@/lib/places/use-destination";
+import { useUser } from "@/lib/store/user";
 import { haversineKm } from "@/lib/geo/geo";
 import { useT } from "@/lib/i18n/use-t";
 import { useFilters } from "@/lib/store/filters";
@@ -25,7 +27,7 @@ export function useAutoLocate(enabled = true) {
     autoLocateTried = true;
     navigator.geolocation.getCurrentPosition((p) => {
       const here: [number, number] = [p.coords.longitude, p.coords.latitude];
-      if (useFilters.getState().originPicked || haversineKm(here, HCMC_CENTER) > IN_CITY_KM) return;
+      if (useFilters.getState().originPicked || haversineKm(here, getDestination(useUser.getState().destination).cityCenter) > IN_CITY_KM) return;
       useFilters.getState().setOrigin("me", here);
     }, () => { /* refused or unavailable: keep Bến Thành */ }, { timeout: 10000, maximumAge: 300000 });
   }, [enabled]);
@@ -35,6 +37,7 @@ export function OriginSelect({ className, testid = "origin-select", autoLocate =
   const { t } = useT();
   const originId = useFilters((s) => s.originId);
   const setOrigin = useFilters((s) => s.pickOrigin);
+  const dest = useDestination();
   useAutoLocate(autoLocate);
   return (
     <label className={cn("inline-flex shrink-0 items-center gap-1 text-xs text-muted", className)} data-testid={testid}>
@@ -50,7 +53,7 @@ export function OriginSelect({ className, testid = "origin-select", autoLocate =
           navigator.geolocation?.getCurrentPosition((p) => setOrigin("me", [p.coords.longitude, p.coords.latitude]));
         }}
       >
-        {HCMC_NEIGHBOURHOODS.map((n) => <option key={n.id} value={n.id}>{n.name}</option>)}
+        {dest.origins.map((n) => <option key={n.id} value={n.id}>{n.name}</option>)}
         <option value="me">{t("nearby.myLocation")}</option>
       </select>
     </label>

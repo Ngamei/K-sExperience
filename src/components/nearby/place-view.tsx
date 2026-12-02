@@ -1,4 +1,5 @@
 "use client";
+import { OtherCountry } from "@/components/dish/dish-detail";
 import { useUser } from "@/lib/store/user";
 import { useT } from "@/lib/i18n/use-t";
 import { buildAvailabilityIndex } from "@/lib/food/availability";
@@ -12,6 +13,13 @@ import { VegBadge, useVegLevels } from "@/components/food/veg-badge";
 
 /** Food establishment page — the shared Business Profile Engine with a Food (restaurant) model. */
 export function PlaceView({ id }: { id: string }) {
+  const { restaurants } = useFoodData();
+  // D183 — a place in another country (shared link) waits while the app switches to that country.
+  if (!restaurants.some((x) => x.id === id)) return <OtherCountry />;
+  return <PlaceViewInner id={id} />;
+}
+
+function PlaceViewInner({ id }: { id: string }) {
   const { t } = useT();
   const { restaurants, links, dishById } = useFoodData();
   const saved = useUser((s) => s.savedVenues.includes(id));

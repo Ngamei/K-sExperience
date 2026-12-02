@@ -14,7 +14,7 @@ export type PartnerHours = z.infer<typeof PartnerHoursSchema>;
 
 export const OFFER_KINDS = ["trial", "class", "package", "dish", "drink", "service", "other"] as const;
 export const PRICE_TYPES = ["fixed", "from", "range", "per_nail"] as const;
-/** D183 · Pilates studios: format presets, equipment presets, studio-fact presets (owners can add their own: "Khác"). */
+/** D184 · Pilates studios: format presets, equipment presets, studio-fact presets (owners can add their own: "Khác"). */
 export const PILATES_FORMATS = ["Nhóm nhỏ", "1 kèm 1", "Nhóm"] as const;
 export const PILATES_EQUIPMENT = ["Reformer", "Mat", "Cadillac / Tower", "Chair", "Barrel"] as const;
 export const STUDIO_FACT_OPTIONS = {
@@ -49,7 +49,7 @@ export const PartnerOfferSchema = z.object({
   price_type: z.enum(PRICE_TYPES).optional(),
   price_max_vnd: z.number().int().min(0).max(100_000_000).optional(),
   addon_of: z.string().max(120).optional(),
-  // D183 · Pilates: format (+ max people), equipment, weekly times or by appointment, package sessions/validity, photo
+  // D184 · Pilates: format (+ max people), equipment, weekly times or by appointment, package sessions/validity, photo
   format: z.string().trim().min(1).max(40).optional(),
   max_people: z.number().int().min(1).max(100).optional(),
   equipment: z.string().trim().min(1).max(40).optional(),
@@ -76,7 +76,7 @@ export const PartnerContentSchema = z.object({
   // D107 · how to book: walk-in, and a Zalo number or zalo.me link (phone and booking_url above count too)
   walk_in: z.boolean().optional(),
   zalo: z.string().regex(/^(\+?[0-9 .-]{8,20}|https:\/\/(zalo\.me|oa\.zalo\.me)\/\S+)$/).max(200).optional(),
-  // D183 · studio facts (Pilates), photos (up to 6, the first is the banner) and video links (up to 6)
+  // D184 · studio facts (Pilates), photos (up to 6, the first is the banner) and video links (up to 6)
   studio: z.object({
     languages: z.array(z.string().trim().min(1).max(40)).max(12).optional(),
     equipment: z.array(z.string().trim().min(1).max(40)).max(12).optional(),
@@ -109,10 +109,10 @@ export function cleanContent(c: PartnerContent): PartnerContent {
 export type MissingItem = "address" | "hours" | "offer_schedule" | "offer_booking" | "offer_format" | "service_duration" | "booking_method" | "unknown_dish";
 export interface BaseListing { address?: string | null; hasHours: boolean; sport: boolean; nail?: boolean; pilates?: boolean; phone?: string | null }
 
-/** D183: a class has a time when it has weekly slots, is by appointment, or (older pages) a schedule text. */
+/** D184: a class has a time when it has weekly slots, is by appointment, or (older pages) a schedule text. */
 export const hasSchedule = (o: PartnerOffer) => Boolean(o.slots?.length || o.by_appointment || o.schedule?.trim());
 
-/** D183: what is still missing on one Pilates trial / class / package (shown on that row in the editor). */
+/** D184: what is still missing on one Pilates trial / class / package (shown on that row in the editor). */
 export function offerMissing(o: PartnerOffer, c: PartnerContent, base: BaseListing): MissingItem[] {
   const out: MissingItem[] = [];
   if (!["trial", "class", "package"].includes(o.kind)) return out;

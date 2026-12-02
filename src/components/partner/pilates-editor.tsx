@@ -1,6 +1,6 @@
 "use client";
 /**
- * D183 · Pilates studios in the Partner Portal editor (mockups O3c / Flow 8, PO "Build" 02/12/2026):
+ * D184 · Pilates studios in the Partner Portal editor (mockups O3c / Flow 8, PO "Build" 02/12/2026):
  *   • Studio facts as dropdowns (preset lists + the owner's own "Khác" values), what to bring, up to 6 photos, video links.
  *   • "+ Add" menu with three types only (trial / class / package). One row open at a time; closed rows show a summary.
  *   • Trial / class: format (+ max people), equipment, length, price, a weekly timetable picked on a week calendar

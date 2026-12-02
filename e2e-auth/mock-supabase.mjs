@@ -21,7 +21,7 @@ RESTAURANTS.push({ id: "test-nail-salon", name: "[TEST] Tiệm Nail Mẫu", addr
 // other modules keep falling back to their bundled files, as before.
 const BEAUTY_ITEMS = JSON.parse(readFileSync(new URL("../data/experiences/beauty.json", import.meta.url), "utf8")).items.map((i) => ({ id: i.id, experience_id: "beauty", name_vi: i.nameVi, name_en: i.nameEn, alt_names: i.altNames, category: i.category, attributes: i.attributes, description_vi: i.description.vi, description_en: i.description.en, photos: i.photos, sources: i.sources, verification_status: i.verification.status, dataset: i.dataset }));
 const NAIL_TAG = { establishment_id: "test-nail-salon", experience_id: "beauty" };
-// D183: the Thảo Điền Pilates studio from the bundled Sport data, so the Pilates editor and page can be exercised.
+// D184: the Thảo Điền Pilates studio from the bundled Sport data, so the Pilates editor and page can be exercised.
 const PILATES_ID = "ufitu-pilates-thao-dien-3-38-quoc-huong";
 { const e = JSON.parse(readFileSync(new URL("../data/experiences/sport.json", import.meta.url), "utf8")).establishments.find((x) => x.id === PILATES_ID);
   RESTAURANTS.push({ id: e.id, name: e.name, address: e.address, neighbourhood: e.neighbourhood, venue_type: e.venueType, is_sample: false, opening_hours: e.openingHours ?? null, contact: e.contact ?? null }); }
@@ -138,7 +138,7 @@ createServer(async (req, res) => {
     db.objects[path] = Buffer.concat(chunks);
     return send(res, 200, { Key: `report-evidence/${path}`, Id: randomUUID() });
   }
-  // D183: public partner-media bucket — the branch's own team uploads into <branch id>/…; anyone reads.
+  // D184: public partner-media bucket — the branch's own team uploads into <branch id>/…; anyone reads.
   if (p.startsWith("/storage/v1/object/partner-media/") && req.method === "POST") {
     const sub = subOf(req), path = decodeURIComponent(p.slice("/storage/v1/object/partner-media/".length));
     const chunks = []; for await (const c of req) chunks.push(c);
@@ -355,7 +355,7 @@ createServer(async (req, res) => {
           if (!(d.walk_in || d.phone || base.contact?.phone || d.zalo || d.booking_url)) miss.push("booking_method");
         }
         if ((d.offers ?? []).some((o) => o.catalogue_id && !DISHES.some((x) => x.id === o.catalogue_id))) miss.push("unknown_dish");
-        // 0030 (D183): Pilates — format for each trial/class; a time (slots, by appointment or schedule text) except for packages; a booking link; own photos only
+        // 0030 (D184): Pilates — format for each trial/class; a time (slots, by appointment or schedule text) except for packages; a booking link; own photos only
         if (a.est === PILATES_ID) {
           for (const o of d.offers ?? []) {
             if (!["trial", "class", "package"].includes(o.kind)) continue;

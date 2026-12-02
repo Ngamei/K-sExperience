@@ -3,11 +3,13 @@ import { z } from "zod";
 /* ---------------------------------------------------------------------------------------------
  * Controlled vocabularies
  * ------------------------------------------------------------------------------------------- */
+/** Vietnam's six culinary regions. D183: other countries' regions are prefixed by their country ("th-north", "my-borneo"). */
 export const REGION_IDS = ["mien-bac", "bac-trung-bo", "nam-trung-bo", "tay-nguyen", "dong-nam-bo", "tay-nam-bo"] as const;
+const regionIdSchema = z.string().regex(/^[a-z0-9-]+$/);
 export const CATEGORIES = ["savory", "sweet", "snack", "drink"] as const;
 export const DISH_TYPES = [
   "noodle-soup", "noodles", "rice", "banh", "bread", "rolls", "hotpot", "grilled", "salad",
-  "stew", "porridge", "soup", "che", "dessert", "fried", "cured", "seafood", "confection", "coffee", "tea", "beer",
+  "stew", "porridge", "soup", "che", "dessert", "fried", "cured", "seafood", "confection", "coffee", "tea", "beer", "curry", "skewer",
 ] as const;
 export const TASTES = [
   "savory", "sweet", "sour", "salty", "spicy", "bitter", "umami", "herbal", "rich", "light",
@@ -22,7 +24,7 @@ export const MEAL_TIMES = ["breakfast", "lunch", "afternoon", "dinner", "late-ni
 export const VERIFICATION_STATUSES = ["seed-unverified", "pending-review", "verified", "rejected"] as const;
 export const DATASETS = ["seed", "master"] as const;
 
-export type RegionId = (typeof REGION_IDS)[number];
+export type RegionId = string;
 export type Category = (typeof CATEGORIES)[number];
 export type DishType = (typeof DISH_TYPES)[number];
 export type Taste = (typeof TASTES)[number];
@@ -48,7 +50,7 @@ const photo = z.object({
  * Geography
  * ------------------------------------------------------------------------------------------- */
 export const RegionSchema = z.object({
-  id: z.enum(REGION_IDS),
+  id: regionIdSchema,
   nameVi: z.string(),
   nameEn: z.string(),
   color: z.string(),
@@ -64,11 +66,12 @@ export const ProvinceSchema = z.object({
   nameVi: z.string(),
   nameEn: z.string(),
   iso: z.string(),
-  regionId: z.enum(REGION_IDS),
+  regionId: regionIdSchema,
   kind: z.enum(["city", "province"]),
   labelPoint: lonLat,
   bbox: z.array(z.number()).length(4),
-  current: z.object({ id: z.string(), nameVi: z.string(), nameEn: z.string(), kind: z.enum(["city", "province"]) }),
+  /** Vietnam only: the province-level unit after the 2025 reform. */
+  current: z.object({ id: z.string(), nameVi: z.string(), nameEn: z.string(), kind: z.enum(["city", "province"]) }).optional(),
 });
 export type Province = z.infer<typeof ProvinceSchema>;
 
@@ -88,7 +91,7 @@ export type Archipelago = z.infer<typeof ArchipelagoSchema>;
 export const DishOriginSchema = z.object({
   /** Historical province (one of 63). Omitted when the origin is region-wide. */
   provinceId: z.string().optional(),
-  regionId: z.enum(REGION_IDS),
+  regionId: regionIdSchema,
   role: z.enum(["primary", "associated"]),
 });
 export type DishOrigin = z.infer<typeof DishOriginSchema>;
@@ -132,7 +135,15 @@ export const DishSchema = z.object({
   /** Groups meaningful regional variants (e.g. all phở) without merging them into one record. */
   family: z.string().optional(),
   origins: z.array(DishOriginSchema).min(1),
-  regionIds: z.array(z.enum(REGION_IDS)).min(1),
+  regionIds: z.array(regionIdSchema).min(1),
+  /** D183 — the dish's country (absent = Vietnam). */
+  country: z.enum(["vn", "th", "my"]).optional(),
+  /** D183 — the name in the local script when it is not Latin (Thai). `nameVi` holds the local name in Latin script. */
+  nameScript: z.string().optional(),
+  /** D183 — eaten across the whole country (no single origin); shown by the capital on the map. */
+  nationwide: z.boolean().optional(),
+  /** D183 (Malaysia) — true when it is typically halal / widely sold halal, false when traditionally pork-based. */
+  halalCommon: z.boolean().optional(),
   ingredients: z.array(z.string()),
   taste: z.array(z.enum(TASTES)),
   /** 0–3, or absent when the intensity is not recorded (unknown). Never defaulted to 0: unknown must not pass "no spice". */

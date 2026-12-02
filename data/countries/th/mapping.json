@@ -1,0 +1,1027 @@
+{
+  "metadata": {
+    "note": "D183 — dish ↔ venue links for Bangkok (batch CC-BKK-001)."
+  },
+  "links": [
+    {
+      "dishId": "pad-thai",
+      "restaurantId": "bkk-thipsamai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wikipedia: restaurant notable for its pad thai with sun-dried sen chan noodles and homemade prawn oil; Time Out: one of the best-known pad Thai restaurants in Bangkok",
+        "url": "https://en.wikipedia.org/wiki/Thipsamai"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pad-thai",
+      "restaurantId": "bkk-baan-phadthai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Listed by Thaiger and Time Out among the best pad thai spots in Bangkok; Seth Lui: Michelin-awarded crab pad thai",
+        "url": "https://thethaiger.com/guides/best-of/10-best-places-to-go-for-delicious-pad-thai-in-bangkok"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "tom-yum-goong",
+      "restaurantId": "bkk-p-aor",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "EatingThaiFood: 'The best tom yum goong noodles in Bangkok?' — tom yum soup with prawns/lobster over noodles",
+        "url": "https://www.eatingthaifood.com/the-best-tom-yum-goong-noodles-in-bangkok/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "som-tam",
+      "restaurantId": "bkk-somtum-der-sala-daeng",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin notes the famous som tam, Isan or Thai style",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/somtum-der-si-lom"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "larb",
+      "restaurantId": "bkk-somtum-der-sala-daeng",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Visit Thailand Today: som tam in a dozen variations and larb",
+        "url": "https://www.visitthailandtoday.com/restaurants/bangkok/somtum-der-sala-daeng"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "som-tam",
+      "restaurantId": "bkk-hai-somtam-convent",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Isaan restaurant; som tam from about 50 baht (BK Magazine)",
+        "url": "https://bk.asia-city.com/node/79766"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "gai-yang",
+      "restaurantId": "bkk-hai-somtam-convent",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: gai yang dark and gorgeously caramelized; Atlas Obscura: marinated grilled chicken",
+        "url": "https://www.timeout.com/bangkok/restaurants/hai-som-tam-convent"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "som-tam",
+      "restaurantId": "bkk-som-tam-jay-so",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Famous som tam stall on Soi Phiphat 2 (Time Out, Afar)",
+        "url": "https://www.timeout.com/bangkok/restaurants/som-tam-jay-so"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-man-gai",
+      "restaurantId": "bkk-go-ang-pratunam-chicken-rice",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Khao man gai: silky poached chicken atop fragrant oiled rice (Smart Local)",
+        "url": "https://thesmartlocal.com/thailand/go-ang-pratunam"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-man-gai",
+      "restaurantId": "bkk-kuang-heng-pratunam-chicken-rice",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Kuang Heng Pratunam Hainanese chicken rice, 40 THB",
+        "url": "https://www.trazy.com/spot/3212/kuang-heng-kaiton-pratunam-restaurant-cafe"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-soi",
+      "restaurantId": "bkk-hom-duan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Ideal Magazine: famous for its rich and creamy khao soi",
+        "url": "https://idealmagazine.co.uk/?p=177807"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kaeng-hang-le",
+      "restaurantId": "bkk-hom-duan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "BK Magazine: luscious gaeng hang lay",
+        "url": "https://bk.asia-city.com/node/114510"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "sai-ua",
+      "restaurantId": "bkk-hom-duan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "BK Magazine: spicy sai oua",
+        "url": "https://bk.asia-city.com/node/114510"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-soi",
+      "restaurantId": "bkk-khao-soi-lamduan-fah-ham-bangkok",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Bangkok branch of 70-year-old Chiang Mai khao soi joint Lamduan Fah Ham",
+        "url": "https://idealmagazine.co.uk/?p=177807"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-soi",
+      "restaurantId": "bkk-khao-ekkamai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin 'best places for khao soi in Thailand': a contemporary, refined take on khao soi",
+        "url": "https://guide.michelin.com/en/best-of/the-best-places-for-khao-soi-in-thailand"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "mango-sticky-rice",
+      "restaurantId": "bkk-mae-varee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: Mae Varee Mango Sticky Rice, Thonglor's favourite mango sticky rice shop",
+        "url": "https://www.timeout.com/bangkok/restaurants/mae-varee-mango-sticky-rice"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "mango-sticky-rice",
+      "restaurantId": "bkk-kor-panich",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: 90-year-old mango sticky rice shop (founded 1932)",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/the-secret-behind-bangkok-s-90-year-old-mango-sticky-rice-shop-k-panich"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-niao",
+      "restaurantId": "bkk-kor-panich",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wikipedia: shop known for its sweet sticky rice (khao niao mun)",
+        "url": "https://en.wikipedia.org/wiki/Kor_Panich"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "mango-sticky-rice",
+      "restaurantId": "bkk-boonsap-thai-desserts",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "A Chef's Tour: for mango sticky rice, Boonsap Thai Desserts has it figured out",
+        "url": "https://achefstour.com/blog/best-mango-sticky-rice-bangkok"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khai-jiao",
+      "restaurantId": "bkk-krua-apsorn-sam-sen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out (Samsen listing): crab omelette, B100",
+        "url": "https://www.timeout.com/bangkok/restaurants/krua-apsorn"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khai-jiao",
+      "restaurantId": "bkk-jay-fai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin praises the crispy, golden-brown crab omelettes (khai jiao pu)",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/jay-fai"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "tom-yum-goong",
+      "restaurantId": "bkk-jay-fai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Afar: complex tom yum goong (hot and sour shrimp soup) is one of the signature dishes",
+        "url": "https://www.afar.com/places/raan-jay-fai-bangkok"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "hoy-tod",
+      "restaurantId": "bkk-hoy-tod-chaw-lae",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: Hoy Tod Chaw Lae, Thonglor oyster/mussel omelette shop",
+        "url": "https://www.timeout.com/bangkok/restaurants/hoy-tod-chaw-lae"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-kha-moo",
+      "restaurantId": "bkk-charoen-saeng-silom",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: one of the best braised pork legs in Bangkok; recipe since 1959",
+        "url": "https://guide.michelin.com/th/en/article/features/why-bangkok-is-a-street-food-capital-and-these-are-street-bites-to-try"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "jok",
+      "restaurantId": "bkk-jok-prince",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: congee smooth and savoury with a smoky aroma; known for over six decades",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/video-bib-gourmand-journey-in-charoen-krung-bangkok"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kuay-jap",
+      "restaurantId": "bkk-nai-ek-roll-noodles",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: Nai Ek roll noodles (guay jub) began as a Chinatown pushcart over fifty years ago",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kuay-jap",
+      "restaurantId": "bkk-guay-jub-ouan-pochana",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: its bowl of guay jub with assorted pork innards is a must for noodle soup lovers",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pa-thong-ko",
+      "restaurantId": "bkk-pa-tong-go-savoey",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin Yaowarat street-food article: Pa Tong Go Savoey, late-night pa thong ko (fried dough) stall",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "jok",
+      "restaurantId": "bkk-joke-sam-yan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "EatingThaiFood: Thai congee rice porridge at Joke Samyan",
+        "url": "https://www.eatingthaifood.com/thai-congee-rice-porridge-at-joke-samyan/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-mok-gai",
+      "restaurantId": "bkk-home-cuisine-islamic-restaurant",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Fodor's: most famous for the khao mok gai (chicken biryani) served with pickles and sweet yogurt sauce",
+        "url": "https://fodors.fodors.com/world/asia/thailand/bangkok/restaurants/reviews/home-cuisine-islamic-restaurant-588637"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "massaman-curry",
+      "restaurantId": "bkk-home-cuisine-islamic-restaurant",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Tablejourney: massaman lamb curry and roti with beef are the canonical orders at this halal family kitchen",
+        "url": "https://tablejourney.com/thailand/bangkok/dietary/halal/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "roti",
+      "restaurantId": "bkk-home-cuisine-islamic-restaurant",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Tablejourney: Thai-Muslim curries, biryani and roti since 2000",
+        "url": "https://tablejourney.com/thailand/bangkok/dietary/halal/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "roti",
+      "restaurantId": "bkk-karim-roti-mataba",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Roti and curry shop; mataba (fried folded roti with filling) highlighted",
+        "url": "https://gurulist.net/en/bangkok/theme-restaurants/karim-roti-mataba-17108.htm"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "massaman-curry",
+      "restaurantId": "bkk-karim-roti-mataba",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Reviewers repeatedly highlight the massaman beef curry served with roti",
+        "url": "https://gurulist.net/en/bangkok/theme-restaurants/karim-roti-mataba-17108.htm"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "massaman-curry",
+      "restaurantId": "bkk-saneh-jaan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: flavoursome massaman curry with slow-cooked Kamphaeng Saen beef",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/saneh-jaan"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "green-curry",
+      "restaurantId": "bkk-saneh-jaan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out recommends kaeng kiew waan (green curry) and massaman curry",
+        "url": "https://www.timeout.com/bangkok/restaurants/saneh-jaan"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kaeng-tai-pla",
+      "restaurantId": "bkk-janhom",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Southern Thai restaurant; kaeng tai pla is a signature dish, chef makes her own curry paste",
+        "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/janhom"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "gai-tod-hat-yai",
+      "restaurantId": "bkk-haroy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: Hat Yai fried chicken, an iconic easy eat from the south",
+        "url": "https://www.timeout.com/bangkok/restaurants/haroy"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-yam",
+      "restaurantId": "bkk-sorn",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: revamped menu highlights Southern gems like khao yam, a spicy rice salad from Pattani",
+        "url": "https://guide.michelin.com/en/article/dining-out/the-inspectors-reveal-all-sorn-thailand-first-three-michelin-star"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-man-gai",
+      "restaurantId": "bkk-watsana-khao-man-gai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin-listed khao man gai shophouse that has kept its customers despite several moves",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/watsana-khao-man-gai"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "boat-noodles",
+      "restaurantId": "bkk-nai-berm-boat-noodles",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "TheSmartLocal best boat noodles in Bangkok: Nai Berm Boat Noodles",
+        "url": "https://thesmartlocal.com/thailand/best-boat-noodles-in-bangkok/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "boat-noodles",
+      "restaurantId": "bkk-lung-pratunam-boat-noodles",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "TheSmartLocal best boat noodles in Bangkok: Lung Pratunam Boat Noodles",
+        "url": "https://thesmartlocal.com/thailand/best-boat-noodles-in-bangkok/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "boat-noodles",
+      "restaurantId": "bkk-doy-kuay-teow-reua",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "EatingThaiFood 'Battle of the Boat Noodles': Doy Kuay Teow Reua, 10 min walk from Victory Monument boat noodle alley",
+        "url": "https://eatingthaifood.com/restaurants/thai-boat-noodles-doy-kuay-teow-reua"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "boat-noodles",
+      "restaurantId": "bkk-thong-smith-central-embassy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Thong Smith Siamese boat noodles, incl. wagyu boat noodles",
+        "url": "https://timeout.com/bangkok/restaurants/thong-smith-central-embassy"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "oliang",
+      "restaurantId": "bkk-ek-teng-phu-ki",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Coconuts: customers flock to Soi Phat Sai to try the old-style oliang at this century-old family cafe",
+        "url": "https://coconuts.co/bangkok/food-drink/after-a-century-of-coffee-chinatown-family-remakes-cafe-for-the-selfie-generation"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "oliang",
+      "restaurantId": "bkk-kope-hya-tai-kee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "The World of Street Food: iced o-liang coffee, 60 baht, at Kope Hya Tai Kee",
+        "url": "https://www.theworldofstreetfood.com/2020/08/o-liang-or-traditional-thai-iced-coffee.html"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "cha-yen",
+      "restaurantId": "bkk-chatramue-yaowarat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Thaiger: Cha Tra Mue, a go-to Thai tea spot since 1945, makes a classic bright-orange Thai tea",
+        "url": "https://thethaiger.com/guides/best-of/a-taste-of-tradition-discover-bangkoks-authentic-thai-tea-shops"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "cha-yen",
+      "restaurantId": "bkk-mont-nomsod-dinso",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Listed first in Thaiger's guide to Bangkok's authentic Thai tea shops",
+        "url": "https://thethaiger.com/guides/best-of/a-taste-of-tradition-discover-bangkoks-authentic-thai-tea-shops"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "cha-yen",
+      "restaurantId": "bkk-bangkok-trading-post-137-pillars-suites",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin Thai milk tea article: Bangkok Trading Post serves cha yen with syrup on the side",
+        "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "cha-yen",
+      "restaurantId": "bkk-the-lounge-four-seasons-hotel-bangkok-at-chao-phraya-river",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: The Lounge tops its cha yen with a feather-light, vanilla-scented whipped cream",
+        "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "cha-yen",
+      "restaurantId": "bkk-mocha-muffins-anantara-siam-bangkok",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: Mocha & Muffins at Anantara Siam serves cha yen topped with a teddy-bear-shaped Thai tea ice cube",
+        "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "i-tim-kathi",
+      "restaurantId": "bkk-nattaporn-ice-cream",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Family-run Thai-style ice cream parlour; coconut milk ice cream is one of its most famous offerings (Wikipedia: flavours include fresh coconut)",
+        "url": "https://en.wikipedia.org/wiki/Nattaporn_Ice_Cream"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khanom-buang",
+      "restaurantId": "bkk-khanom-bueang-wan-phueng-noi-chok-chai-4",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: shop entirely devoted to the dessert known as khanom bueang",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/khanom-bueang-wan-phueng-noi-chok-chai-4"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khanom-buang",
+      "restaurantId": "bkk-khanom-beung-thai-talad-plu-sirinthip",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: khanom beung Thai stall in front of Talat Phlu market, long-running family queue",
+        "url": "https://www.timeout.com/bangkok/restaurants/khanom-beung-thai-talad-plu-sirinthip"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-pad",
+      "restaurantId": "bkk-here-hai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin recommends the fried rice with crabmeat; Time Out: fried rice packed with charred flavours and heaps of crab",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/here-hai"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pad-kra-pao",
+      "restaurantId": "bkk-phed-mark",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Phad kaprao eatery by vlogger Mark Wiens serving only pad kaprao (spicy basil stir-fry)",
+        "url": "https://www.theworldofstreetfood.com/2021/02/phed-mark-spiciest-pad-kaprao-in.html"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "red-curry",
+      "restaurantId": "bkk-methavalai-sorndaeng",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: crab meat and acacia red curry (kaeng kua cha-om pu), curry pastes made from scratch",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/methavalai-sorndaeng"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "tom-kha-gai",
+      "restaurantId": "bkk-nusara",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "TableCheck: the classic tom kha soup with Chef Ton's creative flair; Tablejourney lists tom kha as a signature",
+        "url": "https://www.tablecheck.com/en/blog/5-things-to-know-nusara-bangkok/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "massaman-curry",
+      "restaurantId": "bkk-nusara",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Tablejourney lists massaman lamb shank among Nusara's signatures",
+        "url": "https://tablejourney.com/thailand/bangkok/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "panang-curry",
+      "restaurantId": "bkk-charmgang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: standout phanaeng curry of braised beef cheek",
+        "url": "https://www.timeout.com/bangkok/restaurants/charmgang"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "green-curry",
+      "restaurantId": "bkk-jek-pui-curry",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Musical-chairs curry cart; popular options include yellow crab curry and green chicken curry",
+        "url": "https://coconuts.co/bangkok/food-drink/jek-pui-curry-streetside-curry-cart-fans-lining-daily-despite-eat-laps"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "panang-curry",
+      "restaurantId": "bkk-jek-pui-curry",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Panang pork curry about 40 baht, more depth than the yellow curry",
+        "url": "https://bestdishesat.com/bangkok/best/panang-curry"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "red-curry",
+      "restaurantId": "bkk-chakrabongse-dining",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin best-of Thai curries: a highlight is kaeng phet pet yang, red curry with roasted duck",
+        "url": "https://guide.michelin.com/th/en/best-of/the-best-places-for-thai-curry-dishes-in-bangkok"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "green-curry",
+      "restaurantId": "bkk-cabbages-condoms",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Culture Trip best Thai curry in Bangkok: chewy homemade fish balls in a rich green curry at Cabbages & Condoms",
+        "url": "https://theculturetrip.com/asia/thailand/articles/10-places-to-get-the-best-thai-curry-in-bangkok"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "som-tam",
+      "restaurantId": "bkk-baan-somtum-sathorn",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: more than 30 som tam variations, from about 70 THB",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "larb",
+      "restaurantId": "bkk-baan-somtum-sathorn",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: larb and namtok around 100 THB",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "nam-tok-moo",
+      "restaurantId": "bkk-baan-somtum-sathorn",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: larb and namtok around 100 THB; Phuket101: grilled pork neck and Isaan staples",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "gai-yang",
+      "restaurantId": "bkk-baan-somtum-sathorn",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: grilled chicken at 80 THB",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-niao",
+      "restaurantId": "bkk-baan-somtum-sathorn",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Phuket101: Isaan staples incl. grilled pork neck, larb and sticky rice",
+        "url": "https://www.phuket101.net/bangkok/baan-somtum-sathorn/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "som-tam",
+      "restaurantId": "bkk-lay-lao",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: 'Som Tam comes to the beach' — Isan dishes with fresh seafood; Luang Phrabang green papaya salad a standout",
+        "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/lay-lao"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "gai-yang",
+      "restaurantId": "bkk-kai-yang-sua-yai-sukhumvit-39",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Kai yang (Isaan grilled chicken) specialist; Time Out lists the Sukhumvit 39 branch",
+        "url": "https://www.timeout.com/bangkok/restaurants/kai-yang-sua-yai-soi-sukhumvit-39"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-soi",
+      "restaurantId": "bkk-north",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin highlights the flavourful khao soi; Time Out: Yunnan-influenced khao soi with black cardamom",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/north"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kaeng-hang-le",
+      "restaurantId": "bkk-north",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: khan toke set for two elevated with wagyu hang le curry",
+        "url": "https://www.timeout.com/bangkok/restaurants/north-restaurant"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-soi",
+      "restaurantId": "bkk-gedhawa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Coconuts: 'Khao Soi for the Soul' — home-style northern Thai cuisine at Gedhawa",
+        "url": "https://coconuts.co/bangkok/food-drink/khao-soi-soul-home-style-thai-cuisine-gedhawa"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "sai-ua",
+      "restaurantId": "bkk-gedhawa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Coconuts: Lanna hors d'oeuvres platter with nam prik noom, nam prik ong, pork rinds and sai aua sausages",
+        "url": "https://coconuts.co/bangkok/food-drink/taste-chiang-mai-authentic-lanna-dishes-offer-gedhawa"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "nam-prik-noom",
+      "restaurantId": "bkk-gedhawa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Coconuts: platter of the two iconic chili pastes nam prik noom and nam prik ong; Time Out praises the green chili dip",
+        "url": "https://coconuts.co/bangkok/food-drink/taste-chiang-mai-authentic-lanna-dishes-offer-gedhawa"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kaeng-hang-le",
+      "restaurantId": "bkk-gedhawa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: one of the best hang le curries we've ever had",
+        "url": "https://www.timeout.com/bangkok/restaurants/gedhawa"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-kluk-kapi",
+      "restaurantId": "bkk-le-du",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Tablejourney names khao kluk kapi (river prawn with turmeric rice) among Le Du's signature dishes",
+        "url": "https://tablejourney.com/thailand/bangkok/restaurants/le-du/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "mango-sticky-rice",
+      "restaurantId": "bkk-pa-lek-pa-yai-mango-sticky-rice",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wikipedia: Thai dessert shop known for its mango sticky rice (Nam Dok Mai mangoes, Chiang Rai sticky rice)",
+        "url": "https://en.wikipedia.org/wiki/Pa_Lek-Pa_Yai_mango_sticky_rice"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-niao",
+      "restaurantId": "bkk-pa-lek-pa-yai-mango-sticky-rice",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wikipedia: sticky rice steamed daily by the owner to the traditional recipe",
+        "url": "https://en.wikipedia.org/wiki/Pa_Lek-Pa_Yai_mango_sticky_rice"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "rad-na",
+      "restaurantId": "bkk-ji-jong-hwo",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wikipedia: popular dishes include beef rad na",
+        "url": "https://en.wikipedia.org/wiki/Ji_Jong_Hwo"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-pad",
+      "restaurantId": "bkk-ji-jong-hwo",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wikipedia: roasted red pork (char siu) fried rice is a popular dish",
+        "url": "https://en.wikipedia.org/wiki/Ji_Jong_Hwo"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pad-kra-pao",
+      "restaurantId": "bkk-ji-jong-hwo",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wikipedia infobox lists phat kaphrao among its food types",
+        "url": "https://en.wikipedia.org/wiki/Ji_Jong_Hwo"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "tom-yum-goong",
+      "restaurantId": "bkk-mit-ko-yuan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wikipedia: signature dishes include tom yum goong",
+        "url": "https://en.wikipedia.org/wiki/Mit_Ko_Yuan"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khao-pad",
+      "restaurantId": "bkk-mit-ko-yuan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Wikipedia: khao phat rot fai, a rare Thai-style fried rice with a reddish sauce",
+        "url": "https://en.wikipedia.org/wiki/Mit_Ko_Yuan"
+      },
+      "lastVerified": "2026-12-02"
+    }
+  ]
+}

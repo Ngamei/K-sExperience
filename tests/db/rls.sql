@@ -1081,7 +1081,7 @@ insert into results select 'N: a short generic listing name ("Quán") does not f
 insert into results select 'N: submissions are audited', count(*) >= 3 from content_audit where table_name = 'partner_business_submissions';
 insert into results select 'N: duplicate helpers not executable by API roles', not has_function_privilege('authenticated', 'partner_possible_duplicates(text, text)', 'execute')
   and not has_function_privilege('anon', 'partner_norm(text)', 'execute');
--- 0030 D183: Pilates studios (studio facts, photos, videos, class format / weekly slots / packages)
+-- 0030 D184: Pilates studios (studio facts, photos, videos, class format / weekly slots / packages)
 reset role;
 insert into results select 'P: content accepts Pilates studio facts, photos, videos and class fields', partner_content_valid('{"studio":{"languages":["Tiếng Việt","English"],"equipment":["Reformer","Spine Corrector"],"bring":"Tất chống trượt"},"photos":["ufitu-pilates-thao-dien-3-38-quoc-huong/0a1b2c3d4e.jpg"],"videos":[{"url":"https://www.youtube.com/watch?v=abc","title":"Một buổi Reformer"}],"offers":[{"kind":"trial","title":"Buổi tập thử · Reformer","format":"Nhóm nhỏ","max_people":6,"equipment":"Reformer","duration_min":50,"slots":["tue-18:00","sat-09:00"],"price_vnd":350000},{"kind":"package","title":"Gói 10 buổi","sessions":10,"valid_months":3,"covers":"Reformer nhóm nhỏ","price_vnd":4000000}]}'::jsonb);
 insert into results select 'P: bad slots, unknown studio keys, foreign video hosts and odd photo paths refused',

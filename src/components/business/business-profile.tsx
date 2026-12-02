@@ -248,7 +248,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
       )}
 
       <section className="space-y-4 rounded-3xl border border-line/80 bg-paper p-4 md:p-5">
-        {/* D183: the business's own first photo is the banner; otherwise K's licensed photo or illustration. */}
+        {/* D184: the business's own first photo is the banner; otherwise K's licensed photo or illustration. */}
         {m.partner?.photos?.length ? <PartnerPhoto path={m.partner.photos[0]} alt={m.name} className="h-48 w-full md:h-64" fallbackLabel={s.illustration} testid="hero-partner-photo" />
           : <HeroMedia def={def} s={s} venueId={m.id} name={m.name} mapsUrl={m.isSample ? undefined : m.mapsUrl} />}
         {/* D147: under the photo, the details take 2/3 and "On the map" the right 1/3. */}
@@ -303,7 +303,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
         </div>
       </section>
 
-      {/* D183: a Pilates studio's own content — classes & packages 2/3, studio facts + videos & photos 1/3. */}
+      {/* D184: a Pilates studio's own content — classes & packages 2/3, studio facts + videos & photos 1/3. */}
       {m.type === "pilates" && m.partner ? (<>
         <div className="grid gap-5 md:grid-cols-3" data-testid="pilates-public">
           <div className="min-w-0 md:col-span-2">

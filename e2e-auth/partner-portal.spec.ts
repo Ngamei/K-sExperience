@@ -353,7 +353,7 @@ test("nail salon: services menu with groups, duration, price types, add-ons and 
   expect(pub.offers[1]).toMatchObject({ addon_of: "Sơn gel tay", price_type: "per_nail", price_vnd: 10000 });
 });
 
-test("Pilates studio: studio facts, photos, videos, trial/class/package, week calendar and the format rule; public page 2/3 + 1/3 (D183)", async ({ browser, isMobile }) => {
+test("Pilates studio: studio facts, photos, videos, trial/class/package, week calendar and the format rule; public page 2/3 + 1/3 (D184)", async ({ browser, isMobile }) => {
   const STUDIO = "ufitu-pilates-thao-dien-3-38-quoc-huong";
   const ownerEmail = unique("pilates-owner");
   const owner = await signedIn(browser, ownerEmail);

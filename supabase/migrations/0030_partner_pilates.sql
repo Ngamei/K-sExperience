@@ -1,4 +1,4 @@
--- 0030 · Pilates studios in the Partner Portal (D183, PO "Build" 02/12/2026 after the O3c / L8 mockups).
+-- 0030 · Pilates studios in the Partner Portal (D184, PO "Build" 02/12/2026 after the O3c / L8 mockups).
 --   • Studio facts: languages, equipment, who the classes are for, amenities (preset lists + the owner's own "Khác"
 --     values) and what to bring. Nothing is filled in by K's: an empty fact shows "Not published" (rule 1).
 --   • Up to 6 studio photos (the first is the banner) in the public `partner-media` bucket, under the branch's own
@@ -33,7 +33,7 @@ language sql immutable set search_path = public as $$
     and (c->'hours' is null or jsonb_typeof(c->'hours') = 'object')
     and (c->'walk_in' is null or jsonb_typeof(c->'walk_in') = 'boolean')
     and (c->'zalo' is null or (jsonb_typeof(c->'zalo') = 'string' and (c->>'zalo' ~ '^\+?[0-9 .-]{8,20}$' or (c->>'zalo' ~* '^https://(zalo\.me|oa\.zalo\.me)/[^\s]+$' and char_length(c->>'zalo') <= 200))))
-    -- D183 studio facts
+    -- D184 studio facts
     and (c->'studio' is null or (jsonb_typeof(c->'studio') = 'object'
       and not exists (select 1 from jsonb_object_keys(c->'studio') k where k not in ('languages','equipment','audience','amenities','bring'))
       and partner_text_list_ok(c->'studio'->'languages', 12, 40) and partner_text_list_ok(c->'studio'->'equipment', 12, 40)
@@ -58,7 +58,7 @@ language sql immutable set search_path = public as $$
         or (o->'price_type' is not null and coalesce(o->>'price_type', '') not in ('fixed', 'from', 'range', 'per_nail'))
         or (o->'price_max_vnd' is not null and (jsonb_typeof(o->'price_max_vnd') <> 'number' or o->'price_vnd' is null
                                                 or (o->>'price_max_vnd')::numeric <= (o->>'price_vnd')::numeric))
-        -- D183 Pilates fields
+        -- D184 Pilates fields
         or (o->'format' is not null and (jsonb_typeof(o->'format') <> 'string' or char_length(btrim(o->>'format')) not between 1 and 40))
         or (o->'max_people' is not null and (jsonb_typeof(o->'max_people') <> 'number' or (o->>'max_people')::numeric not between 1 and 100))
         or (o->'equipment' is not null and (jsonb_typeof(o->'equipment') <> 'string' or char_length(btrim(o->>'equipment')) not between 1 and 40))
@@ -87,7 +87,7 @@ begin
   if sport and c->'offers' is not null then
     for o in select * from jsonb_array_elements(c->'offers') loop
       if coalesce(o->>'kind', '') in ('trial', 'class', 'package') then
-        -- D183: a Pilates trial / class needs a format; a Pilates package needs no schedule of its own.
+        -- D184: a Pilates trial / class needs a format; a Pilates package needs no schedule of its own.
         if pilates and o->>'kind' <> 'package' and nullif(btrim(coalesce(o->>'format', '')), '') is null then missing := missing || 'offer_format'::text; end if;
         if not (pilates and o->>'kind' = 'package')
            and nullif(btrim(coalesce(o->>'schedule', '')), '') is null
@@ -115,7 +115,7 @@ begin
                and not exists (select 1 from dishes d where d.id = x.v->>'catalogue_id' and d.verification_status <> 'rejected')) then
     missing := missing || 'unknown_dish'::text;
   end if;
-  -- D183: photos must be this branch's own uploads (its folder in partner-media).
+  -- D184: photos must be this branch's own uploads (its folder in partner-media).
   if exists (select 1 from jsonb_array_elements_text(case when jsonb_typeof(c->'photos') = 'array' then c->'photos' else '[]'::jsonb end) p where split_part(p, '/', 1) <> est)
      or exists (select 1 from jsonb_array_elements(coalesce(c->'offers', '[]'::jsonb)) x(v) where x.v->>'photo' is not null and split_part(x.v->>'photo', '/', 1) <> est) then
     missing := missing || 'foreign_photo'::text;

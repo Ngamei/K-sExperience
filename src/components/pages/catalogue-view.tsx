@@ -11,7 +11,7 @@ import { useMemo } from "react";
 
 /** Food catalogue = the shared CatalogueLayout with Food's filter definitions and dish cards. */
 export function CatalogueView() {
-  const { t, locale } = useT();
+  const { t, locale, here } = useT();
   const { dishes, ctx } = useFilteredDishes();
   const food = useFoodData();
   const stats = useMemo(() => foodStats(food), [food]);
@@ -26,7 +26,7 @@ export function CatalogueView() {
       summary={
         <p className="text-sm text-muted" data-testid="catalogue-coverage">
           {/* Discovery counts only; completeness fractions (provinces, items with places) are in Admin → Overview. */}
-          {stats.items} {locale === "vi" ? "món" : "dishes"} · {stats.linkedEstablishments} {locale === "vi" ? "quán ở TP.HCM" : "HCMC places"}
+          {stats.items} {locale === "vi" ? "món" : "dishes"} · {stats.linkedEstablishments} {here(locale === "vi" ? "quán ở TP.HCM" : "HCMC places")}
         </p>
       }
       filtersLabel={t("common.filters")}

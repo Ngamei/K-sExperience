@@ -1,0 +1,265 @@
+#,file name,dish,local script,english,category,what it looks like (description)
+1,nyonya-acar.webp,Acar awak,,Nyonya pickled vegetables,Savory,"Tangy, spiced pickle of cucumber, carrot, eggplant and beans;; served as a Nyonya side dish."
+2,air-asam-picit.webp,Air asam picit,,Squeezed tamarind chilli dip,Savory,"A tangy dip of tamarind, chillies and belacan squeezed by hand, eaten with boiled or grilled fish and ulam."
+3,penang-duck-mee-sua.webp,Ak twee mee sua,,Herbal duck leg noodle soup,Savory,A braised duck leg in a complex herbal broth with fine mee sua vermicelli.
+4,appam.webp,Appam,,Fermented rice-and-coconut pancake,Savory,"Bowl-shaped pancake of fermented rice batter and coconut milk, lacy at the edges and soft in the centre."
+5,penang-asam-laksa.webp,Asam laksa,,Sour tamarind fish noodle soup,Savory,"Tangy, spicy fish-and-tamarind broth over thick rice noodles, topped with herbs, pineapple and sticky prawn paste."
+6,asam-pedas.webp,Asam pedas,,Sour and spicy fish stew,Savory,"Fish simmered in a tangy, fiery tamarind-chilli gravy with okra and tomato; Melaka's signature."
+7,asam-rong.webp,Asam rong,,Rubber-seed sour gulai,Savory,"A sour, slightly bitter Pahang gulai made with processed rubber tree fruit."
+8,asam-siok.webp,Asam siok,,Bidayuh bamboo chicken rice,Savory,"Chicken and rice cooked in bamboo with ginger, lemongrass and tapioca leaves; a Bidayuh Gawai dish."
+9,ayam-buah-keluak.webp,Ayam buah keluak,,Chicken with black keluak nuts,Savory,"Chicken braised in tangy tamarind-spice gravy with earthy black keluak nuts, their flesh scooped and restuffed."
+10,ayam-goreng-berempah.webp,Ayam goreng berempah,,Spiced fried chicken,Savory,"Malay spice-marinated fried chicken, cooked until deep golden with crunchy spiced crumbs."
+11,ayam-masak-merah.webp,Ayam masak merah,,Chicken in red chilli-tomato sauce,Savory,"Turmeric-fried chicken braised in a sweet-spicy dried-chilli and tomato sauce, often with tomato rice."
+12,ayam-percik.webp,Ayam percik,,Grilled chicken basted in spiced coconut,Savory,"Chicken grilled over charcoal and basted repeatedly with a spiced coconut gravy; sweet, smoky and creamy."
+13,ayam-pongteh.webp,Ayam pongteh,,Nyonya chicken and potato stew,Savory,Melaka Nyonya chicken and potatoes braised in fermented soybean paste and palm sugar; salty-sweet.
+14,tandoori-chicken.webp,Ayam tandoori,,Tandoori chicken,Savory,"Chicken marinated in yoghurt and spices, roasted in a clay tandoor oven; served at Malaysian Indian restaurants."
+15,babi-pongteh.webp,Babi pongteh,,Nyonya braised pork in bean paste,Savory,Pork braised with fermented soybean paste and palm sugar until salty-sweet and tender; the original pongteh.
+16,bak-chang.webp,Bak chang,,Glutinous rice dumpling,Savory,"Glutinous rice packed with pork belly, mushroom and salted egg yolk, wrapped in bamboo leaves and boiled."
+17,beaufort-mee.webp,Beaufort mee,,Sabah wok-charred gravy noodles,Savory,"Charred handmade noodles with char siu, chicken and lots of choy sum in a thick gravy."
+18,penang-bee-tai-bak.webp,Bee tai bak,,Silver needle noodle soup,Savory,"Short, slippery silver needle noodles in clear soup with minced pork; a Penang hawker favourite."
+19,begedil.webp,Begedil,,Potato patties,Savory,"Fried patties of mashed potato, sometimes with minced meat, served alongside soto and rice dishes."
+20,belacan-bihun.webp,Belacan bihun,,Shrimp-paste gravy vermicelli,Savory,"Rice vermicelli in chilli-belacan-tamarind gravy, topped with cuttlefish, century egg and cucumber."
+21,bian-nyuk.webp,Bian nyuk,,Foochow pork wonton,Savory,"Featherlight Foochow wontons of lean pork, served in soup or tossed dry alongside kampua."
+22,bosou.webp,Bosou,,Kadazan-Dusun fermented meat or fish,Savory,"Tangy jar-fermented fish or meat preserved with rice, salt and pangi fruit; eaten raw as relish or cooked."
+23,bubur-lambuk.webp,Bubur lambuk,,Spiced Ramadan porridge,Savory,Spiced rice porridge cooked in big pots at mosques during Ramadan and handed out free to break the fast.
+24,bubur-pedas.webp,Bubur pedas,,Spiced Sarawak porridge,Savory,"Rice congee cooked with a spice paste of turmeric, lemongrass and galangal plus vegetables; a Ramadan dish."
+25,budu.webp,Budu,,Fermented anchovy sauce,Savory,"Pungent fermented anchovy sauce, mixed with lime, chilli and shallots and eaten with rice, grilled fish and ulam."
+26,cantonese-fried-noodles.webp,Cantonese fried noodles,,Crispy noodles in egg gravy,Savory,"Noodles fried to a crisp, then drowned in thick egg-white sauce with lean pork, seafood and greens."
+27,chai-tow-kway.webp,Chai tow kway,,Fried radish cake,Savory,"Cubes of rice-flour radish cake wok-fried with egg, preserved radish and bean sprouts, light or in dark soy."
+28,chapati.webp,Chapati,,Whole-wheat flatbread,Savory,"Unleavened whole-wheat discs browned on a dry griddle, torn to scoop up vegetable curry and dhal."
+29,char-kway-teow.webp,Char kway teow (炒粿條),,Wok-fried flat rice noodles,Savory,"Smoky, wok-charred flat rice noodles with prawns, cockles, egg and bean sprouts; Penang's is the benchmark."
+30,char-siu-rice.webp,Char siu fan,,Barbecued pork rice,Savory,Sticky-sweet Cantonese barbecued pork sliced over rice with cucumber and a drizzle of sweet gravy or dark soy.
+31,cheong-cheng-steamed-fish.webp,Cheong cheng fish,,Fermented-bean sauce steamed fish,Savory,Whole tilapia or pomfret steamed under a savoury blanket of fermented bean paste and chilli.
+32,chicken-chop.webp,Chicken chop,,Hainanese chicken chop,Savory,Fried or grilled boneless chicken in black pepper or Hainanese brown sauce with fries and veg.
+33,pig-organ-soup.webp,Chu chap thng,,Pig's organ soup,Savory,"Clear peppery soup of pork slices, liver, intestines and blood curd with salted vegetables, eaten with rice."
+34,daging-masak-hitam.webp,Daging masak hitam,,Dark sweet-spiced beef,Savory,"A dark, sweet-spiced beef stew served at Malay weddings, typically alongside nasi minyak."
+35,daun-ubi-tumbuk.webp,Daun ubi tumbuk,,Pounded cassava leaves,Savory,"Cassava leaves pounded to a pesto-like mash, then sautéed, boiled or roasted in bamboo."
+36,dian-mian-hu.webp,Dian mian hu,,Foochow wok-edge rice noodle soup,Savory,Rice batter set on a hot wok's rim and scraped into pork-and-cuttlefish broth; finished with Sarawak pepper.
+37,dim-sum.webp,Dim sum,,Cantonese small plates,Savory,"Bamboo baskets of dumplings, buns and rice parcels with Chinese tea; Ipoh is famed for its morning dim sum."
+38,fish-ball-noodles.webp,Fish ball noodles,,Fish ball noodle soup,Savory,Bouncy fish balls and fishcake in clear broth with vermicelli or yellow noodles and soy-chilli dip.
+39,fish-head-bee-hoon.webp,Fish head bee hoon,,Fish head rice vermicelli soup,Savory,"Chunks of fried fish head in a creamy fish-and-milk broth with vermicelli, tomato and tangy pickled greens."
+40,fish-molee.webp,Fish molee,,Fish in spiced coconut gravy,Savory,"Kerala-style fish gently cooked in a spiced coconut-milk gravy, signature of Malaysia's Malayalee community."
+41,gulai-patin-asam-rebus.webp,Gulai patin asam rebus,,Sour patin catfish broth,Savory,"Patin catfish in a thin, sour and spicy gravy, a lighter cousin of Pahang's tempoyak curry."
+42,gulai-tempoyak-ikan-patin.webp,Gulai tempoyak ikan patin,,Catfish in fermented-durian curry,Savory,"Tender patin catfish in a tangy yellow curry of fermented durian, Pahang's signature dish."
+43,hakka-mee.webp,Hakka mee,,Hakka minced meat noodles,Savory,Springy noodles topped with a savoury minced pork gravy; a simple Hakka hawker classic.
+44,hinava.webp,Hinava,,Raw fish lime salad,Savory,"Sabah's raw mackerel 'cooked' in lime juice with chilli, ginger, shallots and grated bambangan seed."
+45,kl-hokkien-mee.webp,Hokkien mee (福建面),,KL-style braised noodles in dark soy,Savory,"Thick yellow noodles braised in glossy dark soy with pork, seafood and crispy lard; a KL late-night staple."
+46,penang-hokkien-mee.webp,Hokkien mee (福建面),,Penang prawn noodle soup,Savory,"Penang's spicy prawn broth with noodles, prawns, pork slices, egg and greens."
+47,idli.webp,Idli,,Steamed rice-and-lentil cakes,Savory,"Soft steamed cakes of fermented rice and black lentil, served in pairs with chutney, sambar and vadai."
+48,ikan-bakar.webp,Ikan bakar,,Grilled fish with sambal,Savory,"Fish or stingray slathered in sambal and grilled on banana leaf over charcoal, served with lime."
+49,ikan-celup-tepung.webp,Ikan celup tepung,,Battered fried seafood,Savory,"Fresh seafood dipped in flour batter and deep-fried, served at Terengganu's beachfront eateries."
+50,itik-tim.webp,Itik tim,,Nyonya duck and salted vegetable soup,Savory,"Duck simmered with salted mustard greens, tomato, nutmeg and peppercorns into a tangy, peppery soup."
+51,jiu-hu-char.webp,Jiu hu char,,Nyonya cuttlefish and jicama stir-fry,Savory,"Shredded jicama, carrot and cabbage fried with fine strips of dried cuttlefish; a Nyonya festive favourite."
+52,kacang-pool.webp,Kacang pool,,Johor broad-bean stew,Savory,"Johor's rich broad-bean and minced-meat stew cooked with ghee, eaten with toast and a fried egg."
+53,kam-heong-seafood.webp,Kam heong,,Golden-fragrance stir-fry,Savory,"Malaysian-born stir-fry of clams, crab or prawns tossed with curry leaves, dried shrimp, chilli and curry powder."
+54,curry-chicken-bread.webp,Kampar curry chicken bread,,Curry chicken in a bread bowl,Savory,"A hollowed loaf filled with chicken curry, mopped up with the bread; a Kampar speciality."
+55,kampua-mee.webp,Kampua mee,,Sibu Foochow dry noodles,Savory,"Sibu's signature dry noodles tossed in lard and shallot oil, topped with sliced pork; plain, dark or red."
+56,kangkung-belacan.webp,Kangkung belacan,,Water spinach with shrimp paste,Savory,Water spinach wok-fried hard with belacan shrimp paste and hot chillies.
+57,kari-kapitan.webp,Kari kapitan,,Penang Nyonya captain's curry,Savory,"A rich, thick and drier Nyonya chicken curry with coconut milk and kaffir lime leaves."
+58,kari-kepala-ikan.webp,Kari kepala ikan,,Fish head curry,Savory,"A whole red snapper head stewed in tangy, spicy curry with okra and brinjal; eaten with rice or bread."
+59,kasam-ensabi.webp,Kasam ensabi,,Iban fermented mustard greens,Savory,"Indigenous mustard greens brined, pressed and jar-fermented for weeks; an everyday Iban side dish."
+60,kerabu.webp,Kerabu,,Malay salad,Savory,"Malay salads of raw or blanched produce, such as bean sprouts with toasted coconut or tangy green mango."
+61,kerabu-bee-hoon.webp,Kerabu bee hoon,,Nyonya spicy vermicelli salad,Savory,"Rice vermicelli tossed with sambal belacan, calamansi lime and finely chopped herbs."
+62,kerabu-sare.webp,Kerabu sare,,Kelantan seaweed salad,Savory,"A Kelantan salad of seaweed tossed with stewed fish, coconut, sambal and lime juice."
+63,kerutuk-daging.webp,Kerutuk daging,,Kelantan beef coconut curry,Savory,"A very rich Kelantanese beef curry in coconut milk, eaten with rice, sambal belacan and ulam."
+64,ketupat.webp,Ketupat,,Woven-leaf rice cake,Savory,"Rice boiled in a woven palm-leaf pouch until compressed, cut and eaten with rendang or satay at Hari Raya."
+65,kolo-mee.webp,Kolo mee (干捞面),,Kuching dry noodles,Savory,Kuching's springy dry noodles tossed in shallot oil with minced meat and char siu.
+66,ku-lo-yuk.webp,Ku lo yuk,,Sweet and sour pork,Savory,"Battered pork tossed in a tangy, slightly spicy ketchup-vinegar sauce; a fixture of Chinese banquet meals."
+67,kuzi-ayam.webp,Kuzi ayam,,Thick chicken kuzi curry,Savory,"Kelantan's thick, aromatic chicken curry, also served at weddings alongside nasi minyak."
+68,kway-chap.webp,Kway chap,,Rice sheets with braised pork and offal,Savory,"Slippery rice sheets in dark soy broth with braised pork, intestines, tofu and egg."
+69,laksa-johor.webp,Laksa Johor,,Johor spaghetti laksa,Savory,Johor's royal laksa: spaghetti in thick fish-and-coconut gravy with fresh herbs and vegetables.
+70,curry-laksa.webp,Laksa kari,,Coconut curry noodle soup,Savory,"Rich coconut-curry broth with noodles, tofu puffs, bean sprouts and seafood; a KL breakfast favourite."
+71,laksa-kedah.webp,Laksa Kedah,,Kedah sour fish laksa,Savory,"Tangy fish laksa soured with asam gelugur instead of tamarind, topped with sliced boiled egg."
+72,laksa-kelantan.webp,Laksa Kelantan,,Kelantan fish laksa,Savory,"Round rice noodles in a rich fish-based gravy, slightly sweetened with palm sugar, served with ulam and belacan."
+73,laksa-pahang.webp,Laksa Pahang,,Pahang laksa,Savory,"Pahang's laksa, like Terengganu's red version but spiced with salted fish, coriander, fennel and cumin."
+74,laksa-perlis.webp,Laksa Perlis,,Perlis fish laksa,Savory,"A thick, fish-heavy laksa from Perlis with blended mackerel, torch ginger and laksa leaf; brighter than Kedah's."
+75,sarawak-laksa.webp,Laksa Sarawak,,Sarawak laksa,Savory,"Kuching's spiced broth of sambal belacan, tamarind and coconut with vermicelli, prawns, chicken and omelette."
+76,laksa-terengganu-kuah-merah.webp,Laksa Terengganu kuah merah,,Terengganu red-gravy laksa,Savory,"Terengganu's spiced red-gravy laksa, akin to Johor laksa, served with laksa noodles and raw vegetables."
+77,laksa-terengganu-kuah-putih.webp,Laksa Terengganu kuah putih,,Terengganu white-gravy laksa,Savory,"Laksa noodles in a creamy, uncooked coconut-milk gravy with minced mackerel and pepper, with raw vegetables and chilli."
+78,laksam.webp,Laksam,,Rolled rice noodles in fish-coconut gravy,Savory,"Wide rolled rice-flour noodles in a thick, slightly sweet white gravy of minced fish and coconut milk, with raw herbs."
+79,lei-cha.webp,Lei cha,,Hakka thunder tea rice,Savory,"Rice topped with chopped greens and nuts, eaten with a soup of pounded tea leaves, herbs and sesame."
+80,lemang.webp,Lemang,,Glutinous rice cooked in bamboo,Savory,"Glutinous rice and coconut milk slow-roasted in bamboo over fire, eaten with rendang at Hari Raya."
+81,linopot.webp,Linopot,,Leaf-wrapped hill rice,Savory,"Hill rice, often mixed with sweet potato or yam, wrapped in tarap or banana leaves; a Kaamatan staple."
+82,linut.webp,Linut,,Sago starch paste,Savory,"Bland, glue-like sago starch twirled on bamboo forks and dipped into sour soups and sambal."
+83,penang-lor-mee.webp,Loh mee,,Penang braised gravy noodles,Savory,"Noodles in a thick, five-spice gravy streaked with egg, topped with pork slices, egg and bean sprouts."
+84,lontong.webp,Lontong,,Rice cakes in vegetable coconut gravy,Savory,"Compressed rice cakes in a lightly spiced vegetable and coconut-milk gravy, a festive Malay breakfast."
+85,maggi-goreng.webp,Maggi goreng,,Stir-fried instant noodles,Savory,"Instant noodles wok-tossed mamak-style with egg, greens, chilli and meat, finished with a squeeze of calamansi."
+86,manok-kacangma.webp,Manok kacangma,,Motherwort ginger chicken,Savory,Chicken braised with lots of ginger and dark motherwort herb; traditional confinement food in Sarawak.
+87,manok-pansoh.webp,Manok pansoh,,Chicken cooked in bamboo,Savory,Chicken with lemongrass and torch ginger sealed in a bamboo tube and cooked over an open fire.
+88,marmite-chicken.webp,Marmite chicken,,Marmite-glazed fried chicken,Savory,"Fried chicken glazed in a sticky, salty-sweet sauce of Marmite, soy sauce, maltose and honey."
+89,masak-lemak-cili-api.webp,Masak lemak cili api,,Fiery turmeric coconut curry,Savory,"Negeri Sembilan's yellow coconut curry blazing with bird's eye chillies, often with smoked duck or beef."
+90,masak-titik.webp,Masak titik,,Nyonya white pepper soup,Savory,Peppery Nyonya vegetable soup made with watermelon rind or green papaya.
+91,mee-bandung-muar.webp,Mee bandung Muar,,Muar prawn-chilli noodles,Savory,"Yellow noodles in a thick dried-shrimp and chilli gravy with prawns, beef and a half-boiled egg."
+92,mee-goreng-mamak.webp,Mee goreng mamak,,Mamak-style fried noodles,Savory,"Spicy, slightly sweet fried yellow noodles with tofu, potato and egg, a mamak-stall late-night classic."
+93,mee-hailam.webp,Mee Hailam,,Hainanese braised noodles,Savory,"Egg noodles stir-fried with meat or seafood and plenty of vegetables in dark soy gravy, with calamansi."
+94,mee-rebus.webp,Mee rebus,,Noodles in sweet potato gravy,Savory,"Yellow noodles in a thick, sweet-savoury sweet potato gravy topped with egg, tofu, lime and chillies."
+95,mee-sapi.webp,Mee sapi,,Sarawak beef noodles,Savory,"Springy kolo-style noodles served with beef broth, sliced beef and plenty of bean sprouts."
+96,mee-soto.webp,Mee soto,,Noodle soto,Savory,Yellow noodles in spicy soto broth with shredded chicken and bean sprouts.
+97,mee-tauhu.webp,Mee tauhu,,Tawau tofu noodles,Savory,Stir-fried yellow noodles in savoury taucu gravy with several kinds of tofu; a Tawau breakfast favourite.
+98,tuaran-mee.webp,Mee Tuaran,,Tuaran egg noodles,Savory,"Sabah's golden egg-yolk noodles wok-fried until springy, with char siu, egg roll and greens."
+99,midin-goreng-belacan.webp,Midin goreng belacan,,Stir-fried midin fern,Savory,Crunchy young midin fern fronds stir-fried with garlic and belacan or dried shrimp.
+100,murtabak.webp,Murtabak,,Stuffed savoury pancake,Savory,"Roti dough folded around spiced minced meat, egg and onion, griddled crisp and served with curry."
+101,nasi-ambeng.webp,Nasi ambeng,,Javanese communal rice platter,Savory,"A shared platter of rice with chicken, rendang, sambal goreng, urap, begedil and fried noodles."
+102,nasi-aruk.webp,Nasi aruk,,Sarawak oil-free fried rice,Savory,"Rice dry-fried with garlic, onion and anchovies with almost no oil until smoky and slightly charred."
+103,hainanese-chicken-rice.webp,Nasi ayam (海南鸡饭),,Hainanese chicken rice,Savory,"Silky poached chicken with fragrant rice cooked in chicken stock, chilli-ginger sauce and soy."
+104,chicken-rice-balls.webp,Nasi ayam bebola (鸡饭粒),,Melaka chicken rice balls,Savory,"Melaka's chicken rice rolled into golf-ball-sized rice balls, served with poached chicken and chilli."
+105,nasi-beriani-gam.webp,Nasi beriani gam,,Johor dum biryani,Savory,"Johor's spiced biryani, with rice and chicken or mutton sealed and cooked together, a wedding favourite."
+106,nasi-berlauk.webp,Nasi berlauk,,Kelantanese rice with side dishes,Savory,Kelantan breakfast of rice with fish or chicken and vegetables in a turmeric-galangal yellow gravy.
+107,nasi-briyani.webp,Nasi briyani,,Spiced basmati rice with meat,Savory,"Basmati rice layered or cooked with spices, yoghurt and chicken or mutton; served with curry and pickles."
+108,nasi-campur.webp,Nasi campur,,Mixed rice buffet,Savory,"Point-and-pick rice buffet: choose curries, fried chicken, fish and vegetables to pile on your rice."
+109,nasi-dagang.webp,Nasi dagang,,Coconut rice with tuna curry,Savory,"Fenugreek-scented coconut rice with tuna curry and pickles, an east-coast breakfast."
+110,banana-leaf-rice.webp,Nasi daun pisang,,Banana leaf rice,Savory,"Rice on a banana leaf with vegetable sides, dhal, papadum and curries; eat with your right hand."
+111,nasi-goreng-kampung.webp,Nasi goreng kampung,,Village-style fried rice,Savory,"Rustic fried rice with chilli and pounded fried fish or crispy anchovies, often with water spinach."
+112,nasi-goreng-pattaya.webp,Nasi goreng pattaya,,Omelette-wrapped fried rice,Savory,"Chicken fried rice wrapped in a thin omelette envelope, served with chilli sauce and ketchup."
+113,nasi-kandar.webp,Nasi kandar,,Rice with mixed curries,Savory,"Penang's rice piled with your choice of curries and sides, finished with a flood ('banjir') of mixed gravies."
+114,nasi-kerabu.webp,Nasi kerabu,,Blue herb rice,Savory,"Blue butterfly-pea rice with shredded raw herbs, toasted coconut, fried fish or chicken and crackers."
+115,nasi-lemak.webp,Nasi lemak,,Coconut rice with sambal,Savory,"Coconut-milk rice with fiery sambal, crispy anchovies, peanuts and egg, often wrapped in banana leaf."
+116,nasi-lemuni.webp,Nasi lemuni,,Lemuni-herb rice,Savory,"Dark rice cooked with lemuni herb and eaten like nasi lemak with sambal, chicken, anchovies and egg."
+117,nasi-minyak.webp,Nasi minyak,,Ghee spiced rice,Savory,"Buttery rice cooked with ghee and whole spices, the classic Malay wedding rice served with rendang and curries."
+118,nasi-tomato.webp,Nasi tomato,,Tomato rice,Savory,"Rice cooked with tomato, milk and whole spices, the classic partner to ayam masak merah."
+119,nasi-tumpang.webp,Nasi tumpang,,Layered rice cone in banana leaf,Savory,"Kelantanese rice layered with omelette, meat floss and fish or prawn curry, packed into a banana-leaf cone."
+120,nasi-ulam.webp,Nasi ulam,,Herb rice,Savory,"Rice tossed with finely shredded fresh herbs, vegetables and spices, served with assorted side dishes."
+121,ngiu-chap.webp,Ngiu chap,,Sabah mixed beef noodle soup,Savory,"Kota Kinabalu's beef noodle soup loaded with sliced beef, brisket, tendon, tripe and meatballs."
+122,nyonya-chang.webp,Nyonya chang,,Nyonya rice dumpling,Savory,Blue-and-white glutinous rice dumpling filled with sweet-savoury pork and candied winter melon.
+123,nyonya-chap-chye.webp,Nyonya chap chye,,Nyonya braised mixed vegetables,Savory,"Cabbage and mixed vegetables braised with fermented soybean paste and dried prawns, Nyonya style."
+124,oyster-omelette.webp,Oh chien,,Oyster omelette,Savory,"Plump oysters in a crisp, chewy starch-and-egg omelette, served with chilli-garlic dip instead of gravy."
+125,pajeri-nanas.webp,Pajeri nanas,,Pineapple curry,Savory,"Pineapple simmered in a sweet, sour and spiced curry gravy, a festive Malay side dish."
+126,pasembur.webp,Pasembur,,Indian rojak salad,Savory,"Shredded vegetables, fritters, tofu and seafood smothered in a sweet, spicy peanut sauce."
+127,pekasam.webp,Pekasam,,Fermented freshwater fish,Savory,"Freshwater fish fermented with salt, palm sugar, toasted rice and asam gelugur, then usually fried."
+128,perut-ikan.webp,Perut ikan,,Penang Nyonya fish-maw herb curry,Savory,Spicy-sour Penang Nyonya stew of brined fish belly with wild pepper leaves and shredded herbs.
+129,pinasakan.webp,Pinasakan,,Kadazan-Dusun soured simmered fish,Savory,"Fish simmered dry with sour takob-akob fruit skin and turmeric; paired with rice, linopot or ambuyat."
+130,pongal.webp,Pongal,,Festival rice dish,Savory,"Boiled rice dish, sweet with milk and jaggery or savoury; the pot boiling over at Thai Pongal symbolises plenty."
+131,puttu.webp,Puttu,,Steamed rice-and-coconut cylinders,Savory,"Steamed cylinder of ground rice layered with coconut, eaten with banana and sugar or tamarind stew and sambal."
+132,rendang.webp,Rendang,,Dry-braised spiced meat in coconut,Savory,"Beef slow-cooked in coconut milk and spices until dark and dry; a festive staple, often with ketupat or lemang."
+133,rendang-cili-api.webp,Rendang cili api,,Fiery bird's-eye chilli rendang,Savory,"Melaka's fiery rendang with bird's-eye chillies, often made with cockles as rendang kerang."
+134,rendang-itik.webp,Rendang itik,,Smoked duck rendang,Savory,"Negeri Sembilan's rendang of smoked duck, slow-cooked dry in coconut milk and spices."
+135,rendang-tok.webp,Rendang tok,,Perak royal dry beef rendang,Savory,"Perak's very dry, dark beef rendang from Bukit Chandan, rich with toasted coconut and whole spices."
+136,roti-canai.webp,Roti canai,,Flaky flatbread with dhal,Savory,"Stretched, griddled flaky flatbread served with dhal and curry at round-the-clock mamak stalls."
+137,roti-jala.webp,Roti jala,,Net pancake,Savory,"Lacy net-patterned pancakes made with a special ladle, eaten with chicken curry or a sweet serawa sauce."
+138,sambal-hitam-pahang.webp,Sambal hitam,,Pahang black sambal,Savory,"Pahang's dark, long-cooked chilli sambal soured with belimbing, eaten with rice and ulam."
+139,sambal-petai.webp,Sambal petai,,Stink beans in sambal,Savory,"Pungent petai beans braised in spicy sambal, a bold Malay rice accompaniment."
+140,sambal-sotong.webp,Sambal sotong,,Squid in sambal,Savory,"Squid cooked in a sweet-spicy chilli sambal with tamarind and belacan, a nasi lemak favourite."
+141,sang-nyuk-mee.webp,Sang nyuk mee,,Tawau pork noodles,Savory,"Tawau's 'raw meat noodles': poached marinated pork in lard-scented pork broth, noodles dry or in soup."
+142,satay-celup.webp,Satay celup,,Satay steamboat,Savory,"Pick skewers of seafood, meat and vegetables and cook them at your table in bubbling peanut satay sauce."
+143,satay.webp,Sate,,Grilled meat skewers with peanut sauce,Savory,"Charcoal-grilled marinated chicken or beef skewers with peanut sauce, rice cakes, cucumber and onion."
+144,satti-sorru.webp,Satti sorru,,Indian claypot rice,Savory,"Rice cooked with spices, vegetables and meat or seafood in a clay pot over low heat; Tamil for 'claypot rice'."
+145,seh-bak.webp,Seh bak,,Nyonya slow-braised spiced pork,Savory,"Pork marinated overnight in herbs and spices, then simmered slowly until meltingly tender."
+146,seremban-beef-noodles.webp,Seremban beef noodles,,Seremban beef noodles,Savory,"Noodles coated in thick, peppery gravy with beef, crushed peanuts, salted vegetables and sesame seeds."
+147,serunding.webp,Serunding,,Spiced meat floss,Savory,Shredded meat dry-fried with spices and sometimes coconut into a fragrant floss for rice cakes.
+148,sinalau-bakas.webp,Sinalau bakas,,Kadazan-Dusun smoked wild boar,Savory,"Wild boar smoked over firewood and charcoal, then grilled and eaten with rice and dipping sauces."
+149,singgang.webp,Singgang,,Turmeric-sour fish soup,Savory,"East Coast fish simmered in a light, tangy spiced broth; the north-eastern counterpart of pindang."
+150,roast-duck-rice.webp,Siu ngap fan,,Cantonese roast duck rice,Savory,"Glossy Cantonese roast duck chopped over rice, a staple of siu mei stalls next to char siu and roast pork."
+151,siu-yuk.webp,Siu yuk,,Crispy roast pork belly,Savory,"Cantonese roast pork with crackling skin and juicy meat, served over rice or with wonton noodles."
+152,solok-lada.webp,Solok lada,,Stuffed chillies,Savory,"Chillies stuffed with minced fish and grated coconut, a classic side to Kelantan's nasi kerabu."
+153,soto-ayam.webp,Soto ayam,,Spiced chicken soup,Savory,"Yellow spiced chicken broth with shredded chicken, served over compressed rice cubes or vermicelli."
+154,steamboat.webp,Steamboat,,Chinese hot pot,Savory,"A pot of stock simmering at the table for dipping raw meats, seafood, fish balls, tofu and greens."
+155,abacus-seeds.webp,Suan pan zi,,Hakka abacus seeds,Savory,"Chewy taro dumplings shaped like abacus beads, stir-fried with pork, mushroom and dried shrimp."
+156,sup-ekor.webp,Sup ekor,,Spiced oxtail soup,Savory,Oxtail simmered in the same aromatic spice broth as sup kambing until tender.
+157,sup-kambing.webp,Sup kambing,,Spiced mutton soup,Savory,"Hearty mutton soup simmered with aromatic spices and herbs, topped with fried shallots and coriander."
+158,sup-terung-dayak.webp,Sup terung Dayak,,Sour Dayak eggplant soup,Savory,"Tart soup of a native round orange eggplant cooked with fish, prawns or smoked fish."
+159,sup-tulang.webp,Sup tulang,,Spiced bone-marrow soup,Savory,Mutton or beef leg bones stewed in spices and cracked open so the marrow can be eaten.
+160,telur-pindang.webp,Telur pindang,,Spiced marbled eggs,Savory,"Hard-boiled eggs slowly simmered with spices, shallot skins and teak leaves until marbled brown."
+161,tempoyak.webp,Tempoyak,,Fermented durian,Savory,"Fermented durian kept in a jar, eaten as a relish or cooked into gulai and sambal tempoyak."
+162,teochew-porridge.webp,Teochew muay,,Teochew rice porridge with sides,Savory,"Watery rice porridge with whole grains, eaten with an array of salty sides like braised pork and salted egg."
+163,ter-thor-thng.webp,Ter thor th'ng,,Nyonya pig stomach pepper soup,Savory,"Pig stomach simmered with white peppercorns into a clear, peppery Nyonya soup."
+164,thosai.webp,Thosai,,Fermented rice-and-lentil crepe,Savory,"Thin fermented rice-and-black-gram crepe, soft or crisp, served with coconut chutney, sambar and dhal curry."
+165,tomato-mee.webp,Tomato mee,,Sarawak tomato noodles,Savory,A popular Sarawak noodle dish served in tomato sauce.
+166,tuhau.webp,Tuhau,,Pickled wild ginger relish,Savory,Chopped wild ginger stems pickled with lime or vinegar and chilli; a pungent sambal-like relish with rice.
+167,udang-masak-lemak-nenas.webp,Udang masak lemak nenas,,Prawns in pineapple coconut gravy,Savory,"Prawns and pineapple simmered in a sweet-sour, spiced coconut gravy."
+168,ulam.webp,Ulam,,Malay raw herb salad,Savory,"A spread of raw or blanched herbs and greens like pegaga and petai, eaten with sambal belacan or budu."
+169,umai.webp,Umai,,Melanau raw fish salad,Savory,Thinly sliced raw fish cured in lime juice with onion and chilli; eaten with toasted sago pearls.
+170,varuval.webp,Varuval,,Dry-fried spiced meat,Savory,"Pre-cooked chicken or mutton sautéed dry in oil with liberal whole and ground spices, Chettinad style."
+171,wat-tan-hor.webp,Wat tan hor,,Flat rice noodles in egg gravy,Savory,"Wok-charred flat rice noodles smothered in silky egg gravy with sliced meat, seafood and choy sum."
+172,yam-rice.webp,Yam rice,,Savoury taro rice,Savory,"Rice cooked with taro, Chinese sausage, chicken, dried prawns and mushrooms; a classic side for bak kut teh."
+173,yee-sang.webp,Yee sang,,Prosperity toss raw fish salad,Savory,"Festive raw fish salad tossed high with chopsticks at Chinese New Year for luck, with shredded veg, peanuts and plum sauce."
+174,ipoh-salt-baked-chicken.webp,Yim guk gai,,Ipoh salt-baked chicken,Savory,"A whole chicken wrapped in paper with salt and Chinese herbs and baked for hours, keeping it tender and fragrant."
+175,wantan-mee.webp,云吞面 (Wantan mee),,Wonton egg noodles with char siu,Savory,"Springy egg noodles in dark soy with char siu and greens, wonton soup on the side; KL's dry style."
+176,kai-si-hor-fun.webp,怡保鸡丝河粉 (Kai si hor fun),,Ipoh shredded chicken rice noodles,Savory,Silky Ipoh flat rice noodles in a clear chicken-and-prawn broth with shredded chicken and prawns.
+177,pan-mee.webp,板面 (Pan mee),,Hakka flat noodle soup,Savory,"Hand-made noodles in clear anchovy broth with minced meat and crispy anchovies, or dry with fiery chilli."
+178,chee-cheong-fun.webp,猪肠粉 (Chee cheong fun),,Steamed rice noodle rolls,Savory,"Silky rolled rice sheets doused in sweet sauce, prawn paste or mushroom gravy, sprinkled with sesame."
+179,claypot-chicken-rice.webp,瓦煲鸡饭 (Claypot chicken rice),,Claypot chicken rice,Savory,Rice and chicken cooked in a charcoal-fired claypot with Chinese sausage and salted fish; prize the crust.
+180,bak-kut-teh.webp,肉骨茶 (Bak kut teh),,Pork rib herbal soup,Savory,"Pork ribs simmered in a dark, garlicky herbal broth, eaten with rice, fried dough sticks and Chinese tea."
+181,ipoh-bean-sprout-chicken.webp,芽菜鸡 (Nga choy kai),,Ipoh bean sprouts chicken,Savory,"Silky poached chicken with crunchy, plump Ipoh bean sprouts in soy and oil, eaten with rice or noodles."
+182,yong-tau-foo.webp,酿豆腐 (Yong tau foo),,Stuffed tofu and vegetables,Savory,"Tofu and vegetables stuffed with fish paste, served in clear broth or dry with sweet and chilli sauces."
+183,ais-kacang.webp,Ais kacang,,Shaved ice with red beans,Sweet,"A mound of shaved ice over red beans, corn and jelly, drenched in colourful syrups and milk."
+184,bubur-cha-cha.webp,Bubur cha cha,,Coconut milk dessert soup,Sweet,"Cubes of sweet potato and taro with banana and sago in pandan coconut milk, served hot or cold."
+185,bubur-kacang-hijau.webp,Bubur kacang hijau,,Mung bean sweet porridge,Sweet,"Mung beans simmered soft with coconut milk and palm sugar, served warm or iced."
+186,bubur-pulut-hitam.webp,Bubur pulut hitam,,Black glutinous rice porridge,Sweet,"Black glutinous rice cooked with palm sugar and pandan, served hot with coconut milk."
+187,cek-mek-molek.webp,Cek mek molek,,Sweet potato fritter,Sweet,Oval fritters of mashed sweet potato dough with a sugar filling; a Kelantan and Terengganu snack.
+188,cendol.webp,Cendol,,Pandan jelly with coconut milk and palm sugar,Sweet,Green pandan jelly noodles over shaved ice with coconut milk and smoky gula melaka syrup.
+189,dodol.webp,Dodol,,Coconut palm-sugar toffee,Sweet,"Sticky toffee-like sweet of coconut milk, palm sugar and rice flour stirred for hours; durian versions popular."
+190,hinompuka.webp,Hinompuka,,Kadazan sticky rice cake,Sweet,"Steamed cake of pounded white and black glutinous rice sweetened with palm sugar, wrapped in banana leaf."
+191,kek-batik.webp,Kek batik,,Marie biscuit chocolate cake,Sweet,"No-bake fridge cake of broken Marie biscuits set in chocolate sauce, sliced to show a batik-like pattern."
+192,kek-lapis-sarawak.webp,Kek lapis Sarawak,,Sarawak layer cake,Sweet,Dense multicoloured cake built layer by layer into intricate patterns; GI-protected and gifted at festivals.
+193,kuih-akok.webp,Kuih akok,,Caramel egg cake,Sweet,"Rich little cakes of eggs, coconut milk and brown sugar with a caramelised crust."
+194,kuih-bahulu.webp,Kuih bahulu,,Mini sponge cakes,Sweet,Tiny crusty sponge cakes baked in button or goldfish moulds; made for festive occasions.
+195,kuih-bingka-ubi.webp,Kuih bingka ubi,,Baked cassava cake,Sweet,"Dense baked cake of grated cassava, eggs, sugar and coconut milk with a browned top."
+196,kuih-keria.webp,Kuih keria,,Sweet potato doughnut,Sweet,Sweet potato doughnuts fried and coated in caster sugar or glazed with smoky gula melaka.
+197,kuih-ketayap.webp,Kuih ketayap,,Pandan crepe with coconut,Sweet,Green pandan crepe rolled around grated coconut sweetened with palm sugar.
+198,kuih-koci.webp,Kuih koci,,Pyramid glutinous rice dumpling,Sweet,"Glutinous rice dough filled with palm-sugar coconut, shaped into a pyramid and steamed in banana leaf."
+199,kuih-kosui.webp,Kuih kosui,,Palm-sugar steamed cake,Sweet,"Steamed tapioca-rice cake flavoured with palm sugar and pandan, eaten with grated coconut."
+200,kuih-lapis.webp,Kuih lapis,,Layered steamed cake,Sweet,"Chewy, rainbow-layered steamed cake of rice flour and coconut milk, peeled apart layer by layer."
+201,kuih-seri-muka.webp,Kuih seri muka,,Pandan custard on glutinous rice,Sweet,Two-layer kuih: steamed coconut glutinous rice base topped with a silky green pandan custard.
+202,kuih-talam.webp,Kuih talam,,Two-layer tray cake,Sweet,Steamed tray kuih with a white coconut-milk rice-flour layer over a green pandan layer.
+203,ladoo.webp,Ladoo,,Indian sweet balls,Sweet,"Ball-shaped festive sweets of chickpea flour, semolina and coconut cooked in ghee; ubiquitous at Deepavali."
+204,leng-chee-kang.webp,Leng chee kang,,Lotus seed sweet soup,Sweet,"Chilled sweet soup of lotus seeds, longan and assorted cooked ingredients; often misnamed lai chi kang."
+205,nanggiu.webp,Nanggiu,,Sago jelly noodles in coconut milk,Sweet,Jelly-like noodles of fresh sago flour in palm-sugar-sweetened coconut milk soup.
+206,onde-onde.webp,Onde-onde,,Palm sugar glutinous rice balls,Sweet,"Pandan rice balls that burst with molten palm sugar, rolled in fresh grated coconut."
+207,payasam.webp,Payasam,,South Indian sweet pudding,Sweet,"Sweet spiced pudding of rice or vermicelli, served at South Indian festivals and celebrations."
+208,pengat-pisang.webp,Pengat pisang,,Banana in palm-sugar coconut milk,Sweet,"Bananas simmered in gula melaka and coconut milk; also made with jackfruit, durian or sweet potato."
+209,puding-diraja.webp,Puding diraja,,Royal pudding,Sweet,"Pahang royal dessert of bananas, prunes, cherries and cashews with jala emas and a cold milk sauce."
+210,pulut-inti.webp,Pulut inti,,Glutinous rice with coconut topping,Sweet,"Glutinous rice topped with grated coconut candied in palm sugar, wrapped in a banana-leaf pyramid."
+211,putu-mayam.webp,Putu mayam,,String hoppers with coconut and jaggery,Sweet,Nests of steamed rice-flour vermicelli topped with grated coconut and orange jaggery or palm sugar.
+212,putu-piring.webp,Putu piring,,Steamed palm-sugar rice cake,Sweet,Round steamed rice-flour cake with a palm-sugar-sweetened coconut or peanut filling.
+213,kaya-toast.webp,Roti bakar kaya,,Kaya toast with soft-boiled eggs,Sweet,"Toast with coconut-egg kaya jam and butter, with runny half-boiled eggs and kopi; the kopitiam breakfast."
+214,roti-tisu.webp,Roti tisu,,Paper-thin crispy flatbread,Sweet,"Roti canai stretched paper-thin, crisped and folded into a tall cone, usually glazed with sugar or condensed milk."
+215,sago-gula-melaka.webp,Sago gula melaka,,Sago pudding with palm sugar,Sweet,Set pudding of translucent sago pearls drenched in gula melaka syrup and thick coconut milk.
+216,tau-fu-fa.webp,Tau fu fa,,Silken tofu pudding,Sweet,"Velvety silken tofu pudding with brown sugar syrup, served warm or chilled."
+217,ufo-tart.webp,UFO tart,,Sandakan custard-meringue tart,Sweet,Mini butter sponge topped with egg custard and a caramelised meringue swirl; a Sandakan bakery icon.
+218,wajik.webp,Wajik,,Palm-sugar glutinous rice,Sweet,Compressed glutinous rice cooked in coconut milk and palm sugar until glossy and dark.
+219,amplang.webp,Amplang,,Mackerel fish crackers,Snack,"Puffy deep-fried crackers of Spanish mackerel and tapioca starch, sold in bags as a Sabah souvenir snack."
+220,apam-balik.webp,Apam balik,,Peanut turnover pancake,Snack,"Thick or crispy griddle pancake folded over crushed peanuts, sugar and creamed corn."
+221,bakkwa.webp,Bak kwa,,Barbecued meat jerky,Snack,"Sweet, smoky sheets of air-dried meat grilled over charcoal; a must-buy for Chinese New Year."
+222,cucur-udang.webp,Cucur udang,,Prawn fritters,Snack,"Crispy flour fritters studded with whole prawns, a Malay tea-time snack eaten with chilli sauce."
+223,ham-chim-peng.webp,Ham chim peng,,Fried five-spice dough pancake,Snack,"Chewy deep-fried Cantonese dough pancake, sometimes sesame-coated, eaten for breakfast."
+224,heong-peng.webp,Heong peng,,Ipoh fragrant biscuit,Snack,Flaky round biscuits with a sticky malt-and-shallot filling and sesame crust; Ipoh's favourite souvenir.
+225,kacang-putih.webp,Kacang putih,,Indian roasted snack mix,Snack,"Assorted roasted or fried nuts, legumes and flour snacks, sold in paper cones from street vendors' carts."
+226,curry-puff.webp,Karipap,,Curry puff,Snack,"Crimped pastry stuffed with curried potato and chicken, fried until crisp; a tea-time staple."
+227,kerepek-ubi.webp,Kerepek ubi,,Tapioca chips,Snack,"Thin deep-fried cassava chips, salted or spiced with chilli."
+228,keropok-lekor.webp,Keropok lekor,,Terengganu fish sausage,Snack,"Chewy fried rolls of fish and sago flour from Terengganu, dipped in sweet chilli sauce."
+229,kompia.webp,Kompia,,Foochow bagel,Snack,"Small clay-oven bread with a hole, often stuffed with stewed pork mince; nicknamed the Foochow bagel."
+230,kuih-cincin.webp,Kuih cincin,,Fried ring pastry,Snack,"Deep-fried ring-shaped dough pastry, a classic festive snack of East Malaysia's Muslim communities."
+231,kuih-jala.webp,Kuih jala,,Lattice rice-flour crisp,Snack,"Rice batter drizzled from a perforated coconut shell into hot oil, frying into a crisp lacy lattice."
+232,kuih-kapit.webp,Kuih kapit,,Love letter wafers,Snack,Crisp coconut-egg wafers pressed in iron moulds and folded; nicknamed 'love letters'.
+233,kuih-pie-tee.webp,Kuih pie tee,,Crispy top hat tartlets,Snack,"Crisp fried pastry cups filled with braised jicama and prawn, topped with chilli; a Nyonya party snack."
+234,kuih-pinjaram.webp,Kuih pinjaram,,Saucer-shaped fritter,Snack,"Saucer-shaped fried fritter, crisp at the edges and dense and chewy at the centre; East Malaysian market snack."
+235,lok-lok.webp,Lok-lok,,Skewered hot pot,Snack,"Pick skewers from a roadside van, boil or fry them, then dip in peanut, chilli or sweet sauce."
+236,lor-bak.webp,Lor bak,,Five-spice pork rolls,Snack,"Five-spice pork rolled in beancurd skin and deep-fried, with a thick 'lor' dipping broth and chilli sauce."
+237,murukku.webp,Murukku,,Crunchy lentil-rice spirals,Snack,Deep-fried spirals of rice and urad dal flour with spices; a crunchy Deepavali favourite also sold year-round.
+238,otak-otak.webp,Otak-otak,,Grilled spiced fish cake in leaf,Snack,Spiced fish paste wrapped in palm or banana leaves and grilled over charcoal; Muar's is famous.
+239,pisang-goreng.webp,Pisang goreng,,Banana fritters,Snack,"Battered, deep-fried bananas from roadside stalls; crisp outside, soft and sweet inside."
+240,pulut-panggang.webp,Pulut panggang,,Grilled stuffed glutinous rice,Snack,"Glutinous rice rolls stuffed with spiced dried prawn or coconut, wrapped in banana leaf and char-grilled."
+241,rempeyek.webp,Rempeyek,,Crispy peanut cracker,Snack,Lacy deep-fried rice-flour cracker studded with peanuts or anchovies; popular across Malaysia.
+242,penang-rojak.webp,Rojak,,Fruit salad with prawn-paste sauce,Snack,"Crunchy tropical fruit and vegetables tossed in a thick, funky-sweet prawn paste sauce with peanuts."
+243,roti-babi.webp,Roti babi,,Nyonya fried pork sandwich,Snack,"Bread stuffed with spiced minced pork, dipped in egg and deep-fried; served with Worcestershire and chilli."
+244,sata.webp,Sata,,Grilled spiced fish parcels,Snack,"Pyramids of spiced fish and coconut wrapped in banana leaf, skewered and grilled over charcoal."
+245,seremban-siew-pau.webp,Seremban siew pau,,Seremban baked BBQ pork bun,Snack,"Flaky, oven-baked bun stuffed with sweet barbecued pork and peas; Seremban's famous take on char siu bao."
+246,tau-sar-pneah.webp,Tau sar pneah,,Tambun mung bean biscuit,Snack,Flaky Penang pastry filled with sweet-salty mung bean paste and fried shallots; a classic souvenir.
+247,tebaloi.webp,Tebaloi,,Melanau sago biscuit,Snack,"Thin crisp sago biscuit, a traditional Melanau snack from Sarawak."
+248,vadai.webp,Vadai,,Lentil fritter,Snack,"Crisp, often doughnut-shaped fritter of mashed lentils with onion, chilli and curry leaves; eaten with chutney."
+249,yau-char-kway.webp,Yau char kway,,Chinese fried dough sticks,Snack,"Twin sticks of fried dough eaten with coffee or soy milk, dipped in congee or bak kut teh."
+250,popiah.webp,薄饼 (Popiah),,Fresh spring roll,Snack,"Soft crepe rolled around braised jicama, egg, bean sprouts and sweet sauce; fresh, not fried."
+251,air-mata-kucing.webp,Air mata kucing,,Longan and monk fruit drink,Drink,"Cooling iced brew of dried longan, monk fruit and winter melon, a Petaling Street classic."
+252,ipoh-white-coffee.webp,Ipoh white coffee (怡保白咖啡),,Ipoh white coffee,Drink,"Ipoh's lighter, margarine-roasted coffee whipped with condensed milk into a smooth, caramelly cup."
+253,kopi.webp,Kopi,,Malaysian kopitiam coffee,Drink,"Dark, thick kopitiam coffee brewed through a cloth sock; order kopi (condensed milk), kopi O or kopi C."
+254,kopi-o.webp,Kopi O,,Black coffee (sweetened),Drink,"Strong dark-roasted kopitiam coffee served black with sugar; order 'kosong' for none, 'peng' for iced."
+255,kopi-tarik.webp,Kopi tarik,,Pulled coffee,Drink,Local dark-roasted coffee sweetened with condensed milk and pulled between jugs into a frothy top.
+256,kopi-tenom.webp,Kopi Tenom,,Tenom coffee,Drink,"Sabah robusta from Tenom, traditionally firewood drum-roasted; drunk across the state and in Brunei."
+257,milo-dinosaur.webp,Milo dinosaur,,Iced Milo topped with Milo powder,Drink,Iced Milo crowned with a mountain of dry Milo powder; a mamak-stall sugar rush.
+258,sirap-bandung.webp,Sirap bandung,,Rose syrup milk,Drink,"Bright pink iced drink of rose syrup and evaporated milk, sweet and floral; a Ramadan favourite."
+259,teh-c-peng-special.webp,Teh C peng special,,Sarawak three-layer iced tea,Drink,"Sarawak's iced tea in three striking layers of palm sugar, evaporated milk and black tea."
+260,teh-halia.webp,Teh halia,,Ginger milk tea,Drink,"Strong sweet black tea brewed with ginger and milk or condensed milk, with or without the tarik pull."
+261,teh-madras.webp,Teh madras,,Layered milk tea,Drink,Frothed milky tea poured over hot milk to create distinct layers; a Sabah and Labuan favourite.
+262,teh-o.webp,Teh O,,Black tea (sweetened),Drink,"Black tea without milk, sweetened unless ordered 'kosong'; teh O ais adds ice."
+263,teh-tarik.webp,Teh tarik,,Pulled milk tea,Drink,"Strong black tea and condensed milk 'pulled' between cups from a height into a frothy, sweet brew."
+264,white-lady.webp,White Lady,,Kuching mango-milk ice drink,Drink,"Chilled Kuching drink of milk, mango juice, longan and pineapple over shaved ice, invented in 1975."
