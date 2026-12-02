@@ -64,8 +64,8 @@ describe("dish catalogue", () => {
       expect(cat.dishes.every((d) => d.dataset === "seed" && d.verification.status === "seed-unverified")).toBe(true);
     }
   });
-  it("covers all three categories", () => {
-    expect(new Set(cat.dishes.map((d) => d.category))).toEqual(new Set(["savory", "sweet", "snack"]));
+  it("covers all four categories (D176: drinks joined from the retired Coffee module)", () => {
+    expect(new Set(cat.dishes.map((d) => d.category))).toEqual(new Set(["savory", "sweet", "snack", "drink"]));
   });
 });
 

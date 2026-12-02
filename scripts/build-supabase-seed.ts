@@ -79,18 +79,24 @@ for (const m of EXPERIENCES.filter((e) => e.id !== "food" && e.implemented)) {
   const problems = moduleDataProblems(m, d);
   if (problems.length) throw new Error(`${m.id}: ${problems.join("; ")}`);
   const ests = d.establishments.filter((e) => !e.isSample);
+  // D176: a place that is also a Food venue (e.g. a café serving Vietnamese coffee) keeps Food's row — the module only
+  // adds its mode tag and its own attributes, so its venue type never overwrites Food's.
+  const foodIds = new Set(restaurants.map((r) => r.id));
+  const own = ests.filter((e) => !foodIds.has(e.id));
+  const shared = ests.filter((e) => foodIds.has(e.id));
   out.push(`-- ${m.id}: ${d.items.length} items, ${ests.length} establishments, ${d.offerings.filter((o) => !o.isSample).length} offerings`);
   if (d.items.length) out.push(`insert into experience_items (id, experience_id, name_vi, name_en, alt_names, category, attributes, description_vi, description_en, photos, sources, verification_status, dataset) values
 ${d.items.map(toItemRow).map((r) => `(${q(r.id)}, ${q(r.experience_id)}, ${q(r.name_vi)}, ${q(r.name_en)}, ${arr(r.alt_names)}, ${q(r.category)}, ${json(r.attributes)}, ${q(r.description_vi)}, ${q(r.description_en)}, ${json(r.photos)}, ${json(r.sources)}, ${q(r.verification_status)}, ${q(r.dataset)})`).join(",\n")}
 on conflict (id) do update set name_vi = excluded.name_vi, name_en = excluded.name_en, alt_names = excluded.alt_names, category = excluded.category, attributes = excluded.attributes, description_vi = excluded.description_vi, description_en = excluded.description_en, photos = excluded.photos, sources = excluded.sources, verification_status = excluded.verification_status, dataset = excluded.dataset;`);
   if (ests.length) {
-    out.push(`insert into restaurants (id, name, is_sample, address, neighbourhood, location, coordinate_precision, google_maps_url, closure, highlights, venue_type, price_range, opening_hours, contact, delivery_links, last_verified, attributes) values
-${ests.map((e) => `(${q(e.id)}, ${q(e.name)}, false, ${q(e.address)}, ${q(e.neighbourhood)}, ${pt(e.coordinates)}, ${q(e.coordinatePrecision)}, ${q(e.googleMapsUrl)}, ${json(e.closure)}, ${arr(e.highlights)}, ${q(e.venueType)}, ${q(e.priceRange)}, ${json(e.openingHours)}, ${json(e.contact)}, ${json(e.deliveryLinks)}, ${q(e.lastVerified)}, ${json(e.attributes)})`).join(",\n")}
+    if (own.length) out.push(`insert into restaurants (id, name, is_sample, address, neighbourhood, location, coordinate_precision, google_maps_url, closure, highlights, venue_type, price_range, opening_hours, contact, delivery_links, last_verified, attributes) values
+${own.map((e) => `(${q(e.id)}, ${q(e.name)}, false, ${q(e.address)}, ${q(e.neighbourhood)}, ${pt(e.coordinates)}, ${q(e.coordinatePrecision)}, ${q(e.googleMapsUrl)}, ${json(e.closure)}, ${arr(e.highlights)}, ${q(e.venueType)}, ${q(e.priceRange)}, ${json(e.openingHours)}, ${json(e.contact)}, ${json(e.deliveryLinks)}, ${q(e.lastVerified)}, ${json(e.attributes)})`).join(",\n")}
 on conflict (id) do update set name = excluded.name, address = excluded.address, neighbourhood = excluded.neighbourhood, location = excluded.location, coordinate_precision = excluded.coordinate_precision, google_maps_url = excluded.google_maps_url, closure = excluded.closure, highlights = excluded.highlights, venue_type = excluded.venue_type, price_range = excluded.price_range, opening_hours = excluded.opening_hours, contact = excluded.contact, delivery_links = excluded.delivery_links, last_verified = excluded.last_verified, attributes = excluded.attributes;`);
+    for (const e of shared) out.push(`update restaurants set attributes = ${json(e.attributes)} where id = ${q(e.id)};`);
     out.push(`insert into establishment_experiences (establishment_id, experience_id) values ${ests.flatMap((e) => e.experiences.map((x) => `(${q(e.id)}, ${q(x)})`)).join(", ")} on conflict do nothing;`);
-    out.push(`delete from restaurant_sources where restaurant_id in (${ests.map((e) => q(e.id)).join(",")});`);
-    out.push(`insert into restaurant_sources (restaurant_id, title, url, accessed, note) values
-${ests.flatMap((e) => e.sources.map((s) => `(${q(e.id)}, ${q(s.title)}, ${q(s.url)}, ${q(s.accessed)}, ${q(s.note)})`)).join(",\n")};`);
+    if (own.length) out.push(`delete from restaurant_sources where restaurant_id in (${own.map((e) => q(e.id)).join(",")});`);
+    if (own.length) out.push(`insert into restaurant_sources (restaurant_id, title, url, accessed, note) values
+${own.flatMap((e) => e.sources.map((s) => `(${q(e.id)}, ${q(s.title)}, ${q(s.url)}, ${q(s.accessed)}, ${q(s.note)})`)).join(",\n")};`);
   }
   const offs = d.offerings.filter((o) => !o.isSample).map(toOfferingRow);
   if (offs.length) out.push(`insert into offerings (item_id, establishment_id, status, menu_evidence, price_min_vnd, price_max_vnd, price_unit, last_verified, primary_photo_url, photo_kind, photo_source_url, photo_attribution, photo_license, photo_last_checked_at) values

@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Bell, Bookmark, Check, CircleHelp, FileText, Flag, Gem, Globe, Home, Info, Lock, MessageSquare, Palette, ShieldCheck, SlidersHorizontal, BookUser } from "lucide-react";
-import { EXPERIENCES, loc, releaseState, themeVars } from "@/experiences/registry";
+import { EXPERIENCES, loc, releaseState, themeVars, isListed } from "@/experiences/registry";
 import { NAV_ICONS } from "@/components/shell/icons";
 import { useT } from "@/lib/i18n/use-t";
 import { settingsDict } from "@/lib/i18n/settings-dict";
@@ -77,7 +77,7 @@ export function SettingsView() {
           <h3 className="mb-1 font-medium">{s.experienceMode}</h3>
           <p className="mb-3 text-xs text-muted">{t("settings.experienceIntro")}</p>
           <ul className="grid gap-2 sm:grid-cols-2">
-            {EXPERIENCES.map((e) => {
+            {EXPERIENCES.filter((x) => isListed(x)).map((e) => {
               const Icon = NAV_ICONS[e.icon];
               const active = u.experience === e.id;
               const state = releaseState(e); // S6-06: the same state the public status feed publishes

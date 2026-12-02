@@ -149,13 +149,14 @@ test.describe("Privacy & Data (guest)", () => {
 });
 
 test.describe("Admin Portal (local mode)", () => {
-  test("all twelve modules render; overview shows live coverage; deep links work", async ({ page }) => {
+  test("all twelve modules render; overview shows live coverage (D176: no Coffee tile); deep links work", async ({ page }) => {
     const errors: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));
     await page.goto("/admin/");
     await expect(page.getByTestId("admin-restricted")).toBeVisible();
     // D115: Admin opens on All experiences — one tile per experience, each opens that experience
-    for (const id of ["food", "bars", "coffee", "spa", "beauty", "shopping", "sport"]) await expect(page.getByTestId(`coverage-${id}`)).toContainText(/\d+\/\d+/);
+    for (const id of ["food", "bars", "spa", "beauty", "shopping", "sport"]) await expect(page.getByTestId(`coverage-${id}`)).toContainText(/\d+\/\d+/);
+    await expect(page.getByTestId("coverage-coffee")).toHaveCount(0); // D176: Coffee retired into Food
     await expect(page.getByTestId("admin-context")).toHaveText("All experiences › Overview");
     await page.getByTestId("coverage-beauty").click();
     await expect(page.getByTestId("admin-context")).toHaveText("Nail & beauty › Overview");

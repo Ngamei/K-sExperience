@@ -537,7 +537,7 @@ test.describe("mobile navigation (D153: no Discover or Catalogue in the menu)", 
 });
 
 test.describe("live data counts", () => {
-  test("catalogue shows discovery counts (no completeness fractions); Admin Overview summarises coverage", async ({ page }) => {
+  test("catalogue shows discovery counts (no completeness fractions); Admin Overview summarises coverage (D176: no Coffee tile)", async ({ page }) => {
     await page.goto("/catalogue/");
     const coverage = page.getByTestId("catalogue-coverage").filter({ visible: true });
     await expect(coverage).toHaveText(new RegExp(`^${DISH_COUNT} dishes · \\d+ HCMC places$`));
@@ -552,7 +552,8 @@ test.describe("live data counts", () => {
     await expect(page.getByTestId("kpi-provinces")).toContainText(/\d+\/63/);
     await page.getByTestId("admin-mode-all").click();
     await expect(page.getByTestId("kpi-unique-places")).toContainText(/\d+/);
-    await expect(page.getByTestId("coverage-coffee")).toContainText(/\d+\/\d+/);
+    await expect(page.getByTestId("coverage-bars")).toContainText(/\d+\/\d+/);
+    await expect(page.getByTestId("coverage-coffee")).toHaveCount(0); // D176: Coffee retired into Food
     await expect(page.getByTestId("admin-coverage").getByTestId("stat-food-items")).toHaveText(String(DISH_COUNT));
     await expect(page.getByTestId("admin-coverage").getByTestId("stat-row-food")).toBeVisible();
   });

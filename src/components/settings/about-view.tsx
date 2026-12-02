@@ -1,5 +1,5 @@
 "use client";
-import { EXPERIENCES, isSelectable, loc } from "@/experiences/registry";
+import { EXPERIENCES, isSelectable, loc, isListed } from "@/experiences/registry";
 import { NAV_ICONS } from "@/components/shell/icons";
 import { useT } from "@/lib/i18n/use-t";
 import { settingsDict } from "@/lib/i18n/settings-dict";
@@ -20,7 +20,7 @@ export function AboutView() {
       <section className="rounded-3xl border border-line/80 bg-paper p-5 md:p-6">
         <h2 className="mb-3 font-display text-xl text-forest">{s.aboutExperiences}</h2>
         <ul className="grid gap-2 sm:grid-cols-2">
-          {EXPERIENCES.map((e) => {
+          {EXPERIENCES.filter((x) => isListed(x)).map((e) => {
             const Icon = NAV_ICONS[e.icon];
             return (
               <li key={e.id} className="flex items-center gap-3 rounded-2xl bg-ivory p-3">

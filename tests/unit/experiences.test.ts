@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { EXPERIENCES, EXPERIENCE_IDS, HIDDEN_NAV_SLOTS, NAV_SLOTS, getExperience, isPilot, isSelectable, moduleForPath, navFor } from "@/experiences/registry";
+import { EXPERIENCES, EXPERIENCE_IDS, HIDDEN_NAV_SLOTS, isListed, NAV_SLOTS, getExperience, isPilot, isSelectable, moduleForPath, navFor } from "@/experiences/registry";
 import { fromRows, toRows, EMPTY_PASSPORT, type HistoryRow, type SavedRow } from "@/lib/passport/model";
 import { SportOfferingSchema } from "@/experiences/sport/schema";
 
@@ -8,9 +8,13 @@ describe("experience registry", () => {
     expect(EXPERIENCES.map((e) => e.id)).toEqual(["food", "bars", "coffee", "spa", "beauty", "shopping", "sport"]);
     expect([...EXPERIENCE_IDS]).toEqual(EXPERIENCES.map((e) => e.id));
   });
-  it("Food is active; Bars, Coffee, Spa & wellness, Nail & beauty (D109), Shopping (D110) and Sport are open pilots; Sport lists Pickleball and Pilates", () => {
-    expect(EXPERIENCES.filter((e) => isSelectable(e)).map((e) => e.id)).toEqual(["food", "bars", "coffee", "spa", "beauty", "shopping", "sport"]);
-    expect(EXPERIENCES.filter((e) => isPilot(e)).map((e) => e.id)).toEqual(["bars", "coffee", "spa", "beauty", "shopping", "sport"]);
+  it("Food is active; Bars, Spa & wellness, Nail & beauty (D109), Shopping (D110) and Sport are open pilots; Coffee is retired into Food (D176); Sport lists Pickleball and Pilates", () => {
+    expect(EXPERIENCES.filter((e) => isSelectable(e)).map((e) => e.id)).toEqual(["food", "bars", "spa", "beauty", "shopping", "sport"]);
+    expect(EXPERIENCES.filter((e) => isPilot(e)).map((e) => e.id)).toEqual(["bars", "spa", "beauty", "shopping", "sport"]);
+    const coffee = EXPERIENCES.find((e) => e.id === "coffee")!;
+    expect(coffee.retired).toBe(true);
+    expect(isListed(coffee)).toBe(false); // hidden on the live site
+    expect(isListed(coffee, (f) => f === "NEXT_PUBLIC_FEATURE_COFFEE")).toBe(true); // test builds keep the engine reference pilot
     const sport = EXPERIENCES.find((e) => e.id === "sport")!;
     expect(sport.status).toBe("pilot-planned");
     expect(sport.name).toEqual({ en: "Sport", vi: "Thể thao" });
@@ -27,7 +31,8 @@ describe("experience registry", () => {
   it("a pilot is selectable when opened by default or by its flag; unimplemented modules never", () => {
     const coffee = EXPERIENCES.find((e) => e.id === "coffee")!;
     expect(coffee.implemented).toBe(true);
-    expect(isSelectable(coffee)).toBe(true);
+    expect(isSelectable({ ...coffee, enabledByDefault: true })).toBe(true);
+    expect(isSelectable(coffee)).toBe(false); // D176: retired — only its flag opens it
     expect(isSelectable({ ...coffee, enabledByDefault: false })).toBe(false);
     expect(isSelectable({ ...coffee, enabledByDefault: false }, (f) => f === "NEXT_PUBLIC_FEATURE_COFFEE")).toBe(true);
     expect(isSelectable({ ...EXPERIENCES.find((e) => e.id === "shopping")!, implemented: false }, () => true)).toBe(false);
@@ -67,10 +72,10 @@ describe("experience registry", () => {
   it("falls back to Food for unknown or unavailable modes", () => {
     expect(getExperience("sport").id).toBe("sport");
     expect(getExperience("nonsense").id).toBe("food");
-    expect(getExperience("coffee").id).toBe("coffee");
+    expect(getExperience("coffee").id).toBe("food"); // D176: retired into Food
     expect(getExperience("shopping").id).toBe("shopping"); // D110: built
     expect(navFor(getExperience("food")).length).toBe(5);
-    expect(navFor(getExperience("coffee")).length).toBe(4);
+    expect(navFor(EXPERIENCES.find((e) => e.id === "coffee")!).length).toBe(4);
   });
   it("every module labels the same navigation slots in both languages", () => {
     for (const e of EXPERIENCES) for (const s of NAV_SLOTS) {

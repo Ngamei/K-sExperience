@@ -13,7 +13,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { fill } from "@/lib/i18n/partner-dict";
 import { useT } from "@/lib/i18n/use-t";
-import { EXPERIENCES, loc } from "@/experiences/registry";
+import { EXPERIENCES, loc, isListed } from "@/experiences/registry";
 import {
   acceptInvitation, addDisputeEvidence, cancelSubmission, getListing, listingHasOwner, listingNames, markNotificationRead, myDisputes, myNotifications,
   myRequests, mySubmissions, openDispute, peekInvitation, publicPageHref, hasPublicPage, requestInvitation, searchListings, submitBusiness,
@@ -310,7 +310,7 @@ function NewBusiness({ email }: { email: string }) {
       {input("area", s.bizArea, { hint: s.bizAreaHint })}
       <div><label className={label} htmlFor="nb-experience">{s.bizExperience}</label>
         <select id="nb-experience" className={field + " max-w-xs"} value={b.experience_id} onChange={set("experience_id")} data-testid="nb-experience_id">
-          {EXPERIENCES.map((e) => <option key={e.id} value={e.id}>{loc(e.name, locale)}</option>)}</select></div>
+          {EXPERIENCES.filter((x) => isListed(x)).map((e) => <option key={e.id} value={e.id}>{loc(e.name, locale)}</option>)}</select></div>
       {input("maps_link", s.mapsLink, { type: "url", inputMode: "url", hint: s.mapsLinkHint, placeholder: "https://maps.app.goo.gl/…" })}
       {input("business_phone", s.bizPhone, { type: "tel", inputMode: "tel" })}
     </fieldset>

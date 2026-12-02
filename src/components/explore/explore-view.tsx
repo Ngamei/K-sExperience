@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { ArrowRight, List, SlidersHorizontal, X } from "lucide-react";
+import { ArrowRight, Coffee, List, SlidersHorizontal, Utensils, X } from "lucide-react";
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import { useT } from "@/lib/i18n/use-t";
@@ -25,7 +25,10 @@ let defaultRegionApplied = false;
 export function ExploreView() {
   const { t, locale } = useT();
   const { provinceById, regionById, dishById } = useFoodData();
-  const { dishes, ctx } = useFilteredDishes();
+  const { dishes: matching, ctx } = useFilteredDishes();
+  // D176: the map shows either food or drinks (coffee, tea) — chosen with two icons.
+  const [kind, setKind] = useState<"food" | "drinks">("food");
+  const dishes = matching.filter((d) => (kind === "drinks" ? d.category === "drink" : d.category !== "drink"));
   const filters = useFilters((s) => s.filters);
   const set = useFilters((s) => s.set);
   // D133: decided once, at first render, whether this visit opens on the default region.
@@ -86,10 +89,13 @@ export function ExploreView() {
           onDishClick={pick}
           selectedDish={selectedDish}
         />
+        {/* D176: desktop — Food / Drinks switch floats on the map's top-left corner. */}
+        <div className="absolute left-3 top-3 z-10 hidden lg:block"><KindToggle kind={kind} onChange={(k) => { setKind(k); setSelectedDish(null); if (k === "drinks") { set({ regions: [], provinces: [] }); focusOn({ kind: "all" }); } }} /></div>
         {/* Mobile overlays */}
         {/* D136: phones — one compact swipeable strip (filters button, region, category) so the map gets the room. */}
         <div className="pointer-events-none absolute inset-x-0 top-0 p-2 lg:hidden">
           <div className="no-scrollbar pointer-events-auto flex items-center gap-1.5 overflow-x-auto">
+            <KindToggle kind={kind} onChange={(k) => { setKind(k); setSelectedDish(null); if (k === "drinks") { set({ regions: [], provinces: [] }); focusOn({ kind: "all" }); } }} />
             <Button variant="outline" size="sm" className="shrink-0" onClick={() => setFiltersOpen(true)} aria-label={t("common.filters")}><SlidersHorizontal /></Button>
             <RegionChips onPick={(id) => focusOn(id ? { kind: "region", id } : { kind: "all" })} className="shrink-0 gap-1.5 overflow-visible" />
             <CategoryChips className="shrink-0 gap-1.5" />
@@ -162,6 +168,25 @@ function DishPreview({ id, onClose }: { id: string; onClose: () => void }) {
           {t("common.viewDish")} <ArrowRight className="size-4" />
         </Link>
       </div>
+    </div>
+  );
+}
+
+/** D176: Food / Drinks switch for the Food Map (icons, with names for screen readers and on hover). */
+function KindToggle({ kind, onChange }: { kind: "food" | "drinks"; onChange: (k: "food" | "drinks") => void }) {
+  const { locale } = useT();
+  const opts = [
+    { id: "food" as const, Icon: Utensils, label: locale === "vi" ? "Món ăn" : "Food" },
+    { id: "drinks" as const, Icon: Coffee, label: locale === "vi" ? "Đồ uống" : "Drinks" },
+  ];
+  return (
+    <div className="pointer-events-auto inline-flex shrink-0 rounded-full border border-line bg-paper p-0.5 shadow-sm" role="radiogroup" aria-label={locale === "vi" ? "Hiển thị" : "Show"} data-testid="map-kind">
+      {opts.map(({ id, Icon, label }) => (
+        <button key={id} type="button" role="radio" aria-checked={kind === id} aria-label={label} title={label} onClick={() => onChange(id)}
+          className={`grid size-8 place-items-center rounded-full transition-colors ${kind === id ? "bg-forest text-paper" : "text-forest hover:bg-sage-soft"}`} data-testid={`map-kind-${id}`}>
+          <Icon className="size-4" aria-hidden />
+        </button>
+      ))}
     </div>
   );
 }
