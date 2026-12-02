@@ -1,5 +1,14 @@
 # QA report
 
+## Dish photos: Bánh canh cua, Gỏi cuốn chay, Cơm chay (2026-12-02, branch `ccr-c7f17011-pwjj0v` from `main` @ `6dacd05`)
+
+| Check | Result |
+| --- | --- |
+| `npm run data:dish-photos` | 3 dishes gained a photo; 90/188 dishes have one |
+| Visual check | each source image and each 1200×900 crop viewed (contact sheets); rejected 3 candidates that did not show the dish or were from China |
+| Licences | Openverse index: CC BY-SA 2.0 (avlxyz), CC BY 2.0 (T.Tseng), CC BY 2.0 (photo by Minh); Flickr pages not reachable from the sandbox — PO to confirm |
+| `npm run qa` | exit 0 — 46 files / 314 tests ✓ · build ✓ · e2e 190 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+
 ## D168 bánh canh family + map framing (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `f3af4c5`)
 
 | Check | Result |

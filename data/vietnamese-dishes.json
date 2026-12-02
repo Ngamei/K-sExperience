@@ -9053,7 +9053,14 @@
         "vi": "Sợi bánh canh trong nước dùng cua sánh đặc, ăn với thịt cua, chả cua và trứng cút — món quen của Sài Gòn.",
         "en": "Thick noodles in a rich, thickened crab broth with crab meat, crab cake and quail eggs — a Saigon favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-canh-cua.webp",
+          "credit": "avlxyz / Flickr — Hoa Tran, Melbourne (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://www.flickr.com/photos/10559879@N00/4735017807"
+        }
+      ],
       "sources": [
         {
           "title": "Bánh canh — Wikipedia (English), variants",
@@ -9110,7 +9117,14 @@
         "vi": "Cơm ăn với các món chay — đậu hũ, nấm, rau củ, món giả mặn — món quen của các quán chay Sài Gòn, nhất là ngày rằm, mùng một.",
         "en": "Rice served with plant-based dishes — tofu, mushrooms, vegetables and mock meats — the everyday plate of Saigon's vegetarian (chay) eateries."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-chay.webp",
+          "credit": "photo by Minh / Flickr (cropped to 4:3, converted to WebP)",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://www.flickr.com/photos/159177741@N05/29363220637"
+        }
+      ],
       "sources": [
         {
           "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
@@ -9262,7 +9276,14 @@
         "vi": "Gỏi cuốn nhân đậu hũ, bún và rau thơm, chấm tương — phiên bản chay của gỏi cuốn.",
         "en": "Fresh rice-paper rolls with tofu, vermicelli and herbs, dipped in bean sauce — the vegetarian version of gỏi cuốn."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/goi-cuon-chay.webp",
+          "credit": "T.Tseng / Flickr (cropped to 4:3, converted to WebP)",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://www.flickr.com/photos/68147320@N02/25362876363"
+        }
+      ],
       "sources": [
         {
           "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
