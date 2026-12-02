@@ -1,0 +1,73 @@
+{
+  "batchId": "CC-SHOP-002",
+  "experience": "shopping",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-02",
+  "method": "Desk research (Quận 7 and Thảo Điền) from Mytour.vn guides read in full (pages updated 2026) naming the venue, its address AND the exact product. Venues whose address differs between guides, or whose address another listed business also claims, are left out. Official sites unreachable from the research environment — spot-check. No prices, hours or photos imported. Coordinates: OpenStreetMap via intake. Left out: Gốm Nhật – Quyên Pottery (Japanese ceramics), Gốm Mộc (origin of pots not stated). Thảo Điền: no shop with address + Vietnamese product found.",
+  "venues": [
+    {
+      "name": "Không Gian Gốm Bát Tràng Phú Mỹ Hưng",
+      "address": "25 Nguyễn Văn Linh",
+      "district": "Quận 7",
+      "venueType": "craft shop",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "gom-viet-nam",
+          "evidence": "Mytour: “các sản phẩm gốm sứ từ làng gốm Bát Tràng” — ấm chén, bình hoa, gốm thờ (25 Đường Nguyễn Văn Linh, Tân Phong, Quận 7; dothobattrang.vn).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+        }
+      ]
+    },
+    {
+      "name": "Không Gian Gốm Bát Tràng (khonggiangom.vn)",
+      "address": "21 Nguyễn Văn Linh",
+      "district": "Quận 7",
+      "venueType": "craft shop",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "gom-viet-nam",
+          "evidence": "Mytour: “sản phẩm gốm sứ Bát Tràng chính hãng” (21 Đ. Nguyễn Văn Linh, Tân Phong, Quận 7; khonggiangom.vn).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+        }
+      ]
+    },
+    {
+      "name": "Showroom Gốm Sứ Minh Long (Quận 7)",
+      "address": "450 Nguyễn Thị Thập",
+      "district": "Quận 7",
+      "venueType": "craft shop",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "gom-viet-nam",
+          "evidence": "Mytour: “Gốm Sứ Minh Long được thành lập vào năm 1970” (Công ty TNHH Minh Long I), sứ gia dụng — bình hoa, bộ trà, bộ đồ ăn (450 Nguyễn Thị Thập, Tân Quy, Quận 7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+        }
+      ]
+    }
+  ]
+}

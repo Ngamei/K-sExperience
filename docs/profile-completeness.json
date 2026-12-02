@@ -70,23 +70,23 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 1079,
+    "total": 1088,
     "fields": {
       "nameCategory": {
-        "count": 1079,
+        "count": 1088,
         "pct": 100
       },
       "address": {
-        "count": 1076,
+        "count": 1085,
         "pct": 99.7
       },
       "location": {
-        "count": 298,
-        "pct": 27.6
+        "count": 299,
+        "pct": 27.5
       },
       "status": {
         "count": 301,
-        "pct": 27.9
+        "pct": 27.7
       },
       "contact": {
         "count": 18,
@@ -94,7 +94,7 @@
       },
       "hours": {
         "count": 292,
-        "pct": 27.1
+        "pct": 26.8
       },
       "menu": {
         "count": 0,
@@ -113,7 +113,7 @@
         "pct": 1.7
       },
       "fresh90": {
-        "count": 1079,
+        "count": 1088,
         "pct": 100
       }
     },
@@ -236,23 +236,23 @@
       "label": "Q7 & Phú Mỹ Hưng",
       "owner": "ChatGPT",
       "rule": "inside the Phú Mỹ Hưng polygon or address in former Quận 7",
-      "total": 54,
+      "total": 59,
       "fields": {
         "nameCategory": {
-          "count": 54,
+          "count": 59,
           "pct": 100
         },
         "address": {
-          "count": 54,
+          "count": 59,
           "pct": 100
         },
         "location": {
           "count": 16,
-          "pct": 29.6
+          "pct": 27.1
         },
         "status": {
           "count": 13,
-          "pct": 24.1
+          "pct": 22
         },
         "contact": {
           "count": 0,
@@ -260,7 +260,7 @@
         },
         "hours": {
           "count": 13,
-          "pct": 24.1
+          "pct": 22
         },
         "menu": {
           "count": 0,
@@ -279,7 +279,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 54,
+          "count": 59,
           "pct": 100
         }
       },
@@ -456,23 +456,23 @@
       "label": "District not in address",
       "owner": "unassigned",
       "rule": "address omits the district (pin-only)",
-      "total": 170,
+      "total": 174,
       "fields": {
         "nameCategory": {
-          "count": 170,
+          "count": 174,
           "pct": 100
         },
         "address": {
-          "count": 167,
-          "pct": 98.2
+          "count": 171,
+          "pct": 98.3
         },
         "location": {
-          "count": 135,
-          "pct": 79.4
+          "count": 136,
+          "pct": 78.2
         },
         "status": {
           "count": 3,
-          "pct": 1.8
+          "pct": 1.7
         },
         "contact": {
           "count": 0,
@@ -480,7 +480,7 @@
         },
         "hours": {
           "count": 2,
-          "pct": 1.2
+          "pct": 1.1
         },
         "menu": {
           "count": 0,
@@ -499,7 +499,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 170,
+          "count": 174,
           "pct": 100
         }
       },
@@ -718,19 +718,19 @@
     },
     {
       "experience": "beauty",
-      "total": 8,
+      "total": 14,
       "fields": {
         "nameCategory": {
-          "count": 8,
+          "count": 14,
           "pct": 100
         },
         "address": {
-          "count": 8,
+          "count": 14,
           "pct": 100
         },
         "location": {
-          "count": 1,
-          "pct": 12.5
+          "count": 2,
+          "pct": 14.3
         },
         "status": {
           "count": 0,
@@ -761,7 +761,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 8,
+          "count": 14,
           "pct": 100
         }
       },
@@ -770,19 +770,19 @@
     },
     {
       "experience": "shopping",
-      "total": 6,
+      "total": 9,
       "fields": {
         "nameCategory": {
-          "count": 6,
+          "count": 9,
           "pct": 100
         },
         "address": {
-          "count": 6,
+          "count": 9,
           "pct": 100
         },
         "location": {
           "count": 3,
-          "pct": 50
+          "pct": 33.3
         },
         "status": {
           "count": 0,
@@ -813,7 +813,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 6,
+          "count": 9,
           "pct": 100
         }
       },
@@ -2580,6 +2580,20 @@
       "owner": "ChatGPT",
       "venues": [
         {
+          "id": "nail-room-mit-s-house-539b-nguyen-thi-thap",
+          "experience": "beauty",
+          "name": "Nail Room - Mit's House",
+          "links": 3,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "bun-cha-thang-long-52-duong-so-10",
           "experience": "food",
           "name": "Bún Chả Thăng Long",
@@ -2731,6 +2745,34 @@
           ]
         },
         {
+          "id": "dahlia-nail-studio-65-ha-huy-tap",
+          "experience": "beauty",
+          "name": "Dahlia Nail Studio",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "fumee-nail-beauty-143a-duong-79",
+          "experience": "beauty",
+          "name": "Fumee Nail Beauty",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "hu-tieu-tai-anh-494-nguyen-thi-thap",
           "experience": "food",
           "name": "Hủ Tiếu Tài Anh",
@@ -2762,6 +2804,20 @@
           "id": "lau-mam-ba-du-436-nguyen-thi-thap",
           "experience": "food",
           "name": "Lẩu Mắm Bà Dú",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "may-nail-spa-232a-le-van-luong",
+          "experience": "beauty",
+          "name": "Mây Nail & Spa",
           "links": 1,
           "missing": [
             "location",
@@ -2958,6 +3014,20 @@
           "id": "quan-oc-cam-7-tan-my",
           "experience": "food",
           "name": "Quán Ốc Cẩm",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "showroom-gom-su-minh-long-quan-7-450-nguyen-thi-thap",
+          "experience": "shopping",
+          "name": "Showroom Gốm Sứ Minh Long (Quận 7)",
           "links": 1,
           "missing": [
             "location",
