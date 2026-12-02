@@ -800,5 +800,57 @@
 }
 ],
 "71 Moo Krata, Bangkok": [],
-"89 Suan Luang Soi 4, Wang Mai, Pathum Wan, Bangkok": []
+"89 Suan Luang Soi 4, Wang Mai, Pathum Wan, Bangkok": [],
+"Suan Luang Soi 4, Wang Mai, Pathum Wan, Bangkok": [],
+"Watsana Khao Man Gai, Bangkok": [],
+"9/275 Phuttha Bucha Rd, Bang Mot, Chom Thong, Bangkok": [
+{
+"lon": 100.4720265,
+"lat": 13.6736962,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนพุทธบูชา",
+"osm": "https://www.openstreetmap.org/way/154579816"
+},
+{
+"lon": 100.4714367,
+"lat": 13.679213,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนพุทธบูชา",
+"osm": "https://www.openstreetmap.org/way/627681691"
+}
+],
+"Nai Berm Boat Noodles, Bangkok": [],
+"573/10 Samsen Rd, Dusit, Bangkok": [
+{
+"lon": 100.503832,
+"lat": 13.7697864,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนสามเสน",
+"osm": "https://www.openstreetmap.org/way/832948810"
+},
+{
+"lon": 100.5087707,
+"lat": 13.7791263,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนสามเสน",
+"osm": "https://www.openstreetmap.org/way/707992601"
+},
+{
+"lon": 100.5084706,
+"lat": 13.7784876,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนสามเสน",
+"osm": "https://www.openstreetmap.org/way/934251786"
+}
+]
 }
