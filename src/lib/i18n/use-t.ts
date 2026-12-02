@@ -12,7 +12,7 @@ export function useT() {
     (key: DictKey, vars?: Record<string, string | number>) => forDestination(translate(locale, key, vars), getDestination(destination), locale),
     [locale, destination],
   );
-  /** D182 — swap Vietnam/HCMC in a string for the chosen destination's country/city. */
+  /** D183 — swap Vietnam/HCMC in a string for the chosen destination's country/city. */
   const here = useCallback((s: string) => forDestination(s, getDestination(destination), locale), [locale, destination]);
   return { t, locale, here };
 }

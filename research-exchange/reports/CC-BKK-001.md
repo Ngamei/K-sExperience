@@ -1,4 +1,4 @@
-# CC-BKK-001 — Bangkok venues (D182)
+# CC-BKK-001 — Bangkok venues (D183)
 
 - Researched: 2026-12-02 · venues in batch: 69
 - Accepted: **61** venues, **85** dish links; pins: exact 17, building 9, street 35

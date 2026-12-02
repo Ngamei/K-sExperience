@@ -9,7 +9,7 @@ export const REGION_INK: Record<string, string> = {
   "tay-nguyen": "#8A5A1F",
   "dong-nam-bo": "#294C3D",
   "tay-nam-bo": "#0F766E",
-  // D182 — Thailand and Malaysia reuse the same inks.
+  // D183 — Thailand and Malaysia reuse the same inks.
   "th-north": "#9E2B25", "th-northeast": "#8A5A1F", "th-central": "#1F5FA8", "th-south": "#0F766E",
   "my-northern": "#9E2B25", "my-central": "#1F5FA8", "my-southern": "#6B3FA0", "my-east-coast": "#8A5A1F", "my-borneo": "#0F766E",
 };

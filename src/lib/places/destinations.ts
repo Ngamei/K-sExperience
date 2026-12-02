@@ -1,5 +1,5 @@
 /**
- * D130 / D182 — countries & cities the app covers. Each destination carries everything the app needs to show it:
+ * D130 / D183 — countries & cities the app covers. Each destination carries everything the app needs to show it:
  * its data file, map geometry, map frame, city centre, "distance from" reference points, time zone and copy.
  * Vietnam (Ho Chi Minh City) keeps its original files and URLs; Thailand (Bangkok) and Malaysia (Kuala Lumpur)
  * live under data/countries/<cc> and public/geo/<cc> (scripts/build-geo-countries.ts, scripts/countries/).

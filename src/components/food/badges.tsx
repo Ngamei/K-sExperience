@@ -39,7 +39,7 @@ export function SampleBadge() {
   return <Badge tone="sample" data-testid="sample-badge">Sample · not real</Badge>;
 }
 
-/** D182 — a country's signature drink (catalogue prominence 1): Thai iced tea, Singha, Chang, teh tarik, kopi, Ipoh white coffee. */
+/** D183 — a country's signature drink (catalogue prominence 1): Thai iced tea, Singha, Chang, teh tarik, kopi, Ipoh white coffee. */
 export function SignatureBadge({ dish }: { dish: { category: string; prominence: number } }) {
   const { locale } = useT();
   if (dish.category !== "drink" || dish.prominence !== 1) return null;

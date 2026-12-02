@@ -4,7 +4,7 @@ import { useUser } from "@/lib/store/user";
 import { destinationOfCc } from "@/lib/places/destinations";
 
 /**
- * D182 — a dish or place page belongs to one country. Opening it (e.g. from a shared link) switches the app to that
+ * D183 — a dish or place page belongs to one country. Opening it (e.g. from a shared link) switches the app to that
  * country, so its data loads and the page resolves. Done once per page visit: switching country afterwards (header)
  * is respected.
  */

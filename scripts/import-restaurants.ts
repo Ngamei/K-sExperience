@@ -14,7 +14,7 @@ import path from "node:path";
 import { DishRestaurantLinkSchema, RestaurantSchema, type DishRestaurantLink, type Restaurant } from "../src/lib/data/schema";
 import { pointInGeometry, type GeoJsonGeometry } from "../src/lib/geo/geo";
 import { googleMapsLink, isGoogleMapsPlaceUrl } from "../src/lib/geo/maps-link";
-import { applyEnrichment, type EnrichableRecord, type EnrichVenue } from "../src/lib/data/enrich";
+import { applyEnrichment, pinProblem, type EnrichableRecord, type EnrichVenue } from "../src/lib/data/enrich";
 import { AdminHubOverlaySchema, applyOverlay } from "../src/lib/data/admin-hub";
 
 const root = path.resolve(__dirname, "..");
@@ -82,7 +82,7 @@ for (const f of batchFiles) {
     });
   }
 }
-// ---- Second pass: enrichment of existing venues (contact, hours, price range, closure, dish prices) ----------
+// ---- Second pass: enrichment of existing venues (contact, hours, price range, closure, dish prices, pin, Maps link) ----
 const enriched: string[] = [];
 for (const f of batchFiles) {
   const batch = read(`data/source/venue-research/${f}`) as { researchedOn: string; venues: BatchVenue[] };
@@ -90,6 +90,8 @@ for (const f of batchFiles) {
     if (!v.enrich || v.excluded) continue;
     const existing = v.id ? byId.get(v.id) : undefined;
     if (!existing) { errors.push(`${f}: enrich venue ${v.name} — no existing establishment "${v.id}"`); continue; }
+    const pinWhy = pinProblem(existing as unknown as EnrichableRecord, v as unknown as EnrichVenue);
+    if (pinWhy) { errors.push(`${f}: enrich venue ${v.id} — ${pinWhy}`); continue; }
     const changes = applyEnrichment(existing as unknown as EnrichableRecord, v as unknown as EnrichVenue, batch.researchedOn);
     if (changes.length) enriched.push(`${v.id}: ${changes.join(", ")}`);
   }

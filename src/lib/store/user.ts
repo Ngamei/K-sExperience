@@ -17,7 +17,7 @@ interface UserState {
   appearance: Appearance;
   neon: NeonColour;
   experience: ExperienceId;
-  /** D182 — the country/city the app shows (Vietnam · HCMC, Thailand · Bangkok, Malaysia · Kuala Lumpur). */
+  /** D183 — the country/city the app shows (Vietnam · HCMC, Thailand · Bangkok, Malaysia · Kuala Lumpur). */
   destination: DestinationId;
   showSamples: boolean;
   preferences: Preferences;

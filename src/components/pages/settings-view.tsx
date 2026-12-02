@@ -46,7 +46,7 @@ export function SettingsView() {
       <YourBusinessSettings />
 
       <SettingsSection title={s.yourExperience} id="your-experience">
-        {/* D130/D182: country & city — Vietnam (HCMC), Thailand (Bangkok), Malaysia (Kuala Lumpur). */}
+        {/* D130/D183: country & city — Vietnam (HCMC), Thailand (Bangkok), Malaysia (Kuala Lumpur). */}
         <SettingsBlock id="destination">
           <h3 className="mb-1 font-medium">{s.destination}</h3>
           <p className="mb-3 text-xs text-muted">{s.destinationIntro}</p>

@@ -14,7 +14,7 @@ import { VegBadge, useVegLevels } from "@/components/food/veg-badge";
 /** Food establishment page — the shared Business Profile Engine with a Food (restaurant) model. */
 export function PlaceView({ id }: { id: string }) {
   const { restaurants } = useFoodData();
-  // D182 — a place in another country (shared link) waits while the app switches to that country.
+  // D183 — a place in another country (shared link) waits while the app switches to that country.
   if (!restaurants.some((x) => x.id === id)) return <OtherCountry />;
   return <PlaceViewInner id={id} />;
 }

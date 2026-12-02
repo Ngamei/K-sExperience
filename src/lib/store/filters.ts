@@ -20,7 +20,7 @@ interface FilterState {
   /** True once the person picks a starting point themselves; automatic "My location" never overrides that. */
   originPicked: boolean;
   pickOrigin: (id: string, coords?: LngLat) => void;
-  /** D182 — a new country: clear filters and start distances from its first reference point. */
+  /** D183 — a new country: clear filters and start distances from its first reference point. */
   resetFor: (d: Destination) => void;
 }
 

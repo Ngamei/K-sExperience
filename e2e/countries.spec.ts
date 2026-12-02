@@ -1,4 +1,4 @@
-/** D182 — Thailand (Bangkok) and Malaysia (Kuala Lumpur) next to Vietnam: one switch, and the whole Food app follows. */
+/** D183 — Thailand (Bangkok) and Malaysia (Kuala Lumpur) next to Vietnam: one switch, and the whole Food app follows. */
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import path from "node:path";

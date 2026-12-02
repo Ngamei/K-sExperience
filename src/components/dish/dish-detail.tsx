@@ -49,7 +49,7 @@ function VenueRow({ l, dish: d, restaurant: r }: { l: DishRestaurantLink; dish: 
   );
 }
 
-/** D182 — a dish of another country (shared link) waits while the app switches to that country. */
+/** D183 — a dish of another country (shared link) waits while the app switches to that country. */
 export function DishDetail({ id, locator }: { id: string; locator: React.ReactNode }) {
   const { dishById } = useFoodData();
   if (!dishById.has(id)) return <OtherCountry />;

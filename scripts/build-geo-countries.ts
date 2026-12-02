@@ -1,5 +1,5 @@
 /**
- * D182 — geography for the countries after Vietnam (Thailand, Malaysia), built like scripts/build-geo.ts.
+ * D183 — geography for the countries after Vietnam (Thailand, Malaysia), built like scripts/build-geo.ts.
  *
  *   npm run data:geo-countries
  *
@@ -116,7 +116,7 @@ for (const c of COUNTRIES) {
   out(`${dir}/country.geojson`, { type: "FeatureCollection", metadata: source, features }, true);
   // `nameVi` is the name shown first (Vietnam: the Vietnamese name). For other countries it is a short English name;
   // the Vietnamese translation stays in `nameViTranslation` for reference.
-  out(`${dir}/regions.json`, { metadata: { note: `Culinary regions of ${c.nameEn} (D182).`, source: c.regionSource }, regions: c.regions.map(({ nameVi, ...full }, i) => { const r = Object.fromEntries(Object.entries(full).filter(([k]) => k !== "members")) as Omit<RegionDef, "members" | "nameVi">; return { ...r, nameVi: SHORT[r.id], nameViTranslation: nameVi, order: i + 1, provinceIds: provinces.filter((p) => p.regionId === r.id).map((p) => p.id) }; }) });
+  out(`${dir}/regions.json`, { metadata: { note: `Culinary regions of ${c.nameEn} (D183).`, source: c.regionSource }, regions: c.regions.map(({ nameVi, ...full }, i) => { const r = Object.fromEntries(Object.entries(full).filter(([k]) => k !== "members")) as Omit<RegionDef, "members" | "nameVi">; return { ...r, nameVi: SHORT[r.id], nameViTranslation: nameVi, order: i + 1, provinceIds: provinces.filter((p) => p.regionId === r.id).map((p) => p.id) }; }) });
   out(`${dir}/provinces.json`, { metadata: source, provinces, archipelagos: [] });
   const city = features.find((f) => f.properties.id === c.cityProvince);
   if (!city) throw new Error(`${c.nameEn}: no ${c.cityProvince}`);

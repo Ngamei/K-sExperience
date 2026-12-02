@@ -35,7 +35,7 @@ export function ExploreView() {
   const set = useFilters((s) => s.set);
   // D133: decided once, at first render, whether this visit opens on the default region.
   const [openOnDefault] = useState(() => {
-    // D182 — Thailand and Malaysia open on the whole country.
+    // D183 — Thailand and Malaysia open on the whole country.
     if (defaultRegionApplied || getDestination(useUser.getState().destination).cc !== "vn") return false;
     defaultRegionApplied = true;
     const f = useFilters.getState().filters;
@@ -181,7 +181,7 @@ const kindOf = (d: { category: string; dishType: string }): MapKind => (d.catego
 /** D180/D178: Food / Coffee & tea / Beer switch for the Food Map (icons, with names for screen readers and on hover). */
 function KindToggle({ kind, onChange }: { kind: MapKind; onChange: (k: MapKind) => void }) {
   const { locale } = useT();
-  // D182: a country with no beer in its catalogue (Malaysia) shows no Beer icon.
+  // D183: a country with no beer in its catalogue (Malaysia) shows no Beer icon.
   const hasBeer = useFoodData().dishes.some((d) => d.dishType === "beer");
   const opts = [
     { id: "food" as const, Icon: Utensils, label: locale === "vi" ? "Món ăn" : "Food" },

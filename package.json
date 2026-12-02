@@ -42,6 +42,8 @@
     "data:dish-photos": "node scripts/ts.mjs scripts/apply-dish-photos.ts",
     "data:maps-share-list": "node scripts/ts.mjs scripts/maps-share-list.ts",
     "hub:snapshot": "node scripts/ts.mjs scripts/hub-snapshot.ts",
+    "data:pilot-brief": "node scripts/ts.mjs scripts/pilot-brief.ts",
+    "data:pilot-sheet": "node scripts/ts.mjs scripts/pilot-sheet-to-batch.ts",
     "exchange:export": "node scripts/ts.mjs scripts/exchange-export.ts",
     "intake": "node scripts/ts.mjs scripts/intake.ts",
     "exchange:convert": "node scripts/ts.mjs scripts/exchange-convert.ts",

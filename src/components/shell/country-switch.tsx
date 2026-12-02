@@ -1,6 +1,6 @@
 "use client";
 /**
- * D182 — header country switch: a flag button that opens the three destinations (Vietnam · HCMC, Thailand · Bangkok,
+ * D183 — header country switch: a flag button that opens the three destinations (Vietnam · HCMC, Thailand · Bangkok,
  * Malaysia · Kuala Lumpur). The Food Map, catalogue, Nearby, Eat today and Passport follow the choice; it is kept on
  * this device (Settings → Country & city shows the same choice).
  */
