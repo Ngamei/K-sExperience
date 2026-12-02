@@ -1,0 +1,86 @@
+{
+  "batchId": "DRINKS-01",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-11-27",
+  "method": "Source batch for the cafés serving the Vietnamese drinks moved from the Coffee module (Coffee merged into Food) (D180, numbered D176 before the renumber). These venues were first written straight into data/hcmc-restaurants.json and data/dish-restaurant-mapping.json; this batch moves them to the importer's sources so `npm run data:restaurants` rebuilds them (QA 2026-12-02). Ids, names, coordinates and precision, sources with their access dates, and dish links with evidence are copied from the canonical records as they stood on main at 6ab595d; nothing was re-researched. Coordinates are in geocoded.json under each venue's name|address|district key. Status: source-listed.",
+  "venues": [
+    {
+      "id": "cong-caphe-ly-tu-trong",
+      "name": "Cộng Cà Phê (Lý Tự Trọng)",
+      "address": "26 Lý Tự Trọng",
+      "district": "Quận 1",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.trvlogue.com/en/cong-caphe-ho-chi-minh-review",
+        "https://www.foody.vn/ho-chi-minh/cong-ca-phe-saigon-ly-tu-trong/binh-luan"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-cot-dua",
+          "evidence": "Travel review of the Lý Tự Trọng branch names coconut coffee as its signature drink.",
+          "url": "https://www.trvlogue.com/en/cong-caphe-ho-chi-minh-review"
+        }
+      ]
+    },
+    {
+      "id": "okkio-caffe-le-loi",
+      "name": "Okkio Caffe (Lê Lợi)",
+      "address": "122 Lê Lợi",
+      "district": "Quận 1",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/",
+        "https://tablejourney.com/vietnam/ho-chi-minh-city/cafes/okkio-caffe/"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-trung",
+          "evidence": "Egg-coffee guide lists Okkio Caffe (Lê Lợi, near Bến Thành) for egg coffee topped with cocoa.",
+          "url": "https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/"
+        },
+        {
+          "dishId": "ca-phe-cot-dua",
+          "evidence": "Café guide names coconut coffee as Okkio's signature drink.",
+          "url": "https://tablejourney.com/vietnam/ho-chi-minh-city/cafes/okkio-caffe/"
+        }
+      ]
+    },
+    {
+      "id": "goc-ha-noi-nguyen-van-thu",
+      "name": "Góc Hà Nội",
+      "address": "102 Nguyễn Văn Thủ",
+      "district": "Quận 1",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/",
+        "https://www.vietnamescapetours.com/travel-blog/where-to-drink-egg-coffee-in-saigon.html"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-trung",
+          "evidence": "Egg-coffee guides list Góc Hà Nội (Nguyễn Văn Thủ, Đa Kao) for Hanoi-style egg coffee.",
+          "url": "https://www.vietnamescapetours.com/travel-blog/where-to-drink-egg-coffee-in-saigon.html"
+        }
+      ]
+    },
+    {
+      "id": "tra-viet-hai-trieu",
+      "name": "Trà Việt — Tea Experience & Boutique",
+      "address": "19 Hải Triều",
+      "district": "Quận 1",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://en.traviet.com/p/lotus-tea-experience/"
+      ],
+      "dishes": [
+        {
+          "dishId": "tra-sen",
+          "evidence": "Trà Việt's own page offers a hands-on Vietnamese lotus tea experience at 19 Hải Triều.",
+          "url": "https://en.traviet.com/p/lotus-tea-experience/"
+        }
+      ]
+    }
+  ]
+}

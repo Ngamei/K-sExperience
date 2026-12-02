@@ -51,7 +51,7 @@ export function PassportBook() {
   const { t, locale } = useT();
   const L = (k: keyof typeof C) => C[k][locale];
   const { dishes, regions, regionById, dishById, restaurants, provinces } = useFoodData();
-  // D179 — the Passport shows the chosen country's dishes, regions and city.
+  // D182 — the Passport shows the chosen country's dishes, regions and city.
   const dest = useDestination();
   const { status, user, profile } = useAuth();
   const triedObj = useUser((s) => s.tried);

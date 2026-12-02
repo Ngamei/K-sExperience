@@ -79,7 +79,7 @@ for (const m of EXPERIENCES.filter((e) => e.id !== "food" && e.implemented)) {
   const problems = moduleDataProblems(m, d);
   if (problems.length) throw new Error(`${m.id}: ${problems.join("; ")}`);
   const ests = d.establishments.filter((e) => !e.isSample);
-  // D176: a place that is also a Food venue (e.g. a café serving Vietnamese coffee) keeps Food's row — the module only
+  // D180: a place that is also a Food venue (e.g. a café serving Vietnamese coffee) keeps Food's row — the module only
   // adds its mode tag and its own attributes, so its venue type never overwrites Food's.
   const foodIds = new Set(restaurants.map((r) => r.id));
   const own = ests.filter((e) => !foodIds.has(e.id));

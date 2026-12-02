@@ -15,7 +15,7 @@ export function hashtagOf(name: string): string {
   return name.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[đĐ]/g, "d").toLowerCase().replace(/[^a-z0-9]/g, "");
 }
 
-/** D179 — `city`/`mapsCity` follow the destination (defaults: Sài Gòn / Hồ Chí Minh). */
+/** D182 — `city`/`mapsCity` follow the destination (defaults: Sài Gòn / Hồ Chí Minh). */
 export function searchLinks(query: string, city = "Sài Gòn", mapsCity = "Hồ Chí Minh") {
   const local = `${query} ${city}`;
   const tag = hashtagOf(query);

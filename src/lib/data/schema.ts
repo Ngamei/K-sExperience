@@ -3,7 +3,7 @@ import { z } from "zod";
 /* ---------------------------------------------------------------------------------------------
  * Controlled vocabularies
  * ------------------------------------------------------------------------------------------- */
-/** Vietnam's six culinary regions. D179: other countries' regions are prefixed by their country ("th-north", "my-borneo"). */
+/** Vietnam's six culinary regions. D182: other countries' regions are prefixed by their country ("th-north", "my-borneo"). */
 export const REGION_IDS = ["mien-bac", "bac-trung-bo", "nam-trung-bo", "tay-nguyen", "dong-nam-bo", "tay-nam-bo"] as const;
 const regionIdSchema = z.string().regex(/^[a-z0-9-]+$/);
 export const CATEGORIES = ["savory", "sweet", "snack", "drink"] as const;
@@ -136,13 +136,13 @@ export const DishSchema = z.object({
   family: z.string().optional(),
   origins: z.array(DishOriginSchema).min(1),
   regionIds: z.array(regionIdSchema).min(1),
-  /** D179 — the dish's country (absent = Vietnam). */
+  /** D182 — the dish's country (absent = Vietnam). */
   country: z.enum(["vn", "th", "my"]).optional(),
-  /** D179 — the name in the local script when it is not Latin (Thai). `nameVi` holds the local name in Latin script. */
+  /** D182 — the name in the local script when it is not Latin (Thai). `nameVi` holds the local name in Latin script. */
   nameScript: z.string().optional(),
-  /** D179 — eaten across the whole country (no single origin); shown by the capital on the map. */
+  /** D182 — eaten across the whole country (no single origin); shown by the capital on the map. */
   nationwide: z.boolean().optional(),
-  /** D179 (Malaysia) — true when it is typically halal / widely sold halal, false when traditionally pork-based. */
+  /** D182 (Malaysia) — true when it is typically halal / widely sold halal, false when traditionally pork-based. */
   halalCommon: z.boolean().optional(),
   ingredients: z.array(z.string()),
   taste: z.array(z.enum(TASTES)),

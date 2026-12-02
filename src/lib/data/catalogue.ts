@@ -3,7 +3,7 @@
  * when Supabase credentials are absent, and for the offline static preview.
  * Server components call these; client components receive the data as props.
  *
- * D179 — one dataset per country: Vietnam keeps its original files; Thailand and Malaysia live in data/countries/<cc>.
+ * D182 — one dataset per country: Vietnam keeps its original files; Thailand and Malaysia live in data/countries/<cc>.
  * Dish and establishment ids are unique across countries (checked in tests), so /dishes/<id> and /places/<id> resolve
  * to exactly one country.
  */
@@ -32,7 +32,7 @@ export const COUNTRY_CODES: CountryCode[] = ["vn", "th", "my"];
 export interface FoodData {
   /** Where the catalogue came from at runtime. */
   source?: "local" | "supabase" | "local-fallback";
-  /** D179 — which country this dataset is. */
+  /** D182 — which country this dataset is. */
   country?: CountryCode;
   catalogue: DishCatalogue["metadata"];
   dishes: Dish[];

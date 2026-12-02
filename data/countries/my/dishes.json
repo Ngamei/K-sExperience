@@ -1,7 +1,7 @@
 {
   "metadata": {
     "dataset": "seed",
-    "label": "SEED — MY dish research (D179), sourced, not yet reviewed",
+    "label": "SEED — MY dish research (D182), sourced, not yet reviewed",
     "generatedAt": "2026-12-02",
     "sourceFile": "data/source/countries/my-dishes.research.json",
     "recordCount": 264,
@@ -71,7 +71,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Widely treated as Malaysia's national dish and considered of Malay origin (a peninsular breakfast first noted in print in 1909), though it is also native to Singapore and southern Thailand."
+        "notes": "D182 research: Widely treated as Malaysia's national dish and considered of Malay origin (a peninsular breakfast first noted in print in 1909), though it is also native to Singapore and southern Thailand."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -141,7 +141,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A flatbread of Indian origin derived from the paratha/parotta, spread through Malaysia by Indian Muslim (mamak) vendors; by the 1920s it was a staple of Indian stalls across the peninsula."
+        "notes": "D182 research: A flatbread of Indian origin derived from the paratha/parotta, spread through Malaysia by Indian Muslim (mamak) vendors; by the 1920s it was a staple of Indian stalls across the peninsula."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -215,7 +215,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Associated with the Teochew community and believed to originate from Chaozhou, China; the Penang version is lighter and drier, and halal versions without pork (e.g. without Chinese sausage or lard) are widely found."
+        "notes": "D182 research: Associated with the Teochew community and believed to originate from Chaozhou, China; the Penang version is lighter and drier, and halal versions without pork (e.g. without Chinese sausage or lard) are widely found."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -287,7 +287,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Laksa is generally described as Peranakan in origin, and the sour tamarind-and-fish asam laksa is associated with Penang; sources note the exact origin is hard to pinpoint."
+        "notes": "D182 research: Laksa is generally described as Peranakan in origin, and the sour tamarind-and-fish asam laksa is associated with Penang; sources note the exact origin is hard to pinpoint."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -360,7 +360,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Described as growing out of Peranakan communities where local spices and coconut milk were added to Chinese noodle soup; in Penang the coconut versions are called curry mee to avoid confusion with asam laksa."
+        "notes": "D182 research: Described as growing out of Peranakan communities where local spices and coconut milk were added to Chinese noodle soup; in Penang the coconut versions are called curry mee to avoid confusion with asam laksa."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -432,7 +432,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kuching's signature noodle soup, whose beginnings are uncertain (one account dates it to 1945 in Kuching); its broth is built on sambal belacan, tamarind and a little coconut milk."
+        "notes": "D182 research: Kuching's signature noodle soup, whose beginnings are uncertain (one account dates it to 1945 in Kuching); its broth is built on sambal belacan, tamarind and a little coconut milk."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -504,7 +504,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Wikipedia traces satay's Southeast Asian origin to Java, Indonesia; in Malaysia, Kajang (Selangor) is famous for its version, declared a Selangor heritage food in 2025."
+        "notes": "D182 research: Wikipedia traces satay's Southeast Asian origin to Java, Indonesia; in Malaysia, Kajang (Selangor) is famous for its version, declared a Selangor heritage food in 2025."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -576,7 +576,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Originated among the Minangkabau of West Sumatra and came to Malaysia with Minang settlers (notably Negeri Sembilan); Perak's dry rendang tok is said to come from royal kitchens."
+        "notes": "D182 research: Originated among the Minangkabau of West Sumatra and came to Malaysia with Minang settlers (notably Negeri Sembilan); Perak's dry rendang tok is said to come from royal kitchens."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -646,7 +646,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Began in early-1900s George Town, Penang, when Tamil Muslim vendors sold curry and rice from a shoulder pole (kandar) to dock workers; the curries are mainly of South Indian Tamil-Muslim origin."
+        "notes": "D182 research: Began in early-1900s George Town, Penang, when Tamil Muslim vendors sold curry and rice from a shoulder pole (kandar) to dock workers; the curries are mainly of South Indian Tamil-Muslim origin."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -720,7 +720,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: The Malaysian version is believed to have been developed by Indian immigrants of Tamil Muslim (mamak) origin, combining Chinese yellow noodles with Malay and Indian seasonings."
+        "notes": "D182 research: The Malaysian version is believed to have been developed by Indian immigrants of Tamil Muslim (mamak) origin, combining Chinese yellow noodles with Malay and Indian seasonings."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -790,7 +790,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: The Kuala Lumpur style, associated with Petaling Street, uses thick yellow noodles in dark soy and Fujian (Hokkien) stir-frying methods; crispy pork lard is considered essential, so it is not halal."
+        "notes": "D182 research: The Kuala Lumpur style, associated with Petaling Street, uses thick yellow noodles in dark soy and Fujian (Hokkien) stir-frying methods; crispy pork lard is considered essential, so it is not halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -860,7 +860,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Literally 'meat bone tea'; Klang (Selangor) is popularly regarded as its birthplace for the dark, herbal Hokkien style, though its origin (Fujian vs. Klang vs. Singapore) is disputed. Pork-based, so not halal."
+        "notes": "D182 research: Literally 'meat bone tea'; Klang (Selangor) is popularly regarded as its birthplace for the dark, herbal Hokkien style, though its origin (Fujian vs. Klang vs. Singapore) is disputed. Pork-based, so not halal."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -930,7 +930,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Created by immigrants from Hainan, China, adapted from Wenchang chicken; Hainanese migrants brought it to the region in the 19th–20th centuries and its Malaysia–Singapore origin is disputed."
+        "notes": "D182 research: Created by immigrants from Hainan, China, adapted from Wenchang chicken; Hainanese migrants brought it to the region in the 19th–20th centuries and its Malaysia–Singapore origin is disputed."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -1003,7 +1003,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Brought to Malaya by Cantonese immigrants; the KL style is a dry plate of springy egg noodles tossed in dark and light soy with char siu, wontons served on the side. Usually pork-based; chicken versions exist."
+        "notes": "D182 research: Brought to Malaya by Cantonese immigrants; the KL style is a dry plate of springy egg noodles tossed in dark and light soy with char siu, wontons served on the side. Usually pork-based; chicken versions exist."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1074,7 +1074,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Cantonese snack from southern China; in Malaysia, Penang serves it with a dark sweet prawn paste (hae ko), while Ipoh is known for mushroom gravy with green chillies."
+        "notes": "D182 research: A Cantonese snack from southern China; in Malaysia, Penang serves it with a dark sweet prawn paste (hae ko), while Ipoh is known for mushroom gravy with green chillies."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1143,7 +1143,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: South Indian in origin: rice served on a banana leaf the way South Indians ate before migrating to Malaysia; KL's Brickfields is a major hub, though sources give no single origin story."
+        "notes": "D182 research: South Indian in origin: rice served on a banana leaf the way South Indians ate before migrating to Malaysia; KL's Brickfields is a major hub, though sources give no single origin story."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -1210,7 +1210,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Kelantan (and Terengganu) Malay dish; the blue colour comes from butterfly-pea flowers (bunga telang), and it is believed to have been created by Malays along the Kelantan River."
+        "notes": "D182 research: A Kelantan (and Terengganu) Malay dish; the blue colour comes from butterfly-pea flowers (bunga telang), and it is believed to have been created by Malays along the Kelantan River."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1274,7 +1274,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: An east-coast Malay dish (Terengganu and Kelantan), listed as a national heritage food since 2009; its name is said to mean 'traders' rice'. Terengganu's version comes with tuna curry."
+        "notes": "D182 research: An east-coast Malay dish (Terengganu and Kelantan), listed as a national heritage food since 2009; its name is said to mean 'traders' rice'. Terengganu's version comes with tuna curry."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1339,7 +1339,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Generally believed to originate in Kelantan; the name refers to the spiced coconut sauce splashed (percik) on the chicken while it grills, and it is a Ramadan-bazaar favourite."
+        "notes": "D182 research: Generally believed to originate in Kelantan; the name refers to the spiced coconut sauce splashed (percik) on the chicken while it grills, and it is a Ramadan-bazaar favourite."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1403,7 +1403,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Wikipedia gives its broader origin as South Sumatra, Indonesia; in Malaysia the town of Muar (Johor) is renowned for its version, wrapped in nipa-palm leaves and grilled."
+        "notes": "D182 research: Wikipedia gives its broader origin as South Sumatra, Indonesia; in Malaysia the town of Muar (Johor) is renowned for its version, wrapped in nipa-palm leaves and grilled."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1468,7 +1468,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: An Ipoh (Perak) speciality; locals credit the area's limestone-hill water for the plump, crunchy bean sprouts, though this is local lore rather than proven."
+        "notes": "D182 research: An Ipoh (Perak) speciality; locals credit the area's limestone-hill water for the plump, crunchy bean sprouts, though this is local lore rather than proven."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1535,7 +1535,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Hakka dish of stuffed tofu from China; the Ampang (KL) style, popularised by vendors in the 1960s, stuffs tofu and vegetables with fish paste (Hakka versions often mix in pork)."
+        "notes": "D182 research: A Hakka dish of stuffed tofu from China; the Ampang (KL) style, popularised by vendors in the 1960s, stuffs tofu and vegetables with fish paste (Hakka versions often mix in pork)."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1605,7 +1605,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Hakka noodle dish common in central and southern Malaysia; KL is also known for dry 'chilli pan mee' with a soft-boiled egg."
+        "notes": "D182 research: A Hakka noodle dish common in central and southern Malaysia; KL is also known for dry 'chilli pan mee' with a soft-boiled egg."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1672,7 +1672,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Cantonese-style dish popular in KL areas with Cantonese communities such as Pudu; rice and chicken cook in a claypot, often over charcoal, with Chinese sausage and salted fish."
+        "notes": "D182 research: A Cantonese-style dish popular in KL areas with Cantonese communities such as Pudu; rice and chicken cook in a claypot, often over charcoal, with Chinese sausage and salted fish."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1738,7 +1738,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kuching's signature noodle, generally traced to the Hakka community in the 1920s (exact creator unknown); originally pork-based, with halal versions now available."
+        "notes": "D182 research: Kuching's signature noodle, generally traced to the Hakka community in the 1920s (exact creator unknown); originally pork-based, with halal versions now available."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -1801,7 +1801,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A traditional Kadazan-Dusun dish of Sabah (one source suggests Melanau roots), recognised as a national heritage dish and served at the Kaamatan harvest festival."
+        "notes": "D182 research: A traditional Kadazan-Dusun dish of Sabah (one source suggests Melanau roots), recognised as a national heritage dish and served at the Kaamatan harvest festival."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -1858,7 +1858,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: From the town of Tuaran near Kota Kinabalu, said to be created by Hakka locals; the hand-made noodles use only flour and egg yolks. Usually with char siu; halal stalls exist."
+        "notes": "D182 research: From the town of Tuaran near Kota Kinabalu, said to be created by Hakka locals; the hand-made noodles use only flour and egg yolks. Usually with char siu; halal stalls exist."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -1926,7 +1926,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Dayak (Iban, Bidayuh) dish of Sarawak traditionally cooked for the Gawai harvest festival; Wikipedia notes its exact origin is uncertain."
+        "notes": "D182 research: A Dayak (Iban, Bidayuh) dish of Sarawak traditionally cooked for the Gawai harvest festival; Wikipedia notes its exact origin is uncertain."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -1992,7 +1992,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Introduced to Negeri Sembilan by Minangkabau migrants from Sumatra and now a state signature; often made with smoked meat (salai)."
+        "notes": "D182 research: Introduced to Negeri Sembilan by Minangkabau migrants from Sumatra and now a state signature; often made with smoked meat (salai)."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2058,7 +2058,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A signature Melaka Peranakan (Nyonya) stew flavoured with fermented soybean paste (taucheo) and palm sugar; a pork version (babi pongteh) also exists."
+        "notes": "D182 research: A signature Melaka Peranakan (Nyonya) stew flavoured with fermented soybean paste (taucheo) and palm sugar; a pork version (babi pongteh) also exists."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -2118,7 +2118,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Melaka take on Hainanese chicken rice, with the rice shaped into balls (partly glutinous rice to help it hold); why the balls began is uncertain, practicality for workers being the usual explanation."
+        "notes": "D182 research: A Melaka take on Hainanese chicken rice, with the rice shaped into balls (partly glutinous rice to help it hold); why the balls began is uncertain, practicality for workers being the usual explanation."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2185,7 +2185,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Legend credits Sultan Abu Bakar, who liked spaghetti on European trips, with having palace cooks serve it with fish gravy; gazetted a Johor heritage food in 2023."
+        "notes": "D182 research: Legend credits Sultan Abu Bakar, who liked spaghetti on European trips, with having palace cooks serve it with fish gravy; gazetted a Johor heritage food in 2023."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -2243,7 +2243,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: From Malaysia's east coast, especially Terengganu; Wikipedia says Malay fishermen created it to preserve fish during the monsoon season."
+        "notes": "D182 research: From Malaysia's east coast, especially Terengganu; Wikipedia says Malay fishermen created it to preserve fish during the monsoon season."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2310,7 +2310,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Name from Arabic mutabbaq ('folded'); origin is debated (Yemen and Indian Muslim traders are cited), and in Malaysia it was first sold at Indian Muslim restaurants, now also by Malay vendors."
+        "notes": "D182 research: Name from Arabic mutabbaq ('folded'); origin is debated (Yemen and Indian Muslim traders are cited), and in Malaysia it was first sold at Indian Muslim restaurants, now also by Malay vendors."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2379,7 +2379,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Penang's fruit rojak is defined by its thick, pungent sauce of fermented prawn paste (hae ko), sugar and tamarind."
+        "notes": "D182 research: Penang's fruit rojak is defined by its thick, pungent sauce of fermented prawn paste (hae ko), sugar and tamarind."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -2451,7 +2451,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Usually sold by Indian Muslims; called pasembur in Penang and rojak (Indian/mamak rojak) in KL and elsewhere."
+        "notes": "D182 research: Usually sold by Indian Muslims; called pasembur in Penang and rojak (Indian/mamak rojak) in KL and elsewhere."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -2520,7 +2520,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Thought to have been created by Hainanese immigrants to the Straits Settlements; a kopitiam breakfast of toast with coconut-egg jam, served with half-boiled eggs and coffee."
+        "notes": "D182 research: Thought to have been created by Hainanese immigrants to the Straits Settlements; a kopitiam breakfast of toast with coconut-egg jam, served with half-boiled eggs and coffee."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2588,7 +2588,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Origin uncertain: attributed variously to the British Cornish pasty, Portuguese empanada and Indian samosa, likely reaching the Malay Peninsula in the 1800s."
+        "notes": "D182 research: Origin uncertain: attributed variously to the British Cornish pasty, Portuguese empanada and Indian samosa, likely reaching the Malay Peninsula in the 1800s."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2655,7 +2655,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Strongly associated with Melaka (heritage sources claim it began there) but Wikipedia says it is believed to come from Minangkabau cuisine of West Sumatra; origin is disputed."
+        "notes": "D182 research: Strongly associated with Melaka (heritage sources claim it began there) but Wikipedia says it is believed to come from Minangkabau cuisine of West Sumatra; origin is disputed."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2721,7 +2721,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay for 'grilled fish'; the sambal stingray version is often grilled on banana leaf, with Melaka's Portuguese Settlement known for seafood grills."
+        "notes": "D182 research: Malay for 'grilled fish'; the sambal stingray version is often grilled on banana leaf, with Melaka's Portuguese Settlement known for seafood grills."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2788,7 +2788,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Exact origins unclear; often linked to Javanese roots (mee Jawa), with Johor known for its thick sweet-potato gravy version."
+        "notes": "D182 research: Exact origins unclear; often linked to Javanese roots (mee Jawa), with Johor known for its thick sweet-potato gravy version."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -2860,7 +2860,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Hokkien dish from Fujian; Penang's version is a soup made from prawn heads and shells with pork ribs, unlike the stir-fried KL Hokkien mee. Not halal (pork stock)."
+        "notes": "D182 research: A Hokkien dish from Fujian; Penang's version is a soup made from prawn heads and shells with pork ribs, unlike the stir-fried KL Hokkien mee. Not halal (pork stock)."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2926,7 +2926,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: An Ipoh (Perak) speciality of smooth flat rice noodles in clear chicken-and-prawn broth; locals credit Ipoh's spring water for the silky hor fun."
+        "notes": "D182 research: An Ipoh (Perak) speciality of smooth flat rice noodles in clear chicken-and-prawn broth; locals credit Ipoh's spring water for the silky hor fun."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -2984,7 +2984,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Melaka speciality where raw and semi-cooked skewers are dunked into a pot of hot peanut satay sauce; one restaurant credits Guangdong peddlers, which is unverified."
+        "notes": "D182 research: A Melaka speciality where raw and semi-cooked skewers are dunked into a pot of hot peanut satay sauce; one restaurant credits Guangdong peddlers, which is unverified."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -3048,7 +3048,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Wikipedia lists West Sumatra, Indonesia as its origin; in Malaysia it is a Hari Raya staple eaten with rendang or serunding."
+        "notes": "D182 research: Wikipedia lists West Sumatra, Indonesia as its origin; in Malaysia it is a Hari Raya staple eaten with rendang or serunding."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -3124,7 +3124,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Of Fujian (Hokkien/Teochew) origin; the name means 'thin flatbread', and braised jicama is the essential filling. Some hawkers add pork lard."
+        "notes": "D182 research: Of Fujian (Hokkien/Teochew) origin; the name means 'thin flatbread', and braised jicama is the essential filling. Some hawkers add pork lard."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -3193,7 +3193,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: In Malaysia usually Malay mixed rice, choosing lauk (side dishes) from a buffet; 'economy rice' is the Chinese-style counterpart."
+        "notes": "D182 research: In Malaysia usually Malay mixed rice, choosing lauk (side dishes) from a buffet; 'economy rice' is the Chinese-style counterpart."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -3262,7 +3262,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Malaysian street-food skewer format whose origin is unknown according to Malay Mail; sold from roadside vans, especially at night."
+        "notes": "D182 research: A Malaysian street-food skewer format whose origin is unknown according to Malay Mail; sold from roadside vans, especially at night."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -3324,7 +3324,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Origin disputed (Java is the most cited theory); declared a Malaysian heritage food, and the Malaysian version uses Melaka palm sugar (gula melaka) and often red beans."
+        "notes": "D182 research: Origin disputed (Java is the most cited theory); declared a Malaysian heritage food, and the Malaysian version uses Melaka palm sugar (gula melaka) and often red beans."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -3392,7 +3392,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Wikipedia lists Malaysia as its origin; early versions date from around the First World War when ice became cheaper."
+        "notes": "D182 research: Wikipedia lists Malaysia as its origin; early versions date from around the First World War when ice became cheaper."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -3459,7 +3459,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Wikipedia gives Fujian, China as its origin, brought to Southeast Asia by Hokkien and Teochew immigrants; the Malay name means 'turnover pancake'."
+        "notes": "D182 research: Wikipedia gives Fujian, China as its origin, brought to Southeast Asia by Hokkien and Teochew immigrants; the Malay name means 'turnover pancake'."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -3526,7 +3526,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: One of the many Malay and Nyonya kuih; a steamed cake of rice flour and coconut milk built up in many coloured layers."
+        "notes": "D182 research: One of the many Malay and Nyonya kuih; a steamed cake of rice flour and coconut milk built up in many coloured layers."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -3591,7 +3591,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A traditional kuih: pandan glutinous rice balls filled with palm sugar and rolled in grated coconut."
+        "notes": "D182 research: A traditional kuih: pandan glutinous rice balls filled with palm sugar and rolled in grated coconut."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -3656,7 +3656,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A traditional snack of Indonesia and Malaysia, sold at roadside stalls as a tea-time treat."
+        "notes": "D182 research: A traditional snack of Indonesia and Malaysia, sold at roadside stalls as a tea-time treat."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -3720,7 +3720,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Created by Indian Muslim (mamak) immigrants, widely believed after World War II; often called Malaysia's national drink and part of the 2024 UNESCO-listed Malaysian breakfast culture."
+        "notes": "D182 research: Created by Indian Muslim (mamak) immigrants, widely believed after World War II; often called Malaysia's national drink and part of the 2024 UNESCO-listed Malaysian breakfast culture."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -3787,7 +3787,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Hainanese-style coffee of the kopitiam: Robusta/Liberica beans roasted with sugar and margarine; kopi O is black with sugar (Hokkien 'o' = black), kopi C adds evaporated milk."
+        "notes": "D182 research: Hainanese-style coffee of the kopitiam: Robusta/Liberica beans roasted with sugar and margarine; kopi O is black with sugar (Hokkien 'o' = black), kopi C adds evaporated milk."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -3848,7 +3848,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Tradition credits Hainanese roasters in Ipoh's Old Town; beans are roasted with palm-oil margarine and served with condensed milk, 'white' referring to the milk/lighter roast, not colour."
+        "notes": "D182 research: Tradition credits Hainanese roasters in Ipoh's Old Town; beans are roasted with palm-oil margarine and served with condensed milk, 'white' referring to the milk/lighter roast, not colour."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -3912,7 +3912,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Origin disputed between Malaysia and Singapore; it is iced Milo (an Australian malt drink sold in Malaya since the 1930s) heaped with undissolved Milo powder, typically at mamak stalls."
+        "notes": "D182 research: Origin disputed between Malaysia and Singapore; it is iced Milo (an Australian malt drink sold in Malaya since the 1930s) heaped with undissolved Milo powder, typically at mamak stalls."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -3972,7 +3972,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Origin unclear (Singapore, Malaysia and an Indian rose-milk recipe are all suggested); 'bandung' means paired, for rose syrup combined with evaporated or condensed milk. Popular during Ramadan."
+        "notes": "D182 research: Origin unclear (Singapore, Malaysia and an Indian rose-milk recipe are all suggested); 'bandung' means paired, for rose syrup combined with evaporated or condensed milk. Popular during Ramadan."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -4036,7 +4036,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A cooling herbal drink famously sold at a Petaling Street stall in KL; 'mata kucing' (cat's eye) refers to longan."
+        "notes": "D182 research: A cooling herbal drink famously sold at a Petaling Street stall in KL; 'mata kucing' (cat's eye) refers to longan."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -4093,7 +4093,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A Sarawak iced tea layered from palm sugar syrup (traditionally nipah gula apong), evaporated milk and black tea; Sarawak Tourism says it was first enjoyed in Kuching."
+        "notes": "D182 research: A Sarawak iced tea layered from palm sugar syrup (traditionally nipah gula apong), evaporated milk and black tea; Sarawak Tourism says it was first enjoyed in Kuching."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -4160,7 +4160,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay dish from Kelantan; 'tumpang' means overlaying. Folklore says it was packed by farmers' and fishermen's wives as a travel meal. Halal."
+        "notes": "D182 research: Malay dish from Kelantan; 'tumpang' means overlaying. Folklore says it was packed by farmers' and fishermen's wives as a travel meal. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -4220,7 +4220,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Popular Kelantanese Malay breakfast; elsewhere nasi berlauk simply means rice with assorted dishes. Halal."
+        "notes": "D182 research: Popular Kelantanese Malay breakfast; elsewhere nasi berlauk simply means rice with assorted dishes. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -4286,7 +4286,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay specialty of Kelantan and Terengganu (laksang in Terengganu Malay), also in southern Thailand as lasae. Halal."
+        "notes": "D182 research: Malay specialty of Kelantan and Terengganu (laksang in Terengganu Malay), also in southern Thailand as lasae. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -4351,7 +4351,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kelantanese Malay laksa: like laksam but with standard laksa noodles. Halal."
+        "notes": "D182 research: Kelantanese Malay laksa: like laksam but with standard laksa noodles. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -4411,7 +4411,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Terengganu Malay laksa named for its creamy white coconut gravy, usually mixed without cooking. Halal."
+        "notes": "D182 research: Terengganu Malay laksa named for its creamy white coconut gravy, usually mixed without cooking. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -4468,7 +4468,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Terengganu Malay laksa whose spiced gravy resembles Johor laksa. Halal."
+        "notes": "D182 research: Terengganu Malay laksa whose spiced gravy resembles Johor laksa. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -4530,7 +4530,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kedah Malay laksa; similar to Penang laksa but uses asam gelugur and rice-flour noodles from the 'rice bowl' state. Halal."
+        "notes": "D182 research: Kedah Malay laksa; similar to Penang laksa but uses asam gelugur and rice-flour noodles from the 'rice bowl' state. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -4589,7 +4589,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Perlis Malay laksa, close to Kedah laksa but with a more concentrated, less red gravy. Halal."
+        "notes": "D182 research: Perlis Malay laksa, close to Kedah laksa but with a more concentrated, less red gravy. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -4652,7 +4652,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Pahang Malay laksa, similar to Terengganu kuah merah. Halal."
+        "notes": "D182 research: Pahang Malay laksa, similar to Terengganu kuah merah. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -4712,7 +4712,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditional Kelantanese Malay dish. Halal."
+        "notes": "D182 research: Traditional Kelantanese Malay dish. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -4772,7 +4772,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditional in Kelantan and to some extent Johor; Malay. Halal."
+        "notes": "D182 research: Traditional in Kelantan and to some extent Johor; Malay. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -4827,7 +4827,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kelantanese Malay side dish, commonly served with nasi kerabu. Halal."
+        "notes": "D182 research: Kelantanese Malay side dish, commonly served with nasi kerabu. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -4887,7 +4887,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay condiment of Kelantan and Terengganu (and southern Thailand); Bachok and Kg Penambang are famous makers. Halal."
+        "notes": "D182 research: Malay condiment of Kelantan and Terengganu (and southern Thailand); Bachok and Kg Penambang are famous makers. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -4948,7 +4948,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditional Kelantanese Malay kerabu. Halal."
+        "notes": "D182 research: Traditional Kelantanese Malay kerabu. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -5009,7 +5009,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: East Coast Malay street snack, strongly associated with Marang and Kemaman (Terengganu); also in Kelantan and Pahang. Not satay. Halal."
+        "notes": "D182 research: East Coast Malay street snack, strongly associated with Marang and Kemaman (Terengganu); also in Kelantan and Pahang. Not satay. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -5066,7 +5066,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Terengganu is known for beachside restaurants serving fresh battered seafood; 'celup tepung' means flour-dipped. Halal."
+        "notes": "D182 research: Terengganu is known for beachside restaurants serving fresh battered seafood; 'celup tepung' means flour-dipped. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -5129,7 +5129,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: East Coast Malay name for pindang-style fish, shared by Terengganu, Kelantan and Pahang. Halal."
+        "notes": "D182 research: East Coast Malay name for pindang-style fish, shared by Terengganu, Kelantan and Pahang. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -5194,7 +5194,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay ceremonial rice for weddings and kenduri; in Kelantan and Terengganu it is also a breakfast. Halal."
+        "notes": "D182 research: Malay ceremonial rice for weddings and kenduri; in Kelantan and Terengganu it is also a breakfast. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -5259,7 +5259,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Johor specialty linked to Tamil Muslim communities from southern India; a feast and wedding dish. Halal."
+        "notes": "D182 research: Johor specialty linked to Tamil Muslim communities from southern India; a feast and wedding dish. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -5322,7 +5322,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay rice usually paired with ayam masak merah at feasts. Halal."
+        "notes": "D182 research: Malay rice usually paired with ayam masak merah at feasts. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -5387,7 +5387,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay home-style and celebration dish, also in Singapore; many family variants. Halal."
+        "notes": "D182 research: Malay home-style and celebration dish, also in Singapore; many family variants. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -5453,7 +5453,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay wedding dish served with nasi minyak; a rendang-style version is made without coconut milk. Halal."
+        "notes": "D182 research: Malay wedding dish served with nasi minyak; a rendang-style version is made without coconut milk. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -5513,7 +5513,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay fried chicken; a common side at nasi lemak and wedding spreads. Halal."
+        "notes": "D182 research: Malay fried chicken; a common side at nasi lemak and wedding spreads. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -5575,7 +5575,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay (especially northern Peninsula), Betawi and Peranakan rice dish. Halal."
+        "notes": "D182 research: Malay (especially northern Peninsula), Betawi and Peranakan rice dish. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -5636,7 +5636,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Rice dish from the northern Peninsula, cooked with lemuni (Vitex trifolia); traditional confinement food. Halal."
+        "notes": "D182 research: Rice dish from the northern Peninsula, cooked with lemuni (Vitex trifolia); traditional confinement food. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -5703,7 +5703,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditional Malay salad of foraged leaves, vegetables and fruits; over 120 species eaten in Malaysia."
+        "notes": "D182 research: Traditional Malay salad of foraged leaves, vegetables and fruits; over 120 species eaten in Malaysia."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -5773,7 +5773,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay salad family with many recipes, e.g. kerabu taugeh, kerabu mangga. Halal."
+        "notes": "D182 research: Malay salad family with many recipes, e.g. kerabu taugeh, kerabu mangga. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -5841,7 +5841,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay kopitiam and warung staple. Halal."
+        "notes": "D182 research: Malay kopitiam and warung staple. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -5906,7 +5906,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Despite the name, believed to have originated in Malaysia; common at Malay eateries. Halal."
+        "notes": "D182 research: Despite the name, believed to have originated in Malaysia; common at Malay eateries. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -5971,7 +5971,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay Ramadan dish cooked communally at mosques; Kampung Baru (KL) is famous for it; Terengganu's version uses herbs and budu. Halal."
+        "notes": "D182 research: Malay Ramadan dish cooked communally at mosques; Kampung Baru (KL) is famous for it; Terengganu's version uses herbs and budu. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6042,7 +6042,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay soup with Indonesian (Javanese) influence. Halal."
+        "notes": "D182 research: Malay soup with Indonesian (Javanese) influence. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6109,7 +6109,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malaysian name for Indonesian soto mie; a Malay stall staple. Halal."
+        "notes": "D182 research: Malaysian name for Indonesian soto mie; a Malay stall staple. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6169,7 +6169,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay and Malay-Singaporean soup. Halal."
+        "notes": "D182 research: Malay and Malay-Singaporean soup. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -6237,7 +6237,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Common across Malaysia; also associated with Malaysian Indian Muslims. Halal."
+        "notes": "D182 research: Common across Malaysia; also associated with Malaysian Indian Muslims. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6304,7 +6304,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay variant of sup kambing made with oxtail and the same herbs and spices. Halal."
+        "notes": "D182 research: Malay variant of sup kambing made with oxtail and the same herbs and spices. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -6375,7 +6375,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Originated in Muar, Johor; 'bandung' means mixed. Halal."
+        "notes": "D182 research: Originated in Muar, Johor; 'bandung' means mixed. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6439,7 +6439,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Arab-influenced adaptation of ful medames, popular in Johor; uses ghee and minced meat. Halal."
+        "notes": "D182 research: Arab-influenced adaptation of ful medames, popular in Johor; uses ghee and minced meat. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6506,7 +6506,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay curried pineapple dish, listed among Johor and Pahang specialties and served at Malay feasts. Halal."
+        "notes": "D182 research: Malay curried pineapple dish, listed among Johor and Pahang specialties and served at Malay feasts. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -6572,7 +6572,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Javanese dish popular with Javanese-Malay communities in Johor and Selangor, served communally on a shared platter. Halal."
+        "notes": "D182 research: Javanese dish popular with Javanese-Malay communities in Johor and Selangor, served communally on a shared platter. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6635,7 +6635,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Javanese-origin eggs, most popular in Johor; common at Malay weddings. Halal."
+        "notes": "D182 research: Javanese-origin eggs, most popular in Johor; common at Malay weddings. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -6702,7 +6702,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay breakfast and Hari Raya dish (in Indonesia called sayur lodeh); popular in the south. Halal."
+        "notes": "D182 research: Malay breakfast and Hari Raya dish (in Indonesia called sayur lodeh); popular in the south. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6763,7 +6763,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay festive staple, especially at Hari Raya; served with rendang or satay. Halal."
+        "notes": "D182 research: Malay festive staple, especially at Hari Raya; served with rendang or satay. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6830,7 +6830,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditional Malay tea-time food served at weddings and festivals. Halal."
+        "notes": "D182 research: Traditional Malay tea-time food served at weddings and festivals. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6893,7 +6893,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay specialty of Bukit Chandan, Kuala Kangsar (Perak), rooted in royal tradition. Halal."
+        "notes": "D182 research: Malay specialty of Bukit Chandan, Kuala Kangsar (Perak), rooted in royal tradition. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -6950,7 +6950,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Negeri Sembilan Malay specialty in which the duck is smoked first. Halal."
+        "notes": "D182 research: Negeri Sembilan Malay specialty in which the duck is smoked first. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -7008,7 +7008,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malacca Malay rendang; often made with cockles (rendang kerang). Halal."
+        "notes": "D182 research: Malacca Malay rendang; often made with cockles (rendang kerang). Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -7073,7 +7073,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Pahang's signature Malay dish; Temerloh is called the capital of ikan patin. Halal."
+        "notes": "D182 research: Pahang's signature Malay dish; Temerloh is called the capital of ikan patin. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -7129,7 +7129,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Pahang Malay gulai, similar to tempoyak patin but watery and sour. Halal."
+        "notes": "D182 research: Pahang Malay gulai, similar to tempoyak patin but watery and sour. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -7181,7 +7181,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Pahang Malay gulai made from processed rubber tree fruits. Halal."
+        "notes": "D182 research: Pahang Malay gulai made from processed rubber tree fruits. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -7241,7 +7241,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Pahang Malay sambal soured with belimbing. Halal."
+        "notes": "D182 research: Pahang Malay sambal soured with belimbing. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -7299,7 +7299,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay condiment, a specialty of the Peninsula's east coast; also used to make sambal tempoyak. Halal."
+        "notes": "D182 research: Malay condiment, a specialty of the Peninsula's east coast; also used to make sambal tempoyak. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -7358,7 +7358,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Northern Malay dish from Kedah and Perlis; 'picit' means to squeeze. Halal."
+        "notes": "D182 research: Northern Malay dish from Kedah and Perlis; 'picit' means to squeeze. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -7430,7 +7430,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay fermented fish; production centres on Perlis, Kedah and Perak (Chenderoh Lake). Halal."
+        "notes": "D182 research: Malay fermented fish; production centres on Perlis, Kedah and Perak (Chenderoh Lake). Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -7494,7 +7494,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay stir-fry also cooked across communities in Malaysia and Singapore; halal at Malay stalls."
+        "notes": "D182 research: Malay stir-fry also cooked across communities in Malaysia and Singapore; halal at Malay stalls."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -7554,7 +7554,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay sambal-style braise of petai (stink bean), often with prawns or anchovies. Halal."
+        "notes": "D182 research: Malay sambal-style braise of petai (stink bean), often with prawns or anchovies. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -7619,7 +7619,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay dish; a common nasi lemak topping. Halal."
+        "notes": "D182 research: Malay dish; a common nasi lemak topping. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -7676,7 +7676,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay tea-time fritter; cucur is also called jemput-jemput. Halal."
+        "notes": "D182 research: Malay tea-time fritter; cucur is also called jemput-jemput. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -7737,7 +7737,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay snack with regional fillings; Sarawak's version is unfilled and wrapped in pandan. Halal."
+        "notes": "D182 research: Malay snack with regional fillings; Sarawak's version is unfilled and wrapped in pandan. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -7804,7 +7804,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay meat floss (Javanese origin), eaten with lemang, ketupat and nasi impit at Hari Raya. Halal."
+        "notes": "D182 research: Malay meat floss (Javanese origin), eaten with lemang, ketupat and nasi impit at Hari Raya. Halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -7864,7 +7864,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay adaptation of Javanese perkedel, popular in the southern Peninsula; served with soto and nasi ambeng. Halal."
+        "notes": "D182 research: Malay adaptation of Javanese perkedel, popular in the southern Peninsula; served with soto and nasi ambeng. Halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -7931,7 +7931,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese siu mei (roast meat) stall dish, sold alongside roast duck and roast pork. Non-halal: contains pork."
+        "notes": "D182 research: Cantonese siu mei (roast meat) stall dish, sold alongside roast duck and roast pork. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -8000,7 +8000,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese siu mei roasted in a charcoal furnace; sold at roast-meat stalls with rice or noodles. Non-halal: contains pork."
+        "notes": "D182 research: Cantonese siu mei roasted in a charcoal furnace; sold at roast-meat stalls with rice or noodles. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8066,7 +8066,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese siu mei; roast duck is sold at the same shaola stalls as char siu and roast pork, which are generally non-halal."
+        "notes": "D182 research: Cantonese siu mei; roast duck is sold at the same shaola stalls as char siu and roast pork, which are generally non-halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8134,7 +8134,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese-style zi char dish; traditional version uses sliced pork, so not halal by default."
+        "notes": "D182 research: Cantonese-style zi char dish; traditional version uses sliced pork, so not halal by default."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -8206,7 +8206,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese zi char dish; yuen yong mixes crispy bee hoon with charred hor fun. Usually cooked with pork."
+        "notes": "D182 research: Cantonese zi char dish; yuen yong mixes crispy bee hoon with charred hor fun. Usually cooked with pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8276,7 +8276,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese banquet staple adapted in Malaysia with a tangier, slightly spicier sauce. Non-halal: contains pork."
+        "notes": "D182 research: Cantonese banquet staple adapted in Malaysia with a tangier, slightly spicier sauce. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8348,7 +8348,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: A stir-fry style developed in Malaysia by Chinese cooks mixing Indian curry leaves and curry powder with Chinese oyster sauce; halal status depends on restaurant."
+        "notes": "D182 research: A stir-fry style developed in Malaysia by Chinese cooks mixing Indian curry leaves and curry powder with Chinese oyster sauce; halal status depends on restaurant."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8415,7 +8415,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malaysian Chinese zi char creation; also made with pork ribs or prawns. Halal status depends on restaurant."
+        "notes": "D182 research: Malaysian Chinese zi char creation; also made with pork ribs or prawns. Halal status depends on restaurant."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8481,7 +8481,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese 'sauce-steamed' fish, typically tilapia or pomfret; halal status depends on restaurant."
+        "notes": "D182 research: Cantonese 'sauce-steamed' fish, typically tilapia or pomfret; halal status depends on restaurant."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -8547,7 +8547,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese home-style rice often served with bak kut teh or yong tau foo. Contains Chinese sausage (pork)."
+        "notes": "D182 research: Chinese home-style rice often served with bak kut teh or yong tau foo. Contains Chinese sausage (pork)."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -8610,7 +8610,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese hot pot, called steamboat in Malaysia; Cantonese diners may mix raw egg into condiments. Halal steamboat outlets exist alongside pork-based ones."
+        "notes": "D182 research: Chinese hot pot, called steamboat in Malaysia; Cantonese diners may mix raw egg into condiments. Halal steamboat outlets exist alongside pork-based ones."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8677,7 +8677,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese brunch tradition widely enjoyed nationwide and especially associated with Ipoh; most dim sum shops use pork."
+        "notes": "D182 research: Cantonese brunch tradition widely enjoyed nationwide and especially associated with Ipoh; most dim sum shops use pork."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -8736,7 +8736,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditional Hakka dish, an Ipoh speciality; halal status varies by maker."
+        "notes": "D182 research: Traditional Hakka dish, an Ipoh speciality; halal status varies by maker."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8797,7 +8797,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese Seremban speciality, a baked variant of cha siu bao. Traditional filling is pork; chicken fillings exist as a halal option."
+        "notes": "D182 research: Cantonese Seremban speciality, a baked variant of cha siu bao. Traditional filling is pork; chicken fillings exist as a halal option."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8860,7 +8860,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese hawker stalls in Seremban, some running for more than a generation; halal status varies by stall."
+        "notes": "D182 research: Chinese hawker stalls in Seremban, some running for more than a generation; halal status varies by stall."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -8932,7 +8932,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese Chinese New Year dish; Malaysia credits its development to Loke Ching Fatt of Seremban, a claim Singapore disputes."
+        "notes": "D182 research: Cantonese Chinese New Year dish; Malaysia credits its development to Loke Ching Fatt of Seremban, a claim Singapore disputes."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9002,7 +9002,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese hawker dish shared with Singapore; the creamy soup often uses milk and some cooks add Chinese wine. Halal status varies."
+        "notes": "D182 research: Chinese hawker dish shared with Singapore; the creamy soup often uses milk and some cooks add Chinese wine. Halal status varies."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9070,7 +9070,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese hawker staple, notable in Ipoh and Kampar; some stalls add pork meatballs. Halal status varies."
+        "notes": "D182 research: Chinese hawker staple, notable in Ipoh and Kampar; some stalls add pork meatballs. Halal status varies."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9141,7 +9141,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Teochew/Cantonese rice-flour cake stir-fried by hawkers; Penang's char koay kak is a local version. Often pork-free but halal status varies."
+        "notes": "D182 research: Teochew/Cantonese rice-flour cake stir-fried by hawkers; Penang's char koay kak is a local version. Often pork-free but halal status varies."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9208,7 +9208,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Hokkien/Teochew dish especially associated with Penang hawkers. Non-halal: contains pork."
+        "notes": "D182 research: Hokkien/Teochew dish especially associated with Penang hawkers. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9274,7 +9274,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Hokkien/Teochew hawker dish; Malaysian versions skip the gravy and serve chilli sauce on the side. Often fried in pork lard."
+        "notes": "D182 research: Hokkien/Teochew hawker dish; Malaysian versions skip the gravy and serve chilli sauce on the side. Often fried in pork lard."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9339,7 +9339,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Hokkien noodle dish from Zhangzhou; Penang's version is lighter than Singapore's. Typically topped with pork."
+        "notes": "D182 research: Hokkien noodle dish from Zhangzhou; Penang's version is lighter than Singapore's. Typically topped with pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9410,7 +9410,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Teochew dish popular among Malaysian Chinese. Non-halal: contains pork and pork offal."
+        "notes": "D182 research: Teochew dish popular among Malaysian Chinese. Non-halal: contains pork and pork offal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9482,7 +9482,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Teochew dish adapted by immigrants in Malaysia; side dishes typically include braised pork, so not halal by default."
+        "notes": "D182 research: Teochew dish adapted by immigrants in Malaysia; side dishes typically include braised pork, so not halal by default."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9554,7 +9554,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malaysian/Singaporean Chinese soup. Non-halal: pork and pork offal."
+        "notes": "D182 research: Malaysian/Singaporean Chinese soup. Non-halal: pork and pork offal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -9619,7 +9619,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese short rice noodles, called 'rat noodles' in Malaysia; Penang version uses minced pork."
+        "notes": "D182 research: Chinese short rice noodles, called 'rat noodles' in Malaysia; Penang version uses minced pork."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -9681,7 +9681,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Hokkien dish found in Penang; halal status varies."
+        "notes": "D182 research: Hokkien dish found in Penang; halal status varies."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -9747,7 +9747,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese dried meat, smokier and sweeter in Malaysia; big seller at Chinese New Year. Traditionally pork."
+        "notes": "D182 research: Chinese dried meat, smokier and sweeter in Malaysia; big seller at Chinese New Year. Traditionally pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9820,7 +9820,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese leaf-wrapped dumpling eaten for the Duanwu (Dragon Boat) festival. Savoury versions use pork."
+        "notes": "D182 research: Chinese leaf-wrapped dumpling eaten for the Duanwu (Dragon Boat) festival. Savoury versions use pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9886,7 +9886,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Penang Hokkien pastry believed to originate in Bukit Tambun; the traditional recipe contains lard."
+        "notes": "D182 research: Penang Hokkien pastry believed to originate in Bukit Tambun; the traditional recipe contains lard."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -9949,7 +9949,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Cantonese fried pastry sold at Chinese breakfast stalls."
+        "notes": "D182 research: Cantonese fried pastry sold at Chinese breakfast stalls."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -10013,7 +10013,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese cruller adopted nationwide as cakoi, sold at morning and night markets; dipped in bak kut teh or coffee."
+        "notes": "D182 research: Chinese cruller adopted nationwide as cakoi, sold at morning and night markets; dipped in bak kut teh or coffee."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -10073,7 +10073,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malaysian Chinese pastry that originated in Teluk Intan and is famous in Ipoh."
+        "notes": "D182 research: Malaysian Chinese pastry that originated in Teluk Intan and is famous in Ipoh."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -10129,7 +10129,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Speciality of Kampar near Ipoh (also Lukut, Negeri Sembilan), sold by Chinese eateries; halal status varies."
+        "notes": "D182 research: Speciality of Kampar near Ipoh (also Lukut, Negeri Sembilan), sold by Chinese eateries; halal status varies."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -10198,7 +10198,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Hakka tradition brought to Malaysia; a plant-based dish with a pounded tea, herb, nut and seed soup."
+        "notes": "D182 research: Hakka tradition brought to Malaysia; a plant-based dish with a pounded tea, herb, nut and seed soup."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -10261,7 +10261,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Hakka hawker dish based on dabu mian from Dabu County, China; usually topped with minced pork."
+        "notes": "D182 research: Hakka hawker dish based on dabu mian from Dabu County, China; usually topped with minced pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -10327,7 +10327,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Hakka festive dish eaten at Chinese New Year for wealth. Contains pork."
+        "notes": "D182 research: Hakka festive dish eaten at Chinese New Year for wealth. Contains pork."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -10389,7 +10389,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Foochow noodles brought to Sibu by Fuzhou migrants; tossed in pork lard. Non-halal: contains pork."
+        "notes": "D182 research: Foochow noodles brought to Sibu by Fuzhou migrants; tossed in pork lard. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -10456,7 +10456,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Fuzhou bread found in Sibu and Sitiawan (Perak); traditionally contains lard and is often filled with pork."
+        "notes": "D182 research: Fuzhou bread found in Sibu and Sitiawan (Perak); traditionally contains lard and is often filled with pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -10515,7 +10515,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Fuzhou dish in Sibu; broth usually made with pork and cuttlefish."
+        "notes": "D182 research: Fuzhou dish in Sibu; broth usually made with pork and cuttlefish."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -10570,7 +10570,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Sibu Foochow breakfast staple often eaten with kampua. Non-halal: contains pork."
+        "notes": "D182 research: Sibu Foochow breakfast staple often eaten with kampua. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -10635,7 +10635,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Created by Hainanese cooks for British officers in colonial Malaya; a kopitiam staple. Halal status varies."
+        "notes": "D182 research: Created by Hainanese cooks for British officers in colonial Malaya; a kopitiam staple. Halal status varies."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -10697,7 +10697,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Ubiquitous at Hainanese-run eateries; halal status varies."
+        "notes": "D182 research: Ubiquitous at Hainanese-run eateries; halal status varies."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -10764,7 +10764,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Brought by Hainanese migrants into Hakka Jesselton (Kota Kinabalu) in the 1930s; halal status varies."
+        "notes": "D182 research: Brought by Hainanese migrants into Hakka Jesselton (Kota Kinabalu) in the 1930s; halal status varies."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -10828,7 +10828,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Created in 1979 by two Chinese brothers in Tawau, from Teochew pork soup. Non-halal: contains pork."
+        "notes": "D182 research: Created in 1979 by two Chinese brothers in Tawau, from Teochew pork soup. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -10893,7 +10893,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese speciality of Beaufort town, Sabah. Usually includes char siu or roast pork."
+        "notes": "D182 research: Chinese speciality of Beaufort town, Sabah. Usually includes char siu or roast pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -10952,7 +10952,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese-influenced Sarawak confinement dish for new mothers; non-Muslim cooks often add Chinese wine or tuak."
+        "notes": "D182 research: Chinese-influenced Sarawak confinement dish for new mothers; non-Muslim cooks often add Chinese wine or tuak."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11021,7 +11021,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan dish; keluak came to Malacca from Java and Sumatra. Chicken version is pork-free but pork ribs are sometimes used."
+        "notes": "D182 research: Peranakan dish; keluak came to Malacca from Java and Sumatra. Chicken version is pork-free but pork ribs are sometimes used."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -11082,7 +11082,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan version of Chinese braised pork belly. Non-halal: contains pork."
+        "notes": "D182 research: Peranakan version of Chinese braised pork belly. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -11148,7 +11148,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan take on a Hokkien mixed-vegetable dish, seasoned with tauchu and dried or fresh prawns."
+        "notes": "D182 research: Peranakan take on a Hokkien mixed-vegetable dish, seasoned with tauchu and dried or fresh prawns."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11218,7 +11218,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan (Nyonya) soup; halal status varies."
+        "notes": "D182 research: Peranakan (Nyonya) soup; halal status varies."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11283,7 +11283,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Classic Penang Nyonya dish, similar in flavour to asam pedas."
+        "notes": "D182 research: Classic Penang Nyonya dish, similar in flavour to asam pedas."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11350,7 +11350,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan and Malay snack served at weddings, tea parties and Chinese New Year; Malay kuih jambang may use spiced beef."
+        "notes": "D182 research: Peranakan and Malay snack served at weddings, tea parties and Chinese New Year; Malay kuih jambang may use spiced beef."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -11413,7 +11413,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Classic Penang Nyonya chicken curry; each family has its own recipe."
+        "notes": "D182 research: Classic Penang Nyonya chicken curry; each family has its own recipe."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -11477,7 +11477,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan festive vegetable dish."
+        "notes": "D182 research: Peranakan festive vegetable dish."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11542,7 +11542,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Nyonya salad; one of many Peranakan kerabu dishes."
+        "notes": "D182 research: Nyonya salad; one of many Peranakan kerabu dishes."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11602,7 +11602,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan sweet-and-sour prawn dish."
+        "notes": "D182 research: Peranakan sweet-and-sour prawn dish."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11669,7 +11669,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Nyonya pickle more elaborate than Malay acar; localised from Indian achar."
+        "notes": "D182 research: Nyonya pickle more elaborate than Malay acar; localised from Indian achar."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11728,7 +11728,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan home-style vegetable soup."
+        "notes": "D182 research: Peranakan home-style vegetable soup."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11794,7 +11794,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan soup requiring careful cleaning of the stomach. Non-halal: pork offal."
+        "notes": "D182 research: Peranakan soup requiring careful cleaning of the stomach. Non-halal: pork offal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11855,7 +11855,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan dish also traditional to Malacca's Eurasian community. Non-halal: contains pork."
+        "notes": "D182 research: Peranakan dish also traditional to Malacca's Eurasian community. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11916,7 +11916,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Nyonya/Straits Chinese snack. Non-halal: contains pork."
+        "notes": "D182 research: Nyonya/Straits Chinese snack. Non-halal: contains pork."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -11988,7 +11988,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Peranakan zongzi, often blue-tinted with butterfly pea and wrapped in pandan. Contains pork."
+        "notes": "D182 research: Peranakan zongzi, often blue-tinted with butterfly pea and wrapped in pandan. Contains pork."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -12056,7 +12056,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Mamak (Indian Muslim) stall speciality, a thinner variant of roti canai; mamak outlets are typically halal."
+        "notes": "D182 research: Mamak (Indian Muslim) stall speciality, a thinner variant of roti canai; mamak outlets are typically halal."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -12125,7 +12125,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: South Indian (Tamil) dosai, spelled thosai in Malaysian English; vegetarian and sold at Indian and mamak eateries."
+        "notes": "D182 research: South Indian (Tamil) dosai, spelled thosai in Malaysian English; vegetarian and sold at Indian and mamak eateries."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -12188,7 +12188,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: South Indian (Tamil) breakfast staple of the Malaysian Indian community; vegetarian."
+        "notes": "D182 research: South Indian (Tamil) breakfast staple of the Malaysian Indian community; vegetarian."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -12255,7 +12255,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: South Indian savoury fritter popular across Malaysia's Indian community and at roadside stalls; vegetarian."
+        "notes": "D182 research: South Indian savoury fritter popular across Malaysia's Indian community and at roadside stalls; vegetarian."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -12321,7 +12321,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Tamil idiyappam sold as Malaysian street food from carts; homemade versions accompany curries."
+        "notes": "D182 research: Tamil idiyappam sold as Malaysian street food from carts; homemade versions accompany curries."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -12391,7 +12391,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Indian Muslim and Indian rice dish adapted in Malaysia; Malay-run and mamak versions are halal."
+        "notes": "D182 research: Indian Muslim and Indian rice dish adapted in Malaysia; Malay-run and mamak versions are halal."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -12460,7 +12460,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malaysian Indian dish with Chinese and Malay influences; served by Indian, mamak and Chinese eateries."
+        "notes": "D182 research: Malaysian Indian dish with Chinese and Malay influences; served by Indian, mamak and Chinese eateries."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -12531,7 +12531,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Mamak-style variant of mee goreng using Maggi instant noodles; mamak stalls are typically halal."
+        "notes": "D182 research: Mamak-style variant of mee goreng using Maggi instant noodles; mamak stalls are typically halal."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -12596,7 +12596,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: South Indian (Kerala/Tamil) pancake eaten by the Malaysian Indian community."
+        "notes": "D182 research: South Indian (Kerala/Tamil) pancake eaten by the Malaysian Indian community."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -12660,7 +12660,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Tamil savoury snack traditionally made for Deepavali; vegetarian."
+        "notes": "D182 research: Tamil savoury snack traditionally made for Deepavali; vegetarian."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -12721,7 +12721,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malaysian Indian (Chettinad-style) dry preparation, commonly chicken or mutton."
+        "notes": "D182 research: Malaysian Indian (Chettinad-style) dry preparation, commonly chicken or mutton."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -12786,7 +12786,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Speciality of the Ceylonese (Sri Lankan / Jaffna Tamil) community in Malaysia."
+        "notes": "D182 research: Speciality of the Ceylonese (Sri Lankan / Jaffna Tamil) community in Malaysia."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -12849,7 +12849,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Tamil claypot rice found in Malaysian Indian homes and restaurants."
+        "notes": "D182 research: Tamil claypot rice found in Malaysian Indian homes and restaurants."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -12915,7 +12915,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kerala dish, perhaps the best-known dish of the Malaysian Malayalee community."
+        "notes": "D182 research: Kerala dish, perhaps the best-known dish of the Malaysian Malayalee community."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -12977,7 +12977,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: North Indian-style flatbread widely sold at Malaysian Indian and mamak eateries."
+        "notes": "D182 research: North Indian-style flatbread widely sold at Malaysian Indian and mamak eateries."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -13044,7 +13044,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Tamil rice dish cooked for the Thai Pongal harvest festival; sweet and savoury versions."
+        "notes": "D182 research: Tamil rice dish cooked for the Thai Pongal harvest festival; sweet and savoury versions."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13109,7 +13109,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: North Indian dish listed among Malaysian Indian restaurant fare."
+        "notes": "D182 research: North Indian dish listed among Malaysian Indian restaurant fare."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13170,7 +13170,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Collective term for flour, nut and legume snacks sold by Malaysian Indian street vendors."
+        "notes": "D182 research: Collective term for flour, nut and legume snacks sold by Malaysian Indian street vendors."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13236,7 +13236,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: The most popular Indian sweetmeat in Malaysia, especially during Deepavali."
+        "notes": "D182 research: The most popular Indian sweetmeat in Malaysia, especially during Deepavali."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13300,7 +13300,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Integral sweet of South Indian culture, made by Malaysian Indians for festivals."
+        "notes": "D182 research: Integral sweet of South Indian culture, made by Malaysian Indians for festivals."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13364,7 +13364,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Mamak/kopitiam tea variant; most common in the cool Cameron Highlands of Pahang."
+        "notes": "D182 research: Mamak/kopitiam tea variant; most common in the cool Cameron Highlands of Pahang."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -13426,7 +13426,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Standard kopitiam/mamak order; 'O' means no milk. Teh O ais is the iced version."
+        "notes": "D182 research: Standard kopitiam/mamak order; 'O' means no milk. Teh O ais is the iced version."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -13486,7 +13486,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kopitiam coffee of Hainanese roots; 'O' means no milk, 'kosong' no sugar, 'peng' iced."
+        "notes": "D182 research: Kopitiam coffee of Hainanese roots; 'O' means no milk, 'kosong' no sugar, 'peng' iced."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -13548,7 +13548,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Coffee counterpart to teh tarik at mamak stalls."
+        "notes": "D182 research: Coffee counterpart to teh tarik at mamak stalls."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13608,7 +13608,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Tawau breakfast dish mixing local Chinese and regional influences."
+        "notes": "D182 research: Tawau breakfast dish mixing local Chinese and regional influences."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13669,7 +13669,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditional Kadazan-Dusun ferment; pork or wild boar versions are not halal."
+        "notes": "D182 research: Traditional Kadazan-Dusun ferment; pork or wild boar versions are not halal."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13731,7 +13731,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kadazan-Dusun home-style dish cooked without oil."
+        "notes": "D182 research: Kadazan-Dusun home-style dish cooked without oil."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13792,7 +13792,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kadazan-Dusun, Murut and Rungus field food popular at Kaamatan."
+        "notes": "D182 research: Kadazan-Dusun, Murut and Rungus field food popular at Kaamatan."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13853,7 +13853,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kadazan-Dusun/Murut smoking tradition; boar version not halal (deer used for halal)."
+        "notes": "D182 research: Kadazan-Dusun/Murut smoking tradition; boar version not halal (deer used for halal)."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -13914,7 +13914,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kadazan-Dusun and Murut relish gazetted as a Malaysian heritage food in 2024."
+        "notes": "D182 research: Kadazan-Dusun and Murut relish gazetted as a Malaysian heritage food in 2024."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -13975,7 +13975,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kadazan-Dusun (esp. Penampang) dessert served at the Kaamatan harvest festival."
+        "notes": "D182 research: Kadazan-Dusun (esp. Penampang) dessert served at the Kaamatan harvest festival."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14032,7 +14032,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Fish cracker of Borneo (also Indonesia), listed among Sabah specialities."
+        "notes": "D182 research: Fish cracker of Borneo (also Indonesia), listed among Sabah specialities."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14091,7 +14091,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Robusta grown around Tenom, Sabah, roasted with firewood and drum rotation."
+        "notes": "D182 research: Robusta grown around Tenom, Sabah, roasted with firewood and drum rotation."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -14147,7 +14147,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Teh tarik variant popular in Sabah and Labuan."
+        "notes": "D182 research: Teh tarik variant popular in Sabah and Labuan."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14208,7 +14208,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Popularised by a Hainanese bakery in Sandakan in the 1950s."
+        "notes": "D182 research: Popularised by a Hainanese bakery in Sandakan in the 1950s."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14261,7 +14261,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kadazandusun dessert."
+        "notes": "D182 research: Kadazandusun dessert."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14319,7 +14319,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Bruneian Malay kuih popular with Muslim communities in Sabah and East Malaysia."
+        "notes": "D182 research: Bruneian Malay kuih popular with Muslim communities in Sabah and East Malaysia."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14378,7 +14378,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditional kuih of Sabah, Sarawak and Brunei; Iban call it sarang semut."
+        "notes": "D182 research: Traditional kuih of Sabah, Sarawak and Brunei; Iban call it sarang semut."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14441,7 +14441,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Bajau, Iranun, Bruneian Malay and Kadazan-Dusun kuih, also Melanau and Iban in Sarawak."
+        "notes": "D182 research: Bajau, Iranun, Bruneian Malay and Kadazan-Dusun kuih, also Melanau and Iban in Sarawak."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14506,7 +14506,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Melanau coastal dish; national heritage dish (2009)."
+        "notes": "D182 research: Melanau coastal dish; national heritage dish (2009)."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -14565,7 +14565,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Popular Sarawak jungle fern dish; belacan version contains shrimp paste."
+        "notes": "D182 research: Popular Sarawak jungle fern dish; belacan version contains shrimp paste."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -14625,7 +14625,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Melanau staple; known as ambuyat in Brunei and parts of Sabah."
+        "notes": "D182 research: Melanau staple; known as ambuyat in Brunei and parts of Sabah."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14678,7 +14678,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditionally associated with the Melanau people of Sarawak."
+        "notes": "D182 research: Traditionally associated with the Melanau people of Sarawak."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14741,7 +14741,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Sarawak Malay festive speciality with GI protection since 2010; eaten across communities."
+        "notes": "D182 research: Sarawak Malay festive speciality with GI protection since 2010; eaten across communities."
       },
       "dataset": "seed",
       "prominence": 1,
@@ -14800,7 +14800,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Sarawak Malay congee prepared during Ramadan for breaking fast."
+        "notes": "D182 research: Sarawak Malay congee prepared during Ramadan for breaking fast."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -14858,7 +14858,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Iban fermented vegetable side dish."
+        "notes": "D182 research: Iban fermented vegetable side dish."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -14913,7 +14913,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Sarawakian Malay fried rice common in Malay coffee shops."
+        "notes": "D182 research: Sarawakian Malay fried rice common in Malay coffee shops."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -14976,7 +14976,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Kuching noodle dish."
+        "notes": "D182 research: Kuching noodle dish."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15030,7 +15030,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Halal beef take on kolo-style noodles."
+        "notes": "D182 research: Halal beef take on kolo-style noodles."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15082,7 +15082,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Popular Sarawak noodle dish."
+        "notes": "D182 research: Popular Sarawak noodle dish."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15139,7 +15139,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Bidayuh festive dish for Gawai and gatherings."
+        "notes": "D182 research: Bidayuh festive dish for Gawai and gatherings."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15195,7 +15195,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Native Sarawak soup."
+        "notes": "D182 research: Native Sarawak soup."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15254,7 +15254,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Widely eaten among Sarawak's native communities (Iban: empasak)."
+        "notes": "D182 research: Widely eaten among Sarawak's native communities (Iban: empasak)."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15313,7 +15313,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Invented in 1975 by a Kuching hawker."
+        "notes": "D182 research: Invented in 1975 by a Kuching hawker."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15379,7 +15379,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Banjar-origin kuih; Malaysian national heritage food (2009)."
+        "notes": "D182 research: Banjar-origin kuih; Malaysian national heritage food (2009)."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -15443,7 +15443,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay/Nyonya tray kuih."
+        "notes": "D182 research: Malay/Nyonya tray kuih."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -15508,7 +15508,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay and Peranakan kuih."
+        "notes": "D182 research: Malay and Peranakan kuih."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15571,7 +15571,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Traditional Malay cake baked for festive occasions."
+        "notes": "D182 research: Traditional Malay cake baked for festive occasions."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -15639,7 +15639,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay kuih."
+        "notes": "D182 research: Malay kuih."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -15701,7 +15701,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay kuih, also popular in Singapore."
+        "notes": "D182 research: Malay kuih, also popular in Singapore."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15766,7 +15766,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese New Year and Hari Raya biscuit of Dutch-influenced origin."
+        "notes": "D182 research: Chinese New Year and Hari Raya biscuit of Dutch-influenced origin."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15829,7 +15829,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Festive Malay sweet for Hari Raya; durian dodol is popular."
+        "notes": "D182 research: Festive Malay sweet for Hari Raya; durian dodol is popular."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -15894,7 +15894,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay kuih, especially popular in Sabah."
+        "notes": "D182 research: Malay kuih, especially popular in Sabah."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -15961,7 +15961,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Nyonya/Malay dessert."
+        "notes": "D182 research: Nyonya/Malay dessert."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -16023,7 +16023,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay dessert; the reduced version is a dip for glutinous rice, roti jala or lempeng."
+        "notes": "D182 research: Malay dessert; the reduced version is a dip for glutinous rice, roti jala or lempeng."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16086,7 +16086,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay/Nyonya dessert."
+        "notes": "D182 research: Malay/Nyonya dessert."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -16152,7 +16152,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Chinese dessert; called tau hua in Penang and pati soya in Kelantan."
+        "notes": "D182 research: Chinese dessert; called tau hua in Penang and pati soya in Kelantan."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -16212,7 +16212,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay kuih."
+        "notes": "D182 research: Malay kuih."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16277,7 +16277,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay kuih also found in Brunei and Indonesia."
+        "notes": "D182 research: Malay kuih also found in Brunei and Indonesia."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16342,7 +16342,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay kuih."
+        "notes": "D182 research: Malay kuih."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16406,7 +16406,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay kuih for breakfast or teatime."
+        "notes": "D182 research: Malay kuih for breakfast or teatime."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16470,7 +16470,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: No-bake cake inspired by Scottish tiffin; popular across East and West Malaysia."
+        "notes": "D182 research: No-bake cake inspired by Scottish tiffin; popular across East and West Malaysia."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -16533,7 +16533,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay dessert; Kristang version is canje mungoo."
+        "notes": "D182 research: Malay dessert; Kristang version is canje mungoo."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16593,7 +16593,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay/Nyonya dessert."
+        "notes": "D182 research: Malay/Nyonya dessert."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16656,7 +16656,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay kuih of Kelantan and Terengganu."
+        "notes": "D182 research: Malay kuih of Kelantan and Terengganu."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16709,7 +16709,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malay snack of Kelantan and Terengganu."
+        "notes": "D182 research: Malay snack of Kelantan and Terengganu."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16774,7 +16774,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Created for the Pahang royal family."
+        "notes": "D182 research: Created for the Pahang royal family."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16834,7 +16834,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malaysian Chinese tong sui."
+        "notes": "D182 research: Malaysian Chinese tong sui."
       },
       "dataset": "seed",
       "prominence": 3,
@@ -16897,7 +16897,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Javanese-origin cracker popular in Malaysia."
+        "notes": "D182 research: Javanese-origin cracker popular in Malaysia."
       },
       "dataset": "seed",
       "prominence": 2,
@@ -16961,7 +16961,7 @@
       ],
       "verification": {
         "status": "seed-unverified",
-        "notes": "D179 research: Malaysian snack, also listed among Malaysian Indian snacks."
+        "notes": "D182 research: Malaysian snack, also listed among Malaysian Indian snacks."
       },
       "dataset": "seed",
       "prominence": 2,

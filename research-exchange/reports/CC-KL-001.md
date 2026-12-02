@@ -1,4 +1,4 @@
-# CC-KL-001 — Kuala Lumpur venues (D179)
+# CC-KL-001 — Kuala Lumpur venues (D182)
 
 - Researched: 2026-12-02 · venues in batch: 83
 - Accepted: **77** venues, **102** dish links; pins: exact 18, building 13, street 46

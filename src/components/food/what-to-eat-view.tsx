@@ -79,7 +79,7 @@ const T = {
   disclaimer: { en: "Suggestions use dish tags and HCMC places with a published source. Prices, opening hours, nutrition and allergens appear only when recorded — never assumed. Always check allergies with the venue.", vi: "Gợi ý dựa trên thành phần món và quán ở TP.HCM có nguồn. Giá, giờ mở cửa, dinh dưỡng và dị ứng chỉ hiện khi có dữ liệu — không phỏng đoán. Luôn hỏi quán về dị ứng." },
   collections: { en: "Quick collections", vi: "Bộ sưu tập nhanh" }, modes: { en: "More ways to choose", vi: "Thêm cách chọn" }, filters: { en: "Filters", vi: "Bộ lọc" }, showAll: { en: "Show all ({n})", vi: "Xem tất cả ({n})" }, showFewer: { en: "Show fewer", vi: "Thu gọn" }, removeFilter: { en: "Remove filter", vi: "Bỏ lọc" }, apply: { en: "Show suggestions", vi: "Xem gợi ý" },
 } as const;
-// D179 — city/country names follow the chosen destination.
+// D182 — city/country names follow the chosen destination.
 const here = (s: string, l: Lc) => forDestination(s, getDestination(useUser.getState().destination), l);
 const t = (k: keyof typeof T, l: Lc, v: Record<string, string | number> = {}) => here(Object.entries(v).reduce<string>((s, [a, b]) => s.replace(`{${a}}`, String(b)), T[k][l]), l);
 

@@ -1,4 +1,4 @@
-"""D179 — turn the sourced dish research for Thailand / Malaysia into the app's catalogue format.
+"""D182 — turn the sourced dish research for Thailand / Malaysia into the app's catalogue format.
 
     python3 -I scripts/countries/build-dishes.py
 
@@ -91,10 +91,10 @@ def build(cc):
             "origins": origins, "regionIds": all_regions if nationwide else (regions_of if cc == "my" and (it.get("myRegion") or it.get("states")) else [region]),
             "ingredients": it.get("ingredients", []), "taste": it.get("taste", []),
             "dietary": it.get("dietary", []), "mealTimes": it.get("mealTimes", []),
-            # English UI for these countries (D179): the Vietnamese text falls back to English.
+            # English UI for these countries (D182): the Vietnamese text falls back to English.
             "description": {"en": it["description"]["en"], "vi": it["description"]["en"]},
             "photos": [], "sources": it["sources"],
-            "verification": {"status": "seed-unverified", "notes": f"D179 research: {it.get('originNote', '')}".strip()},
+            "verification": {"status": "seed-unverified", "notes": f"D182 research: {it.get('originNote', '')}".strip()},
             "dataset": "seed", "prominence": it.get("prominence", 2),
             "country": cc,
         }
@@ -109,7 +109,7 @@ def build(cc):
         dishes.append(d)
     ids = [d["id"] for d in dishes]
     assert len(ids) == len(set(ids)), "duplicate ids"
-    out = {"metadata": {"dataset": "seed", "label": f"SEED — {cc.upper()} dish research (D179), sourced, not yet reviewed", "generatedAt": "2026-12-02",
+    out = {"metadata": {"dataset": "seed", "label": f"SEED — {cc.upper()} dish research (D182), sourced, not yet reviewed", "generatedAt": "2026-12-02",
                         "sourceFile": f"data/source/countries/{cc}-dishes.research.json", "recordCount": len(dishes), "seedCount": len(dishes)},
            "dishes": dishes}
     with open(f"{ROOT}/data/countries/{cc}/dishes.json", "w") as f:

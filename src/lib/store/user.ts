@@ -6,14 +6,18 @@ import { DEV_DATA } from "../env";
 import { DEFAULT_PREFERENCES, type Preferences } from "../food/recommend";
 import type { ExperienceId } from "@/experiences/registry";
 import type { DestinationId } from "../places/destinations";
+import type { Appearance, NeonColour } from "../appearance";
 import { EMPTY_PASSPORT, FOOD, isEmptyPassport, type Note, type PassportData, type Passports } from "../passport/model";
 
 export interface Collection { id: string; name: string; dishIds: string[] }
 
 interface UserState {
   locale: Locale;
+  /** D179: Light / Dark / Neon, and the Neon colour family. A device preference, kept when the device is cleared. */
+  appearance: Appearance;
+  neon: NeonColour;
   experience: ExperienceId;
-  /** D179 — the country/city the app shows (Vietnam · HCMC, Thailand · Bangkok, Malaysia · Kuala Lumpur). */
+  /** D182 — the country/city the app shows (Vietnam · HCMC, Thailand · Bangkok, Malaysia · Kuala Lumpur). */
   destination: DestinationId;
   showSamples: boolean;
   preferences: Preferences;
@@ -34,6 +38,8 @@ interface UserState {
   verificationOverrides: Record<string, string>;
   hydrated: boolean;
   setLocale: (l: Locale) => void;
+  setAppearance: (a: Appearance) => void;
+  setNeon: (n: NeonColour) => void;
   setExperience: (e: ExperienceId) => void;
   setDestination: (d: DestinationId) => void;
   setShowSamples: (v: boolean) => void;
@@ -91,6 +97,8 @@ const toggleDate = (rec: Record<string, string>, id: string) => {
 
 const initial = {
   locale: "en" as Locale,
+  appearance: "light" as Appearance,
+  neon: "aqua" as NeonColour,
   experience: "food" as ExperienceId,
   destination: "vn-hcmc" as DestinationId,
   showSamples: false,
@@ -114,6 +122,8 @@ export const useUser = create<UserState>()(
       sync: "idle",
       syncError: null,
       setLocale: (locale) => set({ locale }),
+      setAppearance: (appearance) => set({ appearance }),
+      setNeon: (neon) => set({ neon }),
       setExperience: (experience) => set({ experience }),
       setDestination: (destination) => set({ destination }),
       setShowSamples: (showSamples) => set({ showSamples }),
@@ -175,7 +185,7 @@ export const useUser = create<UserState>()(
       clearPersonal: () => set({ ownerId: null, ...EMPTY_PASSPORT, collections: [], modulePassports: {}, sync: "idle", syncError: null }),
       setSync: (sync, syncError = null) => set({ sync, syncError }),
       resetPreferences: () => set({ preferences: DEFAULT_PREFERENCES }),
-      clearDevice: () => set({ ...initial, locale: get().locale, destination: get().destination, ownerId: null, sync: "idle", syncError: null }),
+      clearDevice: () => set({ ...initial, locale: get().locale, appearance: get().appearance, neon: get().neon, destination: get().destination, ownerId: null, sync: "idle", syncError: null }),
     }),
     {
       name: "ks-experience-user",

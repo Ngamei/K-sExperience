@@ -1,6 +1,6 @@
 import { getFoodData } from "@/lib/data/catalogue";
 
-/** D179 — the my food dataset (see src/app/data/food.json/route.ts). Real venues only. */
+/** D182 — the my food dataset (see src/app/data/food.json/route.ts). Real venues only. */
 export const dynamic = "force-static";
 
 export function GET() {

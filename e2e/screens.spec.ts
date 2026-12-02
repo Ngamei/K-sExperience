@@ -312,7 +312,7 @@ test("D129: ingredients, taste profile and dietary sit in one card", async ({ pa
   for (const id of ["dish-ingredients", "dish-taste", "dish-dietary"]) await expect(card.getByTestId(id)).toBeVisible();
 });
 
-test("D130/D179: Settings lists countries & cities — Ho Chi Minh City current; Bangkok and Kuala Lumpur selectable", async ({ page }) => {
+test("D130/D182: Settings lists countries & cities — Ho Chi Minh City current; Bangkok and Kuala Lumpur selectable", async ({ page }) => {
   await page.goto("/settings/");
   await expect(page.getByTestId("destination-vn-hcmc")).toContainText("Ho Chi Minh City");
   await expect(page.getByTestId("destination-vn-hcmc")).toContainText("Active");

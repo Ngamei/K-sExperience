@@ -8,7 +8,7 @@ describe("experience registry", () => {
     expect(EXPERIENCES.map((e) => e.id)).toEqual(["food", "bars", "coffee", "spa", "beauty", "shopping", "sport"]);
     expect([...EXPERIENCE_IDS]).toEqual(EXPERIENCES.map((e) => e.id));
   });
-  it("Food is active; Bars, Spa & wellness, Nail & beauty (D109), Shopping (D110) and Sport are open pilots; Coffee is retired into Food (D176); Sport lists Pickleball and Pilates", () => {
+  it("Food is active; Bars, Spa & wellness, Nail & beauty (D109), Shopping (D110) and Sport are open pilots; Coffee is retired into Food (D180); Sport lists Pickleball and Pilates", () => {
     expect(EXPERIENCES.filter((e) => isSelectable(e)).map((e) => e.id)).toEqual(["food", "bars", "spa", "beauty", "shopping", "sport"]);
     expect(EXPERIENCES.filter((e) => isPilot(e)).map((e) => e.id)).toEqual(["bars", "spa", "beauty", "shopping", "sport"]);
     const coffee = EXPERIENCES.find((e) => e.id === "coffee")!;
@@ -32,7 +32,7 @@ describe("experience registry", () => {
     const coffee = EXPERIENCES.find((e) => e.id === "coffee")!;
     expect(coffee.implemented).toBe(true);
     expect(isSelectable({ ...coffee, enabledByDefault: true })).toBe(true);
-    expect(isSelectable(coffee)).toBe(false); // D176: retired — only its flag opens it
+    expect(isSelectable(coffee)).toBe(false); // D180: retired — only its flag opens it
     expect(isSelectable({ ...coffee, enabledByDefault: false })).toBe(false);
     expect(isSelectable({ ...coffee, enabledByDefault: false }, (f) => f === "NEXT_PUBLIC_FEATURE_COFFEE")).toBe(true);
     expect(isSelectable({ ...EXPERIENCES.find((e) => e.id === "shopping")!, implemented: false }, () => true)).toBe(false);
@@ -72,7 +72,7 @@ describe("experience registry", () => {
   it("falls back to Food for unknown or unavailable modes", () => {
     expect(getExperience("sport").id).toBe("sport");
     expect(getExperience("nonsense").id).toBe("food");
-    expect(getExperience("coffee").id).toBe("food"); // D176: retired into Food
+    expect(getExperience("coffee").id).toBe("food"); // D180: retired into Food
     expect(getExperience("shopping").id).toBe("shopping"); // D110: built
     expect(navFor(getExperience("food")).length).toBe(5);
     expect(navFor(EXPERIENCES.find((e) => e.id === "coffee")!).length).toBe(4);

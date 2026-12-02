@@ -1,5 +1,5 @@
 /**
- * D179 — Thailand (Bangkok) and Malaysia (Kuala Lumpur): the same integrity rules as Vietnam, per country, plus ids
+ * D182 — Thailand (Bangkok) and Malaysia (Kuala Lumpur): the same integrity rules as Vietnam, per country, plus ids
  * that are unique across countries (a /dishes/<id> or /places/<id> URL resolves to exactly one country).
  */
 import { describe, expect, it } from "vitest";

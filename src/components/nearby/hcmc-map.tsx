@@ -44,7 +44,7 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
   art?: (id: string) => string | null;
   /** When set, the map frames this radius around the origin (Nearby's distance filter). */
   radiusKm?: number | null;
-  /** D179 — whose city outline and centre to show (defaults to Ho Chi Minh City; other modules are HCMC-only). */
+  /** D182 — whose city outline and centre to show (defaults to Ho Chi Minh City; other modules are HCMC-only). */
   destination?: Destination;
 }) {
   const ref = useRef<HTMLDivElement>(null);

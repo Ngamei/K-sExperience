@@ -1,4 +1,4 @@
-"""D179 — turn sourced venue research for Bangkok / Kuala Lumpur into the app's venue + link files.
+"""D182 — turn sourced venue research for Bangkok / Kuala Lumpur into the app's venue + link files.
 
     python3 -I scripts/countries/build-venues.py th   # Bangkok   (data/source/countries/bkk-venues.research.json)
     python3 -I scripts/countries/build-venues.py my   # Kuala Lumpur (data/source/countries/kl-venues.research.json)
@@ -158,14 +158,14 @@ for v in research["venues"]:
         links.append({"dishId": o["item"], "restaurantId": rid, "status": "source-listed", "isSample": False,
                       "menuEvidence": {"type": "published-source", "note": o["evidence"], **({"url": o["url"]} if o.get("url") else {})}, "lastVerified": TODAY})
 
-json.dump({"metadata": {"note": f"D179 — real {CITY[1]} venues from research batch {research['batchId']} (sourced; pins from OpenStreetMap).", "coverage": f"{CITY[1]} (administrative area). Real, sourced venues only."}, "restaurants": restaurants},
+json.dump({"metadata": {"note": f"D182 — real {CITY[1]} venues from research batch {research['batchId']} (sourced; pins from OpenStreetMap).", "coverage": f"{CITY[1]} (administrative area). Real, sourced venues only."}, "restaurants": restaurants},
           open(f"{ROOT}/data/countries/{CC}/restaurants.json", "w"), ensure_ascii=False, indent=2)
-json.dump({"metadata": {"note": f"D179 — dish ↔ venue links for {CITY[1]} (batch {research['batchId']})."}, "links": links},
+json.dump({"metadata": {"note": f"D182 — dish ↔ venue links for {CITY[1]} (batch {research['batchId']})."}, "links": links},
           open(f"{ROOT}/data/countries/{CC}/mapping.json", "w"), ensure_ascii=False, indent=2)
 covered = {l["dishId"] for l in links}
 os.makedirs(f"{ROOT}/research-exchange/reports", exist_ok=True)
 with open(f"{ROOT}/research-exchange/reports/{research['batchId']}.md", "w") as f:
-    f.write(f"# {research['batchId']} — {CITY[1]} venues (D179)\n\n")
+    f.write(f"# {research['batchId']} — {CITY[1]} venues (D182)\n\n")
     f.write(f"- Researched: {research['researchedOn']} · venues in batch: {len(research['venues'])}\n")
     f.write(f"- Accepted: **{len(restaurants)}** venues, **{len(links)}** dish links; pins: " + ", ".join(f"{k} {sum(1 for r in restaurants if r['coordinatePrecision'] == k)}" for k in ("exact", "building", "street")) + "\n")
     f.write(f"- Dishes with at least one venue: {len(covered)}/{len(dishes)}\n- Without a venue: {', '.join(sorted(dishes - covered)) or '—'}\n\n## Rejected\n\n")

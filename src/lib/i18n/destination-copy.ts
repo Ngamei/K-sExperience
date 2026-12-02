@@ -2,7 +2,7 @@ import type { Destination } from "../places/destinations";
 import type { Locale } from "./dict";
 
 /**
- * D179 — the UI copy was written for Vietnam / Ho Chi Minh City. For another destination the country and city names
+ * D182 — the UI copy was written for Vietnam / Ho Chi Minh City. For another destination the country and city names
  * in a string are swapped for that destination's (e.g. "Explore Vietnam" → "Explore Thailand", "HCMC places" →
  * "Bangkok places"). Vietnam is returned unchanged.
  */

@@ -1,4 +1,4 @@
-"""D179 — readable dish lists per country, for the PO: dish-lists/<country>.md and .csv.
+"""D182 — readable dish lists per country, for the PO: dish-lists/<country>.md and .csv.
 
     python3 -I scripts/countries/dish-lists.py
 

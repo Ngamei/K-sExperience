@@ -80,7 +80,7 @@ const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&l
 export function VietnamMap(props: Props) {
   const { t, locale } = useT();
   const { provinces, regions, provinceById, archipelagos, regionById } = useFoodData();
-  // D179 — the map shows the chosen country (the parent remounts this component when it changes).
+  // D182 — the map shows the chosen country (the parent remounts this component when it changes).
   const dest = useDestination();
   const BBOX = dest.bbox;
   const [[mbW, mbS], [mbE, mbN]] = dest.maxBounds;
@@ -183,7 +183,7 @@ export function VietnamMap(props: Props) {
       map.on("error", (e) => console.warn("[map]", e.error?.message));
     })();
     return () => { cancelled = true; };
-  }, [geo.data, regionGeo.data, regions]); // eslint-disable-line react-hooks/exhaustive-deps -- D179: remounted per country
+  }, [geo.data, regionGeo.data, regions]); // eslint-disable-line react-hooks/exhaustive-deps -- D182: remounted per country
 
   useEffect(() => () => { mapRef.current?.remove(); mapRef.current = null; }, []);
 

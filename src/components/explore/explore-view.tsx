@@ -28,14 +28,14 @@ export function ExploreView() {
   const { t, locale } = useT();
   const { provinceById, regionById, dishById } = useFoodData();
   const { dishes: matching, ctx } = useFilteredDishes();
-  // D176/D178: the map shows food, coffee & tea, or beer — chosen with three icons.
+  // D180/D178: the map shows food, coffee & tea, or beer — chosen with three icons.
   const [kind, setKind] = useState<MapKind>("food");
   const dishes = matching.filter((d) => kindOf(d) === kind);
   const filters = useFilters((s) => s.filters);
   const set = useFilters((s) => s.set);
   // D133: decided once, at first render, whether this visit opens on the default region.
   const [openOnDefault] = useState(() => {
-    // D179 — Thailand and Malaysia open on the whole country.
+    // D182 — Thailand and Malaysia open on the whole country.
     if (defaultRegionApplied || getDestination(useUser.getState().destination).cc !== "vn") return false;
     defaultRegionApplied = true;
     const f = useFilters.getState().filters;
@@ -92,7 +92,7 @@ export function ExploreView() {
           onDishClick={pick}
           selectedDish={selectedDish}
         />
-        {/* D176: desktop — Food / Drinks switch floats on the map's top-left corner. */}
+        {/* D180: desktop — Food / Drinks switch floats on the map's top-left corner. */}
         <div className="absolute left-3 top-3 z-10 hidden lg:block"><KindToggle kind={kind} onChange={(k) => { setKind(k); setSelectedDish(null); if (k !== "food") { set({ regions: [], provinces: [] }); focusOn({ kind: "all" }); } }} /></div>
         {/* Mobile overlays */}
         {/* D136: phones — one compact swipeable strip (filters button, region, category) so the map gets the room. */}
@@ -178,10 +178,10 @@ function DishPreview({ id, onClose }: { id: string; onClose: () => void }) {
 type MapKind = "food" | "coffee" | "beer";
 const kindOf = (d: { category: string; dishType: string }): MapKind => (d.category !== "drink" ? "food" : d.dishType === "beer" ? "beer" : "coffee");
 
-/** D176/D178: Food / Coffee & tea / Beer switch for the Food Map (icons, with names for screen readers and on hover). */
+/** D180/D178: Food / Coffee & tea / Beer switch for the Food Map (icons, with names for screen readers and on hover). */
 function KindToggle({ kind, onChange }: { kind: MapKind; onChange: (k: MapKind) => void }) {
   const { locale } = useT();
-  // D179: a country with no beer in its catalogue (Malaysia) shows no Beer icon.
+  // D182: a country with no beer in its catalogue (Malaysia) shows no Beer icon.
   const hasBeer = useFoodData().dishes.some((d) => d.dishType === "beer");
   const opts = [
     { id: "food" as const, Icon: Utensils, label: locale === "vi" ? "Món ăn" : "Food" },

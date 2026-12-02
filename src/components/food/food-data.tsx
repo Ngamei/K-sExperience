@@ -24,7 +24,7 @@ async function fetchFoodData(dest: Destination): Promise<FoodData> {
   if (!r.ok) throw new Error(`Failed to load catalogue (${r.status})`);
   const local = (await r.json()) as FoodData;
   const sb = getSupabase();
-  // D179 — the database holds Vietnam only for now; Thailand and Malaysia are served from the bundled, sourced files.
+  // D182 — the database holds Vietnam only for now; Thailand and Malaysia are served from the bundled, sourced files.
   if (!sb || dest.cc !== "vn") return { ...local, source: "local" };
   try {
     // Supabase is the source of truth for the catalogue and real venues; bundled samples and archipelago labels stay local.
@@ -48,7 +48,7 @@ async function fetchFoodData(dest: Destination): Promise<FoodData> {
 export function FoodDataProvider({ children }: { children: React.ReactNode }) {
   const dest = useDestination();
   const { data, error, refetch } = useQuery({ queryKey: ["food-data", dest.id], queryFn: () => fetchFoodData(dest), staleTime: Infinity });
-  // D179 — switching country starts its filters and "distance from" afresh (regions and places differ per country).
+  // D182 — switching country starts its filters and "distance from" afresh (regions and places differ per country).
   const prev = useRef(dest.id);
   useEffect(() => {
     const f = useFilters.getState();
