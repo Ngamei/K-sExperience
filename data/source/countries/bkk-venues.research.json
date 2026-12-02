@@ -1,0 +1,1495 @@
+{
+  "batchId": "CC-BKK-001",
+  "city": "Bangkok",
+  "researchedOn": "2026-12-02",
+  "venues": [
+    {
+      "name": "Thipsamai",
+      "nameLocal": "ทิพย์สมัย",
+      "address": "313-315 Maha Chai Rd, Samran Rat, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "eatery",
+      "highlights": [
+        "Opened 1950s as a street stall; shophouse since 1966"
+      ],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/thipsamai",
+        "https://joinpearl.co/restaurants/thipsamai-bangkok-restaurant",
+        "https://en.wikipedia.org/wiki/Thipsamai"
+      ],
+      "offerings": [
+        {
+          "item": "pad-thai",
+          "evidence": "Wikipedia: restaurant notable for its pad thai with sun-dried sen chan noodles and homemade prawn oil; Time Out: one of the best-known pad Thai restaurants in Bangkok",
+          "url": "https://en.wikipedia.org/wiki/Thipsamai"
+        }
+      ]
+    },
+    {
+      "name": "Baan Phadthai",
+      "address": "21-23 Charoen Krung Soi 44, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "restaurant",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/baan-phadthai",
+        "https://thethaiger.com/guides/best-of/10-best-places-to-go-for-delicious-pad-thai-in-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "pad-thai",
+          "evidence": "Listed by Thaiger and Time Out among the best pad thai spots in Bangkok; Seth Lui: Michelin-awarded crab pad thai",
+          "url": "https://thethaiger.com/guides/best-of/10-best-places-to-go-for-delicious-pad-thai-in-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Jeh O Chula",
+      "nameLocal": "เจ๊โอว",
+      "address": "113 Soi Charat Mueang, Rong Mueang, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "eatery",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/jay-oh",
+        "https://www.timeout.com/bangkok/restaurants/jeh-o-chula"
+      ],
+      "offerings": [
+        {
+          "item": "tom-yum-goong",
+          "evidence": "Michelin: known for its Mama noodle tom yum; Time Out: tangy tom yum broth with toppings incl. shrimp (tom yum noodle soup, not classic tom yum goong)",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/jay-oh"
+        }
+      ]
+    },
+    {
+      "name": "P'Aor",
+      "nameLocal": "ร้านพี่อ้อ",
+      "address": "68/51 Soi Phetchaburi 5, Thung Phaya Thai, Ratchathewi, Bangkok 10400",
+      "district": "Ratchathewi",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://www.eatingthaifood.com/the-best-tom-yum-goong-noodles-in-bangkok/",
+        "https://sethlui.com/paor-best-tom-yum-bangkok/"
+      ],
+      "offerings": [
+        {
+          "item": "tom-yum-goong",
+          "evidence": "EatingThaiFood: 'The best tom yum goong noodles in Bangkok?' — tom yum soup with prawns/lobster over noodles",
+          "url": "https://www.eatingthaifood.com/the-best-tom-yum-goong-noodles-in-bangkok/"
+        }
+      ]
+    },
+    {
+      "name": "Somtum Der (Sala Daeng)",
+      "address": "5/5 Sala Daeng Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "restaurant",
+      "priceRange": "$$",
+      "highlights": [
+        "Michelin Guide Thailand listed (Isan cuisine)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/somtum-der-si-lom",
+        "https://www.visitthailandtoday.com/restaurants/bangkok/somtum-der-sala-daeng"
+      ],
+      "offerings": [
+        {
+          "item": "som-tam",
+          "evidence": "Michelin notes the famous som tam, Isan or Thai style",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/somtum-der-si-lom"
+        },
+        {
+          "item": "larb",
+          "evidence": "Visit Thailand Today: som tam in a dozen variations and larb",
+          "url": "https://www.visitthailandtoday.com/restaurants/bangkok/somtum-der-sala-daeng"
+        }
+      ]
+    },
+    {
+      "name": "Hai Somtam Convent",
+      "address": "2, 4-5 Convent Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/hai-som-tam-convent",
+        "https://www.atlasobscura.com/places/hai-som-tam-convent",
+        "https://www.eatingthaifood.com/restaurants/hai-som-tam-convent-thai-food-silom/"
+      ],
+      "offerings": [
+        {
+          "item": "som-tam",
+          "evidence": "Isaan restaurant; som tam from about 50 baht (BK Magazine)",
+          "url": "https://bk.asia-city.com/node/79766"
+        },
+        {
+          "item": "gai-yang",
+          "evidence": "Time Out: gai yang dark and gorgeously caramelized; Atlas Obscura: marinated grilled chicken",
+          "url": "https://www.timeout.com/bangkok/restaurants/hai-som-tam-convent"
+        }
+      ]
+    },
+    {
+      "name": "Som Tam Jay So",
+      "nameLocal": "ส้มตำเจ๊โส",
+      "address": "146 Soi Phiphat 2, Si Lom, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "street-stall",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/som-tam-jay-so",
+        "https://www.afar.com/places/som-tam-jay-so-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "som-tam",
+          "evidence": "Famous som tam stall on Soi Phiphat 2 (Time Out, Afar)",
+          "url": "https://www.timeout.com/bangkok/restaurants/som-tam-jay-so"
+        }
+      ]
+    },
+    {
+      "name": "Go-Ang Pratunam Chicken Rice",
+      "nameLocal": "โกอ่าง ข้าวมันไก่ประตูน้ำ",
+      "address": "962 Phetchaburi Rd, Makkasan, Ratchathewi, Bangkok 10400",
+      "district": "Ratchathewi",
+      "venueType": "eatery",
+      "highlights": [
+        "Michelin Bib Gourmand (Bangkok 2018 edition)"
+      ],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/go-ang-pratu-nam-chicken-rice",
+        "https://thesmartlocal.com/thailand/go-ang-pratunam"
+      ],
+      "offerings": [
+        {
+          "item": "khao-man-gai",
+          "evidence": "Khao man gai: silky poached chicken atop fragrant oiled rice (Smart Local)",
+          "url": "https://thesmartlocal.com/thailand/go-ang-pratunam"
+        }
+      ]
+    },
+    {
+      "name": "Kuang Heng Pratunam Chicken Rice",
+      "address": "930 Phetchaburi Rd, Makkasan, Ratchathewi, Bangkok 10400",
+      "district": "Ratchathewi",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://thailand.tripcanvas.co/bangkok/pratunam-local-food/",
+        "https://www.trazy.com/spot/3212/kuang-heng-kaiton-pratunam-restaurant-cafe"
+      ],
+      "offerings": [
+        {
+          "item": "khao-man-gai",
+          "evidence": "Kuang Heng Pratunam Hainanese chicken rice, 40 THB",
+          "url": "https://www.trazy.com/spot/3212/kuang-heng-kaiton-pratunam-restaurant-cafe"
+        }
+      ]
+    },
+    {
+      "name": "Ongtong Khaosoi (Ari)",
+      "address": "31 Phahonyothin Soi 7, Samsen Nai, Phaya Thai, Bangkok 10400",
+      "district": "Phaya Thai",
+      "venueType": "eatery",
+      "highlights": [
+        "Former Michelin Bib Gourmand (2019-2022 per Trip.com/Time Out)"
+      ],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/ongtong",
+        "https://thesmartlocal.com/thailand/ongtong-khaosoi"
+      ],
+      "offerings": [
+        {
+          "item": "khao-soi",
+          "evidence": "Time Out: Bangkok outpost of Chiang Mai's Ongtong khao soi shop",
+          "url": "https://www.timeout.com/bangkok/restaurants/ongtong"
+        }
+      ]
+    },
+    {
+      "name": "Hom Duan",
+      "nameLocal": "ห้อมเดือน",
+      "address": "70/2 Soi Ekkamai 2, Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://bk.asia-city.com/node/114510",
+        "https://idealmagazine.co.uk/?p=177807"
+      ],
+      "offerings": [
+        {
+          "item": "khao-soi",
+          "evidence": "Ideal Magazine: famous for its rich and creamy khao soi",
+          "url": "https://idealmagazine.co.uk/?p=177807"
+        },
+        {
+          "item": "kaeng-hang-le",
+          "evidence": "BK Magazine: luscious gaeng hang lay",
+          "url": "https://bk.asia-city.com/node/114510"
+        },
+        {
+          "item": "sai-ua",
+          "evidence": "BK Magazine: spicy sai oua",
+          "url": "https://bk.asia-city.com/node/114510"
+        }
+      ]
+    },
+    {
+      "name": "Khao Soi Lamduan Fah Ham (Bangkok)",
+      "address": "16/54 Vibhavadi Rangsit Soi 58, Bangkok",
+      "district": "Lak Si",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://idealmagazine.co.uk/?p=177807"
+      ],
+      "offerings": [
+        {
+          "item": "khao-soi",
+          "evidence": "Bangkok branch of 70-year-old Chiang Mai khao soi joint Lamduan Fah Ham",
+          "url": "https://idealmagazine.co.uk/?p=177807"
+        }
+      ]
+    },
+    {
+      "name": "Khao (Ekkamai)",
+      "address": "15 Soi Ekkamai 10, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Guide Thailand selection"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/best-of/the-best-places-for-khao-soi-in-thailand",
+        "https://www.timeout.com/bangkok/restaurants/khao"
+      ],
+      "offerings": [
+        {
+          "item": "khao-soi",
+          "evidence": "Michelin 'best places for khao soi in Thailand': a contemporary, refined take on khao soi",
+          "url": "https://guide.michelin.com/en/best-of/the-best-places-for-khao-soi-in-thailand"
+        }
+      ]
+    },
+    {
+      "name": "Mae Varee",
+      "nameLocal": "แม่วารี",
+      "address": "1 Thong Lo Rd (Sukhumvit Soi 55), Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/mae-varee-mango-sticky-rice",
+        "https://www.visitthailandtoday.com/restaurants/bangkok/mae-varee-mango-sticky-rice"
+      ],
+      "offerings": [
+        {
+          "item": "mango-sticky-rice",
+          "evidence": "Time Out: Mae Varee Mango Sticky Rice, Thonglor's favourite mango sticky rice shop",
+          "url": "https://www.timeout.com/bangkok/restaurants/mae-varee-mango-sticky-rice"
+        }
+      ]
+    },
+    {
+      "name": "Kor Panich",
+      "nameLocal": "ก.พานิช",
+      "address": "431-433 Tanao Rd, Sao Chingcha, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "cafe-dessert",
+      "highlights": [
+        "Michelin Bib Gourmand (since 2019)",
+        "Founded 1932"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/k-panich",
+        "https://en.wikipedia.org/wiki/Kor_Panich",
+        "https://www.timeout.com/bangkok/restaurants/kor-panich"
+      ],
+      "offerings": [
+        {
+          "item": "mango-sticky-rice",
+          "evidence": "Michelin: 90-year-old mango sticky rice shop (founded 1932)",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/the-secret-behind-bangkok-s-90-year-old-mango-sticky-rice-shop-k-panich"
+        },
+        {
+          "item": "khao-niao",
+          "evidence": "Wikipedia: shop known for its sweet sticky rice (khao niao mun)",
+          "url": "https://en.wikipedia.org/wiki/Kor_Panich"
+        }
+      ]
+    },
+    {
+      "name": "Boonsap Thai Desserts",
+      "nameLocal": "บุญทรัพย์",
+      "address": "1478 Charoen Krung Rd (Soi Charoen Krung 46), Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/boonsap-thai-desserts",
+        "https://achefstour.com/blog/best-mango-sticky-rice-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "mango-sticky-rice",
+          "evidence": "A Chef's Tour: for mango sticky rice, Boonsap Thai Desserts has it figured out",
+          "url": "https://achefstour.com/blog/best-mango-sticky-rice-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Krua Apsorn (Sam Sen)",
+      "nameLocal": "ครัวอัปษร",
+      "address": "503-505 Sam Sen Rd, Wachira Phayaban, Dusit, Bangkok 10300",
+      "district": "Dusit",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/krua-apsorn-sam-sen",
+        "https://www.timeout.com/bangkok/restaurants/krua-apsorn"
+      ],
+      "offerings": [
+        {
+          "item": "khai-jiao",
+          "evidence": "Time Out (Samsen listing): crab omelette, B100",
+          "url": "https://www.timeout.com/bangkok/restaurants/krua-apsorn"
+        }
+      ]
+    },
+    {
+      "name": "Jay Fai",
+      "nameLocal": "เจ๊ไฝ",
+      "address": "327 Maha Chai Rd, Samran Rat, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "eatery",
+      "priceRange": "$$$",
+      "highlights": [
+        "One Michelin Star (since Bangkok 2018 guide)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/jay-fai",
+        "https://en.wikipedia.org/wiki/Jay_Fai",
+        "https://www.afar.com/places/raan-jay-fai-bangkok",
+        "https://thesmartlocal.com/thailand/jay-fai"
+      ],
+      "offerings": [
+        {
+          "item": "khai-jiao",
+          "evidence": "Michelin praises the crispy, golden-brown crab omelettes (khai jiao pu)",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/jay-fai"
+        },
+        {
+          "item": "tom-yum-goong",
+          "evidence": "Afar: complex tom yum goong (hot and sour shrimp soup) is one of the signature dishes",
+          "url": "https://www.afar.com/places/raan-jay-fai-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Nai Mong Hoi Thod",
+      "nameLocal": "นายหมงหอยทอด",
+      "address": "539 Phlap Phla Chai Rd, Pom Prap, Pom Prap Sattru Phai, Bangkok 10100",
+      "district": "Pom Prap Sattru Phai",
+      "venueType": "street-stall",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/nai-mong-hoi-tod",
+        "https://www.eatingthaifood.com/hoy-tod-nai-mong-bangkok",
+        "https://culinarybackstreets.com/stories/bangkok/local-eats-nai-mong-hoy-tods-sizzling-oyster-omelettes"
+      ],
+      "offerings": [
+        {
+          "item": "hoy-tod",
+          "evidence": "Crispy Thai oyster omelet (hoy tod) specialist (EatingThaiFood, Culinary Backstreets)",
+          "url": "https://www.eatingthaifood.com/hoy-tod-nai-mong-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Hoy Tod Chaw Lae",
+      "nameLocal": "หอยทอดชาวเล",
+      "address": "25 Soi Sukhumvit 55 (Thong Lo), Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/hoy-tod-chaw-lae"
+      ],
+      "offerings": [
+        {
+          "item": "hoy-tod",
+          "evidence": "Time Out: Hoy Tod Chaw Lae, Thonglor oyster/mussel omelette shop",
+          "url": "https://www.timeout.com/bangkok/restaurants/hoy-tod-chaw-lae"
+        }
+      ]
+    },
+    {
+      "name": "Charoen Saeng Silom",
+      "nameLocal": "เจริญแสง สีลม",
+      "address": "492/6 Soi Charoen Krung 49, Suriyawong, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "street-stall",
+      "highlights": [
+        "Michelin Bib Gourmand (2023)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/charoen-saeng-silom",
+        "https://guide.michelin.com/th/en/article/features/why-bangkok-is-a-street-food-capital-and-these-are-street-bites-to-try"
+      ],
+      "offerings": [
+        {
+          "item": "khao-kha-moo",
+          "evidence": "Michelin: one of the best braised pork legs in Bangkok; recipe since 1959",
+          "url": "https://guide.michelin.com/th/en/article/features/why-bangkok-is-a-street-food-capital-and-these-are-street-bites-to-try"
+        }
+      ]
+    },
+    {
+      "name": "Jok Prince",
+      "nameLocal": "โจ๊กปรินซ์",
+      "address": "1391 Charoen Krung Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "street-stall",
+      "highlights": [
+        "Michelin Bib Gourmand (2019-2023)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/th/en/article/features/why-bangkok-is-a-street-food-capital-and-these-are-street-bites-to-try",
+        "https://sethlui.com/?p=185064"
+      ],
+      "offerings": [
+        {
+          "item": "jok",
+          "evidence": "Michelin: congee smooth and savoury with a smoky aroma; known for over six decades",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/video-bib-gourmand-journey-in-charoen-krung-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Nai Ek Roll Noodles",
+      "nameLocal": "นายเอ็ก",
+      "address": "442 Soi Yaowarat 9, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "eatery",
+      "highlights": [
+        "MICHELIN Plate / Michelin Guide selected (2019)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown",
+        "https://www.timeout.com/bangkok/restaurants/nai-ek-roll-noodles"
+      ],
+      "offerings": [
+        {
+          "item": "kuay-jap",
+          "evidence": "Michelin: Nai Ek roll noodles (guay jub) began as a Chinatown pushcart over fifty years ago",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown"
+        }
+      ]
+    },
+    {
+      "name": "Guay Jub Ouan Pochana",
+      "nameLocal": "ก๋วยจั๊บอ้วนโภชนา",
+      "address": "408 Yaowarat Rd, Chakkrawat, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "street-stall",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ],
+      "sources": [
+        "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown",
+        "https://www.timeout.com/bangkok/restaurants/guay-chub-auan-phochana"
+      ],
+      "offerings": [
+        {
+          "item": "kuay-jap",
+          "evidence": "Michelin: its bowl of guay jub with assorted pork innards is a must for noodle soup lovers",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown"
+        }
+      ]
+    },
+    {
+      "name": "Pa Tong Go Savoey",
+      "nameLocal": "ปาท่องโก๋เสวย",
+      "address": "489 Song Sawat Rd, Yaowarat, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "street-stall",
+      "highlights": [
+        "Featured in Michelin Guide Yaowarat street food article (2019)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown"
+      ],
+      "offerings": [
+        {
+          "item": "pa-thong-ko",
+          "evidence": "Michelin Yaowarat street-food article: Pa Tong Go Savoey, late-night pa thong ko (fried dough) stall",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/five-incredible-street-food-stalls-in-yaowarat-s-chinatown"
+        }
+      ]
+    },
+    {
+      "name": "Joke Sam Yan",
+      "nameLocal": "โจ๊กสามย่าน",
+      "address": "241 Soi Chula 11, Wang Mai, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://www.wongnai.com/restaurants/jokesamyaan",
+        "https://www.eatingthaifood.com/thai-congee-rice-porridge-at-joke-samyan/",
+        "https://www.timeout.com/bangkok/restaurants/jok-sam-yan"
+      ],
+      "offerings": [
+        {
+          "item": "jok",
+          "evidence": "EatingThaiFood: Thai congee rice porridge at Joke Samyan",
+          "url": "https://www.eatingthaifood.com/thai-congee-rice-porridge-at-joke-samyan/"
+        }
+      ]
+    },
+    {
+      "name": "Home Cuisine Islamic Restaurant",
+      "address": "186 Soi Charoen Krung 36, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "restaurant",
+      "highlights": [],
+      "sources": [
+        "https://www.eatingthaifood.com/home-cooked-thai-muslim-food-and-khao-mok-gai-in-bangkok/",
+        "https://fodors.fodors.com/world/asia/thailand/bangkok/restaurants/reviews/home-cuisine-islamic-restaurant-588637"
+      ],
+      "offerings": [
+        {
+          "item": "khao-mok-gai",
+          "evidence": "Fodor's: most famous for the khao mok gai (chicken biryani) served with pickles and sweet yogurt sauce",
+          "url": "https://fodors.fodors.com/world/asia/thailand/bangkok/restaurants/reviews/home-cuisine-islamic-restaurant-588637"
+        },
+        {
+          "item": "massaman-curry",
+          "evidence": "Tablejourney: massaman lamb curry and roti with beef are the canonical orders at this halal family kitchen",
+          "url": "https://tablejourney.com/thailand/bangkok/dietary/halal/"
+        },
+        {
+          "item": "roti",
+          "evidence": "Tablejourney: Thai-Muslim curries, biryani and roti since 2000",
+          "url": "https://tablejourney.com/thailand/bangkok/dietary/halal/"
+        }
+      ]
+    },
+    {
+      "name": "Karim Roti Mataba",
+      "address": "136 Phra Athit Rd, Chana Songkhram, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://www.lonelyplanet.com/pois/407354",
+        "https://gurulist.net/en/bangkok/theme-restaurants/karim-roti-mataba-17108.htm"
+      ],
+      "offerings": [
+        {
+          "item": "roti",
+          "evidence": "Roti and curry shop; mataba (fried folded roti with filling) highlighted",
+          "url": "https://gurulist.net/en/bangkok/theme-restaurants/karim-roti-mataba-17108.htm"
+        },
+        {
+          "item": "massaman-curry",
+          "evidence": "Reviewers repeatedly highlight the massaman beef curry served with roti",
+          "url": "https://gurulist.net/en/bangkok/theme-restaurants/karim-roti-mataba-17108.htm"
+        }
+      ]
+    },
+    {
+      "name": "Saneh Jaan",
+      "nameLocal": "เสน่ห์จันทน์",
+      "address": "Glasshouse, Sindhorn Tower, 130-132 Wireless Rd, Lumphini, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "restaurant",
+      "highlights": [
+        "One Michelin Star"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/saneh-jaan",
+        "https://www.timeout.com/bangkok/restaurants/saneh-jaan"
+      ],
+      "offerings": [
+        {
+          "item": "massaman-curry",
+          "evidence": "Michelin: flavoursome massaman curry with slow-cooked Kamphaeng Saen beef",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/saneh-jaan"
+        },
+        {
+          "item": "green-curry",
+          "evidence": "Time Out recommends kaeng kiew waan (green curry) and massaman curry",
+          "url": "https://www.timeout.com/bangkok/restaurants/saneh-jaan"
+        }
+      ]
+    },
+    {
+      "name": "Khua Kling Pak Sod (Thonglor)",
+      "nameLocal": "คั่วกลิ้งผักสด",
+      "address": "98/1 Thonglor Soi 5, Sukhumvit 55, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Bib Gourmand (per 2020 review)"
+      ],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/khua-kling-pak-sod",
+        "https://bkmagazine.com/restaurants/bangkok-restaurant-reviews/khua-kling-pak-sod",
+        "https://therantingpanda.com/2020/01/25/food-review-khua-kling-pak-sod-bangkok-michelin-bib-gourmand-and-one-of-the-best-southern-thai-restaurants-in-bangkok/"
+      ],
+      "offerings": [
+        {
+          "item": "khua-kling",
+          "evidence": "Time Out: cooks Chumphon family recipes; start with the khua kling dry curry",
+          "url": "https://www.timeout.com/bangkok/restaurants/khua-kling-pak-sod"
+        }
+      ]
+    },
+    {
+      "name": "Janhom",
+      "address": "273/4 Soi Ramkhamhaeng 21, Ramkhamhaeng Rd, Wang Thonglang, Bangkok 10310",
+      "district": "Wang Thonglang",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Bib Gourmand (2025)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/janhom",
+        "https://www.enprimeurclub.com/restaurants/janhom-bangkok-restaurant"
+      ],
+      "offerings": [
+        {
+          "item": "kaeng-tai-pla",
+          "evidence": "Southern Thai restaurant; kaeng tai pla is a signature dish, chef makes her own curry paste",
+          "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/janhom"
+        }
+      ]
+    },
+    {
+      "name": "Polo Fried Chicken (Soi Polo)",
+      "nameLocal": "ไก่ทอดเจ๊กี",
+      "address": "137/1-3 Soi Sanam Khli (Soi Polo), Lumphini, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "eatery",
+      "highlights": [
+        "Michelin Bib Gourmand (through 2024)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/polo-fried-chicken-soi-polo",
+        "https://bk.asia-city.com/node/96574"
+      ],
+      "offerings": [
+        {
+          "item": "som-tam",
+          "evidence": "Michelin highlights the generous som tam with seafood",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/polo-fried-chicken-soi-polo"
+        }
+      ]
+    },
+    {
+      "name": "Haroy",
+      "address": "Soi Chulalongkorn 14, Wang Mai, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/haroy",
+        "https://www.timeout.com/bangkok/restaurants/hat-yai-fried-chicken-spots-in-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "gai-tod-hat-yai",
+          "evidence": "Time Out: Hat Yai fried chicken, an iconic easy eat from the south",
+          "url": "https://www.timeout.com/bangkok/restaurants/haroy"
+        }
+      ]
+    },
+    {
+      "name": "Sorn",
+      "nameLocal": "ศรณ์",
+      "address": "56 Soi Sukhumvit 26, Khlong Tan, Khlong Toei, Bangkok 10110",
+      "district": "Khlong Toei",
+      "venueType": "restaurant",
+      "priceRange": "$$$$",
+      "highlights": [
+        "Three Michelin Stars (first Thai restaurant with three stars)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/sorn",
+        "https://silverkris.singaporeair.com/guide/thailand/bkk/eat-bangkok/sorn/",
+        "https://guide.michelin.com/en/article/dining-out/the-inspectors-reveal-all-sorn-thailand-first-three-michelin-star"
+      ],
+      "offerings": [
+        {
+          "item": "khao-yam",
+          "evidence": "Michelin: revamped menu highlights Southern gems like khao yam, a spicy rice salad from Pattani",
+          "url": "https://guide.michelin.com/en/article/dining-out/the-inspectors-reveal-all-sorn-thailand-first-three-michelin-star"
+        }
+      ]
+    },
+    {
+      "name": "71 Moo Krata",
+      "address": "89 Suan Luang Soi 4, Wang Mai, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "restaurant",
+      "highlights": [],
+      "sources": [
+        "https://timeout.com/bangkok/restaurants/71-moo-krata",
+        "https://gurulist.net/en/bangkok/mookata/71-mookata-19301.htm"
+      ],
+      "offerings": [
+        {
+          "item": "moo-kata",
+          "evidence": "Time Out: Moo Krata, Thai-style barbecue as a communal DIY feast",
+          "url": "https://timeout.com/bangkok/restaurants/71-moo-krata"
+        }
+      ]
+    },
+    {
+      "name": "Watsana Khao Man Gai",
+      "address": "9/275 Phuttha Bucha Rd, Bang Mot, Chom Thong, Bangkok 10150",
+      "district": "Chom Thong",
+      "venueType": "eatery",
+      "highlights": [
+        "Michelin Bib Gourmand (2024)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/watsana-khao-man-gai",
+        "https://guide.michelin.com/th/en/article/features/iconic-dishes-khao-man-gai-thai-chicken-rice"
+      ],
+      "offerings": [
+        {
+          "item": "khao-man-gai",
+          "evidence": "Michelin-listed khao man gai shophouse that has kept its customers despite several moves",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/watsana-khao-man-gai"
+        }
+      ]
+    },
+    {
+      "name": "Nai Berm Boat Noodles",
+      "address": "573/10 Samsen Rd, Dusit, Bangkok 10300",
+      "district": "Dusit",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://thesmartlocal.com/thailand/best-boat-noodles-in-bangkok/"
+      ],
+      "offerings": [
+        {
+          "item": "boat-noodles",
+          "evidence": "TheSmartLocal best boat noodles in Bangkok: Nai Berm Boat Noodles",
+          "url": "https://thesmartlocal.com/thailand/best-boat-noodles-in-bangkok/"
+        }
+      ]
+    },
+    {
+      "name": "Lung Pratunam Boat Noodles",
+      "address": "30 Phetchaburi Rd, Ratchathewi, Bangkok 10400",
+      "district": "Ratchathewi",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://thesmartlocal.com/thailand/best-boat-noodles-in-bangkok/"
+      ],
+      "offerings": [
+        {
+          "item": "boat-noodles",
+          "evidence": "TheSmartLocal best boat noodles in Bangkok: Lung Pratunam Boat Noodles",
+          "url": "https://thesmartlocal.com/thailand/best-boat-noodles-in-bangkok/"
+        }
+      ]
+    },
+    {
+      "name": "Doy Kuay Teow Reua",
+      "nameLocal": "ต้อยก๋วยเตี๋ยวเรือ",
+      "address": "Soi Ratchawithi 18 (Wat Makok), Ratchawithi Rd, Bangkok 10400",
+      "district": "Ratchathewi",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://eatingthaifood.com/restaurants/thai-boat-noodles-doy-kuay-teow-reua"
+      ],
+      "offerings": [
+        {
+          "item": "boat-noodles",
+          "evidence": "EatingThaiFood 'Battle of the Boat Noodles': Doy Kuay Teow Reua, 10 min walk from Victory Monument boat noodle alley",
+          "url": "https://eatingthaifood.com/restaurants/thai-boat-noodles-doy-kuay-teow-reua"
+        }
+      ]
+    },
+    {
+      "name": "Thong Smith (Central Embassy)",
+      "address": "5th Floor, Central Embassy, 1031 Ploenchit Rd, Lumphini, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "restaurant",
+      "highlights": [],
+      "sources": [
+        "https://timeout.com/bangkok/restaurants/thong-smith-central-embassy",
+        "https://www.phuket101.net/thong-smith-central-embassy/"
+      ],
+      "offerings": [
+        {
+          "item": "boat-noodles",
+          "evidence": "Thong Smith Siamese boat noodles, incl. wagyu boat noodles",
+          "url": "https://timeout.com/bangkok/restaurants/thong-smith-central-embassy"
+        }
+      ]
+    },
+    {
+      "name": "Ek Teng Phu Ki",
+      "nameLocal": "เอ็กเต็งผู่กี่",
+      "address": "163 Phat Sai Rd, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/ek-teng-phu-ki",
+        "https://coconuts.co/bangkok/food-drink/after-a-century-of-coffee-chinatown-family-remakes-cafe-for-the-selfie-generation"
+      ],
+      "offerings": [
+        {
+          "item": "oliang",
+          "evidence": "Coconuts: customers flock to Soi Phat Sai to try the old-style oliang at this century-old family cafe",
+          "url": "https://coconuts.co/bangkok/food-drink/after-a-century-of-coffee-chinatown-family-remakes-cafe-for-the-selfie-generation"
+        }
+      ]
+    },
+    {
+      "name": "Kope Hya Tai Kee",
+      "nameLocal": "โกปี๊เฮี๊ยะไถ่กี่",
+      "address": "Siri Phong Rd (by the Giant Swing), Samran Rat, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://timeout.com/bangkok/restaurants/kope-hya-tai-kee",
+        "https://www.eatingthaifood.com/restaurants/bangkok-coffee-shop-kope-hya-tai-ke/",
+        "https://www.theworldofstreetfood.com/2020/08/o-liang-or-traditional-thai-iced-coffee.html"
+      ],
+      "offerings": [
+        {
+          "item": "oliang",
+          "evidence": "The World of Street Food: iced o-liang coffee, 60 baht, at Kope Hya Tai Kee",
+          "url": "https://www.theworldofstreetfood.com/2020/08/o-liang-or-traditional-thai-iced-coffee.html"
+        }
+      ]
+    },
+    {
+      "name": "ChaTraMue (Yaowarat)",
+      "nameLocal": "ชาตรามือ",
+      "address": "451 Yaowarat Rd, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://spinach.guide/venues/cha-tra-mue-yaowarat-1795/",
+        "https://en.wikipedia.org/wiki/ChaTraMue",
+        "https://thethaiger.com/guides/best-of/a-taste-of-tradition-discover-bangkoks-authentic-thai-tea-shops"
+      ],
+      "offerings": [
+        {
+          "item": "cha-yen",
+          "evidence": "Thaiger: Cha Tra Mue, a go-to Thai tea spot since 1945, makes a classic bright-orange Thai tea",
+          "url": "https://thethaiger.com/guides/best-of/a-taste-of-tradition-discover-bangkoks-authentic-thai-tea-shops"
+        }
+      ]
+    },
+    {
+      "name": "Mont Nomsod (Dinso)",
+      "nameLocal": "มนต์นมสด",
+      "address": "160/1-3 Dinso Rd, Sao Chingcha, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://thethaiger.com/guides/best-of/a-taste-of-tradition-discover-bangkoks-authentic-thai-tea-shops"
+      ],
+      "offerings": [
+        {
+          "item": "cha-yen",
+          "evidence": "Listed first in Thaiger's guide to Bangkok's authentic Thai tea shops",
+          "url": "https://thethaiger.com/guides/best-of/a-taste-of-tradition-discover-bangkoks-authentic-thai-tea-shops"
+        }
+      ]
+    },
+    {
+      "name": "Bangkok Trading Post (137 Pillars Suites)",
+      "address": "59/1 Soi Sukhumvit 39, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained",
+        "https://guide.michelin.com/en/hotels-stays/bangkok/137-pillars-suites-residences-bangkok-9162"
+      ],
+      "offerings": [
+        {
+          "item": "cha-yen",
+          "evidence": "Michelin Thai milk tea article: Bangkok Trading Post serves cha yen with syrup on the side",
+          "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained"
+        }
+      ]
+    },
+    {
+      "name": "The Lounge, Four Seasons Hotel Bangkok at Chao Phraya River",
+      "address": "300/1 Charoen Krung Rd, Yan Nawa, Sathon, Bangkok 10120",
+      "district": "Sathon",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained",
+        "https://www.fourseasons.com/bangkok/getting-here"
+      ],
+      "offerings": [
+        {
+          "item": "cha-yen",
+          "evidence": "Michelin: The Lounge tops its cha yen with a feather-light, vanilla-scented whipped cream",
+          "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained"
+        }
+      ]
+    },
+    {
+      "name": "Mocha & Muffins, Anantara Siam Bangkok",
+      "address": "155 Ratchadamri Rd, Lumphini, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained"
+      ],
+      "offerings": [
+        {
+          "item": "cha-yen",
+          "evidence": "Michelin: Mocha & Muffins at Anantara Siam serves cha yen topped with a teddy-bear-shaped Thai tea ice cube",
+          "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained"
+        }
+      ]
+    },
+    {
+      "name": "Nattaporn Ice Cream",
+      "nameLocal": "นัฐพรไอศกรีม",
+      "address": "94 Phraeng Phuthon Rd, San Chao Pho Suea, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "cafe-dessert",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/nattaporn-ice-cream",
+        "https://en.wikipedia.org/wiki/Nattaporn_Ice_Cream",
+        "https://thecitylane.com/natthaphon-coconut-ice-cream-phra-nakhon/"
+      ],
+      "offerings": [
+        {
+          "item": "i-tim-kathi",
+          "evidence": "Family-run Thai-style ice cream parlour; coconut milk ice cream is one of its most famous offerings (Wikipedia: flavours include fresh coconut)",
+          "url": "https://en.wikipedia.org/wiki/Nattaporn_Ice_Cream"
+        }
+      ]
+    },
+    {
+      "name": "Khanom Bueang Wan Phueng Noi (Chok Chai 4)",
+      "address": "134 Chok Chai 4, Soi 54 Yaek 5, Lat Phrao, Bangkok 10230",
+      "district": "Lat Phrao",
+      "venueType": "street-stall",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/khanom-bueang-wan-phueng-noi-chok-chai-4"
+      ],
+      "offerings": [
+        {
+          "item": "khanom-buang",
+          "evidence": "Michelin: shop entirely devoted to the dessert known as khanom bueang",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/khanom-bueang-wan-phueng-noi-chok-chai-4"
+        }
+      ]
+    },
+    {
+      "name": "Khanom Beung Thai Talad Plu (Sirinthip)",
+      "address": "894 Thoet Thai Rd, Talat Phlu, Thon Buri, Bangkok 10600",
+      "district": "Thon Buri",
+      "venueType": "street-stall",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/khanom-beung-thai-talad-plu-sirinthip",
+        "https://www.timeout.com/bangkok/restaurants/best-things-to-eat-in-talad-plu"
+      ],
+      "offerings": [
+        {
+          "item": "khanom-buang",
+          "evidence": "Time Out: khanom beung Thai stall in front of Talat Phlu market, long-running family queue",
+          "url": "https://www.timeout.com/bangkok/restaurants/khanom-beung-thai-talad-plu-sirinthip"
+        }
+      ]
+    },
+    {
+      "name": "Here Hai",
+      "nameLocal": "เฮียให้",
+      "address": "112/1 Soi Sukhumvit 63 (Ekkamai), Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "eatery",
+      "highlights": [
+        "Michelin Bib Gourmand"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/here-hai",
+        "https://www.timeout.com/bangkok/restaurants/hear-hai"
+      ],
+      "offerings": [
+        {
+          "item": "khao-pad",
+          "evidence": "Michelin recommends the fried rice with crabmeat; Time Out: fried rice packed with charred flavours and heaps of crab",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/here-hai"
+        }
+      ]
+    },
+    {
+      "name": "Phed Mark",
+      "nameLocal": "เผ็ดมาร์ค",
+      "address": "300 Sukhumvit Rd (opposite Ekkamai Bus Terminal), Phra Khanong, Khlong Toei, Bangkok 10110",
+      "district": "Khlong Toei",
+      "venueType": "eatery",
+      "highlights": [],
+      "sources": [
+        "https://phedmark.com/",
+        "https://bkmagazine.com/restaurants/bangkok-restaurant/phed-mark",
+        "https://www.theworldofstreetfood.com/2021/02/phed-mark-spiciest-pad-kaprao-in.html"
+      ],
+      "offerings": [
+        {
+          "item": "pad-kra-pao",
+          "evidence": "Phad kaprao eatery by vlogger Mark Wiens serving only pad kaprao (spicy basil stir-fry)",
+          "url": "https://www.theworldofstreetfood.com/2021/02/phed-mark-spiciest-pad-kaprao-in.html"
+        }
+      ]
+    },
+    {
+      "name": "Methavalai Sorndaeng",
+      "nameLocal": "เมธาวลัย ศรแดง",
+      "address": "78/2 Ratchadamnoen Klang Rd, Bowon Niwet, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Guide Thailand listed",
+        "Opened 1957"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/methavalai-sorndaeng",
+        "https://timeout.com/bangkok/restaurants/methavalai-sorndaeng"
+      ],
+      "offerings": [
+        {
+          "item": "red-curry",
+          "evidence": "Michelin: crab meat and acacia red curry (kaeng kua cha-om pu), curry pastes made from scratch",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/methavalai-sorndaeng"
+        }
+      ]
+    },
+    {
+      "name": "Nusara",
+      "address": "336 Maha Rat Rd, Phra Borom Maha Ratchawang, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "restaurant",
+      "priceRange": "$$$$",
+      "highlights": [
+        "One Michelin Star",
+        "Asia's 50 Best Restaurants"
+      ],
+      "sources": [
+        "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/nusara-1192382",
+        "https://www.tablecheck.com/en/blog/5-things-to-know-nusara-bangkok/",
+        "https://tablejourney.com/thailand/bangkok/"
+      ],
+      "offerings": [
+        {
+          "item": "tom-kha-gai",
+          "evidence": "TableCheck: the classic tom kha soup with Chef Ton's creative flair; Tablejourney lists tom kha as a signature",
+          "url": "https://www.tablecheck.com/en/blog/5-things-to-know-nusara-bangkok/"
+        },
+        {
+          "item": "massaman-curry",
+          "evidence": "Tablejourney lists massaman lamb shank among Nusara's signatures",
+          "url": "https://tablejourney.com/thailand/bangkok/"
+        }
+      ]
+    },
+    {
+      "name": "Charmgang",
+      "address": "14 Soi Charoen Krung 35 (Soi Nakhon Kasem 5), Talat Noi, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "restaurant",
+      "priceRange": "$$",
+      "highlights": [
+        "Michelin Bib Gourmand (2024, 2025)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/charmgang",
+        "https://www.timeout.com/bangkok/restaurants/charmgang"
+      ],
+      "offerings": [
+        {
+          "item": "panang-curry",
+          "evidence": "Time Out: standout phanaeng curry of braised beef cheek",
+          "url": "https://www.timeout.com/bangkok/restaurants/charmgang"
+        }
+      ]
+    },
+    {
+      "name": "Jek Pui Curry",
+      "nameLocal": "เจ๊กปุ๋ย",
+      "address": "25 Mangkon Rd (corner of Charoen Krung), Pom Prap, Pom Prap Sattru Phai, Bangkok 10100",
+      "district": "Pom Prap Sattru Phai",
+      "venueType": "street-stall",
+      "highlights": [],
+      "sources": [
+        "https://coconuts.co/bangkok/food-drink/jek-pui-curry-streetside-curry-cart-fans-lining-daily-despite-eat-laps",
+        "https://www.visitthailandtoday.com/restaurants/bangkok/jek-pui",
+        "https://bestdishesat.com/bangkok/best/panang-curry"
+      ],
+      "offerings": [
+        {
+          "item": "green-curry",
+          "evidence": "Musical-chairs curry cart; popular options include yellow crab curry and green chicken curry",
+          "url": "https://coconuts.co/bangkok/food-drink/jek-pui-curry-streetside-curry-cart-fans-lining-daily-despite-eat-laps"
+        },
+        {
+          "item": "panang-curry",
+          "evidence": "Panang pork curry about 40 baht, more depth than the yellow curry",
+          "url": "https://bestdishesat.com/bangkok/best/panang-curry"
+        }
+      ]
+    },
+    {
+      "name": "Chakrabongse Dining",
+      "address": "396/1 Maha Rat Rd, Phra Borom Maha Ratchawang, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Guide Thailand selection"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/chakrabongse-dining",
+        "https://guide.michelin.com/th/en/best-of/the-best-places-for-thai-curry-dishes-in-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "red-curry",
+          "evidence": "Michelin best-of Thai curries: a highlight is kaeng phet pet yang, red curry with roasted duck",
+          "url": "https://guide.michelin.com/th/en/best-of/the-best-places-for-thai-curry-dishes-in-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Cabbages & Condoms",
+      "address": "10 Sukhumvit Soi 12, Khlong Toei, Bangkok 10110",
+      "district": "Khlong Toei",
+      "venueType": "restaurant",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/cabbages-condoms",
+        "https://theculturetrip.com/asia/thailand/articles/10-places-to-get-the-best-thai-curry-in-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "green-curry",
+          "evidence": "Culture Trip best Thai curry in Bangkok: chewy homemade fish balls in a rich green curry at Cabbages & Condoms",
+          "url": "https://theculturetrip.com/asia/thailand/articles/10-places-to-get-the-best-thai-curry-in-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Baan Somtum (Sathorn)",
+      "nameLocal": "บ้านส้มตำ",
+      "address": "9/1 Si Wiang Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Bib Gourmand (per Phuket101 listing)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends",
+        "https://www.phuket101.net/bangkok/baan-somtum-sathorn/"
+      ],
+      "offerings": [
+        {
+          "item": "som-tam",
+          "evidence": "Michelin: more than 30 som tam variations, from about 70 THB",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends"
+        },
+        {
+          "item": "larb",
+          "evidence": "Michelin: larb and namtok around 100 THB",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends"
+        },
+        {
+          "item": "nam-tok-moo",
+          "evidence": "Michelin: larb and namtok around 100 THB; Phuket101: grilled pork neck and Isaan staples",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends"
+        },
+        {
+          "item": "gai-yang",
+          "evidence": "Michelin: grilled chicken at 80 THB",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/baan-somtum-delicious-isan-dishes-that-are-perfect-to-share-with-friends"
+        },
+        {
+          "item": "khao-niao",
+          "evidence": "Phuket101: Isaan staples incl. grilled pork neck, larb and sticky rice",
+          "url": "https://www.phuket101.net/bangkok/baan-somtum-sathorn/"
+        }
+      ]
+    },
+    {
+      "name": "Lay Lao",
+      "address": "65 Soi Phahon Yothin 7, Sam Sen Nai, Phaya Thai, Bangkok 10400",
+      "district": "Phaya Thai",
+      "venueType": "restaurant",
+      "priceRange": "$$",
+      "highlights": [
+        "Michelin Bib Gourmand (2024, 2025)"
+      ],
+      "sources": [
+        "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/lay-lao",
+        "https://joinpearl.co/restaurants/bangkok/lay-lao-phaya-thai"
+      ],
+      "offerings": [
+        {
+          "item": "som-tam",
+          "evidence": "Michelin: 'Som Tam comes to the beach' — Isan dishes with fresh seafood; Luang Phrabang green papaya salad a standout",
+          "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/lay-lao"
+        }
+      ]
+    },
+    {
+      "name": "Kai Yang Sua Yai (Sukhumvit 39)",
+      "nameLocal": "ไก่ย่างเสือใหญ่",
+      "address": "86 Soi Sukhumvit 39, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "restaurant",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/kai-yang-sua-yai-soi-sukhumvit-39",
+        "https://bk.asia-city.com/node/91477"
+      ],
+      "offerings": [
+        {
+          "item": "gai-yang",
+          "evidence": "Kai yang (Isaan grilled chicken) specialist; Time Out lists the Sukhumvit 39 branch",
+          "url": "https://www.timeout.com/bangkok/restaurants/kai-yang-sua-yai-soi-sukhumvit-39"
+        }
+      ]
+    },
+    {
+      "name": "Moo Ping Hea Owen",
+      "nameLocal": "หมูปิ้งเฮียโอเว่น",
+      "address": "Mouth of Convent Rd (off Silom Rd), Si Lom, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "street-stall",
+      "highlights": [],
+      "sources": [
+        "https://timeout.com/bangkok/restaurants/moo-ping-hea-owen"
+      ],
+      "offerings": [
+        {
+          "item": "moo-ping",
+          "evidence": "Time Out: original push cart at the mouth of Convent Road; moo ping glazed with sweet-tangy jaew sauce",
+          "url": "https://timeout.com/bangkok/restaurants/moo-ping-hea-owen"
+        },
+        {
+          "item": "khao-niao",
+          "evidence": "Time Out recommends eating the moo ping with sticky rice",
+          "url": "https://timeout.com/bangkok/restaurants/moo-ping-hea-owen"
+        }
+      ]
+    },
+    {
+      "name": "Pad Thai Goong Sod Nai Sa Nga",
+      "address": "Trok Lung Wat Hua Lamphong (next to Ruamkatanyu Foundation), Bangkok",
+      "district": "Bang Rak",
+      "venueType": "street-stall",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/pad-thai-goong-sod-nai-sa-nga"
+      ],
+      "offerings": [
+        {
+          "item": "pad-thai",
+          "evidence": "Time Out: pad thai goong sod (fresh-prawn pad thai) stall, open daily 18:00-23:30",
+          "url": "https://www.timeout.com/bangkok/restaurants/pad-thai-goong-sod-nai-sa-nga"
+        }
+      ]
+    },
+    {
+      "name": "North",
+      "address": "8 Soi Sukhumvit 33, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "restaurant",
+      "highlights": [
+        "Michelin Guide Thailand selection"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/north",
+        "https://www.timeout.com/bangkok/restaurants/north-restaurant",
+        "https://guide.michelin.com/en/best-of/the-best-places-for-khao-soi-in-thailand"
+      ],
+      "offerings": [
+        {
+          "item": "khao-soi",
+          "evidence": "Michelin highlights the flavourful khao soi; Time Out: Yunnan-influenced khao soi with black cardamom",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/north"
+        },
+        {
+          "item": "kaeng-hang-le",
+          "evidence": "Time Out: khan toke set for two elevated with wagyu hang le curry",
+          "url": "https://www.timeout.com/bangkok/restaurants/north-restaurant"
+        }
+      ]
+    },
+    {
+      "name": "Gedhawa",
+      "nameLocal": "เกดถะหวา",
+      "address": "78/2 Taweewan Place, Sukhumvit Soi 33, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "restaurant",
+      "highlights": [],
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/gedhawa",
+        "https://bk.asia-city.com/node/2978",
+        "https://coconuts.co/bangkok/food-drink/khao-soi-soul-home-style-thai-cuisine-gedhawa"
+      ],
+      "offerings": [
+        {
+          "item": "khao-soi",
+          "evidence": "Coconuts: 'Khao Soi for the Soul' — home-style northern Thai cuisine at Gedhawa",
+          "url": "https://coconuts.co/bangkok/food-drink/khao-soi-soul-home-style-thai-cuisine-gedhawa"
+        },
+        {
+          "item": "sai-ua",
+          "evidence": "Coconuts: Lanna hors d'oeuvres platter with nam prik noom, nam prik ong, pork rinds and sai aua sausages",
+          "url": "https://coconuts.co/bangkok/food-drink/taste-chiang-mai-authentic-lanna-dishes-offer-gedhawa"
+        },
+        {
+          "item": "nam-prik-noom",
+          "evidence": "Coconuts: platter of the two iconic chili pastes nam prik noom and nam prik ong; Time Out praises the green chili dip",
+          "url": "https://coconuts.co/bangkok/food-drink/taste-chiang-mai-authentic-lanna-dishes-offer-gedhawa"
+        },
+        {
+          "item": "kaeng-hang-le",
+          "evidence": "Time Out: one of the best hang le curries we've ever had",
+          "url": "https://www.timeout.com/bangkok/restaurants/gedhawa"
+        }
+      ]
+    },
+    {
+      "name": "Le Du",
+      "address": "399/3 Silom Soi 7, Si Lom, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "restaurant",
+      "priceRange": "$$$$",
+      "highlights": [
+        "Michelin-starred"
+      ],
+      "sources": [
+        "https://tablejourney.com/thailand/bangkok/restaurants/le-du/",
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/le-du"
+      ],
+      "offerings": [
+        {
+          "item": "khao-kluk-kapi",
+          "evidence": "Tablejourney names khao kluk kapi (river prawn with turmeric rice) among Le Du's signature dishes",
+          "url": "https://tablejourney.com/thailand/bangkok/restaurants/le-du/"
+        }
+      ]
+    },
+    {
+      "name": "Pa Lek-Pa Yai Mango Sticky Rice",
+      "nameLocal": "ข้าวเหนียวมะม่วงป้าเล็ก-ป้าใหญ่",
+      "address": "164 Santiphap Rd, Pom Prap Sattru Phai, Bangkok 10100",
+      "district": "Pom Prap Sattru Phai",
+      "venueType": "cafe-dessert",
+      "highlights": [
+        "Established 1940"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pa_Lek-Pa_Yai_mango_sticky_rice"
+      ],
+      "offerings": [
+        {
+          "item": "mango-sticky-rice",
+          "evidence": "Wikipedia: Thai dessert shop known for its mango sticky rice (Nam Dok Mai mangoes, Chiang Rai sticky rice)",
+          "url": "https://en.wikipedia.org/wiki/Pa_Lek-Pa_Yai_mango_sticky_rice"
+        },
+        {
+          "item": "khao-niao",
+          "evidence": "Wikipedia: sticky rice steamed daily by the owner to the traditional recipe",
+          "url": "https://en.wikipedia.org/wiki/Pa_Lek-Pa_Yai_mango_sticky_rice"
+        }
+      ]
+    },
+    {
+      "name": "Ji Jong Hwo",
+      "nameLocal": "จีจ้งหว่อ ภัตตาคาร",
+      "address": "872 Phiraphong Rd, Wang Burapha Phirom, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "restaurant",
+      "highlights": [
+        "Open since 1950"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ji_Jong_Hwo"
+      ],
+      "offerings": [
+        {
+          "item": "rad-na",
+          "evidence": "Wikipedia: popular dishes include beef rad na",
+          "url": "https://en.wikipedia.org/wiki/Ji_Jong_Hwo"
+        },
+        {
+          "item": "khao-pad",
+          "evidence": "Wikipedia: roasted red pork (char siu) fried rice is a popular dish",
+          "url": "https://en.wikipedia.org/wiki/Ji_Jong_Hwo"
+        },
+        {
+          "item": "pad-kra-pao",
+          "evidence": "Wikipedia infobox lists phat kaphrao among its food types",
+          "url": "https://en.wikipedia.org/wiki/Ji_Jong_Hwo"
+        }
+      ]
+    },
+    {
+      "name": "Mit Ko Yuan",
+      "nameLocal": "มิตรโกหย่วน",
+      "address": "Dinso Rd, opposite Bangkok City Hall (near the Giant Swing), Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "restaurant",
+      "highlights": [
+        "In operation for over 80 years"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mit_Ko_Yuan"
+      ],
+      "offerings": [
+        {
+          "item": "tom-yum-goong",
+          "evidence": "Wikipedia: signature dishes include tom yum goong",
+          "url": "https://en.wikipedia.org/wiki/Mit_Ko_Yuan"
+        },
+        {
+          "item": "khao-pad",
+          "evidence": "Wikipedia: khao phat rot fai, a rare Thai-style fried rice with a reddish sauce",
+          "url": "https://en.wikipedia.org/wiki/Mit_Ko_Yuan"
+        }
+      ]
+    }
+  ]
+}

@@ -312,15 +312,19 @@ test("D129: ingredients, taste profile and dietary sit in one card", async ({ pa
   for (const id of ["dish-ingredients", "dish-taste", "dish-dietary"]) await expect(card.getByTestId(id)).toBeVisible();
 });
 
-test("D130: Settings lists countries & cities — Ho Chi Minh City active; Kuala Lumpur and Bangkok coming soon", async ({ page }) => {
+test("D130/D179: Settings lists countries & cities — Ho Chi Minh City current; Bangkok and Kuala Lumpur selectable", async ({ page }) => {
   await page.goto("/settings/");
   await expect(page.getByTestId("destination-vn-hcmc")).toContainText("Ho Chi Minh City");
   await expect(page.getByTestId("destination-vn-hcmc")).toContainText("Active");
+  await expect(page.getByTestId("destination-vn-hcmc")).toHaveAttribute("aria-pressed", "true");
   for (const c of ["VN", "MY", "TH"]) await expect(page.getByTestId(`flag-${c}`).locator(`svg[data-flag="${c}"]`)).toBeVisible();
   for (const id of ["my-kl", "th-bkk"]) {
-    await expect(page.getByTestId(`destination-${id}`)).toHaveAttribute("aria-disabled", "true");
-    await expect(page.getByTestId(`destination-${id}`)).toContainText("Coming soon");
+    await expect(page.getByTestId(`destination-${id}`)).toHaveAttribute("aria-pressed", "false");
+    await expect(page.getByTestId(`destination-${id}`)).toBeEnabled();
   }
+  await page.getByTestId("destination-th-bkk").click();
+  await expect(page.getByTestId("destination-th-bkk")).toHaveAttribute("aria-pressed", "true");
+  await expect(page.getByTestId("destination-vn-hcmc")).toHaveAttribute("aria-pressed", "false");
 });
 
 test("D132: Food Map markers show the dish photo when there is one, else our illustration", async ({ page }) => {

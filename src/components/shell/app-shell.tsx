@@ -1,4 +1,5 @@
 "use client";
+import { CountrySwitch } from "./country-switch";
 import Link from "next/link";
 import { NearMeEntry } from "./entry-points";
 import { useEffect } from "react";
@@ -35,7 +36,7 @@ const isActive = (path: string, href: string, base: string) =>
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const path = usePathname() ?? "/";
-  const { t, locale } = useT();
+  const { t, locale, here } = useT();
   const stored = useUser((s) => s.experience);
   const mod = moduleForPath(path);
   // A module's own URLs decide the module (deep links); Food's URLs mean Food; shared pages (Saved, Settings,
@@ -68,7 +69,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <Link href={exp.routes.map} className="flex shrink-0 items-baseline gap-2 whitespace-nowrap" aria-label="K's Experience home">
             <Wordmark />
             <span className="hidden rounded-full bg-sage-soft px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-forest whitespace-nowrap sm:inline lg:hidden min-[1680px]:inline">
-              {loc(exp.name, locale)}
+              {here(loc(exp.name, locale))}
             </span>
           </Link>
           <nav className="ml-2 hidden items-center gap-0.5 lg:flex xl:ml-6 xl:gap-1" aria-label="Main">
@@ -96,6 +97,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             })}
           </nav>
           <div className="ml-auto flex items-center gap-1">
+            {exp.id === "food" && <CountrySwitch />}
             <div className="flex h-8 items-center rounded-full border border-line p-0.5 text-xs font-semibold" role="group" aria-label="Language" data-testid="lang-toggle">
               {(["en", "vi"] as const).map((l) => (
                 <button

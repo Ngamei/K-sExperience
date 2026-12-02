@@ -47,6 +47,6 @@ export function NearMeEntry({ className, compact }: { className?: string; compac
 
 /** Shown on the lunch shortlist: the way back to the Atlas. */
 export function AtlasEntry({ className }: { className?: string }) {
-  const { locale: l } = useT();
-  return <EntryLink href="/" icon={<MapIcon className="size-4" />} title={COPY.atlas[l]} sub={COPY.atlasSub[l]} testid="entry-atlas" className={className} />;
+  const { locale: l, here } = useT();
+  return <EntryLink href="/" icon={<MapIcon className="size-4" />} title={COPY.atlas[l]} sub={here(COPY.atlasSub[l])} testid="entry-atlas" className={className} />;
 }

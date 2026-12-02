@@ -1,0 +1,1397 @@
+{
+  "metadata": {
+    "source": "geoBoundaries gbOpen THA ADM1 (OpenStreetMap, Wambacher, boundaryYear 2017, build Dec 12, 2023)",
+    "sourceUrl": "https://github.com/wmgeolab/geoBoundaries/tree/main/releaseData/gbOpen/THA/ADM1",
+    "license": "Open Data Commons Open Database License 1.0",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "provinces": [
+    {
+      "id": "th-amnat-charoen",
+      "nameVi": "Amnat Charoen",
+      "nameEn": "Amnat Charoen",
+      "iso": "TH-37",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        104.7421,
+        15.9147
+      ],
+      "bbox": [
+        104.4241,
+        15.5502,
+        105.06,
+        16.2793
+      ]
+    },
+    {
+      "id": "th-ang-thong",
+      "nameVi": "Ang Thong",
+      "nameEn": "Ang Thong",
+      "iso": "TH-15",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.3484,
+        14.6276
+      ],
+      "bbox": [
+        100.195,
+        14.4381,
+        100.5181,
+        14.7992
+      ]
+    },
+    {
+      "id": "th-bangkok",
+      "nameVi": "Bangkok",
+      "nameEn": "Bangkok",
+      "iso": "TH-10",
+      "regionId": "th-central",
+      "kind": "city",
+      "labelPoint": [
+        100.6484,
+        13.8051
+      ],
+      "bbox": [
+        100.3279,
+        13.4934,
+        100.9384,
+        13.9552
+      ]
+    },
+    {
+      "id": "th-bueng-kan",
+      "nameVi": "Bueng Kan",
+      "nameEn": "Bueng Kan",
+      "iso": "TH-38",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        103.9045,
+        18.0899
+      ],
+      "bbox": [
+        103.2433,
+        17.7653,
+        104.1879,
+        18.4486
+      ]
+    },
+    {
+      "id": "th-buri-ram",
+      "nameVi": "Buri Ram",
+      "nameEn": "Buri Ram",
+      "iso": "TH-31",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        102.8635,
+        14.6289
+      ],
+      "bbox": [
+        102.4355,
+        14.1317,
+        103.5054,
+        15.7892
+      ]
+    },
+    {
+      "id": "th-chachoengsao",
+      "nameVi": "Chachoengsao",
+      "nameEn": "Chachoengsao",
+      "iso": "TH-24",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        101.7114,
+        13.5137
+      ],
+      "bbox": [
+        100.849,
+        13.1716,
+        101.9989,
+        13.9766
+      ]
+    },
+    {
+      "id": "th-chai-nat",
+      "nameVi": "Chai Nat",
+      "nameEn": "Chai Nat",
+      "iso": "TH-18",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        99.983,
+        15.1124
+      ],
+      "bbox": [
+        99.7161,
+        14.9072,
+        100.3091,
+        15.4203
+      ]
+    },
+    {
+      "id": "th-chaiyaphum",
+      "nameVi": "Chaiyaphum",
+      "nameEn": "Chaiyaphum",
+      "iso": "TH-36",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        101.8227,
+        16.1083
+      ],
+      "bbox": [
+        101.3002,
+        15.2133,
+        102.4614,
+        16.705
+      ]
+    },
+    {
+      "id": "th-chanthaburi",
+      "nameVi": "Chanthaburi",
+      "nameEn": "Chanthaburi",
+      "iso": "TH-22",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        102.153,
+        12.8686
+      ],
+      "bbox": [
+        101.685,
+        12.297,
+        102.5359,
+        13.3362
+      ]
+    },
+    {
+      "id": "th-chiang-mai",
+      "nameVi": "Chiang Mai",
+      "nameEn": "Chiang Mai",
+      "iso": "TH-50",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        98.9496,
+        19.3503
+      ],
+      "bbox": [
+        98.0808,
+        17.2483,
+        99.5917,
+        20.1476
+      ]
+    },
+    {
+      "id": "th-chiang-rai",
+      "nameVi": "Chiang Rai",
+      "nameEn": "Chiang Rai",
+      "iso": "TH-57",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        99.9521,
+        19.9155
+      ],
+      "bbox": [
+        99.2597,
+        19,
+        100.5785,
+        20.4648
+      ]
+    },
+    {
+      "id": "th-chon-buri",
+      "nameVi": "Chon Buri",
+      "nameEn": "Chon Buri",
+      "iso": "TH-20",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        101.2096,
+        13.292
+      ],
+      "bbox": [
+        100.663,
+        12.5082,
+        101.7178,
+        13.5908
+      ]
+    },
+    {
+      "id": "th-chumphon",
+      "nameVi": "Chumphon",
+      "nameEn": "Chumphon",
+      "iso": "TH-86",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        99.1412,
+        10.7095
+      ],
+      "bbox": [
+        98.6287,
+        9.6011,
+        99.52,
+        11.0313
+      ]
+    },
+    {
+      "id": "th-kalasin",
+      "nameVi": "Kalasin",
+      "nameEn": "Kalasin",
+      "iso": "TH-46",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        103.5096,
+        16.5753
+      ],
+      "bbox": [
+        103.113,
+        16.1867,
+        104.2461,
+        17.1011
+      ]
+    },
+    {
+      "id": "th-kamphaeng-phet",
+      "nameVi": "Kamphaeng Phet",
+      "nameEn": "Kamphaeng Phet",
+      "iso": "TH-62",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        99.5612,
+        16.308
+      ],
+      "bbox": [
+        98.9844,
+        15.7825,
+        100.0331,
+        16.8889
+      ]
+    },
+    {
+      "id": "th-kanchanaburi",
+      "nameVi": "Kanchanaburi",
+      "nameEn": "Kanchanaburi",
+      "iso": "TH-71",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        98.9087,
+        14.6462
+      ],
+      "bbox": [
+        98.1817,
+        13.7261,
+        99.8922,
+        15.663
+      ]
+    },
+    {
+      "id": "th-khon-kaen",
+      "nameVi": "Khon Kaen",
+      "nameEn": "Khon Kaen",
+      "iso": "TH-40",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        102.689,
+        16.5304
+      ],
+      "bbox": [
+        101.7499,
+        15.6206,
+        103.1947,
+        17.0764
+      ]
+    },
+    {
+      "id": "th-krabi",
+      "nameVi": "Krabi",
+      "nameEn": "Krabi",
+      "iso": "TH-81",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        99.1125,
+        8.1408
+      ],
+      "bbox": [
+        98.6245,
+        7.3997,
+        99.3475,
+        8.675
+      ]
+    },
+    {
+      "id": "th-lampang",
+      "nameVi": "Lampang",
+      "nameEn": "Lampang",
+      "iso": "TH-52",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        99.7206,
+        18.6438
+      ],
+      "bbox": [
+        98.8795,
+        17.2019,
+        100.1255,
+        19.5089
+      ]
+    },
+    {
+      "id": "th-lamphun",
+      "nameVi": "Lamphun",
+      "nameEn": "Lamphun",
+      "iso": "TH-51",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        99.0238,
+        18.4184
+      ],
+      "bbox": [
+        98.6676,
+        17.4238,
+        99.3153,
+        18.7072
+      ]
+    },
+    {
+      "id": "th-loei",
+      "nameVi": "Loei",
+      "nameEn": "Loei",
+      "iso": "TH-42",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        101.645,
+        17.414
+      ],
+      "bbox": [
+        100.8817,
+        16.7544,
+        102.1539,
+        18.2203
+      ]
+    },
+    {
+      "id": "th-lop-buri",
+      "nameVi": "Lop Buri",
+      "nameEn": "Lop Buri",
+      "iso": "TH-16",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.8968,
+        15.1398
+      ],
+      "bbox": [
+        100.4327,
+        14.6558,
+        101.4098,
+        15.4975
+      ]
+    },
+    {
+      "id": "th-mae-hong-son",
+      "nameVi": "Mae Hong Son",
+      "nameEn": "Mae Hong Son",
+      "iso": "TH-58",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        98.3274,
+        19.421
+      ],
+      "bbox": [
+        97.3438,
+        17.5668,
+        98.6553,
+        19.8143
+      ]
+    },
+    {
+      "id": "th-maha-sarakham",
+      "nameVi": "Maha Sarakham",
+      "nameEn": "Maha Sarakham",
+      "iso": "TH-44",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        103.1963,
+        15.9937
+      ],
+      "bbox": [
+        102.8483,
+        15.4059,
+        103.5111,
+        16.6434
+      ]
+    },
+    {
+      "id": "th-mukdahan",
+      "nameVi": "Mukdahan",
+      "nameEn": "Mukdahan",
+      "iso": "TH-49",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        104.5023,
+        16.6152
+      ],
+      "bbox": [
+        104.0722,
+        16.1897,
+        104.9777,
+        16.8989
+      ]
+    },
+    {
+      "id": "th-nakhon-nayok",
+      "nameVi": "Nakhon Nayok",
+      "nameEn": "Nakhon Nayok",
+      "iso": "TH-26",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        101.0942,
+        14.1656
+      ],
+      "bbox": [
+        100.9136,
+        13.9612,
+        101.5155,
+        14.5061
+      ]
+    },
+    {
+      "id": "th-nakhon-pathom",
+      "nameVi": "Nakhon Pathom",
+      "nameEn": "Nakhon Pathom",
+      "iso": "TH-73",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.0988,
+        13.9795
+      ],
+      "bbox": [
+        99.8069,
+        13.6491,
+        100.3376,
+        14.1778
+      ]
+    },
+    {
+      "id": "th-nakhon-phanom",
+      "nameVi": "Nakhon Phanom",
+      "nameEn": "Nakhon Phanom",
+      "iso": "TH-48",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        104.2529,
+        17.598
+      ],
+      "bbox": [
+        103.9864,
+        16.8054,
+        104.8066,
+        18.0248
+      ]
+    },
+    {
+      "id": "th-nakhon-ratchasima",
+      "nameVi": "Nakhon Ratchasima",
+      "nameEn": "Nakhon Ratchasima",
+      "iso": "TH-30",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        101.9647,
+        14.9046
+      ],
+      "bbox": [
+        101.185,
+        14.0867,
+        103.0196,
+        15.8086
+      ]
+    },
+    {
+      "id": "th-nakhon-sawan",
+      "nameVi": "Nakhon Sawan",
+      "nameEn": "Nakhon Sawan",
+      "iso": "TH-60",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        100.3982,
+        15.6033
+      ],
+      "bbox": [
+        99.088,
+        15.0603,
+        100.835,
+        16.3381
+      ]
+    },
+    {
+      "id": "th-nakhon-si-thammarat",
+      "nameVi": "Nakhon Si Thammarat",
+      "nameEn": "Nakhon Si Thammarat",
+      "iso": "TH-80",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        99.6783,
+        8.3338
+      ],
+      "bbox": [
+        99.2397,
+        7.8011,
+        100.3361,
+        9.3231
+      ]
+    },
+    {
+      "id": "th-nan",
+      "nameVi": "Nan",
+      "nameEn": "Nan",
+      "iso": "TH-55",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        100.8465,
+        18.7828
+      ],
+      "bbox": [
+        100.3359,
+        18.0125,
+        101.3572,
+        19.6341
+      ]
+    },
+    {
+      "id": "th-narathiwat",
+      "nameVi": "Narathiwat",
+      "nameEn": "Narathiwat",
+      "iso": "TH-96",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        101.7362,
+        6.1621
+      ],
+      "bbox": [
+        101.3791,
+        5.7329,
+        102.0933,
+        6.6365
+      ]
+    },
+    {
+      "id": "th-nong-bua-lamphu",
+      "nameVi": "Nong Bua Lamphu",
+      "nameEn": "Nong Bua Lamphu",
+      "iso": "TH-39",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        102.2238,
+        17.2664
+      ],
+      "bbox": [
+        101.945,
+        16.7597,
+        102.6884,
+        17.6809
+      ]
+    },
+    {
+      "id": "th-nong-khai",
+      "nameVi": "Nong Khai",
+      "nameEn": "Nong Khai",
+      "iso": "TH-43",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        103.2068,
+        18.0009
+      ],
+      "bbox": [
+        102.0583,
+        17.5908,
+        103.4094,
+        18.304
+      ]
+    },
+    {
+      "id": "th-nonthaburi",
+      "nameVi": "Nonthaburi",
+      "nameEn": "Nonthaburi",
+      "iso": "TH-12",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.3921,
+        13.8947
+      ],
+      "bbox": [
+        100.2624,
+        13.7892,
+        100.5676,
+        14.1408
+      ]
+    },
+    {
+      "id": "th-pathum-thani",
+      "nameVi": "Pathum Thani",
+      "nameEn": "Pathum Thani",
+      "iso": "TH-13",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.7504,
+        14.0602
+      ],
+      "bbox": [
+        100.3316,
+        13.9163,
+        100.9521,
+        14.276
+      ]
+    },
+    {
+      "id": "th-pattani",
+      "nameVi": "Pattani",
+      "nameEn": "Pattani",
+      "iso": "TH-94",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        101.4332,
+        6.7368
+      ],
+      "bbox": [
+        101.0361,
+        6.5419,
+        101.7266,
+        6.9521
+      ]
+    },
+    {
+      "id": "th-phang-nga",
+      "nameVi": "Phang Nga",
+      "nameEn": "Phang Nga",
+      "iso": "TH-82",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        98.4084,
+        8.5266
+      ],
+      "bbox": [
+        97.6374,
+        7.8876,
+        98.7133,
+        9.4636
+      ]
+    },
+    {
+      "id": "th-phatthalung",
+      "nameVi": "Phatthalung",
+      "nameEn": "Phatthalung",
+      "iso": "TH-93",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        100.0351,
+        7.58
+      ],
+      "bbox": [
+        99.7442,
+        7.0916,
+        100.4286,
+        7.9056
+      ]
+    },
+    {
+      "id": "th-phayao",
+      "nameVi": "Phayao",
+      "nameEn": "Phayao",
+      "iso": "TH-56",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        100.1844,
+        19.1549
+      ],
+      "bbox": [
+        99.6872,
+        18.8066,
+        100.6342,
+        19.7355
+      ]
+    },
+    {
+      "id": "th-phetchabun",
+      "nameVi": "Phetchabun",
+      "nameEn": "Phetchabun",
+      "iso": "TH-67",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        101.0072,
+        16.2096
+      ],
+      "bbox": [
+        100.6272,
+        15.302,
+        101.7964,
+        17.1172
+      ]
+    },
+    {
+      "id": "th-phetchaburi",
+      "nameVi": "Phetchaburi",
+      "nameEn": "Phetchaburi",
+      "iso": "TH-76",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        99.6279,
+        12.8786
+      ],
+      "bbox": [
+        99.0994,
+        12.5425,
+        100.1061,
+        13.3333
+      ]
+    },
+    {
+      "id": "th-phichit",
+      "nameVi": "Phichit",
+      "nameEn": "Phichit",
+      "iso": "TH-66",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        100.3546,
+        16.2365
+      ],
+      "bbox": [
+        99.9761,
+        15.9089,
+        100.773,
+        16.5987
+      ]
+    },
+    {
+      "id": "th-phitsanulok",
+      "nameVi": "Phitsanulok",
+      "nameEn": "Phitsanulok",
+      "iso": "TH-65",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        100.5508,
+        16.9776
+      ],
+      "bbox": [
+        99.8853,
+        16.3471,
+        101.0953,
+        17.7481
+      ]
+    },
+    {
+      "id": "th-phra-nakhon-si-ayutthaya",
+      "nameVi": "Phra Nakhon Si Ayutthaya",
+      "nameEn": "Phra Nakhon Si Ayutthaya",
+      "iso": "TH-14",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.5823,
+        14.3112
+      ],
+      "bbox": [
+        100.221,
+        14.1094,
+        100.8231,
+        14.6858
+      ]
+    },
+    {
+      "id": "th-phrae",
+      "nameVi": "Phrae",
+      "nameEn": "Phrae",
+      "iso": "TH-54",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        100.1418,
+        18.1976
+      ],
+      "bbox": [
+        99.3103,
+        17.6764,
+        100.5422,
+        18.8346
+      ]
+    },
+    {
+      "id": "th-phuket",
+      "nameVi": "Phuket",
+      "nameEn": "Phuket",
+      "iso": "TH-83",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        98.351,
+        8.0343
+      ],
+      "bbox": [
+        98.258,
+        7.4887,
+        98.4727,
+        8.2003
+      ]
+    },
+    {
+      "id": "th-prachin-buri",
+      "nameVi": "Prachin Buri",
+      "nameEn": "Prachin Buri",
+      "iso": "TH-25",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        101.6755,
+        14.0655
+      ],
+      "bbox": [
+        101.1327,
+        13.5814,
+        102.1197,
+        14.4617
+      ]
+    },
+    {
+      "id": "th-prachuap-khiri-khan",
+      "nameVi": "Prachuap Khiri Khan",
+      "nameEn": "Prachuap Khiri Khan",
+      "iso": "TH-77",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        99.7351,
+        12.3406
+      ],
+      "bbox": [
+        99.1434,
+        10.9536,
+        100.02,
+        12.6348
+      ]
+    },
+    {
+      "id": "th-ranong",
+      "nameVi": "Ranong",
+      "nameEn": "Ranong",
+      "iso": "TH-85",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        98.5824,
+        9.5285
+      ],
+      "bbox": [
+        98.3791,
+        9.3061,
+        98.9783,
+        10.7886
+      ]
+    },
+    {
+      "id": "th-ratchaburi",
+      "nameVi": "Ratchaburi",
+      "nameEn": "Ratchaburi",
+      "iso": "TH-70",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        99.4837,
+        13.4828
+      ],
+      "bbox": [
+        99.1636,
+        13.1417,
+        100.0783,
+        13.9444
+      ]
+    },
+    {
+      "id": "th-rayong",
+      "nameVi": "Rayong",
+      "nameEn": "Rayong",
+      "iso": "TH-21",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        101.5555,
+        12.8544
+      ],
+      "bbox": [
+        100.9842,
+        12.5217,
+        101.8306,
+        13.1542
+      ]
+    },
+    {
+      "id": "th-roi-et",
+      "nameVi": "Roi Et",
+      "nameEn": "Roi Et",
+      "iso": "TH-45",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        103.7195,
+        15.7242
+      ],
+      "bbox": [
+        103.2953,
+        15.4034,
+        104.3559,
+        16.4728
+      ]
+    },
+    {
+      "id": "th-sa-kaeo",
+      "nameVi": "Sa Kaeo",
+      "nameEn": "Sa Kaeo",
+      "iso": "TH-27",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        102.3427,
+        13.8532
+      ],
+      "bbox": [
+        101.9439,
+        13.1578,
+        102.941,
+        14.1881
+      ]
+    },
+    {
+      "id": "th-sakon-nakhon",
+      "nameVi": "Sakon Nakhon",
+      "nameEn": "Sakon Nakhon",
+      "iso": "TH-47",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        103.6952,
+        17.4848
+      ],
+      "bbox": [
+        103.2455,
+        16.7761,
+        104.4447,
+        18.0647
+      ]
+    },
+    {
+      "id": "th-samut-prakan",
+      "nameVi": "Samut Prakan",
+      "nameEn": "Samut Prakan",
+      "iso": "TH-11",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.7952,
+        13.6048
+      ],
+      "bbox": [
+        100.4448,
+        13.4791,
+        100.9639,
+        13.7185
+      ]
+    },
+    {
+      "id": "th-samut-sakhon",
+      "nameVi": "Samut Sakhon",
+      "nameEn": "Samut Sakhon",
+      "iso": "TH-74",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.1889,
+        13.5673
+      ],
+      "bbox": [
+        100.0347,
+        13.4282,
+        100.4203,
+        13.7211
+      ]
+    },
+    {
+      "id": "th-samut-songkhram",
+      "nameVi": "Samut Songkhram",
+      "nameEn": "Samut Songkhram",
+      "iso": "TH-75",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        99.9653,
+        13.4089
+      ],
+      "bbox": [
+        99.8542,
+        13.2367,
+        100.0881,
+        13.5122
+      ]
+    },
+    {
+      "id": "th-saraburi",
+      "nameVi": "Saraburi",
+      "nameEn": "Saraburi",
+      "iso": "TH-19",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.969,
+        14.5649
+      ],
+      "bbox": [
+        100.5711,
+        14.2434,
+        101.4553,
+        15
+      ]
+    },
+    {
+      "id": "th-satun",
+      "nameVi": "Satun",
+      "nameEn": "Satun",
+      "iso": "TH-91",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        99.9312,
+        6.9114
+      ],
+      "bbox": [
+        99.1538,
+        6.4227,
+        100.2203,
+        7.1467
+      ]
+    },
+    {
+      "id": "th-si-sa-ket",
+      "nameVi": "Si Sa Ket",
+      "nameEn": "Si Sa Ket",
+      "iso": "TH-33",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        104.4162,
+        14.7387
+      ],
+      "bbox": [
+        103.915,
+        14.3411,
+        104.9175,
+        15.5645
+      ]
+    },
+    {
+      "id": "th-sing-buri",
+      "nameVi": "Sing Buri",
+      "nameEn": "Sing Buri",
+      "iso": "TH-17",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.3425,
+        14.8908
+      ],
+      "bbox": [
+        100.1914,
+        14.7248,
+        100.4936,
+        15.1675
+      ]
+    },
+    {
+      "id": "th-songkhla",
+      "nameVi": "Songkhla",
+      "nameEn": "Songkhla",
+      "iso": "TH-90",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        100.5698,
+        6.7835
+      ],
+      "bbox": [
+        100.0305,
+        6.2894,
+        101.1091,
+        7.9362
+      ]
+    },
+    {
+      "id": "th-sukhothai",
+      "nameVi": "Sukhothai",
+      "nameEn": "Sukhothai",
+      "iso": "TH-64",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        99.7428,
+        17.3938
+      ],
+      "bbox": [
+        99.2669,
+        16.688,
+        100.1322,
+        17.8172
+      ]
+    },
+    {
+      "id": "th-suphan-buri",
+      "nameVi": "Suphan Buri",
+      "nameEn": "Suphan Buri",
+      "iso": "TH-72",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        100.0566,
+        14.3649
+      ],
+      "bbox": [
+        99.2726,
+        14.0603,
+        100.2841,
+        15.0758
+      ]
+    },
+    {
+      "id": "th-surat-thani",
+      "nameVi": "Surat Thani",
+      "nameEn": "Surat Thani",
+      "iso": "TH-84",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        98.9201,
+        9.0149
+      ],
+      "bbox": [
+        98.4533,
+        8.3089,
+        100.0904,
+        10.1269
+      ]
+    },
+    {
+      "id": "th-surin",
+      "nameVi": "Surin",
+      "nameEn": "Surin",
+      "iso": "TH-32",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        103.6341,
+        14.7337
+      ],
+      "bbox": [
+        103.0896,
+        14.3302,
+        104.0797,
+        15.4829
+      ]
+    },
+    {
+      "id": "th-tak",
+      "nameVi": "Tak",
+      "nameEn": "Tak",
+      "iso": "TH-63",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        98.8792,
+        17.0449
+      ],
+      "bbox": [
+        97.91,
+        15.1808,
+        99.3458,
+        17.7519
+      ]
+    },
+    {
+      "id": "th-trang",
+      "nameVi": "Trang",
+      "nameEn": "Trang",
+      "iso": "TH-92",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        99.5582,
+        7.5713
+      ],
+      "bbox": [
+        99.2327,
+        7.0556,
+        100.0464,
+        7.9933
+      ]
+    },
+    {
+      "id": "th-trat",
+      "nameVi": "Trat",
+      "nameEn": "Trat",
+      "iso": "TH-23",
+      "regionId": "th-central",
+      "kind": "province",
+      "labelPoint": [
+        102.553,
+        12.3935
+      ],
+      "bbox": [
+        102.2496,
+        11.5615,
+        102.9142,
+        12.7513
+      ]
+    },
+    {
+      "id": "th-ubon-ratchathani",
+      "nameVi": "Ubon Ratchathani",
+      "nameEn": "Ubon Ratchathani",
+      "iso": "TH-34",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        105.1043,
+        15.2481
+      ],
+      "bbox": [
+        104.3839,
+        14.2096,
+        105.6368,
+        16.0979
+      ]
+    },
+    {
+      "id": "th-udon-thani",
+      "nameVi": "Udon Thani",
+      "nameEn": "Udon Thani",
+      "iso": "TH-41",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        102.9221,
+        17.3301
+      ],
+      "bbox": [
+        102.0219,
+        16.8247,
+        103.6586,
+        18.0882
+      ]
+    },
+    {
+      "id": "th-uthai-thani",
+      "nameVi": "Uthai Thani",
+      "nameEn": "Uthai Thani",
+      "iso": "TH-61",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        99.3386,
+        15.3392
+      ],
+      "bbox": [
+        98.9853,
+        14.9379,
+        100.0723,
+        15.7828
+      ]
+    },
+    {
+      "id": "th-uttaradit",
+      "nameVi": "Uttaradit",
+      "nameEn": "Uttaradit",
+      "iso": "TH-53",
+      "regionId": "th-north",
+      "kind": "province",
+      "labelPoint": [
+        100.2529,
+        17.619
+      ],
+      "bbox": [
+        99.8964,
+        17.1617,
+        101.1927,
+        18.3813
+      ]
+    },
+    {
+      "id": "th-yala",
+      "nameVi": "Yala",
+      "nameEn": "Yala",
+      "iso": "TH-95",
+      "regionId": "th-south",
+      "kind": "province",
+      "labelPoint": [
+        101.2063,
+        6.4132
+      ],
+      "bbox": [
+        100.8347,
+        5.6129,
+        101.6169,
+        6.68
+      ]
+    },
+    {
+      "id": "th-yasothon",
+      "nameVi": "Yasothon",
+      "nameEn": "Yasothon",
+      "iso": "TH-35",
+      "regionId": "th-northeast",
+      "kind": "province",
+      "labelPoint": [
+        104.3033,
+        16.0006
+      ],
+      "bbox": [
+        103.9976,
+        15.2847,
+        104.8128,
+        16.3453
+      ]
+    }
+  ],
+  "archipelagos": []
+}

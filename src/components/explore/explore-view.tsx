@@ -15,6 +15,8 @@ import { ActiveChips, CategoryChips, FilterPanel, RegionChips, SearchBox } from 
 import { useFilteredDishes } from "@/components/food/use-filtered";
 import { statusOf } from "@/lib/food/availability";
 import type { MapFocus } from "./vietnam-map";
+import { getDestination } from "@/lib/places/destinations";
+import { useUser } from "@/lib/store/user";
 
 const VietnamMap = dynamic(() => import("./vietnam-map").then((m) => m.VietnamMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
@@ -33,7 +35,8 @@ export function ExploreView() {
   const set = useFilters((s) => s.set);
   // D133: decided once, at first render, whether this visit opens on the default region.
   const [openOnDefault] = useState(() => {
-    if (defaultRegionApplied) return false;
+    // D179 — Thailand and Malaysia open on the whole country.
+    if (defaultRegionApplied || getDestination(useUser.getState().destination).cc !== "vn") return false;
     defaultRegionApplied = true;
     const f = useFilters.getState().filters;
     return !f.query && !f.regions.length && !f.provinces.length && !f.categories.length && !f.dishTypes.length && !f.ingredient;
@@ -59,7 +62,7 @@ export function ExploreView() {
   const dish = selectedDish ? dishById.get(selectedDish) : null;
 
   const heading = (() => {
-    if (province) return { title: province.nameVi, sub: `${regionById.get(province.regionId)?.nameVi} · ${province.current.id !== province.id || province.current.nameVi !== province.nameVi ? t("explore.now", { name: province.current.nameVi }) : province.current.nameVi}` };
+    if (province) return { title: province.nameVi, sub: `${regionById.get(province.regionId)?.nameVi} · ${!province.current ? province.nameEn : province.current.id !== province.id || province.current.nameVi !== province.nameVi ? t("explore.now", { name: province.current.nameVi }) : province.current.nameVi}` };
     if (region) return { title: region.nameVi, sub: locale === "vi" ? region.blurbVi : `${region.nameEn} — ${region.blurbEn}` };
     return { title: t("explore.title"), sub: t("explore.subtitle") };
   })();

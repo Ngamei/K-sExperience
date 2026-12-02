@@ -5,6 +5,7 @@ import type { Locale } from "../i18n/dict";
 import { DEV_DATA } from "../env";
 import { DEFAULT_PREFERENCES, type Preferences } from "../food/recommend";
 import type { ExperienceId } from "@/experiences/registry";
+import type { DestinationId } from "../places/destinations";
 import { EMPTY_PASSPORT, FOOD, isEmptyPassport, type Note, type PassportData, type Passports } from "../passport/model";
 
 export interface Collection { id: string; name: string; dishIds: string[] }
@@ -12,6 +13,8 @@ export interface Collection { id: string; name: string; dishIds: string[] }
 interface UserState {
   locale: Locale;
   experience: ExperienceId;
+  /** D179 — the country/city the app shows (Vietnam · HCMC, Thailand · Bangkok, Malaysia · Kuala Lumpur). */
+  destination: DestinationId;
   showSamples: boolean;
   preferences: Preferences;
   saved: string[];
@@ -32,6 +35,7 @@ interface UserState {
   hydrated: boolean;
   setLocale: (l: Locale) => void;
   setExperience: (e: ExperienceId) => void;
+  setDestination: (d: DestinationId) => void;
   setShowSamples: (v: boolean) => void;
   setPreferences: (p: Partial<Preferences>) => void;
   toggleSaved: (id: string) => void;
@@ -88,6 +92,7 @@ const toggleDate = (rec: Record<string, string>, id: string) => {
 const initial = {
   locale: "en" as Locale,
   experience: "food" as ExperienceId,
+  destination: "vn-hcmc" as DestinationId,
   showSamples: false,
   preferences: DEFAULT_PREFERENCES,
   saved: [] as string[],
@@ -110,6 +115,7 @@ export const useUser = create<UserState>()(
       syncError: null,
       setLocale: (locale) => set({ locale }),
       setExperience: (experience) => set({ experience }),
+      setDestination: (destination) => set({ destination }),
       setShowSamples: (showSamples) => set({ showSamples }),
       setPreferences: (p) => set({ preferences: { ...get().preferences, ...p } }),
       toggleSaved: (id) => set({ saved: get().saved.includes(id) ? get().saved.filter((x) => x !== id) : [...get().saved, id] }),
@@ -169,7 +175,7 @@ export const useUser = create<UserState>()(
       clearPersonal: () => set({ ownerId: null, ...EMPTY_PASSPORT, collections: [], modulePassports: {}, sync: "idle", syncError: null }),
       setSync: (sync, syncError = null) => set({ sync, syncError }),
       resetPreferences: () => set({ preferences: DEFAULT_PREFERENCES }),
-      clearDevice: () => set({ ...initial, locale: get().locale, ownerId: null, sync: "idle", syncError: null }),
+      clearDevice: () => set({ ...initial, locale: get().locale, destination: get().destination, ownerId: null, sync: "idle", syncError: null }),
     }),
     {
       name: "ks-experience-user",

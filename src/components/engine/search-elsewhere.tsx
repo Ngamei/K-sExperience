@@ -5,6 +5,7 @@
  * services. Each link carries that service's own logo, unmodified, from Simple Icons (PO approved 2026-12-01), only to
  * name where the link goes — no endorsement implied; results are theirs, not checked by K's Experience.
  */
+import { useDestination } from "@/lib/places/use-destination";
 import { siGooglemaps, siInstagram, siTiktok, siX } from "simple-icons";
 import { useT } from "@/lib/i18n/use-t";
 import { cn } from "@/lib/utils";
@@ -14,11 +15,12 @@ export function hashtagOf(name: string): string {
   return name.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[đĐ]/g, "d").toLowerCase().replace(/[^a-z0-9]/g, "");
 }
 
-export function searchLinks(query: string) {
-  const local = `${query} Sài Gòn`;
+/** D179 — `city`/`mapsCity` follow the destination (defaults: Sài Gòn / Hồ Chí Minh). */
+export function searchLinks(query: string, city = "Sài Gòn", mapsCity = "Hồ Chí Minh") {
+  const local = `${query} ${city}`;
   const tag = hashtagOf(query);
   return {
-    maps: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${query}, Hồ Chí Minh`)}`,
+    maps: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${query}, ${mapsCity}`)}`,
     tiktok: `https://www.tiktok.com/search?q=${encodeURIComponent(local)}`,
     instagram: `https://www.instagram.com/explore/tags/${tag}/`,
     x: `https://x.com/search?q=${encodeURIComponent(local)}&f=live`,
@@ -43,7 +45,8 @@ export function SearchElsewhere({ query, children, testid = "search-elsewhere", 
   bare?: boolean; className?: string;
 }) {
   const { t } = useT();
-  const l = searchLinks(query);
+  const dest = useDestination();
+  const l = dest.cc === "vn" ? searchLinks(query) : searchLinks(query, dest.city.en, dest.mapsSuffix);
   const items = [
     { id: "google-maps-search", href: l.maps, icon: siGooglemaps, bg: `#${siGooglemaps.hex}`, name: "Google Maps", label: t("dish.searchMaps") },
     { id: "search-tiktok", href: l.tiktok, icon: siTiktok, bg: `#${siTiktok.hex}`, name: "TikTok", label: t("search.tiktok") },

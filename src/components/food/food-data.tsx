@@ -1,6 +1,6 @@
 "use client";
 import { useQuery } from "@tanstack/react-query";
-import { createContext, useContext, useMemo } from "react";
+import { createContext, useContext, useEffect, useMemo, useRef } from "react";
 import type { FoodData } from "@/lib/data/catalogue";
 import { getSupabase } from "@/lib/supabase/client";
 import { fetchSupabaseFood } from "@/lib/supabase/food";
@@ -8,6 +8,9 @@ import { buildAvailabilityIndex } from "@/lib/food/availability";
 import type { FilterContext } from "@/lib/food/filters";
 import { useShowSamples, useUser } from "@/lib/store/user";
 import type { Dish, Province, Region } from "@/lib/data/schema";
+import { useDestination } from "@/lib/places/use-destination";
+import type { Destination } from "@/lib/places/destinations";
+import { useFilters } from "@/lib/store/filters";
 
 interface Ctx extends FoodData {
   dishById: Map<string, Dish>;
@@ -16,12 +19,13 @@ interface Ctx extends FoodData {
 }
 const FoodDataContext = createContext<Ctx | null>(null);
 
-async function fetchFoodData(): Promise<FoodData> {
-  const r = await fetch("/data/food.json");
+async function fetchFoodData(dest: Destination): Promise<FoodData> {
+  const r = await fetch(dest.dataUrl);
   if (!r.ok) throw new Error(`Failed to load catalogue (${r.status})`);
   const local = (await r.json()) as FoodData;
   const sb = getSupabase();
-  if (!sb) return { ...local, source: "local" };
+  // D179 — the database holds Vietnam only for now; Thailand and Malaysia are served from the bundled, sourced files.
+  if (!sb || dest.cc !== "vn") return { ...local, source: "local" };
   try {
     // Supabase is the source of truth for the catalogue and real venues; bundled samples and archipelago labels stay local.
     const remote = await fetchSupabaseFood(sb);
@@ -42,7 +46,17 @@ async function fetchFoodData(): Promise<FoodData> {
 
 /** Loads the dataset once (client-side, cached) and provides indexed lookups to the app. */
 export function FoodDataProvider({ children }: { children: React.ReactNode }) {
-  const { data, error, refetch } = useQuery({ queryKey: ["food-data"], queryFn: fetchFoodData, staleTime: Infinity });
+  const dest = useDestination();
+  const { data, error, refetch } = useQuery({ queryKey: ["food-data", dest.id], queryFn: () => fetchFoodData(dest), staleTime: Infinity });
+  // D179 — switching country starts its filters and "distance from" afresh (regions and places differ per country).
+  const prev = useRef(dest.id);
+  useEffect(() => {
+    const f = useFilters.getState();
+    const foreignOrigin = f.originId !== "me" && !dest.origins.some((o) => o.id === f.originId);
+    if (prev.current === dest.id && !foreignOrigin) return;
+    prev.current = dest.id;
+    f.resetFor(dest);
+  }, [dest]);
   const value = useMemo(
     () =>
       data && {

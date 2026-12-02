@@ -1,0 +1,4104 @@
+{
+  "metadata": {
+    "dataset": "seed",
+    "label": "SEED — MY dish research (D179), sourced, not yet reviewed",
+    "generatedAt": "2026-12-02",
+    "sourceFile": "data/source/countries/my-dishes.research.json",
+    "recordCount": 61,
+    "seedCount": 61
+  },
+  "dishes": [
+    {
+      "id": "nasi-lemak",
+      "nameVi": "Nasi lemak",
+      "nameEn": "Coconut rice with sambal",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice cooked in coconut milk",
+        "pandan",
+        "sambal",
+        "ikan bilis (anchovies)",
+        "peanuts",
+        "boiled egg",
+        "cucumber"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "spicy",
+        "fragrant",
+        "creamy"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-egg",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch",
+        "late-night"
+      ],
+      "description": {
+        "en": "Coconut-milk rice with fiery sambal, crispy anchovies, peanuts and egg, often wrapped in banana leaf.",
+        "vi": "Coconut-milk rice with fiery sambal, crispy anchovies, peanuts and egg, often wrapped in banana leaf."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Nasi lemak – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nasi_lemak"
+        },
+        {
+          "title": "A brief history of Malaysia's national dish – Culture Trip",
+          "url": "https://theculturetrip.com/asia/malaysia/articles/a-brief-history-of-malaysias-national-dish-nasi-lemak"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Widely treated as Malaysia's national dish and considered of Malay origin (a peninsular breakfast first noted in print in 1909), though it is also native to Singapore and southern Thailand."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 2,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "roti-canai",
+      "nameVi": "Roti canai",
+      "nameEn": "Flaky flatbread with dhal",
+      "altNames": [
+        "roti cane",
+        "roti paratha"
+      ],
+      "category": "savory",
+      "dishType": "bread",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "wheat flour dough",
+        "ghee or oil",
+        "egg (optional)",
+        "dhal",
+        "curry"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "crunchy",
+        "chewy"
+      ],
+      "dietary": [
+        "vegetarian-version-common"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon",
+        "late-night"
+      ],
+      "description": {
+        "en": "Stretched, griddled flaky flatbread served with dhal and curry at round-the-clock mamak stalls.",
+        "vi": "Stretched, griddled flaky flatbread served with dhal and curry at round-the-clock mamak stalls."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Roti canai – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roti_canai"
+        },
+        {
+          "title": "What is roti canai – SCMP",
+          "url": "https://www.scmp.com/magazines/style/leisure/article/3052878/what-roti-canai-and-why-cant-people-southeast-asia-get"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A flatbread of Indian origin derived from the paratha/parotta, spread through Malaysia by Indian Muslim (mamak) vendors; by the 1920s it was a staple of Indian stalls across the peninsula."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "char-kway-teow",
+      "nameVi": "Char kway teow (炒粿條)",
+      "nameEn": "Wok-fried flat rice noodles",
+      "altNames": [
+        "char koay teow",
+        "CKT"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "flat rice noodles",
+        "prawns",
+        "cockles",
+        "bean sprouts",
+        "chives",
+        "egg",
+        "Chinese sausage",
+        "lard",
+        "soy sauce",
+        "chilli paste"
+      ],
+      "taste": [
+        "savory",
+        "smoky",
+        "umami",
+        "rich"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-egg",
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Smoky, wok-charred flat rice noodles with prawns, cockles, egg and bean sprouts; Penang's is the benchmark.",
+        "vi": "Smoky, wok-charred flat rice noodles with prawns, cockles, egg and bean sprouts; Penang's is the benchmark."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Iconic dishes: char koay teow – MICHELIN Guide",
+          "url": "https://guide.michelin.com/my/en/article/features/iconic-dishes-char-koay-teow"
+        },
+        {
+          "title": "Char kway teow – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Char_kway_teow"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Associated with the Teochew community and believed to originate from Chaozhou, China; the Penang version is lighter and drier, and halal versions without pork (e.g. without Chinese sausage or lard) are widely found."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": false
+    },
+    {
+      "id": "penang-asam-laksa",
+      "nameVi": "Asam laksa",
+      "nameEn": "Sour tamarind fish noodle soup",
+      "altNames": [
+        "Penang laksa",
+        "assam laksa",
+        "laksa Pulau Pinang"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "thick rice noodles",
+        "mackerel or other fish",
+        "tamarind / asam gelugor",
+        "torch ginger flower",
+        "mint",
+        "pineapple",
+        "cucumber",
+        "onion",
+        "prawn paste (hae ko)"
+      ],
+      "taste": [
+        "sour",
+        "spicy",
+        "savory",
+        "fragrant",
+        "fresh"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Tangy, spicy fish-and-tamarind broth over thick rice noodles, topped with herbs, pineapple and sticky prawn paste.",
+        "vi": "Tangy, spicy fish-and-tamarind broth over thick rice noodles, topped with herbs, pineapple and sticky prawn paste."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Laksa – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Laksa"
+        },
+        {
+          "title": "Behind the Bib: Penang Road Famous Laksa – MICHELIN Guide",
+          "url": "https://guide.michelin.com/my/en/article/dining-out/behind-the-bib-penang-road-famous-laksa"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Laksa is generally described as Peranakan in origin, and the sour tamarind-and-fish asam laksa is associated with Penang; sources note the exact origin is hard to pinpoint."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 2,
+      "halalCommon": true
+    },
+    {
+      "id": "curry-laksa",
+      "nameVi": "Laksa kari",
+      "nameEn": "Coconut curry noodle soup",
+      "altNames": [
+        "curry mee",
+        "laksa lemak",
+        "Nyonya laksa"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "yellow noodles and/or rice vermicelli",
+        "coconut curry broth",
+        "tofu puffs",
+        "bean sprouts",
+        "prawns",
+        "cockles",
+        "chicken",
+        "chilli paste"
+      ],
+      "taste": [
+        "spicy",
+        "rich",
+        "creamy",
+        "savory"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Rich coconut-curry broth with noodles, tofu puffs, bean sprouts and seafood; a KL breakfast favourite.",
+        "vi": "Rich coconut-curry broth with noodles, tofu puffs, bean sprouts and seafood; a KL breakfast favourite."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Laksa – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Laksa"
+        },
+        {
+          "title": "Deconstructing laksa – National Geographic",
+          "url": "https://www.nationalgeographic.com/travel/article/deconstructing-laksa-fusion-dish-malaysia-singapore"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Described as growing out of Peranakan communities where local spices and coconut milk were added to Chinese noodle soup; in Penang the coconut versions are called curry mee to avoid confusion with asam laksa."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 2,
+      "nationwide": true
+    },
+    {
+      "id": "sarawak-laksa",
+      "nameVi": "Laksa Sarawak",
+      "nameEn": "Sarawak laksa",
+      "altNames": [
+        "Kuching laksa"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice vermicelli",
+        "sambal belacan-based broth",
+        "tamarind",
+        "coconut milk",
+        "prawns",
+        "shredded chicken",
+        "omelette strips",
+        "bean sprouts",
+        "coriander",
+        "lime"
+      ],
+      "taste": [
+        "spicy",
+        "sour",
+        "savory",
+        "fragrant",
+        "rich"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-poultry",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Kuching's spiced broth of sambal belacan, tamarind and coconut with vermicelli, prawns, chicken and omelette.",
+        "vi": "Kuching's spiced broth of sambal belacan, tamarind and coconut with vermicelli, prawns, chicken and omelette."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "How to make Borneo's 'Breakfast of the Gods' – Sarawak Tourism",
+          "url": "https://sarawaktourism.com/blog/how-to-make-borneo-breakfast-of-the-gods"
+        },
+        {
+          "title": "Sarawak Laksa – Arts and Culture Information Gateway (JKKN)",
+          "url": "https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1065"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Kuching's signature noodle soup, whose beginnings are uncertain (one account dates it to 1945 in Kuching); its broth is built on sambal belacan, tamarind and a little coconut milk."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2
+    },
+    {
+      "id": "satay",
+      "nameVi": "Sate",
+      "nameEn": "Grilled meat skewers with peanut sauce",
+      "altNames": [
+        "satay",
+        "sate Kajang"
+      ],
+      "category": "savory",
+      "dishType": "skewer",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "chicken or beef (marinated)",
+        "turmeric",
+        "lemongrass",
+        "peanut sauce",
+        "ketupat (rice cakes)",
+        "cucumber",
+        "onion"
+      ],
+      "taste": [
+        "smoky",
+        "sweet",
+        "savory",
+        "nutty",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-beef",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Charcoal-grilled marinated chicken or beef skewers with peanut sauce, rice cakes, cucumber and onion.",
+        "vi": "Charcoal-grilled marinated chicken or beef skewers with peanut sauce, rice cakes, cucumber and onion."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Satay – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Satay"
+        },
+        {
+          "title": "Kajang satay gets heritage recognition – Malay Mail",
+          "url": "https://www.malaymail.com/news/malaysia/2025/08/24/from-skewers-to-state-treasure-kajang-satay-gets-heritage-recognition-in-selangor/188714"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Wikipedia traces satay's Southeast Asian origin to Java, Indonesia; in Malaysia, Kajang (Selangor) is famous for its version, declared a Selangor heritage food in 2025."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "rendang",
+      "nameVi": "Rendang",
+      "nameEn": "Dry-braised spiced meat in coconut",
+      "altNames": [
+        "rendang daging",
+        "rendang tok"
+      ],
+      "category": "savory",
+      "dishType": "curry",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "beef (or chicken)",
+        "coconut milk",
+        "kerisik (toasted coconut)",
+        "chilli",
+        "lemongrass",
+        "galangal",
+        "turmeric leaf",
+        "kaffir lime leaf"
+      ],
+      "taste": [
+        "rich",
+        "spicy",
+        "savory",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-beef"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Beef slow-cooked in coconut milk and spices until dark and dry; a festive staple, often with ketupat or lemang.",
+        "vi": "Beef slow-cooked in coconut milk and spices until dark and dry; a festive staple, often with ketupat or lemang."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Rendang – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rendang"
+        },
+        {
+          "title": "Rendang tok – Taste Asian Food",
+          "url": "https://tasteasianfood.com/rendang-tok-recipe/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Originated among the Minangkabau of West Sumatra and came to Malaysia with Minang settlers (notably Negeri Sembilan); Perak's dry rendang tok is said to come from royal kitchens."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 2,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "nasi-kandar",
+      "nameVi": "Nasi kandar",
+      "nameEn": "Rice with mixed curries",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "steamed rice",
+        "mixed curries (gravy 'banjir')",
+        "fried chicken",
+        "fish or squid curry",
+        "beef",
+        "okra",
+        "boiled egg"
+      ],
+      "taste": [
+        "spicy",
+        "rich",
+        "savory",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-fish",
+        "contains-seafood",
+        "contains-beef",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Penang's rice piled with your choice of curries and sides, finished with a flood ('banjir') of mixed gravies.",
+        "vi": "Penang's rice piled with your choice of curries and sides, finished with a flood ('banjir') of mixed gravies."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Nasi kandar – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nasi_kandar"
+        },
+        {
+          "title": "Tracing the rich history of nasi kandar – The Star",
+          "url": "https://www.thestar.com.my/lifestyle/living/2025/09/20/the-rich-history-and-enduring-legacy-of-nasi-kandar-in-malaysia"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Began in early-1900s George Town, Penang, when Tamil Muslim vendors sold curry and rice from a shoulder pole (kandar) to dock workers; the curries are mainly of South Indian Tamil-Muslim origin."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 2,
+      "halalCommon": true
+    },
+    {
+      "id": "mee-goreng-mamak",
+      "nameVi": "Mee goreng mamak",
+      "nameEn": "Mamak-style fried noodles",
+      "altNames": [
+        "mee goreng",
+        "Indian mee goreng"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "yellow noodles",
+        "tofu",
+        "potato",
+        "egg",
+        "bean sprouts",
+        "chilli paste",
+        "soy sauce",
+        "tomato sauce",
+        "squid or prawn (optional)",
+        "lime"
+      ],
+      "taste": [
+        "spicy",
+        "sweet",
+        "savory",
+        "smoky"
+      ],
+      "dietary": [
+        "contains-egg",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Spicy, slightly sweet fried yellow noodles with tofu, potato and egg, a mamak-stall late-night classic.",
+        "vi": "Spicy, slightly sweet fried yellow noodles with tofu, potato and egg, a mamak-stall late-night classic."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Mee goreng – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mee_goreng"
+        },
+        {
+          "title": "Mee goreng – Infopedia, National Library Board Singapore",
+          "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1740_2010-12-13.html"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: The Malaysian version is believed to have been developed by Indian immigrants of Tamil Muslim (mamak) origin, combining Chinese yellow noodles with Malay and Indian seasonings."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "kl-hokkien-mee",
+      "nameVi": "Hokkien mee (福建面)",
+      "nameEn": "KL-style braised noodles in dark soy",
+      "altNames": [
+        "Hokkien char mee",
+        "Hokkien mee KL"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "my-kuala-lumpur",
+          "regionId": "my-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-central"
+      ],
+      "ingredients": [
+        "thick yellow noodles",
+        "dark soy sauce",
+        "pork",
+        "pork lard crackling",
+        "prawns",
+        "squid",
+        "cabbage"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "umami",
+        "smoky",
+        "sweet"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Thick yellow noodles braised in glossy dark soy with pork, seafood and crispy lard; a KL late-night staple.",
+        "vi": "Thick yellow noodles braised in glossy dark soy with pork, seafood and crispy lard; a KL late-night staple."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Hokkien mee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hokkien_mee"
+        },
+        {
+          "title": "Want to cook up some dark, glossy Hokkien mee? – Malay Mail",
+          "url": "https://www.malaymail.com/news/eat-drink/2017/08/06/want-to-cook-up-some-dark-glossy-hokkien-mee/1436317"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: The Kuala Lumpur style, associated with Petaling Street, uses thick yellow noodles in dark soy and Fujian (Hokkien) stir-frying methods; crispy pork lard is considered essential, so it is not halal."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "bak-kut-teh",
+      "nameVi": "肉骨茶 (Bak kut teh)",
+      "nameEn": "Pork rib herbal soup",
+      "altNames": [
+        "rou gu cha"
+      ],
+      "category": "savory",
+      "dishType": "soup",
+      "origins": [
+        {
+          "provinceId": "my-selangor",
+          "regionId": "my-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-central"
+      ],
+      "ingredients": [
+        "pork ribs",
+        "pork offal (optional)",
+        "garlic",
+        "dang gui and other Chinese herbs",
+        "star anise",
+        "soy sauce",
+        "tofu puffs",
+        "you tiao (fried dough)",
+        "rice",
+        "Chinese tea"
+      ],
+      "taste": [
+        "herbal",
+        "savory",
+        "rich",
+        "umami"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-offal"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Pork ribs simmered in a dark, garlicky herbal broth, eaten with rice, fried dough sticks and Chinese tea.",
+        "vi": "Pork ribs simmered in a dark, garlicky herbal broth, eaten with rice, fried dough sticks and Chinese tea."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Bak kut teh – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bak_kut_teh"
+        },
+        {
+          "title": "Bak kut teh – Infopedia, National Library Board Singapore",
+          "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1800_2011-03-18.html"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Literally 'meat bone tea'; Klang (Selangor) is popularly regarded as its birthplace for the dark, herbal Hokkien style, though its origin (Fujian vs. Klang vs. Singapore) is disputed. Pork-based, so not halal."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "hainanese-chicken-rice",
+      "nameVi": "Nasi ayam (海南鸡饭)",
+      "nameEn": "Hainanese chicken rice",
+      "altNames": [
+        "chicken rice",
+        "nasi ayam Hainan"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "poached or roasted chicken",
+        "rice cooked in chicken stock and fat",
+        "ginger",
+        "garlic",
+        "chilli sauce",
+        "soy sauce",
+        "cucumber"
+      ],
+      "taste": [
+        "savory",
+        "light",
+        "fragrant",
+        "umami"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Silky poached chicken with fragrant rice cooked in chicken stock, chilli-ginger sauce and soy.",
+        "vi": "Silky poached chicken with fragrant rice cooked in chicken stock, chilli-ginger sauce and soy."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Hainanese chicken rice – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice"
+        },
+        {
+          "title": "Origins of Hainanese chicken rice – SCMP",
+          "url": "https://www.scmp.com/lifestyle/food-drink/article/3349320/origins-hainanese-chicken-rice-and-its-versions-singapore-malaysia-and-more"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Created by immigrants from Hainan, China, adapted from Wenchang chicken; Hainanese migrants brought it to the region in the 19th–20th centuries and its Malaysia–Singapore origin is disputed."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "wantan-mee",
+      "nameVi": "云吞面 (Wantan mee)",
+      "nameEn": "Wonton egg noodles with char siu",
+      "altNames": [
+        "wonton noodles",
+        "wan tan mee"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "egg noodles",
+        "dark and light soy sauce",
+        "char siu (barbecued pork)",
+        "wontons",
+        "choy sum",
+        "pickled green chillies"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "umami",
+        "chewy"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Springy egg noodles in dark soy with char siu and greens, wonton soup on the side; KL's dry style.",
+        "vi": "Springy egg noodles in dark soy with char siu and greens, wonton soup on the side; KL's dry style."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Koon Kee Wantan Mee – Time Out Kuala Lumpur",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/koon-kee-wantan-mee"
+        },
+        {
+          "title": "5 under-the-radar wantan mee places in KL and Klang – Malay Mail",
+          "url": "https://www.malaymail.com/news/eat/drink/2014/09/21/springy-and-delicious-5-under-the-radar-wantan-mee-places-in-kl-and-klang/747857"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Brought to Malaya by Cantonese immigrants; the KL style is a dry plate of springy egg noodles tossed in dark and light soy with char siu, wontons served on the side. Usually pork-based; chicken versions exist."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "chee-cheong-fun",
+      "nameVi": "猪肠粉 (Chee cheong fun)",
+      "nameEn": "Steamed rice noodle rolls",
+      "altNames": [
+        "cheong fun",
+        "rice noodle roll"
+      ],
+      "category": "savory",
+      "dishType": "rolls",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice flour sheets",
+        "sweet sauce or hae ko prawn paste",
+        "sesame seeds",
+        "chilli sauce",
+        "mushroom gravy (Ipoh style)",
+        "fried shallots"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "light",
+        "chewy"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "vegetarian-version-common"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Silky rolled rice sheets doused in sweet sauce, prawn paste or mushroom gravy, sprinkled with sesame.",
+        "vi": "Silky rolled rice sheets doused in sweet sauce, prawn paste or mushroom gravy, sprinkled with sesame."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Rice noodle roll – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rice_noodle_roll"
+        },
+        {
+          "title": "Guide to chee cheong fun – Time Out Kuala Lumpur",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/guide-to-chee-cheong-fun"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Cantonese snack from southern China; in Malaysia, Penang serves it with a dark sweet prawn paste (hae ko), while Ipoh is known for mushroom gravy with green chillies."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true
+    },
+    {
+      "id": "banana-leaf-rice",
+      "nameVi": "Nasi daun pisang",
+      "nameEn": "Banana leaf rice",
+      "altNames": [
+        "banana leaf meal"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice",
+        "vegetable sides",
+        "dhal",
+        "rasam",
+        "papadum",
+        "pickles",
+        "curries (chicken, mutton, fish)"
+      ],
+      "taste": [
+        "spicy",
+        "savory",
+        "fragrant",
+        "sour"
+      ],
+      "dietary": [
+        "vegetarian-version-common"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Rice on a banana leaf with vegetable sides, dhal, papadum and curries; eat with your right hand.",
+        "vi": "Rice on a banana leaf with vegetable sides, dhal, papadum and curries; eat with your right hand."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Banana leaf rice – The Star",
+          "url": "https://www.thestar.com.my/travel/malaysia/2012/01/24/banana-leaf-rice/"
+        },
+        {
+          "title": "The magic of banana leaf rice – SBS Food",
+          "url": "https://www.sbs.com.au/food/article/the-magic-of-banana-leaf-rice/xo6rxpqss"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: South Indian in origin: rice served on a banana leaf the way South Indians ate before migrating to Malaysia; KL's Brickfields is a major hub, though sources give no single origin story."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 2,
+      "nationwide": true
+    },
+    {
+      "id": "nasi-kerabu",
+      "nameVi": "Nasi kerabu",
+      "nameEn": "Blue herb rice",
+      "altNames": [
+        "nasi kerabu biru"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "provinceId": "my-kelantan",
+          "regionId": "my-east-coast",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-east-coast"
+      ],
+      "ingredients": [
+        "rice coloured with butterfly-pea flower",
+        "ulam (raw herbs)",
+        "kerisik (toasted coconut)",
+        "salted egg",
+        "fried fish or chicken",
+        "keropok",
+        "budu or sambal"
+      ],
+      "taste": [
+        "fresh",
+        "herbal",
+        "savory",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Blue butterfly-pea rice with shredded raw herbs, toasted coconut, fried fish or chicken and crackers.",
+        "vi": "Blue butterfly-pea rice with shredded raw herbs, toasted coconut, fried fish or chicken and crackers."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Nasi kerabu – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nasi_kerabu"
+        },
+        {
+          "title": "Nasi Kerabu – Arts and Culture Information Gateway (JKKN)",
+          "url": "https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/908"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Kelantan (and Terengganu) Malay dish; the blue colour comes from butterfly-pea flowers (bunga telang), and it is believed to have been created by Malays along the Kelantan River."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": true
+    },
+    {
+      "id": "nasi-dagang",
+      "nameVi": "Nasi dagang",
+      "nameEn": "Coconut rice with tuna curry",
+      "altNames": [
+        "traders' rice"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "provinceId": "my-terengganu",
+          "regionId": "my-east-coast",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-east-coast"
+      ],
+      "ingredients": [
+        "rice steamed in coconut milk (often part glutinous)",
+        "fenugreek",
+        "tuna fish curry",
+        "pickled cucumber and carrot (acar)",
+        "boiled egg"
+      ],
+      "taste": [
+        "rich",
+        "savory",
+        "fragrant",
+        "creamy"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast"
+      ],
+      "description": {
+        "en": "Fenugreek-scented coconut rice with tuna curry and pickles, an east-coast breakfast.",
+        "vi": "Fenugreek-scented coconut rice with tuna curry and pickles, an east-coast breakfast."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Nasi dagang – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nasi_dagang"
+        },
+        {
+          "title": "Weekends are made better with nasi dagang Terengganu – Malay Mail",
+          "url": "https://www.malaymail.com/news/eat/drink/2018/11/25/weekends-are-made-better-with-nasi-dagang-terengganu/1696646"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: An east-coast Malay dish (Terengganu and Kelantan), listed as a national heritage food since 2009; its name is said to mean 'traders' rice'. Terengganu's version comes with tuna curry."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": true
+    },
+    {
+      "id": "ayam-percik",
+      "nameVi": "Ayam percik",
+      "nameEn": "Grilled chicken basted in spiced coconut",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "grilled",
+      "origins": [
+        {
+          "provinceId": "my-kelantan",
+          "regionId": "my-east-coast",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-east-coast"
+      ],
+      "ingredients": [
+        "chicken",
+        "coconut milk",
+        "lemongrass",
+        "turmeric",
+        "chilli paste",
+        "shallots",
+        "garlic"
+      ],
+      "taste": [
+        "smoky",
+        "savory",
+        "sweet",
+        "creamy",
+        "spicy"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Chicken grilled over charcoal and basted repeatedly with a spiced coconut gravy; sweet, smoky and creamy.",
+        "vi": "Chicken grilled over charcoal and basted repeatedly with a spiced coconut gravy; sweet, smoky and creamy."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Aromatic, rustic ayam percik – The Star",
+          "url": "https://www.thestar.com.my/food/food-news/2021/01/02/aromatic-rustic-ayam-percik"
+        },
+        {
+          "title": "Malaysia's best ayam percik – Going Places (Malaysia Airlines)",
+          "url": "https://goingplaces.malaysiaairlines.com/malaysias-best-ayam-percik/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Generally believed to originate in Kelantan; the name refers to the spiced coconut sauce splashed (percik) on the chicken while it grills, and it is a Ramadan-bazaar favourite."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": true
+    },
+    {
+      "id": "otak-otak",
+      "nameVi": "Otak-otak",
+      "nameEn": "Grilled spiced fish cake in leaf",
+      "altNames": [
+        "otah"
+      ],
+      "category": "snack",
+      "dishType": "grilled",
+      "origins": [
+        {
+          "provinceId": "my-johor",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "fish paste (mackerel)",
+        "coconut milk",
+        "chilli",
+        "spices",
+        "nipa palm or banana leaf"
+      ],
+      "taste": [
+        "spicy",
+        "savory",
+        "smoky",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "breakfast"
+      ],
+      "description": {
+        "en": "Spiced fish paste wrapped in palm or banana leaves and grilled over charcoal; Muar's is famous.",
+        "vi": "Spiced fish paste wrapped in palm or banana leaves and grilled over charcoal; Muar's is famous."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Otak-otak – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Otak-otak"
+        },
+        {
+          "title": "Otak-otak Muar is not the only otak-otak – The Rakyat Post",
+          "url": "https://www.therakyatpost.com/taste/2022/07/01/otak-otak-muar-is-not-the-only-otak-otak-in-malaysia-heres-a-list-of-others/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Wikipedia gives its broader origin as South Sumatra, Indonesia; in Malaysia the town of Muar (Johor) is renowned for its version, wrapped in nipa-palm leaves and grilled."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2,
+      "halalCommon": true
+    },
+    {
+      "id": "ipoh-bean-sprout-chicken",
+      "nameVi": "芽菜鸡 (Nga choy kai)",
+      "nameEn": "Ipoh bean sprouts chicken",
+      "altNames": [
+        "taugeh ayam",
+        "bean sprouts chicken"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "provinceId": "my-perak",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "poached chicken",
+        "bean sprouts",
+        "soy sauce and oil",
+        "white pepper",
+        "rice or hor fun"
+      ],
+      "taste": [
+        "savory",
+        "light",
+        "crunchy",
+        "umami"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Silky poached chicken with crunchy, plump Ipoh bean sprouts in soy and oil, eaten with rice or noodles.",
+        "vi": "Silky poached chicken with crunchy, plump Ipoh bean sprouts in soy and oil, eaten with rice or noodles."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Bean sprouts chicken – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bean_sprouts_chicken"
+        },
+        {
+          "title": "The secret behind Ipoh's famous taugeh – Malay Mail",
+          "url": "https://www.malaymail.com/news/life/2025/07/14/the-secret-behind-ipohs-famous-taugeh-limestone-water-and-a-meticulous-towkay/183927"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: An Ipoh (Perak) speciality; locals credit the area's limestone-hill water for the plump, crunchy bean sprouts, though this is local lore rather than proven."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "yong-tau-foo",
+      "nameVi": "酿豆腐 (Yong tau foo)",
+      "nameEn": "Stuffed tofu and vegetables",
+      "altNames": [
+        "Ampang yong tau foo",
+        "yong tau fu"
+      ],
+      "category": "savory",
+      "dishType": "soup",
+      "origins": [
+        {
+          "provinceId": "my-kuala-lumpur",
+          "regionId": "my-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-central"
+      ],
+      "ingredients": [
+        "tofu",
+        "fish paste",
+        "minced pork (Hakka style)",
+        "bitter gourd",
+        "okra",
+        "chillies",
+        "eggplant",
+        "clear broth or sauce"
+      ],
+      "taste": [
+        "savory",
+        "light",
+        "umami"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Tofu and vegetables stuffed with fish paste, served in clear broth or dry with sweet and chilli sauces.",
+        "vi": "Tofu and vegetables stuffed with fish paste, served in clear broth or dry with sweet and chilli sauces."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Yong tau foo – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yong_tau_foo"
+        },
+        {
+          "title": "What is yong tau foo? – MICHELIN Guide",
+          "url": "https://guide.michelin.com/my/en/article/features/what-is-yong-tau-foo"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Hakka dish of stuffed tofu from China; the Ampang (KL) style, popularised by vendors in the 1960s, stuffs tofu and vegetables with fish paste (Hakka versions often mix in pork)."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "pan-mee",
+      "nameVi": "板面 (Pan mee)",
+      "nameEn": "Hakka flat noodle soup",
+      "altNames": [
+        "mee hoon kuih",
+        "chilli pan mee",
+        "banmian"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-kuala-lumpur",
+          "regionId": "my-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-central"
+      ],
+      "ingredients": [
+        "hand-made flat or hand-torn noodles",
+        "anchovy broth",
+        "minced pork or chicken",
+        "mushrooms",
+        "fried anchovies",
+        "leafy greens",
+        "chilli (dry version)",
+        "soft-boiled egg"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "chewy",
+        "light"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Hand-made noodles in clear anchovy broth with minced meat and crispy anchovies, or dry with fiery chilli.",
+        "vi": "Hand-made noodles in clear anchovy broth with minced meat and crispy anchovies, or dry with fiery chilli."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Banmian – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Banmian"
+        },
+        {
+          "title": "Pan mee: simple Hakka fare – Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2020/08/12/pan-mee-simple-hakka-fare-that-still-packs-a-punch"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Hakka noodle dish common in central and southern Malaysia; KL is also known for dry 'chilli pan mee' with a soft-boiled egg."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1
+    },
+    {
+      "id": "claypot-chicken-rice",
+      "nameVi": "瓦煲鸡饭 (Claypot chicken rice)",
+      "nameEn": "Claypot chicken rice",
+      "altNames": [
+        "bo zai fan",
+        "nasi ayam claypot"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "provinceId": "my-kuala-lumpur",
+          "regionId": "my-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-central"
+      ],
+      "ingredients": [
+        "rice",
+        "chicken",
+        "lap cheong (Chinese sausage)",
+        "salted fish",
+        "dark soy sauce",
+        "ginger",
+        "spring onion"
+      ],
+      "taste": [
+        "savory",
+        "smoky",
+        "umami",
+        "rich"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-pork",
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "dinner"
+      ],
+      "description": {
+        "en": "Rice and chicken cooked in a charcoal-fired claypot with Chinese sausage and salted fish; prize the crust.",
+        "vi": "Rice and chicken cooked in a charcoal-fired claypot with Chinese sausage and salted fish; prize the crust."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Jalan Ipoh Claypot Chicken Rice – MICHELIN Guide",
+          "url": "https://guide.michelin.com/my/en/kuala-lumpur-region/kuala-lumpur/restaurant/jalan-ipoh-claypot-chicken-rice"
+        },
+        {
+          "title": "Heun Kee Claypot Chicken Rice – MICHELIN Guide",
+          "url": "https://guide.michelin.com/my/en/article/dining-out/heun-kee-claypot-chicken-rice-kuala-lumpur-malaysia-bib-gourmand"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Cantonese-style dish popular in KL areas with Cantonese communities such as Pudu; rice and chicken cook in a claypot, often over charcoal, with Chinese sausage and salted fish."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "kolo-mee",
+      "nameVi": "Kolo mee (干捞面)",
+      "nameEn": "Kuching dry noodles",
+      "altNames": [
+        "mee kolo"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "springy egg noodles",
+        "shallot oil or lard",
+        "minced pork",
+        "char siu",
+        "spring onion",
+        "pickled chilli"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "chewy",
+        "light"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Kuching's springy dry noodles tossed in shallot oil with minced meat and char siu.",
+        "vi": "Kuching's springy dry noodles tossed in shallot oil with minced meat and char siu."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Kolo mee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kolo_mee"
+        },
+        {
+          "title": "An enduring love for Kuching kolo mee – Borneo Post",
+          "url": "https://www.theborneopost.com/2026/04/11/an-enduring-love-for-kuching-kolo-mee/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Kuching's signature noodle, generally traced to the Hakka community in the 1920s (exact creator unknown); originally pork-based, with halal versions now available."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "hinava",
+      "nameVi": "Hinava",
+      "nameEn": "Raw fish lime salad",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "salad",
+      "origins": [
+        {
+          "provinceId": "my-sabah",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "raw mackerel (tenggiri)",
+        "lime juice",
+        "bird's eye chilli",
+        "shallots",
+        "ginger",
+        "bambangan seed"
+      ],
+      "taste": [
+        "sour",
+        "fresh",
+        "spicy",
+        "light"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Sabah's raw mackerel 'cooked' in lime juice with chilli, ginger, shallots and grated bambangan seed.",
+        "vi": "Sabah's raw mackerel 'cooked' in lime juice with chilli, ginger, shallots and grated bambangan seed."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Hinava – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hinava"
+        },
+        {
+          "title": "Sabahan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A traditional Kadazan-Dusun dish of Sabah (one source suggests Melanau roots), recognised as a national heritage dish and served at the Kaamatan harvest festival."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 2,
+      "halalCommon": true
+    },
+    {
+      "id": "tuaran-mee",
+      "nameVi": "Mee Tuaran",
+      "nameEn": "Tuaran egg noodles",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "my-sabah",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "egg-yolk noodles",
+        "char siu",
+        "egg roll (chun kien)",
+        "choy sum"
+      ],
+      "taste": [
+        "savory",
+        "chewy",
+        "umami"
+      ],
+      "dietary": [
+        "contains-egg",
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Sabah's golden egg-yolk noodles wok-fried until springy, with char siu, egg roll and greens.",
+        "vi": "Sabah's golden egg-yolk noodles wok-fried until springy, with char siu, egg roll and greens."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Tuaran mee: Sabah's most famous noodle dish – Malay Mail",
+          "url": "https://www.malaymail.com/news/eat/drink/2015/01/25/tuaran-mee-sabahs-most-famous-noodle-dish/825281"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: From the town of Tuaran near Kota Kinabalu, said to be created by Hakka locals; the hand-made noodles use only flour and egg yolks. Usually with char siu; halal stalls exist."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "manok-pansoh",
+      "nameVi": "Manok pansoh",
+      "nameEn": "Chicken cooked in bamboo",
+      "altNames": [
+        "ayam pansuh",
+        "pansuh"
+      ],
+      "category": "savory",
+      "dishType": "stew",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "chicken",
+        "bamboo tube",
+        "lemongrass",
+        "torch ginger flower",
+        "garlic",
+        "shallots",
+        "chillies",
+        "tapioca leaves"
+      ],
+      "taste": [
+        "herbal",
+        "savory",
+        "smoky",
+        "fresh"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Chicken with lemongrass and torch ginger sealed in a bamboo tube and cooked over an open fire.",
+        "vi": "Chicken with lemongrass and torch ginger sealed in a bamboo tube and cooked over an open fire."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ayam pansuh – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ayam_pansuh"
+        },
+        {
+          "title": "Ayam pansuh, a Sarawak delicacy – Malay Mail",
+          "url": "https://www.malaymail.com/news/eat/drink/2015/06/28/ayam-pansuh-a-sarawak-exotic-delicacy-loved-by-many-video/923543"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Dayak (Iban, Bidayuh) dish of Sarawak traditionally cooked for the Gawai harvest festival; Wikipedia notes its exact origin is uncertain."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1
+    },
+    {
+      "id": "masak-lemak-cili-api",
+      "nameVi": "Masak lemak cili api",
+      "nameEn": "Fiery turmeric coconut curry",
+      "altNames": [
+        "masak lemak cili padi",
+        "masak lomak lado api",
+        "gulai kuning"
+      ],
+      "category": "savory",
+      "dishType": "curry",
+      "origins": [
+        {
+          "provinceId": "my-negeri-sembilan",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "coconut milk",
+        "bird's eye chillies",
+        "turmeric",
+        "smoked meat, chicken, duck or fish",
+        "lemongrass"
+      ],
+      "taste": [
+        "spicy",
+        "creamy",
+        "rich",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-beef"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Negeri Sembilan's yellow coconut curry blazing with bird's eye chillies, often with smoked duck or beef.",
+        "vi": "Negeri Sembilan's yellow coconut curry blazing with bird's eye chillies, often with smoked duck or beef."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Masak lemak lada api – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Masak_lemak_lada_api"
+        },
+        {
+          "title": "Negeri Sembilan's delicacy: masak lemak cili padi – Munch Malaysia",
+          "url": "https://munchmalaysia.com/malaysian-food/negeri-sembilans-delicacy-masak-lemak-cili-padi/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Introduced to Negeri Sembilan by Minangkabau migrants from Sumatra and now a state signature; often made with smoked meat (salai)."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 3,
+      "halalCommon": true
+    },
+    {
+      "id": "ayam-pongteh",
+      "nameVi": "Ayam pongteh",
+      "nameEn": "Nyonya chicken and potato stew",
+      "altNames": [
+        "pongteh"
+      ],
+      "category": "savory",
+      "dishType": "stew",
+      "origins": [
+        {
+          "provinceId": "my-melaka",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "chicken",
+        "potatoes",
+        "taucheo (fermented soybean paste)",
+        "gula melaka",
+        "shallots",
+        "garlic",
+        "shiitake (optional)"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "umami",
+        "rich"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Melaka Nyonya chicken and potatoes braised in fermented soybean paste and palm sugar; salty-sweet.",
+        "vi": "Melaka Nyonya chicken and potatoes braised in fermented soybean paste and palm sugar; salty-sweet."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ayam pongteh – The Star",
+          "url": "https://thestar.com.my/food/food-news/2023/10/31/ayam-pongteh"
+        },
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A signature Melaka Peranakan (Nyonya) stew flavoured with fermented soybean paste (taucheo) and palm sugar; a pork version (babi pongteh) also exists."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "chicken-rice-balls",
+      "nameVi": "Nasi ayam bebola (鸡饭粒)",
+      "nameEn": "Melaka chicken rice balls",
+      "altNames": [
+        "chicken rice balls"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "provinceId": "my-melaka",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "chicken stock rice shaped into balls",
+        "poached chicken",
+        "chilli sauce",
+        "soy sauce"
+      ],
+      "taste": [
+        "savory",
+        "light",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch"
+      ],
+      "description": {
+        "en": "Melaka's chicken rice rolled into golf-ball-sized rice balls, served with poached chicken and chilli.",
+        "vi": "Melaka's chicken rice rolled into golf-ball-sized rice balls, served with poached chicken and chilli."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Melaka's balls of deliciousness – Free Malaysia Today",
+          "url": "https://fmtv5.freemalaysiatoday.com/category/leisure/2019/06/29/malaccas-balls-of-deliciousness"
+        },
+        {
+          "title": "Chicken rice balls in Melaka – Migrationology",
+          "url": "https://migrationology.com/chicken-rice-balls-melaka/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Melaka take on Hainanese chicken rice, with the rice shaped into balls (partly glutinous rice to help it hold); why the balls began is uncertain, practicality for workers being the usual explanation."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1
+    },
+    {
+      "id": "laksa-johor",
+      "nameVi": "Laksa Johor",
+      "nameEn": "Johor spaghetti laksa",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "my-johor",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "spaghetti",
+        "fish gravy (mackerel or wolf herring)",
+        "coconut milk",
+        "dried shrimp",
+        "asam gelugor",
+        "cucumber",
+        "bean sprouts",
+        "daun kesum",
+        "sambal"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "sour",
+        "spicy",
+        "herbal"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Johor's royal laksa: spaghetti in thick fish-and-coconut gravy with fresh herbs and vegetables.",
+        "vi": "Johor's royal laksa: spaghetti in thick fish-and-coconut gravy with fresh herbs and vegetables."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Laksa Johor – Arts and Culture Information Gateway (JKKN)",
+          "url": "https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1028"
+        },
+        {
+          "title": "How this bolognese–laksa hybrid became a state dish – SBS Food",
+          "url": "https://www.sbs.com.au/food/article/how-this-bolognese-laksa-hybrid-became-a-state-dish-in-malaysia/zl0zhn62h"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Legend credits Sultan Abu Bakar, who liked spaghetti on European trips, with having palace cooks serve it with fish gravy; gazetted a Johor heritage food in 2023."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 2,
+      "halalCommon": true
+    },
+    {
+      "id": "keropok-lekor",
+      "nameVi": "Keropok lekor",
+      "nameEn": "Terengganu fish sausage",
+      "altNames": [
+        "lekor"
+      ],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "provinceId": "my-terengganu",
+          "regionId": "my-east-coast",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-east-coast"
+      ],
+      "ingredients": [
+        "fish",
+        "sago flour",
+        "salt",
+        "sugar",
+        "chilli dipping sauce"
+      ],
+      "taste": [
+        "savory",
+        "chewy",
+        "umami"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Chewy fried rolls of fish and sago flour from Terengganu, dipped in sweet chilli sauce.",
+        "vi": "Chewy fried rolls of fish and sago flour from Terengganu, dipped in sweet chilli sauce."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Lekor – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lekor"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: From Malaysia's east coast, especially Terengganu; Wikipedia says Malay fishermen created it to preserve fish during the monsoon season."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": true
+    },
+    {
+      "id": "murtabak",
+      "nameVi": "Murtabak",
+      "nameEn": "Stuffed savoury pancake",
+      "altNames": [
+        "martabak"
+      ],
+      "category": "savory",
+      "dishType": "bread",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "roti dough",
+        "minced beef, chicken or mutton",
+        "egg",
+        "onion",
+        "garlic",
+        "curry",
+        "pickled onion"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "crunchy",
+        "spicy"
+      ],
+      "dietary": [
+        "contains-beef",
+        "contains-poultry",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Roti dough folded around spiced minced meat, egg and onion, griddled crisp and served with curry.",
+        "vi": "Roti dough folded around spiced minced meat, egg and onion, griddled crisp and served with curry."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Murtabak – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Murtabak"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Name from Arabic mutabbaq ('folded'); origin is debated (Yemen and Indian Muslim traders are cited), and in Malaysia it was first sold at Indian Muslim restaurants, now also by Malay vendors."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "penang-rojak",
+      "nameVi": "Rojak",
+      "nameEn": "Fruit salad with prawn-paste sauce",
+      "altNames": [
+        "rojak buah",
+        "Penang rojak"
+      ],
+      "category": "snack",
+      "dishType": "salad",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "pineapple",
+        "cucumber",
+        "jicama",
+        "green mango",
+        "rose apple",
+        "hae ko prawn paste sauce",
+        "crushed peanuts"
+      ],
+      "taste": [
+        "sweet",
+        "sour",
+        "savory",
+        "crunchy",
+        "fermented"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Crunchy tropical fruit and vegetables tossed in a thick, funky-sweet prawn paste sauce with peanuts.",
+        "vi": "Crunchy tropical fruit and vegetables tossed in a thick, funky-sweet prawn paste sauce with peanuts."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Will the real Penang rojak please stand up – Malay Mail",
+          "url": "https://www.malaymail.com/news/eat-drink/2014/05/18/will-the-real-penang-rojak-please-stand-up/670777"
+        },
+        {
+          "title": "Rojak – Penang Travel Tips",
+          "url": "https://penang-traveltips.com/rojak.htm"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Penang's fruit rojak is defined by its thick, pungent sauce of fermented prawn paste (hae ko), sugar and tamarind."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1
+    },
+    {
+      "id": "pasembur",
+      "nameVi": "Pasembur",
+      "nameEn": "Indian rojak salad",
+      "altNames": [
+        "mamak rojak",
+        "Indian rojak",
+        "rojak pasembur"
+      ],
+      "category": "savory",
+      "dishType": "salad",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "cucumber",
+        "potato",
+        "tofu",
+        "turnip",
+        "bean sprouts",
+        "prawn fritters",
+        "seafood",
+        "boiled egg",
+        "sweet-spicy peanut sauce"
+      ],
+      "taste": [
+        "sweet",
+        "spicy",
+        "nutty",
+        "crunchy",
+        "savory"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-egg",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Shredded vegetables, fritters, tofu and seafood smothered in a sweet, spicy peanut sauce.",
+        "vi": "Shredded vegetables, fritters, tofu and seafood smothered in a sweet, spicy peanut sauce."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Pasembur – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pasembur"
+        },
+        {
+          "title": "Meet the rojak we northerners call pasembur – Malay Mail",
+          "url": "https://www.malaymail.com/news/eat-drink/2014/05/11/meet-the-rojak-we-northerners-call-pasembur/664961"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Usually sold by Indian Muslims; called pasembur in Penang and rojak (Indian/mamak rojak) in KL and elsewhere."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": true
+    },
+    {
+      "id": "kaya-toast",
+      "nameVi": "Roti bakar kaya",
+      "nameEn": "Kaya toast with soft-boiled eggs",
+      "altNames": [
+        "kaya butter toast"
+      ],
+      "category": "sweet",
+      "dishType": "bread",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "toast",
+        "kaya (coconut and egg jam)",
+        "butter",
+        "half-boiled eggs",
+        "soy sauce",
+        "white pepper"
+      ],
+      "taste": [
+        "sweet",
+        "rich",
+        "creamy",
+        "crunchy"
+      ],
+      "dietary": [
+        "contains-egg",
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Toast with coconut-egg kaya jam and butter, with runny half-boiled eggs and kopi; the kopitiam breakfast.",
+        "vi": "Toast with coconut-egg kaya jam and butter, with runny half-boiled eggs and kopi; the kopitiam breakfast."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Kaya toast – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kaya_toast"
+        },
+        {
+          "title": "How Chinese-influenced coffee shops became Malaysia's breakfast spots – Saveur",
+          "url": "https://www.saveur.com/malaysia-kopitiam-coffee-shop-breakfast/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Thought to have been created by Hainanese immigrants to the Straits Settlements; a kopitiam breakfast of toast with coconut-egg jam, served with half-boiled eggs and coffee."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "curry-puff",
+      "nameVi": "Karipap",
+      "nameEn": "Curry puff",
+      "altNames": [
+        "epok-epok"
+      ],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "pastry",
+        "curried potato",
+        "chicken",
+        "egg",
+        "onion"
+      ],
+      "taste": [
+        "savory",
+        "spicy",
+        "crunchy"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-egg",
+        "vegetarian-version-common"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Crimped pastry stuffed with curried potato and chicken, fried until crisp; a tea-time staple.",
+        "vi": "Crimped pastry stuffed with curried potato and chicken, fried until crisp; a tea-time staple."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Curry puff – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Curry_puff"
+        },
+        {
+          "title": "Curry puff – Infopedia, National Library Board Singapore",
+          "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_1805_2011-03-30.html"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Origin uncertain: attributed variously to the British Cornish pasty, Portuguese empanada and Indian samosa, likely reaching the Malay Peninsula in the 1800s."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "asam-pedas",
+      "nameVi": "Asam pedas",
+      "nameEn": "Sour and spicy fish stew",
+      "altNames": [
+        "assam pedas"
+      ],
+      "category": "savory",
+      "dishType": "stew",
+      "origins": [
+        {
+          "provinceId": "my-melaka",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "fish (e.g. stingray, mackerel)",
+        "tamarind",
+        "chilli paste",
+        "okra",
+        "tomato",
+        "daun kesum (Vietnamese coriander)",
+        "torch ginger"
+      ],
+      "taste": [
+        "sour",
+        "spicy",
+        "savory",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Fish simmered in a tangy, fiery tamarind-chilli gravy with okra and tomato; Melaka's signature.",
+        "vi": "Fish simmered in a tangy, fiery tamarind-chilli gravy with okra and tomato; Melaka's signature."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Asam pedas – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Asam_pedas"
+        },
+        {
+          "title": "Asam pedas goes global – The Star",
+          "url": "https://www.thestar.com.my/news/community/2006/11/07/asam-pedas-goes-global"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Strongly associated with Melaka (heritage sources claim it began there) but Wikipedia says it is believed to come from Minangkabau cuisine of West Sumatra; origin is disputed."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2,
+      "halalCommon": true
+    },
+    {
+      "id": "ikan-bakar",
+      "nameVi": "Ikan bakar",
+      "nameEn": "Grilled fish with sambal",
+      "altNames": [
+        "ikan pari bakar",
+        "sambal stingray"
+      ],
+      "category": "savory",
+      "dishType": "grilled",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "stingray or other fish",
+        "sambal",
+        "banana leaf",
+        "lime",
+        "onion"
+      ],
+      "taste": [
+        "smoky",
+        "spicy",
+        "savory"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "dinner"
+      ],
+      "description": {
+        "en": "Fish or stingray slathered in sambal and grilled on banana leaf over charcoal, served with lime.",
+        "vi": "Fish or stingray slathered in sambal and grilled on banana leaf over charcoal, served with lime."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Sambal stingray – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sambal_stingray"
+        },
+        {
+          "title": "Ikan bakar in Melaka – Migrationology",
+          "url": "https://www.migrationology.com/ikan-bakar-melaka-malaysia/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Malay for 'grilled fish'; the sambal stingray version is often grilled on banana leaf, with Melaka's Portuguese Settlement known for seafood grills."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "mee-rebus",
+      "nameVi": "Mee rebus",
+      "nameEn": "Noodles in sweet potato gravy",
+      "altNames": [
+        "mee Jawa"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "my-johor",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "yellow noodles",
+        "sweet potato gravy",
+        "beef or shrimp stock",
+        "boiled egg",
+        "tofu",
+        "bean sprouts",
+        "lime",
+        "green chilli",
+        "fried shallots"
+      ],
+      "taste": [
+        "sweet",
+        "savory",
+        "rich",
+        "spicy"
+      ],
+      "dietary": [
+        "contains-egg",
+        "contains-beef",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Yellow noodles in a thick, sweet-savoury sweet potato gravy topped with egg, tofu, lime and chillies.",
+        "vi": "Yellow noodles in a thick, sweet-savoury sweet potato gravy topped with egg, tofu, lime and chillies."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Mee rebus – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mee_rebus"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Exact origins unclear; often linked to Javanese roots (mee Jawa), with Johor known for its thick sweet-potato gravy version."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": true
+    },
+    {
+      "id": "penang-hokkien-mee",
+      "nameVi": "Hokkien mee (福建面)",
+      "nameEn": "Penang prawn noodle soup",
+      "altNames": [
+        "hae mee",
+        "prawn mee",
+        "har mee"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "yellow noodles and rice vermicelli",
+        "prawn-and-pork-rib broth",
+        "prawns",
+        "sliced pork",
+        "kangkung",
+        "bean sprouts",
+        "boiled egg",
+        "fried shallots",
+        "chilli paste"
+      ],
+      "taste": [
+        "savory",
+        "spicy",
+        "umami",
+        "rich"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Penang's spicy prawn broth with noodles, prawns, pork slices, egg and greens.",
+        "vi": "Penang's spicy prawn broth with noodles, prawns, pork slices, egg and greens."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Hokkien mee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hokkien_mee"
+        },
+        {
+          "title": "A day in the life with Penang's 888 Hokkien Mee – MICHELIN Guide",
+          "url": "https://guide.michelin.com/my/en/article/dining-out/a-day-in-the-life-with-penang-s-888-hokkien-mee"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Hokkien dish from Fujian; Penang's version is a soup made from prawn heads and shells with pork ribs, unlike the stir-fried KL Hokkien mee. Not halal (pork stock)."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2,
+      "halalCommon": false
+    },
+    {
+      "id": "kai-si-hor-fun",
+      "nameVi": "怡保鸡丝河粉 (Kai si hor fun)",
+      "nameEn": "Ipoh shredded chicken rice noodles",
+      "altNames": [
+        "Ipoh hor fun"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-perak",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "flat rice noodles (hor fun)",
+        "chicken and prawn broth",
+        "shredded chicken",
+        "prawns",
+        "prawn oil",
+        "spring onion",
+        "fried shallots"
+      ],
+      "taste": [
+        "light",
+        "savory",
+        "umami"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Silky Ipoh flat rice noodles in a clear chicken-and-prawn broth with shredded chicken and prawns.",
+        "vi": "Silky Ipoh flat rice noodles in a clear chicken-and-prawn broth with shredded chicken and prawns."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ipoh kai si hor fun – Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/leisure/food/2021/05/19/ipoh-kai-si-hor-fun-lip-smacking-down-to-the-last-drop"
+        },
+        {
+          "title": "Bean sprouts chicken – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bean_sprouts_chicken"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: An Ipoh (Perak) speciality of smooth flat rice noodles in clear chicken-and-prawn broth; locals credit Ipoh's spring water for the silky hor fun."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "satay-celup",
+      "nameVi": "Satay celup",
+      "nameEn": "Satay steamboat",
+      "altNames": [
+        "sate celup"
+      ],
+      "category": "savory",
+      "dishType": "skewer",
+      "origins": [
+        {
+          "provinceId": "my-melaka",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "skewered seafood, meat, tofu and vegetables",
+        "spicy peanut sauce",
+        "bread"
+      ],
+      "taste": [
+        "nutty",
+        "spicy",
+        "savory",
+        "sweet"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Pick skewers of seafood, meat and vegetables and cook them at your table in bubbling peanut satay sauce.",
+        "vi": "Pick skewers of seafood, meat and vegetables and cook them at your table in bubbling peanut satay sauce."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Satay celup – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Satay_celup"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Melaka speciality where raw and semi-cooked skewers are dunked into a pot of hot peanut satay sauce; one restaurant credits Guangdong peddlers, which is unverified."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1
+    },
+    {
+      "id": "lemang",
+      "nameVi": "Lemang",
+      "nameEn": "Glutinous rice cooked in bamboo",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "glutinous rice",
+        "coconut milk",
+        "salt",
+        "bamboo tube",
+        "banana leaf"
+      ],
+      "taste": [
+        "savory",
+        "creamy",
+        "smoky",
+        "chewy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Glutinous rice and coconut milk slow-roasted in bamboo over fire, eaten with rendang at Hari Raya.",
+        "vi": "Glutinous rice and coconut milk slow-roasted in bamboo over fire, eaten with rendang at Hari Raya."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Lemang – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lemang"
+        },
+        {
+          "title": "Lemang treat fuels Raya spirit – The Star",
+          "url": "https://www.thestar.com.my/metro/metro-news/2025/04/02/lemang-treat-fuels-raya-spirit"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Wikipedia lists West Sumatra, Indonesia as its origin; in Malaysia it is a Hari Raya staple eaten with rendang or serunding."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "popiah",
+      "nameVi": "薄饼 (Popiah)",
+      "nameEn": "Fresh spring roll",
+      "altNames": [
+        "poh piah",
+        "lumpia"
+      ],
+      "category": "snack",
+      "dishType": "rolls",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "thin wheat crepe",
+        "braised jicama",
+        "lettuce",
+        "bean sprouts",
+        "egg",
+        "tofu",
+        "shrimp",
+        "fried shallots",
+        "sweet sauce",
+        "chilli"
+      ],
+      "taste": [
+        "fresh",
+        "sweet",
+        "savory",
+        "light"
+      ],
+      "dietary": [
+        "contains-egg",
+        "contains-seafood",
+        "vegetarian-version-common"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "lunch"
+      ],
+      "description": {
+        "en": "Soft crepe rolled around braised jicama, egg, bean sprouts and sweet sauce; fresh, not fried.",
+        "vi": "Soft crepe rolled around braised jicama, egg, bean sprouts and sweet sauce; fresh, not fried."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Popiah – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Popiah"
+        },
+        {
+          "title": "Spring roll? We call it poh piah in Penang – Malay Mail",
+          "url": "https://www.malaymail.com/news/eat-drink/2014/11/30/spring-roll-we-call-it-poh-piah-in-penang/792609"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Of Fujian (Hokkien/Teochew) origin; the name means 'thin flatbread', and braised jicama is the essential filling. Some hawkers add pork lard."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true
+    },
+    {
+      "id": "nasi-campur",
+      "nameVi": "Nasi campur",
+      "nameEn": "Mixed rice buffet",
+      "altNames": [
+        "economy rice",
+        "chap fan"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice",
+        "choice of curries",
+        "fried chicken",
+        "fish",
+        "vegetables",
+        "sambal",
+        "rendang"
+      ],
+      "taste": [
+        "savory",
+        "spicy",
+        "rich"
+      ],
+      "dietary": [
+        "vegetarian-version-common"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Point-and-pick rice buffet: choose curries, fried chicken, fish and vegetables to pile on your rice.",
+        "vi": "Point-and-pick rice buffet: choose curries, fried chicken, fish and vegetables to pile on your rice."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Nasi campur – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nasi_campur"
+        },
+        {
+          "title": "Economy rice – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Economy_rice"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: In Malaysia usually Malay mixed rice, choosing lauk (side dishes) from a buffet; 'economy rice' is the Chinese-style counterpart."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "lok-lok",
+      "nameVi": "Lok-lok",
+      "nameEn": "Skewered hot pot",
+      "altNames": [
+        "luk luk"
+      ],
+      "category": "snack",
+      "dishType": "skewer",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "skewered fish balls, seafood, meat, tofu and vegetables",
+        "boiling broth",
+        "peanut sauce",
+        "chilli sauce",
+        "sweet sauce"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "spicy",
+        "nutty"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "late-night",
+        "dinner"
+      ],
+      "description": {
+        "en": "Pick skewers from a roadside van, boil or fry them, then dip in peanut, chilli or sweet sauce.",
+        "vi": "Pick skewers from a roadside van, boil or fry them, then dip in peanut, chilli or sweet sauce."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Lok-lok – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lok-lok"
+        },
+        {
+          "title": "Lok lok, the perfect street food – Malay Mail",
+          "url": "https://www.malaymail.com/news/eat-drink/2016/07/31/lok-lok-its-the-perfect-street-food/1172733"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Malaysian street-food skewer format whose origin is unknown according to Malay Mail; sold from roadside vans, especially at night."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true
+    },
+    {
+      "id": "cendol",
+      "nameVi": "Cendol",
+      "nameEn": "Pandan jelly with coconut milk and palm sugar",
+      "altNames": [
+        "chendol"
+      ],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "provinceId": "my-melaka",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "pandan rice-flour jelly",
+        "coconut milk",
+        "gula melaka syrup",
+        "shaved ice",
+        "red beans"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "fragrant"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Green pandan jelly noodles over shaved ice with coconut milk and smoky gula melaka syrup.",
+        "vi": "Green pandan jelly noodles over shaved ice with coconut milk and smoky gula melaka syrup."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Cendol – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cendol"
+        },
+        {
+          "title": "Cendol is the signature sweet of Malaysia – Saveur",
+          "url": "https://www.saveur.com/malaysia-cendol-shaved-ice-dessert"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Origin disputed (Java is the most cited theory); declared a Malaysian heritage food, and the Malaysian version uses Melaka palm sugar (gula melaka) and often red beans."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": true
+    },
+    {
+      "id": "ais-kacang",
+      "nameVi": "Ais kacang",
+      "nameEn": "Shaved ice with red beans",
+      "altNames": [
+        "ABC",
+        "air batu campur",
+        "ice kacang"
+      ],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "shaved ice",
+        "red beans",
+        "sweet corn",
+        "grass jelly",
+        "attap chee (palm seeds)",
+        "peanuts",
+        "rose syrup",
+        "gula melaka",
+        "evaporated or condensed milk"
+      ],
+      "taste": [
+        "sweet",
+        "fresh",
+        "creamy"
+      ],
+      "dietary": [
+        "contains-dairy",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "A mound of shaved ice over red beans, corn and jelly, drenched in colourful syrups and milk.",
+        "vi": "A mound of shaved ice over red beans, corn and jelly, drenched in colourful syrups and milk."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ais kacang – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ais_kacang"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Wikipedia lists Malaysia as its origin; early versions date from around the First World War when ice became cheaper."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "apam-balik",
+      "nameVi": "Apam balik",
+      "nameEn": "Peanut turnover pancake",
+      "altNames": [
+        "ban chang kuih",
+        "martabak manis",
+        "min jiang kueh"
+      ],
+      "category": "snack",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "batter",
+        "crushed peanuts",
+        "sugar",
+        "sweet corn",
+        "butter or margarine"
+      ],
+      "taste": [
+        "sweet",
+        "nutty",
+        "crunchy"
+      ],
+      "dietary": [
+        "contains-peanut",
+        "contains-egg",
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "late-night"
+      ],
+      "description": {
+        "en": "Thick or crispy griddle pancake folded over crushed peanuts, sugar and creamed corn.",
+        "vi": "Thick or crispy griddle pancake folded over crushed peanuts, sugar and creamed corn."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Apam balik – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Apam_balik"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Wikipedia gives Fujian, China as its origin, brought to Southeast Asia by Hokkien and Teochew immigrants; the Malay name means 'turnover pancake'."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "kuih-lapis",
+      "nameVi": "Kuih lapis",
+      "nameEn": "Layered steamed cake",
+      "altNames": [
+        "kuih lapis sagu"
+      ],
+      "category": "sweet",
+      "dishType": "confection",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice flour",
+        "tapioca flour",
+        "coconut milk",
+        "sugar",
+        "food colouring"
+      ],
+      "taste": [
+        "sweet",
+        "chewy",
+        "creamy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Chewy, rainbow-layered steamed cake of rice flour and coconut milk, peeled apart layer by layer.",
+        "vi": "Chewy, rainbow-layered steamed cake of rice flour and coconut milk, peeled apart layer by layer."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Kuih – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kuih"
+        },
+        {
+          "title": "Which Malaysian kuih are you? – Tourism Malaysia",
+          "url": "https://malaysia.travel/explore/which-malaysian-kuih-are-you"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: One of the many Malay and Nyonya kuih; a steamed cake of rice flour and coconut milk built up in many coloured layers."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "onde-onde",
+      "nameVi": "Onde-onde",
+      "nameEn": "Palm sugar glutinous rice balls",
+      "altNames": [
+        "buah melaka"
+      ],
+      "category": "sweet",
+      "dishType": "confection",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "glutinous rice flour",
+        "pandan",
+        "gula melaka",
+        "grated coconut"
+      ],
+      "taste": [
+        "sweet",
+        "chewy",
+        "fragrant"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Pandan rice balls that burst with molten palm sugar, rolled in fresh grated coconut.",
+        "vi": "Pandan rice balls that burst with molten palm sugar, rolled in fresh grated coconut."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Kuih – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kuih"
+        },
+        {
+          "title": "5 Malaysian kuih every foodie must try – Going Places (Malaysia Airlines)",
+          "url": "https://goingplaces.malaysiaairlines.com/5-malaysian-kuih-every-self-respecting-foodie-must-try/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A traditional kuih: pandan glutinous rice balls filled with palm sugar and rolled in grated coconut."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "pisang-goreng",
+      "nameVi": "Pisang goreng",
+      "nameEn": "Banana fritters",
+      "altNames": [
+        "goreng pisang",
+        "cekodok pisang"
+      ],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "banana",
+        "flour batter",
+        "rice flour",
+        "oil"
+      ],
+      "taste": [
+        "sweet",
+        "crunchy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Battered, deep-fried bananas from roadside stalls; crisp outside, soft and sweet inside.",
+        "vi": "Battered, deep-fried bananas from roadside stalls; crisp outside, soft and sweet inside."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Banana fritter – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Banana_fritter"
+        },
+        {
+          "title": "Going bananas for golden bites – The Star",
+          "url": "https://www.thestar.com.my/food/food-news/2025/06/05/going-bananas-for-golden-bites"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A traditional snack of Indonesia and Malaysia, sold at roadside stalls as a tea-time treat."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "teh-tarik",
+      "nameVi": "Teh tarik",
+      "nameEn": "Pulled milk tea",
+      "altNames": [],
+      "category": "drink",
+      "dishType": "tea",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "strong black tea",
+        "condensed milk",
+        "evaporated milk"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "rich"
+      ],
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon",
+        "late-night"
+      ],
+      "description": {
+        "en": "Strong black tea and condensed milk 'pulled' between cups from a height into a frothy, sweet brew.",
+        "vi": "Strong black tea and condensed milk 'pulled' between cups from a height into a frothy, sweet brew."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Teh tarik – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teh_tarik"
+        },
+        {
+          "title": "Teh tarik: Malaysia's iconic art of 'pulled tea' – Arab News",
+          "url": "https://www.arabnews.com/node/2588529"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Created by Indian Muslim (mamak) immigrants, widely believed after World War II; often called Malaysia's national drink and part of the 2024 UNESCO-listed Malaysian breakfast culture."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "kopi",
+      "nameVi": "Kopi",
+      "nameEn": "Malaysian kopitiam coffee",
+      "altNames": [
+        "kopi O",
+        "kopi C",
+        "kopi peng"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "dark-roasted coffee (sugar and margarine roast)",
+        "condensed or evaporated milk",
+        "sugar"
+      ],
+      "taste": [
+        "bitter",
+        "sweet",
+        "rich",
+        "smoky"
+      ],
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Dark, thick kopitiam coffee brewed through a cloth sock; order kopi (condensed milk), kopi O or kopi C.",
+        "vi": "Dark, thick kopitiam coffee brewed through a cloth sock; order kopi (condensed milk), kopi O or kopi C."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Kopi (drink) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kopi_(drink)"
+        },
+        {
+          "title": "Kopitiam – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kopitiam"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Hainanese-style coffee of the kopitiam: Robusta/Liberica beans roasted with sugar and margarine; kopi O is black with sugar (Hokkien 'o' = black), kopi C adds evaporated milk."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "ipoh-white-coffee",
+      "nameVi": "Ipoh white coffee (怡保白咖啡)",
+      "nameEn": "Ipoh white coffee",
+      "altNames": [
+        "kopi putih"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "provinceId": "my-perak",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "coffee beans roasted with palm-oil margarine",
+        "condensed milk"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "rich",
+        "nutty"
+      ],
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Ipoh's lighter, margarine-roasted coffee whipped with condensed milk into a smooth, caramelly cup.",
+        "vi": "Ipoh's lighter, margarine-roasted coffee whipped with condensed milk into a smooth, caramelly cup."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ipoh white coffee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ipoh_white_coffee"
+        },
+        {
+          "title": "Why Ipoh white coffee was listed among the world's best – The Star",
+          "url": "https://www.thestar.com.my/lifestyle/living/2024/05/05/the-secret-of-ipoh-white-coffee-listed-as-one-of-the-world039s-best-coffee-drinks"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Tradition credits Hainanese roasters in Ipoh's Old Town; beans are roasted with palm-oil margarine and served with condensed milk, 'white' referring to the milk/lighter roast, not colour."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "halalCommon": true
+    },
+    {
+      "id": "milo-dinosaur",
+      "nameVi": "Milo dinosaur",
+      "nameEn": "Iced Milo topped with Milo powder",
+      "altNames": [
+        "Milo dino"
+      ],
+      "category": "drink",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "Milo malted chocolate",
+        "milk or condensed milk",
+        "ice",
+        "extra Milo powder"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "rich"
+      ],
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "late-night"
+      ],
+      "description": {
+        "en": "Iced Milo crowned with a mountain of dry Milo powder; a mamak-stall sugar rush.",
+        "vi": "Iced Milo crowned with a mountain of dry Milo powder; a mamak-stall sugar rush."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Milo dinosaur – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Milo_dinosaur"
+        },
+        {
+          "title": "Milo Dinosaur: life and times of a Southeast Asian national beverage – IIAS",
+          "url": "https://www.iias.asia/the-newsletter/article/milo-dinosaur-life-and-times-southeast-asian-national-beverage"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Origin disputed between Malaysia and Singapore; it is iced Milo (an Australian malt drink sold in Malaya since the 1930s) heaped with undissolved Milo powder, typically at mamak stalls."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "sirap-bandung",
+      "nameVi": "Sirap bandung",
+      "nameEn": "Rose syrup milk",
+      "altNames": [
+        "bandung",
+        "air bandung"
+      ],
+      "category": "drink",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rose syrup",
+        "evaporated or condensed milk",
+        "ice"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Bright pink iced drink of rose syrup and evaporated milk, sweet and floral; a Ramadan favourite.",
+        "vi": "Bright pink iced drink of rose syrup and evaporated milk, sweet and floral; a Ramadan favourite."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Bandung (drink) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bandung_(drink)"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Origin unclear (Singapore, Malaysia and an Indian rose-milk recipe are all suggested); 'bandung' means paired, for rose syrup combined with evaporated or condensed milk. Popular during Ramadan."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "air-mata-kucing",
+      "nameVi": "Air mata kucing",
+      "nameEn": "Longan and monk fruit drink",
+      "altNames": [
+        "cat's eye drink"
+      ],
+      "category": "drink",
+      "dishType": "tea",
+      "origins": [
+        {
+          "provinceId": "my-kuala-lumpur",
+          "regionId": "my-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-central"
+      ],
+      "ingredients": [
+        "dried longan",
+        "monk fruit (luo han guo)",
+        "winter melon",
+        "rock sugar",
+        "ice"
+      ],
+      "taste": [
+        "sweet",
+        "herbal",
+        "fresh",
+        "light"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Cooling iced brew of dried longan, monk fruit and winter melon, a Petaling Street classic.",
+        "vi": "Cooling iced brew of dried longan, monk fruit and winter melon, a Petaling Street classic."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Petaling Street air mata kucing – Time Out Kuala Lumpur",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/petaling-street-air-mata-kucing"
+        },
+        {
+          "title": "The best local drinks in KL – Time Out Kuala Lumpur",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/the-best-malaysian-drinks-in-kl"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A cooling herbal drink famously sold at a Petaling Street stall in KL; 'mata kucing' (cat's eye) refers to longan."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "halalCommon": true
+    },
+    {
+      "id": "teh-c-peng-special",
+      "nameVi": "Teh C peng special",
+      "nameEn": "Sarawak three-layer iced tea",
+      "altNames": [
+        "three-layer tea",
+        "teh C special"
+      ],
+      "category": "drink",
+      "dishType": "tea",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "black tea",
+        "evaporated milk",
+        "gula apong or gula melaka syrup",
+        "ice"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "rich"
+      ],
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Sarawak's iced tea in three striking layers of palm sugar, evaporated milk and black tea.",
+        "vi": "Sarawak's iced tea in three striking layers of palm sugar, evaporated milk and black tea."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Sarawak's famous 3-layer tea – Sarawak Tourism",
+          "url": "https://sarawaktourism.com/blog/sarawaks-famous-3-layer-tea-for-iftar"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A Sarawak iced tea layered from palm sugar syrup (traditionally nipah gula apong), evaporated milk and black tea; Sarawak Tourism says it was first enjoyed in Kuching."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "halalCommon": true
+    }
+  ]
+}

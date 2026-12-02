@@ -5,7 +5,7 @@ import type { Map as MLMap, Marker as MLMarker, LngLatBoundsLike, GeoJSONSource 
 import Supercluster from "supercluster";
 import type { Dish } from "@/lib/data/schema";
 import { dishPositions, maxTierForZoom, regionAnchors, zoomLevelName } from "@/lib/food/map-points";
-import { VIETNAM_BBOX } from "@/lib/geo/svg";
+import { useDestination } from "@/lib/places/use-destination";
 import { frameBox, unionBox, type BBox } from "@/lib/geo/frame";
 import { useT } from "@/lib/i18n/use-t";
 import { sized } from "@/components/food/dish-image";
@@ -80,6 +80,10 @@ const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&l
 export function VietnamMap(props: Props) {
   const { t, locale } = useT();
   const { provinces, regions, provinceById, archipelagos, regionById } = useFoodData();
+  // D179 — the map shows the chosen country (the parent remounts this component when it changes).
+  const dest = useDestination();
+  const BBOX = dest.bbox;
+  const [[mbW, mbS], [mbE, mbN]] = dest.maxBounds;
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
   const markersRef = useRef<MLMarker[]>([]);
@@ -91,8 +95,8 @@ export function VietnamMap(props: Props) {
   const propsRef = useRef(props);
   useEffect(() => { propsRef.current = props; });
 
-  const geo = useQuery({ queryKey: ["geo", "vietnam"], queryFn: () => fetchJson("/geo/vietnam.json") });
-  const regionGeo = useQuery({ queryKey: ["geo", "regions"], queryFn: () => fetchJson("/geo/regions.json") });
+  const geo = useQuery({ queryKey: ["geo", dest.geo.country], queryFn: () => fetchJson(dest.geo.country) });
+  const regionGeo = useQuery({ queryKey: ["geo", dest.geo.regions], queryFn: () => fetchJson(dest.geo.regions) });
 
   const anchors = useMemo(() => regionAnchors(regions, provinces), [regions, provinces]);
   const positions = useMemo(() => dishPositions(props.dishes, provinceById, anchors), [props.dishes, provinceById, anchors]);
@@ -138,12 +142,12 @@ export function VietnamMap(props: Props) {
               { id: "island-dots", type: "circle", source: "islands", paint: { "circle-radius": ["interpolate", ["linear"], ["zoom"], 4, 2.2, 9, 4], "circle-color": "#C4923A", "circle-stroke-color": "#FFFDF8", "circle-stroke-width": 1 } },
             ],
           },
-          bounds: VIETNAM_BBOX as LngLatBoundsLike,
+          bounds: BBOX as LngLatBoundsLike,
           fitBoundsOptions: { padding: 16 },
-          maxBounds: [[96, 4], [121, 27]],
+          maxBounds: dest.maxBounds,
           minZoom: 3.6,
           maxZoom: 10,
-          attributionControl: { compact: true, customAttribution: "Boundaries: geoBoundaries (Public Domain)" },
+          attributionControl: { compact: true, customAttribution: dest.attribution },
           dragRotate: false,
           pitchWithRotate: false,
           renderWorldCopies: false,
@@ -179,7 +183,7 @@ export function VietnamMap(props: Props) {
       map.on("error", (e) => console.warn("[map]", e.error?.message));
     })();
     return () => { cancelled = true; };
-  }, [geo.data, regionGeo.data, regions]);
+  }, [geo.data, regionGeo.data, regions]); // eslint-disable-line react-hooks/exhaustive-deps -- D179: remounted per country
 
   useEffect(() => () => { mapRef.current?.remove(); mapRef.current = null; }, []);
 
@@ -206,9 +210,9 @@ export function VietnamMap(props: Props) {
     for (const a of archipelagos) {
       add([a.labelPoint[0] - (a.id === "truong-sa" ? 0.9 : 0), a.labelPoint[1] + 0.9], `<div class="text-center text-[10.5px] font-semibold leading-tight text-[#6b4e10] whitespace-nowrap" style="text-shadow:0 0 3px #E4EBE4">${esc(a.nameVi)}<br/><span class="font-normal opacity-75">(${esc(provinceById.get(a.parentProvinceId)?.nameVi ?? "")})</span></div>`, "map-label map-label-arch");
     }
-    add([112.6, 13.0], `<div class="font-display text-[14px] italic tracking-[0.18em] text-[#7d9a95]/80 whitespace-nowrap">${esc(t("explore.eastSea"))}</div>`, "map-label map-label-sea");
+    if (dest.cc === "vn") add([112.6, 13.0], `<div class="font-display text-[14px] italic tracking-[0.18em] text-[#7d9a95]/80 whitespace-nowrap">${esc(t("explore.eastSea"))}</div>`, "map-label map-label-sea");
     return () => labels.forEach((m) => m.remove());
-  }, [ready, regions, provinces, archipelagos, anchors, provinceById, t]);
+  }, [ready, regions, provinces, archipelagos, anchors, provinceById, t, dest.cc]);
 
   // ---- Selection highlight ------------------------------------------------------------------
   useEffect(() => {
@@ -232,7 +236,7 @@ export function VietnamMap(props: Props) {
       const g = feats.find((x) => x.properties.id === id)?.geometry;
       return (g && frameBox(g)) || (provinceById.get(id)!.bbox as BBox);
     };
-    let b: BBox = VIETNAM_BBOX as BBox;
+    let b: BBox = BBOX as BBox;
     if (f.kind === "province") b = frameOf(f.id);
     if (f.kind === "region") b = unionBox(provinces.filter((p) => p.regionId === f.id).map((p) => frameOf(p.id)));
     map.fitBounds(b as LngLatBoundsLike, { padding: f.kind === "all" ? 16 : 40, maxZoom: f.kind === "province" ? 8.6 : 7.4, duration: 700 });
@@ -252,7 +256,7 @@ export function VietnamMap(props: Props) {
     const visible = props.dishes.filter((d) => d.prominence <= tier);
     const index = new Supercluster<{ id: string }>({ radius: 46, maxZoom: 11, minPoints: 2 });
     index.load(visible.map((d) => ({ type: "Feature", properties: { id: d.id }, geometry: { type: "Point", coordinates: positions.get(d.id)! } })));
-    const clusters = index.getClusters([96, 4, 121, 27], zInt);
+    const clusters = index.getClusters([mbW, mbS, mbE, mbN], zInt);
     markersRef.current.forEach((m) => m.remove());
     const byId = new Map(visible.map((d) => [d.id, d]));
     const showNames = zoom - baseZoom >= 0.9;

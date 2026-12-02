@@ -12,6 +12,7 @@ import { useUser } from "@/lib/store/user";
 import { useT } from "@/lib/i18n/use-t";
 import { useAuth } from "@/components/shell/auth-provider";
 import { useFoodData } from "@/components/food/food-data";
+import { useDestination } from "@/lib/places/use-destination";
 import { passportProgress } from "@/lib/food/passport";
 import { inkFor, stampDate } from "@/lib/food/stamp";
 import { DishArt } from "@/components/food/dish-art";
@@ -49,7 +50,9 @@ function Paper({ children, testid }: { children: React.ReactNode; testid?: strin
 export function PassportBook() {
   const { t, locale } = useT();
   const L = (k: keyof typeof C) => C[k][locale];
-  const { dishes, regions, regionById, dishById, restaurants } = useFoodData();
+  const { dishes, regions, regionById, dishById, restaurants, provinces } = useFoodData();
+  // D179 — the Passport shows the chosen country's dishes, regions and city.
+  const dest = useDestination();
   const { status, user, profile } = useAuth();
   const triedObj = useUser((s) => s.tried);
   const visited = useUser((s) => s.visited);
@@ -75,14 +78,14 @@ export function PassportBook() {
       body: (
         <button type="button" onClick={() => setPage(1)} aria-label={L("openAria")} className="passport-cover flex h-full w-full rounded-[6px_14px_14px_6px] p-3.5 text-[#E0C48A]" data-testid="passport-cover">
           <span className="flex flex-1 flex-col items-center justify-between rounded border border-[#E0C48A]/55 px-4 pb-5 pt-9 text-center font-display">
-            <span className="text-[11.5px] tracking-[0.2em]">K’S EXPERIENCE · ẨM THỰC VIỆT NAM</span>
+            <span className="text-[11.5px] tracking-[0.2em]">K’S EXPERIENCE · {dest.cuisine.vi.toUpperCase()}</span>
             <span className="flex flex-col items-center gap-4">
               <span className="text-[26px] font-bold leading-tight tracking-[0.04em]">HỘ CHIẾU<br />ẨM THỰC</span>
               <span className="grid size-20 place-items-center rounded-full border-[1.5px] border-[#E0C48A] shadow-[inset_0_0_0_5px_#5E1626,inset_0_0_0_6px_#E0C48A]">
                 <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" aria-hidden><path d="M3 12h18a9 9 0 0 1-18 0z" /><path d="M8 8c0-1.5 1-1.5 1-3M12 8c0-1.5 1-1.5 1-3M16 8c0-1.5 1-1.5 1-3" /><path d="M14 2.5l6 7M16.5 2l5.5 6.5" /></svg>
               </span>
               <span className="text-xl font-semibold tracking-[0.3em]">FOOD PASSPORT</span>
-              <span className="text-[13px] italic">Thành phố Hồ Chí Minh</span>
+              <span className="text-[13px] italic">{dest.cc === "vn" ? "Thành phố Hồ Chí Minh" : dest.city.en}</span>
             </span>
             <span className="text-[11px] tracking-[0.24em]">{L("open")}</span>
           </span>
@@ -108,18 +111,18 @@ export function PassportBook() {
             <dl className="grid min-w-0 flex-1 grid-cols-2 content-start gap-2.5" data-testid="passport-stats">
               <div className="col-span-2"><dt><Label vi="Tên" en="Name" /></dt><dd className="truncate text-[17px]">{name}</dd></div>
               <div><dt><Label vi="Từ" en="Since" /></dt><dd className="text-[15px]">{since ? stampDate(since) : "—"}</dd></div>
-              <div><dt><Label vi="Nơi ăn" en="City" /></dt><dd className="text-[15px]">TP.HCM</dd></div>
+              <div><dt><Label vi="Nơi ăn" en="City" /></dt><dd className="text-[15px]">{dest.cc === "vn" ? "TP.HCM" : dest.city.en}</dd></div>
               <div><dt><Label vi="Đã thử" en="Tried" /><span className="sr-only">{t("passport.tried")}</span></dt><dd className="text-[15px]" data-testid="passport-tried">{p.triedCount}/{p.total}</dd></div>
-              <div><dt><Label vi="Vùng" en="Regions" /></dt><dd className="text-[15px]" data-testid="passport-regions-explored">{p.regionsExplored}/6</dd></div>
+              <div><dt><Label vi="Vùng" en="Regions" /></dt><dd className="text-[15px]" data-testid="passport-regions-explored">{p.regionsExplored}/{regions.length}</dd></div>
             </dl>
           </div>
           <dl className="grid grid-cols-2 gap-2.5 sm:grid-cols-4" data-testid="passport-more-stats">
-            <div><dt><Label vi="Tỉnh" en="Provinces" /><span className="sr-only">{t("passport.provinces")}</span></dt><dd className="text-[15px]">{p.provincesTried}/63</dd></div>
+            <div><dt><Label vi="Tỉnh" en="Provinces" /><span className="sr-only">{t("passport.provinces")}</span></dt><dd className="text-[15px]">{p.provincesTried}/{provinces.length}</dd></div>
             <div><dt><Label vi="Quán" en="Restaurants" /><span className="sr-only">{t("passport.venuesVisited")}</span></dt><dd className="text-[15px]" data-testid="passport-visited">{visits.length}</dd></div>
             <div><dt><Label vi="Đã lưu" en="Saved" /><span className="sr-only">{t("passport.saved")}</span></dt><dd className="text-[15px]">{savedCount}</dd></div>
             <div><dt><Label vi="Ghi chú" en="Notes" /><span className="sr-only">{t("passport.notes")}</span></dt><dd className="text-[15px]" data-testid="passport-notes">{memories.length}</dd></div>
             <div className="col-span-2"><dt><Label vi="Món yêu thích" en="Favourite" /></dt><dd className="text-[15px]">{fav ? `${fav.nameVi} ${"★".repeat(favourite![1].rating ?? 0)}` : "—"}</dd></div>
-            <div className="col-span-2"><dt><Label vi="Vùng hoàn thành" en="Regions done" /><span className="sr-only">{t("passport.regionsDone")}</span></dt><dd className="text-[15px]">{p.regionsCompleted}/6</dd></div>
+            <div className="col-span-2"><dt><Label vi="Vùng hoàn thành" en="Regions done" /><span className="sr-only">{t("passport.regionsDone")}</span></dt><dd className="text-[15px]">{p.regionsCompleted}/{regions.length}</dd></div>
           </dl>
           <p className="text-[13.5px] leading-snug text-[#4B3E33]">{L("own")}</p>
           <p className="mt-auto overflow-hidden whitespace-nowrap border-t border-[#8C7346]/35 pt-2.5 font-stamp text-[12.5px] leading-relaxed tracking-[0.06em] text-[#3B302A]" aria-hidden>

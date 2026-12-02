@@ -26,6 +26,8 @@ import { Flag as CountryFlag } from "@/components/settings/flag";
 export function SettingsView() {
   const { t, locale } = useT();
   const s = settingsDict(locale);
+  const destination = useUser((x) => x.destination);
+  const setDestination = useUser((x) => x.setDestination);
   const u = useUser();
   const router = useRouter();
   const current = EXPERIENCES.find((e) => e.id === u.experience) ?? EXPERIENCES[0];
@@ -43,20 +45,25 @@ export function SettingsView() {
       <YourBusinessSettings />
 
       <SettingsSection title={s.yourExperience} id="your-experience">
-        {/* D130: country & city. Only Ho Chi Minh City has researched data; the others are listed as coming soon. */}
+        {/* D130/D179: country & city — Vietnam (HCMC), Thailand (Bangkok), Malaysia (Kuala Lumpur). */}
         <SettingsBlock id="destination">
           <h3 className="mb-1 font-medium">{s.destination}</h3>
           <p className="mb-3 text-xs text-muted">{s.destinationIntro}</p>
           <ul className="grid gap-2 sm:grid-cols-2">
             {DESTINATIONS.map((dst) => {
-              const active = dst.status === "active";
+              const available = dst.status === "active";
+              const current = dst.id === destination;
               return (
                 <li key={dst.id}>
-                  <div
-                    className={cn("flex items-center gap-3 rounded-2xl border p-3.5", active ? "border-forest bg-sage-soft/60" : "cursor-not-allowed border-line bg-ivory text-charcoal/60")}
+                  <button
+                    type="button"
+                    disabled={!available}
+                    onClick={() => setDestination(dst.id)}
+                    className={cn("flex w-full items-center gap-3 rounded-2xl border p-3.5 text-left", current ? "border-forest bg-sage-soft/60" : available ? "border-line bg-paper hover:border-forest/50" : "cursor-not-allowed border-line bg-ivory text-charcoal/60")}
                     data-testid={`destination-${dst.id}`}
-                    aria-disabled={!active}
-                    aria-current={active ? "true" : undefined}
+                    aria-disabled={!available}
+                    aria-pressed={current}
+                    aria-current={current ? "true" : undefined}
                   >
                     <span className="flex size-10 shrink-0 overflow-hidden rounded-full ring-1 ring-line" title={loc(dst.country, locale)} data-testid={`flag-${dst.countryCode}`}>
                       <CountryFlag code={dst.countryCode} className="size-full" />
@@ -65,8 +72,8 @@ export function SettingsView() {
                       <span className="block font-medium">{loc(dst.city, locale)}</span>
                       <span className="block text-xs text-muted">{loc(dst.country, locale)}</span>
                     </span>
-                    <span className="shrink-0">{active ? <Badge tone="forest"><Check className="size-3" /> {t("settings.active")}</Badge> : <Badge tone="outline"><Lock className="size-3" /> {t("settings.soon")}</Badge>}</span>
-                  </div>
+                    <span className="shrink-0">{current ? <Badge tone="forest"><Check className="size-3" /> {t("settings.active")}</Badge> : available ? null : <Badge tone="outline"><Lock className="size-3" /> {t("settings.soon")}</Badge>}</span>
+                  </button>
                 </li>
               );
             })}
