@@ -67,7 +67,7 @@ banh-nam,Bánh nậm,Bánh nậm,,,snack,banh,thua-thien-hue,afternoon,contains-
 banh-bot-loc-hue,Bánh bột lọc Huế,Huế tapioca dumplings,,,snack,banh,thua-thien-hue,afternoon,contains-seafood|contains-pork,seed-unverified,seed
 che-hat-sen-long-nhan,Chè hạt sen long nhãn,Lotus seed and longan sweet soup,,,sweet,che,thua-thien-hue,afternoon,vegan,seed-unverified,seed
 me-xung-hue,Mè xửng Huế,Huế sesame candy,,,sweet,confection,thua-thien-hue,afternoon,vegan|contains-peanut,seed-unverified,seed
-banh-canh-nam-pho,Bánh canh Nam Phổ,Nam Phổ noodle soup,,,savory,noodle-soup,thua-thien-hue,breakfast,contains-seafood,seed-unverified,seed
+banh-canh-nam-pho,Bánh canh Nam Phổ,Nam Phổ noodle soup,,banh-canh,savory,noodle-soup,thua-thien-hue,breakfast,contains-seafood,seed-unverified,master
 mi-quang,Mì Quảng,Quảng-style turmeric noodles,,,savory,noodles,quang-nam,breakfast|lunch,contains-pork|contains-seafood|contains-peanut,seed-unverified,seed
 cao-lau-hoi-an,Cao lầu Hội An,Hội An cao lầu,,,savory,noodles,quang-nam,lunch|dinner,contains-pork,seed-unverified,seed
 com-ga-hoi-an,Cơm gà Hội An,Hội An chicken rice,,,savory,rice,quang-nam,lunch,contains-poultry,seed-unverified,seed
@@ -85,12 +85,12 @@ banh-it-la-gai-binh-dinh,Bánh ít lá gai Bình Định,Bình Định ramie dum
 nem-cho-huyen,Nem chợ Huyện,Chợ Huyện fermented pork,,,snack,cured,binh-dinh,afternoon,contains-pork,seed-unverified,seed
 banh-hoi-chao-long,Bánh hỏi cháo lòng,Woven rice noodles with offal porridge,,,savory,noodles,binh-dinh,breakfast,contains-pork|contains-offal,seed-unverified,seed
 mat-ca-ngu-dai-duong,Mắt cá ngừ đại dương,Ocean tuna eye stew,,,savory,stew,phu-yen,dinner,contains-fish,seed-unverified,seed
-banh-canh-he-phu-yen,Bánh canh hẹ Phú Yên,Phú Yên chive noodle soup,,,savory,noodle-soup,phu-yen,breakfast|dinner,contains-fish,seed-unverified,seed
+banh-canh-he-phu-yen,Bánh canh hẹ Phú Yên,Phú Yên chive noodle soup,,banh-canh,savory,noodle-soup,phu-yen,breakfast|dinner,contains-fish,seed-unverified,master
 bun-sua-nha-trang,Bún sứa Nha Trang,Nha Trang jellyfish noodle soup,,,savory,noodle-soup,khanh-hoa,breakfast|lunch,contains-seafood|contains-fish,seed-unverified,seed
 nem-nuong-ninh-hoa,Nem nướng Ninh Hòa,Ninh Hòa grilled pork rolls,,,savory,grilled,khanh-hoa,lunch|dinner,contains-pork,seed-unverified,seed
 banh-can,Bánh căn,Bánh căn mini rice cakes,,,savory,banh,ninh-thuan|lam-dong,breakfast|dinner,contains-egg|contains-seafood,seed-unverified,seed
 thit-de-phan-rang,Thịt dê Phan Rang,Phan Rang goat,,,savory,grilled,ninh-thuan,dinner,contains-goat,seed-unverified,seed
-banh-canh-cha-ca-phan-thiet,Bánh canh chả cá Phan Thiết,Phan Thiết fish cake noodle soup,,,savory,noodle-soup,binh-thuan,breakfast,contains-fish,seed-unverified,seed
+banh-canh-cha-ca-phan-thiet,Bánh canh chả cá Phan Thiết,Phan Thiết fish cake noodle soup,,banh-canh,savory,noodle-soup,binh-thuan,breakfast,contains-fish,seed-unverified,master
 goi-ca-mai,Gỏi cá mai,Silver anchovy salad,,,savory,salad,binh-thuan,lunch|dinner,contains-fish|contains-peanut,seed-unverified,seed
 goi-la-kon-tum,Gỏi lá Kon Tum,Kon Tum leaf salad,,,savory,salad,kon-tum,lunch|dinner,contains-pork|contains-seafood,seed-unverified,seed
 com-lam-ga-nuong-tay-nguyen,Cơm lam gà nướng Tây Nguyên,Highland bamboo rice with grilled chicken,,com-lam,savory,grilled,dak-lak|kon-tum|gia-lai,lunch|dinner,contains-poultry,seed-unverified,seed
@@ -109,9 +109,9 @@ banh-flan,Bánh flan,Vietnamese crème caramel,,,sweet,dessert,ho-chi-minh,after
 che-ba-mau,Chè ba màu,Three-colour sweet soup,,,sweet,che,ho-chi-minh|region:dong-nam-bo,afternoon,vegan,seed-unverified,seed
 sam-bo-luong,Sâm bổ lượng,Sâm bổ lượng cooling sweet soup,,,sweet,che,region:dong-nam-bo|region:tay-nam-bo,afternoon,vegan,seed-unverified,seed
 banh-khot-vung-tau,Bánh khọt Vũng Tàu,Vũng Tàu crispy mini pancakes,,banh-xeo,snack,fried,ba-ria-vung-tau,afternoon|dinner,contains-seafood,seed-unverified,seed
-banh-canh-ghe-vung-tau,Bánh canh ghẹ Vũng Tàu,Vũng Tàu crab noodle soup,,,savory,noodle-soup,ba-ria-vung-tau,lunch|dinner,contains-seafood,seed-unverified,seed
+banh-canh-ghe-vung-tau,Bánh canh ghẹ Vũng Tàu,Vũng Tàu crab noodle soup,,banh-canh,savory,noodle-soup,ba-ria-vung-tau,lunch|dinner,contains-seafood,seed-unverified,master
 banh-trang-phoi-suong-trang-bang,Bánh tráng phơi sương Trảng Bàng,Trảng Bàng dew-dried rice paper,,,savory,rolls,tay-ninh,lunch|dinner,contains-pork,seed-unverified,seed
-banh-canh-trang-bang,Bánh canh Trảng Bàng,Trảng Bàng noodle soup,,,savory,noodle-soup,tay-ninh,breakfast|lunch,contains-pork,seed-unverified,seed
+banh-canh-trang-bang,Bánh canh Trảng Bàng,Trảng Bàng noodle soup,,banh-canh,savory,noodle-soup,tay-ninh,breakfast|lunch,contains-pork,seed-unverified,master
 goi-ga-mang-cut-lai-thieu,Gỏi gà măng cụt Lái Thiêu,Lái Thiêu mangosteen chicken salad,,,savory,salad,binh-duong,lunch,contains-poultry,seed-unverified,seed
 hat-dieu-rang-muoi-binh-phuoc,Hạt điều rang muối Bình Phước,Bình Phước salt-roasted cashews,,,snack,confection,binh-phuoc,afternoon,vegan,seed-unverified,seed
 hu-tieu-my-tho,Hủ tiếu Mỹ Tho,Mỹ Tho noodle soup,,hu-tieu,savory,noodle-soup,tien-giang,breakfast|lunch,contains-pork|contains-seafood,seed-unverified,seed
@@ -132,7 +132,7 @@ bun-ken-phu-quoc,Bún kèn Phú Quốc,Phú Quốc bún kèn,,,savory,noodles,ki
 goi-ca-trich-phu-quoc,Gỏi cá trích Phú Quốc,Phú Quốc herring salad,,,savory,salad,kien-giang,lunch|dinner,contains-fish|contains-peanut,seed-unverified,seed
 keo-dua-ben-tre,Kẹo dừa Bến Tre,Bến Tre coconut candy,,,sweet,confection,ben-tre,afternoon,vegetarian,seed-unverified,seed
 banh-tet-tra-cuon,Bánh tét Trà Cuôn,Trà Cuôn cylindrical rice cake,,,savory,banh,tra-vinh,lunch,contains-pork|contains-egg,seed-unverified,seed
-banh-canh-ben-co,Bánh canh Bến Có,Bến Có noodle soup,,,savory,noodle-soup,tra-vinh,breakfast,contains-pork|contains-seafood,seed-unverified,seed
+banh-canh-ben-co,Bánh canh Bến Có,Bến Có noodle soup,,banh-canh,savory,noodle-soup,tra-vinh,breakfast,contains-pork|contains-seafood,seed-unverified,master
 ca-tai-tuong-chien-xu,Cá tai tượng chiên xù,Crispy elephant-ear fish,,,savory,fried,vinh-long,lunch|dinner,contains-fish,seed-unverified,seed
 lap-xuong-can-duoc,Lạp xưởng Cần Đước,Cần Đước Chinese sausage,,,savory,cured,long-an,lunch|dinner,contains-pork,seed-unverified,seed
 banh-chuoi-nuong,Bánh chuối nướng,Baked banana cake,,,sweet,banh,region:tay-nam-bo|region:dong-nam-bo,afternoon,vegetarian|contains-dairy,seed-unverified,seed
@@ -180,7 +180,7 @@ canh-bo-nau-khe,Canh bò nấu khế,Beef and starfruit soup,,,savory,soup,regio
 nham-tram,Nham trám,Black olive salad,,,savory,salad,thai-nguyen,,,pending-review,master
 goi-ca-dang,Gỏi cà đắng,Bitter eggplant salad,,,savory,salad,dak-nong,,,pending-review,master
 banh-troi,Bánh trôi,Floating rice balls,,,sweet,dessert,ha-noi,afternoon,vegan,seed-unverified,master
-banh-canh-cua,Bánh canh cua,Crab thick-noodle soup,,,savory,noodle-soup,region:dong-nam-bo|ho-chi-minh,,contains-seafood,pending-review,master
+banh-canh-cua,Bánh canh cua,Crab thick-noodle soup,,banh-canh,savory,noodle-soup,ho-chi-minh,,contains-seafood,pending-review,master
 com-chay,Cơm chay,Vegetarian rice plate,,,savory,rice,ho-chi-minh,,vegetarian,pending-review,master
 lau-nam-chay,Lẩu nấm chay,Vegetarian mushroom hotpot,,,savory,hotpot,ho-chi-minh,,vegetarian,pending-review,master
 banh-xeo-chay,Bánh xèo chay,Vegetarian sizzling crêpe,,banh-xeo,savory,banh,ho-chi-minh,,vegetarian,pending-review,master

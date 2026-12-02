@@ -79,3 +79,5 @@
 {"at":"2026-12-01T16:48:57.398Z","batchId":"CC-SHOP-001","action":"dry-run","result":"ok","accepted":6,"rejected":2,"warnings":0,"file":"research-exchange/inbox/CC-SHOP-001.json"}
 {"at":"2026-12-01T16:50:17.492Z","batchId":"CC-BEAUTY-001","action":"apply","result":"ok","accepted":8,"rejected":2,"warnings":1,"file":"research-exchange/inbox/CC-BEAUTY-001.json"}
 {"at":"2026-12-01T16:50:18.627Z","batchId":"CC-SHOP-001","action":"apply","result":"ok","accepted":6,"rejected":2,"warnings":1,"file":"research-exchange/inbox/CC-SHOP-001.json"}
+{"at":"2026-12-01T16:45:59.896Z","batchId":"CC-CAT-004","action":"dry-run","result":"ok","accepted":7,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-CAT-004.json"}
+{"at":"2026-12-01T16:46:09.459Z","batchId":"CC-CAT-004","action":"apply","result":"ok","accepted":7,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-CAT-004.json"}

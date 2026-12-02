@@ -1859,6 +1859,35 @@
         "report": "research-exchange/reports/CC-SHOP-001.md"
       },
       "updatedAt": "2026-12-01"
+    },
+    {
+      "batchId": "CC-CAT-004",
+      "experience": "food",
+      "kind": "catalogue",
+      "scope": "Bánh canh family (7 dishes) + Bánh canh cua origin = TP. HCM (PO feedback 2026-12-01)",
+      "claims": {
+        "items": [
+          "banh-canh-cua",
+          "banh-canh-nam-pho",
+          "banh-canh-he-phu-yen",
+          "banh-canh-cha-ca-phan-thiet",
+          "banh-canh-ghe-vung-tau",
+          "banh-canh-trang-bang",
+          "banh-canh-ben-co"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [],
+      "importStatus": "imported 2026-12-01 (7 venues)",
+      "validation": {
+        "at": "2026-12-01",
+        "accepted": 7,
+        "rejected": 0,
+        "warnings": 0,
+        "report": "research-exchange/reports/CC-CAT-004.md"
+      },
+      "updatedAt": "2026-12-01"
     }
   ]
 }

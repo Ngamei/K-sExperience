@@ -3,9 +3,9 @@
     "dataset": "mixed",
     "label": "Master catalogue merged with remaining seed dishes",
     "generatedAt": "2026-12-01",
-    "sourceFile": "../../../tmp/intake-QsqGpt/dishes.json",
+    "sourceFile": "../../../tmp/intake-S3dQCB/dishes.json",
     "recordCount": 188,
-    "seedCount": 137
+    "seedCount": 131
   },
   "dishes": [
     {
@@ -3590,8 +3590,9 @@
       "verification": {
         "status": "seed-unverified"
       },
-      "dataset": "seed",
-      "prominence": 3
+      "dataset": "master",
+      "prominence": 3,
+      "family": "banh-canh"
     },
     {
       "id": "mi-quang",
@@ -4468,8 +4469,9 @@
       "verification": {
         "status": "seed-unverified"
       },
-      "dataset": "seed",
-      "prominence": 3
+      "dataset": "master",
+      "prominence": 3,
+      "family": "banh-canh"
     },
     {
       "id": "bun-sua-nha-trang",
@@ -4721,8 +4723,9 @@
       "verification": {
         "status": "seed-unverified"
       },
-      "dataset": "seed",
-      "prominence": 3
+      "dataset": "master",
+      "prominence": 3,
+      "family": "banh-canh"
     },
     {
       "id": "goi-ca-mai",
@@ -5742,8 +5745,9 @@
       "verification": {
         "status": "seed-unverified"
       },
-      "dataset": "seed",
-      "prominence": 3
+      "dataset": "master",
+      "prominence": 3,
+      "family": "banh-canh"
     },
     {
       "id": "banh-trang-phoi-suong-trang-bang",
@@ -5834,8 +5838,9 @@
       "verification": {
         "status": "seed-unverified"
       },
-      "dataset": "seed",
-      "prominence": 3
+      "dataset": "master",
+      "prominence": 3,
+      "family": "banh-canh"
     },
     {
       "id": "goi-ga-mang-cut-lai-thieu",
@@ -6919,8 +6924,9 @@
       "verification": {
         "status": "seed-unverified"
       },
-      "dataset": "seed",
-      "prominence": 3
+      "dataset": "master",
+      "prominence": 3,
+      "family": "banh-canh"
     },
     {
       "id": "ca-tai-tuong-chien-xu",
@@ -9021,10 +9027,6 @@
       "dishType": "noodle-soup",
       "origins": [
         {
-          "regionId": "dong-nam-bo",
-          "role": "associated"
-        },
-        {
           "provinceId": "ho-chi-minh",
           "regionId": "dong-nam-bo",
           "role": "associated"
@@ -9073,7 +9075,8 @@
         "status": "pending-review"
       },
       "dataset": "master",
-      "prominence": 3
+      "prominence": 3,
+      "family": "banh-canh"
     },
     {
       "id": "com-chay",

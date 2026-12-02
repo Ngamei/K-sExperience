@@ -6,6 +6,7 @@ import Supercluster from "supercluster";
 import type { Dish } from "@/lib/data/schema";
 import { dishPositions, maxTierForZoom, regionAnchors, zoomLevelName } from "@/lib/food/map-points";
 import { VIETNAM_BBOX } from "@/lib/geo/svg";
+import { frameBox, unionBox, type BBox } from "@/lib/geo/frame";
 import { useT } from "@/lib/i18n/use-t";
 import { sized } from "@/components/food/dish-image";
 import { CATEGORY_COLORS, dishSvg } from "@/components/food/illustrations";
@@ -225,12 +226,15 @@ export function VietnamMap(props: Props) {
     const map = mapRef.current;
     if (!ready || !map) return;
     const f = props.focus;
-    let b: [number, number, number, number] = VIETNAM_BBOX;
-    if (f.kind === "province") b = provinceById.get(f.id)!.bbox as typeof b;
-    if (f.kind === "region") {
-      const ps = provinces.filter((p) => p.regionId === f.id);
-      b = [Math.min(...ps.map((p) => p.bbox[0])), Math.min(...ps.map((p) => p.bbox[1])), Math.max(...ps.map((p) => p.bbox[2])), Math.max(...ps.map((p) => p.bbox[3]))];
-    }
+    // Frame the main landmass: far-offshore islets (Côn Đảo) no longer zoom the view out to open sea.
+    const feats = (geo.data?.features ?? []) as { properties: { id: string }; geometry: { type: string; coordinates: unknown } }[];
+    const frameOf = (id: string): BBox => {
+      const g = feats.find((x) => x.properties.id === id)?.geometry;
+      return (g && frameBox(g)) || (provinceById.get(id)!.bbox as BBox);
+    };
+    let b: BBox = VIETNAM_BBOX as BBox;
+    if (f.kind === "province") b = frameOf(f.id);
+    if (f.kind === "region") b = unionBox(provinces.filter((p) => p.regionId === f.id).map((p) => frameOf(p.id)));
     map.fitBounds(b as LngLatBoundsLike, { padding: f.kind === "all" ? 16 : 40, maxZoom: f.kind === "province" ? 8.6 : 7.4, duration: 700 });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, props.focusNonce]);

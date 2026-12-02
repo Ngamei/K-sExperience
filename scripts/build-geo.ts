@@ -173,7 +173,7 @@ out("data/provinces.json", {
 });
 
 // HCMC current (2025) boundary = former HCMC + Bình Dương + Bà Rịa–Vũng Tàu, built from the district (ADM2)
-// layer: the ADM1 outline above is too coarse here (it cut off the Nhà Bè riverside and southern Cần Giờ, D154).
+// layer: the ADM1 outline above is too coarse here (it cut off the Nhà Bè riverside and southern Cần Giờ, D166).
 const hcmcIds = provinces.filter((p) => p.current.id === "ho-chi-minh").map((p) => p.id);
 const adm2 = JSON.parse(readFileSync(path.join(root, "data/source/geoBoundaries-VNM-ADM2-HCMC.geojson"), "utf8"));
 const adm2Provinces = new Set((adm2.features as Feature[]).map((f) => String(f.properties.province)));
