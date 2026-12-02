@@ -95,7 +95,7 @@ export function EatTodaySurprise() {
 
   return (
     <section className="py-3 text-center md:py-10" data-testid="eat-today" aria-roledescription="carousel">
-      <h1 className="px-4 font-display text-2xl text-forest md:text-4xl">{L("title")}</h1>
+      <h1 className="px-4 font-display text-lg leading-tight text-forest md:text-4xl">{L("title")}</h1>
       {!n && (
         <>
           <p className="mx-auto mt-2 max-w-md px-4 text-muted">{L("lead")}</p>
@@ -107,9 +107,14 @@ export function EatTodaySurprise() {
 
       {n > 0 && (
         <div className="relative mx-auto mt-2 max-w-5xl sm:mt-5">
+          <p className="mb-1 flex items-center justify-center gap-3 text-xs text-muted sm:mt-2">
+            <span aria-live="polite" data-testid="eat-surprise-count">{(active % n) + 1} / {n}</span>
+            <span className="sm:hidden">· {L("swipe")}</span>
+            <button type="button" onClick={start} className="inline-flex items-center gap-1 font-medium text-forest underline-offset-2 hover:underline" data-testid="eat-surprise-shuffle"><Shuffle className="size-3.5" /> {L("shuffle")}</button>
+          </p>
           <div
             ref={track}
-            className="no-scrollbar flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-pl-4 px-4 py-4 sm:gap-0 sm:scroll-pl-0 sm:px-[calc(50%-17rem)]"
+            className="no-scrollbar flex items-start snap-x snap-mandatory gap-3 overflow-x-auto scroll-pl-4 px-4 py-2 sm:py-4 sm:gap-0 sm:scroll-pl-0 sm:px-[calc(50%-17rem)]"
             tabIndex={0}
             aria-label={L("swipe")}
             onKeyDown={(e) => { if (e.key === "ArrowRight") { e.preventDefault(); go(active + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); go(active - 1); } }}
@@ -124,11 +129,6 @@ export function EatTodaySurprise() {
             className="absolute left-2 top-[38%] hidden size-12 place-items-center rounded-full border border-line bg-paper/95 text-forest shadow-md disabled:opacity-30 sm:grid"><ChevronLeft className="size-6" /></button>
           <button type="button" onClick={() => go(active + 1)} aria-label={L("next")} data-testid="eat-surprise-next"
             className="absolute right-2 top-[38%] hidden size-12 place-items-center rounded-full border border-line bg-paper/95 text-forest shadow-md disabled:opacity-30 sm:grid"><ChevronRight className="size-6" /></button>
-          <p className="mt-2 flex items-center justify-center gap-3 text-xs text-muted">
-            <span aria-live="polite" data-testid="eat-surprise-count">{(active % n) + 1} / {n}</span>
-            <span className="sm:hidden">· {L("swipe")}</span>
-            <button type="button" onClick={start} className="inline-flex items-center gap-1 font-medium text-forest underline-offset-2 hover:underline" data-testid="eat-surprise-shuffle"><Shuffle className="size-3.5" /> {L("shuffle")}</button>
-          </p>
         </div>
       )}
     </section>
@@ -151,7 +151,7 @@ function SurpriseCard({ dish, slide, index, total, active, places, ref, L }: {
         active ? "z-10 scale-100 shadow-[0_28px_60px_-22px_rgba(20,30,25,.55)]" : "origin-left scale-[.9] shadow-none sm:origin-center sm:scale-[.72]")}
       data-testid="eat-surprise-card" data-dish-id={dish.id} data-category={dish.category} data-active={active ? "1" : undefined}>
       {!active && <span className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-charcoal/50 to-charcoal/70 transition-opacity" aria-hidden data-testid="eat-surprise-dim" />}
-      <div className="relative aspect-square max-h-[40dvh] w-full bg-ivory-deep sm:aspect-[4/3] sm:max-h-none">
+      <div className="relative h-[clamp(130px,calc(100dvh-484px),340px)] w-full bg-ivory-deep sm:aspect-[4/3] sm:h-auto">
         {/* eslint-disable-next-line @next/next/no-img-element -- licensed Commons photo; static export */}
         {photo && !failed ? <img src={sized(photo.url, 960)} alt={`${dish.nameVi} — ${dish.nameEn}`} className="size-full object-cover" loading="lazy" onError={() => setFailed(true)} />
           : <span className="grid size-full place-items-center"><DishArt type={dish.dishType} category={dish.category} size={160} /></span>}
