@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-02T15:30:00.487Z",
+  "pins": {
+    "Trân Nail & Spa|232 Lê Văn Lương|Quận 7": {
+      "lon": 106.702916,
+      "lat": 10.708005,
+      "precision": "street",
+      "ward": "Xã Nhà Bè",
+      "displayName": "Lê Văn Lương, Ấp 31, Xã Nhà Bè, Thành phố Hồ Chí Minh, 73206, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Mây Nail & Spa|232A Lê Văn Lương|Quận 7": {
+      "lon": 106.699973,
+      "lat": 10.716879,
+      "precision": "street",
+      "ward": "Xã Nhà Bè",
+      "displayName": "Lê Văn Lương, Ấp 30, Xã Nhà Bè, Thành phố Hồ Chí Minh, 73206, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Fumee Nail Beauty|143A Đường 79|Quận 7": {
+      "lon": 106.711072,
+      "lat": 10.74026,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Hẻm 34 Đường số 79, Khu phố 27, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Her Nails|230 Lê Văn Lương|Quận 7": {
+      "lon": 106.704139,
+      "lat": 10.743923,
+      "precision": "exact",
+      "ward": "Phường Tân Hưng",
+      "displayName": "230, Lê Văn Lương, Khu phố 22, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Dahlia Nail Studio|65 Hà Huy Tập|Quận 7": {
+      "lon": 106.712361,
+      "lat": 10.726429,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Hà Huy Tập, Khu phố 35, Phường Tân Hưng, Nhà Bè, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Nail Room - Mit's House|539B Nguyễn Thị Thập|Quận 7": {
+      "lon": 106.705196,
+      "lat": 10.739607,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Nguyễn Thị Thập, Khu phố 29, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Heri Nail Beauty Room|Lô A75 Đường số 3, KDC Kim Sơn|Quận 7": {
+      "failed": true,
+      "reason": "not found"
+    },
+    "Bamboo Nails Spa|20A Đường số 2|Thảo Điền": {
+      "lon": 106.758755,
+      "lat": 10.831112,
+      "precision": "street",
+      "ward": "Phường Thủ Đức",
+      "displayName": "Đường số 2, Khu phố 46, Phường Thủ Đức, Thành phố Hồ Chí Minh, 71319, Việt Nam",
+      "origin": "geocoder"
+    }
+  }
+}

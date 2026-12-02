@@ -1,0 +1,402 @@
+{
+  "batchId": "CC-BEAUTY-003",
+  "experience": "beauty",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-02",
+  "method": "Desk research (Quận 7 and Thảo Điền) from Mytour.vn guides read in full (pages updated 2026) naming the venue, its address AND the exact service. Venues whose address differs between guides, or whose address another listed business also claims, are left out. Official sites unreachable from the research environment — spot-check. No prices, hours or photos imported. Coordinates: OpenStreetMap via intake. HELD — not to be applied until the hair-salon and lash-studio page types exist (BEAUTY-02): today every beauty venue renders as a nail salon. Withheld for conflicting addresses between guides: Salon Minh, Liêm Nguyễn, Beauty Salon Tóc Mới, Salon Tóc Huy T and D, Hair Salon Vũ, Beauty Salon Huy Nguyễn, Bắc Trần Tiến; Kim Beauty / Thuỷ Nối Mi (same address), Hoa Sắc Nail (same address as Maria Nail House). Dry run 2026-12-02: 13 pass, 4 rejected (Traky, Sebusan, Vu Hoang: pin nearer Quận 4; Tony Nguyễn: house number not on Xuân Thủy). Before applying, re-check Hoàng Phong (2N Đường số 10, beside Nguyễn Thị Thập) and Ngọc Huỳnh (136 Đường số 10): their street-level pin (10.7568, 106.7398) is far from Nguyễn Thị Thập — numbered street likely matched the wrong Đường số 10.",
+  "venues": [
+    {
+      "name": "Traky Hair Salon",
+      "address": "475 Nguyễn Thị Thập",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-cut",
+          "evidence": "Mytour: “dịch vụ cắt, uốn, duỗi, nhuộm” (475 Nguyễn Thị Thập, P. Tân Phong, Quận 7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html"
+        },
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “dịch vụ cắt, uốn, duỗi, nhuộm” (475 Nguyễn Thị Thập, P. Tân Phong, Quận 7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Viện Tóc Sebusan",
+      "address": "333 Nguyễn Thị Thập",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-cut",
+          "evidence": "Mytour: “UỐN, DUỖI, NHUỘM, NỐI LIGHT”; “tiệm cắt tóc Hàn Quốc tại quận 7” (333 Nguyễn Thị Thập, P. Tân Phong, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html"
+        },
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “UỐN, DUỖI, NHUỘM, NỐI LIGHT”; “tiệm cắt tóc Hàn Quốc tại quận 7” (333 Nguyễn Thị Thập, P. Tân Phong, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Triệu Mạnh Nhi Hair Salon",
+      "address": "967 Huỳnh Tấn Phát",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-cut",
+          "evidence": "Mytour: “cắt, gội, nhuộm, uốn, duỗi” (967 Huỳnh Tấn Phát, P. Phú Thuận, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html"
+        },
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “cắt, gội, nhuộm, uốn, duỗi” (967 Huỳnh Tấn Phát, P. Phú Thuận, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Chí Tâm Hair Salon",
+      "address": "46 Đường số 1, KDC Cityland Riverside",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-cut",
+          "evidence": "Mytour: “gội, sấy, cắt, nhuộm, uốn setting” (46 Đường Số 1, KDC Cityland Riverside, P. Tân Phú, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+        },
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “gội, sấy, cắt, nhuộm, uốn setting” (46 Đường Số 1, KDC Cityland Riverside, P. Tân Phú, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Đức Hair Salon",
+      "address": "202A Nguyễn Thị Thập",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “uốn, duỗi hoặc nhuộm màu” (202a Nguyễn Thị Thập, P. Bình Thuận, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Beauty Salon Sơn Nguyễn",
+      "address": "299 Lâm Văn Bền",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: thay đổi “kiểu tóc và màu nhuộm” (299 Lâm Văn Bền, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Tony Barber House",
+      "address": "141A Đường số 79",
+      "district": "Quận 7",
+      "venueType": "barber shop",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-cut",
+          "evidence": "Mytour: “kỹ năng cắt tóc tinh xảo” (141A Đường số 79, P. Tân Quy, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Hoàng Phong Hair Salon",
+      "address": "2N Đường số 10",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “tóc nhuộm màu thời trang” (2N Đường Số 10, P. Tân Quy, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Vu Hoang Hair Beauty Salon",
+      "address": "25 Nguyễn Hữu Thọ",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-10-salon-toc-dep-va-noi-tieng-nhat-quan-7-tp-hcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-cut",
+          "evidence": "Mytour: “cắt, uốn, duỗi, nhuộm” (25 Nguyễn Hữu Thọ, P. Tân Hưng, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-salon-toc-dep-va-noi-tieng-nhat-quan-7-tp-hcm.html"
+        },
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “cắt, uốn, duỗi, nhuộm” (25 Nguyễn Hữu Thọ, P. Tân Hưng, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-salon-toc-dep-va-noi-tieng-nhat-quan-7-tp-hcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Salon Tóc Thể Đặng",
+      "address": "936 Huỳnh Tấn Phát",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-10-salon-toc-dep-va-noi-tieng-nhat-quan-7-tp-hcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-cut",
+          "evidence": "Mytour: “cắt tóc, tạo kiểu, uốn … nhuộm tóc” (936 Huỳnh Tấn Phát, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-salon-toc-dep-va-noi-tieng-nhat-quan-7-tp-hcm.html"
+        },
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “cắt tóc, tạo kiểu, uốn … nhuộm tóc” (936 Huỳnh Tấn Phát, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-salon-toc-dep-va-noi-tieng-nhat-quan-7-tp-hcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Ken Luân Hair Salon",
+      "address": "178 Lâm Văn Bền",
+      "district": "Quận 7",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-10-salon-toc-dep-va-noi-tieng-nhat-quan-7-tp-hcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: chọn “kiểu tóc và màu nhuộm” (178 Lâm Văn Bền, P. Tân Quy, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-salon-toc-dep-va-noi-tieng-nhat-quan-7-tp-hcm.html"
+        }
+      ]
+    },
+    {
+      "name": "J-first Saigon",
+      "address": "7A Xuân Thủy",
+      "district": "Thảo Điền",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/12-tiem-cat-toc-dep-va-noi-tieng-tai-quan-2.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-cut",
+          "evidence": "Mytour “12 tiệm cắt tóc đẹp … Quận 2” lists J-first Saigon (7A Xuân Thủy, P. Thảo Điền); hair consultation and styling.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/12-tiem-cat-toc-dep-va-noi-tieng-tai-quan-2.html"
+        }
+      ]
+    },
+    {
+      "name": "Hair Salon & Spa Angel Nguyen Thu",
+      "address": "69 Đường số 47",
+      "district": "Thảo Điền",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-8-salon-nhuom-toc-dep-nhat-quan-2-tp-hcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-cut",
+          "evidence": "Mytour: “dịch vụ uốn, duỗi, nhuộm”; “salon cắt tóc đẹp” (69 đường số 47, P. Thảo Điền, Q.2).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-8-salon-nhuom-toc-dep-nhat-quan-2-tp-hcm.html"
+        },
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “dịch vụ uốn, duỗi, nhuộm”; “salon cắt tóc đẹp” (69 đường số 47, P. Thảo Điền, Q.2).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-8-salon-nhuom-toc-dep-nhat-quan-2-tp-hcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Hair Salon Tony Nguyễn",
+      "address": "26A_32 Xuân Thủy",
+      "district": "Thảo Điền",
+      "venueType": "hair salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-8-salon-nhuom-toc-dep-nhat-quan-2-tp-hcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "hair-salon"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "hair-colouring",
+          "evidence": "Mytour: “uốn, duỗi, nhuộm tóc” (26A_32 Xuân Thuỷ, Thảo Điền, Q.2).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-8-salon-nhuom-toc-dep-nhat-quan-2-tp-hcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Spa Lani Eyelash",
+      "address": "656 Huỳnh Tấn Phát",
+      "district": "Quận 7",
+      "venueType": "lash studio",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-noi-mi-dep-va-chat-luong-nhat-quan-7-tp-ho-chi-minh.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "lash-brow"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "lash-extensions",
+          "evidence": "Mytour: “dịch vụ nối mi tiên tiến” (656 Huỳnh Tấn Phát, Tân Phú, Quận 7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-noi-mi-dep-va-chat-luong-nhat-quan-7-tp-ho-chi-minh.html"
+        }
+      ]
+    },
+    {
+      "name": "Ngọc Huỳnh Nối Mi",
+      "address": "136 Đường số 10",
+      "district": "Quận 7",
+      "venueType": "lash studio",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-5-tiem-noi-mi-hang-dau-tai-quan-7-tp-hcm.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "lash-brow"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "lash-extensions",
+          "evidence": "Mytour: “Nối mi Classic … Volume 3D - 4D - 5D … Katun” (136 Đường số 10, P. Tân Quy, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-5-tiem-noi-mi-hang-dau-tai-quan-7-tp-hcm.html"
+        }
+      ]
+    },
+    {
+      "name": "MiMi Beauty Care",
+      "address": "20A Đỗ Quang",
+      "district": "Thảo Điền",
+      "venueType": "lash studio",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-6-dia-diem-noi-mi-dep-va-chat-luong-nhat-tai-quan-2-tp-ho-chi-minh.html"
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "lash-brow"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "lash-extensions",
+          "evidence": "Mytour: “dịch vụ nối mi và uốn mi” (20A Đỗ Quang, P. Thảo Điền).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-6-dia-diem-noi-mi-dep-va-chat-luong-nhat-tai-quan-2-tp-ho-chi-minh.html"
+        }
+      ]
+    }
+  ]
+}
