@@ -9,6 +9,7 @@
  * Only modules that are implemented AND enabled can be selected (see isSelectable). Feature flags can
  * never make an unfinished module look functional. See docs/EXPERIENCE_ENGINE.md.
  */
+import { appearanceVars, type Appearance, type NeonColour } from "@/lib/appearance";
 import type { DictKey } from "@/lib/i18n/dict";
 import type { Locale } from "@/lib/i18n/dict";
 
@@ -109,10 +110,9 @@ export const THEMES: Record<string, ExperienceTheme> = {
   sport: { name: "fresh mint-cyan", accent: "#22665A", accentSoft: "#3A8274", tint: "#F0F8F6", tintDeep: "#E1F1ED", soft: "#DDF3EE", mid: "#B3E3D8", line: "#D0E8E2" },
 };
 /** CSS variables that re-tint the shared tokens for one experience. */
-export const themeVars = (id: string): Record<string, string> => {
-  const t = THEMES[id] ?? THEMES.food;
-  return { "--forest": t.accent, "--forest-soft": t.accentSoft, "--ivory": t.tint, "--ivory-deep": t.tintDeep, "--sage-soft": t.soft, "--sage": t.mid, "--line": t.line, "--sea": t.tintDeep };
-};
+/** The experience's colour variables; Dark and Neon appearances (D179) re-tint the same variables. */
+export const themeVars = (id: string, appearance: Appearance = "light", neon: NeonColour = "aqua"): Record<string, string> =>
+  appearanceVars(THEMES[id] ?? THEMES.food, appearance, neon);
 
 /** Slots kept in the module model (routes, labels) but not shown in the menu. */
 export const HIDDEN_NAV_SLOTS: readonly NavSlot[] = ["discover", "catalogue"];

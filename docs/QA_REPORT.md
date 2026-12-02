@@ -1,6 +1,6 @@
 # QA report
 
-## S6-02 pin import + regenerated pilot brief — D179 (2026-12-02, branch `claude/laughing-babbage-ohmvtv` from `main` @ `6ab595d`)
+## S6-02 pin import + regenerated pilot brief — D180 (2026-12-02, branch `claude/laughing-babbage-ohmvtv` from `main` @ `6ab595d`)
 
 | # | Check | Result |
 | --- | --- | --- |

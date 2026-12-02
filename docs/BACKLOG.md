@@ -220,6 +220,15 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 If District 1 passes and Thảo Điền's data does not, launch District 1 and give Thảo Điền until week 4. Don't widen either catchment.
 Later (weeks 3–12, "Not now" list and KEX-02 before any charging): see the plan; tracked in D91.
 
+### Appearance & rimless phone menus (D179)
+
+| ID | Pri | Owner | Ticket | Acceptance | Status |
+| --- | --- | --- | --- | --- | --- |
+| UX-APP-01 | P1 | CC | Settings → Appearance: Light · Dark · Neon (6 one-family neon colours); rimless icon-only phone menu; header without bar or border | e2e `settings.spec.ts` D179 tests; unit `appearance.test.ts` (WCAG AA for every experience × appearance × colour) | ✅ built (PR pending merge) |
+| UX-APP-02 | P2 | CC | Sync the appearance choice to the signed-in account (today: per device) | same choice on a second device after sign-in | ⬜ |
+| UX-APP-03 | P2 | CC | Nearby as a full-screen map with a pull-up list (mockup "Nearby · rimless") | e2e: list sheet drags up/down; map stays usable | ⬜ |
+| UX-APP-04 | P3 | CC | Dark/Neon map style from the map provider (today: tiles darkened with a filter) | labels crisp in Dark and Neon | ⬜ |
+
 ## Sprint 6 — Audit 30 Nov: make one lunch decision dependable (audit at `a86cd57`)
 
 Keep discovery open; hold the broader launch. Someone near Bến Thành picks a branch, knows what they'll pay and gets there without another app for basic facts.
@@ -227,7 +236,7 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | ID | Owner | Item | Status |
 | --- | --- | --- | --- |
 | S6-01 | CC | "Under 50k" actionable: a branch is within budget only when its own recorded price fits wholly; a range crossing the cap or no price → "Confirm first: price"; office lunch shows open at 12:00 (D114) | ✅ engine + card; regression for the 38,000–78,000 ₫ case (`tests/unit/budget-fit.test.ts`, e2e `S6-01`) |
-| S6-02 | GPT/R → CC import | District 1 first: close the 17-branch gap with a dated menu price + unit, lunch hours and an exact directions link (`docs/PILOT_READINESS.md` worklist); Thảo Điền (10) after | 🟡 brief regenerated from current data (`npm run data:pilot-brief` → `research-exchange/briefs/S6-02-PILOT.md` + `.csv`: District 1 3/68, Thảo Điền 0/115 ready); pins + Maps links for existing venues importable (D179); filled sheet → batch with `npm run data:pilot-sheet`. ⚠ Food imports blocked until the 35 hand-added D176/D178 venues are in source batches (separate task) |
+| S6-02 | GPT/R → CC import | District 1 first: close the 17-branch gap with a dated menu price + unit, lunch hours and an exact directions link (`docs/PILOT_READINESS.md` worklist); Thảo Điền (10) after | 🟡 brief regenerated from current data (`npm run data:pilot-brief` → `research-exchange/briefs/S6-02-PILOT.md` + `.csv`: District 1 3/68, Thảo Điền 0/115 ready); pins + Maps links for existing venues importable (D180); filled sheet → batch with `npm run data:pilot-sheet`. ⚠ Food imports blocked until the 35 hand-added D176/D178 venues are in source batches (separate task) |
 | S6-03 | PO + R | Five first-time users near Bến Thành: 4 of 5 choose a suitable branch in 2 minutes; Maps only for directions after the choice (`research/sessions/`) | ⬜ after S6-02 + consent approval |
 | S6-04 | CC (+ PO) | Partner: "My business isn't listed" submission (duplicate check, ownership verification); Verified business as an endpoint, K's Partner optional; owner/manager/unrelated/staff role test on one controlled listing | 🟡 submission flow built (D117, migration 0026): form + "Is it one of these?", Admin New businesses (checks, link → invite, decline), Verified business badge; `test:db` 26 N: checks + auth e2e (desktop + mobile). ⬜ hosted role test needs the QA environment (S5-B1) |
 | S6-05 | CC + GPT | Photos: reviewed replacement import for Thịt kho trứng and Bánh flan; Ốc Sài Gòn photo; lunch-shortlist dishes first | ⬜ needs the reviewed photo package in `research-exchange/inbox/` |
