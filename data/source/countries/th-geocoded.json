@@ -568,5 +568,27 @@
 "name": "",
 "osm": "https://www.openstreetmap.org/way/1359066333"
 }
+],
+"Guay Jub Ouan Pochana, Bangkok": [
+{
+"lon": 100.5091948,
+"lat": 13.7406252,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Guay Jub Ouan Pochana",
+"osm": "https://www.openstreetmap.org/node/11300240869"
+}
+],
+"ก๋วยจั๊บอ้วนโภชนา, Bangkok": [
+{
+"lon": 100.5092201,
+"lat": 13.7406149,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Kuay Jab Uan Pochana",
+"osm": "https://www.openstreetmap.org/node/4148065589"
+}
 ]
 }

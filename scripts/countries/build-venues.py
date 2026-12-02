@@ -88,7 +88,11 @@ def pin(v):
     short = re.sub(r",?\s*\b\d{5}\b", "", addr)
     short = re.sub(r",\s*(Wilayah Persekutuan|Federal Territory of)?\s*(Kuala Lumpur|Bangkok)\b.*$", "", short, flags=re.I).strip(" ,")
     variants = [f"{short}, {CITY[1]}", re.sub(r"^(no\.?\s*)?[\w/-]*\d[\w/-]*,?\s*", "", short, flags=re.I) + f", {CITY[1]}" if re.match(r"^(no\.?\s*)?[\w/-]*\d", short, re.I) else None]
-    for q in [x for x in variants if x]:
+    # The street on its own ("Jalan Pudu", "Soi Sukhumvit 38", "Charoen Krung Road") — approximate ("street").
+    street = next((m.group(0).strip() for part in re.split(r",|\(|\)", short) if (m := re.search(r"\b(Jalan|Lorong|Persiaran|Lebuh|Changkat|Thanon|Soi|Trok)\b[\w .'/-]*|[\w .'-]*\b(Road|Rd|Street|St)\b", part.strip(), re.I))), None)
+    if street:
+        variants.append(f"{re.sub(r'^\d+[\w/-]*\s+', '', street)}, {CITY[1]}")
+    for q in [x for x in dict.fromkeys(variants) if x]:
         for r in nominatim(q):
             pt = [r["lon"], r["lat"]]
             if not in_city(pt):
