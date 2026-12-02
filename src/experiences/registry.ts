@@ -110,7 +110,7 @@ export const THEMES: Record<string, ExperienceTheme> = {
   sport: { name: "fresh mint-cyan", accent: "#22665A", accentSoft: "#3A8274", tint: "#F0F8F6", tintDeep: "#E1F1ED", soft: "#DDF3EE", mid: "#B3E3D8", line: "#D0E8E2" },
 };
 /** CSS variables that re-tint the shared tokens for one experience. */
-/** The experience's colour variables; Dark and Neon appearances (D178) re-tint the same variables. */
+/** The experience's colour variables; Dark and Neon appearances (D179) re-tint the same variables. */
 export const themeVars = (id: string, appearance: Appearance = "light", neon: NeonColour = "aqua"): Record<string, string> =>
   appearanceVars(THEMES[id] ?? THEMES.food, appearance, neon);
 

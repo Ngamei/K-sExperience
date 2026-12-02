@@ -10,22 +10,22 @@
   },
   "rules": "distinct non-sample venues inside the HCMC boundary with a public link (status ≠ candidate, ≠ temporarily-unavailable); buckets 0 · 1-4 · 5+",
   "reconciliation": {
-    "dishes": 196,
-    "bucketSum": 196,
-    "dishesWithVenue": 131,
-    "realVenues": 1010,
+    "dishes": 204,
+    "bucketSum": 204,
+    "dishesWithVenue": 133,
+    "realVenues": 1039,
     "realVenuesOutsideHcmc": 0,
-    "venuesWithAtLeastOneDish": 1010,
-    "publicRealLinks": 1059,
+    "venuesWithAtLeastOneDish": 1039,
+    "publicRealLinks": 1088,
     "candidateLinksExcluded": 0,
     "sampleLinksExcluded": 0,
     "temporarilyUnavailableLinksExcluded": 0,
     "ok": true
   },
   "buckets": {
-    "0": 65,
-    "1-4": 76,
-    "5+": 55
+    "0": 71,
+    "1-4": 77,
+    "5+": 56
   },
   "scouting": [
     {
@@ -34,7 +34,7 @@
       "formerDistrict": "Thủ Đức",
       "researchOwner": "chatgpt (GPT-FOOD-001)",
       "overlapsGptFood001": true,
-      "dishesWithVenueInArea": 45,
+      "dishesWithVenueInArea": 46,
       "topDishesToScout": [
         {
           "id": "hu-tieu-my-tho",
@@ -149,7 +149,7 @@
       "formerDistrict": "Thủ Đức",
       "researchOwner": "chatgpt (GPT-FOOD-001)",
       "overlapsGptFood001": true,
-      "dishesWithVenueInArea": 0,
+      "dishesWithVenueInArea": 1,
       "topDishesToScout": [
         {
           "id": "banh-da-cua-hai-phong",
@@ -264,7 +264,7 @@
       "formerDistrict": "Quận 1",
       "researchOwner": "claude-code (CC-CBDFOOD-001)",
       "overlapsGptFood001": false,
-      "dishesWithVenueInArea": 31,
+      "dishesWithVenueInArea": 33,
       "topDishesToScout": [
         {
           "id": "banh-da-cua-hai-phong",
@@ -379,7 +379,7 @@
       "formerDistrict": "Quận 7",
       "researchOwner": "claude-code (proposed CC-PMHFOOD-001)",
       "overlapsGptFood001": false,
-      "dishesWithVenueInArea": 23,
+      "dishesWithVenueInArea": 24,
       "topDishesToScout": [
         {
           "id": "hu-tieu-my-tho",
@@ -4016,6 +4016,150 @@
         "sala-thu-thiem": 0,
         "q1-cbd": 1,
         "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "bia-hoi",
+      "nameVi": "Bia hơi",
+      "nameEn": "Bia hoi (Hanoi fresh draught beer)",
+      "dishType": "beer",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 1,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "bia-ha-noi",
+      "nameVi": "Bia Hà Nội",
+      "nameEn": "Hanoi Beer",
+      "dishType": "beer",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "bia-sai-gon",
+      "nameVi": "Bia Sài Gòn",
+      "nameEn": "Saigon Beer",
+      "dishType": "beer",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "bia-333",
+      "nameVi": "Bia 333",
+      "nameEn": "333 Premium Export Beer",
+      "dishType": "beer",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "huda",
+      "nameVi": "Huda",
+      "nameEn": "Huda Beer",
+      "dishType": "beer",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "larue",
+      "nameVi": "Larue",
+      "nameEn": "Larue Beer",
+      "dishType": "beer",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "bia-truc-bach",
+      "nameVi": "Bia Trúc Bạch",
+      "nameEn": "Truc Bach Beer",
+      "dishType": "beer",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "bia-thu-cong",
+      "nameVi": "Bia thủ công",
+      "nameEn": "Vietnamese craft beer",
+      "dishType": "beer",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 28,
+      "venuesIncludingTemporarilyUnavailable": 28,
+      "bucket": "5+",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 4,
+        "sala-thu-thiem": 2,
+        "q1-cbd": 12,
+        "phu-my-hung": 2
       }
     }
   ]

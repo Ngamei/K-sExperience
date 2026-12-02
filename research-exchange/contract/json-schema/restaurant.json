@@ -89,7 +89,8 @@
         "restaurant",
         "market-stall",
         "cafe-dessert",
-        "food-court"
+        "food-court",
+        "bar"
       ]
     },
     "priceRange": {

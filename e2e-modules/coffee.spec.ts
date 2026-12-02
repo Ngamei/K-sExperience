@@ -40,7 +40,7 @@ async function serveFixture(page: Page) {
 
 const navLabels = async (page: Page, isMobile: boolean) =>
   isMobile
-    ? page.locator('[aria-label="Main mobile"] a').evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D178: icon-only, named for screen readers */
+    ? page.locator('[aria-label="Main mobile"] a').evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D179: icon-only, named for screen readers */
     : page.getByRole("navigation", { name: "Main" }).getByRole("link").evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D126: full names (laptop widths show short labels) */;
 
 test("switching experience mode changes the navigation, and switching back restores Food", async ({ page, isMobile }) => {

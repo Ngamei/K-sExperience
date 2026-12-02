@@ -26,7 +26,7 @@ function applyTheme(id: string, appearance: Appearance, neon: NeonColour) {
   for (const k of APPEARANCE_ONLY_VARS) el.style.removeProperty(k);
   for (const [k, v] of Object.entries(themeVars(id, appearance, neon))) el.style.setProperty(k, v);
   el.setAttribute("data-experience", id);
-  el.setAttribute("data-appearance", appearance); // D178: map, stamps and glows follow (globals.css)
+  el.setAttribute("data-appearance", appearance); // D179: map, stamps and glows follow (globals.css)
   if (appearance === "neon") el.setAttribute("data-neon", neon); else el.removeAttribute("data-neon");
 }
 
@@ -161,7 +161,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             const Icon = NAV_ICONS[n.icon];
             const active = isActive(path, n.href, exp.basePath) || (n.slot === "map" && onDiscover);
             return (
-              /* D178: rimless like Inspo — icon only (named for screen readers), no bar or rim; the active icon is larger. */
+              /* D179: rimless like Inspo — icon only (named for screen readers), no bar or rim; the active icon is larger. */
               <Link key={n.slot} href={n.href} className={cn("rimless-halo flex h-12 items-center justify-center", active ? "text-forest" : "text-charcoal/70")} aria-label={loc(n.short, locale)} title={loc(n.short, locale)} aria-current={active ? "page" : undefined} data-testid={`tab-${n.slot}`}>
                 <Icon className={active ? "size-7" : "size-6"} />
               </Link>

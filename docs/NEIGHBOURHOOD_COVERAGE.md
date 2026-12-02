@@ -8,10 +8,10 @@ Generated 2026-12-02 by `npm run data:neighbourhoods` from the canonical data. D
 
 | Neighbourhood | Food | Coffee | Bars | Spa | Sport | Unique venues | Target total |
 | --- | --- | --- | --- | --- | --- | ---: | ---: |
-| Thảo Điền | 111/100 (gap 0) | 1/40 (gap 39) | 4/20 (gap 16) | 0/25 (gap 25) | 3/15 (gap 12) | 122 | 200 |
-| Sala – Thủ Thiêm | 0/50 (gap 50) | 0/25 (gap 25) | 2/10 (gap 8) | 0/15 (gap 15) | 0/10 (gap 10) | 2 | 110 |
-| Quận 1 – Trung tâm | 55/150 (gap 95) | 5/60 (gap 55) | 14/40 (gap 26) | 0/30 (gap 30) | 3/15 (gap 12) | 83 | 295 |
-| Phú Mỹ Hưng | 37/100 (gap 63) | 0/40 (gap 40) | 2/15 (gap 13) | 0/35 (gap 35) | 0/20 (gap 20) | 44 | 210 |
+| Thảo Điền | 115/100 (gap 0) | 1/40 (gap 39) | 4/20 (gap 16) | 0/25 (gap 25) | 3/15 (gap 12) | 122 | 200 |
+| Sala – Thủ Thiêm | 2/50 (gap 48) | 0/25 (gap 25) | 2/10 (gap 8) | 0/15 (gap 15) | 0/10 (gap 10) | 2 | 110 |
+| Quận 1 – Trung tâm | 68/150 (gap 82) | 5/60 (gap 55) | 14/40 (gap 26) | 0/30 (gap 30) | 3/15 (gap 12) | 83 | 295 |
+| Phú Mỹ Hưng | 39/100 (gap 61) | 0/40 (gap 40) | 2/15 (gap 13) | 0/35 (gap 35) | 0/20 (gap 20) | 44 | 210 |
 | Vinhomes Central Park – Nguyễn Hữu Cảnh | 2/60 (gap 58) | 0/25 (gap 25) | 0/10 (gap 10) | 0/20 (gap 20) | 0/10 (gap 10) | 2 | 125 |
 | Phan Xích Long – Phú Nhuận | 14/100 (gap 86) | 0/40 (gap 40) | 0/15 (gap 15) | 0/30 (gap 30) | 0/10 (gap 10) | 14 | 195 |
 
@@ -19,16 +19,16 @@ Generated 2026-12-02 by `npm run data:neighbourhoods` from the canonical data. D
 
 | Neighbourhood | Tier | Food | Coffee | Bars | Spa | Sport | Dishes with a place here | Priced links | Venues with hours | Current wards (from geocoded records) |
 | --- | ---: | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
-| Thảo Điền | 1 | 111 (32 exact · 79 approx) | 1 (0 exact · 1 approx) | 4 (1 exact · 3 approx) | 0 | 3 (0 exact · 3 approx) | 45 | 14 | 0 | Phường An Khánh, Phường Bình Trưng, TP. Hồ Chí Minh, Thảo Điền |
-| Sala – Thủ Thiêm | 1 | 0 | 0 | 2 (1 exact · 1 approx) | 0 | 0 | 0 | 0 | 0 | Phường An Khánh |
-| Quận 1 – Trung tâm | 1 | 55 (18 exact · 37 approx) | 5 (3 exact · 2 approx) | 14 (8 exact · 6 approx) | 0 | 3 (2 exact · 1 approx) | 31 | 7 | 18 | Phường Bến Thành, Phường Sài Gòn, Phường Xuân Hòa, Quận 1, TP. Hồ Chí Minh |
-| Phú Mỹ Hưng | 1 | 37 (13 exact · 24 approx) | 0 | 2 (0 exact · 1 approx) | 0 | 0 | 23 | 0 | 7 | Phường Tân Hưng, Phường Tân Mỹ, Phường Tân Thuận, Quận 7, TP. Hồ Chí Minh, Xã Nhà Bè |
+| Thảo Điền | 1 | 115 (33 exact · 82 approx) | 1 (0 exact · 1 approx) | 4 (1 exact · 3 approx) | 0 | 3 (0 exact · 3 approx) | 46 | 14 | 0 | Phường An Khánh, Phường Bình Trưng, TP. Hồ Chí Minh, Thảo Điền |
+| Sala – Thủ Thiêm | 1 | 2 (1 exact · 1 approx) | 0 | 2 (1 exact · 1 approx) | 0 | 0 | 1 | 0 | 0 | Phường An Khánh |
+| Quận 1 – Trung tâm | 1 | 68 (25 exact · 43 approx) | 5 (3 exact · 2 approx) | 14 (8 exact · 6 approx) | 0 | 3 (2 exact · 1 approx) | 33 | 7 | 18 | Phường Bến Thành, Phường Sài Gòn, Phường Xuân Hòa, Quận 1, TP. Hồ Chí Minh |
+| Phú Mỹ Hưng | 1 | 39 (13 exact · 25 approx) | 0 | 2 (0 exact · 1 approx) | 0 | 0 | 24 | 0 | 7 | Phường Tân Hưng, Phường Tân Mỹ, Phường Tân Thuận, Quận 7, TP. Hồ Chí Minh, Xã Nhà Bè |
 | Vinhomes Central Park – Nguyễn Hữu Cảnh | 1 | 2 (1 exact · 1 approx) | 0 | 0 | 0 | 0 | 2 | 0 | 1 | Phường Thạnh Mỹ Tây |
 | Phan Xích Long – Phú Nhuận | 1 | 14 (5 exact · 9 approx) | 0 | 0 | 0 | 0 | 12 | 1 | 3 | Phường Cầu Kiệu, Phường Gia Định, Phường Đức Nhuận, TP. Hồ Chí Minh |
-| Phạm Viết Chánh | 2 | 7 (2 exact · 5 approx) | 0 | 2 (1 exact · 1 approx) | 0 | 0 | 8 | 0 | 1 | Phường Gia Định, Phường Sài Gòn, Phường Thạnh Mỹ Tây |
+| Phạm Viết Chánh | 2 | 9 (3 exact · 6 approx) | 0 | 2 (1 exact · 1 approx) | 0 | 0 | 9 | 0 | 1 | Phường Gia Định, Phường Sài Gòn, Phường Thạnh Mỹ Tây |
 | An Phú – An Khánh | 2 | 24 (9 exact · 15 approx) | 1 (0 exact · 1 approx) | 0 | 0 | 0 | 21 | 4 | 0 | Phường An Khánh, Phường Bình Trưng, TP. Hồ Chí Minh, Thảo Điền |
-| Hồ Con Rùa – Quận 3 | 2 | 18 (5 exact · 13 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 1 (0 exact · 1 approx) | 13 | 2 | 10 | Phường Sài Gòn, Phường Tân Định, Phường Xuân Hòa, TP. Hồ Chí Minh |
-| Bến Vân Đồn – Quận 4 | 2 | 50 (12 exact · 38 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 0 | 20 | 1 | 19 | Phường Cầu Ông Lãnh, Phường Khánh Hội, Phường Vĩnh Hội, Phường Xóm Chiếu, TP. Hồ Chí Minh |
+| Hồ Con Rùa – Quận 3 | 2 | 19 (5 exact · 14 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 1 (0 exact · 1 approx) | 14 | 2 | 10 | Phường Sài Gòn, Phường Tân Định, Phường Xuân Hòa, TP. Hồ Chí Minh |
+| Bến Vân Đồn – Quận 4 | 2 | 51 (12 exact · 39 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 0 | 21 | 1 | 19 | Phường Cầu Ông Lãnh, Phường Khánh Hội, Phường Vĩnh Hội, Phường Xóm Chiếu, TP. Hồ Chí Minh |
 | Hồ Thị Kỷ – Quận 10 | 2 | 17 (4 exact · 13 approx) | 0 | 0 | 0 | 0 | 15 | 0 | 5 | Phường Bàn Cờ, Phường Chợ Quán, Phường Cầu Ông Lãnh, Phường Vườn Lài, TP. Hồ Chí Minh |
 | Ba Son – Golden River | 2 | 2 (1 exact · 1 approx) | 0 | 1 (1 exact · 0 approx) | 0 | 0 | 2 | 1 | 1 | Phường Sài Gòn |
 
@@ -51,7 +51,7 @@ Generated 2026-12-02 by `npm run data:neighbourhoods` from the canonical data. D
 
 ## Outside all 12 areas and overlaps
 
-- Establishment records (experience × venue) inside at least one area: **365 / 1088**; outside all areas: 723 (kept — nothing outside the priority areas is removed).
+- Establishment records (experience × venue) inside at least one area: **390 / 1117**; outside all areas: 727 (kept — nothing outside the priority areas is removed).
 - Overlap: Thảo Điền ∩ An Phú – An Khánh: 26 records (provisional polygons touch; resolve when boundaries are reviewed).
 - Overlap: Quận 1 – Trung tâm ∩ Hồ Con Rùa – Quận 3: 3 records (provisional polygons touch; resolve when boundaries are reviewed).
 - Overlap: Quận 1 – Trung tâm ∩ Ba Son – Golden River: 1 records (provisional polygons touch; resolve when boundaries are reviewed).

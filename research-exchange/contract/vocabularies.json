@@ -26,7 +26,8 @@
       "seafood",
       "confection",
       "coffee",
-      "tea"
+      "tea",
+      "beer"
     ],
     "tastes": [
       "savory",
@@ -471,7 +472,8 @@
       "restaurant",
       "market-stall",
       "cafe-dessert",
-      "food-court"
+      "food-court",
+      "bar"
     ],
     "priceRanges": {
       "values": [
@@ -683,7 +685,15 @@
       "ca-phe-muoi",
       "ca-phe-cot-dua",
       "ca-phe-vot",
-      "tra-sen"
+      "tra-sen",
+      "bia-hoi",
+      "bia-ha-noi",
+      "bia-sai-gon",
+      "bia-333",
+      "huda",
+      "larue",
+      "bia-truc-bach",
+      "bia-thu-cong"
     ]
   },
   "evidence": {

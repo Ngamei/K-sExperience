@@ -31,7 +31,7 @@ export const MEAL_LABELS: L = {
 };
 export const VENUE_LABELS: L = {
   "street-stall": { en: "Street stall", vi: "Quán vỉa hè" }, eatery: { en: "Eatery", vi: "Quán ăn" }, restaurant: { en: "Restaurant", vi: "Nhà hàng" },
-  "market-stall": { en: "Market stall", vi: "Sạp chợ" }, "cafe-dessert": { en: "Dessert café", vi: "Quán chè, tráng miệng" }, "food-court": { en: "Food court", vi: "Khu ẩm thực" },
+  "market-stall": { en: "Market stall", vi: "Sạp chợ" }, "cafe-dessert": { en: "Dessert café", vi: "Quán chè, tráng miệng" }, "food-court": { en: "Food court", vi: "Khu ẩm thực" }, bar: { en: "Bar / beer place", vi: "Quán bia, bar" },
 };
 export const SPICE_LABELS: L = { "0": { en: "Not spicy", vi: "Không cay" }, "1": { en: "Mild", vi: "Cay nhẹ" }, "2": { en: "Spicy", vi: "Cay" }, "3": { en: "Very spicy", vi: "Rất cay" } };
 

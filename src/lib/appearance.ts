@@ -1,5 +1,5 @@
 /**
- * D178 — Appearance (PO, 2026-12-02): Light (today's cream), Dark (charcoal) and Neon (near-black with one glowing
+ * D179 — Appearance (PO, 2026-12-02): Light (today's cream), Dark (charcoal) and Neon (near-black with one glowing
  * colour family). The app's colours are CSS variables re-tinted per experience (`themeVars`); an appearance swaps the
  * same variables, so every screen and component follows without per-component changes. Neon pairs are one colour
  * family each (bright accent + pale tint of the same hue) — the PO rejected mixed pairs such as cyan + pink.

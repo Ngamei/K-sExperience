@@ -55,7 +55,7 @@ test.describe("customer Settings", () => {
     await expect(page.getByRole("button", { name: /subscribe|buy|checkout/i })).toHaveCount(0);
   });
 
-  test("D178: Appearance — Light, Dark and Neon in one row; Neon colours; the choice survives a reload without a cream flash", async ({ page }) => {
+  test("D179: Appearance — Light, Dark and Neon in one row; Neon colours; the choice survives a reload without a cream flash", async ({ page }) => {
     await page.goto("/settings/");
     const html = page.locator("html");
     const v = (name: string) => page.evaluate((n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim().toLowerCase(), name);
@@ -80,7 +80,7 @@ test.describe("customer Settings", () => {
     expect(await v("--charcoal")).toBe("#292d29");
   });
 
-  test("D178: phone menu is rimless and icon-only, each icon named for screen readers", async ({ page, isMobile }) => {
+  test("D179: phone menu is rimless and icon-only, each icon named for screen readers", async ({ page, isMobile }) => {
     test.skip(!isMobile, "phone menu");
     await page.goto("/passport/");
     const nav = page.getByRole("navigation", { name: "Main mobile" });

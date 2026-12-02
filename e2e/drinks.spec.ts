@@ -4,23 +4,28 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { DISH_COUNT, dishesShownOnMap, visible, waitForIdle, waitForMap } from "./helpers";
 
-const dishes = JSON.parse(readFileSync(path.join(__dirname, "..", "data", "vietnamese-dishes.json"), "utf8")).dishes as { id: string; category: string }[];
+const dishes = JSON.parse(readFileSync(path.join(__dirname, "..", "data", "vietnamese-dishes.json"), "utf8")).dishes as { id: string; category: string; dishType: string }[];
 const DRINKS = dishes.filter((d) => d.category === "drink").map((d) => d.id);
 const isDrink = (id: string | null) => !!id && DRINKS.includes(id);
+// D178: the Food Map splits drinks into Coffee & tea and Beer.
+const COFFEE = dishes.filter((d) => d.category === "drink" && d.dishType !== "beer").map((d) => d.id);
+const BEER = dishes.filter((d) => d.dishType === "beer").map((d) => d.id);
 
 const markerIds = (page: Page) => page.locator('[data-testid="dish-marker"]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.dishId ?? null));
 
 test("D176: the data holds the 8 Vietnamese drinks moved from Coffee", () => {
-  expect(DRINKS.sort()).toEqual(["bac-xiu", "ca-phe-cot-dua", "ca-phe-den-da", "ca-phe-muoi", "ca-phe-sua-da", "ca-phe-trung", "ca-phe-vot", "tra-sen"]);
+  expect([...COFFEE].sort()).toEqual(["bac-xiu", "ca-phe-cot-dua", "ca-phe-den-da", "ca-phe-muoi", "ca-phe-sua-da", "ca-phe-trung", "ca-phe-vot", "tra-sen"]);
+  // D178: Vietnamese beers
+  expect([...BEER].sort()).toEqual(["bia-333", "bia-ha-noi", "bia-hoi", "bia-sai-gon", "bia-thu-cong", "bia-truc-bach", "huda", "larue"]);
 });
 
-test("D176: Food Map — Food shows no drinks, Drinks shows only drinks, back to Food restores dishes", async ({ page }) => {
+test("D176/D178: Food Map — Food shows no drinks, Coffee & tea only coffee/tea, Beer only beer, back to Food restores dishes", async ({ page }) => {
   await page.goto("/");
   await waitForMap(page);
   const kind = visible(page, "map-kind");
   await expect(kind).toBeVisible();
   await expect(kind.getByTestId("map-kind-food")).toHaveAttribute("aria-checked", "true");
-  await expect(kind.getByTestId("map-kind-drinks")).toHaveAttribute("aria-checked", "false");
+  await expect(kind.getByTestId("map-kind-coffee")).toHaveAttribute("aria-checked", "false");
   await waitForIdle(page);
   let ids = await markerIds(page);
   expect(ids.length).toBeGreaterThan(0);
@@ -31,18 +36,24 @@ test("D176: Food Map — Food shows no drinks, Drinks shows only drinks, back to
   expect((await markerIds(page)).filter(isDrink)).toEqual([]);
   const foodShown = await dishesShownOnMap(page);
 
-  await kind.getByTestId("map-kind-drinks").click();
-  await expect(kind.getByTestId("map-kind-drinks")).toHaveAttribute("aria-checked", "true");
+  await kind.getByTestId("map-kind-coffee").click();
+  await expect(kind.getByTestId("map-kind-coffee")).toHaveAttribute("aria-checked", "true");
   await expect(kind.getByTestId("map-kind-food")).toHaveAttribute("aria-checked", "false");
   await waitForIdle(page);
-  await expect.poll(() => dishesShownOnMap(page), { message: "every drink is on the map (markers + clusters)" }).toBe(DRINKS.length);
+  await expect.poll(() => dishesShownOnMap(page), { message: "every coffee/tea drink is on the map (markers + clusters)" }).toBe(COFFEE.length);
   ids = await markerIds(page);
-  for (const id of ids) expect(isDrink(id), `${id} is a drink`).toBe(true);
+  for (const id of ids) expect(COFFEE.includes(id!), `${id} is coffee or tea`).toBe(true);
   // Zoom to Hà Nội so its drinks separate: Cà phê trứng has its own marker.
   await page.evaluate(() => (window as unknown as { __ksxMap: { jumpTo(o: object): void } }).__ksxMap.jumpTo({ center: [105.8053, 20.9754], zoom: 9.5 }));
   await waitForIdle(page);
   await expect(page.locator('[data-testid="dish-marker"][data-dish-id="ca-phe-trung"]')).toBeAttached();
-  for (const id of await markerIds(page)) expect(isDrink(id), `${id} is a drink`).toBe(true);
+  for (const id of await markerIds(page)) expect(COFFEE.includes(id!), `${id} is coffee or tea`).toBe(true);
+  // D178: Beer shows only beers (all of Vietnam)
+  await kind.getByTestId("map-kind-beer").click();
+  await expect(kind.getByTestId("map-kind-beer")).toHaveAttribute("aria-checked", "true");
+  await waitForIdle(page);
+  await expect.poll(() => dishesShownOnMap(page), { message: "every beer is on the map" }).toBe(BEER.length);
+  for (const id of await markerIds(page)) expect(BEER.includes(id!), `${id} is a beer`).toBe(true);
 
   await kind.getByTestId("map-kind-food").click();
   await expect(kind.getByTestId("map-kind-food")).toHaveAttribute("aria-checked", "true");
@@ -124,4 +135,14 @@ test.describe("D176: Eat today never suggests drinks", () => {
       expect(cat).not.toBe("drink");
     }
   });
+});
+
+test("D178: a beer page says 18+ and drink responsibly; bia hơi lists Bia Saigon 73; craft beer lists Pasteur Street", async ({ page }) => {
+  await page.goto("/dishes/bia-hoi/");
+  await expect(page.getByTestId("alcohol-note")).toContainText("18+");
+  await expect(page.getByTestId("hcmc-block")).toContainText("Bia Saigon 73");
+  await page.goto("/dishes/bia-thu-cong/");
+  await expect(page.getByTestId("hcmc-block")).toContainText("Pasteur Street");
+  await page.goto("/dishes/ca-phe-trung/");
+  await expect(page.getByTestId("alcohol-note")).toHaveCount(0);
 });

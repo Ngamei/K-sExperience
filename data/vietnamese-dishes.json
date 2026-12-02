@@ -4,7 +4,7 @@
     "label": "Master catalogue merged with remaining seed dishes",
     "generatedAt": "2026-12-01",
     "sourceFile": "../../../tmp/intake-S3dQCB/dishes.json",
-    "recordCount": 196,
+    "recordCount": 204,
     "seedCount": 131
   },
   "dishes": [
@@ -10401,6 +10401,435 @@
       "verification": {
         "status": "seed-unverified",
         "notes": "D176: moved from the Coffee module. Hà Nội West Lake lotus tea (source: Wikipedia, Lotus tea)."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "bia-hoi",
+      "nameVi": "Bia hơi",
+      "nameEn": "Bia hoi (Hanoi fresh draught beer)",
+      "altNames": [
+        "Bia hơi Hà Nội",
+        "fresh beer",
+        "draught beer"
+      ],
+      "category": "drink",
+      "dishType": "beer",
+      "origins": [
+        {
+          "provinceId": "ha-noi",
+          "regionId": "mien-bac",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "mien-bac"
+      ],
+      "ingredients": [],
+      "taste": [
+        "light",
+        "fresh"
+      ],
+      "spiceLevel": 0,
+      "dietary": [],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Light, low-alcohol draught lager brewed fresh daily and drunk cheap on plastic stools at Hanoi street corners.",
+        "vi": "Bia tươi nhẹ, nồng độ thấp, nấu mỗi ngày, uống rẻ trên ghế nhựa ở các góc phố Hà Nội."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Bia hơi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bia_h%C6%A1i"
+        },
+        {
+          "title": "From bitter and expensive to Hanoi's favorite drink: the rise of bia hoi – VietNamNet",
+          "url": "https://vietnamnet.vn/en/from-bitter-and-expensive-to-hanois-favorite-drink-the-rise-of-bia-hoi-641910.html"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D178: Vietnamese beer (alcohol, 18+). Wikipedia describes bia hơi as a Vietnamese draught beer available primarily in northern Vietnam, sold in small bars and on street corners; Hanoi Times traces Hanoi's draught beer to the French colonial period."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "bia-ha-noi",
+      "nameVi": "Bia Hà Nội",
+      "nameEn": "Hanoi Beer",
+      "altNames": [
+        "Habeco",
+        "Bia Hanoi"
+      ],
+      "category": "drink",
+      "dishType": "beer",
+      "origins": [
+        {
+          "provinceId": "ha-noi",
+          "regionId": "mien-bac",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "mien-bac"
+      ],
+      "ingredients": [],
+      "taste": [
+        "light",
+        "fresh",
+        "bitter"
+      ],
+      "spiceLevel": 0,
+      "dietary": [],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Hanoi's flagship lager from Habeco, whose brewery traces back to the French-founded Hommel brewery of 1890.",
+        "vi": "Bia lager biểu tượng của Hà Nội do Habeco sản xuất, khởi nguồn từ nhà máy bia Hommel của người Pháp năm 1890."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Hanoi Beer – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hanoi_Beer"
+        },
+        {
+          "title": "Cheers Through the Ages: Vietnam's Beer Evolution – Vietcetera",
+          "url": "https://vietcetera.com/en/cheers-through-the-ages-vietnams-beer-evolution/"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D178: Vietnamese beer (alcohol, 18+). Wikipedia says Hanoi Beer is a Habeco brand brewed in Hanoi and first introduced in 1890, tracing back to the Hommel brewery founded by Frenchman Alfred Hommel."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "bia-sai-gon",
+      "nameVi": "Bia Sài Gòn",
+      "nameEn": "Saigon Beer",
+      "altNames": [
+        "Sài Gòn Đỏ (Saigon Export)",
+        "Sài Gòn Xanh (Saigon Lager)",
+        "Saigon Special",
+        "Sabeco"
+      ],
+      "category": "drink",
+      "dishType": "beer",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "light",
+        "fresh"
+      ],
+      "spiceLevel": 0,
+      "dietary": [],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Saigon's everyday lager from Sabeco, ordered by colour: red 'Đỏ' Export, green 'Xanh' Lager, or Special.",
+        "vi": "Bia lager quen thuộc của Sài Gòn do Sabeco sản xuất, gọi theo màu: Sài Gòn Đỏ, Sài Gòn Xanh hoặc Special."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Sabeco Brewery – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sabeco_Brewery"
+        },
+        {
+          "title": "SABECO: from an ice workshop to a national icon – VIR",
+          "url": "https://vir.com.vn/sabeco-from-an-ice-workshop-to-a-national-icon-142574.html"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D178: Vietnamese beer (alcohol, 18+). Sabeco traces its roots to an 1875 Saigon ice/beer works opened by Frenchman Victor Larue; Bia Saigon comes in red-label Export, green-label Lager and Special."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "bia-333",
+      "nameVi": "Bia 333",
+      "nameEn": "333 Premium Export Beer",
+      "altNames": [
+        "Ba Ba Ba",
+        "33 Export"
+      ],
+      "category": "drink",
+      "dishType": "beer",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "light",
+        "fresh"
+      ],
+      "spiceLevel": 0,
+      "dietary": [],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Sabeco's Saigon lager, successor to the colonial-era '33 Export' and Vietnam's first canned beer (1985).",
+        "vi": "Bia lager của Sabeco (Sài Gòn), kế thừa '33 Export' thời Pháp và là bia lon đầu tiên của Việt Nam (1985)."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "333 Premium Export Beer – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/333_Premium_Export_Beer"
+        },
+        {
+          "title": "150 years of SABECO: a journey through Vietnam's brewing heritage – VIR",
+          "url": "https://vir.com.vn/150-years-of-sabeco-a-journey-through-vietnams-brewing-heritage-139009.html"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D178: Vietnamese beer (alcohol, 18+). Wikipedia says 333 is brewed by Saigon's Sabeco and descends from 33 Export, renamed 333 after 1975; VIR notes it became Vietnam's first canned beer in 1985."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "huda",
+      "nameVi": "Huda",
+      "nameEn": "Huda Beer",
+      "altNames": [
+        "Bia Huda",
+        "Bia Huế"
+      ],
+      "category": "drink",
+      "dishType": "beer",
+      "origins": [
+        {
+          "provinceId": "thua-thien-hue",
+          "regionId": "bac-trung-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "bac-trung-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "light",
+        "fresh"
+      ],
+      "spiceLevel": 0,
+      "dietary": [],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Central Vietnam's lager, born in Huế in 1990; its name blends Huế and Đan Mạch (Denmark) after a Carlsberg venture.",
+        "vi": "Bia lager miền Trung ra đời ở Huế năm 1990; tên ghép từ Huế và Đan Mạch sau liên doanh với Carlsberg."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Huda Beer – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Huda_Beer"
+        },
+        {
+          "title": "Huda vẫn \"đậm tình miền Trung\" – Diễn đàn Doanh nghiệp",
+          "url": "https://diendandoanhnghiep.vn/huda-van-dam-tinh-mien-trung-209095.html"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D178: Vietnamese beer (alcohol, 18+). Wikipedia says Huda is a lager created in Huế in 1990 by Hue Brewery, which formed a joint venture with Carlsberg in 1994; the name joins 'Huế' and 'Đan Mạch' (Denmark)."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "larue",
+      "nameVi": "Larue",
+      "nameEn": "Larue Beer",
+      "altNames": [
+        "Bia Larue",
+        "Bière Larue"
+      ],
+      "category": "drink",
+      "dishType": "beer",
+      "origins": [
+        {
+          "provinceId": "da-nang",
+          "regionId": "nam-trung-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "nam-trung-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "light",
+        "fresh"
+      ],
+      "spiceLevel": 0,
+      "dietary": [],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Đà Nẵng's hometown lager, rooted in the city since 1909 and now brewed there by Heineken Vietnam.",
+        "vi": "Bia lager của Đà Nẵng, gắn bó với thành phố từ 1909, nay do Heineken Việt Nam nấu tại Đà Nẵng."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Larue – HEINEKEN Vietnam",
+          "url": "https://heineken-vietnam.com.vn/en/our-brands/larue/"
+        },
+        {
+          "title": "Larue joins Da Nang Food Tour Festival 2026 – VTV",
+          "url": "https://english.vtv.vn/news/larue-joins-da-nang-food-tour-festival-2026-to-celebrate-the-citys-culinary-identity-20260513170028516.htm"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D178: Vietnamese beer (alcohol, 18+). Heineken Vietnam says Larue has been rooted in Đà Nẵng since 1909 and is brewed at its Đà Nẵng brewery, a beer tied to the memory of Central Vietnam."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "bia-truc-bach",
+      "nameVi": "Bia Trúc Bạch",
+      "nameEn": "Truc Bach Beer",
+      "altNames": [
+        "Trúc Bạch"
+      ],
+      "category": "drink",
+      "dishType": "beer",
+      "origins": [
+        {
+          "provinceId": "ha-noi",
+          "regionId": "mien-bac",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "mien-bac"
+      ],
+      "ingredients": [],
+      "taste": [
+        "rich",
+        "bitter"
+      ],
+      "spiceLevel": 0,
+      "dietary": [],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Habeco's premium Hanoi lager, named for Trúc Bạch Lake and first bottled in 1958, revived for Thăng Long's millennium.",
+        "vi": "Bia cao cấp của Habeco, mang tên hồ Trúc Bạch, chai đầu tiên năm 1958, được hồi sinh dịp Đại lễ nghìn năm Thăng Long."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Habeco và giá trị truyền thống – Brands Vietnam",
+          "url": "https://www.brandsvietnam.com/2518-habeco-va-gia-tri-truyen-thong"
+        },
+        {
+          "title": "HABECO – The spirit of Vietnam rising – Vietstock",
+          "url": "https://en.vietstock.vn/2024/12/habeco-8211-the-spirit-of-vietnam-rising-974-594771.htm"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D178: Vietnamese beer (alcohol, 18+). Habeco's Hanoi brewery bottled its first Trúc Bạch beer on 15 August 1958, named after Hanoi's Trúc Bạch Lake; the brand was revived as a premium beer around 2010."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "bia-thu-cong",
+      "nameVi": "Bia thủ công",
+      "nameEn": "Vietnamese craft beer",
+      "altNames": [
+        "craft beer",
+        "Pasteur Street",
+        "BiaCraft",
+        "East West Brewing"
+      ],
+      "category": "drink",
+      "dishType": "beer",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "bitter",
+        "fragrant"
+      ],
+      "spiceLevel": 0,
+      "dietary": [],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Saigon's craft-beer boom: small-batch brews poured at taprooms like Pasteur Street, BiaCraft and East West.",
+        "vi": "Làn sóng bia thủ công Sài Gòn: bia nấu mẻ nhỏ, rót tại các taproom như Pasteur Street, BiaCraft, East West."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Craft beer explodes in Saigon – VOV",
+          "url": "https://english.vov.vn/en/your-vietnam/craft-beer-explodes-in-saigon-298720.vov"
+        },
+        {
+          "title": "Out Of The Brewhouse: A Four Stop Craft Beer Tour Part 2 – Vietcetera",
+          "url": "https://vietcetera.com/en/out-of-the-brewhouse-a-four-stop-craft-beer-tour-part-2"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D178: Vietnamese beer (alcohol, 18+). VOV and Vietcetera describe a craft beer boom centred on Saigon, with breweries and taprooms such as Pasteur Street, BiaCraft and East West Brewing."
       },
       "dataset": "seed",
       "prominence": 2
