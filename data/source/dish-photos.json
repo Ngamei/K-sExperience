@@ -17,7 +17,8 @@
       "banh-mi-hoi-an": "Commons photo shows the Bánh Mì Phượng shop, not the sandwich"
     },
     "added20261128": "2026-11-28: 4 photos (bánh mì que Hải Phòng, bánh tráng nướng Đà Lạt, hủ tiếu Mỹ Tho, phở gà Hà Nội) chosen from Commons dish categories because their title/description names the exact dish and place; licence/author from the Commons API. Visual check pending (image hosts blocked/rate-limited from the cloud sandbox) — PO to confirm on the live dish pages.",
-    "added20261129": "2026-11-29: 36 photos from the PO-commissioned package ks-vietnamese-food-photography-131 (38 accepted of 131). Self-hosted under public/images/dishes/ (cropped 4:3, sRGB WebP 1200×900; ShareAlike licences kept, modification stated in the credit). Licence and author of all 36 re-checked against the Commons API on 2026-11-29: 0 mismatches. Visually checked by Claude Code. Held: thit-kho-trung (Flickr page not reachable from the sandbox — CC BY 2.0 not independently verified); banh-flan (Pexels page not reachable from the sandbox — Pexels License not independently verified; earlier Commons candidate was rejected as generic baked custard). Update 2026-11-29: the 2 held photos (thịt kho trứng — Flickr CC BY 2.0; bánh flan — Pexels License) were added after the PO checked both source pages in a browser and confirmed the licences and the bánh flan style."
+    "added20261129": "2026-11-29: 36 photos from the PO-commissioned package ks-vietnamese-food-photography-131 (38 accepted of 131). Self-hosted under public/images/dishes/ (cropped 4:3, sRGB WebP 1200×900; ShareAlike licences kept, modification stated in the credit). Licence and author of all 36 re-checked against the Commons API on 2026-11-29: 0 mismatches. Visually checked by Claude Code. Held: thit-kho-trung (Flickr page not reachable from the sandbox — CC BY 2.0 not independently verified); banh-flan (Pexels page not reachable from the sandbox — Pexels License not independently verified; earlier Commons candidate was rejected as generic baked custard). Update 2026-11-29: the 2 held photos (thịt kho trứng — Flickr CC BY 2.0; bánh flan — Pexels License) were added after the PO checked both source pages in a browser and confirmed the licences and the bánh flan style.",
+    "added20261202": "2026-12-02: 3 photos for dishes added on 2026-12-01 (bánh canh cua, gỏi cuốn chay, cơm chay), found through Openverse (openly licensed Flickr photos; Wikimedia Commons rate-limited this environment). Licence, author and source page from the Openverse index; the Flickr pages themselves were not reachable from the sandbox — PO to confirm on the source pages. Each image visually checked by Claude Code. Bánh canh cua was photographed at Hoa Tran, Melbourne (dish reference, not an HCMC venue). Rejected: 'Buddhist vegetarian hotpot' (Chengdu, China), 'Vegetarian hotpot in Hue' (monochrome, people), 'Cơm chay tự chọn' (shows only a sign). Google Maps photos are not used (uploaders' copyright; no licence to republish)."
   },
   "photos": {
     "pho-bo-ha-noi": [
@@ -714,6 +715,30 @@
         "credit": "Võ Văn Tiến / Pexels (cropped to 4:3, converted to WebP)",
         "license": "Pexels License",
         "sourceUrl": "https://www.pexels.com/photo/delicious-vietnamese-flan-with-caramel-sauce-29819833/"
+      }
+    ],
+    "banh-canh-cua": [
+      {
+        "url": "/images/dishes/banh-canh-cua.webp",
+        "credit": "avlxyz / Flickr — Hoa Tran, Melbourne (cropped to 4:3, converted to WebP)",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://www.flickr.com/photos/10559879@N00/4735017807"
+      }
+    ],
+    "goi-cuon-chay": [
+      {
+        "url": "/images/dishes/goi-cuon-chay.webp",
+        "credit": "T.Tseng / Flickr (cropped to 4:3, converted to WebP)",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://www.flickr.com/photos/68147320@N02/25362876363"
+      }
+    ],
+    "com-chay": [
+      {
+        "url": "/images/dishes/com-chay.webp",
+        "credit": "photo by Minh / Flickr (cropped to 4:3, converted to WebP)",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://www.flickr.com/photos/159177741@N05/29363220637"
       }
     ]
   }

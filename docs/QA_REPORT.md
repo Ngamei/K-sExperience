@@ -1,5 +1,39 @@
 # QA report
 
+## D176 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
+
+| Check | Result |
+| --- | --- |
+| PO screenshot (live) | ~20 photo pins piled around Ung Văn Khiêm / Thạnh Mỹ Tây |
+| Reproduced (production build, Playwright, Bình Thạnh origin, zoom out 2 steps) | before: 10 pins, 8 overlapping pairs · after: 2 clusters of 5, no overlap; at the 1 km view: 3 small clusters + 2 pins |
+| e2e | new "zoomed out, overlapping pins merge into a cluster; tapping it zooms in"; D119 shared-point test selects the place first; Sport/visual tests accept cluster icons and tap the cluster holding the place (`data-ids`) |
+| `npm run qa` | exit 0 — 320 unit/integration · e2e 194 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+
+## Passport stamp: press-and-hold survives a layout shift (2026-12-02, PR #57)
+
+CI `e2e (main)` failed intermittently on `passport.spec.ts:33` (also on `main` at `239b569`, `05bdb6a`). Root cause: `TriedStampButton` cancels the hold on `pointerleave`; on CI the dish photo (hot-linked from Commons, blocked in the sandbox) loads during the hold, the layout shifts and the button moves out from under the still mouse. Reproduced locally by inserting 120 px above the dish card mid-hold (stamp stayed). Fix: `setPointerCapture` on pointer down. New e2e test "press and hold still removes the stamp when the page layout shifts": fails on desktop without the fix, passes with it. `npm run qa`: exit 0 — 320 unit/integration · e2e 192 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓.
+
+Follow-up: the new layout-shift test still failed once on CI (`36c57d2`), so the hold no longer listens to `pointerleave` at all: it ends only on release, cancel, or a real pointer move of more than 12 px (pointer still captured). New e2e: sliding the pointer away keeps the stamp. Passport hold tests `--repeat-each 4`: 32/32 ✓; `npm run qa`: exit 0 (e2e 196 ✓).
+
+## D175 strict vegetarian / vegan filters (2026-12-02, branch `ccr-c7f17011-pwjj0v`, PR #57)
+
+| Check | Result |
+| --- | --- |
+| Before (production build, Catalogue, Playwright) | Vegan 22 — all correct. Vegetarian-friendly 40 — included Bánh mì Sài Gòn (pâté, cold cuts), Bún đậu mắm tôm (pork, shrimp paste), Xôi xéo, Đậu hũ sốt cà chua, shown with no warning |
+| After (same test) | Vegetarian 36 — none tagged with meat/fish/seafood; Vegan 22 — none with meat/fish/seafood/egg/dairy |
+| Unit | `food-logic.test.ts`: vegetarian excludes the 2 reported dishes and every meat/fish tag, keeps phở/cơm/bún riêu chay; vegan excludes egg/dairy; contradicting tags are rejected |
+| Data guard | `tests/integration/diet-integrity.test.ts` (ingredients vs tags; Unicode-aware boundaries checked against cá kho, chả lụa, nước mắm, pâté vs tofu, mock meat, coconut milk, eggplant) — current data passes |
+| `npm run qa` | exit 0 — 47 files / 320 tests ✓ · build ✓ · e2e 190 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+
+## Dish photos: Bánh canh cua, Gỏi cuốn chay, Cơm chay (2026-12-02, branch `ccr-c7f17011-pwjj0v` from `main` @ `6dacd05`)
+
+| Check | Result |
+| --- | --- |
+| `npm run data:dish-photos` | 3 dishes gained a photo; 90/188 dishes have one |
+| Visual check | each source image and each 1200×900 crop viewed (contact sheets); rejected 3 candidates that did not show the dish or were from China |
+| Licences | Openverse index: CC BY-SA 2.0 (avlxyz), CC BY 2.0 (T.Tseng), CC BY 2.0 (photo by Minh); Flickr pages not reachable from the sandbox — PO to confirm |
+| `npm run qa` | exit 0 — 46 files / 314 tests ✓ · build ✓ · e2e 190 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+
 ## D168 bánh canh family + map framing (2026-12-01, branch `ccr-c7f17011-pwjj0v` from `main` @ `f3af4c5`)
 
 | Check | Result |

@@ -46,7 +46,7 @@ Unknown venue values never exclude a dish: budget, open-now, delivery and atmosp
 | meal | dinner | 51 | 37 |  |
 | meal | snack | 50 | 32 |  |
 | meal | late-night | 11 | 10 |  |
-| diet | vegetarian | 40 | 23 | includes dishes with a common vegetarian version |
+| diet | vegetarian | 36 | 20 |  |
 | diet | vegan | 22 | 7 |  |
 | diet | no-pork | 130 | 82 |  |
 | diet | no-beef | 175 | 119 |  |
@@ -78,10 +78,13 @@ By default meal time only ranks, so these combinations still return dishes; they
 
 | Meal | Diet | Eligible dishes | With an HCMC place |
 | --- | --- | ---: | ---: |
+| breakfast | vegetarian | 2 | 0 |
 | breakfast | vegan | 2 | 0 |
+| lunch | vegetarian | 2 | 0 |
 | lunch | vegan | 2 | 0 |
 | dinner | vegetarian | 1 | 0 |
 | dinner | vegan | 1 | 0 |
+| late-night | vegetarian | 0 | 0 |
 | late-night | vegan | 0 | 0 |
 
 ## Collections and modes (default context: central HCMC, no history)
@@ -93,7 +96,7 @@ By default meal time only ranks, so these combinations still return dishes; they
 | Ăn ngon, ăn cân bằng (`an-can-bang`) | 188 | 6 |
 | Bữa ăn giàu protein (`giau-protein`) | 188 | 6 |
 | Cơm nhà (`com-nha`) | 188 | 6 |
-| Hôm nay ăn chay (`an-chay`) | 40 | 6 |
+| Hôm nay ăn chay (`an-chay`) | 36 | 6 |
 | Hẹn hò tối nay (`hen-ho`) | 128 | 6 |
 | Đi ăn cùng bạn bè (`ban-be`) | 188 | 6 |
 | Tự thưởng cho mình (`tu-thuong`) | 128 | 6 |

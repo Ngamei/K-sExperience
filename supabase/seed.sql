@@ -625,7 +625,10 @@ insert into dish_photos (dish_id, url, credit, license, source_url, sort_order) 
 ('mien-ga', '/images/dishes/mien-ga.webp', 'Phương Huy / Wikimedia Commons (cropped to 4:3, converted to WebP)', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:V%C3%B9ng_C%C3%B9a_%E1%BB%9F_Cam_L%E1%BB%99_th5n2023-Ph%C6%B0%C6%A1ng_Gia_Trang_%28t%C3%B4_mi%E1%BA%BFn_g%C3%A0%29_%282%29.jpg', 0),
 ('mi-van-than', '/images/dishes/mi-van-than.webp', 'Hoangkid / Wikimedia Commons (cropped to 4:3, converted to WebP)', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:M%C3%AC_v%E1%BA%B1n_th%E1%BA%AFn.jpg', 0),
 ('banh-goi', '/images/dishes/banh-goi.webp', 'Binh Giang / Wikimedia Commons (cropped to 4:3, converted to WebP)', 'Public domain (author release)', 'https://commons.wikimedia.org/wiki/File:Banh_goi_03.JPG', 0),
-('oc-om-chuoi-dau', '/images/dishes/oc-om-chuoi-dau.webp', 'Thang Nguyen / Wikimedia Commons (cropped to 4:3, converted to WebP)', 'CC BY-SA 2.0', 'https://commons.wikimedia.org/wiki/File:Chu%E1%BB%91i_%E1%BB%91c_%C4%91%E1%BA%ADu.jpg', 0);
+('oc-om-chuoi-dau', '/images/dishes/oc-om-chuoi-dau.webp', 'Thang Nguyen / Wikimedia Commons (cropped to 4:3, converted to WebP)', 'CC BY-SA 2.0', 'https://commons.wikimedia.org/wiki/File:Chu%E1%BB%91i_%E1%BB%91c_%C4%91%E1%BA%ADu.jpg', 0),
+('banh-canh-cua', '/images/dishes/banh-canh-cua.webp', 'avlxyz / Flickr — Hoa Tran, Melbourne (cropped to 4:3, converted to WebP)', 'CC BY-SA 2.0', 'https://www.flickr.com/photos/10559879@N00/4735017807', 0),
+('com-chay', '/images/dishes/com-chay.webp', 'photo by Minh / Flickr (cropped to 4:3, converted to WebP)', 'CC BY 2.0', 'https://www.flickr.com/photos/159177741@N05/29363220637', 0),
+('goi-cuon-chay', '/images/dishes/goi-cuon-chay.webp', 'T.Tseng / Flickr (cropped to 4:3, converted to WebP)', 'CC BY 2.0', 'https://www.flickr.com/photos/68147320@N02/25362876363', 0);
 
 insert into dish_sources (dish_id, title, url, accessed, note) values
 ('com-ga-xoi-mo', 'Go Vietnam Travel — Cơm gà xối mỡ Thành phố Hồ Chí Minh', 'https://govietnam.travel/food/com-ga-2/com-ga-xoi-mo/', '2026-11-28', null),
