@@ -661,5 +661,39 @@
 "osm": "https://www.openstreetmap.org/way/1524323092"
 }
 ],
-"Home Cuisine Islamic Restaurant, Bangkok": []
+"Home Cuisine Islamic Restaurant, Bangkok": [],
+"186 Soi Charoen Krung 36, Bang Rak, Bangkok": [
+{
+"lon": 100.5148031,
+"lat": 13.7250282,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1232432174"
+}
+],
+"Karim Roti Mataba, Bangkok": [
+{
+"lon": 100.4957444,
+"lat": 13.7636489,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "การิม โรตี-มะตะบะ",
+"osm": "https://www.openstreetmap.org/node/1689099820"
+}
+],
+"136 Phra Athit Rd, Chana Songkhram, Phra Nakhon, Bangkok": [
+{
+"lon": 100.4957448,
+"lat": 13.7636087,
+"class": "place",
+"type": "house",
+"addresstype": "place",
+"name": "",
+"osm": "https://www.openstreetmap.org/node/2628801057"
+}
+],
+"Saneh Jaan, Bangkok": []
 }
