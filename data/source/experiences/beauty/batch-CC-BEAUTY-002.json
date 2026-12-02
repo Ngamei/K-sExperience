@@ -4,7 +4,7 @@
   "kind": "venues",
   "agent": "claude-code",
   "researchedOn": "2026-12-02",
-  "method": "Desk research (Quận 7 and Thảo Điền) from Mytour.vn guides read in full (pages updated 2026) naming the venue, its address AND the exact service. Venues whose address differs between guides, or whose address another listed business also claims, are left out. Official sites unreachable from the research environment — spot-check. No prices, hours or photos imported. Coordinates: OpenStreetMap via intake. Nail salons only (incl. salons that also do lashes): hair-salon and lash-studio page types wait for BEAUTY-02, so those venues are held in CC-BEAUTY-003.",
+  "method": "Desk research (Quận 7 and Thảo Điền) from Mytour.vn guides read in full (pages updated 2026) naming the venue, its address AND the exact service. Venues whose address differs between guides, or whose address another listed business also claims, are left out. Official sites unreachable from the research environment — spot-check. No prices, hours or photos imported. Coordinates: OpenStreetMap via intake. Nail salons only (incl. salons that also do lashes): hair-salon and lash-studio page types wait for BEAUTY-02, so those venues are held in CC-BEAUTY-003. Galaxy Nails withheld (2026-12-02): Mytour lists 85A Đường 85, Tân Quy; toplist.vn lists A46 KDC Tân Thuận Nam, Phú Thuận — address conflict.",
   "venues": [
     {
       "name": "Trân Nail & Spa",
@@ -158,33 +158,6 @@
         ]
       },
       "id": "nail-room-mit-s-house-539b-nguyen-thi-thap"
-    },
-    {
-      "name": "Galaxy Nails",
-      "address": "85A Đường 85",
-      "district": "Quận 7",
-      "venueType": "nail salon",
-      "sources": [
-        "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
-      ],
-      "offerings": [
-        {
-          "item": "nails-manicure",
-          "evidence": "Mytour: quy trình làm móng “Vệ sinh và chỉnh sửa móng · Sơn và trang trí theo yêu cầu · Dưỡng móng và da tay” (85A đường 85, P. Tân Quy, Q.7).",
-          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
-        },
-        {
-          "item": "nails-art",
-          "evidence": "Mytour: “Sơn và trang trí theo yêu cầu”.",
-          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
-        }
-      ],
-      "attributes": {
-        "beautyTypes": [
-          "nail-salon"
-        ]
-      },
-      "id": "galaxy-nails-85a-duong-85"
     },
     {
       "name": "Heri Nail Beauty Room",

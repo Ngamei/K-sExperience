@@ -2005,10 +2005,10 @@
         "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-noi-mi-dep-va-chat-luong-nhat-quan-7-tp-ho-chi-minh.html",
         "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-tiem-nail-hang-dau-tai-quan-2-voi-mau-ma-da-dang-va-thoi-thuong.html"
       ],
-      "importStatus": "imported 2026-12-02 (7 venues)",
+      "importStatus": "imported 2026-12-02 (6 venues)",
       "validation": {
         "at": "2026-12-02",
-        "accepted": 7,
+        "accepted": 6,
         "rejected": 2,
         "warnings": 1,
         "report": "research-exchange/reports/CC-BEAUTY-002.md"

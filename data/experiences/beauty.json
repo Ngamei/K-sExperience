@@ -514,8 +514,8 @@
       "address": "232 Lê Văn Lương",
       "neighbourhood": "Xã Nhà Bè",
       "coordinates": [
-        106.699973,
-        10.716879
+        106.702916,
+        10.708005
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tr%C3%A2n%20Nail%20%26%20Spa%2C%20232%20L%C3%AA%20V%C4%83n%20L%C6%B0%C6%A1ng%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
@@ -721,42 +721,6 @@
         "beautyTypes": [
           "nail-salon",
           "lash-brow"
-        ]
-      }
-    },
-    {
-      "id": "galaxy-nails-85a-duong-85",
-      "name": "Galaxy Nails",
-      "isSample": false,
-      "address": "85A Đường 85",
-      "neighbourhood": "Phường Tân Hưng",
-      "coordinates": [
-        106.710741,
-        10.739498
-      ],
-      "coordinatePrecision": "street",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Galaxy%20Nails%2C%2085A%20%C4%90%C6%B0%E1%BB%9Dng%2085%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
-      "venueType": "nail salon",
-      "deliveryLinks": [],
-      "sources": [
-        {
-          "title": "mytour.vn",
-          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html",
-          "accessed": "2026-12-02"
-        },
-        {
-          "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/",
-          "accessed": "2026-12-02"
-        }
-      ],
-      "lastVerified": "2026-12-02",
-      "experiences": [
-        "beauty"
-      ],
-      "attributes": {
-        "beautyTypes": [
-          "nail-salon"
         ]
       }
     }
@@ -1082,30 +1046,6 @@
       "menuEvidence": {
         "type": "published-source",
         "note": "Mytour: “dịch vụ làm nail, spa, waxing, phun thêu lông mày, nối mi”.",
-        "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
-      },
-      "lastVerified": "2026-12-02"
-    },
-    {
-      "itemId": "nails-manicure",
-      "establishmentId": "galaxy-nails-85a-duong-85",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "Mytour: quy trình làm móng “Vệ sinh và chỉnh sửa móng · Sơn và trang trí theo yêu cầu · Dưỡng móng và da tay” (85A đường 85, P. Tân Quy, Q.7).",
-        "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
-      },
-      "lastVerified": "2026-12-02"
-    },
-    {
-      "itemId": "nails-art",
-      "establishmentId": "galaxy-nails-85a-duong-85",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "Mytour: “Sơn và trang trí theo yêu cầu”.",
         "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
       },
       "lastVerified": "2026-12-02"

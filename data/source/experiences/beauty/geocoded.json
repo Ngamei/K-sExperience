@@ -70,11 +70,11 @@
     "displayName": "Xuân Thủy, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
   },
   "Trân Nail & Spa|232 Lê Văn Lương|Quận 7": {
-    "lon": 106.699973,
-    "lat": 10.716879,
+    "lon": 106.702916,
+    "lat": 10.708005,
     "precision": "street",
     "ward": "Xã Nhà Bè",
-    "displayName": "Lê Văn Lương, Ấp 30, Xã Nhà Bè, Thành phố Hồ Chí Minh, 73206, Việt Nam"
+    "displayName": "Lê Văn Lương, Ấp 31, Xã Nhà Bè, Thành phố Hồ Chí Minh, 73206, Việt Nam"
   },
   "Mây Nail & Spa|232A Lê Văn Lương|Quận 7": {
     "lon": 106.699973,
@@ -110,13 +110,6 @@
     "precision": "street",
     "ward": "Phường Tân Hưng",
     "displayName": "Nguyễn Thị Thập, Khu phố 29, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam"
-  },
-  "Galaxy Nails|85A Đường 85|Quận 7": {
-    "lon": 106.710741,
-    "lat": 10.739498,
-    "precision": "street",
-    "ward": "Phường Tân Hưng",
-    "displayName": "Đường Số 85, Khu phố 27, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam"
   },
   "Heri Nail Beauty Room|Lô A75 Đường số 3, KDC Kim Sơn|Quận 7": {
     "failed": true,
