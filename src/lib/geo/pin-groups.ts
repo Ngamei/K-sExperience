@@ -6,6 +6,13 @@
  */
 import { haversineKm, type LngLat } from "./geo";
 
+/**
+ * D171 — screen-space clustering on the HCMC map: pins closer than CLUSTER_RADIUS_PX merge into one cluster marker
+ * at zoom levels up to CLUSTER_MAX_ZOOM; above it every place has its own pin (a 56 px pin head is ~44 px wide).
+ */
+export const CLUSTER_RADIUS_PX = 46;
+export const CLUSTER_MAX_ZOOM = 16;
+
 /** ~15 m: closer than two markers can be told apart at street zoom. */
 export const SHARED_PIN_KM = 0.015;
 

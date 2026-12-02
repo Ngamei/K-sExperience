@@ -154,6 +154,12 @@ test("C6 (KEX-06) / D119: PickoLand and Bang Bang (same street point) each have 
   for (const id of ["pickoland-thao-dien", "bang-bang-pickleball-club"]) {
     await page.goto("/sport/nearby/");
     const pin = page.locator(`[data-testid="venue-marker"][data-id="${id}"]`);
+    // Zoomed out, the place may sit in a cluster (D171): tap the cluster that holds it until its own pin shows.
+    for (let i = 0; i < 6 && !(await pin.count()); i++) {
+      const cluster = page.locator(`[data-testid="venue-cluster"][data-ids~="${id}"]`);
+      if (await cluster.count()) { await cluster.first().evaluate((el: HTMLElement) => el.click()); await page.waitForTimeout(800); }
+      else await page.waitForTimeout(400);
+    }
     await expect(pin).toBeAttached();
     await expect(page.getByTestId("venue-marker-group")).toHaveCount(0); // no shared "2" pin any more
     await pin.evaluate((el: HTMLElement) => el.click());

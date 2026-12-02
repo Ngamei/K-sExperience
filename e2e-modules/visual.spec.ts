@@ -33,7 +33,8 @@ test("Sport: Pickleball and Pilates have distinct icons in Settings, markers and
   expect(await pilots.evaluateAll((els) => els.map((e) => e.getAttribute("data-art")))).toEqual(["sport:pickleball", "sport:pilates"]);
   await page.goto("/sport/");
   await expect(page.getByTestId("hcmc-map")).toBeVisible();
-  await expect.poll(() => page.getByTestId("venue-marker-art").count()).toBeGreaterThan(0);
+  // Each place's sport icon shows on its pin, or on the cluster it sits in when zoomed out (D171).
+  await expect.poll(() => page.locator('[data-testid="venue-marker-art"], [data-testid="venue-cluster-art"]').count()).toBeGreaterThan(0);
   const arts = await page.getByTestId("establishment-card").getByTestId("item-art").evaluateAll((els) => [...new Set(els.map((e) => e.getAttribute("data-art")))].sort());
   expect(arts).toEqual(["sport:pickleball", "sport:pilates"]);
 });

@@ -1,10 +1,11 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import type { Map as MLMap, Marker as MLMarker, StyleSpecification } from "maplibre-gl";
+import Supercluster from "supercluster";
 import type { Restaurant } from "@/lib/data/schema";
 import type { LngLat } from "@/lib/geo/geo";
 import { HCMC_CENTER } from "@/lib/food/hcmc";
-import { fanOffsets, groupSharedPins, isApproximatePin } from "@/lib/geo/pin-groups";
+import { CLUSTER_MAX_ZOOM, CLUSTER_RADIUS_PX, fanOffsets, groupSharedPins, isApproximatePin } from "@/lib/geo/pin-groups";
 import { useT } from "@/lib/i18n/use-t";
 import { dishSvg } from "@/components/food/illustrations";
 
@@ -50,6 +51,8 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
   const markers = useRef<MLMarker[]>([]);
   const [ready, setReady] = useState(false);
   const [basemap, setBasemap] = useState(false);
+  // Whole zoom level of the map: markers are re-clustered when it changes (zoomed out, nearby pins merge).
+  const [zoomLevel, setZoomLevel] = useState<number | null>(null);
   const { locale } = useT();
   const onSelectRef = useRef(onSelect);
   const markerRef = useRef(marker);
@@ -76,8 +79,10 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
         map.addSource("hcmc", { type: "geojson", data: boundary, attribution: "HCMC boundary: OCHA / Government of Viet Nam via geoBoundaries (CC BY 3.0 IGO)" });
         map.addLayer({ id: "hcmc-fill", type: "fill", source: "hcmc", paint: { "fill-color": "#BAC8B5", "fill-opacity": basemap ? 0.12 : 0.55 } });
         map.addLayer({ id: "hcmc-line", type: "line", source: "hcmc", paint: { "line-color": "#294C3D", "line-width": 1.6, "line-dasharray": [2, 1.5] } });
+        setZoomLevel(Math.floor(map.getZoom()));
         setReady(true);
       });
+      map.on("zoomend", () => setZoomLevel(Math.floor(map.getZoom())));
       mapRef.current = map;
     })();
     return () => { cancelled = true; mapRef.current?.remove(); mapRef.current = null; };
@@ -140,13 +145,59 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
       el.onclick = () => onSelectRef.current(v.id);
       markers.current.push(new ml.Marker({ element: el, anchor: "bottom", offset }).setLngLat(at).addTo(map));
     };
-    // D119: every place has its own pin. Places on (almost) the same point — usually street-level geocodes of
-    // different house numbers — are spread on a small ring around that point instead of hiding behind a count.
-    for (const g of groupSharedPins(venues)) {
+    // D119: places on (almost) the same point — usually street-level geocodes of different house numbers — are
+    // spread on a small ring around that point (fanOffsets).
+    const fan = (g: { coordinates: LngLat; venues: V[] }) => {
       const offs = fanOffsets(g.venues.length, 62);
       g.venues.forEach((v, i) => single(v, g.coordinates, offs[i]));
+    };
+    // D171: zoomed out, pins that would overlap on screen merge into one cluster (count + up to 3 photos); tapping it
+    // zooms in until they separate. From CLUSTER_MAX_ZOOM + 1 every place has its own pin again. The group holding
+    // the selected place is never clustered.
+    const groups = groupSharedPins(venues);
+    const free = groups.filter((g) => !g.venues.some((v) => v.id === selected));
+    groups.filter((g) => !free.includes(g)).forEach(fan);
+    const index = new Supercluster<{ gi: number }>({ radius: CLUSTER_RADIUS_PX, maxZoom: CLUSTER_MAX_ZOOM, minPoints: 2 });
+    index.load(free.map((g, gi) => ({ type: "Feature" as const, properties: { gi }, geometry: { type: "Point" as const, coordinates: g.coordinates } })));
+    const z = zoomLevel ?? Math.floor(map.getZoom());
+    for (const c of index.getClusters([-180, -85, 180, 85], z)) {
+      const props = c.properties as { gi?: number; cluster?: boolean; cluster_id?: number; point_count?: number };
+      if (!props.cluster) { fan(free[props.gi!]); continue; }
+      const leaves = index.getLeaves(props.cluster_id!, Infinity).flatMap((l) => free[(l.properties as { gi: number }).gi].venues);
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "dish-marker relative flex items-center";
+      el.dataset.testid = "venue-cluster";
+      el.dataset.count = String(leaves.length);
+      el.dataset.ids = leaves.map((v) => v.id).join(" ");
+      el.setAttribute("aria-label", locale === "vi" ? `${leaves.length} địa điểm — phóng to` : `${leaves.length} places — zoom in`);
+      el.title = el.getAttribute("aria-label")!;
+      const row = document.createElement("span");
+      row.className = "flex -space-x-4";
+      for (const v of leaves.slice(0, 3)) {
+        const head = document.createElement("span");
+        head.className = "flex size-11 items-center justify-center overflow-hidden rounded-full border-[3px] border-white bg-[#FBF7EE] shadow-md";
+        const pic = !v.isSample ? photoRef.current?.(v.id) : null;
+        const vis = markerRef.current?.(v.id);
+        const art = () => { head.dataset.testid = vis ? "venue-cluster-art" : "venue-cluster-dish-art"; head.innerHTML = vis?.svg ?? artRef.current?.(v.id) ?? dishSvg("noodle-soup", 28); };
+        if (pic) {
+          // DOM APIs only (a URL can never inject HTML); a failed image falls back to our dish illustration.
+          const img = document.createElement("img");
+          img.src = pic.url; img.alt = ""; img.loading = "lazy"; img.decoding = "async"; img.className = "size-full object-cover";
+          img.onerror = art;
+          head.appendChild(img);
+        } else art();
+        row.appendChild(head);
+      }
+      const badge = document.createElement("span");
+      badge.className = "absolute -right-2 -top-2 min-w-6 rounded-full bg-[#294C3D] px-1.5 text-center text-[12px] font-semibold leading-6 text-[#F8F5EE] shadow";
+      badge.textContent = String(leaves.length);
+      el.replaceChildren(row, badge);
+      const [lng, lat] = c.geometry.coordinates as LngLat;
+      el.onclick = () => map.easeTo({ center: [lng, lat], zoom: Math.min(index.getClusterExpansionZoom(props.cluster_id!) + 0.2, 17), duration: 500 });
+      markers.current.push(new ml.Marker({ element: el }).setLngLat([lng, lat]).addTo(map));
     }
-  }, [ready, venues, origin, selected, locale]);
+  }, [ready, venues, origin, selected, locale, zoomLevel]);
 
   // A place chosen from the list whose pin is off-screen: glide the map to it (D119).
   useEffect(() => {

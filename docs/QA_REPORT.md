@@ -1,5 +1,14 @@
 # QA report
 
+## D171 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
+
+| Check | Result |
+| --- | --- |
+| PO screenshot (live) | ~20 photo pins piled around Ung Văn Khiêm / Thạnh Mỹ Tây |
+| Reproduced (production build, Playwright, Bình Thạnh origin, zoom out 2 steps) | before: 10 pins, 8 overlapping pairs · after: 2 clusters of 5, no overlap; at the 1 km view: 3 small clusters + 2 pins |
+| e2e | new "zoomed out, overlapping pins merge into a cluster; tapping it zooms in"; D119 shared-point test selects the place first; Sport/visual tests accept cluster icons and tap the cluster holding the place (`data-ids`) |
+| `npm run qa` | exit 0 — 320 unit/integration · e2e 194 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+
 ## Passport stamp: press-and-hold survives a layout shift (2026-12-02, PR #57)
 
 CI `e2e (main)` failed intermittently on `passport.spec.ts:33` (also on `main` at `239b569`, `05bdb6a`). Root cause: `TriedStampButton` cancels the hold on `pointerleave`; on CI the dish photo (hot-linked from Commons, blocked in the sandbox) loads during the hold, the layout shifts and the button moves out from under the still mouse. Reproduced locally by inserting 120 px above the dish card mid-hold (stamp stayed). Fix: `setPointerCapture` on pointer down. New e2e test "press and hold still removes the stamp when the page layout shifts": fails on desktop without the fix, passes with it. `npm run qa`: exit 0 — 320 unit/integration · e2e 192 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓.
