@@ -48,21 +48,21 @@ Fill `research-exchange/briefs/S6-02-PILOT.csv` (keep `id`; one row per venue; a
 | 17 | Bún Riêu Gánh Chợ Bến Thành `bun-rieu-ganh-cho-ben-thanh-163-le-thanh-ton` | 163 Lê Thánh Tôn, Quận 1, TP. Hồ Chí Minh | exact pin, dated dish price | Bún riêu cua `bun-rieu-cua` |
 | 18 | Cộng Cà Phê (Lý Tự Trọng) `cong-caphe-ly-tu-trong` | 26 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Cà phê cốt dừa `ca-phe-cot-dua` |
 | 19 | East West Brewing Co. `east-west-brewing-ly-tu-trong` | 181-185 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
-| 20 | Heart of Darkness `heart-of-darkness-31d-ly-tu-trong` | 31D Lý Tự Trọng | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 20 | Heart of Darkness `heart-of-darkness-31d-ly-tu-trong` | 31D Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 21 | Hủ Tiếu Mì Bò Viên, Bò Kho 158 Nguyễn Công Trứ `hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru` | 158 Nguyễn Công Trứ, Quận 1, TP. Hồ Chí Minh | exact pin, dated dish price | Bò kho `bo-kho` |
 | 22 | Hủ tiếu Nam Vang Kim Quán `hu-tieu-nam-vang-kim-quan-28-pho-duc-chinh` | 28 Phó Đức Chính, Quận 1, TP. Hồ Chí Minh | exact pin, dated dish price | Hủ tiếu Nam Vang `hu-tieu-nam-vang` |
 | 23 | Kẹo Dừa Bến Tre Sài Gòn `keo-dua-ben-tre-sai-gon-93-nguyen-thai-binh` | 93 Nguyễn Thái Bình, TP. Hồ Chí Minh | opening hours, dated dish price | Kẹo dừa Bến Tre `keo-dua-ben-tre` |
-| 24 | Malt Saigon `malt-saigon-46-48-mac-thi-buoi` | 46-48 Mạc Thị Bưởi | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 24 | Malt Saigon `malt-saigon-46-48-mac-thi-buoi` | 46-48 Mạc Thị Bưởi, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 25 | Nam Giao Quán `nam-giao-quan-242-de-tham` | 242 Đề Thám, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Bún bò Huế `bun-bo-hue` |
 | 26 | Ốc Chị Em `oc-chi-em-24-nguyen-thai-binh` | 24 Nguyễn Thái Bình, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Ốc Sài Gòn `oc-sai-gon` |
 | 27 | Okkio Caffe (Lê Lợi) `okkio-caffe-le-loi` | 122 Lê Lợi, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Cà phê trứng `ca-phe-trung`, Cà phê cốt dừa `ca-phe-cot-dua` |
 | 28 | Pasteur Street Brewing Company `pasteur-street-brewing-pasteur` | 144 Pasteur, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
-| 29 | Pasteur Street Craft Beer – Bùi Viện `pasteur-street-craft-beer-bui-vien-212-de-tham` | 212 Đề Thám | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
-| 30 | Pasteur Street Craft Beer – Lý Tự Trọng `pasteur-street-craft-beer-ly-tu-trong-110-112-ly-tu-trong` | 110-112 Lý Tự Trọng | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
-| 31 | Tiệm Bia Gà – Bùi Viện `tiem-bia-ga-bui-vien-40-bui-vien` | 40 Bùi Viện | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 29 | Pasteur Street Craft Beer – Bùi Viện `pasteur-street-craft-beer-bui-vien-212-de-tham` | 212 Đề Thám, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 30 | Pasteur Street Craft Beer – Lý Tự Trọng `pasteur-street-craft-beer-ly-tu-trong-110-112-ly-tu-trong` | 110-112 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 31 | Tiệm Bia Gà – Bùi Viện `tiem-bia-ga-bui-vien-40-bui-vien` | 40 Bùi Viện, Quận 1, TP. Hồ Chí Minh | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 32 | Vua Chả Cá - Số 42-44-46 Trần Hưng Đạo, Q.1, TP. HCM `vua-cha-ca-so-42-44-46-tran-hung-dao-q-1-tp-hcm-42-tran-hung-dao` | 42 Trần Hưng Đạo, TP. Hồ Chí Minh | opening hours, dated dish price | Chả cá Lã Vọng `cha-ca-la-vong` |
-| 33 | 7 Bridges – Đông Du `7-bridges-dong-du-38-dong-du` | 38 Đông Du | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
-| 34 | 7 Bridges – Little Japan `7-bridges-little-japan-15b-12-le-thanh-ton` | 15B/12 Lê Thánh Tôn | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 33 | 7 Bridges – Đông Du `7-bridges-dong-du-38-dong-du` | 38 Đông Du, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 34 | 7 Bridges – Little Japan `7-bridges-little-japan-15b-12-le-thanh-ton` | 15B/12 Lê Thánh Tôn, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 35 | Anh Lâm - Bánh Chuối Nướng `anh-lam-banh-chuoi-nuong-45-ly-tu-trong` | 45 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bánh chuối nướng `banh-chuoi-nuong` |
 | 36 | Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình `ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh` | 76 Nguyễn Thái Bình, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bún bò Nam Bộ `bun-bo-nam-bo` |
 | 37 | Bánh Canh Cua Anh Vũ `banh-canh-cua-anh-vu-19-calmette` | 19 Calmette, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bánh canh cua `banh-canh-cua` |
@@ -87,11 +87,11 @@ Fill `research-exchange/briefs/S6-02-PILOT.csv` (keep `id`; one row per venue; a
 | 56 | Hủ tiếu Nam Vang `hu-tieu-nam-vang-232-bui-vien` | 232 Bùi Viện, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Hủ tiếu Nam Vang `hu-tieu-nam-vang` |
 | 57 | Hủ Tiếu Sa Đéc Làng Hoa - Lê Thánh Tôn `hu-tieu-sa-dec-lang-hoa-le-thanh-ton-13-1-le-thanh-ton` | 13/1 Lê Thánh Tôn, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Hủ tiếu Sa Đéc `hu-tieu-sa-dec` |
 | 58 | Nam Giao `nam-giao-136-15-le-thanh-ton` | 136/15 Lê Thánh Tôn, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bún bò Huế `bun-bo-hue` |
-| 59 | Pasteur Street Craft Beer – Đồng Khởi `pasteur-street-craft-beer-dong-khoi-8-ngo-duc-ke` | 8 Ngô Đức Kế, Grand Hotel | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
-| 60 | Pasteur Street Craft Beer – Lê Thánh Tôn `pasteur-street-craft-beer-le-thanh-ton-26a-le-thanh-ton` | 26A Lê Thánh Tôn | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 59 | Pasteur Street Craft Beer – Đồng Khởi `pasteur-street-craft-beer-dong-khoi-8-ngo-duc-ke` | 8 Ngô Đức Kế, Grand Hotel, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 60 | Pasteur Street Craft Beer – Lê Thánh Tôn `pasteur-street-craft-beer-le-thanh-ton-26a-le-thanh-ton` | 26A Lê Thánh Tôn, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 61 | Phở Hà `pho-ha-17-19-hai-trieu` | 17-19 Hải Triều, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Phở Sài Gòn `pho-sai-gon` |
 | 62 | Quán Phở Hai Thiền `quan-pho-hai-thien-14-bui-vien` | 14 Bùi Viện, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Phở cuốn `pho-cuon` |
-| 63 | Reham Saigon Taproom `reham-saigon-taproom-165-37-nguyen-thai-binh` | 165/37 Nguyễn Thái Bình | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 63 | Reham Saigon Taproom `reham-saigon-taproom-165-37-nguyen-thai-binh` | 165/37 Nguyễn Thái Bình, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 64 | Runam Bistro (Đồng Khởi) `runam-bistro-dong-khoi` | 2-4-6 Đồng Khởi, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Cà phê trứng `ca-phe-trung` |
 | 65 | Trà Việt — Tea Experience & Boutique `tra-viet-hai-trieu` | 19 Hải Triều, Quận 1, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Trà sen `tra-sen` |
 
@@ -108,7 +108,7 @@ Fill `research-exchange/briefs/S6-02-PILOT.csv` (keep `id`; one row per venue; a
 | 5 | Bà Thảo - Bún Chả Gia Truyền Hà Nội - Nguyễn Cừ `ba-thao-bun-cha-gia-truyen-ha-noi-nguyen-cu-64-nguyen-cu` | 64 Nguyễn Cừ, Thảo Điền, TP. Hồ Chí Minh | opening hours, dated dish price | Bún chả Hà Nội `bun-cha-ha-noi` |
 | 6 | Bánh Mì - Chè Lúa Mía - Nguyễn Văn Hưởng `banh-mi-che-lua-mia-nguyen-van-huong-248b-nguyen-van-huong` | 248B Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours | Gỏi cuốn `goi-cuon`, Bánh mì Sài Gòn `banh-mi-sai-gon` |
 | 7 | Bánh Mì Sài Gòn - Thảo Điền `banh-mi-sai-gon-thao-dien-30-duong-so-10` | 30 Đường số 10, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours | Bánh mì Sài Gòn `banh-mi-sai-gon`, Bánh mì chay `banh-mi-chay` |
-| 8 | BiaCraft – Thảo Điền `biacraft-thao-dien-90-xuan-thuy` | 90 Xuân Thủy | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 8 | BiaCraft – Thảo Điền `biacraft-thao-dien-90-xuan-thuy` | 90 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh | opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 9 | Bún Bò Huế - Cố Đô Thảo Điền `bun-bo-hue-co-do-thao-dien-13-nguyen-van-huong` | 13 Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours | Bún bò Huế `bun-bo-hue` |
 | 10 | Bún Bò Huế - Xuân Thủy `bun-bo-hue-xuan-thuy-13-xuan-thuy` | 13 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh | opening hours, dated dish price | Bún bò Huế `bun-bo-hue` |
 | 11 | Bún Thịt Nướng Phúc Hoàng `bun-thit-nuong-phuc-hoang-16-duong-so-43` | 16 Đường số 43, Thảo Điền, TP. Hồ Chí Minh | opening hours, dated dish price | Bún thịt nướng `bun-thit-nuong` |
@@ -152,7 +152,7 @@ Fill `research-exchange/briefs/S6-02-PILOT.csv` (keep `id`; one row per venue; a
 | 49 | Bánh Tráng Trộn 123 - Quốc Hương `banh-trang-tron-123-quoc-huong-123-quoc-huong` | 123 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bánh tráng trộn `banh-trang-tron` |
 | 50 | Bánh Tráng Trộn Thảo Điền `banh-trang-tron-thao-dien-48a-nguyen-duy-hieu` | 48A Nguyễn Duy Hiệu, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bánh tráng trộn `banh-trang-tron` |
 | 51 | Bánh Xèo Cô Ba Miền Tây - Đường 54 `banh-xeo-co-ba-mien-tay-duong-54-2-duong-so-54` | 2 Đường số 54, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bánh xèo Nam Bộ `banh-xeo-nam-bo` |
-| 52 | Belgica Brewpub `belgica-brewpub-198a-nguyen-van-huong` | 198A Nguyễn Văn Hưởng | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 52 | Belgica Brewpub `belgica-brewpub-198a-nguyen-van-huong` | 198A Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 53 | Bếp Chị Ba - Cơm Gà Hải Nam `bep-chi-ba-com-ga-hai-nam-23b-le-van-mien` | 23B Lê Văn Miến, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bò kho `bo-kho` |
 | 54 | Bếp Võ Kitchen - Cafe & Restaurant `bep-vo-kitchen-cafe-restaurant-90-quoc-huong` | 90 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bánh mì chay `banh-mi-chay` |
 | 55 | Bò Kho Cậu Ba - Quận 2 `bo-kho-cau-ba-quan-2-2-duong-so-54` | 2 Đường số 54, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bò kho `bo-kho` |
@@ -197,7 +197,7 @@ Fill `research-exchange/briefs/S6-02-PILOT.csv` (keep `id`; one row per venue; a
 | 94 | Nhà Hàng Chay Soha Plant - Based `nha-hang-chay-soha-plant-based-39-tran-ngoc-dien` | 39 Trần Ngọc Diện, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Gỏi cuốn chay `goi-cuon-chay` |
 | 95 | Nhà Hàng Cơm Niêu Sài Gòn - Xuân Thủy `nha-hang-com-nieu-sai-gon-xuan-thuy-75-xuan-thuy` | 75 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Cá kho tộ `ca-kho-to` |
 | 96 | Ốc Sinh Viên - Quốc Hương `oc-sinh-vien-quoc-huong-49a-quoc-huong` | 49A Quốc Hương, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Ốc Sài Gòn `oc-sai-gon` |
-| 97 | Pasteur Street Craft Beer – Thảo Điền `pasteur-street-craft-beer-thao-dien-120-xuan-thuy` | 120 Xuân Thủy | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 97 | Pasteur Street Craft Beer – Thảo Điền `pasteur-street-craft-beer-thao-dien-120-xuan-thuy` | 120 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 98 | Phở 24 - 31 Thảo Điền `pho-24-31-thao-dien-31-thao-dien` | 31 Thảo Điền, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Phở Sài Gòn `pho-sai-gon` |
 | 99 | Phở & Cơm Tấm 36 `pho-com-tam-36-36-quoc-huong` | 36 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Phở Sài Gòn `pho-sai-gon`, Cơm tấm Sài Gòn `com-tam-sai-gon` |
 | 100 | Phở Hải Hội `pho-hai-hoi-92-xuan-thuy` | 92 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Phở Sài Gòn `pho-sai-gon` |
@@ -213,7 +213,7 @@ Fill `research-exchange/briefs/S6-02-PILOT.csv` (keep `id`; one row per venue; a
 | 110 | Quán Ốc Bay `quan-oc-bay-1-thao-dien` | 1 Thảo Điền, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Ốc Sài Gòn `oc-sai-gon` |
 | 111 | Sủi Cảo - Mì Hoành Thánh MINH NHI - Trần Ngọc Diện `sui-cao-mi-hoanh-thanh-minh-nhi-tran-ngoc-dien-19-tran-ngoc-dien` | 19 Trần Ngọc Diện, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Mì vằn thắn `mi-van-than` |
 | 112 | Thịnh Phát - Hủ Tiếu Nam Vang `thinh-phat-hu-tieu-nam-vang-27c-xuan-thuy` | 27C Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Hủ tiếu Nam Vang `hu-tieu-nam-vang` |
-| 113 | Tiệm Bia Gà – Thảo Điền `tiem-bia-ga-thao-dien-26b-xuan-thuy` | 26B Xuân Thủy | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
+| 113 | Tiệm Bia Gà – Thảo Điền `tiem-bia-ga-thao-dien-26b-xuan-thuy` | 26B Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Bia thủ công `bia-thu-cong` |
 | 114 | Xôi Cua Kim Thư - Thảo Điền `xoi-cua-kim-thu-thao-dien-3b-duong-so-54` | 3B Đường số 54, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Xôi mặn `xoi-man` |
 | 115 | Xôi Gà Gia Hội `xoi-ga-gia-hoi-41-xuan-thuy` | 41 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh | exact pin, opening hours, dated dish price | Xôi mặn `xoi-man` |
 
