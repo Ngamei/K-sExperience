@@ -1,5 +1,17 @@
 # QA report
 
+## SHOP-02 CC-SHOP-003: Bến Thành Market, lacquer, Vietnamese ceramics (2026-12-02, branch `claude/shopping-cc-shop-003`)
+
+| Check | Result |
+| --- | --- |
+| `npm run db:pull` (public anon key) | `Live vs repository: 0 difference(s)` |
+| `npm run intake -- research-exchange/inbox/CC-SHOP-003.json` (dry run) | 6 accepted, 0 rejected; pins: 2 building (OSM way 39514795, Bến Thành), 1 exact (Minh Long Tower, 17 Bà Huyện Thanh Quan), 3 street (correct wards) |
+| `… --apply` | first apply failed on `unknown attribute "brand"` and auto-restored (nothing changed); attribute removed → `shopping: 16 added, 0 updated, 0 errors` (6 venues, 10 offerings) |
+| README step 6 generators | seed.sql shopping 15 establishments / 19 offerings; exchange export 1123 establishments, 1198 offerings |
+| `npm run qa` | exit 0: 382 unit/integration · e2e 213 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+
+Known issues: PO-suggested source www.eva-darling.com, and the official sites of the fashion leads passed on by another session, are refused by this environment's proxy (403), so none was read. Street-level pins (Inoceramic, Vườn Gốm Việt, Mỹ Nghệ Việt) are approximate and labelled as such.
+
 ## D176 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
 
 | Check | Result |
