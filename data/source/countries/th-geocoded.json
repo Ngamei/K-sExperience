@@ -590,5 +590,76 @@
 "name": "Kuay Jab Uan Pochana",
 "osm": "https://www.openstreetmap.org/node/4148065589"
 }
-]
+],
+"Pa Tong Go Savoey, Bangkok": [
+{
+"lon": 100.5114665,
+"lat": 13.7394799,
+"class": "amenity",
+"type": "fast_food",
+"addresstype": "amenity",
+"name": "Pa Tong Go Savoey",
+"osm": "https://www.openstreetmap.org/node/10772408005"
+},
+{
+"lon": 100.5113916,
+"lat": 13.7395801,
+"class": "amenity",
+"type": "fast_food",
+"addresstype": "amenity",
+"name": "Pa Tong Go Savoey",
+"osm": "https://www.openstreetmap.org/node/9831373617"
+}
+],
+"ปาท่องโก๋เสวย, Bangkok": [
+{
+"lon": 100.4982468,
+"lat": 13.752562,
+"class": "shop",
+"type": "bakery",
+"addresstype": "shop",
+"name": "ปาท่องโก๋เสวย",
+"osm": "https://www.openstreetmap.org/way/1504958371"
+},
+{
+"lon": 100.4982841,
+"lat": 13.7525982,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "ปาท่องโก๋เสวย",
+"osm": "https://www.openstreetmap.org/node/12295766301"
+}
+],
+"Joke Sam Yan, Bangkok": [],
+"โจ๊กสามย่าน, Bangkok": [
+{
+"lon": 100.5261886,
+"lat": 13.7346096,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "โจ๊กสามย่าน",
+"osm": "https://www.openstreetmap.org/way/1221242014"
+},
+{
+"lon": 100.5568623,
+"lat": 13.7619547,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "โจ๊กสามย่าน",
+"osm": "https://www.openstreetmap.org/way/1326434927"
+},
+{
+"lon": 100.5002881,
+"lat": 13.7536887,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "โจ๊กสามย่าน",
+"osm": "https://www.openstreetmap.org/way/1524323092"
+}
+],
+"Home Cuisine Islamic Restaurant, Bangkok": []
 }
