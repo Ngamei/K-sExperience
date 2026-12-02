@@ -3,7 +3,7 @@
     "experienceId": "shopping",
     "note": "shopping pilot: catalogue items from published references (seed, not yet reviewed); venues and offerings from desk research — every offering cites a published source; status source-listed. Built by scripts/build-experience-research.ts.",
     "dataset": "seed",
-    "generatedAt": "2026-12-01"
+    "generatedAt": "2026-12-02"
   },
   "items": [
     {
@@ -439,6 +439,114 @@
           "craft-shop"
         ]
       }
+    },
+    {
+      "id": "khong-gian-gom-bat-trang-phu-my-hung-25-nguyen-van-linh",
+      "name": "Không Gian Gốm Bát Tràng Phú Mỹ Hưng",
+      "isSample": false,
+      "address": "25 Nguyễn Văn Linh",
+      "neighbourhood": "Phường Tân Thuận",
+      "coordinates": [
+        106.721826,
+        10.745021
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kh%C3%B4ng%20Gian%20G%E1%BB%91m%20B%C3%A1t%20Tr%C3%A0ng%20Ph%C3%BA%20M%E1%BB%B9%20H%C6%B0ng%2C%2025%20Nguy%E1%BB%85n%20V%C4%83n%20Linh%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "craft shop",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      }
+    },
+    {
+      "id": "khong-gian-gom-bat-trang-khonggiangom-vn-21-nguyen-van-linh",
+      "name": "Không Gian Gốm Bát Tràng (khonggiangom.vn)",
+      "isSample": false,
+      "address": "21 Nguyễn Văn Linh",
+      "neighbourhood": "Phường Tân Thuận",
+      "coordinates": [
+        106.724452,
+        10.751578
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kh%C3%B4ng%20Gian%20G%E1%BB%91m%20B%C3%A1t%20Tr%C3%A0ng%2C%2021%20Nguy%E1%BB%85n%20V%C4%83n%20Linh%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "craft shop",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      }
+    },
+    {
+      "id": "showroom-gom-su-minh-long-quan-7-450-nguyen-thi-thap",
+      "name": "Showroom Gốm Sứ Minh Long (Quận 7)",
+      "isSample": false,
+      "address": "450 Nguyễn Thị Thập",
+      "neighbourhood": "Phường Tân Thuận",
+      "coordinates": [
+        106.719886,
+        10.738163
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Showroom%20G%E1%BB%91m%20S%E1%BB%A9%20Minh%20Long%2C%20450%20Nguy%E1%BB%85n%20Th%E1%BB%8B%20Th%E1%BA%ADp%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "craft shop",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      }
     }
   ],
   "offerings": [
@@ -513,6 +621,42 @@
         "url": "https://mytour.vn/en/blog/bai-viet/top-6-beautiful-ceramic-stores-in-district-1-ho-chi-minh-city-mytour.html"
       },
       "lastVerified": "2026-12-01"
+    },
+    {
+      "itemId": "gom-viet-nam",
+      "establishmentId": "khong-gian-gom-bat-trang-phu-my-hung-25-nguyen-van-linh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “các sản phẩm gốm sứ từ làng gốm Bát Tràng” — ấm chén, bình hoa, gốm thờ (25 Đường Nguyễn Văn Linh, Tân Phong, Quận 7; dothobattrang.vn).",
+        "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "itemId": "gom-viet-nam",
+      "establishmentId": "khong-gian-gom-bat-trang-khonggiangom-vn-21-nguyen-van-linh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “sản phẩm gốm sứ Bát Tràng chính hãng” (21 Đ. Nguyễn Văn Linh, Tân Phong, Quận 7; khonggiangom.vn).",
+        "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "itemId": "gom-viet-nam",
+      "establishmentId": "showroom-gom-su-minh-long-quan-7-450-nguyen-thi-thap",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “Gốm Sứ Minh Long được thành lập vào năm 1970” (Công ty TNHH Minh Long I), sứ gia dụng — bình hoa, bộ trà, bộ đồ ăn (450 Nguyễn Thị Thập, Tân Quy, Quận 7).",
+        "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+      },
+      "lastVerified": "2026-12-02"
     }
   ]
 }

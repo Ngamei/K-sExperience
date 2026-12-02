@@ -93,3 +93,8 @@
 >>>>>>> Stashed changes
 {"at":"2026-12-02T01:26:57.001Z","batchId":"CC-TDFOOD-002","action":"dry-run","result":"ok","accepted":51,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
 {"at":"2026-12-02T01:27:00.096Z","batchId":"CC-TDFOOD-002","action":"apply","result":"ok","accepted":51,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
+{"at":"2026-12-02T02:36:05.970Z","batchId":"CC-BEAUTY-002","action":"dry-run","result":"ok","accepted":7,"rejected":2,"warnings":0,"file":"research-exchange/inbox/CC-BEAUTY-002.json"}
+{"at":"2026-12-02T02:36:11.620Z","batchId":"CC-SHOP-002","action":"dry-run","result":"ok","accepted":3,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-SHOP-002.json"}
+{"at":"2026-12-02T02:36:40.432Z","batchId":"CC-BEAUTY-003","action":"dry-run","result":"ok","accepted":13,"rejected":4,"warnings":0,"file":"research-exchange/inbox/CC-BEAUTY-003.json"}
+{"at":"2026-12-02T02:36:58.439Z","batchId":"CC-BEAUTY-002","action":"apply","result":"ok","accepted":7,"rejected":2,"warnings":1,"file":"research-exchange/inbox/CC-BEAUTY-002.json"}
+{"at":"2026-12-02T02:36:59.604Z","batchId":"CC-SHOP-002","action":"apply","result":"ok","accepted":3,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-SHOP-002.json"}

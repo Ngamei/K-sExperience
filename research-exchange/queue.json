@@ -1978,6 +1978,109 @@
       },
       "updatedAt": "2026-12-02",
       "notes": "PO request 2026-12-01 round 2 (target 100 in the Thảo Điền box; 35 before this batch). Dry run only; not applied. 51 accepted, all pins inside the approved box (39 street-level, 12 exact)."
+    },
+    {
+      "batchId": "CC-BEAUTY-002",
+      "experience": "beauty",
+      "kind": "venues",
+      "scope": "BEAUTY-03 · nail salons in Quận 7 and Thảo Điền (address + exact service named by a published guide)",
+      "claims": {
+        "items": [
+          "lash-extensions",
+          "nails-art",
+          "nails-extensions",
+          "nails-gel-polish",
+          "nails-manicure"
+        ],
+        "districts": [
+          "Quận 7",
+          "Thảo Điền"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-chat-luong-nhat-quan-7-tp-hcm.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-noi-mi-dep-va-chat-luong-nhat-quan-7-tp-ho-chi-minh.html",
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-tiem-nail-hang-dau-tai-quan-2-voi-mau-ma-da-dang-va-thoi-thuong.html"
+      ],
+      "importStatus": "imported 2026-12-02 (7 venues)",
+      "validation": {
+        "at": "2026-12-02",
+        "accepted": 7,
+        "rejected": 2,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-BEAUTY-002.md"
+      },
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "batchId": "CC-SHOP-002",
+      "experience": "shopping",
+      "kind": "venues",
+      "scope": "SHOP-02 · Quận 7 shops selling Vietnamese ceramics",
+      "claims": {
+        "items": [
+          "gom-viet-nam"
+        ],
+        "districts": [
+          "Quận 7"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-cua-hang-gom-su-dep-gia-tot-va-noi-bat-o-quan-7.html"
+      ],
+      "importStatus": "imported 2026-12-02 (3 venues)",
+      "validation": {
+        "at": "2026-12-02",
+        "accepted": 3,
+        "rejected": 0,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-SHOP-002.md"
+      },
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "batchId": "CC-BEAUTY-003",
+      "experience": "beauty",
+      "kind": "venues",
+      "scope": "BEAUTY-03 · hair salons and lash studios in Quận 7 and Thảo Điền — HELD until hair/lash page types (BEAUTY-02)",
+      "claims": {
+        "items": [
+          "hair-colouring",
+          "hair-cut",
+          "lash-extensions"
+        ],
+        "districts": [
+          "Quận 7",
+          "Thảo Điền"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "validated",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-13-salon-lam-toc-dep-va-chat-luong-nhat-quan-7-tphcm.html",
+        "https://mytour.vn/vi/blog/bai-viet/12-salon-toc-noi-bat-va-noi-tieng-nhat-tai-quan-7-tphcm.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-10-salon-toc-dep-va-noi-tieng-nhat-quan-7-tp-hcm.html",
+        "https://mytour.vn/vi/blog/bai-viet/12-tiem-cat-toc-dep-va-noi-tieng-tai-quan-2.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-8-salon-nhuom-toc-dep-nhat-quan-2-tp-hcm.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-noi-mi-dep-va-chat-luong-nhat-quan-7-tp-ho-chi-minh.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-5-tiem-noi-mi-hang-dau-tai-quan-7-tp-hcm.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-6-dia-diem-noi-mi-dep-va-chat-luong-nhat-tai-quan-2-tp-ho-chi-minh.html"
+      ],
+      "importStatus": "dry run only",
+      "validation": {
+        "at": "2026-12-02",
+        "accepted": 13,
+        "rejected": 4,
+        "warnings": 0,
+        "report": "research-exchange/reports/CC-BEAUTY-003.md"
+      },
+      "updatedAt": "2026-12-02",
+      "notes": "Validated by dry run; apply only after BEAUTY-02 adds hair-salon and lash-studio page types."
     }
   ]
 }

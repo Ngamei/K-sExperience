@@ -1,0 +1,242 @@
+{
+  "batchId": "CC-BEAUTY-002",
+  "experience": "beauty",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-02",
+  "method": "Desk research (Quận 7 and Thảo Điền) from Mytour.vn guides read in full (pages updated 2026) naming the venue, its address AND the exact service. Venues whose address differs between guides, or whose address another listed business also claims, are left out. Official sites unreachable from the research environment — spot-check. No prices, hours or photos imported. Coordinates: OpenStreetMap via intake. Nail salons only (incl. salons that also do lashes): hair-salon and lash-studio page types wait for BEAUTY-02, so those venues are held in CC-BEAUTY-003.",
+  "venues": [
+    {
+      "name": "Trân Nail & Spa",
+      "address": "232 Lê Văn Lương",
+      "district": "Quận 7",
+      "venueType": "nail salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+      ],
+      "offerings": [
+        {
+          "item": "nails-gel-polish",
+          "evidence": "Mytour: “nhiều loại gel độc đáo cùng các mẫu nail art” (232 Lê Văn Lương, P. Tân Quy, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        },
+        {
+          "item": "nails-art",
+          "evidence": "Mytour: “các mẫu nail art cập nhật theo xu hướng mới nhất”.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        },
+        {
+          "item": "nails-extensions",
+          "evidence": "Mytour: “dịch vụ chăm sóc móng và gel, bột” (đắp bột).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        }
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      },
+      "id": "tran-nail-spa-232-le-van-luong"
+    },
+    {
+      "name": "Mây Nail & Spa",
+      "address": "232A Lê Văn Lương",
+      "district": "Quận 7",
+      "venueType": "nail salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-chat-luong-nhat-quan-7-tp-hcm.html"
+      ],
+      "offerings": [
+        {
+          "item": "nails-gel-polish",
+          "evidence": "Mytour: promotion “giảm giá 40% cho sơn gel cao cấp” (232A Lê Văn Lương, P. Tân Hưng, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-8-tiem-lam-nail-dep-va-chat-luong-nhat-quan-7-tp-hcm.html"
+        }
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      },
+      "id": "may-nail-spa-232a-le-van-luong"
+    },
+    {
+      "name": "Fumee Nail Beauty",
+      "address": "143A Đường 79",
+      "district": "Quận 7",
+      "venueType": "nail salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+      ],
+      "offerings": [
+        {
+          "item": "nails-art",
+          "evidence": "Mytour: “vẽ móng, sơn móng đến đính đá” (143a đường 79, Tân Quy, Quận 7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        }
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      },
+      "id": "fumee-nail-beauty-143a-duong-79"
+    },
+    {
+      "name": "Her Nails",
+      "address": "230 Lê Văn Lương",
+      "district": "Quận 7",
+      "venueType": "nail salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+      ],
+      "offerings": [
+        {
+          "item": "nails-art",
+          "evidence": "Mytour: Her Nails “đặc biệt nổi bật với dịch vụ trang trí móng”, mẫu có sẵn hoặc theo ý (230 Lê Văn Lương, P. Tân Hưng, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        }
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      },
+      "id": "her-nails-230-le-van-luong"
+    },
+    {
+      "name": "Dahlia Nail Studio",
+      "address": "65 Hà Huy Tập",
+      "district": "Quận 7",
+      "venueType": "nail salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+      ],
+      "offerings": [
+        {
+          "item": "nails-gel-polish",
+          "evidence": "Mytour: “sơn gel CND Shellac” (Chi nhánh 2: 65 Hà Huy Tập, Tân Phong, Q7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        }
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      },
+      "id": "dahlia-nail-studio-65-ha-huy-tap"
+    },
+    {
+      "name": "Nail Room - Mit's House",
+      "address": "539B Nguyễn Thị Thập",
+      "district": "Quận 7",
+      "venueType": "nail salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+      ],
+      "offerings": [
+        {
+          "item": "nails-art",
+          "evidence": "Mytour: “từ vẽ móng đến đắp gel” (539B Nguyễn Thị Thập, P. Tân Phong, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        },
+        {
+          "item": "nails-extensions",
+          "evidence": "Mytour: “đắp gel”.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        },
+        {
+          "item": "lash-extensions",
+          "evidence": "Mytour: “dịch vụ làm nail, spa, waxing, phun thêu lông mày, nối mi”.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        }
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon",
+          "lash-brow"
+        ]
+      },
+      "id": "nail-room-mit-s-house-539b-nguyen-thi-thap"
+    },
+    {
+      "name": "Galaxy Nails",
+      "address": "85A Đường 85",
+      "district": "Quận 7",
+      "venueType": "nail salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+      ],
+      "offerings": [
+        {
+          "item": "nails-manicure",
+          "evidence": "Mytour: quy trình làm móng “Vệ sinh và chỉnh sửa móng · Sơn và trang trí theo yêu cầu · Dưỡng móng và da tay” (85A đường 85, P. Tân Quy, Q.7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        },
+        {
+          "item": "nails-art",
+          "evidence": "Mytour: “Sơn và trang trí theo yêu cầu”.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/10-tiem-lam-nail-dep-va-chat-luong-nhat-tai-quan-7-tp-hcm.html"
+        }
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      },
+      "id": "galaxy-nails-85a-duong-85"
+    },
+    {
+      "name": "Heri Nail Beauty Room",
+      "address": "Lô A75 Đường số 3, KDC Kim Sơn",
+      "district": "Quận 7",
+      "venueType": "nail salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-noi-mi-dep-va-chat-luong-nhat-quan-7-tp-ho-chi-minh.html"
+      ],
+      "offerings": [
+        {
+          "item": "lash-extensions",
+          "evidence": "Mytour: “dịch vụ làm nail, nối mi chất lượng” (Lô A75 Đường số 3, KDC Kim Sơn, Tân Phong, Quận 7).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-noi-mi-dep-va-chat-luong-nhat-quan-7-tp-ho-chi-minh.html"
+        }
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon",
+          "lash-brow"
+        ]
+      },
+      "id": "heri-nail-beauty-room-lo-a75-duong-so-3",
+      "excluded": "intake CC-BEAUTY-002: coordinates: not geocoded: not found"
+    },
+    {
+      "name": "Bamboo Nails Spa",
+      "address": "20A Đường số 2",
+      "district": "Thảo Điền",
+      "venueType": "nail salon",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-tiem-nail-hang-dau-tai-quan-2-voi-mau-ma-da-dang-va-thoi-thuong.html"
+      ],
+      "offerings": [
+        {
+          "item": "nails-manicure",
+          "evidence": "Mytour: “Quy trình cắt và dũa móng được thực hiện rất cẩn thận” (20A Đường số 2, P. Thảo Điền, Q.2).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-tiem-nail-hang-dau-tai-quan-2-voi-mau-ma-da-dang-va-thoi-thuong.html"
+        },
+        {
+          "item": "nails-gel-polish",
+          "evidence": "Mytour: “sơn và sơn gel nhập khẩu”.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-5-tiem-nail-hang-dau-tai-quan-2-voi-mau-ma-da-dang-va-thoi-thuong.html"
+        }
+      ],
+      "attributes": {
+        "beautyTypes": [
+          "nail-salon"
+        ]
+      },
+      "id": "bamboo-nails-spa-20a-duong-so-2",
+      "excluded": "intake CC-BEAUTY-002: coordinates: pin (Đường số 2, Khu phố 46, Phường Thủ Đức, Thành phố Hồ Chí Minh, 71319, Việt Nam) is outside the approved Thảo Điền area — street name likely repeats elsewhere"
+    }
+  ]
+}

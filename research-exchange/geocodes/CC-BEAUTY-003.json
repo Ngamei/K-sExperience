@@ -1,0 +1,141 @@
+{
+  "at": "2026-12-02T02:36:40.426Z",
+  "pins": {
+    "Traky Hair Salon|475 Nguyễn Thị Thập|Quận 7": {
+      "lon": 106.696015,
+      "lat": 10.741141,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Nguyễn Thị Thập, Khu phố 24, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Viện Tóc Sebusan|333 Nguyễn Thị Thập|Quận 7": {
+      "lon": 106.695487,
+      "lat": 10.741084,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Nguyễn Thị Thập, Khu phố 23, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Triệu Mạnh Nhi Hair Salon|967 Huỳnh Tấn Phát|Quận 7": {
+      "lon": 106.733605,
+      "lat": 10.726505,
+      "precision": "street",
+      "ward": "Phường Tân Mỹ",
+      "displayName": "Huỳnh Tấn Phát, Phường Tân Mỹ, Nhà Bè, Thành phố Hồ Chí Minh, 72916, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Chí Tâm Hair Salon|46 Đường số 1, KDC Cityland Riverside|Quận 7": {
+      "lon": 106.687461,
+      "lat": 10.718535,
+      "precision": "street",
+      "ward": null,
+      "displayName": "Đường số 1, Ấp 36, Xã Bình Hưng, Thành phố Hồ Chí Minh, 71813, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Đức Hair Salon|202A Nguyễn Thị Thập|Quận 7": {
+      "lon": 106.705196,
+      "lat": 10.739607,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Nguyễn Thị Thập, Khu phố 29, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Beauty Salon Sơn Nguyễn|299 Lâm Văn Bền|Quận 7": {
+      "lon": 106.716013,
+      "lat": 10.738684,
+      "precision": "exact",
+      "ward": "Phường Tân Hưng",
+      "displayName": "299, Lâm Văn Bền, Khu phố 17, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Tony Barber House|141A Đường số 79|Quận 7": {
+      "lon": 106.708823,
+      "lat": 10.740262,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Đường Số 79, Khu phố 26, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hoàng Phong Hair Salon|2N Đường số 10|Quận 7": {
+      "lon": 106.739771,
+      "lat": 10.756785,
+      "precision": "street",
+      "ward": "Phường Tân Thuận",
+      "displayName": "Đường số 10, Khu phố 4, Phường Tân Thuận, Thành phố Hồ Chí Minh, 72917, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Vu Hoang Hair Beauty Salon|25 Nguyễn Hữu Thọ|Quận 7": {
+      "lon": 106.701335,
+      "lat": 10.74251,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Nguyễn Hữu Thọ, Khu phố 22, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Salon Tóc Thể Đặng|936 Huỳnh Tấn Phát|Quận 7": {
+      "lon": 106.733605,
+      "lat": 10.726505,
+      "precision": "street",
+      "ward": "Phường Tân Mỹ",
+      "displayName": "Huỳnh Tấn Phát, Phường Tân Mỹ, Nhà Bè, Thành phố Hồ Chí Minh, 72916, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Ken Luân Hair Salon|178 Lâm Văn Bền|Quận 7": {
+      "lon": 106.715859,
+      "lat": 10.748137,
+      "precision": "street",
+      "ward": "Phường Tân Hưng",
+      "displayName": "Lâm Văn Bền, Khu phố 15, Phường Tân Hưng, Thành phố Hồ Chí Minh, 72912, Việt Nam",
+      "origin": "geocoder"
+    },
+    "J-first Saigon|7A Xuân Thủy|Thảo Điền": {
+      "lon": 106.734706,
+      "lat": 10.803753,
+      "precision": "street",
+      "ward": "Phường An Khánh",
+      "displayName": "Xuân Thủy, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hair Salon & Spa Angel Nguyen Thu|69 Đường số 47|Thảo Điền": {
+      "lon": 106.729534,
+      "lat": 10.810521,
+      "precision": "street",
+      "ward": "Phường An Khánh",
+      "displayName": "Đường Số 47, Khu phố 12, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Hair Salon Tony Nguyễn|26A_32 Xuân Thủy|Thảo Điền": {
+      "lon": 106.734706,
+      "lat": 10.803753,
+      "precision": "street",
+      "ward": "Phường An Khánh",
+      "displayName": "Xuân Thủy, Khu phố 6, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Spa Lani Eyelash|656 Huỳnh Tấn Phát|Quận 7": {
+      "lon": 106.733629,
+      "lat": 10.726652,
+      "precision": "street",
+      "ward": "Phường Phú Thuận",
+      "displayName": "Huỳnh Tấn Phát, Khu phố 18, Phường Phú Thuận, Nhà Bè, Thành phố Hồ Chí Minh, 72907, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Ngọc Huỳnh Nối Mi|136 Đường số 10|Quận 7": {
+      "lon": 106.739771,
+      "lat": 10.756785,
+      "precision": "street",
+      "ward": "Phường Tân Thuận",
+      "displayName": "Đường số 10, Khu phố 4, Phường Tân Thuận, Thành phố Hồ Chí Minh, 72917, Việt Nam",
+      "origin": "geocoder"
+    },
+    "MiMi Beauty Care|20A Đỗ Quang|Thảo Điền": {
+      "lon": 106.728969,
+      "lat": 10.803556,
+      "precision": "exact",
+      "ward": "Phường An Khánh",
+      "displayName": "20A, Đỗ Quang, Khu phố 14, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam",
+      "origin": "geocoder"
+    }
+  }
+}

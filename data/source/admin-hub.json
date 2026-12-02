@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-01T17:18:39.000Z",
+  "pulledAt": "2026-12-02T02:34:08.000Z",
   "note": "Admin-hub changes pulled from the live database by `npm run db:pull` (D112). Applied last by the canonical builders. Do not edit by hand.",
   "dishes": [],
   "restaurants": [],
