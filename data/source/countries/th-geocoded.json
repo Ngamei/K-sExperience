@@ -504,5 +504,69 @@
 "name": "ซอยเจริญกรุง 49",
 "osm": "https://www.openstreetmap.org/way/156241541"
 }
+],
+"Jok Prince, Bangkok": [
+{
+"lon": 100.5162387,
+"lat": 13.7209761,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "jok prince",
+"osm": "https://www.openstreetmap.org/node/4294801791"
+}
+],
+"โจ๊กปรินซ์, Bangkok": [
+{
+"lon": 100.6608866,
+"lat": 13.7134104,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "โจ๊กปรินซ์",
+"osm": "https://www.openstreetmap.org/node/12946520085"
+}
+],
+"Nai Ek Roll Noodles, Bangkok": [],
+"นายเอ็ก, Bangkok": [
+{
+"lon": 100.5098357,
+"lat": 13.7402203,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ร้านก๋วยจั๊บนายเอ็ก",
+"osm": "https://www.openstreetmap.org/node/4459548647"
+},
+{
+"lon": 100.5286574,
+"lat": 13.7240613,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "ก๋วยจั๊บนายเอ็ก",
+"osm": "https://www.openstreetmap.org/node/11255377935"
+},
+{
+"lon": 100.67407,
+"lat": 13.7846001,
+"class": "amenity",
+"type": "food_court",
+"addresstype": "amenity",
+"name": "ร้านนายเอก",
+"osm": "https://www.openstreetmap.org/way/556775868"
+}
+],
+"442 Soi Yaowarat 9, Samphanthawong, Bangkok": [],
+"Soi Yaowarat 9, Samphanthawong, Bangkok": [
+{
+"lon": 100.5129371,
+"lat": 13.7367322,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1359066333"
+}
 ]
 }
