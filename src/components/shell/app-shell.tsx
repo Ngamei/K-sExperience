@@ -10,6 +10,7 @@ import { useT } from "@/lib/i18n/use-t";
 import { useShowSamples, useUser } from "@/lib/store/user";
 import { cn } from "@/lib/utils";
 import { NAV_ICONS } from "./icons";
+import { APPEARANCE_ONLY_VARS, type Appearance, type NeonColour } from "@/lib/appearance";
 
 export function Wordmark({ className }: { className?: string }) {
   return (
@@ -20,10 +21,13 @@ export function Wordmark({ className }: { className?: string }) {
 }
 
 /** Puts the experience's theme variables on <html> (body background, sheets and dialogs rendered in portals). */
-function applyTheme(id: string) {
+function applyTheme(id: string, appearance: Appearance, neon: NeonColour) {
   const el = document.documentElement;
-  for (const [k, v] of Object.entries(themeVars(id))) el.style.setProperty(k, v);
+  for (const k of APPEARANCE_ONLY_VARS) el.style.removeProperty(k);
+  for (const [k, v] of Object.entries(themeVars(id, appearance, neon))) el.style.setProperty(k, v);
   el.setAttribute("data-experience", id);
+  el.setAttribute("data-appearance", appearance); // D179: map, stamps and glows follow (globals.css)
+  if (appearance === "neon") el.setAttribute("data-neon", neon); else el.removeAttribute("data-neon");
 }
 
 /** URLs that belong to the Food module (historical, unprefixed). */
@@ -50,8 +54,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const setLocale = useUser((s) => s.setLocale);
   const showSamples = useShowSamples();
   // Pastel theme of the active experience: shared tokens re-tinted (also on <html> for body + portals).
-  const vars = themeVars(exp.id);
-  useEffect(() => { applyTheme(exp.id); }, [exp.id]);
+  const appearance = useUser((s) => s.appearance) ?? "light";
+  const neon = useUser((s) => s.neon) ?? "aqua";
+  const vars = themeVars(exp.id, appearance, neon);
+  useEffect(() => { applyTheme(exp.id, appearance, neon); }, [exp.id, appearance, neon]);
   const onMap = path === "/" || path.startsWith("/explore") || (mod ? norm(path) === mod.routes.map : false);
   const onDiscover = norm(path).startsWith(norm(exp.routes.discover));
   const fullBleed = path === "/" || path.startsWith("/explore") || path.startsWith("/nearby") ||
@@ -59,11 +65,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   // D146: Inspo is full screen — no app header and no tab bar; the feed draws its own transparent icons.
   if (path.startsWith("/inspo") || path.startsWith("/watch"))
-    return <div className="h-dvh bg-black" style={vars as React.CSSProperties} data-experience={exp.id} data-immersive="1">{children}</div>;
+    return <div className="h-dvh bg-black" style={vars as React.CSSProperties} data-experience={exp.id} data-immersive="1" data-shell="">{children}</div>;
 
   return (
-    <div className={cn("flex flex-col bg-ivory", fullBleed ? "h-dvh" : "min-h-dvh")} style={vars as React.CSSProperties} data-experience={exp.id}>
-      <header className="sticky top-0 z-40 border-b border-line/70 bg-ivory/90 backdrop-blur">
+    <div className={cn("flex flex-col bg-ivory", fullBleed ? "h-dvh" : "min-h-dvh")} style={vars as React.CSSProperties} data-experience={exp.id} data-shell="">
+      {/* D179: rimless on phones (no bar or border, a soft fade); it stays in the flow so it never covers the map's own controls. */}
+      <header className="rimless-header sticky top-0 z-40 lg:border-b lg:border-line/70 lg:bg-ivory/90 lg:backdrop-blur" data-testid="app-header">
         <div className="mx-auto flex h-14 max-w-7xl items-center gap-4 px-4 md:h-16 md:px-6">
           <Link href={exp.routes.map} className="flex shrink-0 items-baseline gap-2 whitespace-nowrap" aria-label="K's Experience home">
             <Wordmark />
@@ -147,7 +154,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </main>
 
       <nav
-        className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
+        className="rimless-fade-b fixed inset-x-0 bottom-0 z-40 pb-[env(safe-area-inset-bottom)] pt-2 lg:hidden"
         aria-label="Main mobile"
       >
         <div className="mx-auto grid max-w-lg" style={{ gridTemplateColumns: `repeat(${nav.filter((n) => n.mobile).length}, minmax(0, 1fr))` }}>
@@ -155,9 +162,9 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             const Icon = NAV_ICONS[n.icon];
             const active = isActive(path, n.href, exp.basePath) || (n.slot === "map" && onDiscover);
             return (
-              <Link key={n.slot} href={n.href} className={cn("flex flex-col items-center gap-0.5 py-2 text-[10.5px]", active ? "font-semibold text-forest" : "text-charcoal/70")} aria-current={active ? "page" : undefined} data-testid={`tab-${n.slot}`}>
-                <Icon className="size-5" />
-                {loc(n.short, locale)}
+              /* D179: rimless like Inspo — icon only (named for screen readers), no bar or rim; the active icon is larger. */
+              <Link key={n.slot} href={n.href} className={cn("rimless-halo flex h-12 items-center justify-center", active ? "text-forest" : "text-charcoal/70")} aria-label={loc(n.short, locale)} title={loc(n.short, locale)} aria-current={active ? "page" : undefined} data-testid={`tab-${n.slot}`}>
+                <Icon className={active ? "size-7" : "size-6"} />
               </Link>
             );
           })}

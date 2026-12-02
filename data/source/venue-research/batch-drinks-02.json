@@ -4,7 +4,7 @@
   "kind": "venues",
   "agent": "claude-code",
   "researchedOn": "2026-11-28",
-  "method": "Source batch for the cafés serving the Vietnamese drinks moved from the Coffee module (Coffee merged into Food) (D179, numbered D176 before the renumber). These venues were first written straight into data/hcmc-restaurants.json and data/dish-restaurant-mapping.json; this batch moves them to the importer's sources so `npm run data:restaurants` rebuilds them (QA 2026-12-02). Ids, names, coordinates and precision, sources with their access dates, and dish links with evidence are copied from the canonical records as they stood on main at 6ab595d; nothing was re-researched. Coordinates are in geocoded.json under each venue's name|address|district key. Status: source-listed.",
+  "method": "Source batch for the cafés serving the Vietnamese drinks moved from the Coffee module (Coffee merged into Food) (D180, numbered D176 before the renumber). These venues were first written straight into data/hcmc-restaurants.json and data/dish-restaurant-mapping.json; this batch moves them to the importer's sources so `npm run data:restaurants` rebuilds them (QA 2026-12-02). Ids, names, coordinates and precision, sources with their access dates, and dish links with evidence are copied from the canonical records as they stood on main at 6ab595d; nothing was re-researched. Coordinates are in geocoded.json under each venue's name|address|district key. Status: source-listed.",
   "venues": [
     {
       "id": "ong-chu-cuoi-hem-cong-quynh",

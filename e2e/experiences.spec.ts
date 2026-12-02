@@ -1,12 +1,12 @@
 import { expect, test } from "@playwright/test";
 import { DISH_COUNT } from "./helpers";
 
-test("Settings lists six experience modes in order (D103 Nail & beauty; D179 Coffee retired into Food); Sport is a pilot with Pickleball and Pilates", async ({ page }) => {
+test("Settings lists six experience modes in order (D103 Nail & beauty; D180 Coffee retired into Food); Sport is a pilot with Pickleball and Pilates", async ({ page }) => {
   await page.goto("/settings/");
   await expect(page.getByTestId("experience-sport")).toBeVisible();
   const ids = await page.locator('[data-testid^="experience-"][aria-pressed]').evaluateAll((els) => els.map((e) => e.getAttribute("data-testid")));
   expect(ids).toEqual(["experience-food", "experience-bars", "experience-spa", "experience-beauty", "experience-shopping", "experience-sport"]);
-  await expect(page.getByTestId("experience-coffee")).toHaveCount(0); // D179: Coffee is part of Vietnamese Food (Drinks)
+  await expect(page.getByTestId("experience-coffee")).toHaveCount(0); // D180: Coffee is part of Vietnamese Food (Drinks)
   await expect(page.getByTestId("experience-food")).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByTestId("experience-food")).toContainText("Ẩm thực Việt Nam");
   const sport = page.getByTestId("experience-sport");
@@ -28,12 +28,12 @@ test("Settings lists six experience modes in order (D103 Nail & beauty; D179 Cof
   await expect(page.getByTestId("experience-shopping")).toContainText("Mua sắm");
 });
 
-test("S6-06: the public status feed says what Settings shows — one release state per module (D179: retired Coffee not listed)", async ({ page, request }) => {
+test("S6-06: the public status feed says what Settings shows — one release state per module (D180: retired Coffee not listed)", async ({ page, request }) => {
   const feed = await (await request.get("/hub/snapshot.json")).json();
   expect(feed.schema).toBe("ks-experience.hub-snapshot/2");
   await page.goto("/settings/");
   await expect(page.getByTestId("experience-sport")).toBeVisible();
-  // D179: Coffee is retired (folded into Vietnamese Food) — Settings no longer lists it at all.
+  // D180: Coffee is retired (folded into Vietnamese Food) — Settings no longer lists it at all.
   const retired = ["coffee"];
   for (const m of feed.metrics.modules as { id: string; status: string }[]) {
     const row = page.getByTestId(`experience-${m.id}`);
@@ -49,7 +49,7 @@ test("S6-06: the public status feed says what Settings shows — one release sta
   expect(feed.metrics.modules.find((m: { id: string }) => m.id === "shopping").status).toBe("pilot"); // audit 30 Nov: was "coming-soon"
 });
 
-test("Food navigation and passport are unchanged; six passports listed (D179: no Coffee Passport)", async ({ page, isMobile }) => {
+test("Food navigation and passport are unchanged; six passports listed (D180: no Coffee Passport)", async ({ page, isMobile }) => {
   await page.goto("/catalogue/");
   if (!isMobile) {
     const nav = page.getByRole("navigation", { name: "Main" });

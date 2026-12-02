@@ -13,7 +13,7 @@ test.describe("customer Settings", () => {
     const text = await page.getByTestId("settings").innerText();
     for (const t of ["Supabase", "Data mode", "Local mode", "Catalogue administration", "Items with places", "59/63", "Admin"]) expect(text, t).not.toContain(t);
     // Unbuilt features are labelled, not interactive.
-    for (const id of ["settings-home-work", "settings-notifications", "settings-appearance", "settings-help", "settings-feedback", "settings-report", "settings-terms"]) {
+    for (const id of ["settings-home-work", "settings-notifications", "settings-help", "settings-feedback", "settings-report", "settings-terms"]) {
       const row = page.getByTestId(id);
       await expect(row).toHaveAttribute("data-soon", "true");
       await expect(row).toContainText("Coming soon");
@@ -53,6 +53,43 @@ test.describe("customer Settings", () => {
     await expect(page.getByTestId("usage-menu-unlocks")).toHaveCount(0);
     await expect(page.getByTestId("membership-currency-note")).toContainText("US dollars");
     await expect(page.getByRole("button", { name: /subscribe|buy|checkout/i })).toHaveCount(0);
+  });
+
+  test("D179: Appearance — Light, Dark and Neon in one row; Neon colours; the choice survives a reload without a cream flash", async ({ page }) => {
+    await page.goto("/settings/");
+    const html = page.locator("html");
+    const v = (name: string) => page.evaluate((n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim().toLowerCase(), name);
+    await expect(page.getByTestId("appearance-light")).toHaveAttribute("aria-checked", "true");
+    await expect(page.getByTestId("neon-colours")).toHaveCount(0);
+    await page.getByTestId("appearance-dark").click();
+    await expect(html).toHaveAttribute("data-appearance", "dark");
+    expect(await v("--ivory")).toBe("#161917");
+    await page.getByTestId("appearance-neon").click();
+    await expect(page.getByTestId("neon-colours").getByRole("button")).toHaveCount(6);
+    await page.getByTestId("neon-sunset").click();
+    await expect(page.getByTestId("neon-sunset")).toHaveAttribute("aria-pressed", "true");
+    await expect(html).toHaveAttribute("data-neon", "sunset");
+    expect(await v("--forest")).toBe("#ffb02e");
+    // Reload: the early script paints Neon before React hydrates (no cream flash).
+    await page.reload({ waitUntil: "commit" });
+    await expect(html).toHaveAttribute("data-appearance", "neon");
+    await expect(page.getByTestId("appearance-neon")).toHaveAttribute("aria-checked", "true");
+    expect(await v("--ivory")).toBe("#07070d");
+    await page.getByTestId("appearance-light").click();
+    await expect(html).toHaveAttribute("data-appearance", "light");
+    expect(await v("--charcoal")).toBe("#292d29");
+  });
+
+  test("D179: phone menu is rimless and icon-only, each icon named for screen readers", async ({ page, isMobile }) => {
+    test.skip(!isMobile, "phone menu");
+    await page.goto("/passport/");
+    const nav = page.getByRole("navigation", { name: "Main mobile" });
+    const style = await nav.evaluate((el) => { const c = getComputedStyle(el); return { border: c.borderTopWidth, bg: c.backgroundColor }; });
+    expect(style.border).toBe("0px");
+    expect(style.bg).toBe("rgba(0, 0, 0, 0)"); // only a fade image, no bar colour
+    await expect(page.getByTestId("tab-passport")).toHaveAttribute("aria-current", "page");
+    await expect(page.getByTestId("tab-passport")).toHaveAttribute("aria-label", "Passport");
+    await expect(page.getByTestId("tab-passport")).toHaveText("");
   });
 
   test("Vietnamese Settings", async ({ page }) => {
@@ -112,14 +149,14 @@ test.describe("Privacy & Data (guest)", () => {
 });
 
 test.describe("Admin Portal (local mode)", () => {
-  test("all twelve modules render; overview shows live coverage (D179: no Coffee tile); deep links work", async ({ page }) => {
+  test("all twelve modules render; overview shows live coverage (D180: no Coffee tile); deep links work", async ({ page }) => {
     const errors: string[] = [];
     page.on("pageerror", (e) => errors.push(e.message));
     await page.goto("/admin/");
     await expect(page.getByTestId("admin-restricted")).toBeVisible();
     // D115: Admin opens on All experiences — one tile per experience, each opens that experience
     for (const id of ["food", "bars", "spa", "beauty", "shopping", "sport"]) await expect(page.getByTestId(`coverage-${id}`)).toContainText(/\d+\/\d+/);
-    await expect(page.getByTestId("coverage-coffee")).toHaveCount(0); // D179: Coffee retired into Food
+    await expect(page.getByTestId("coverage-coffee")).toHaveCount(0); // D180: Coffee retired into Food
     await expect(page.getByTestId("admin-context")).toHaveText("All experiences › Overview");
     await page.getByTestId("coverage-beauty").click();
     await expect(page.getByTestId("admin-context")).toHaveText("Nail & beauty › Overview");

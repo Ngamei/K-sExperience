@@ -522,7 +522,7 @@ test.describe("mobile navigation (D153: no Discover or Catalogue in the menu)", 
   test("Food: four tabs (D154: no Eat today), no Map | Discover switch; Discover and Catalogue deep links keep working", async ({ page, isMobile }) => {
     test.skip(!isMobile, "mobile bottom bar");
     await page.goto("/");
-    await expect(page.locator('[aria-label="Main mobile"] a')).toHaveText(["Explore", "Inspo", "Nearby", "Passport"]);
+    expect(await page.locator('[aria-label="Main mobile"] a').evaluateAll((as) => as.map((a) => a.getAttribute("aria-label") ?? "")) /* D179: icon-only, named for screen readers */).toEqual(["Explore", "Inspo", "Nearby", "Passport"]);
     await expect(page.getByTestId("explore-switch")).toHaveCount(0);
     await page.goto("/discover/"); // direct deep link still works
     await expect(page.getByTestId("tab-map")).toHaveAttribute("aria-current", "page");
@@ -537,7 +537,7 @@ test.describe("mobile navigation (D153: no Discover or Catalogue in the menu)", 
 });
 
 test.describe("live data counts", () => {
-  test("catalogue shows discovery counts (no completeness fractions); Admin Overview summarises coverage (D179: no Coffee tile)", async ({ page }) => {
+  test("catalogue shows discovery counts (no completeness fractions); Admin Overview summarises coverage (D180: no Coffee tile)", async ({ page }) => {
     await page.goto("/catalogue/");
     const coverage = page.getByTestId("catalogue-coverage").filter({ visible: true });
     await expect(coverage).toHaveText(new RegExp(`^${DISH_COUNT} dishes · \\d+ HCMC places$`));
@@ -553,7 +553,7 @@ test.describe("live data counts", () => {
     await page.getByTestId("admin-mode-all").click();
     await expect(page.getByTestId("kpi-unique-places")).toContainText(/\d+/);
     await expect(page.getByTestId("coverage-bars")).toContainText(/\d+\/\d+/);
-    await expect(page.getByTestId("coverage-coffee")).toHaveCount(0); // D179: Coffee retired into Food
+    await expect(page.getByTestId("coverage-coffee")).toHaveCount(0); // D180: Coffee retired into Food
     await expect(page.getByTestId("admin-coverage").getByTestId("stat-food-items")).toHaveText(String(DISH_COUNT));
     await expect(page.getByTestId("admin-coverage").getByTestId("stat-row-food")).toBeVisible();
   });

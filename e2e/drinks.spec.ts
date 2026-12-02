@@ -1,4 +1,4 @@
-/** D179: Coffee folded into Vietnamese Food — drinks on the Food Map, in the catalogue, never in Eat today; old Coffee links redirect. */
+/** D180: Coffee folded into Vietnamese Food — drinks on the Food Map, in the catalogue, never in Eat today; old Coffee links redirect. */
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -13,13 +13,13 @@ const BEER = dishes.filter((d) => d.dishType === "beer").map((d) => d.id);
 
 const markerIds = (page: Page) => page.locator('[data-testid="dish-marker"]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.dishId ?? null));
 
-test("D179: the data holds the 8 Vietnamese drinks moved from Coffee", () => {
+test("D180: the data holds the 8 Vietnamese drinks moved from Coffee", () => {
   expect([...COFFEE].sort()).toEqual(["bac-xiu", "ca-phe-cot-dua", "ca-phe-den-da", "ca-phe-muoi", "ca-phe-sua-da", "ca-phe-trung", "ca-phe-vot", "tra-sen"]);
   // D178: Vietnamese beers
   expect([...BEER].sort()).toEqual(["bia-333", "bia-ha-noi", "bia-hoi", "bia-sai-gon", "bia-thu-cong", "bia-truc-bach", "huda", "larue"]);
 });
 
-test("D179/D178: Food Map — Food shows no drinks, Coffee & tea only coffee/tea, Beer only beer, back to Food restores dishes", async ({ page }) => {
+test("D180/D178: Food Map — Food shows no drinks, Coffee & tea only coffee/tea, Beer only beer, back to Food restores dishes", async ({ page }) => {
   await page.goto("/");
   await waitForMap(page);
   const kind = visible(page, "map-kind");
@@ -65,7 +65,7 @@ test("D179/D178: Food Map — Food shows no drinks, Coffee & tea only coffee/tea
   await expect.poll(() => dishesShownOnMap(page)).toBe(foodShown);
 });
 
-test("D179: catalogue Drinks chip lists the 8 drinks; Cà phê trứng lists HCMC cafés", async ({ page }) => {
+test("D180: catalogue Drinks chip lists the 8 drinks; Cà phê trứng lists HCMC cafés", async ({ page }) => {
   await page.goto("/catalogue/");
   const count = visible(page, "result-count");
   await expect(count).toHaveText(`${DISH_COUNT} dishes`);
@@ -86,7 +86,7 @@ test("D179: catalogue Drinks chip lists the 8 drinks; Cà phê trứng lists HCM
   await expect(page.getByTestId("hcmc-block")).toContainText("Góc Hà Nội");
 });
 
-test("D179: old Coffee links open the matching Food page; Settings has no Coffee", async ({ page }) => {
+test("D180: old Coffee links open the matching Food page; Settings has no Coffee", async ({ page }) => {
   await page.goto("/coffee/");
   await expect(page).toHaveURL(/\/$/);
   await expect(page).not.toHaveURL(/\/coffee\//);
@@ -100,7 +100,7 @@ test("D179: old Coffee links open the matching Food page; Settings has no Coffee
   await expect(page.getByTestId("settings")).not.toContainText(/Coffee|Cà phê/);
 });
 
-test.describe("D179: Eat today never suggests drinks", () => {
+test.describe("D180: Eat today never suggests drinks", () => {
   // Breakfast: the meal most drinks are tagged with.
   test.beforeEach(async ({ page }) => { await page.clock.setFixedTime(new Date("2026-11-27T08:00:00+07:00")); });
 
