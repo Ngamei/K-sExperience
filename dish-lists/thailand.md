@@ -1,6 +1,6 @@
 # Thailand — 236 dishes & drinks
 
-0 of them have at least one sourced place in Bangkok. Columns: name · English · type · origin · places in Bangkok.
+38 of them have at least one sourced place in Bangkok. Columns: name · English · type · origin · places in Bangkok.
 
 
 ## Savory (152)
@@ -12,7 +12,7 @@
 | 3 | American fried rice (ข้าวผัดอเมริกัน) | American fried rice | rice | Nationwide | — |
 | 4 | Bai liang pad kai | Bai liang pad kai (stir-fried Gnetum leaves with egg) | fried | Southern Thailand | — |
 | 5 | Barramundi with Chinese celery (ปลากะพงผัดขึ้นฉ่าย) | Barramundi with Chinese celery | seafood | Nationwide | — |
-| 6 | Boat noodles (ก๋วยเตี๋ยวเรือ) | Boat noodles | noodle-soup | Bangkok · Central Thailand | — |
+| 6 | Boat noodles (ก๋วยเตี๋ยวเรือ) | Boat noodles | noodle-soup | Bangkok · Central Thailand | 4 |
 | 7 | Cassod tree leaf curry (แกงขี้เหล็ก) | Cassod tree leaf curry | curry | Nationwide | — |
 | 8 | Chicken in pandan leaves (ไก่ห่อใบเตย) | Chicken in pandan leaves | fried | Central Thailand | — |
 | 9 | Chicken stewed with Chinese herbs (ไก่ตุ๋นยาจีน) | Chicken stewed with Chinese herbs | soup | Nationwide | — |
@@ -33,16 +33,16 @@
 | 24 | Dry egg noodles with braised duck (บะหมี่แห้งเป็ด) | Dry egg noodles with braised duck | noodles | Nationwide | — |
 | 25 | Egg noodles with red pork (บะหมี่หมูแดง) | Egg noodles with red pork | noodle-soup | Nationwide | — |
 | 26 | Five-spice braised eggs and pork (ไข่พะโล้) | Five-spice braised eggs and pork | stew | Nationwide | — |
-| 27 | Gai yang (ไก่ย่าง) | Gai yang (grilled chicken) | grilled | Northeast (Isan) | — |
-| 28 | Green curry (แกงเขียวหวาน) | Green curry | curry | Central Thailand | — |
+| 27 | Gai yang (ไก่ย่าง) | Gai yang (grilled chicken) | grilled | Northeast (Isan) | 3 |
+| 28 | Green curry (แกงเขียวหวาน) | Green curry | curry | Central Thailand | 3 |
 | 29 | Grilled beef salad (ยำเนื้อย่าง) | Grilled beef salad | salad | Nationwide | — |
-| 30 | Hat Yai fried chicken (ไก่ทอดหาดใหญ่) | Hat Yai fried chicken | fried | Songkhla · Southern Thailand | — |
+| 30 | Hat Yai fried chicken (ไก่ทอดหาดใหญ่) | Hat Yai fried chicken | fried | Songkhla · Southern Thailand | 1 |
 | 31 | Hor mok (ห่อหมกปลา) | Hor mok (steamed fish curry custard) | curry | Central Thailand | — |
-| 32 | Hoy tod (หอยทอด) | Hoy tod (crispy oyster or mussel omelette) | fried | Nationwide | — |
-| 33 | Jok (โจ๊ก) | Jok (rice porridge) | porridge | Nationwide | — |
+| 32 | Hoy tod (หอยทอด) | Hoy tod (crispy oyster or mussel omelette) | fried | Nationwide | 1 |
+| 33 | Jok (โจ๊ก) | Jok (rice porridge) | porridge | Nationwide | 2 |
 | 34 | Jungle curry (แกงป่า) | Jungle curry (forest curry) | curry | Nationwide | — |
 | 35 | Kaeng dok salae (แกงดอกสะแล) | Kaeng dok salae (seasonal flower-bud curry) | curry | Northern Thailand | — |
-| 36 | Kaeng hang le (แกงฮังเล) | Kaeng hang le (northern pork curry) | curry | Northern Thailand | — |
+| 36 | Kaeng hang le (แกงฮังเล) | Kaeng hang le (northern pork curry) | curry | Northern Thailand | 3 |
 | 37 | Kaeng ho (แกงโฮะ) | Kaeng ho (refried mixed curry with glass noodles) | curry | Northern Thailand | — |
 | 38 | Kaeng khae (แกงแค) | Kaeng khae (northern herb and vegetable curry) | curry | Northern Thailand | — |
 | 39 | Kaeng khanun (แกงขนุน) | Kaeng khanun (young jackfruit curry) | curry | Northern Thailand | — |
@@ -53,34 +53,34 @@
 | 44 | Kaeng phak wan pa (แกงผักหวานป่า) | Kaeng phak wan pa (wild sweet-leaf curry) | curry | Northern Thailand | — |
 | 45 | Kaeng ranchuan (แกงรัญจวน) | Kaeng ranchuan (royal leftover beef soup-curry) | curry | Central Thailand | — |
 | 46 | Kaeng som (แกงส้ม) | Kaeng som (sour tamarind fish curry) | curry | Central Thailand | — |
-| 47 | Kaeng tai pla (แกงไตปลา) | Kaeng tai pla (fermented fish entrails curry) | curry | Phatthalung · Southern Thailand | — |
+| 47 | Kaeng tai pla (แกงไตปลา) | Kaeng tai pla (fermented fish entrails curry) | curry | Phatthalung · Southern Thailand | 1 |
 | 48 | Kaeng thepho (แกงเทโพ) | Kaeng thepho (pork belly & water spinach curry) | curry | Central Thailand | — |
-| 49 | Khai jiao (ไข่เจียว) | Khai jiao (Thai fluffy omelette) | fried | Nationwide | — |
+| 49 | Khai jiao (ไข่เจียว) | Khai jiao (Thai fluffy omelette) | fried | Nationwide | 2 |
 | 50 | Khanom jeen nam ngiao (ขนมจีนน้ำเงี้ยว) | Khanom jeen nam ngiao (rice noodles in pork-tomato broth) | noodle-soup | Northern Thailand | — |
 | 51 | Khanom jeen nam ya (ขนมจีนน้ำยา) | Khanom jeen nam ya (rice noodles with fish curry) | noodles | Central Thailand | — |
 | 52 | Khanom jeen Phuket | Khanom jeen Phuket (Phuket breakfast rice noodles) | noodles | Phuket · Southern Thailand | — |
 | 53 | Khao kan jin (ข้าวกั๊นจิ๊น) | Khao kan jin (steamed rice with pork and blood) | rice | Northern Thailand | — |
-| 54 | Khao kha moo (ข้าวขาหมู) | Khao kha moo (stewed pork leg on rice) | rice | Nationwide | — |
-| 55 | Khao kluk kapi (ข้าวคลุกกะปิ) | Khao kluk kapi (shrimp paste rice) | rice | Central Thailand | — |
-| 56 | Khao man gai (ข้าวมันไก่) | Khao man gai (Thai chicken rice) | rice | Nationwide | — |
-| 57 | Khao mok gai (ข้าวหมกไก่) | Khao mok gai (Thai chicken biryani) | rice | Nationwide | — |
-| 58 | Khao niao (ข้าวเหนียว) | Khao niao (sticky rice) | rice | Northeast (Isan) | — |
-| 59 | Khao pad (ข้าวผัด) | Khao pad (Thai fried rice) | rice | Central Thailand | — |
+| 54 | Khao kha moo (ข้าวขาหมู) | Khao kha moo (stewed pork leg on rice) | rice | Nationwide | 1 |
+| 55 | Khao kluk kapi (ข้าวคลุกกะปิ) | Khao kluk kapi (shrimp paste rice) | rice | Central Thailand | 1 |
+| 56 | Khao man gai (ข้าวมันไก่) | Khao man gai (Thai chicken rice) | rice | Nationwide | 3 |
+| 57 | Khao mok gai (ข้าวหมกไก่) | Khao mok gai (Thai chicken biryani) | rice | Nationwide | 1 |
+| 58 | Khao niao (ข้าวเหนียว) | Khao niao (sticky rice) | rice | Northeast (Isan) | 3 |
+| 59 | Khao pad (ข้าวผัด) | Khao pad (Thai fried rice) | rice | Central Thailand | 3 |
 | 60 | Khao phan phak (ข้าวพันผัก) | Khao phan phak (steamed rice sheet vegetable wraps) | rolls | Uttaradit · Northern Thailand | — |
-| 61 | Khao soi (ข้าวซอย) | Khao soi (northern curry noodle soup) | noodle-soup | Chiang Mai · Northern Thailand | — |
+| 61 | Khao soi (ข้าวซอย) | Khao soi (northern curry noodle soup) | noodle-soup | Chiang Mai · Northern Thailand | 5 |
 | 62 | Khao soi Mae Sai (ข้าวซอยแม่สาย) | Khao soi Mae Sai (Chiang Rai rice-noodle soup) | noodle-soup | Chiang Rai · Northern Thailand | — |
 | 63 | Khao soi nam na (ข้าวซอยน้ำหน้า) | Khao soi nam na (noodles topped with pork-tomato chili sauce) | noodle-soup | Chiang Rai · Northern Thailand | — |
-| 64 | Khao yam (ข้าวยำ) | Khao yam (southern rice salad) | salad | Southern Thailand | — |
+| 64 | Khao yam (ข้าวยำ) | Khao yam (southern rice salad) | salad | Southern Thailand | 1 |
 | 65 | Khua chin som sai khai (คั่วจิ๊นส้มใส่ไข่) | Khua chin som sai khai (sour pork fried with egg) | fried | Northern Thailand | — |
 | 66 | Khua kling (คั่วกลิ้ง) | Khua kling (southern dry curry) | curry | Southern Thailand | — |
 | 67 | Khua kraduk (คั่วกระดูกหมู) | Khua kraduk (dry-fried pork rib curry) | curry | Southern Thailand | — |
 | 68 | Koi (ก้อย) | Koi (Isan raw meat or fish salad) | salad | Northeast (Isan) | — |
-| 69 | Kuay jap (ก๋วยจั๊บ) | Kuay jap (rolled rice noodle soup) | noodle-soup | Nationwide | — |
+| 69 | Kuay jap (ก๋วยจั๊บ) | Kuay jap (rolled rice noodle soup) | noodle-soup | Nationwide | 2 |
 | 70 | Kung ten (กุ้งเต้น) | Kung ten ('dancing shrimp' salad) | salad | Northeast (Isan) | — |
-| 71 | Larb (ลาบ) | Larb (minced meat salad) | salad | Northeast (Isan) | — |
+| 71 | Larb (ลาบ) | Larb (minced meat salad) | salad | Northeast (Isan) | 2 |
 | 72 | Larb Lanna | Larb Lanna (northern spiced minced-meat salad) | salad | Northern Thailand | — |
 | 73 | Lo bah | Lo bah (Phuket fried pork offal) | fried | Phuket · Southern Thailand | — |
-| 74 | Massaman curry (แกงมัสมั่น) | Massaman curry | curry | Central Thailand | — |
+| 74 | Massaman curry (แกงมัสมั่น) | Massaman curry | curry | Central Thailand | 4 |
 | 75 | Mee krob (หมี่กรอบ) | Mee krob (crispy sweet-sour noodles) | noodles | Bangkok · Central Thailand | — |
 | 76 | Moo hong (หมูฮ้อง) | Moo hong (Phuket braised pork belly) | stew | Phuket · Southern Thailand | — |
 | 77 | Moo kata (หมูกระทะ) | Moo kata (Thai barbecue hot pot) | hotpot | Nationwide | — |
@@ -90,20 +90,20 @@
 | 81 | Mu yang Trang | Mu yang Trang (Trang crispy roast pork) | grilled | Trang · Southern Thailand | — |
 | 82 | Nam prik kha (น้ำพริกข่า) | Nam prik kha (galangal chili paste) | salad | Northern Thailand | — |
 | 83 | Nam prik maeng da | Nam prik maeng da (giant water bug chili dip) | salad | Northeast (Isan) | — |
-| 84 | Nam prik noom (น้ำพริกหนุ่ม) | Nam prik noom (grilled green chili dip) | salad | Northern Thailand | — |
+| 84 | Nam prik noom (น้ำพริกหนุ่ม) | Nam prik noom (grilled green chili dip) | salad | Northern Thailand | 1 |
 | 85 | Nam prik ong (น้ำพริกอ่อง) | Nam prik ong (pork and tomato chili relish) | salad | Northern Thailand | — |
 | 86 | Nam prik pla chi (น้ำพริกปลาจี่) | Nam prik pla chi (grilled fish chili paste) | salad | Northern Thailand | — |
-| 87 | Nam tok moo (น้ำตกหมู) | Nam tok moo (grilled pork 'waterfall' salad) | salad | Northeast (Isan) | — |
+| 87 | Nam tok moo (น้ำตกหมู) | Nam tok moo (grilled pork 'waterfall' salad) | salad | Northeast (Isan) | 1 |
 | 88 | No yat sai thot (หน่อยัดไส้ทอด) | No yat sai thot (stuffed fried bamboo shoots) | fried | Northern Thailand | — |
 | 89 | Noodle-less noodle soup (เกาเหลา) | Noodle-less noodle soup | soup | Nationwide | — |
 | 90 | O tao | O tao (Phuket oyster and taro omelette) | seafood | Phuket · Southern Thailand | — |
-| 91 | Pad kra pao (ผัดกะเพรา) | Pad kra pao (holy basil stir-fry) | rice | Nationwide | — |
+| 91 | Pad kra pao (ผัดกะเพรา) | Pad kra pao (holy basil stir-fry) | rice | Nationwide | 2 |
 | 92 | Pad prik khing (ผัดพริกขิง) | Pad prik khing (dry red curry stir-fry) | fried | Nationwide | — |
 | 93 | Pad sator (หมูผัดสะตอ) | Pad sator (stir-fried stink beans with pork) | fried | Southern Thailand | — |
 | 94 | Pad see ew (ผัดซีอิ๊ว) | Pad see ew (soy sauce stir-fried noodles) | noodles | Nationwide | — |
-| 95 | Pad thai (ผัดไทย) | Pad thai (stir-fried rice noodles) | noodles | Nationwide | — |
+| 95 | Pad thai (ผัดไทย) | Pad thai (stir-fried rice noodles) | noodles | Nationwide | 2 |
 | 96 | Pam khai mot (ป่ามไข่มด) | Pam khai mot (grilled ant-egg custard cups) | grilled | Northern Thailand | — |
-| 97 | Panang curry (พะแนง) | Panang curry | curry | Nationwide | — |
+| 97 | Panang curry (พะแนง) | Panang curry | curry | Nationwide | 2 |
 | 98 | Phat mi Khorat (ผัดหมี่โคราช) | Phat mi Khorat (Korat stir-fried rice noodles) | noodles | Nakhon Ratchasima · Northeast (Isan) | — |
 | 99 | Pickled mustard greens and pork rib soup (ต้มผักกาดดองหมู) | Pickled mustard greens and pork rib soup | soup | Nationwide | — |
 | 100 | Pineapple fried rice (ข้าวผัดสับปะรด) | Pineapple fried rice | rice | Nationwide | — |
@@ -115,17 +115,17 @@
 | 106 | Pork curry with chamuang leaves (แกงคั่วหมูใบชะมวง) | Pork curry with chamuang leaves | curry | Central Thailand | — |
 | 107 | Pork with lime and chilli (หมูมะนาว) | Pork with lime and chilli | salad | Nationwide | — |
 | 108 | Pu ong (ปูอ่อง) | Pu ong (grilled crab fat in the shell) | grilled | Northern Thailand | — |
-| 109 | Rad na (ราดหน้า) | Rad na (noodles in gravy) | noodles | Nationwide | — |
+| 109 | Rad na (ราดหน้า) | Rad na (noodles in gravy) | noodles | Nationwide | 1 |
 | 110 | Raw prawns in fish sauce (กุ้งแช่น้ำปลา) | Raw prawns in fish sauce | seafood | Nationwide | — |
-| 111 | Red curry (แกงเผ็ด) | Red curry | curry | Nationwide | — |
+| 111 | Red curry (แกงเผ็ด) | Red curry | curry | Nationwide | 2 |
 | 112 | Red curry with roast duck (แกงเผ็ดเป็ดย่าง) | Red curry with roast duck | curry | Central Thailand | — |
 | 113 | Red pork rice (ข้าวหมูแดง) | Red pork rice | rice | Nationwide | — |
 | 114 | Roast duck on rice (ข้าวหน้าเป็ด) | Roast duck on rice | rice | Nationwide | — |
 | 115 | Sa nuea (ส้าเนื้อ) | Sa nuea (Lanna blanched beef salad) | salad | Northern Thailand | — |
-| 116 | Sai ua (ไส้อั่ว) | Sai ua (northern Thai herb sausage) | grilled | Chiang Mai · Northern Thailand | — |
+| 116 | Sai ua (ไส้อั่ว) | Sai ua (northern Thai herb sausage) | grilled | Chiang Mai · Northern Thailand | 2 |
 | 117 | Shrimp paste chilli dip (น้ำพริกกะปิ) | Shrimp paste chilli dip | salad | Central Thailand | — |
 | 118 | Smoked fish sour soup (ต้มโคล้ง) | Smoked fish sour soup | soup | Central Thailand | — |
-| 119 | Som tam (ส้มตำ) | Som tam (green papaya salad) | salad | Northeast (Isan) | — |
+| 119 | Som tam (ส้มตำ) | Som tam (green papaya salad) | salad | Northeast (Isan) | 5 |
 | 120 | Son-in-law eggs (ไข่ลูกเขย) | Son-in-law eggs | fried | Nationwide | — |
 | 121 | Spicy mixed seafood salad (ยำทะเล) | Spicy mixed seafood salad | salad | Nationwide | — |
 | 122 | Spicy prawn salad with lemongrass (พล่ากุ้ง) | Spicy prawn salad with lemongrass | salad | Central Thailand | — |
@@ -147,9 +147,9 @@
 | 138 | Thai rice soup (ข้าวต้ม) | Thai rice soup | porridge | Nationwide | — |
 | 139 | Thai suki (สุกี้) | Thai suki (hot pot) | hotpot | Bangkok · Central Thailand | — |
 | 140 | Three-flavour fish (ปลาสามรส) | Three-flavour fish | seafood | Central Thailand | — |
-| 141 | Tom kha gai (ต้มข่าไก่) | Tom kha gai (chicken galangal coconut soup) | soup | Nationwide | — |
+| 141 | Tom kha gai (ต้มข่าไก่) | Tom kha gai (chicken galangal coconut soup) | soup | Nationwide | 1 |
 | 142 | Tom saep (ต้มแซ่บ) | Tom saep (Isan hot and sour soup) | soup | Northeast (Isan) | — |
-| 143 | Tom yum goong (ต้มยำกุ้ง) | Tom yum goong (hot and sour shrimp soup) | soup | Central Thailand | — |
+| 143 | Tom yum goong (ต้มยำกุ้ง) | Tom yum goong (hot and sour shrimp soup) | soup | Central Thailand | 3 |
 | 144 | Tom yum noodles (ก๋วยเตี๋ยวต้มยำ) | Tom yum noodles | noodle-soup | Central Thailand | — |
 | 145 | Winged bean salad (ยำถั่วพู) | Winged bean salad | salad | Nationwide | — |
 | 146 | Wok-fried noodles with chicken (ก๋วยเตี๋ยวคั่วไก่) | Wok-fried noodles with chicken | noodles | Bangkok · Central Thailand | — |
@@ -191,7 +191,7 @@
 | 25 | Kudi Chin Portuguese cupcakes (ขนมฝรั่งกุฎีจีน) | Kudi Chin Portuguese cupcakes | confection | Bangkok · Central Thailand | — |
 | 26 | Lod chong (ลอดช่องน้ำกะทิ) | Lod chong (pandan noodles in coconut milk) | dessert | Nationwide | — |
 | 27 | Luk chup (ลูกชุบ) | Luk chup (fruit-shaped mung bean sweets) | confection | Central Thailand | — |
-| 28 | Mango sticky rice (ข้าวเหนียวมะม่วง) | Mango sticky rice | dessert | Nationwide | — |
+| 28 | Mango sticky rice (ข้าวเหนียวมะม่วง) | Mango sticky rice | dessert | Nationwide | 4 |
 | 29 | Mung beans in sweet syrup (ถั่วเขียวต้มน้ำตาล) | Mung beans in sweet syrup | dessert | Nationwide | — |
 | 30 | O-aew (โอ๋เอ๋ว) | O-aew (Phuket shaved-ice jelly) | dessert | Phuket · Southern Thailand | — |
 | 31 | Pumpkin-coconut custard (สังขยาฟักทอง) | Pumpkin-coconut custard | dessert | Nationwide | — |
@@ -199,9 +199,9 @@
 | 33 | Ruam mit (รวมมิตร) | Ruam mit (mixed sweets in coconut milk) | dessert | Nationwide | — |
 | 34 | Sticky rice with coconut custard (ข้าวเหนียวสังขยา) | Sticky rice with coconut custard | dessert | Nationwide | — |
 | 35 | Tapioca pearls with black beans (สาคูถั่วดำ) | Tapioca pearls with black beans | dessert | Nationwide | — |
-| 36 | Thai coconut ice cream (ไอติมกะทิ) | Thai coconut ice cream | dessert | Nationwide | — |
+| 36 | Thai coconut ice cream (ไอติมกะทิ) | Thai coconut ice cream | dessert | Nationwide | 1 |
 | 37 | Thai egg tart (ทาร์ตไข่) | Thai egg tart | confection | Nationwide | — |
-| 38 | Thai roti (โรตี) | Thai roti (sweet pan-fried flatbread) | bread | Nationwide | — |
+| 38 | Thai roti (โรตี) | Thai roti (sweet pan-fried flatbread) | bread | Nationwide | 2 |
 | 39 | Thong ek (ทองเอก) | Thong ek (gold-leaf egg-yolk sweet) | confection | Central Thailand | — |
 | 40 | Thong yip (ทองหยิบ) | Thong yip (pinched golden egg-yolk flowers) | confection | Nationwide | — |
 | 41 | Thong yot (ทองหยอด) | Thong yot (golden egg-yolk drops) | confection | Nationwide | — |
@@ -217,7 +217,7 @@
 | 3 | Green mango with sweet fish sauce (มะม่วงน้ำปลาหวาน) | Green mango with sweet fish sauce | salad | Nationwide | — |
 | 4 | Karipap (กะหรี่ปั๊บ) | Karipap (Thai curry puff) | fried | Nationwide | — |
 | 5 | Khaep mu (แคบหมู) | Khaep mu (northern crispy pork rinds) | fried | Northern Thailand | — |
-| 6 | Khanom buang (ขนมเบื้อง) | Khanom buang (Thai crispy crepes) | dessert | Nationwide | — |
+| 6 | Khanom buang (ขนมเบื้อง) | Khanom buang (Thai crispy crepes) | dessert | Nationwide | 2 |
 | 7 | Khanom jeeb (ขนมจีบ) | Khanom jeeb (Thai siu mai) | rolls | Nationwide | — |
 | 8 | Khanom kuichai (ขนมกุยช่าย) | Khanom kuichai (chive dumplings) | rolls | Nationwide | — |
 | 9 | Khanom thang taek (ขนมถังแตก) | Khanom thang taek (poor man's pancake) | dessert | Nationwide | — |
@@ -228,7 +228,7 @@
 | 14 | Luk chin ping (ลูกชิ้นปิ้ง) | Luk chin ping (grilled meatball skewers) | skewer | Nationwide | — |
 | 15 | Miang kham (เมี่ยงคำ) | Miang kham (one-bite leaf wraps) | rolls | Nationwide | — |
 | 16 | Moo dad deaw (หมูแดดเดียว) | Moo dad deaw (fried sun-dried pork) | fried | Nationwide | — |
-| 17 | Pa thong ko (ปาท่องโก๋) | Pa thong ko (Thai fried dough sticks) | fried | Nationwide | — |
+| 17 | Pa thong ko (ปาท่องโก๋) | Pa thong ko (Thai fried dough sticks) | fried | Nationwide | 1 |
 | 18 | Pickled green mango (มะม่วงดอง) | Pickled green mango | cured | Nationwide | — |
 | 19 | Pla muek yang (ปลาหมึกย่าง) | Pla muek yang (grilled squid) | grilled | Nationwide | — |
 | 20 | Sai krok Isan (ไส้กรอกอีสาน) | Sai krok Isan (fermented Isan sausage) | grilled | Northeast (Isan) | — |
@@ -254,7 +254,7 @@
 | 10 | Nam dok anchan (น้ำดอกอัญชัน) | Nam dok anchan (butterfly pea drink) | tea | Nationwide | — |
 | 11 | Nam takhrai (น้ำตะไคร้) | Nam takhrai (lemongrass tea) | tea | Nationwide | — |
 | 12 | Nom yen (นมเย็น) | Nom yen (Thai pink milk) | dessert | Nationwide | — |
-| 13 | Oliang (โอเลี้ยง) | Oliang (Thai iced coffee) | coffee | Nationwide | — |
+| 13 | Oliang (โอเลี้ยง) | Oliang (Thai iced coffee) | coffee | Nationwide | 2 |
 | 14 | Phuket Lager | Phuket Lager | beer | Phuket · Southern Thailand | — |
 | 15 | Singha beer (สิงห์) | Singha beer | beer | Nationwide | — |
-| 16 | Thai iced tea (ชาเย็น) | Thai iced tea | tea | Nationwide | — |
+| 16 | Thai iced tea (ชาเย็น) | Thai iced tea | tea | Nationwide | 5 |

@@ -1522,5 +1522,718 @@
 "name": "มิตรโกหย่วน",
 "osm": "https://www.openstreetmap.org/way/1524460893"
 }
+],
+"Khao Soi Lamduan Fah Ham (Bangkok), Bangkok": [],
+"Wireless Rd, Bangkok": [
+{
+"lon": 100.5467881,
+"lat": 13.7396819,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนวิทยุ",
+"osm": "https://www.openstreetmap.org/way/156985378"
+},
+{
+"lon": 100.5473608,
+"lat": 13.7428163,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนวิทยุ",
+"osm": "https://www.openstreetmap.org/way/241123082"
+},
+{
+"lon": 100.5460135,
+"lat": 13.7347114,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนวิทยุ",
+"osm": "https://www.openstreetmap.org/way/1409442127"
+}
+],
+"Soi 5, Bangkok": [
+{
+"lon": 100.5994332,
+"lat": 13.8174411,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Soi.5",
+"osm": "https://www.openstreetmap.org/way/157004764"
+},
+{
+"lon": 100.5440465,
+"lat": 13.794887,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอย 5",
+"osm": "https://www.openstreetmap.org/way/465100596"
+},
+{
+"lon": 100.6140457,
+"lat": 13.7615168,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอย 5",
+"osm": "https://www.openstreetmap.org/way/866173356"
+}
+],
+"Soi Ramkhamhaeng 21, Bangkok": [
+{
+"lon": 100.605057,
+"lat": 13.7595828,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ซอยรามคำแหง 21",
+"osm": "https://www.openstreetmap.org/way/410709939"
+},
+{
+"lon": 100.6106577,
+"lat": 13.7548259,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ซอยรามคำแหง 21",
+"osm": "https://www.openstreetmap.org/way/347164730"
+},
+{
+"lon": 100.6002541,
+"lat": 13.7634597,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ซอยรามคำแหง 21",
+"osm": "https://www.openstreetmap.org/way/1225020647"
+}
+],
+"Soi Sanam Khli, Bangkok": [],
+"Soi 4, Bangkok": [
+{
+"lon": 100.5989759,
+"lat": 13.8171811,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Soi.4",
+"osm": "https://www.openstreetmap.org/way/157004732"
+},
+{
+"lon": 100.6321998,
+"lat": 13.7466053,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอย 4",
+"osm": "https://www.openstreetmap.org/way/156672446"
+},
+{
+"lon": 100.6267052,
+"lat": 13.7525261,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอย 4",
+"osm": "https://www.openstreetmap.org/way/156672419"
+}
+],
+"Soi Ratchawithi 18, Bangkok": [
+{
+"lon": 100.5361594,
+"lat": 13.7687132,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยราชวิถี 18",
+"osm": "https://www.openstreetmap.org/way/627055040"
+},
+{
+"lon": 100.5359159,
+"lat": 13.7664999,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยราชวิถี 18",
+"osm": "https://www.openstreetmap.org/way/693809644"
+}
+],
+"Ploenchit Rd, Bangkok": [
+{
+"lon": 100.5468416,
+"lat": 13.7423026,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Grande Centre Point Ploenchit",
+"osm": "https://www.openstreetmap.org/way/331967770"
+},
+{
+"lon": 100.5515118,
+"lat": 13.7420221,
+"class": "shop",
+"type": "mall",
+"addresstype": "shop",
+"name": "Ploenchit Center",
+"osm": "https://www.openstreetmap.org/way/62216205"
+},
+{
+"lon": 100.5469995,
+"lat": 13.7428461,
+"class": "building",
+"type": "office",
+"addresstype": "building",
+"name": "อาคารกรุงศรีเพลินจิต",
+"osm": "https://www.openstreetmap.org/way/331967742"
+}
+],
+"Siri Phong Rd, Bangkok": [
+{
+"lon": 100.3361026,
+"lat": 13.6932533,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "หมู่บ้านพงษ์ศิริชัย 4 ซอย 25",
+"osm": "https://www.openstreetmap.org/way/388518992"
+},
+{
+"lon": 100.3344889,
+"lat": 13.6930909,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "หมู่บ้านพงษ์ศิริชัย 4 ซอย 28",
+"osm": "https://www.openstreetmap.org/way/955304351"
+}
+],
+"Soi 54 Yaek 5, Bangkok": [
+{
+"lon": 100.5692819,
+"lat": 13.8384136,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยงามวงศ์วาน 54 แยก 5",
+"osm": "https://www.openstreetmap.org/way/157213483"
+},
+{
+"lon": 100.5700708,
+"lat": 13.8389592,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยงามวงศ์วาน 54 แยก 1",
+"osm": "https://www.openstreetmap.org/way/98438561"
+},
+{
+"lon": 100.567039,
+"lat": 13.838768,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยงามวงศ์วาน 54 แยก 11",
+"osm": "https://www.openstreetmap.org/way/850371456"
+}
+],
+"Soi Charoen Krung 35, Bangkok": [
+{
+"lon": 100.5151113,
+"lat": 13.7325963,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเจริญกรุง 35",
+"osm": "https://www.openstreetmap.org/way/393871924"
+}
+],
+"Trok Lung Wat Hua Lamphong, Bangkok": [],
+"313-315 Maha Chai Rd, Samran Rat, Phra Nakhon, Bangkok": [
+{
+"lon": 100.5041368,
+"lat": 13.7506605,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนมหาไชย",
+"osm": "https://www.openstreetmap.org/way/709211465"
+},
+{
+"lon": 100.5033964,
+"lat": 13.7478407,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนมหาไชย",
+"osm": "https://www.openstreetmap.org/way/628452269"
+},
+{
+"lon": 100.50495,
+"lat": 13.753921,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนมหาไชย",
+"osm": "https://www.openstreetmap.org/way/626876098"
+}
+],
+"21-23 Charoen Krung Soi 44, Bang Rak, Bangkok": [],
+"Charoen Krung Soi 44, Bang Rak, Bangkok": [
+{
+"lon": 100.5160141,
+"lat": 13.7342699,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเจริญกรุง 31",
+"osm": "https://www.openstreetmap.org/way/393871907"
+},
+{
+"lon": 100.5160594,
+"lat": 13.7352707,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเจริญกรุง 29",
+"osm": "https://www.openstreetmap.org/way/392127644"
+},
+{
+"lon": 100.5215929,
+"lat": 13.73244,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเจริญสุข",
+"osm": "https://www.openstreetmap.org/way/156231384"
+}
+],
+"113 Soi Charat Mueang, Rong Mueang, Pathum Wan, Bangkok": [],
+"Soi Charat Mueang, Rong Mueang, Pathum Wan, Bangkok": [],
+"Soi Charat Mueang, Bangkok": [],
+"68/51 Soi Phetchaburi 5, Thung Phaya Thai, Ratchathewi, Bangkok": [
+{
+"lon": 100.5275413,
+"lat": 13.7580965,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเพชรบุรี 5",
+"osm": "https://www.openstreetmap.org/way/8560767"
+},
+{
+"lon": 100.5287618,
+"lat": 13.7558046,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเพชรบุรี 5",
+"osm": "https://www.openstreetmap.org/way/152755057"
+}
+],
+"146 Soi Phiphat 2, Si Lom, Bang Rak, Bangkok": [
+{
+"lon": 100.5329813,
+"lat": 13.7251839,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยพิพัฒน์ 2",
+"osm": "https://www.openstreetmap.org/way/25505623"
+}
+],
+"962 Phetchaburi Rd, Makkasan, Ratchathewi, Bangkok": [
+{
+"lon": 100.5420858,
+"lat": 13.7496404,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Go-Ang Pratunam Chicken Rice",
+"osm": "https://www.openstreetmap.org/node/10784310507"
+},
+{
+"lon": 100.5420946,
+"lat": 13.7495968,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/228097462"
+}
+],
+"31 Phahonyothin Soi 7, Samsen Nai, Phaya Thai, Bangkok": [],
+"Phahonyothin Soi 7, Samsen Nai, Phaya Thai, Bangkok": [],
+"1 Thong Lo Rd (Sukhumvit Soi 55), Khlong Tan Nuea, Watthana, Bangkok": [
+{
+"lon": 100.5839593,
+"lat": 13.7388165,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "The Icon 1",
+"osm": "https://www.openstreetmap.org/way/323690980"
+}
+],
+"431-433 Tanao Rd, Sao Chingcha, Phra Nakhon, Bangkok": [
+{
+"lon": 100.4983823,
+"lat": 13.7520842,
+"class": "amenity",
+"type": "ice_cream",
+"addresstype": "amenity",
+"name": "ก.พานิช",
+"osm": "https://www.openstreetmap.org/way/1458115319"
+}
+],
+"1478 Charoen Krung Rd (Soi Charoen Krung 46), Bang Rak, Bangkok": [],
+"Charoen Krung Rd (Soi Charoen Krung 46), Bang Rak, Bangkok": [],
+"Charoen Krung Rd, Bangkok": [
+{
+"lon": 100.510332,
+"lat": 13.7419489,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเจริญกรุง",
+"osm": "https://www.openstreetmap.org/way/911126529"
+},
+{
+"lon": 100.5156105,
+"lat": 13.7304057,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนเจริญกรุง",
+"osm": "https://www.openstreetmap.org/way/1416420046"
+},
+{
+"lon": 100.4970422,
+"lat": 13.6971564,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนเจริญกรุง",
+"osm": "https://www.openstreetmap.org/way/1137026505"
+}
+],
+"503-505 Sam Sen Rd, Wachira Phayaban, Dusit, Bangkok": [
+{
+"lon": 100.5078861,
+"lat": 13.7811731,
+"class": "boundary",
+"type": "administrative",
+"addresstype": "quarter",
+"name": "แขวงวชิรพยาบาล",
+"osm": "https://www.openstreetmap.org/relation/11487356"
+}
+],
+"539 Phlap Phla Chai Rd, Pom Prap, Pom Prap Sattru Phai, Bangkok": [],
+"Phlap Phla Chai Rd, Pom Prap, Pom Prap Sattru Phai, Bangkok": [],
+"Phlap Phla Chai Rd, Bangkok": [],
+"1391 Charoen Krung Rd, Si Lom, Bang Rak, Bangkok": [
+{
+"lon": 100.5162387,
+"lat": 13.7209761,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "jok prince",
+"osm": "https://www.openstreetmap.org/node/4294801791"
+}
+],
+"408 Yaowarat Rd, Chakkrawat, Samphanthawong, Bangkok": [
+{
+"lon": 100.5083113,
+"lat": 13.7411515,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเยาวราช",
+"osm": "https://www.openstreetmap.org/way/832948770"
+},
+{
+"lon": 100.5063918,
+"lat": 13.7430593,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเยาวราช",
+"osm": "https://www.openstreetmap.org/way/242165657"
+},
+{
+"lon": 100.5038701,
+"lat": 13.7444035,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเยาวราช",
+"osm": "https://www.openstreetmap.org/way/242165656"
+}
+],
+"489 Song Sawat Rd, Yaowarat, Samphanthawong, Bangkok": [
+{
+"lon": 100.5106534,
+"lat": 13.7382382,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ถนนทรงสวัสดิ์",
+"osm": "https://www.openstreetmap.org/way/24715224"
+}
+],
+"241 Soi Chula 11, Wang Mai, Pathum Wan, Bangkok": [],
+"Soi Chula 11, Wang Mai, Pathum Wan, Bangkok": [
+{
+"lon": 100.5246051,
+"lat": 13.7454438,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "ซอยจุฬาลงกรณ์ 5",
+"osm": "https://www.openstreetmap.org/way/319158846"
+},
+{
+"lon": 100.5232888,
+"lat": 13.7370278,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "ซอยจุฬาลงกรณ์ 5",
+"osm": "https://www.openstreetmap.org/way/443471829"
+},
+{
+"lon": 100.5223703,
+"lat": 13.738583,
+"class": "highway",
+"type": "service",
+"addresstype": "road",
+"name": "ซอยจุฬา 28 เก่า",
+"osm": "https://www.openstreetmap.org/way/1081085423"
+}
+],
+"163 Phat Sai Rd, Samphanthawong, Bangkok": [
+{
+"lon": 100.5100822,
+"lat": 13.7394747,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ถนนพาดสาย",
+"osm": "https://www.openstreetmap.org/way/30134881"
+}
+],
+"451 Yaowarat Rd, Samphanthawong, Bangkok": [
+{
+"lon": 100.5038701,
+"lat": 13.7444035,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเยาวราช",
+"osm": "https://www.openstreetmap.org/way/242165656"
+},
+{
+"lon": 100.5128621,
+"lat": 13.7378437,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเยาวราช",
+"osm": "https://www.openstreetmap.org/way/157319681"
+},
+{
+"lon": 100.5031614,
+"lat": 13.7447865,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเยาวราช",
+"osm": "https://www.openstreetmap.org/way/526448692"
+}
+],
+"160/1-3 Dinso Rd, Sao Chingcha, Phra Nakhon, Bangkok": [
+{
+"lon": 100.5011392,
+"lat": 13.7541585,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "มนต์นมสด",
+"osm": "https://www.openstreetmap.org/way/1524460621"
+}
+],
+"112/1 Soi Sukhumvit 63 (Ekkamai), Khlong Tan Nuea, Watthana, Bangkok": [],
+"Soi Sukhumvit 63 (Ekkamai), Khlong Tan Nuea, Watthana, Bangkok": [
+{
+"lon": 100.5888095,
+"lat": 13.7392742,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Mövenpick Ekkamai Bangkok",
+"osm": "https://www.openstreetmap.org/node/5719147484"
+},
+{
+"lon": 100.5857577,
+"lat": 13.7193527,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "63 bangkok boutique bed&breakfast",
+"osm": "https://www.openstreetmap.org/node/4239574789"
+},
+{
+"lon": 100.5843056,
+"lat": 13.7245767,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "Bangkok Business Center",
+"osm": "https://www.openstreetmap.org/way/208693101"
+}
+],
+"300 Sukhumvit Rd (opposite Ekkamai Bus Terminal), Phra Khanong, Khlong Toei, Bangkok": [],
+"Sukhumvit Rd (opposite Ekkamai Bus Terminal), Phra Khanong, Khlong Toei, Bangkok": [],
+"Sukhumvit Rd, Bangkok": [
+{
+"lon": 100.6005537,
+"lat": 13.7067924,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนสุขุมวิท",
+"osm": "https://www.openstreetmap.org/way/863729996"
+},
+{
+"lon": 100.6071971,
+"lat": 13.6745067,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนสุขุมวิท",
+"osm": "https://www.openstreetmap.org/way/185059761"
+},
+{
+"lon": 100.6056866,
+"lat": 13.6707769,
+"class": "highway",
+"type": "trunk",
+"addresstype": "trunk",
+"name": "ถนนสุขุมวิท",
+"osm": "https://www.openstreetmap.org/way/748966175"
+}
+],
+"25 Mangkon Rd (corner of Charoen Krung), Pom Prap, Pom Prap Sattru Phai, Bangkok": [],
+"Mangkon Rd (corner of Charoen Krung), Pom Prap, Pom Prap Sattru Phai, Bangkok": [],
+"Mangkon Rd, Bangkok": [
+{
+"lon": 100.5085338,
+"lat": 13.7424757,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ถนนมังกร",
+"osm": "https://www.openstreetmap.org/way/242161010"
+},
+{
+"lon": 100.5130079,
+"lat": 13.7447336,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ถนนมังกร",
+"osm": "https://www.openstreetmap.org/way/463814383"
+},
+{
+"lon": 100.5057729,
+"lat": 13.7385554,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ถนนมังกร",
+"osm": "https://www.openstreetmap.org/way/628761377"
+}
+],
+"10 Sukhumvit Soi 12, Khlong Toei, Bangkok": [
+{
+"lon": 100.5579908,
+"lat": 13.7362204,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยสุขุมวิท 12",
+"osm": "https://www.openstreetmap.org/way/156261410"
+}
+],
+"9/1 Si Wiang Rd, Si Lom, Bang Rak, Bangkok": [
+{
+"lon": 100.5172803,
+"lat": 13.7206488,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ถนนศรีเวียง",
+"osm": "https://www.openstreetmap.org/way/98792747"
+}
+],
+"65 Soi Phahon Yothin 7, Sam Sen Nai, Phaya Thai, Bangkok": [],
+"Soi Phahon Yothin 7, Sam Sen Nai, Phaya Thai, Bangkok": [],
+"Soi Phahon Yothin 7, Bangkok": [
+{
+"lon": 100.5414588,
+"lat": 13.7838261,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยอารีย์",
+"osm": "https://www.openstreetmap.org/way/301472772"
+}
+],
+"Mouth of Convent Rd (off Silom Rd), Si Lom, Bang Rak, Bangkok": [],
+"Mouth of Convent Rd, Bangkok": [],
+"399/3 Silom Soi 7, Si Lom, Bang Rak, Bangkok": [],
+"Silom Soi 7, Si Lom, Bang Rak, Bangkok": [
+{
+"lon": 100.5311509,
+"lat": 13.7264457,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Silom Serene A Boutique Hotel",
+"osm": "https://www.openstreetmap.org/way/856447334"
+},
+{
+"lon": 100.5238307,
+"lat": 13.7255788,
+"class": "highway",
+"type": "service",
+"addresstype": "road",
+"name": "ซอยสีลม 18",
+"osm": "https://www.openstreetmap.org/way/39712929"
+}
+],
+"Dinso Rd, opposite Bangkok City Hall (near the Giant Swing), Phra Nakhon, Bangkok": [],
+"Dinso Rd, Bangkok": [
+{
+"lon": 100.5012769,
+"lat": 13.7541296,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนดินสอ",
+"osm": "https://www.openstreetmap.org/way/178353987"
+},
+{
+"lon": 100.50157,
+"lat": 13.7554932,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนดินสอ",
+"osm": "https://www.openstreetmap.org/way/162639454"
+}
 ]
 }

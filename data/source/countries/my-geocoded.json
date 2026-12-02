@@ -1226,5 +1226,761 @@
 "name": "Jalan Sarikei",
 "osm": "https://www.openstreetmap.org/way/27820830"
 }
+],
+"Jalan Alor and Changkat Bukit Bintang Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Petaling, Kuala Lumpur": [
+{
+"lon": 101.6977375,
+"lat": 3.1434705,
+"class": "amenity",
+"type": "marketplace",
+"addresstype": "amenity",
+"name": "Jalan Petaling",
+"osm": "https://www.openstreetmap.org/way/446256442"
+},
+{
+"lon": 101.6977498,
+"lat": 3.1434549,
+"class": "highway",
+"type": "pedestrian",
+"addresstype": "pedestrian",
+"name": "Jalan Petaling",
+"osm": "https://www.openstreetmap.org/way/24570780"
+},
+{
+"lon": 101.6972898,
+"lat": 3.1455257,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Petaling",
+"osm": "https://www.openstreetmap.org/way/137366598"
+}
+],
+"Jalan Kelang Lama Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6632733,
+"lat": 3.0830547,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "Jalan Klang Lama",
+"osm": "https://www.openstreetmap.org/way/782809985"
+},
+{
+"lon": 101.6592003,
+"lat": 3.0826138,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "Jalan Klang Lama",
+"osm": "https://www.openstreetmap.org/way/888627839"
+}
+],
+"Jalan Batu Ambar, Kuala Lumpur": [
+{
+"lon": 101.6738368,
+"lat": 3.2025561,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Batu Ambar",
+"osm": "https://www.openstreetmap.org/way/773872010"
+}
+],
+"Jalan Sayur, Kuala Lumpur": [
+{
+"lon": 101.7134732,
+"lat": 3.1354418,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Sayur",
+"osm": "https://www.openstreetmap.org/way/170067210"
+}
+],
+"Jalan Seri Bintang 4, Kuala Lumpur": [
+{
+"lon": 101.6445401,
+"lat": 3.1856171,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Seri Bintang",
+"osm": "https://www.openstreetmap.org/way/780551043"
+},
+{
+"lon": 101.6387577,
+"lat": 3.1898398,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Seri Bintang",
+"osm": "https://www.openstreetmap.org/way/226204979"
+}
+],
+"Jalan 1/77C, Kuala Lumpur": [
+{
+"lon": 101.7143677,
+"lat": 3.1381261,
+"class": "amenity",
+"type": "fast_food",
+"addresstype": "amenity",
+"name": "Ahfook Cher Chong Fun",
+"osm": "https://www.openstreetmap.org/node/5676874621"
+},
+{
+"lon": 101.7467451,
+"lat": 3.109521,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan 1",
+"osm": "https://www.openstreetmap.org/way/39907275"
+},
+{
+"lon": 101.7371897,
+"lat": 3.1443705,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan 1",
+"osm": "https://www.openstreetmap.org/way/1352365667"
+}
+],
+"Jalan Stesen Sentral Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6857595,
+"lat": 3.1352656,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Hilton Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/node/995503922"
+},
+{
+"lon": 101.6864422,
+"lat": 3.135628,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Le Méridien Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/node/1635661887"
+},
+{
+"lon": 101.6848937,
+"lat": 3.133487,
+"class": "amenity",
+"type": "clinic",
+"addresstype": "amenity",
+"name": "Cardiac Vascular Sentral Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/node/5817448917"
+}
+],
+"Lorong Bunus Satu, Kuala Lumpur": [
+{
+"lon": 101.6973225,
+"lat": 3.1518578,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Lorong Bunus Satu",
+"osm": "https://www.openstreetmap.org/way/24522254"
+}
+],
+"Jalan Hang Lekir, Kuala Lumpur": [
+{
+"lon": 101.6981322,
+"lat": 3.1444404,
+"class": "highway",
+"type": "pedestrian",
+"addresstype": "pedestrian",
+"name": "Jalan Hang Lekir",
+"osm": "https://www.openstreetmap.org/way/1248146296"
+},
+{
+"lon": 101.6960822,
+"lat": 3.144392,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Hang Lekir",
+"osm": "https://www.openstreetmap.org/way/4585475"
+}
+],
+"Jalan Padang Belia, Kuala Lumpur": [
+{
+"lon": 101.6904827,
+"lat": 3.1339047,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Padang Belia",
+"osm": "https://www.openstreetmap.org/way/52322022"
+}
+],
+"Jalan Bangsar Utama 1 and Jalan Bangsar Utama 9, Kuala Lumpur": [],
+"10x Jalan Keramat, Kampung Datuk Keramat Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7245987,
+"lat": 3.1676896,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Keramat",
+"osm": "https://www.openstreetmap.org/way/39913042"
+}
+],
+"Lorong Ceylon, Kuala Lumpur": [
+{
+"lon": 101.7078094,
+"lat": 3.1489125,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Lorong Ceylon",
+"osm": "https://www.openstreetmap.org/way/848894232"
+},
+{
+"lon": 101.7092054,
+"lat": 3.1499426,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Lorong Ceylon",
+"osm": "https://www.openstreetmap.org/way/1530945412"
+}
+],
+"Jalan Raja Chulan, Kuala Lumpur": [
+{
+"lon": 101.7148635,
+"lat": 3.149152,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Raja Chulan",
+"osm": "https://www.openstreetmap.org/way/436198226"
+},
+{
+"lon": 101.7123665,
+"lat": 3.1502938,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Raja Chulan",
+"osm": "https://www.openstreetmap.org/way/436312122"
+},
+{
+"lon": 101.7138266,
+"lat": 3.1497583,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Raja Chulan",
+"osm": "https://www.openstreetmap.org/way/1113253996"
+}
+],
+"Jalan Loke Yew Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7128054,
+"lat": 3.1281908,
+"class": "highway",
+"type": "trunk",
+"addresstype": "trunk",
+"name": "Jalan Loke Yew",
+"osm": "https://www.openstreetmap.org/way/779994336"
+},
+{
+"lon": 101.721284,
+"lat": 3.119673,
+"class": "highway",
+"type": "trunk",
+"addresstype": "trunk",
+"name": "Jalan Loke Yew",
+"osm": "https://www.openstreetmap.org/way/1199671327"
+},
+{
+"lon": 101.7066933,
+"lat": 3.133852,
+"class": "highway",
+"type": "trunk",
+"addresstype": "trunk",
+"name": "Jalan Loke Yew",
+"osm": "https://www.openstreetmap.org/way/1165318893"
+}
+],
+"Jalan Koop Cuepacs 4A, Kuala Lumpur": [],
+"Jalan 2/101C, Kuala Lumpur": [
+{
+"lon": 101.7395825,
+"lat": 3.0990726,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan 2/101C",
+"osm": "https://www.openstreetmap.org/way/28287697"
+}
+],
+"Jalan Tun HS Lee and Jalan Hang Lekiu, Kuala Lumpur": [],
+"Lorong Kaskas, Kuala Lumpur": [
+{
+"lon": 101.7428049,
+"lat": 3.1008708,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Lorong Kaskas",
+"osm": "https://www.openstreetmap.org/way/528340458"
+}
+],
+"Lorong Nibong, Kuala Lumpur": [
+{
+"lon": 101.7288239,
+"lat": 3.1597905,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Lorong Nibong",
+"osm": "https://www.openstreetmap.org/way/39924357"
+},
+{
+"lon": 101.7287399,
+"lat": 3.1604591,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Lorong Nibong",
+"osm": "https://www.openstreetmap.org/way/1565815580"
+}
+],
+"Persiaran Jalil 1, Kuala Lumpur": [
+{
+"lon": 101.6713734,
+"lat": 3.0522502,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Persiaran Jalil 1",
+"osm": "https://www.openstreetmap.org/way/856634586"
+},
+{
+"lon": 101.6704174,
+"lat": 3.0540868,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Persiaran Jalil 1",
+"osm": "https://www.openstreetmap.org/way/856634581"
+}
+],
+"Lorong Bunus, Kuala Lumpur": [
+{
+"lon": 101.6981247,
+"lat": 3.1523841,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Lorong Bunus 1",
+"osm": "https://www.openstreetmap.org/way/1164808781"
+},
+{
+"lon": 101.6973225,
+"lat": 3.1518578,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Lorong Bunus Satu",
+"osm": "https://www.openstreetmap.org/way/24522254"
+},
+{
+"lon": 101.6981176,
+"lat": 3.1537096,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Lorong Bunus 3",
+"osm": "https://www.openstreetmap.org/way/337570343"
+}
+],
+"Jalan Desa 2/1, Kuala Lumpur": [
+{
+"lon": 101.6804519,
+"lat": 3.0961223,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Desa",
+"osm": "https://www.openstreetmap.org/way/144950338"
+},
+{
+"lon": 101.6787155,
+"lat": 3.096247,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Desa",
+"osm": "https://www.openstreetmap.org/way/779653605"
+},
+{
+"lon": 101.6764271,
+"lat": 3.097256,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Desa",
+"osm": "https://www.openstreetmap.org/way/656394663"
+}
+],
+"Jalan Genting Kelang, Kuala Lumpur": [
+{
+"lon": 101.7368389,
+"lat": 3.2156834,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "Jalan Genting Kelang",
+"osm": "https://www.openstreetmap.org/way/775368932"
+}
+],
+"Jalan Dwitasik, Kuala Lumpur": [
+{
+"lon": 101.7129258,
+"lat": 3.1005105,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Dwitasik",
+"osm": "https://www.openstreetmap.org/way/169794068"
+},
+{
+"lon": 101.712719,
+"lat": 3.0986963,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Dwitasik",
+"osm": "https://www.openstreetmap.org/way/779711361"
+}
+],
+"Jalan Pandan Kemajuan A, Kuala Lumpur": [],
+"49-51 Jalan Petaling Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6977498,
+"lat": 3.1434549,
+"class": "highway",
+"type": "pedestrian",
+"addresstype": "pedestrian",
+"name": "Jalan Petaling",
+"osm": "https://www.openstreetmap.org/way/24570780"
+},
+{
+"lon": 101.6972898,
+"lat": 3.1455257,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Petaling",
+"osm": "https://www.openstreetmap.org/way/137366598"
+},
+{
+"lon": 101.6970697,
+"lat": 3.1458405,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Petaling",
+"osm": "https://www.openstreetmap.org/way/771698631"
+}
+],
+"Gerai No. 6, Kompleks Makan Tanglin, Jalan Cenderasari Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Cenderasari Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6899872,
+"lat": 3.1466937,
+"class": "office",
+"type": "government",
+"addresstype": "office",
+"name": "Jabatan Kesihatan Wilayah Persekutuan Kuala Lumpur & Putrajaya",
+"osm": "https://www.openstreetmap.org/way/288758789"
+},
+{
+"lon": 101.691519,
+"lat": 3.1455022,
+"class": "office",
+"type": "government",
+"addresstype": "office",
+"name": "Pusat Temuduga SPA Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/node/4667512590"
+}
+],
+"8 Jalan Raja Muda Musa, Kampung Baru Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7044457,
+"lat": 3.1624468,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Nasi Lemak Wanjo",
+"osm": "https://www.openstreetmap.org/way/852563127"
+}
+],
+"1 Jalan Semarak Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7266511,
+"lat": 3.1944785,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1497355328"
+},
+{
+"lon": 101.7320171,
+"lat": 3.1940371,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1497371221"
+},
+{
+"lon": 101.727492,
+"lat": 3.1953403,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1497355307"
+}
+],
+"43 Jalan Telawi 3, Bangsar Baru Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6708943,
+"lat": 3.1310649,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/805243987"
+},
+{
+"lon": 101.670982,
+"lat": 3.1310615,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Sri Nirwana Maju",
+"osm": "https://www.openstreetmap.org/node/4635086188"
+},
+{
+"lon": 101.6709807,
+"lat": 3.1310416,
+"class": "amenity",
+"type": "dentist",
+"addresstype": "amenity",
+"name": "Bangsar Dental Specialist Center",
+"osm": "https://www.openstreetmap.org/node/7249576986"
+}
+],
+"113 Jalan Ampang Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7083725,
+"lat": 3.1578979,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Nasi Kandar Pelita",
+"osm": "https://www.openstreetmap.org/way/256337920"
+}
+],
+"375 Jalan Tuanku Abdul Rahman Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6980392,
+"lat": 3.1617921,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1152723725"
+}
+],
+"1 Jalan Kamunting, off Jalan Dang Wangi Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Kamunting, off Jalan Dang Wangi Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Kamunting, Kuala Lumpur": [
+{
+"lon": 101.7003585,
+"lat": 3.1571364,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Kamunting",
+"osm": "https://www.openstreetmap.org/way/39912271"
+}
+],
+"1 Jalan Balai Polis, City Centre Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Balai Polis, City Centre Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Balai Polis, Kuala Lumpur": [
+{
+"lon": 101.6973458,
+"lat": 3.1412722,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Balai Polis",
+"osm": "https://www.openstreetmap.org/way/28224154"
+}
+],
+"175 Jalan Aminuddin Baki, Taman Tun Dr Ismail Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6230692,
+"lat": 3.1535475,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/857744165"
+}
+],
+"159 Jalan Sultan Abdul Samad, Brickfields Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6901846,
+"lat": 3.1328085,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Anak Baba @ Brickfields",
+"osm": "https://www.openstreetmap.org/node/10595842691"
+}
+],
+"45 Jalan Brunei Barat, Pudu Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7113245,
+"lat": 3.1391745,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Yap Hup Kee Yong Taufoo",
+"osm": "https://www.openstreetmap.org/node/6227363207"
+}
+],
+"7 Jalan Raja Muda Musa, Kampung Baru Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7040708,
+"lat": 3.1619957,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/846322991"
+},
+{
+"lon": 101.7040896,
+"lat": 3.1621909,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Madinah Dayah Kafe",
+"osm": "https://www.openstreetmap.org/node/11530035402"
+}
+],
+"5-2, Aras 5, Parkir Bertingkat Bukit Aman, Jalan Tanglin, Tasik Perdana Kuala Lumpur, Kuala Lumpur": [],
+"Aras 5, Parkir Bertingkat Bukit Aman, Jalan Tanglin, Tasik Perdana Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Tanglin, Kuala Lumpur": [
+{
+"lon": 101.6865192,
+"lat": 3.148028,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Tanglin",
+"osm": "https://www.openstreetmap.org/way/777146748"
+},
+{
+"lon": 101.688008,
+"lat": 3.1478258,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Tanglin",
+"osm": "https://www.openstreetmap.org/way/169064487"
+}
+],
+"14 Jalan Telawi 4, Bangsar Baru Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6715988,
+"lat": 3.1315563,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/468010773"
+}
+],
+"22 Jalan Scott, off Jalan Tun Sambanthan, Brickfields Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Scott, off Jalan Tun Sambanthan, Brickfields Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Scott, Kuala Lumpur": [
+{
+"lon": 101.6918075,
+"lat": 3.1356305,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Scott",
+"osm": "https://www.openstreetmap.org/way/39910873"
+},
+{
+"lon": 101.6928429,
+"lat": 3.1344924,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Scott",
+"osm": "https://www.openstreetmap.org/way/961923703"
+}
+],
+"15-17 Lorong Ara Kiri 1, Lucky Garden, Bangsar Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6694437,
+"lat": 3.1287689,
+"class": "highway",
+"type": "service",
+"addresstype": "road",
+"name": "Lorong Ara Kiri 1",
+"osm": "https://www.openstreetmap.org/way/52861921"
+}
+],
+"50 Jalan Doraisamy Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6994784,
+"lat": 3.1582671,
+"class": "building",
+"type": "retail",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1191342639"
+},
+{
+"lon": 101.6995656,
+"lat": 3.1582712,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Limapulo: Baba Can Cook",
+"osm": "https://www.openstreetmap.org/node/5377810723"
+}
+],
+"63 Jalan Petaling, City Centre Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Petaling, City Centre Kuala Lumpur, Kuala Lumpur": [],
+"Lot 1, BAKTI TTDI, behind At-Taqwa Mosque, 3849 Lorong Datuk Sulaiman, Taman Tun Dr Ismail Kuala Lumpur, Kuala Lumpur": [],
+"Lorong Datuk Sulaiman, Kuala Lumpur": [
+{
+"lon": 101.6304521,
+"lat": 3.1468049,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Lorong Datuk Sulaiman",
+"osm": "https://www.openstreetmap.org/way/760234575"
+}
 ]
 }

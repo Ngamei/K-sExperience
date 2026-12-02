@@ -10,7 +10,7 @@ for a house number, "street" for only the road). A pin outside the city's admini
 every dish link keeps its research source; Google Maps links are plain searches (name + address).
 Writes data/countries/<cc>/{restaurants,mapping}.json and research-exchange/reports/CC-<CITY>-001.md.
 """
-import json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import json, math, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 CC = sys.argv[1]
@@ -78,28 +78,45 @@ def name_match(a, b):
     return bool(a) and len(a & b) >= max(1, min(2, len(a)))
 
 
-def pin(v):
-    addr = re.sub(r"\s+", " ", v["address"]).strip()
-    # Short queries: Nominatim times out on long free-text ones. The venue by name in the city first (exact POI).
-    for r in nominatim(f"{v['name']}, {CITY[1]}") + (nominatim(f"{v['nameLocal']}, {CITY[1]}") if v.get("nameLocal") else []):
-        if r["class"] in ("amenity", "shop", "tourism", "leisure") and name_match(v["name"], r.get("name") or "") or (v.get("nameLocal") and r.get("name") == v.get("nameLocal")):
-            if in_city([r["lon"], r["lat"]]):
-                return [r["lon"], r["lat"]], "exact", r["osm"]
+def address_pin(addr):
     short = re.sub(r",?\s*\b\d{5}\b", "", addr)
     short = re.sub(r",\s*(Wilayah Persekutuan|Federal Territory of)?\s*(Kuala Lumpur|Bangkok)\b.*$", "", short, flags=re.I).strip(" ,")
-    variants = [f"{short}, {CITY[1]}", re.sub(r"^(no\.?\s*)?[\w/-]*\d[\w/-]*,?\s*", "", short, flags=re.I) + f", {CITY[1]}" if re.match(r"^(no\.?\s*)?[\w/-]*\d", short, re.I) else None]
-    # The street on its own ("Jalan Pudu", "Soi Sukhumvit 38", "Charoen Krung Road") — approximate ("street").
-    street = next((m.group(0).strip() for part in re.split(r",|\(|\)", short) if (m := re.search(r"\b(Jalan|Lorong|Persiaran|Lebuh|Changkat|Thanon|Soi|Trok)\b[\w .'/-]*|[\w .'-]*\b(Road|Rd|Street|St)\b", part.strip(), re.I))), None)
-    if street:
-        variants.append(f"{re.sub(r'^\d+[\w/-]*\s+', '', street)}, {CITY[1]}")
-    for q in [x for x in dict.fromkeys(variants) if x]:
+    variants = [f"{short}, {CITY[1]}"]
+    if re.match(r"^(no\.?\s*)?[\w/-]*\d", short, re.I):
+        variants.append(re.sub(r"^(no\.?\s*)?[\w/-]*\d[\w/-]*,?\s*", "", short, flags=re.I) + f", {CITY[1]}")
+    # The street on its own ("Jalan Pudu", "Charoen Krung Road") — approximate. A bare "Soi 7" is ambiguous: skipped.
+    for part in re.split(r",|\(|\)", short):
+        m = re.search(r"\b(Jalan|Lorong|Persiaran|Lebuh|Changkat|Thanon|Soi|Trok)\b[\w .'/-]*|[\w .'-]*\b(Road|Rd|Street|St)\b", part.strip(), re.I)
+        if m:
+            street = re.sub(r"^\d+[\w/-]*\s+", "", m.group(0).strip())
+            if not re.fullmatch(r"(Soi|Lorong|Jalan)\s*\d+[A-Z]?", street, re.I):
+                variants.append(f"{street}, {CITY[1]}")
+            break
+    for q in dict.fromkeys(variants):
         for r in nominatim(q):
             pt = [r["lon"], r["lat"]]
             if not in_city(pt):
                 continue
-            prec = "building" if r["addresstype"] in ("building", "house", "amenity", "shop") or r["class"] in ("building", "amenity", "shop", "place") and r["type"] == "house" else "street"
-            return pt, prec, r["osm"]
+            exactish = r["addresstype"] in ("building", "house", "amenity", "shop") or r["class"] in ("building", "amenity", "shop") or r["type"] == "house"
+            return pt, ("building" if exactish and q == variants[0] else "street"), r["osm"]
     return None, None, None
+
+
+def km(a, b):
+    return math.dist(a, b) * 111
+
+
+def pin(v):
+    addr = re.sub(r"\s+", " ", v["address"]).strip()
+    apt, aprec, aosm = address_pin(addr)
+    # The venue itself in OpenStreetMap (exact) — only when it is this branch: within 1 km of its address. Chains have
+    # several branches with the same name, so a name match far from the address is never used.
+    for r in nominatim(f"{v['name']}, {CITY[1]}") + (nominatim(f"{v['nameLocal']}, {CITY[1]}") if v.get("nameLocal") else []):
+        named = r["class"] in ("amenity", "shop", "tourism", "leisure") and name_match(v["name"], r.get("name") or "") or (v.get("nameLocal") and r.get("name") == v.get("nameLocal"))
+        pt = [r["lon"], r["lat"]]
+        if named and in_city(pt) and apt and km(pt, apt) <= 1.0:
+            return pt, "exact", r["osm"]
+    return apt, aprec, aosm
 
 
 def slug(s):

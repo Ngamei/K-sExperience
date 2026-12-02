@@ -29,18 +29,6 @@
     },
     {
       "dishId": "tom-yum-goong",
-      "restaurantId": "bkk-jeh-o-chula",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "Michelin: known for its Mama noodle tom yum; Time Out: tangy tom yum broth with toppings incl. shrimp (tom yum noodle soup, not classic tom yum goong)",
-        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/jay-oh"
-      },
-      "lastVerified": "2026-12-02"
-    },
-    {
-      "dishId": "tom-yum-goong",
       "restaurantId": "bkk-p-aor",
       "status": "source-listed",
       "isSample": false,
@@ -132,18 +120,6 @@
         "type": "published-source",
         "note": "Kuang Heng Pratunam Hainanese chicken rice, 40 THB",
         "url": "https://www.trazy.com/spot/3212/kuang-heng-kaiton-pratunam-restaurant-cafe"
-      },
-      "lastVerified": "2026-12-02"
-    },
-    {
-      "dishId": "khao-soi",
-      "restaurantId": "bkk-ongtong-khaosoi-ari",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "Time Out: Bangkok outpost of Chiang Mai's Ongtong khao soi shop",
-        "url": "https://www.timeout.com/bangkok/restaurants/ongtong"
       },
       "lastVerified": "2026-12-02"
     },
@@ -293,18 +269,6 @@
     },
     {
       "dishId": "hoy-tod",
-      "restaurantId": "bkk-nai-mong-hoi-thod",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "Crispy Thai oyster omelet (hoy tod) specialist (EatingThaiFood, Culinary Backstreets)",
-        "url": "https://www.eatingthaifood.com/hoy-tod-nai-mong-bangkok"
-      },
-      "lastVerified": "2026-12-02"
-    },
-    {
-      "dishId": "hoy-tod",
       "restaurantId": "bkk-hoy-tod-chaw-lae",
       "status": "source-listed",
       "isSample": false,
@@ -448,6 +412,42 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "massaman-curry",
+      "restaurantId": "bkk-saneh-jaan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: flavoursome massaman curry with slow-cooked Kamphaeng Saen beef",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/saneh-jaan"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "green-curry",
+      "restaurantId": "bkk-saneh-jaan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out recommends kaeng kiew waan (green curry) and massaman curry",
+        "url": "https://www.timeout.com/bangkok/restaurants/saneh-jaan"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kaeng-tai-pla",
+      "restaurantId": "bkk-janhom",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Southern Thai restaurant; kaeng tai pla is a signature dish, chef makes her own curry paste",
+        "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/janhom"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "gai-tod-hat-yai",
       "restaurantId": "bkk-haroy",
       "status": "source-listed",
@@ -508,6 +508,30 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "boat-noodles",
+      "restaurantId": "bkk-doy-kuay-teow-reua",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "EatingThaiFood 'Battle of the Boat Noodles': Doy Kuay Teow Reua, 10 min walk from Victory Monument boat noodle alley",
+        "url": "https://eatingthaifood.com/restaurants/thai-boat-noodles-doy-kuay-teow-reua"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "boat-noodles",
+      "restaurantId": "bkk-thong-smith-central-embassy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Thong Smith Siamese boat noodles, incl. wagyu boat noodles",
+        "url": "https://timeout.com/bangkok/restaurants/thong-smith-central-embassy"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "oliang",
       "restaurantId": "bkk-ek-teng-phu-ki",
       "status": "source-listed",
@@ -516,6 +540,18 @@
         "type": "published-source",
         "note": "Coconuts: customers flock to Soi Phat Sai to try the old-style oliang at this century-old family cafe",
         "url": "https://coconuts.co/bangkok/food-drink/after-a-century-of-coffee-chinatown-family-remakes-cafe-for-the-selfie-generation"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "oliang",
+      "restaurantId": "bkk-kope-hya-tai-kee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "The World of Street Food: iced o-liang coffee, 60 baht, at Kope Hya Tai Kee",
+        "url": "https://www.theworldofstreetfood.com/2020/08/o-liang-or-traditional-thai-iced-coffee.html"
       },
       "lastVerified": "2026-12-02"
     },
@@ -593,6 +629,18 @@
     },
     {
       "dishId": "khanom-buang",
+      "restaurantId": "bkk-khanom-bueang-wan-phueng-noi-chok-chai-4",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: shop entirely devoted to the dessert known as khanom bueang",
+        "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/khanom-bueang-wan-phueng-noi-chok-chai-4"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "khanom-buang",
       "restaurantId": "bkk-khanom-beung-thai-talad-plu-sirinthip",
       "status": "source-listed",
       "isSample": false,
@@ -660,6 +708,18 @@
         "type": "published-source",
         "note": "Tablejourney lists massaman lamb shank among Nusara's signatures",
         "url": "https://tablejourney.com/thailand/bangkok/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "panang-curry",
+      "restaurantId": "bkk-charmgang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: standout phanaeng curry of braised beef cheek",
+        "url": "https://www.timeout.com/bangkok/restaurants/charmgang"
       },
       "lastVerified": "2026-12-02"
     },
@@ -792,30 +852,6 @@
         "type": "published-source",
         "note": "Kai yang (Isaan grilled chicken) specialist; Time Out lists the Sukhumvit 39 branch",
         "url": "https://www.timeout.com/bangkok/restaurants/kai-yang-sua-yai-soi-sukhumvit-39"
-      },
-      "lastVerified": "2026-12-02"
-    },
-    {
-      "dishId": "moo-ping",
-      "restaurantId": "bkk-moo-ping-hea-owen",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "Time Out: original push cart at the mouth of Convent Road; moo ping glazed with sweet-tangy jaew sauce",
-        "url": "https://timeout.com/bangkok/restaurants/moo-ping-hea-owen"
-      },
-      "lastVerified": "2026-12-02"
-    },
-    {
-      "dishId": "khao-niao",
-      "restaurantId": "bkk-moo-ping-hea-owen",
-      "status": "source-listed",
-      "isSample": false,
-      "menuEvidence": {
-        "type": "published-source",
-        "note": "Time Out recommends eating the moo ping with sticky rice",
-        "url": "https://timeout.com/bangkok/restaurants/moo-ping-hea-owen"
       },
       "lastVerified": "2026-12-02"
     },

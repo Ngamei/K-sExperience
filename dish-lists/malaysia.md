@@ -1,6 +1,6 @@
 # Malaysia — 264 dishes & drinks
 
-41 of them have at least one sourced place in Kuala Lumpur. Columns: name · English · type · origin · halal · places in Kuala Lumpur.
+51 of them have at least one sourced place in Kuala Lumpur. Columns: name · English · type · origin · halal · places in Kuala Lumpur.
 
 
 ## Savory (182)
@@ -11,14 +11,14 @@
 | 2 | Air asam picit | Squeezed tamarind chilli dip | cured | Kedah · Northern Peninsula | usually halal | — |
 | 3 | Ak twee mee sua | Herbal duck leg noodle soup | noodle-soup | Penang · Northern Peninsula |  | — |
 | 4 | Appam | Fermented rice-and-coconut pancake | bread | Nationwide |  | — |
-| 5 | Asam laksa | Sour tamarind fish noodle soup | noodle-soup | Penang · Northern Peninsula | usually halal | 2 |
+| 5 | Asam laksa | Sour tamarind fish noodle soup | noodle-soup | Penang · Northern Peninsula | usually halal | 3 |
 | 6 | Asam pedas | Sour and spicy fish stew | stew | Melaka · Southern Peninsula | usually halal | 1 |
 | 7 | Asam rong | Rubber-seed sour gulai | curry | Pahang · East Coast | usually halal | — |
 | 8 | Asam siok | Bidayuh bamboo chicken rice | rice | Sarawak · East Malaysia (Borneo) |  | — |
 | 9 | Ayam buah keluak | Chicken with black keluak nuts | stew | Melaka · Southern Peninsula |  | — |
 | 10 | Ayam goreng berempah | Spiced fried chicken | fried | Nationwide | usually halal | — |
 | 11 | Ayam masak merah | Chicken in red chilli-tomato sauce | stew | Nationwide | usually halal | — |
-| 12 | Ayam percik | Grilled chicken basted in spiced coconut | grilled | Kelantan · East Coast | usually halal | — |
+| 12 | Ayam percik | Grilled chicken basted in spiced coconut | grilled | Kelantan · East Coast | usually halal | 1 |
 | 13 | Ayam pongteh | Nyonya chicken and potato stew | stew | Melaka · Southern Peninsula |  | 1 |
 | 14 | Ayam tandoori | Tandoori chicken | grilled | Nationwide |  | — |
 | 15 | Babi pongteh | Nyonya braised pork in bean paste | stew | Melaka · Southern Peninsula | pork | — |
@@ -35,7 +35,7 @@
 | 26 | Cantonese fried noodles | Crispy noodles in egg gravy | noodles | Nationwide | pork | — |
 | 27 | Chai tow kway | Fried radish cake | fried | Nationwide |  | — |
 | 28 | Chapati | Whole-wheat flatbread | bread | Nationwide |  | — |
-| 29 | Char kway teow (炒粿條) | Wok-fried flat rice noodles | noodles | Penang · Northern Peninsula | pork | 3 |
+| 29 | Char kway teow (炒粿條) | Wok-fried flat rice noodles | noodles | Penang · Northern Peninsula | pork | 5 |
 | 30 | Char siu fan | Barbecued pork rice | rice | Nationwide | pork | — |
 | 31 | Cheong cheng fish | Fermented-bean sauce steamed fish | seafood | Nationwide |  | — |
 | 32 | Chicken chop | Hainanese chicken chop | fried | Nationwide |  | — |
@@ -52,9 +52,9 @@
 | 43 | Hakka mee | Hakka minced meat noodles | noodles | Nationwide | pork | — |
 | 44 | Hinava | Raw fish lime salad | salad | Sabah · East Malaysia (Borneo) | usually halal | — |
 | 45 | Hokkien mee (福建面) | KL-style braised noodles in dark soy | noodles | Kuala Lumpur · Central Peninsula | pork | 2 |
-| 46 | Hokkien mee (福建面) | Penang prawn noodle soup | noodle-soup | Penang · Northern Peninsula | pork | 1 |
+| 46 | Hokkien mee (福建面) | Penang prawn noodle soup | noodle-soup | Penang · Northern Peninsula | pork | 3 |
 | 47 | Idli | Steamed rice-and-lentil cakes | bread | Nationwide |  | — |
-| 48 | Ikan bakar | Grilled fish with sambal | grilled | Nationwide | usually halal | 1 |
+| 48 | Ikan bakar | Grilled fish with sambal | grilled | Nationwide | usually halal | 2 |
 | 49 | Ikan celup tepung | Battered fried seafood | fried | Terengganu · East Coast | usually halal | — |
 | 50 | Itik tim | Nyonya duck and salted vegetable soup | soup | Nationwide |  | — |
 | 51 | Jiu hu char | Nyonya cuttlefish and jicama stir-fry | fried | Nationwide |  | — |
@@ -71,17 +71,17 @@
 | 62 | Kerabu sare | Kelantan seaweed salad | salad | Kelantan · East Coast | usually halal | — |
 | 63 | Kerutuk daging | Kelantan beef coconut curry | curry | Kelantan · East Coast | usually halal | — |
 | 64 | Ketupat | Woven-leaf rice cake | rice | Nationwide | usually halal | — |
-| 65 | Kolo mee (干捞面) | Kuching dry noodles | noodles | Sarawak · East Malaysia (Borneo) | pork | 1 |
+| 65 | Kolo mee (干捞面) | Kuching dry noodles | noodles | Sarawak · East Malaysia (Borneo) | pork | 3 |
 | 66 | Ku lo yuk | Sweet and sour pork | fried | Nationwide | pork | — |
 | 67 | Kuzi ayam | Thick chicken kuzi curry | curry | Kelantan · East Coast | usually halal | — |
 | 68 | Kway chap | Rice sheets with braised pork and offal | noodle-soup | Nationwide | pork | — |
-| 69 | Laksa Johor | Johor spaghetti laksa | noodles | Johor · Southern Peninsula | usually halal | 2 |
-| 70 | Laksa kari | Coconut curry noodle soup | noodle-soup | Nationwide |  | 2 |
+| 69 | Laksa Johor | Johor spaghetti laksa | noodles | Johor · Southern Peninsula | usually halal | 3 |
+| 70 | Laksa kari | Coconut curry noodle soup | noodle-soup | Nationwide |  | 3 |
 | 71 | Laksa Kedah | Kedah sour fish laksa | noodle-soup | Kedah · Northern Peninsula | usually halal | — |
 | 72 | Laksa Kelantan | Kelantan fish laksa | noodle-soup | Kelantan · East Coast | usually halal | — |
 | 73 | Laksa Pahang | Pahang laksa | noodle-soup | Pahang · East Coast | usually halal | — |
 | 74 | Laksa Perlis | Perlis fish laksa | noodle-soup | Perlis · Northern Peninsula | usually halal | — |
-| 75 | Laksa Sarawak | Sarawak laksa | noodle-soup | Sarawak · East Malaysia (Borneo) |  | 2 |
+| 75 | Laksa Sarawak | Sarawak laksa | noodle-soup | Sarawak · East Malaysia (Borneo) |  | 4 |
 | 76 | Laksa Terengganu kuah merah | Terengganu red-gravy laksa | noodle-soup | Terengganu · East Coast | usually halal | — |
 | 77 | Laksa Terengganu kuah putih | Terengganu white-gravy laksa | noodle-soup | Terengganu · East Coast | usually halal | — |
 | 78 | Laksam | Rolled rice noodles in fish-coconut gravy | noodle-soup | Kelantan · East Coast | usually halal | — |
@@ -95,12 +95,12 @@
 | 86 | Manok kacangma | Motherwort ginger chicken | stew | Sarawak · East Malaysia (Borneo) |  | — |
 | 87 | Manok pansoh | Chicken cooked in bamboo | stew | Sarawak · East Malaysia (Borneo) |  | — |
 | 88 | Marmite chicken | Marmite-glazed fried chicken | fried | Nationwide |  | — |
-| 89 | Masak lemak cili api | Fiery turmeric coconut curry | curry | Negeri Sembilan · Southern Peninsula | usually halal | — |
+| 89 | Masak lemak cili api | Fiery turmeric coconut curry | curry | Negeri Sembilan · Southern Peninsula | usually halal | 1 |
 | 90 | Masak titik | Nyonya white pepper soup | soup | Nationwide |  | — |
 | 91 | Mee bandung Muar | Muar prawn-chilli noodles | noodle-soup | Johor · Southern Peninsula | usually halal | — |
 | 92 | Mee goreng mamak | Mamak-style fried noodles | noodles | Nationwide | usually halal | 2 |
 | 93 | Mee Hailam | Hainanese braised noodles | noodles | Nationwide |  | — |
-| 94 | Mee rebus | Noodles in sweet potato gravy | noodles | Johor · Southern Peninsula | usually halal | — |
+| 94 | Mee rebus | Noodles in sweet potato gravy | noodles | Johor · Southern Peninsula | usually halal | 1 |
 | 95 | Mee sapi | Sarawak beef noodles | noodle-soup | Sarawak · East Malaysia (Borneo) | usually halal | — |
 | 96 | Mee soto | Noodle soto | noodle-soup | Nationwide | usually halal | — |
 | 97 | Mee tauhu | Tawau tofu noodles | noodles | Sabah · East Malaysia (Borneo) |  | — |
@@ -109,18 +109,18 @@
 | 100 | Murtabak | Stuffed savoury pancake | bread | Nationwide | usually halal | 1 |
 | 101 | Nasi ambeng | Javanese communal rice platter | rice | Johor · Southern Peninsula | usually halal | — |
 | 102 | Nasi aruk | Sarawak oil-free fried rice | rice | Sarawak · East Malaysia (Borneo) | usually halal | — |
-| 103 | Nasi ayam (海南鸡饭) | Hainanese chicken rice | rice | Nationwide | usually halal | 1 |
+| 103 | Nasi ayam (海南鸡饭) | Hainanese chicken rice | rice | Nationwide | usually halal | 3 |
 | 104 | Nasi ayam bebola (鸡饭粒) | Melaka chicken rice balls | rice | Melaka · Southern Peninsula |  | — |
 | 105 | Nasi beriani gam | Johor dum biryani | rice | Johor · Southern Peninsula | usually halal | — |
 | 106 | Nasi berlauk | Kelantanese rice with side dishes | rice | Kelantan · East Coast | usually halal | — |
 | 107 | Nasi briyani | Spiced basmati rice with meat | rice | Nationwide | usually halal | — |
 | 108 | Nasi campur | Mixed rice buffet | rice | Nationwide | usually halal | 1 |
-| 109 | Nasi dagang | Coconut rice with tuna curry | rice | Terengganu · East Coast | usually halal | 1 |
+| 109 | Nasi dagang | Coconut rice with tuna curry | rice | Terengganu · East Coast | usually halal | 2 |
 | 110 | Nasi daun pisang | Banana leaf rice | rice | Nationwide |  | 3 |
 | 111 | Nasi goreng kampung | Village-style fried rice | rice | Nationwide | usually halal | — |
 | 112 | Nasi goreng pattaya | Omelette-wrapped fried rice | rice | Nationwide | usually halal | — |
 | 113 | Nasi kandar | Rice with mixed curries | rice | Penang · Northern Peninsula | usually halal | 4 |
-| 114 | Nasi kerabu | Blue herb rice | rice | Kelantan · East Coast | usually halal | 1 |
+| 114 | Nasi kerabu | Blue herb rice | rice | Kelantan · East Coast | usually halal | 2 |
 | 115 | Nasi lemak | Coconut rice with sambal | rice | Nationwide | usually halal | 4 |
 | 116 | Nasi lemuni | Lemuni-herb rice | rice | Northern Peninsula | usually halal | — |
 | 117 | Nasi minyak | Ghee spiced rice | rice | Nationwide | usually halal | — |
@@ -132,7 +132,7 @@
 | 123 | Nyonya chap chye | Nyonya braised mixed vegetables | stew | Nationwide |  | — |
 | 124 | Oh chien | Oyster omelette | seafood | Penang · Northern Peninsula |  | — |
 | 125 | Pajeri nanas | Pineapple curry | curry | Johor · Southern Peninsula | usually halal | — |
-| 126 | Pasembur | Indian rojak salad | salad | Penang · Northern Peninsula | usually halal | — |
+| 126 | Pasembur | Indian rojak salad | salad | Penang · Northern Peninsula | usually halal | 1 |
 | 127 | Pekasam | Fermented freshwater fish | cured | Perak · Northern Peninsula | usually halal | — |
 | 128 | Perut ikan | Penang Nyonya fish-maw herb curry | curry | Penang · Northern Peninsula |  | — |
 | 129 | Pinasakan | Kadazan-Dusun soured simmered fish | stew | Sabah · East Malaysia (Borneo) |  | — |
@@ -142,7 +142,7 @@
 | 133 | Rendang cili api | Fiery bird's-eye chilli rendang | curry | Melaka · Southern Peninsula | usually halal | — |
 | 134 | Rendang itik | Smoked duck rendang | curry | Negeri Sembilan · Southern Peninsula | usually halal | — |
 | 135 | Rendang tok | Perak royal dry beef rendang | curry | Perak · Northern Peninsula | usually halal | — |
-| 136 | Roti canai | Flaky flatbread with dhal | bread | Nationwide | usually halal | 1 |
+| 136 | Roti canai | Flaky flatbread with dhal | bread | Nationwide | usually halal | 2 |
 | 137 | Roti jala | Net pancake | bread | Nationwide | usually halal | — |
 | 138 | Sambal hitam | Pahang black sambal | cured | Pahang · East Coast | usually halal | — |
 | 139 | Sambal petai | Stink beans in sambal | fried | Nationwide | usually halal | — |
@@ -182,13 +182,13 @@
 | 173 | Yee sang | Prosperity toss raw fish salad | salad | Nationwide |  | — |
 | 174 | Yim guk gai | Ipoh salt-baked chicken | grilled | Perak · Northern Peninsula |  | — |
 | 175 | 云吞面 (Wantan mee) | Wonton egg noodles with char siu | noodles | Nationwide | pork | 1 |
-| 176 | 怡保鸡丝河粉 (Kai si hor fun) | Ipoh shredded chicken rice noodles | noodle-soup | Perak · Northern Peninsula |  | 1 |
+| 176 | 怡保鸡丝河粉 (Kai si hor fun) | Ipoh shredded chicken rice noodles | noodle-soup | Perak · Northern Peninsula |  | 2 |
 | 177 | 板面 (Pan mee) | Hakka flat noodle soup | noodle-soup | Kuala Lumpur · Central Peninsula |  | 1 |
-| 178 | 猪肠粉 (Chee cheong fun) | Steamed rice noodle rolls | rolls | Nationwide |  | 1 |
-| 179 | 瓦煲鸡饭 (Claypot chicken rice) | Claypot chicken rice | rice | Kuala Lumpur · Central Peninsula | pork | — |
+| 178 | 猪肠粉 (Chee cheong fun) | Steamed rice noodle rolls | rolls | Nationwide |  | 2 |
+| 179 | 瓦煲鸡饭 (Claypot chicken rice) | Claypot chicken rice | rice | Kuala Lumpur · Central Peninsula | pork | 1 |
 | 180 | 肉骨茶 (Bak kut teh) | Pork rib herbal soup | soup | Selangor · Central Peninsula | pork | 4 |
-| 181 | 芽菜鸡 (Nga choy kai) | Ipoh bean sprouts chicken | rice | Perak · Northern Peninsula |  | — |
-| 182 | 酿豆腐 (Yong tau foo) | Stuffed tofu and vegetables | soup | Kuala Lumpur · Central Peninsula |  | 1 |
+| 181 | 芽菜鸡 (Nga choy kai) | Ipoh bean sprouts chicken | rice | Perak · Northern Peninsula |  | 2 |
+| 182 | 酿豆腐 (Yong tau foo) | Stuffed tofu and vegetables | soup | Kuala Lumpur · Central Peninsula |  | 2 |
 
 ## Sweet (36)
 
@@ -199,7 +199,7 @@
 | 3 | Bubur kacang hijau | Mung bean sweet porridge | dessert | Nationwide | usually halal | — |
 | 4 | Bubur pulut hitam | Black glutinous rice porridge | dessert | Nationwide | usually halal | — |
 | 5 | Cek mek molek | Sweet potato fritter | fried | Kelantan · East Coast | usually halal | — |
-| 6 | Cendol | Pandan jelly with coconut milk and palm sugar | dessert | Melaka · Southern Peninsula | usually halal | 1 |
+| 6 | Cendol | Pandan jelly with coconut milk and palm sugar | dessert | Melaka · Southern Peninsula | usually halal | 2 |
 | 7 | Dodol | Coconut palm-sugar toffee | confection | Nationwide | usually halal | — |
 | 8 | Hinompuka | Kadazan sticky rice cake | dessert | Sabah · East Malaysia (Borneo) |  | — |
 | 9 | Kek batik | Marie biscuit chocolate cake | dessert | Nationwide | usually halal | — |
@@ -217,14 +217,14 @@
 | 21 | Ladoo | Indian sweet balls | confection | Nationwide |  | — |
 | 22 | Leng chee kang | Lotus seed sweet soup | dessert | Nationwide |  | — |
 | 23 | Nanggiu | Sago jelly noodles in coconut milk | dessert | Sabah · East Malaysia (Borneo) |  | — |
-| 24 | Onde-onde | Palm sugar glutinous rice balls | confection | Nationwide | usually halal | — |
+| 24 | Onde-onde | Palm sugar glutinous rice balls | confection | Nationwide | usually halal | 1 |
 | 25 | Payasam | South Indian sweet pudding | dessert | Nationwide |  | — |
 | 26 | Pengat pisang | Banana in palm-sugar coconut milk | dessert | Nationwide | usually halal | — |
 | 27 | Puding diraja | Royal pudding | dessert | Pahang · East Coast | usually halal | — |
 | 28 | Pulut inti | Glutinous rice with coconut topping | dessert | Nationwide | usually halal | — |
 | 29 | Putu mayam | String hoppers with coconut and jaggery | dessert | Nationwide |  | — |
 | 30 | Putu piring | Steamed palm-sugar rice cake | dessert | Nationwide | usually halal | — |
-| 31 | Roti bakar kaya | Kaya toast with soft-boiled eggs | bread | Nationwide |  | 2 |
+| 31 | Roti bakar kaya | Kaya toast with soft-boiled eggs | bread | Nationwide |  | 3 |
 | 32 | Roti tisu | Paper-thin crispy flatbread | bread | Nationwide |  | — |
 | 33 | Sago gula melaka | Sago pudding with palm sugar | dessert | Nationwide | usually halal | — |
 | 34 | Tau fu fa | Silken tofu pudding | dessert | Nationwide |  | — |
@@ -236,7 +236,7 @@
 | # | Name | English | Type | Origin | Halal | Kuala Lumpur places |
 |---|---|---|---|---|---|---|
 | 1 | Amplang | Mackerel fish crackers | fried | Sabah · East Malaysia (Borneo) |  | — |
-| 2 | Apam balik | Peanut turnover pancake | dessert | Nationwide | usually halal | 1 |
+| 2 | Apam balik | Peanut turnover pancake | dessert | Nationwide | usually halal | 2 |
 | 3 | Bak kwa | Barbecued meat jerky | cured | Nationwide | pork | — |
 | 4 | Cucur udang | Prawn fritters | fried | Nationwide | usually halal | — |
 | 5 | Ham chim peng | Fried five-spice dough pancake | fried | Nationwide |  | — |
@@ -255,7 +255,7 @@
 | 18 | Lor bak | Five-spice pork rolls | fried | Penang · Northern Peninsula | pork | — |
 | 19 | Murukku | Crunchy lentil-rice spirals | fried | Nationwide |  | — |
 | 20 | Otak-otak | Grilled spiced fish cake in leaf | grilled | Johor · Southern Peninsula | usually halal | 2 |
-| 21 | Pisang goreng | Banana fritters | fried | Nationwide | usually halal | — |
+| 21 | Pisang goreng | Banana fritters | fried | Nationwide | usually halal | 1 |
 | 22 | Pulut panggang | Grilled stuffed glutinous rice | grilled | Nationwide | usually halal | — |
 | 23 | Rempeyek | Crispy peanut cracker | fried | Nationwide | usually halal | — |
 | 24 | Rojak | Fruit salad with prawn-paste sauce | salad | Penang · Northern Peninsula |  | — |
@@ -266,7 +266,7 @@
 | 29 | Tebaloi | Melanau sago biscuit | confection | Sarawak · East Malaysia (Borneo) | usually halal | — |
 | 30 | Vadai | Lentil fritter | fried | Nationwide |  | — |
 | 31 | Yau char kway | Chinese fried dough sticks | fried | Nationwide |  | — |
-| 32 | 薄饼 (Popiah) | Fresh spring roll | rolls | Nationwide |  | — |
+| 32 | 薄饼 (Popiah) | Fresh spring roll | rolls | Nationwide |  | 1 |
 
 ## Drinks (14)
 
@@ -280,9 +280,9 @@
 | 6 | Kopi Tenom | Tenom coffee | coffee | Sabah · East Malaysia (Borneo) | usually halal | — |
 | 7 | Milo dinosaur | Iced Milo topped with Milo powder | dessert | Nationwide | usually halal | 1 |
 | 8 | Sirap bandung | Rose syrup milk | dessert | Nationwide | usually halal | 1 |
-| 9 | Teh C peng special | Sarawak three-layer iced tea | tea | Sarawak · East Malaysia (Borneo) | usually halal | — |
+| 9 | Teh C peng special | Sarawak three-layer iced tea | tea | Sarawak · East Malaysia (Borneo) | usually halal | 1 |
 | 10 | Teh halia | Ginger milk tea | tea | Nationwide | usually halal | — |
 | 11 | Teh madras | Layered milk tea | tea | Sabah · East Malaysia (Borneo) | usually halal | — |
 | 12 | Teh O | Black tea (sweetened) | tea | Nationwide | usually halal | — |
-| 13 | Teh tarik | Pulled milk tea | tea | Nationwide | usually halal | 1 |
+| 13 | Teh tarik | Pulled milk tea | tea | Nationwide | usually halal | 2 |
 | 14 | White Lady | Kuching mango-milk ice drink | dessert | Sarawak · East Malaysia (Borneo) |  | — |

@@ -3,14 +3,14 @@
 2,air-asam-picit,Air asam picit,,Squeezed tamarind chilli dip,Savory,cured,Kedah · Northern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Malaysian_cuisine
 3,penang-duck-mee-sua,Ak twee mee sua,,Herbal duck leg noodle soup,Savory,noodle-soup,Penang · Northern Peninsula,,0,https://en.wikipedia.org/wiki/Penang_cuisine | https://en.wikipedia.org/wiki/Duck_soup_noodles
 4,appam,Appam,,Fermented rice-and-coconut pancake,Savory,bread,Nationwide,,0,https://en.wikipedia.org/wiki/Appam | https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine
-5,penang-asam-laksa,Asam laksa,,Sour tamarind fish noodle soup,Savory,noodle-soup,Penang · Northern Peninsula,usually halal,2,https://en.wikipedia.org/wiki/Laksa | https://guide.michelin.com/my/en/article/dining-out/behind-the-bib-penang-road-famous-laksa
+5,penang-asam-laksa,Asam laksa,,Sour tamarind fish noodle soup,Savory,noodle-soup,Penang · Northern Peninsula,usually halal,3,https://en.wikipedia.org/wiki/Laksa | https://guide.michelin.com/my/en/article/dining-out/behind-the-bib-penang-road-famous-laksa
 6,asam-pedas,Asam pedas,,Sour and spicy fish stew,Savory,stew,Melaka · Southern Peninsula,usually halal,1,https://en.wikipedia.org/wiki/Asam_pedas | https://www.thestar.com.my/news/community/2006/11/07/asam-pedas-goes-global
 7,asam-rong,Asam rong,,Rubber-seed sour gulai,Savory,curry,Pahang · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Pahang#Cuisine
 8,asam-siok,Asam siok,,Bidayuh bamboo chicken rice,Savory,rice,Sarawak · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Sarawakian_cuisine
 9,ayam-buah-keluak,Ayam buah keluak,,Chicken with black keluak nuts,Savory,stew,Melaka · Southern Peninsula,,0,https://en.wikipedia.org/wiki/Ayam_buah_keluak | https://en.wikipedia.org/wiki/Peranakan_cuisine
 10,ayam-goreng-berempah,Ayam goreng berempah,,Spiced fried chicken,Savory,fried,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Ayam_goreng
 11,ayam-masak-merah,Ayam masak merah,,Chicken in red chilli-tomato sauce,Savory,stew,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Ayam_masak_merah
-12,ayam-percik,Ayam percik,,Grilled chicken basted in spiced coconut,Savory,grilled,Kelantan · East Coast,usually halal,0,https://www.thestar.com.my/food/food-news/2021/01/02/aromatic-rustic-ayam-percik | https://goingplaces.malaysiaairlines.com/malaysias-best-ayam-percik/
+12,ayam-percik,Ayam percik,,Grilled chicken basted in spiced coconut,Savory,grilled,Kelantan · East Coast,usually halal,1,https://www.thestar.com.my/food/food-news/2021/01/02/aromatic-rustic-ayam-percik | https://goingplaces.malaysiaairlines.com/malaysias-best-ayam-percik/
 13,ayam-pongteh,Ayam pongteh,,Nyonya chicken and potato stew,Savory,stew,Melaka · Southern Peninsula,,1,https://thestar.com.my/food/food-news/2023/10/31/ayam-pongteh | https://en.wikipedia.org/wiki/Peranakan_cuisine
 14,tandoori-chicken,Ayam tandoori,,Tandoori chicken,Savory,grilled,Nationwide,,0,https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine | https://en.wikipedia.org/wiki/Tandoori_chicken
 15,babi-pongteh,Babi pongteh,,Nyonya braised pork in bean paste,Savory,stew,Melaka · Southern Peninsula,traditionally pork,0,https://en.wikipedia.org/wiki/Peranakan_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
@@ -27,7 +27,7 @@
 26,cantonese-fried-noodles,Cantonese fried noodles,,Crispy noodles in egg gravy,Savory,noodles,Nationwide,traditionally pork,0,https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
 27,chai-tow-kway,Chai tow kway,,Fried radish cake,Savory,fried,Nationwide,,0,https://en.wikipedia.org/wiki/Turnip_cake | https://en.wikipedia.org/wiki/Penang_cuisine
 28,chapati,Chapati,,Whole-wheat flatbread,Savory,bread,Nationwide,,0,https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
-29,char-kway-teow,Char kway teow (炒粿條),,Wok-fried flat rice noodles,Savory,noodles,Penang · Northern Peninsula,traditionally pork,3,https://guide.michelin.com/my/en/article/features/iconic-dishes-char-koay-teow | https://en.wikipedia.org/wiki/Char_kway_teow
+29,char-kway-teow,Char kway teow (炒粿條),,Wok-fried flat rice noodles,Savory,noodles,Penang · Northern Peninsula,traditionally pork,5,https://guide.michelin.com/my/en/article/features/iconic-dishes-char-koay-teow | https://en.wikipedia.org/wiki/Char_kway_teow
 30,char-siu-rice,Char siu fan,,Barbecued pork rice,Savory,rice,Nationwide,traditionally pork,0,https://en.wikipedia.org/wiki/Char_siu | https://en.wikipedia.org/wiki/Siu_mei
 31,cheong-cheng-steamed-fish,Cheong cheng fish,,Fermented-bean sauce steamed fish,Savory,seafood,Nationwide,,0,https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
 32,chicken-chop,Chicken chop,,Hainanese chicken chop,Savory,fried,Nationwide,,0,https://en.wikipedia.org/wiki/Chicken_chop | https://en.wikipedia.org/wiki/Malaysian_cuisine
@@ -44,9 +44,9 @@
 43,hakka-mee,Hakka mee,,Hakka minced meat noodles,Savory,noodles,Nationwide,traditionally pork,0,https://en.wikipedia.org/wiki/Malaysian_cuisine | https://en.wikipedia.org/wiki/Ipoh_cuisine
 44,hinava,Hinava,,Raw fish lime salad,Savory,salad,Sabah · East Malaysia (Borneo),usually halal,0,https://en.wikipedia.org/wiki/Hinava | https://en.wikipedia.org/wiki/Sabahan_cuisine
 45,kl-hokkien-mee,Hokkien mee (福建面),,KL-style braised noodles in dark soy,Savory,noodles,Kuala Lumpur · Central Peninsula,traditionally pork,2,https://en.wikipedia.org/wiki/Hokkien_mee | https://www.malaymail.com/news/eat-drink/2017/08/06/want-to-cook-up-some-dark-glossy-hokkien-mee/1436317
-46,penang-hokkien-mee,Hokkien mee (福建面),,Penang prawn noodle soup,Savory,noodle-soup,Penang · Northern Peninsula,traditionally pork,1,https://en.wikipedia.org/wiki/Hokkien_mee | https://guide.michelin.com/my/en/article/dining-out/a-day-in-the-life-with-penang-s-888-hokkien-mee
+46,penang-hokkien-mee,Hokkien mee (福建面),,Penang prawn noodle soup,Savory,noodle-soup,Penang · Northern Peninsula,traditionally pork,3,https://en.wikipedia.org/wiki/Hokkien_mee | https://guide.michelin.com/my/en/article/dining-out/a-day-in-the-life-with-penang-s-888-hokkien-mee
 47,idli,Idli,,Steamed rice-and-lentil cakes,Savory,bread,Nationwide,,0,https://en.wikipedia.org/wiki/Idli | https://en.wikipedia.org/wiki/Malaysian_cuisine
-48,ikan-bakar,Ikan bakar,,Grilled fish with sambal,Savory,grilled,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Sambal_stingray | https://www.migrationology.com/ikan-bakar-melaka-malaysia/
+48,ikan-bakar,Ikan bakar,,Grilled fish with sambal,Savory,grilled,Nationwide,usually halal,2,https://en.wikipedia.org/wiki/Sambal_stingray | https://www.migrationology.com/ikan-bakar-melaka-malaysia/
 49,ikan-celup-tepung,Ikan celup tepung,,Battered fried seafood,Savory,fried,Terengganu · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Terengganu#Cuisine
 50,itik-tim,Itik tim,,Nyonya duck and salted vegetable soup,Savory,soup,Nationwide,,0,https://en.wikipedia.org/wiki/Peranakan_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
 51,jiu-hu-char,Jiu hu char,,Nyonya cuttlefish and jicama stir-fry,Savory,fried,Nationwide,,0,https://en.wikipedia.org/wiki/Peranakan_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
@@ -63,17 +63,17 @@
 62,kerabu-sare,Kerabu sare,,Kelantan seaweed salad,Savory,salad,Kelantan · East Coast,usually halal,0,https://www.nst.com.my/news/nation/2024/04/1037349/kerabu-sare-traditional-seaweed-dish-kelantanese | https://en.wikipedia.org/wiki/Malaysian_cuisine
 63,kerutuk-daging,Kerutuk daging,,Kelantan beef coconut curry,Savory,curry,Kelantan · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Kerutuk_daging
 64,ketupat,Ketupat,,Woven-leaf rice cake,Savory,rice,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Ketupat | https://en.wikipedia.org/wiki/Malaysian_cuisine
-65,kolo-mee,Kolo mee (干捞面),,Kuching dry noodles,Savory,noodles,Sarawak · East Malaysia (Borneo),traditionally pork,1,https://en.wikipedia.org/wiki/Kolo_mee | https://www.theborneopost.com/2026/04/11/an-enduring-love-for-kuching-kolo-mee/
+65,kolo-mee,Kolo mee (干捞面),,Kuching dry noodles,Savory,noodles,Sarawak · East Malaysia (Borneo),traditionally pork,3,https://en.wikipedia.org/wiki/Kolo_mee | https://www.theborneopost.com/2026/04/11/an-enduring-love-for-kuching-kolo-mee/
 66,ku-lo-yuk,Ku lo yuk,,Sweet and sour pork,Savory,fried,Nationwide,traditionally pork,0,https://en.wikipedia.org/wiki/Sweet_and_sour_pork | https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine
 67,kuzi-ayam,Kuzi ayam,,Thick chicken kuzi curry,Savory,curry,Kelantan · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Kuzi_ayam | https://en.wikipedia.org/wiki/Nasi_minyak
 68,kway-chap,Kway chap,,Rice sheets with braised pork and offal,Savory,noodle-soup,Nationwide,traditionally pork,0,https://en.wikipedia.org/wiki/Kway_chap | https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine
-69,laksa-johor,Laksa Johor,,Johor spaghetti laksa,Savory,noodles,Johor · Southern Peninsula,usually halal,2,https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1028 | https://www.sbs.com.au/food/article/how-this-bolognese-laksa-hybrid-became-a-state-dish-in-malaysia/zl0zhn62h
-70,curry-laksa,Laksa kari,,Coconut curry noodle soup,Savory,noodle-soup,Nationwide,,2,https://en.wikipedia.org/wiki/Laksa | https://www.nationalgeographic.com/travel/article/deconstructing-laksa-fusion-dish-malaysia-singapore
+69,laksa-johor,Laksa Johor,,Johor spaghetti laksa,Savory,noodles,Johor · Southern Peninsula,usually halal,3,https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1028 | https://www.sbs.com.au/food/article/how-this-bolognese-laksa-hybrid-became-a-state-dish-in-malaysia/zl0zhn62h
+70,curry-laksa,Laksa kari,,Coconut curry noodle soup,Savory,noodle-soup,Nationwide,,3,https://en.wikipedia.org/wiki/Laksa | https://www.nationalgeographic.com/travel/article/deconstructing-laksa-fusion-dish-malaysia-singapore
 71,laksa-kedah,Laksa Kedah,,Kedah sour fish laksa,Savory,noodle-soup,Kedah · Northern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Laksa
 72,laksa-kelantan,Laksa Kelantan,,Kelantan fish laksa,Savory,noodle-soup,Kelantan · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Laksa | https://en.wikipedia.org/wiki/Kelantan#Cuisine
 73,laksa-pahang,Laksa Pahang,,Pahang laksa,Savory,noodle-soup,Pahang · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Laksa | https://en.wikipedia.org/wiki/Pahang#Cuisine
 74,laksa-perlis,Laksa Perlis,,Perlis fish laksa,Savory,noodle-soup,Perlis · Northern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Laksa
-75,sarawak-laksa,Laksa Sarawak,,Sarawak laksa,Savory,noodle-soup,Sarawak · East Malaysia (Borneo),,2,https://sarawaktourism.com/blog/how-to-make-borneo-breakfast-of-the-gods | https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1065
+75,sarawak-laksa,Laksa Sarawak,,Sarawak laksa,Savory,noodle-soup,Sarawak · East Malaysia (Borneo),,4,https://sarawaktourism.com/blog/how-to-make-borneo-breakfast-of-the-gods | https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/1065
 76,laksa-terengganu-kuah-merah,Laksa Terengganu kuah merah,,Terengganu red-gravy laksa,Savory,noodle-soup,Terengganu · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Laksa
 77,laksa-terengganu-kuah-putih,Laksa Terengganu kuah putih,,Terengganu white-gravy laksa,Savory,noodle-soup,Terengganu · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Laksa
 78,laksam,Laksam,,Rolled rice noodles in fish-coconut gravy,Savory,noodle-soup,Kelantan · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Laksa | https://en.wikipedia.org/wiki/Terengganu#Cuisine
@@ -87,12 +87,12 @@
 86,manok-kacangma,Manok kacangma,,Motherwort ginger chicken,Savory,stew,Sarawak · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Malaysian_cuisine
 87,manok-pansoh,Manok pansoh,,Chicken cooked in bamboo,Savory,stew,Sarawak · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Ayam_pansuh | https://www.malaymail.com/news/eat/drink/2015/06/28/ayam-pansuh-a-sarawak-exotic-delicacy-loved-by-many-video/923543
 88,marmite-chicken,Marmite chicken,,Marmite-glazed fried chicken,Savory,fried,Nationwide,,0,https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
-89,masak-lemak-cili-api,Masak lemak cili api,,Fiery turmeric coconut curry,Savory,curry,Negeri Sembilan · Southern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Masak_lemak_lada_api | https://munchmalaysia.com/malaysian-food/negeri-sembilans-delicacy-masak-lemak-cili-padi/
+89,masak-lemak-cili-api,Masak lemak cili api,,Fiery turmeric coconut curry,Savory,curry,Negeri Sembilan · Southern Peninsula,usually halal,1,https://en.wikipedia.org/wiki/Masak_lemak_lada_api | https://munchmalaysia.com/malaysian-food/negeri-sembilans-delicacy-masak-lemak-cili-padi/
 90,masak-titik,Masak titik,,Nyonya white pepper soup,Savory,soup,Nationwide,,0,https://en.wikipedia.org/wiki/Peranakan_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
 91,mee-bandung-muar,Mee bandung Muar,,Muar prawn-chilli noodles,Savory,noodle-soup,Johor · Southern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Mee_bandung | https://en.wikipedia.org/wiki/Johor#Cuisine
 92,mee-goreng-mamak,Mee goreng mamak,,Mamak-style fried noodles,Savory,noodles,Nationwide,usually halal,2,https://en.wikipedia.org/wiki/Mee_goreng | https://eresources.nlb.gov.sg/infopedia/articles/SIP_1740_2010-12-13.html
 93,mee-hailam,Mee Hailam,,Hainanese braised noodles,Savory,noodles,Nationwide,,0,https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine
-94,mee-rebus,Mee rebus,,Noodles in sweet potato gravy,Savory,noodles,Johor · Southern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Mee_rebus
+94,mee-rebus,Mee rebus,,Noodles in sweet potato gravy,Savory,noodles,Johor · Southern Peninsula,usually halal,1,https://en.wikipedia.org/wiki/Mee_rebus
 95,mee-sapi,Mee sapi,,Sarawak beef noodles,Savory,noodle-soup,Sarawak · East Malaysia (Borneo),usually halal,0,https://en.wikipedia.org/wiki/Sarawakian_cuisine
 96,mee-soto,Mee soto,,Noodle soto,Savory,noodle-soup,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Soto_mi | https://en.wikipedia.org/wiki/Malay_cuisine
 97,mee-tauhu,Mee tauhu,,Tawau tofu noodles,Savory,noodles,Sabah · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Mee_tauhu | https://en.wikipedia.org/wiki/Sabahan_cuisine
@@ -101,18 +101,18 @@
 100,murtabak,Murtabak,,Stuffed savoury pancake,Savory,bread,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Murtabak
 101,nasi-ambeng,Nasi ambeng,,Javanese communal rice platter,Savory,rice,Johor · Southern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Nasi_ambeng | https://en.wikipedia.org/wiki/Malay_cuisine
 102,nasi-aruk,Nasi aruk,,Sarawak oil-free fried rice,Savory,rice,Sarawak · East Malaysia (Borneo),usually halal,0,https://en.wikipedia.org/wiki/Sarawakian_cuisine
-103,hainanese-chicken-rice,Nasi ayam (海南鸡饭),,Hainanese chicken rice,Savory,rice,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Hainanese_chicken_rice | https://www.scmp.com/lifestyle/food-drink/article/3349320/origins-hainanese-chicken-rice-and-its-versions-singapore-malaysia-and-more
+103,hainanese-chicken-rice,Nasi ayam (海南鸡饭),,Hainanese chicken rice,Savory,rice,Nationwide,usually halal,3,https://en.wikipedia.org/wiki/Hainanese_chicken_rice | https://www.scmp.com/lifestyle/food-drink/article/3349320/origins-hainanese-chicken-rice-and-its-versions-singapore-malaysia-and-more
 104,chicken-rice-balls,Nasi ayam bebola (鸡饭粒),,Melaka chicken rice balls,Savory,rice,Melaka · Southern Peninsula,,0,https://fmtv5.freemalaysiatoday.com/category/leisure/2019/06/29/malaccas-balls-of-deliciousness | https://migrationology.com/chicken-rice-balls-melaka/
 105,nasi-beriani-gam,Nasi beriani gam,,Johor dum biryani,Savory,rice,Johor · Southern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Malay_cuisine | https://en.wikipedia.org/wiki/Nasi_minyak
 106,nasi-berlauk,Nasi berlauk,,Kelantanese rice with side dishes,Savory,rice,Kelantan · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Kelantan#Cuisine | https://en.wikipedia.org/wiki/Nasi_campur
 107,nasi-briyani,Nasi briyani,,Spiced basmati rice with meat,Savory,rice,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Malaysian_cuisine | https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine
 108,nasi-campur,Nasi campur,,Mixed rice buffet,Savory,rice,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Nasi_campur | https://en.wikipedia.org/wiki/Economy_rice
-109,nasi-dagang,Nasi dagang,,Coconut rice with tuna curry,Savory,rice,Terengganu · East Coast,usually halal,1,https://en.wikipedia.org/wiki/Nasi_dagang | https://www.malaymail.com/news/eat/drink/2018/11/25/weekends-are-made-better-with-nasi-dagang-terengganu/1696646
+109,nasi-dagang,Nasi dagang,,Coconut rice with tuna curry,Savory,rice,Terengganu · East Coast,usually halal,2,https://en.wikipedia.org/wiki/Nasi_dagang | https://www.malaymail.com/news/eat/drink/2018/11/25/weekends-are-made-better-with-nasi-dagang-terengganu/1696646
 110,banana-leaf-rice,Nasi daun pisang,,Banana leaf rice,Savory,rice,Nationwide,,3,https://www.thestar.com.my/travel/malaysia/2012/01/24/banana-leaf-rice/ | https://www.sbs.com.au/food/article/the-magic-of-banana-leaf-rice/xo6rxpqss
 111,nasi-goreng-kampung,Nasi goreng kampung,,Village-style fried rice,Savory,rice,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Malay_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
 112,nasi-goreng-pattaya,Nasi goreng pattaya,,Omelette-wrapped fried rice,Savory,rice,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Nasi_goreng_pattaya
 113,nasi-kandar,Nasi kandar,,Rice with mixed curries,Savory,rice,Penang · Northern Peninsula,usually halal,4,https://en.wikipedia.org/wiki/Nasi_kandar | https://www.thestar.com.my/lifestyle/living/2025/09/20/the-rich-history-and-enduring-legacy-of-nasi-kandar-in-malaysia
-114,nasi-kerabu,Nasi kerabu,,Blue herb rice,Savory,rice,Kelantan · East Coast,usually halal,1,https://en.wikipedia.org/wiki/Nasi_kerabu | https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/908
+114,nasi-kerabu,Nasi kerabu,,Blue herb rice,Savory,rice,Kelantan · East Coast,usually halal,2,https://en.wikipedia.org/wiki/Nasi_kerabu | https://pemetaanbudaya.jkkn.gov.my/en/senibudaya/detail/908
 115,nasi-lemak,Nasi lemak,,Coconut rice with sambal,Savory,rice,Nationwide,usually halal,4,https://en.wikipedia.org/wiki/Nasi_lemak | https://theculturetrip.com/asia/malaysia/articles/a-brief-history-of-malaysias-national-dish-nasi-lemak
 116,nasi-lemuni,Nasi lemuni,,Lemuni-herb rice,Savory,rice,Northern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Nasi_lemuni
 117,nasi-minyak,Nasi minyak,,Ghee spiced rice,Savory,rice,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Nasi_minyak | https://en.wikipedia.org/wiki/Malay_cuisine
@@ -124,7 +124,7 @@
 123,nyonya-chap-chye,Nyonya chap chye,,Nyonya braised mixed vegetables,Savory,stew,Nationwide,,0,https://en.wikipedia.org/wiki/Peranakan_cuisine | https://en.wikipedia.org/wiki/Cap_cai
 124,oyster-omelette,Oh chien,,Oyster omelette,Savory,seafood,Penang · Northern Peninsula,,0,https://en.wikipedia.org/wiki/Malaysian_cuisine | https://en.wikipedia.org/wiki/Penang_cuisine
 125,pajeri-nanas,Pajeri nanas,,Pineapple curry,Savory,curry,Johor · Southern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Malaysian_cuisine | https://en.wikipedia.org/wiki/Johor#Cuisine
-126,pasembur,Pasembur,,Indian rojak salad,Savory,salad,Penang · Northern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Pasembur | https://www.malaymail.com/news/eat-drink/2014/05/11/meet-the-rojak-we-northerners-call-pasembur/664961
+126,pasembur,Pasembur,,Indian rojak salad,Savory,salad,Penang · Northern Peninsula,usually halal,1,https://en.wikipedia.org/wiki/Pasembur | https://www.malaymail.com/news/eat-drink/2014/05/11/meet-the-rojak-we-northerners-call-pasembur/664961
 127,pekasam,Pekasam,,Fermented freshwater fish,Savory,cured,Perak · Northern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Pekasam | https://en.wikipedia.org/wiki/Malay_cuisine
 128,perut-ikan,Perut ikan,,Penang Nyonya fish-maw herb curry,Savory,curry,Penang · Northern Peninsula,,0,https://en.wikipedia.org/wiki/Peranakan_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
 129,pinasakan,Pinasakan,,Kadazan-Dusun soured simmered fish,Savory,stew,Sabah · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Pinaasakan_sada | https://en.wikipedia.org/wiki/Sabahan_cuisine
@@ -134,7 +134,7 @@
 133,rendang-cili-api,Rendang cili api,,Fiery bird's-eye chilli rendang,Savory,curry,Melaka · Southern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Rendang
 134,rendang-itik,Rendang itik,,Smoked duck rendang,Savory,curry,Negeri Sembilan · Southern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Rendang
 135,rendang-tok,Rendang tok,,Perak royal dry beef rendang,Savory,curry,Perak · Northern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Rendang
-136,roti-canai,Roti canai,,Flaky flatbread with dhal,Savory,bread,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Roti_canai | https://www.scmp.com/magazines/style/leisure/article/3052878/what-roti-canai-and-why-cant-people-southeast-asia-get
+136,roti-canai,Roti canai,,Flaky flatbread with dhal,Savory,bread,Nationwide,usually halal,2,https://en.wikipedia.org/wiki/Roti_canai | https://www.scmp.com/magazines/style/leisure/article/3052878/what-roti-canai-and-why-cant-people-southeast-asia-get
 137,roti-jala,Roti jala,,Net pancake,Savory,bread,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Roti_jala | https://en.wikipedia.org/wiki/Malay_cuisine
 138,sambal-hitam-pahang,Sambal hitam,,Pahang black sambal,Savory,cured,Pahang · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Sambal | https://en.wikipedia.org/wiki/Pahang#Cuisine
 139,sambal-petai,Sambal petai,,Stink beans in sambal,Savory,fried,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Sambal
@@ -174,19 +174,19 @@
 173,yee-sang,Yee sang,,Prosperity toss raw fish salad,Savory,salad,Nationwide,,0,https://en.wikipedia.org/wiki/Yusheng | https://en.wikipedia.org/wiki/Seremban#Cuisine
 174,ipoh-salt-baked-chicken,Yim guk gai,,Ipoh salt-baked chicken,Savory,grilled,Perak · Northern Peninsula,,0,https://en.wikipedia.org/wiki/Ipoh_cuisine
 175,wantan-mee,云吞面 (Wantan mee),,Wonton egg noodles with char siu,Savory,noodles,Nationwide,traditionally pork,1,https://www.timeout.com/kuala-lumpur/restaurants/koon-kee-wantan-mee | https://www.malaymail.com/news/eat/drink/2014/09/21/springy-and-delicious-5-under-the-radar-wantan-mee-places-in-kl-and-klang/747857
-176,kai-si-hor-fun,怡保鸡丝河粉 (Kai si hor fun),,Ipoh shredded chicken rice noodles,Savory,noodle-soup,Perak · Northern Peninsula,,1,https://www.freemalaysiatoday.com/category/leisure/food/2021/05/19/ipoh-kai-si-hor-fun-lip-smacking-down-to-the-last-drop | https://en.wikipedia.org/wiki/Bean_sprouts_chicken
+176,kai-si-hor-fun,怡保鸡丝河粉 (Kai si hor fun),,Ipoh shredded chicken rice noodles,Savory,noodle-soup,Perak · Northern Peninsula,,2,https://www.freemalaysiatoday.com/category/leisure/food/2021/05/19/ipoh-kai-si-hor-fun-lip-smacking-down-to-the-last-drop | https://en.wikipedia.org/wiki/Bean_sprouts_chicken
 177,pan-mee,板面 (Pan mee),,Hakka flat noodle soup,Savory,noodle-soup,Kuala Lumpur · Central Peninsula,,1,https://en.wikipedia.org/wiki/Banmian | https://www.freemalaysiatoday.com/category/nation/2020/08/12/pan-mee-simple-hakka-fare-that-still-packs-a-punch
-178,chee-cheong-fun,猪肠粉 (Chee cheong fun),,Steamed rice noodle rolls,Savory,rolls,Nationwide,,1,https://en.wikipedia.org/wiki/Rice_noodle_roll | https://www.timeout.com/kuala-lumpur/restaurants/guide-to-chee-cheong-fun
-179,claypot-chicken-rice,瓦煲鸡饭 (Claypot chicken rice),,Claypot chicken rice,Savory,rice,Kuala Lumpur · Central Peninsula,traditionally pork,0,https://guide.michelin.com/my/en/kuala-lumpur-region/kuala-lumpur/restaurant/jalan-ipoh-claypot-chicken-rice | https://guide.michelin.com/my/en/article/dining-out/heun-kee-claypot-chicken-rice-kuala-lumpur-malaysia-bib-gourmand
+178,chee-cheong-fun,猪肠粉 (Chee cheong fun),,Steamed rice noodle rolls,Savory,rolls,Nationwide,,2,https://en.wikipedia.org/wiki/Rice_noodle_roll | https://www.timeout.com/kuala-lumpur/restaurants/guide-to-chee-cheong-fun
+179,claypot-chicken-rice,瓦煲鸡饭 (Claypot chicken rice),,Claypot chicken rice,Savory,rice,Kuala Lumpur · Central Peninsula,traditionally pork,1,https://guide.michelin.com/my/en/kuala-lumpur-region/kuala-lumpur/restaurant/jalan-ipoh-claypot-chicken-rice | https://guide.michelin.com/my/en/article/dining-out/heun-kee-claypot-chicken-rice-kuala-lumpur-malaysia-bib-gourmand
 180,bak-kut-teh,肉骨茶 (Bak kut teh),,Pork rib herbal soup,Savory,soup,Selangor · Central Peninsula,traditionally pork,4,https://en.wikipedia.org/wiki/Bak_kut_teh | https://eresources.nlb.gov.sg/infopedia/articles/SIP_1800_2011-03-18.html
-181,ipoh-bean-sprout-chicken,芽菜鸡 (Nga choy kai),,Ipoh bean sprouts chicken,Savory,rice,Perak · Northern Peninsula,,0,https://en.wikipedia.org/wiki/Bean_sprouts_chicken | https://www.malaymail.com/news/life/2025/07/14/the-secret-behind-ipohs-famous-taugeh-limestone-water-and-a-meticulous-towkay/183927
-182,yong-tau-foo,酿豆腐 (Yong tau foo),,Stuffed tofu and vegetables,Savory,soup,Kuala Lumpur · Central Peninsula,,1,https://en.wikipedia.org/wiki/Yong_tau_foo | https://guide.michelin.com/my/en/article/features/what-is-yong-tau-foo
+181,ipoh-bean-sprout-chicken,芽菜鸡 (Nga choy kai),,Ipoh bean sprouts chicken,Savory,rice,Perak · Northern Peninsula,,2,https://en.wikipedia.org/wiki/Bean_sprouts_chicken | https://www.malaymail.com/news/life/2025/07/14/the-secret-behind-ipohs-famous-taugeh-limestone-water-and-a-meticulous-towkay/183927
+182,yong-tau-foo,酿豆腐 (Yong tau foo),,Stuffed tofu and vegetables,Savory,soup,Kuala Lumpur · Central Peninsula,,2,https://en.wikipedia.org/wiki/Yong_tau_foo | https://guide.michelin.com/my/en/article/features/what-is-yong-tau-foo
 183,ais-kacang,Ais kacang,,Shaved ice with red beans,Sweet,dessert,Nationwide,usually halal,2,https://en.wikipedia.org/wiki/Ais_kacang
 184,bubur-cha-cha,Bubur cha cha,,Coconut milk dessert soup,Sweet,dessert,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Bubur_cha_cha | https://en.wikipedia.org/wiki/Malaysian_cuisine
 185,bubur-kacang-hijau,Bubur kacang hijau,,Mung bean sweet porridge,Sweet,dessert,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Bubur_kacang_hijau | https://en.wikipedia.org/wiki/Malaysian_cuisine
 186,bubur-pulut-hitam,Bubur pulut hitam,,Black glutinous rice porridge,Sweet,dessert,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Malaysian_cuisine
 187,cek-mek-molek,Cek mek molek,,Sweet potato fritter,Sweet,fried,Kelantan · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Malaysian_cuisine
-188,cendol,Cendol,,Pandan jelly with coconut milk and palm sugar,Sweet,dessert,Melaka · Southern Peninsula,usually halal,1,https://en.wikipedia.org/wiki/Cendol | https://www.saveur.com/malaysia-cendol-shaved-ice-dessert
+188,cendol,Cendol,,Pandan jelly with coconut milk and palm sugar,Sweet,dessert,Melaka · Southern Peninsula,usually halal,2,https://en.wikipedia.org/wiki/Cendol | https://www.saveur.com/malaysia-cendol-shaved-ice-dessert
 189,dodol,Dodol,,Coconut palm-sugar toffee,Sweet,confection,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Dodol | https://en.wikipedia.org/wiki/Malaysian_cuisine
 190,hinompuka,Hinompuka,,Kadazan sticky rice cake,Sweet,dessert,Sabah · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Hinompuka | https://en.wikipedia.org/wiki/Malaysian_cuisine
 191,kek-batik,Kek batik,,Marie biscuit chocolate cake,Sweet,dessert,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Batik_cake | https://en.wikipedia.org/wiki/Malaysian_cuisine
@@ -204,21 +204,21 @@
 203,ladoo,Ladoo,,Indian sweet balls,Sweet,confection,Nationwide,,0,https://en.wikipedia.org/wiki/Malaysian_cuisine | https://en.wikipedia.org/wiki/Laddu
 204,leng-chee-kang,Leng chee kang,,Lotus seed sweet soup,Sweet,dessert,Nationwide,,0,https://en.wikipedia.org/wiki/Malaysian_cuisine
 205,nanggiu,Nanggiu,,Sago jelly noodles in coconut milk,Sweet,dessert,Sabah · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Malaysian_cuisine
-206,onde-onde,Onde-onde,,Palm sugar glutinous rice balls,Sweet,confection,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Kuih | https://goingplaces.malaysiaairlines.com/5-malaysian-kuih-every-self-respecting-foodie-must-try/
+206,onde-onde,Onde-onde,,Palm sugar glutinous rice balls,Sweet,confection,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Kuih | https://goingplaces.malaysiaairlines.com/5-malaysian-kuih-every-self-respecting-foodie-must-try/
 207,payasam,Payasam,,South Indian sweet pudding,Sweet,dessert,Nationwide,,0,https://en.wikipedia.org/wiki/Malaysian_cuisine | https://en.wikipedia.org/wiki/Kheer
 208,pengat-pisang,Pengat pisang,,Banana in palm-sugar coconut milk,Sweet,dessert,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Malaysian_cuisine
 209,puding-diraja,Puding diraja,,Royal pudding,Sweet,dessert,Pahang · East Coast,usually halal,0,https://en.wikipedia.org/wiki/Malaysian_cuisine | https://en.wikipedia.org/wiki/Puding_diraja
 210,pulut-inti,Pulut inti,,Glutinous rice with coconut topping,Sweet,dessert,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Kuih
 211,putu-mayam,Putu mayam,,String hoppers with coconut and jaggery,Sweet,dessert,Nationwide,,0,https://en.wikipedia.org/wiki/Idiyappam | https://en.wikipedia.org/wiki/Malaysian_cuisine
 212,putu-piring,Putu piring,,Steamed palm-sugar rice cake,Sweet,dessert,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Putu_piring | https://en.wikipedia.org/wiki/Kuih
-213,kaya-toast,Roti bakar kaya,,Kaya toast with soft-boiled eggs,Sweet,bread,Nationwide,,2,https://en.wikipedia.org/wiki/Kaya_toast | https://www.saveur.com/malaysia-kopitiam-coffee-shop-breakfast/
+213,kaya-toast,Roti bakar kaya,,Kaya toast with soft-boiled eggs,Sweet,bread,Nationwide,,3,https://en.wikipedia.org/wiki/Kaya_toast | https://www.saveur.com/malaysia-kopitiam-coffee-shop-breakfast/
 214,roti-tisu,Roti tisu,,Paper-thin crispy flatbread,Sweet,bread,Nationwide,,0,https://en.wikipedia.org/wiki/Roti_tissue | https://en.wikipedia.org/wiki/Malaysian_cuisine
 215,sago-gula-melaka,Sago gula melaka,,Sago pudding with palm sugar,Sweet,dessert,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Sago_pudding | https://en.wikipedia.org/wiki/Malaysian_cuisine
 216,tau-fu-fa,Tau fu fa,,Silken tofu pudding,Sweet,dessert,Nationwide,,0,https://en.wikipedia.org/wiki/Douhua | https://en.wikipedia.org/wiki/Malaysian_cuisine
 217,ufo-tart,UFO tart,,Sandakan custard-meringue tart,Sweet,dessert,Sabah · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Sabahan_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
 218,wajik,Wajik,,Palm-sugar glutinous rice,Sweet,confection,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Wajik | https://en.wikipedia.org/wiki/Kuih
 219,amplang,Amplang,,Mackerel fish crackers,Snack,fried,Sabah · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Amplang | https://en.wikipedia.org/wiki/Sabahan_cuisine
-220,apam-balik,Apam balik,,Peanut turnover pancake,Snack,dessert,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Apam_balik
+220,apam-balik,Apam balik,,Peanut turnover pancake,Snack,dessert,Nationwide,usually halal,2,https://en.wikipedia.org/wiki/Apam_balik
 221,bakkwa,Bak kwa,,Barbecued meat jerky,Snack,cured,Nationwide,traditionally pork,0,https://en.wikipedia.org/wiki/Bakkwa | https://en.wikipedia.org/wiki/Malaysian_cuisine
 222,cucur-udang,Cucur udang,,Prawn fritters,Snack,fried,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Malaysian_cuisine
 223,ham-chim-peng,Ham chim peng,,Fried five-spice dough pancake,Snack,fried,Nationwide,,0,https://en.wikipedia.org/wiki/Ham_chim_peng | https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine
@@ -237,7 +237,7 @@
 236,lor-bak,Lor bak,,Five-spice pork rolls,Snack,fried,Penang · Northern Peninsula,traditionally pork,0,https://en.wikipedia.org/wiki/Ngo_hiang | https://en.wikipedia.org/wiki/Penang_cuisine
 237,murukku,Murukku,,Crunchy lentil-rice spirals,Snack,fried,Nationwide,,0,https://en.wikipedia.org/wiki/Murukku | https://en.wikipedia.org/wiki/Malaysian_cuisine
 238,otak-otak,Otak-otak,,Grilled spiced fish cake in leaf,Snack,grilled,Johor · Southern Peninsula,usually halal,2,https://en.wikipedia.org/wiki/Otak-otak | https://www.therakyatpost.com/taste/2022/07/01/otak-otak-muar-is-not-the-only-otak-otak-in-malaysia-heres-a-list-of-others/
-239,pisang-goreng,Pisang goreng,,Banana fritters,Snack,fried,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Banana_fritter | https://www.thestar.com.my/food/food-news/2025/06/05/going-bananas-for-golden-bites
+239,pisang-goreng,Pisang goreng,,Banana fritters,Snack,fried,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Banana_fritter | https://www.thestar.com.my/food/food-news/2025/06/05/going-bananas-for-golden-bites
 240,pulut-panggang,Pulut panggang,,Grilled stuffed glutinous rice,Snack,grilled,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Malaysian_cuisine
 241,rempeyek,Rempeyek,,Crispy peanut cracker,Snack,fried,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Rempeyek | https://en.wikipedia.org/wiki/Malaysian_cuisine
 242,penang-rojak,Rojak,,Fruit salad with prawn-paste sauce,Snack,salad,Penang · Northern Peninsula,,0,https://www.malaymail.com/news/eat-drink/2014/05/18/will-the-real-penang-rojak-please-stand-up/670777 | https://penang-traveltips.com/rojak.htm
@@ -248,7 +248,7 @@
 247,tebaloi,Tebaloi,,Melanau sago biscuit,Snack,confection,Sarawak · East Malaysia (Borneo),usually halal,0,https://en.wikipedia.org/wiki/Sarawakian_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine
 248,vadai,Vadai,,Lentil fritter,Snack,fried,Nationwide,,0,https://en.wikipedia.org/wiki/Vada_(food) | https://en.wikipedia.org/wiki/Malaysian_cuisine
 249,yau-char-kway,Yau char kway,,Chinese fried dough sticks,Snack,fried,Nationwide,,0,https://en.wikipedia.org/wiki/Youtiao | https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine
-250,popiah,薄饼 (Popiah),,Fresh spring roll,Snack,rolls,Nationwide,,0,https://en.wikipedia.org/wiki/Popiah | https://www.malaymail.com/news/eat-drink/2014/11/30/spring-roll-we-call-it-poh-piah-in-penang/792609
+250,popiah,薄饼 (Popiah),,Fresh spring roll,Snack,rolls,Nationwide,,1,https://en.wikipedia.org/wiki/Popiah | https://www.malaymail.com/news/eat-drink/2014/11/30/spring-roll-we-call-it-poh-piah-in-penang/792609
 251,air-mata-kucing,Air mata kucing,,Longan and monk fruit drink,Drinks,tea,Kuala Lumpur · Central Peninsula,usually halal,1,https://www.timeout.com/kuala-lumpur/restaurants/petaling-street-air-mata-kucing | https://www.timeout.com/kuala-lumpur/restaurants/the-best-malaysian-drinks-in-kl
 252,ipoh-white-coffee,Ipoh white coffee (怡保白咖啡),,Ipoh white coffee,Drinks,coffee,Perak · Northern Peninsula,usually halal,0,https://en.wikipedia.org/wiki/Ipoh_white_coffee | https://www.thestar.com.my/lifestyle/living/2024/05/05/the-secret-of-ipoh-white-coffee-listed-as-one-of-the-world039s-best-coffee-drinks
 253,kopi,Kopi,,Malaysian kopitiam coffee,Drinks,coffee,Nationwide,usually halal,2,https://en.wikipedia.org/wiki/Kopi_(drink) | https://en.wikipedia.org/wiki/Kopitiam
@@ -257,9 +257,9 @@
 256,kopi-tenom,Kopi Tenom,,Tenom coffee,Drinks,coffee,Sabah · East Malaysia (Borneo),usually halal,0,https://en.wikipedia.org/wiki/Kopi_(drink) | https://en.wikipedia.org/wiki/Sabahan_cuisine
 257,milo-dinosaur,Milo dinosaur,,Iced Milo topped with Milo powder,Drinks,dessert,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Milo_dinosaur | https://www.iias.asia/the-newsletter/article/milo-dinosaur-life-and-times-southeast-asian-national-beverage
 258,sirap-bandung,Sirap bandung,,Rose syrup milk,Drinks,dessert,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Bandung_(drink)
-259,teh-c-peng-special,Teh C peng special,,Sarawak three-layer iced tea,Drinks,tea,Sarawak · East Malaysia (Borneo),usually halal,0,https://sarawaktourism.com/blog/sarawaks-famous-3-layer-tea-for-iftar
+259,teh-c-peng-special,Teh C peng special,,Sarawak three-layer iced tea,Drinks,tea,Sarawak · East Malaysia (Borneo),usually halal,1,https://sarawaktourism.com/blog/sarawaks-famous-3-layer-tea-for-iftar
 260,teh-halia,Teh halia,,Ginger milk tea,Drinks,tea,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Ginger_tea | https://en.wikipedia.org/wiki/Teh_tarik
 261,teh-madras,Teh madras,,Layered milk tea,Drinks,tea,Sabah · East Malaysia (Borneo),usually halal,0,https://en.wikipedia.org/wiki/Teh_tarik | https://en.wikipedia.org/wiki/Malaysian_Indian_cuisine
 262,teh-o,Teh O,,Black tea (sweetened),Drinks,tea,Nationwide,usually halal,0,https://en.wikipedia.org/wiki/Teh_tarik
-263,teh-tarik,Teh tarik,,Pulled milk tea,Drinks,tea,Nationwide,usually halal,1,https://en.wikipedia.org/wiki/Teh_tarik | https://www.arabnews.com/node/2588529
+263,teh-tarik,Teh tarik,,Pulled milk tea,Drinks,tea,Nationwide,usually halal,2,https://en.wikipedia.org/wiki/Teh_tarik | https://www.arabnews.com/node/2588529
 264,white-lady,White Lady,,Kuching mango-milk ice drink,Drinks,dessert,Sarawak · East Malaysia (Borneo),,0,https://en.wikipedia.org/wiki/Sarawakian_cuisine | https://en.wikipedia.org/wiki/Malaysian_cuisine

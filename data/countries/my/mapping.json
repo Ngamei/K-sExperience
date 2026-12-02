@@ -16,6 +16,18 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "hainanese-chicken-rice",
+      "restaurantId": "kl-nam-heong-chicken-rice",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Hainanese chicken rice shop founded in 1938 as a Hainanese kopitiam; listed by Time Out and the MICHELIN Guide",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/nam-heong-chicken-rice"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "air-mata-kucing",
       "restaurantId": "kl-petaling-street-air-mata-kucing",
       "status": "source-listed",
@@ -108,6 +120,30 @@
         "type": "published-source",
         "note": "Time Out calls this fried kuay teow stall the best in Brickfields; open Mon-Sat 11.30am-5.30pm",
         "url": "https://www.timeout.com/kuala-lumpur/restaurants/best-fried-kuay-teow"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "char-kway-teow",
+      "restaurantId": "kl-kedai-kopi-yuyi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: char kuey teow topped with a fried egg, 'a tad wetter and sweeter than your run-of-the-mill version'",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/kedai-kopi-yuyi"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "char-kway-teow",
+      "restaurantId": "kl-penang-famous-fried-koay-teow-lot-10-hutong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out lists the Penang-style fried koay teow stall in Lot 10 Hutong",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/penang-famous-fried-koay-teow-lot-10-hutong"
       },
       "lastVerified": "2026-12-02"
     },
@@ -268,6 +304,18 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "cendol",
+      "restaurantId": "kl-cendol-sulaiman",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out lists Sulaiman's cendol stall in front of Restoran MSS Maju off Jalan Pudu",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/cendol-sulaiman"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "satay",
       "restaurantId": "kl-satay-capitol-1951-warisan",
       "status": "source-listed",
@@ -300,6 +348,30 @@
         "type": "published-source",
         "note": "Listed among places for tender satay in KL & Selangor at Lorong Kiri 20, Kampung Datuk Keramat",
         "url": "https://says.com/my/makan/best-satay-stalls"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "sarawak-laksa",
+      "restaurantId": "kl-restoran-dapur-sarawak",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "KL Foodie lists it among the 10 best Sarawak laksa spots in KL & PJ",
+        "url": "https://klfoodie.com/10-best-sarawak-laksa-spots-in-kl-pj"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kolo-mee",
+      "restaurantId": "kl-restoran-dapur-sarawak",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Seth Lui: 'Restoran Dapur Sarawak: Muslim-friendly kolo mee done right, funky laksa Sarawak & authentic local snacks'",
+        "url": "https://sethlui.com/restoran-dapur-sarawak-malaysia/"
       },
       "lastVerified": "2026-12-02"
     },
@@ -376,6 +448,18 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "curry-laksa",
+      "restaurantId": "kl-madras-lane-curry-mee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Newswav: 'the iconic destination for curry laksa in the heart of Kuala Lumpur'",
+        "url": "https://newswav.com/article/where-to-get-the-best-curry-laksa-in-kl-and-pj-today-A2508_e5NNyq"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "kai-si-hor-fun",
       "restaurantId": "kl-guang-ji-ho-fun-chicken-rice",
       "status": "source-listed",
@@ -412,6 +496,30 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "hainanese-chicken-rice",
+      "restaurantId": "kl-nasi-ayam-hainan-chee-meng-jalan-kelang-lama",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: serving Hainanese chicken rice on Old Klang Road since 1965, using local chicken",
+        "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/nasi-ayam-hainan-chee-meng-jalan-kelang-lama"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "claypot-chicken-rice",
+      "restaurantId": "kl-jalan-ipoh-claypot-chicken-rice",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin: for over 30 years this stall has sold chicken rice cooked to order over charcoal in claypots, with Cantonese sausage",
+        "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/jalan-ipoh-claypot-chicken-rice"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "bak-kut-teh",
       "restaurantId": "kl-hing-kee-bakuteh-jalan-kepong",
       "status": "source-listed",
@@ -432,6 +540,18 @@
         "type": "published-source",
         "note": "Menu listing describes its ayam pongteh: chicken and potatoes braised in fermented soybean paste",
         "url": "https://www.myfunnow.com/en/products/3676246127883"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "chee-cheong-fun",
+      "restaurantId": "kl-pudu-wai-sek-kai-curry-chee-cheong-fun-stall",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out Pudu round-up: favourite chee cheong fun 'drenched in a pleasingly piquant and velvety curry'",
+        "url": "https://timeout.com/kuala-lumpur/restaurants-and-cafes/pudu-curry-chee-cheong-fun-stall"
       },
       "lastVerified": "2026-12-02"
     },
@@ -468,6 +588,42 @@
         "type": "published-source",
         "note": "Malay Mail: '...and a unique curry chee cheong fun'",
         "url": "https://www.malaymail.com/amp/news/eat-drink/2023/08/11/pudus-restoran-yap-hup-kee-still-serves-some-of-the-best-hakka-style-yong-tau-fu-and-a-unique-curry-chee-cheong-fun/84641"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "yong-tau-foo",
+      "restaurantId": "kl-ah-huat-yong-tau-foo",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (2024): Kepong's Ah Huat Yong Tau Foo is 'the place to go for freshly made yong tau foo'",
+        "url": "https://www.malaymail.com/news/eat-drink/2024/09/20/kepongs-ah-huat-yong-tau-foo-is-the-place-to-go-for-freshly-made-yong-tau-foo-enhanced-with-chillies-pickled-mustard-bacon-and-more/150996"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "popiah",
+      "restaurantId": "kl-sisters-crispy-popiah-icc-pudu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Crispy popiah stall that moved with Imbi Market to ICC Pudu",
+        "url": "https://www.burpple.com/f/dfGWruxY"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kaya-toast",
+      "restaurantId": "kl-ah-weng-koh-hainan-tea-icc-pudu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Signature Kaya Butter Toast (RM2.40) paired with its Hainan tea",
+        "url": "https://www.burpple.com/dishes/1055608/signature-kaya-butter-toast"
       },
       "lastVerified": "2026-12-02"
     },
@@ -516,6 +672,42 @@
         "type": "published-source",
         "note": "Malay Mail: also offers 'the typical nasi campur dishes'",
         "url": "https://www.malaymail.com/news/eat/drink/2017/09/18/fine-local-fare-around-kampung-baru-lrt-station/1467289"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "nasi-kerabu",
+      "restaurantId": "kl-kelantan-delights-sooka-sentral",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Edge review of Kelantan Delights: menu consists of Kelantan staples - nasi dagang, nasi kerabu, ayam percik, laksam",
+        "url": "https://theedgemalaysia.com/article/assam-garam-cooked-delights"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "nasi-dagang",
+      "restaurantId": "kl-kelantan-delights-sooka-sentral",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same review lists nasi dagang among its staples",
+        "url": "https://theedgemalaysia.com/article/assam-garam-cooked-delights"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "ayam-percik",
+      "restaurantId": "kl-kelantan-delights-sooka-sentral",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same review lists ayam percik among its staples",
+        "url": "https://theedgemalaysia.com/article/assam-garam-cooked-delights"
       },
       "lastVerified": "2026-12-02"
     },
@@ -592,6 +784,30 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "roti-canai",
+      "restaurantId": "kl-mansion-tea-stall-al-amna",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Known for the Roti Banjir Special - roti canai topped with curry, dhal, sambal and two half-boiled eggs",
+        "url": "https://sethlui.com/mansion-tea-stall-malaysia/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "teh-tarik",
+      "restaurantId": "kl-mansion-tea-stall-al-amna",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: famed for roti sardin and perfectly foamed teh tarik; 24-hour spot",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/mansion-tea-stall"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "mee-goreng-mamak",
       "restaurantId": "kl-restoran-mahbub",
       "status": "source-listed",
@@ -640,6 +856,30 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "apam-balik",
+      "restaurantId": "kl-ah-loh-apam-balik-jalan-hang-lekir",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: apam balik stall in front of Koon Kee Wantan Mee, open daily 1pm-9pm",
+        "url": "https://timeout.com/kuala-lumpur/restaurants/jalan-hang-lekir-stall"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pisang-goreng",
+      "restaurantId": "kl-uncle-chiam-s-pisang-goreng",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "FMT (2023): 'Brickfields' go-to pisang goreng spot still hot 40 years on'",
+        "url": "https://www.freemalaysiatoday.com/category/2023/07/21/brickfields-go-to-pisang-goreng-spot-still-hot-40-years-on/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "keropok-lekor",
       "restaurantId": "kl-jalan-mayang-keropok-lekor-food-truck",
       "status": "source-listed",
@@ -672,6 +912,18 @@
         "type": "published-source",
         "note": "FMT (2020): 'Mat Teh Ikan Bakar is sizzling for grilled seafood'",
         "url": "https://fmtv5.freemalaysiatoday.com/category/leisure/2020/03/10/mat-teh-ikan-bakar-is-sizzling-for-grilled-seafood"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "ikan-bakar",
+      "restaurantId": "kl-fatimah-corner-lorong-ceylon",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (Dec 2025): 'drop by Lorong Ceylon's Fatimah Corner for perfectly cooked ikan bakar for lunch'",
+        "url": "https://www.malaymail.com/news/eat-drink/2025/12/26/when-in-the-city-centre-drop-by-lorong-ceylons-fatimah-corner-for-perfectly-cooked-ikan-bakar-for-lunch/203243"
       },
       "lastVerified": "2026-12-02"
     },
@@ -712,6 +964,42 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "penang-asam-laksa",
+      "restaurantId": "kl-aik-prawn-mee-asam-laksa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Newswav round-up of the best asam laksa in KL and Selangor lists Aik Prawn Mee & Asam Laksa",
+        "url": "https://newswav.com/article/the-best-asam-laksa-in-kl-and-selangor-to-slurp-and-savour-A2510_nbdPGZ"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "penang-hokkien-mee",
+      "restaurantId": "kl-aik-prawn-mee-asam-laksa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Shop name and listing: prawn mee (Penang-style Hokkien mee) alongside asam laksa",
+        "url": "https://newswav.com/article/the-best-asam-laksa-in-kl-and-selangor-to-slurp-and-savour-A2510_nbdPGZ"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "penang-hokkien-mee",
+      "restaurantId": "kl-restoran-red-leaf-penang-prawn-mee-stall",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (2017): 'Seek out this hidden prawn mee stall in Pudu' - Penang-style prawn mee from the same spot for about 30 years",
+        "url": "https://www.malaymail.com/news/eat-drink/2017/11/05/seek-out-this-hidden-prawn-mee-stall-in-pudu/1502351"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "penang-hokkien-mee",
       "restaurantId": "kl-soon-lee-prawn-mee",
       "status": "source-listed",
@@ -748,6 +1036,54 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "kolo-mee",
+      "restaurantId": "kl-lin-li-xiang-cheras-business-centre",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "East Malaysian food round-up: serves kolo mee, Sarawak laksa, tomato mee, Foo Chow fried noodles and three-layer tea",
+        "url": "https://says.com/my/makan/where-to-find-east-malaysian-food-in-klang-valley"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "sarawak-laksa",
+      "restaurantId": "kl-lin-li-xiang-cheras-business-centre",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same round-up lists Sarawak laksa",
+        "url": "https://says.com/my/makan/where-to-find-east-malaysian-food-in-klang-valley"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "teh-c-peng-special",
+      "restaurantId": "kl-lin-li-xiang-cheras-business-centre",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same round-up lists Sarawak-style three-layer tea",
+        "url": "https://says.com/my/makan/where-to-find-east-malaysian-food-in-klang-valley"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "onde-onde",
+      "restaurantId": "kl-cute-cute-angku",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (2017): kuih stall selling onde-onde at RM1 for three pieces alongside its angku",
+        "url": "https://www.malaymail.com/amp/news/eat/drink/2017/04/09/get-your-kuih-angku-fix-at-cute-cute-angku/1351107"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "laksa-johor",
       "restaurantId": "kl-wannah-s-ttdi",
       "status": "source-listed",
@@ -768,6 +1104,90 @@
         "type": "published-source",
         "note": "FMT (2022): 'Lontong darat and laksa Johor at this Bukit Damansara bungalow'",
         "url": "https://www.freemalaysiatoday.com/category/2022/06/11/lontong-darat-and-laksa-johor-at-this-bukit-damansara-bungalow"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "laksa-johor",
+      "restaurantId": "kl-katie-s-stove",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: serves Johor laksa made with ikan parang",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/katies-stove"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "masak-lemak-cili-api",
+      "restaurantId": "kl-lado-podeh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (2024): Malay restaurant emphasising Negeri Sembilan classics 'like masak lemak cili api and daging salai'",
+        "url": "https://www.malaymail.com/news/eat-drink/2024/03/10/find-an-outstanding-daging-salai-masak-lemak-and-more-nogori-classics-at-bukit-jalils-lado-podeh/122558"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "mee-rebus",
+      "restaurantId": "kl-rosli-mee-rebus",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out lists Rosli Mee Rebus at the Lorong Bunus food court off Jalan Masjid India; The Star: 'Tasty mee rebus served at stall near Masjid India'",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/rosli-mee-rebus"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "ipoh-bean-sprout-chicken",
+      "restaurantId": "kl-restoran-san-hong-hong-chicken-rice-shop",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (2024): 'For satisfying Ipoh-style poached chicken and bean sprouts, head over to Restoran San Hong Hong Chicken Rice Shop in Desa Aman Puri'",
+        "url": "https://www.malaymail.com/news/eat-drink/2024/04/11/for-satisfying-ipoh-style-poached-chicken-and-bean-sprouts-head-over-to-restoran-san-hong-hong-chicken-rice-shop-in-desa-aman-puri/128334"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "ipoh-bean-sprout-chicken",
+      "restaurantId": "kl-restoran-ipoh-delicious",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (2025): 'For a faithful taste of Ipoh kai si hor fun, poached chicken and bean sprouts, head to Restoran Ipoh Delicious in Setapak'; bean sprouts RM7",
+        "url": "https://www.malaymail.com/news/eat-drink/2025/07/13/for-a-faithful-taste-of-ipoh-kai-si-hor-fun-poached-chicken-and-bean-sprouts-head-to-restoran-ipoh-delicious-in-setapak/183757"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kai-si-hor-fun",
+      "restaurantId": "kl-restoran-ipoh-delicious",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same Malay Mail review covers its Ipoh kai si hor fun",
+        "url": "https://www.malaymail.com/news/eat-drink/2025/07/13/for-a-faithful-taste-of-ipoh-kai-si-hor-fun-poached-chicken-and-bean-sprouts-head-to-restoran-ipoh-delicious-in-setapak/183757"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pasembur",
+      "restaurantId": "kl-hussain-pasembur-king-kl-outlet",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Seth Lui: Penang's famous Indian rojak (pasembur) stall opens its first KL cafe-concept outlet in Cheras",
+        "url": "https://sethlui.com/hussain-pasembur-king-kl-malaysia-dec-2023/"
       },
       "lastVerified": "2026-12-02"
     },

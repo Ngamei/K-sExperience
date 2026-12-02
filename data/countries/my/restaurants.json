@@ -38,6 +38,43 @@
       "venueType": "eatery"
     },
     {
+      "id": "kl-nam-heong-chicken-rice",
+      "name": "Nam Heong Chicken Rice",
+      "isSample": false,
+      "address": "56 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+      "neighbourhood": "Chinatown / Petaling Street",
+      "coordinates": [
+        101.6986475,
+        3.1442146
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nam%20Heong%20Chicken%20Rice%2C%2056%20Jalan%20Sultan%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/nam-heong-chicken-rice",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/nam-heong-chicken-rice",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/318479147",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery",
+      "highlights": [
+        "Listed in the MICHELIN Guide Kuala Lumpur",
+        "Founded 1938"
+      ]
+    },
+    {
       "id": "kl-petaling-street-air-mata-kucing",
       "name": "Petaling Street Air Mata Kucing",
       "isSample": false,
@@ -146,10 +183,10 @@
       "address": "1 Jalan Semarak, 54000 Kuala Lumpur",
       "neighbourhood": "Jalan Semarak / Kampung Datuk Keramat",
       "coordinates": [
-        101.7152553,
-        3.1683324
+        101.7266511,
+        3.1944785
       ],
-      "coordinatePrecision": "exact",
+      "coordinatePrecision": "building",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Valentine%20Roti%2C%201%20Jalan%20Semarak%2C%2054000%20Kuala%20Lumpur",
       "deliveryLinks": [],
       "sources": [
@@ -170,7 +207,7 @@
         },
         {
           "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/node/5570831921",
+          "url": "https://www.openstreetmap.org/way/1497355328",
           "accessed": "2026-12-02"
         }
       ],
@@ -187,7 +224,7 @@
         101.7134365,
         3.1438028
       ],
-      "coordinatePrecision": "building",
+      "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sun%20Fong%20Bak%20Kut%20Teh%2C%2037%20Medan%20Imbi%2C%20Imbi%2C%2055100%20Kuala%20Lumpur",
       "deliveryLinks": [],
       "sources": [
@@ -268,6 +305,62 @@
       ],
       "lastVerified": "2026-12-02",
       "venueType": "street-stall"
+    },
+    {
+      "id": "kl-kedai-kopi-yuyi",
+      "name": "Kedai Kopi Yuyi",
+      "isSample": false,
+      "address": "Jalan Brunei, off Jalan Pudu, 55100 Kuala Lumpur",
+      "neighbourhood": "Pudu",
+      "coordinates": [
+        101.7133202,
+        3.1388292
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kedai%20Kopi%20Yuyi%2C%20Jalan%20Brunei%2C%20off%20Jalan%20Pudu%2C%2055100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/kedai-kopi-yuyi",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1116161236",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-penang-famous-fried-koay-teow-lot-10-hutong",
+      "name": "Penang Famous Fried Koay Teow (Lot 10 Hutong)",
+      "isSample": false,
+      "address": "Lower Ground Floor, Lot 10 Shopping Centre, 50 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+      "neighbourhood": "Bukit Bintang",
+      "coordinates": [
+        101.7013095,
+        3.1593343
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Penang%20Famous%20Fried%20Koay%20Teow%20%28Lot%2010%20Hutong%29%2C%20Lower%20Ground%20Floor%2C%20Lot%2010%20Shopping%20Centre%2C%2050%20Jalan%20Sultan%20Ismail%2C%2050250%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/penang-famous-fried-koay-teow-lot-10-hutong",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/5426265524",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "food-court"
     },
     {
       "id": "kl-restoran-mun-wah",
@@ -419,10 +512,10 @@
       "address": "375 Jalan Tuanku Abdul Rahman, 50100 Kuala Lumpur",
       "neighbourhood": "Chow Kit / Jalan TAR",
       "coordinates": [
-        101.6961912,
-        3.1527239
+        101.6980392,
+        3.1617921
       ],
-      "coordinatePrecision": "exact",
+      "coordinatePrecision": "building",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Kandar%20Ibramsha%2C%20375%20Jalan%20Tuanku%20Abdul%20Rahman%2C%2050100%20Kuala%20Lumpur",
       "deliveryLinks": [],
       "sources": [
@@ -433,7 +526,7 @@
         },
         {
           "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/node/10683313894",
+          "url": "https://www.openstreetmap.org/way/1152723725",
           "accessed": "2026-12-02"
         }
       ],
@@ -585,6 +678,34 @@
       "venueType": "street-stall"
     },
     {
+      "id": "kl-cendol-sulaiman",
+      "name": "Cendol Sulaiman",
+      "isSample": false,
+      "address": "In front of Restoran MSS Maju, off Jalan Pudu, 55100 Kuala Lumpur",
+      "neighbourhood": "Pudu",
+      "coordinates": [
+        101.7017784,
+        3.1460212
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cendol%20Sulaiman%2C%20In%20front%20of%20Restoran%20MSS%20Maju%2C%20off%20Jalan%20Pudu%2C%2055100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/cendol-sulaiman",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/24581944",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall"
+    },
+    {
       "id": "kl-satay-capitol-1951-warisan",
       "name": "Satay Capitol 1951 Warisan",
       "isSample": false,
@@ -667,6 +788,39 @@
         {
           "title": "OpenStreetMap / Nominatim (coordinates)",
           "url": "https://www.openstreetmap.org/way/39922546",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-restoran-dapur-sarawak",
+      "name": "Restoran Dapur Sarawak",
+      "isSample": false,
+      "address": "19 Jalan Sarikei, off Jalan Pahang, 53000 Kuala Lumpur",
+      "neighbourhood": "Pekeliling / Jalan Pahang",
+      "coordinates": [
+        101.6993654,
+        3.1779768
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restoran%20Dapur%20Sarawak%2C%2019%20Jalan%20Sarikei%2C%20off%20Jalan%20Pahang%2C%2053000%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "klfoodie.com",
+          "url": "https://klfoodie.com/10-best-sarawak-laksa-spots-in-kl-pj",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "sethlui.com",
+          "url": "https://sethlui.com/restoran-dapur-sarawak-malaysia/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/27820830",
           "accessed": "2026-12-02"
         }
       ],
@@ -786,6 +940,39 @@
       "venueType": "street-stall"
     },
     {
+      "id": "kl-madras-lane-curry-mee",
+      "name": "Madras Lane Curry Mee",
+      "isSample": false,
+      "address": "69 Jalan Petaling (Madras Lane), City Centre, 50000 Kuala Lumpur",
+      "neighbourhood": "Chinatown / Petaling Street",
+      "coordinates": [
+        101.6977375,
+        3.1434705
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Madras%20Lane%20Curry%20Mee%2C%2069%20Jalan%20Petaling%20%28Madras%20Lane%29%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://timeout.com/kuala-lumpur/restaurants/madras-lane-petaling-street",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "newswav.com",
+          "url": "https://newswav.com/article/where-to-get-the-best-curry-laksa-in-kl-and-pj-today-A2508_e5NNyq",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/446256442",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "market-stall"
+    },
+    {
       "id": "kl-guang-ji-ho-fun-chicken-rice",
       "name": "Guang Ji Ho Fun & Chicken Rice",
       "isSample": false,
@@ -857,6 +1044,80 @@
       "venueType": "eatery",
       "highlights": [
         "MICHELIN Bib Gourmand (new in 2027 edition)"
+      ]
+    },
+    {
+      "id": "kl-nasi-ayam-hainan-chee-meng-jalan-kelang-lama",
+      "name": "Nasi Ayam Hainan Chee Meng (Jalan Kelang Lama)",
+      "isSample": false,
+      "address": "Sub Lot-A1, Batu 4 1/4, Jalan Kelang Lama, 58200 Kuala Lumpur",
+      "neighbourhood": "Old Klang Road",
+      "coordinates": [
+        101.6632733,
+        3.0830547
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Ayam%20Hainan%20Chee%20Meng%20%28Jalan%20Kelang%20Lama%29%2C%20Sub%20Lot-A1%2C%20Batu%204%201/4%2C%20Jalan%20Kelang%20Lama%2C%2058200%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/List_of_Michelin_Bib_Gourmand_restaurants_in_Malaysia",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/nasi-ayam-hainan-chee-meng-jalan-kelang-lama",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/782809985",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery",
+      "highlights": [
+        "MICHELIN Bib Gourmand (2023-2027)",
+        "Since 1965"
+      ]
+    },
+    {
+      "id": "kl-jalan-ipoh-claypot-chicken-rice",
+      "name": "Jalan Ipoh Claypot Chicken Rice",
+      "isSample": false,
+      "address": "Lot 1224, 7 Jalan Batu Ambar, Taman Kok Lian, 51200 Kuala Lumpur",
+      "neighbourhood": "Jalan Ipoh / Segambut",
+      "coordinates": [
+        101.6738368,
+        3.2025561
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jalan%20Ipoh%20Claypot%20Chicken%20Rice%2C%20Lot%201224%2C%207%20Jalan%20Batu%20Ambar%2C%20Taman%20Kok%20Lian%2C%2051200%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/List_of_Michelin_Bib_Gourmand_restaurants_in_Malaysia",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/jalan-ipoh-claypot-chicken-rice",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/773872010",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall",
+      "highlights": [
+        "MICHELIN Bib Gourmand (2024-2027)",
+        "Cash only"
       ]
     },
     {
@@ -940,6 +1201,39 @@
       ]
     },
     {
+      "id": "kl-pudu-wai-sek-kai-curry-chee-cheong-fun-stall",
+      "name": "Pudu Wai Sek Kai Curry Chee Cheong Fun Stall",
+      "isSample": false,
+      "address": "Wai Sek Kai, Jalan Sayur, off Jalan Pudu, 55100 Kuala Lumpur",
+      "neighbourhood": "Pudu",
+      "coordinates": [
+        101.7134732,
+        3.1354418
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pudu%20Wai%20Sek%20Kai%20Curry%20Chee%20Cheong%20Fun%20Stall%2C%20Wai%20Sek%20Kai%2C%20Jalan%20Sayur%2C%20off%20Jalan%20Pudu%2C%2055100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/food-and-drink/pudus-best-street-food",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://timeout.com/kuala-lumpur/restaurants-and-cafes/pudu-curry-chee-cheong-fun-stall",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/170067210",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall"
+    },
+    {
       "id": "kl-restoran-koon-kee-wan-tan-mee",
       "name": "Restoran Koon Kee Wan Tan Mee",
       "isSample": false,
@@ -1014,6 +1308,105 @@
       "venueType": "eatery"
     },
     {
+      "id": "kl-ah-huat-yong-tau-foo",
+      "name": "Ah Huat Yong Tau Foo",
+      "isSample": false,
+      "address": "22 Jalan Seri Bintang 4, Taman Sri Bintang, Kepong, 52100 Kuala Lumpur",
+      "neighbourhood": "Kepong",
+      "coordinates": [
+        101.6445401,
+        3.1856171
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ah%20Huat%20Yong%20Tau%20Foo%2C%2022%20Jalan%20Seri%20Bintang%204%2C%20Taman%20Sri%20Bintang%2C%20Kepong%2C%2052100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "malaymail.com",
+          "url": "https://www.malaymail.com/news/eat-drink/2024/09/20/kepongs-ah-huat-yong-tau-foo-is-the-place-to-go-for-freshly-made-yong-tau-foo-enhanced-with-chillies-pickled-mustard-bacon-and-more/150996",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/780551043",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-sisters-crispy-popiah-icc-pudu",
+      "name": "Sisters Crispy Popiah (ICC Pudu)",
+      "isSample": false,
+      "address": "ICC Pudu (Imbi Market), Jalan 1/77C, Pudu, 55100 Kuala Lumpur",
+      "neighbourhood": "Pudu / Imbi",
+      "coordinates": [
+        101.7143677,
+        3.1381261
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sisters%20Crispy%20Popiah%20%28ICC%20Pudu%29%2C%20ICC%20Pudu%20%28Imbi%20Market%29%2C%20Jalan%201/77C%2C%20Pudu%2C%2055100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/shopping/imbi-market",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "burpple.com",
+          "url": "https://www.burpple.com/f/dfGWruxY",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/5676874621",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "market-stall"
+    },
+    {
+      "id": "kl-ah-weng-koh-hainan-tea-icc-pudu",
+      "name": "Ah Weng Koh Hainan Tea (ICC Pudu)",
+      "isSample": false,
+      "address": "Lot G85, ICC Pudu, Jalan 1/77C, Pudu, 55100 Kuala Lumpur",
+      "neighbourhood": "Pudu / Imbi",
+      "coordinates": [
+        101.7143677,
+        3.1381261
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ah%20Weng%20Koh%20Hainan%20Tea%20%28ICC%20Pudu%29%2C%20Lot%20G85%2C%20ICC%20Pudu%2C%20Jalan%201/77C%2C%20Pudu%2C%2055100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/ah-weng-koh-kopitiam",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "bangsarbabe.com",
+          "url": "https://www.bangsarbabe.com/2018/11/ah-weng-koh-hainan-tea-icc-pudu.html",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "burpple.com",
+          "url": "https://www.burpple.com/dishes/1055608/signature-kaya-butter-toast",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/5676874621",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "market-stall"
+    },
+    {
       "id": "kl-fat-brother-satay-lok-lok",
       "name": "Fat Brother Satay Lok-Lok",
       "isSample": false,
@@ -1076,6 +1469,39 @@
       "highlights": [
         "Since 1989"
       ]
+    },
+    {
+      "id": "kl-kelantan-delights-sooka-sentral",
+      "name": "Kelantan Delights (Sooka Sentral)",
+      "isSample": false,
+      "address": "1-5, Level 1, Sooka Sentral, Jalan Stesen Sentral, 50470 Kuala Lumpur",
+      "neighbourhood": "KL Sentral / Brickfields",
+      "coordinates": [
+        101.6857595,
+        3.1352656
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kelantan%20Delights%20%28Sooka%20Sentral%29%2C%201-5%2C%20Level%201%2C%20Sooka%20Sentral%2C%20Jalan%20Stesen%20Sentral%2C%2050470%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/kelantan-delights-sooka-sentral",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "theedgemalaysia.com",
+          "url": "https://theedgemalaysia.com/article/assam-garam-cooked-delights",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/995503922",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant"
     },
     {
       "id": "kl-restoran-rebung-chef-ismail",
@@ -1192,6 +1618,47 @@
       "venueType": "eatery"
     },
     {
+      "id": "kl-mansion-tea-stall-al-amna",
+      "name": "Mansion Tea Stall (Al Amna)",
+      "isSample": false,
+      "address": "No. 2, Ground Floor, Selangor Mansion, Lorong Bunus Satu, off Jalan Masjid India, 50100 Kuala Lumpur",
+      "neighbourhood": "Masjid India",
+      "coordinates": [
+        101.6973225,
+        3.1518578
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mansion%20Tea%20Stall%20%28Al%20Amna%29%2C%20No.%202%2C%20Ground%20Floor%2C%20Selangor%20Mansion%2C%20Lorong%20Bunus%20Satu%2C%20off%20Jalan%20Masjid%20India%2C%2050100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "burpple.com",
+          "url": "https://burpple.com/mansion-tea-stall-amnah-restoran",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "sethlui.com",
+          "url": "https://sethlui.com/mansion-tea-stall-malaysia/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/mansion-tea-stall",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/24522254",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery",
+      "highlights": [
+        "Open 24 hours (per Time Out)"
+      ]
+    },
+    {
       "id": "kl-restoran-mahbub",
       "name": "Restoran Mahbub",
       "isSample": false,
@@ -1301,6 +1768,75 @@
       "venueType": "street-stall"
     },
     {
+      "id": "kl-ah-loh-apam-balik-jalan-hang-lekir",
+      "name": "Ah Loh Apam Balik (Jalan Hang Lekir)",
+      "isSample": false,
+      "address": "Jalan Hang Lekir, in front of Koon Kee Wantan Mee, 50000 Kuala Lumpur",
+      "neighbourhood": "Chinatown / Petaling Street",
+      "coordinates": [
+        101.6981322,
+        3.1444404
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ah%20Loh%20Apam%20Balik%20%28Jalan%20Hang%20Lekir%29%2C%20Jalan%20Hang%20Lekir%2C%20in%20front%20of%20Koon%20Kee%20Wantan%20Mee%2C%2050000%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://timeout.com/kuala-lumpur/restaurants/jalan-hang-lekir-stall",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1248146296",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall"
+    },
+    {
+      "id": "kl-uncle-chiam-s-pisang-goreng",
+      "name": "Uncle Chiam's Pisang Goreng",
+      "isSample": false,
+      "address": "Opposite YMCA, 95 Jalan Padang Belia, Brickfields, 50470 Kuala Lumpur",
+      "neighbourhood": "Brickfields",
+      "coordinates": [
+        101.6904827,
+        3.1339047
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Uncle%20Chiam%27s%20Pisang%20Goreng%2C%20Opposite%20YMCA%2C%2095%20Jalan%20Padang%20Belia%2C%20Brickfields%2C%2050470%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/mr-chiams-pisang-goreng-stall",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "burpple.com",
+          "url": "https://burpple.com/brickfields-pisang-goreng",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "freemalaysiatoday.com",
+          "url": "https://www.freemalaysiatoday.com/category/2023/07/21/brickfields-go-to-pisang-goreng-spot-still-hot-40-years-on/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/52322022",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall",
+      "highlights": [
+        "Over 40 years in Brickfields"
+      ]
+    },
+    {
       "id": "kl-jalan-mayang-keropok-lekor-food-truck",
       "name": "Jalan Mayang Keropok Lekor Food Truck",
       "isSample": false,
@@ -1368,8 +1904,8 @@
       "address": "10x Jalan Keramat, Kampung Datuk Keramat, 54000 Kuala Lumpur",
       "neighbourhood": "Kampung Datuk Keramat",
       "coordinates": [
-        101.7275637,
-        3.168726
+        101.7245987,
+        3.1676896
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mat%20Teh%20Ikan%20Bakar%2C%2010x%20Jalan%20Keramat%2C%20Kampung%20Datuk%20Keramat%2C%2054000%20Kuala%20Lumpur",
@@ -1387,12 +1923,40 @@
         },
         {
           "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/way/771947687",
+          "url": "https://www.openstreetmap.org/way/39913042",
           "accessed": "2026-12-02"
         }
       ],
       "lastVerified": "2026-12-02",
       "venueType": "street-stall"
+    },
+    {
+      "id": "kl-fatimah-corner-lorong-ceylon",
+      "name": "Fatimah Corner (Lorong Ceylon)",
+      "isSample": false,
+      "address": "Lorong Ceylon, Bukit Ceylon, 50200 Kuala Lumpur",
+      "neighbourhood": "Bukit Bintang / Bukit Ceylon",
+      "coordinates": [
+        101.7078094,
+        3.1489125
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Fatimah%20Corner%20%28Lorong%20Ceylon%29%2C%20Lorong%20Ceylon%2C%20Bukit%20Ceylon%2C%2050200%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "malaymail.com",
+          "url": "https://www.malaymail.com/news/eat-drink/2025/12/26/when-in-the-city-centre-drop-by-lorong-ceylons-fatimah-corner-for-perfectly-cooked-ikan-bakar-for-lunch/203243",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/848894232",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
     },
     {
       "id": "kl-limapulo-baba-can-cook",
@@ -1505,6 +2069,62 @@
       ]
     },
     {
+      "id": "kl-aik-prawn-mee-asam-laksa",
+      "name": "Aik Prawn Mee & Asam Laksa",
+      "isSample": false,
+      "address": "57 Jalan Raja Chulan, Bukit Ceylon, 50200 Kuala Lumpur",
+      "neighbourhood": "Bukit Bintang / Bukit Ceylon",
+      "coordinates": [
+        101.7148635,
+        3.149152
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Aik%20Prawn%20Mee%20%26%20Asam%20Laksa%2C%2057%20Jalan%20Raja%20Chulan%2C%20Bukit%20Ceylon%2C%2050200%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "newswav.com",
+          "url": "https://newswav.com/article/the-best-asam-laksa-in-kl-and-selangor-to-slurp-and-savour-A2510_nbdPGZ",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/436198226",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-restoran-red-leaf-penang-prawn-mee-stall",
+      "name": "Restoran Red Leaf (Penang Prawn Mee Stall)",
+      "isSample": false,
+      "address": "Ground Floor, 61 & 63 Jalan Loke Yew, 55200 Kuala Lumpur",
+      "neighbourhood": "Pudu",
+      "coordinates": [
+        101.7128054,
+        3.1281908
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restoran%20Red%20Leaf%20%28Penang%20Prawn%20Mee%20Stall%29%2C%20Ground%20Floor%2C%2061%20%26%2063%20Jalan%20Loke%20Yew%2C%2055200%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "malaymail.com",
+          "url": "https://www.malaymail.com/news/eat-drink/2017/11/05/seek-out-this-hidden-prawn-mee-stall-in-pudu/1502351",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/779994336",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "market-stall"
+    },
+    {
       "id": "kl-soon-lee-prawn-mee",
       "name": "Soon Lee Prawn Mee",
       "isSample": false,
@@ -1566,6 +2186,62 @@
       "venueType": "eatery"
     },
     {
+      "id": "kl-lin-li-xiang-cheras-business-centre",
+      "name": "Lin Li Xiang (Cheras Business Centre)",
+      "isSample": false,
+      "address": "20-1-3, Block C, Jalan 2/101C, Batu 5 Jalan Cheras, Cheras Business Centre, 56100 Kuala Lumpur",
+      "neighbourhood": "Cheras",
+      "coordinates": [
+        101.7395825,
+        3.0990726
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lin%20Li%20Xiang%20%28Cheras%20Business%20Centre%29%2C%2020-1-3%2C%20Block%20C%2C%20Jalan%202/101C%2C%20Batu%205%20Jalan%20Cheras%2C%20Cheras%20Business%20Centre%2C%2056100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "says.com",
+          "url": "https://says.com/my/makan/where-to-find-east-malaysian-food-in-klang-valley",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/28287697",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-cute-cute-angku",
+      "name": "Cute Cute Angku",
+      "isSample": false,
+      "address": "No. 101, Block P/F, Lorong Kaskas, Taman Cheras, 56100 Kuala Lumpur",
+      "neighbourhood": "Cheras",
+      "coordinates": [
+        101.7428049,
+        3.1008708
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cute%20Cute%20Angku%2C%20No.%20101%2C%20Block%20P/F%2C%20Lorong%20Kaskas%2C%20Taman%20Cheras%2C%2056100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "malaymail.com",
+          "url": "https://www.malaymail.com/amp/news/eat/drink/2017/04/09/get-your-kuih-angku-fix-at-cute-cute-angku/1351107",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/528340458",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "street-stall"
+    },
+    {
       "id": "kl-wannah-s-ttdi",
       "name": "Wannah's TTDI",
       "isSample": false,
@@ -1625,6 +2301,189 @@
       ],
       "lastVerified": "2026-12-02",
       "venueType": "restaurant"
+    },
+    {
+      "id": "kl-katie-s-stove",
+      "name": "Katie's Stove",
+      "isSample": false,
+      "address": "Unit G-1, 241B Hyde @ Hock Choon, Lorong Nibong, off Jalan Ampang, 50450 Kuala Lumpur",
+      "neighbourhood": "KLCC / Jalan Ampang",
+      "coordinates": [
+        101.7288239,
+        3.1597905
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Katie%27s%20Stove%2C%20Unit%20G-1%2C%20241B%20Hyde%20%40%20Hock%20Choon%2C%20Lorong%20Nibong%2C%20off%20Jalan%20Ampang%2C%2050450%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/katies-stove",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/39924357",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "kl-lado-podeh",
+      "name": "Lado Podeh",
+      "isSample": false,
+      "address": "Lot A-01-02 & A-01-03, Aurora Place, Persiaran Jalil 1, Bukit Jalil, 57000 Kuala Lumpur",
+      "neighbourhood": "Bukit Jalil",
+      "coordinates": [
+        101.6713734,
+        3.0522502
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lado%20Podeh%2C%20Lot%20A-01-02%20%26%20A-01-03%2C%20Aurora%20Place%2C%20Persiaran%20Jalil%201%2C%20Bukit%20Jalil%2C%2057000%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "malaymail.com",
+          "url": "https://www.malaymail.com/news/eat-drink/2024/03/10/find-an-outstanding-daging-salai-masak-lemak-and-more-nogori-classics-at-bukit-jalils-lado-podeh/122558",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/856634586",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "kl-rosli-mee-rebus",
+      "name": "Rosli Mee Rebus",
+      "isSample": false,
+      "address": "Medan Selera, Pusat Perdagangan Lorong Bunus, off Jalan Masjid India, 50100 Kuala Lumpur",
+      "neighbourhood": "Masjid India",
+      "coordinates": [
+        101.6981247,
+        3.1523841
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Rosli%20Mee%20Rebus%2C%20Medan%20Selera%2C%20Pusat%20Perdagangan%20Lorong%20Bunus%2C%20off%20Jalan%20Masjid%20India%2C%2050100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "thestar.com.my",
+          "url": "https://www.thestar.com.my/news/community/2009/04/30/tasty-mee-rebus-served-at-stall-near-masjid-india",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "bangsarbabe.com",
+          "url": "https://www.bangsarbabe.com/2012/01/rosli-mee-rebus-masjid-india.html",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/rosli-mee-rebus",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1164808781",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "food-court"
+    },
+    {
+      "id": "kl-restoran-san-hong-hong-chicken-rice-shop",
+      "name": "Restoran San Hong Hong Chicken Rice Shop",
+      "isSample": false,
+      "address": "3-56A, Jalan Desa 2/1, Desa Aman Puri, Kepong, 52100 Kuala Lumpur",
+      "neighbourhood": "Kepong",
+      "coordinates": [
+        101.6804519,
+        3.0961223
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restoran%20San%20Hong%20Hong%20Chicken%20Rice%20Shop%2C%203-56A%2C%20Jalan%20Desa%202/1%2C%20Desa%20Aman%20Puri%2C%20Kepong%2C%2052100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "malaymail.com",
+          "url": "https://www.malaymail.com/news/eat-drink/2024/04/11/for-satisfying-ipoh-style-poached-chicken-and-bean-sprouts-head-over-to-restoran-san-hong-hong-chicken-rice-shop-in-desa-aman-puri/128334",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/144950338",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-restoran-ipoh-delicious",
+      "name": "Restoran Ipoh Delicious",
+      "isSample": false,
+      "address": "270-G, Ground Floor, Wisma Mutiara Genting, Jalan Genting Kelang, Taman Ayer Panas, Setapak, 53200 Kuala Lumpur",
+      "neighbourhood": "Setapak",
+      "coordinates": [
+        101.7368389,
+        3.2156834
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restoran%20Ipoh%20Delicious%2C%20270-G%2C%20Ground%20Floor%2C%20Wisma%20Mutiara%20Genting%2C%20Jalan%20Genting%20Kelang%2C%20Taman%20Ayer%20Panas%2C%20Setapak%2C%2053200%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "malaymail.com",
+          "url": "https://www.malaymail.com/news/eat-drink/2025/07/13/for-a-faithful-taste-of-ipoh-kai-si-hor-fun-poached-chicken-and-bean-sprouts-head-to-restoran-ipoh-delicious-in-setapak/183757",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/775368932",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-hussain-pasembur-king-kl-outlet",
+      "name": "Hussain Pasembur King (KL outlet)",
+      "isSample": false,
+      "address": "No 11, Ground Floor, Jalan Dwitasik, Cheras, 56000 Kuala Lumpur",
+      "neighbourhood": "Cheras",
+      "coordinates": [
+        101.7129258,
+        3.1005105
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hussain%20Pasembur%20King%20%28KL%20outlet%29%2C%20No%2011%2C%20Ground%20Floor%2C%20Jalan%20Dwitasik%2C%20Cheras%2C%2056000%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "klfoodie.com",
+          "url": "https://klfoodie.com/hussain-pasembur-king-penang-outlet-kl",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "sethlui.com",
+          "url": "https://sethlui.com/hussain-pasembur-king-kl-malaysia-dec-2023/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/169794068",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02",
+      "venueType": "cafe-dessert"
     },
     {
       "id": "kl-nasi-kandar-mohd-yaseen",
