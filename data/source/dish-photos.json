@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "note": "Freely-licensed dish photographs on Wikimedia Commons, curated by hand so each image shows the named dish (mismatches rejected). Licence and author retrieved from the Commons API on 2026-11-27. Images are loaded from Commons at runtime (Special:FilePath, 960px); the app falls back to the illustration if a photo cannot load.",
+    "note": "Freely-licensed dish photographs on Wikimedia Commons, curated by hand so each image shows the named dish (mismatches rejected). Licence and author retrieved from the Commons API on 2026-11-27. Images are loaded from Commons at runtime (Special:FilePath, 960px); the app falls back to the illustration if a photo cannot load. D175 (2026-12-02): 98 dishes without a free photo use AI-generated illustrations supplied by the product owner (OpenAI image generation, 412×412, self-hosted as WebP); their credit says they are AI-generated and not real photos.",
     "source": "https://commons.wikimedia.org",
     "rejected": {
       "khau-nhuc": "photo is Hong Kong Hakka kau yuk — earlier candidate; replaced 2026-11-29 by a verified photo",
@@ -739,6 +739,692 @@
         "credit": "photo by Minh / Flickr (cropped to 4:3, converted to WebP)",
         "license": "CC BY 2.0",
         "sourceUrl": "https://www.flickr.com/photos/159177741@N05/29363220637"
+      }
+    ],
+    "chao-canh-quang-binh": [
+      {
+        "url": "/images/dishes/chao-canh-quang-binh.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "chao-luon-nghe-an": [
+      {
+        "url": "/images/dishes/chao-luon-nghe-an.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "chao-vat-giuong": [
+      {
+        "url": "/images/dishes/chao-vat-giuong.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "che-hat-sen-long-nhan": [
+      {
+        "url": "/images/dishes/che-hat-sen-long-nhan.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "me-xung-hue": [
+      {
+        "url": "/images/dishes/me-xung-hue.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "nem-chua-thanh-hoa": [
+      {
+        "url": "/images/dishes/nem-chua-thanh-hoa.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ram-ha-tinh": [
+      {
+        "url": "/images/dishes/ram-ha-tinh.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "thit-kho-mang-kho": [
+      {
+        "url": "/images/dishes/thit-kho-mang-kho.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-canh-ghe-vung-tau": [
+      {
+        "url": "/images/dishes/banh-canh-ghe-vung-tau.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-canh-trang-bang": [
+      {
+        "url": "/images/dishes/banh-canh-trang-bang.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-mi-chay": [
+      {
+        "url": "/images/dishes/banh-mi-chay.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-mi-trung": [
+      {
+        "url": "/images/dishes/banh-mi-trung.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-trang-phoi-suong-trang-bang": [
+      {
+        "url": "/images/dishes/banh-trang-phoi-suong-trang-bang.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-xeo-chay": [
+      {
+        "url": "/images/dishes/banh-xeo-chay.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "bo-bia": [
+      {
+        "url": "/images/dishes/bo-bia.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "bo-tai-chanh": [
+      {
+        "url": "/images/dishes/bo-tai-chanh.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "bun-bo-cuon-la-lot": [
+      {
+        "url": "/images/dishes/bun-bo-cuon-la-lot.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ca-chim-sot-nam-linh-chi": [
+      {
+        "url": "/images/dishes/ca-chim-sot-nam-linh-chi.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ca-com-sua-rim-dau-phong": [
+      {
+        "url": "/images/dishes/ca-com-sua-rim-dau-phong.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ca-loc-kho-tieu": [
+      {
+        "url": "/images/dishes/ca-loc-kho-tieu.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ca-trich-kho-ca-chua": [
+      {
+        "url": "/images/dishes/ca-trich-kho-ca-chua.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "canh-bo-nau-khe": [
+      {
+        "url": "/images/dishes/canh-bo-nau-khe.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "canh-chua-dau-ca-dieu-hong-nau-dau-rong": [
+      {
+        "url": "/images/dishes/canh-chua-dau-ca-dieu-hong-nau-dau-rong.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "chan-ga-tron-xi-dau": [
+      {
+        "url": "/images/dishes/chan-ga-tron-xi-dau.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "com-ga-xoi-mo": [
+      {
+        "url": "/images/dishes/com-ga-xoi-mo.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "com-tam-chay": [
+      {
+        "url": "/images/dishes/com-tam-chay.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "goi-ga-mang-cut-lai-thieu": [
+      {
+        "url": "/images/dishes/goi-ga-mang-cut-lai-thieu.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "hat-dieu-rang-muoi-binh-phuoc": [
+      {
+        "url": "/images/dishes/hat-dieu-rang-muoi-binh-phuoc.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "hu-tieu-chay": [
+      {
+        "url": "/images/dishes/hu-tieu-chay.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "hu-tieu-ho": [
+      {
+        "url": "/images/dishes/hu-tieu-ho.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "lau-nam-chay": [
+      {
+        "url": "/images/dishes/lau-nam-chay.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "muc-nhoi-thit-sot-ca-chua": [
+      {
+        "url": "/images/dishes/muc-nhoi-thit-sot-ca-chua.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "muop-xao-long-ga": [
+      {
+        "url": "/images/dishes/muop-xao-long-ga.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "oc-sai-gon": [
+      {
+        "url": "/images/dishes/oc-sai-gon.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "tom-rang-thit-ba-chi": [
+      {
+        "url": "/images/dishes/tom-rang-thit-ba-chi.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "xiu-mai": [
+      {
+        "url": "/images/dishes/xiu-mai.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ba-chi-rang-chay-canh": [
+      {
+        "url": "/images/dishes/ba-chi-rang-chay-canh.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-cooc-mo": [
+      {
+        "url": "/images/dishes/banh-cooc-mo.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-cuon-cao-bang": [
+      {
+        "url": "/images/dishes/banh-cuon-cao-bang.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-da-ke": [
+      {
+        "url": "/images/dishes/banh-da-ke.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-gai-ninh-giang": [
+      {
+        "url": "/images/dishes/banh-gai-ninh-giang.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-troi": [
+      {
+        "url": "/images/dishes/banh-troi.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "bun-ca-cay-hai-phong": [
+      {
+        "url": "/images/dishes/bun-ca-cay-hai-phong.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ca-kho-lang-vu-dai": [
+      {
+        "url": "/images/dishes/ca-kho-lang-vu-dai.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ca-thinh-lap-thach": [
+      {
+        "url": "/images/dishes/ca-thinh-lap-thach.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "canh-ca-quynh-coi": [
+      {
+        "url": "/images/dishes/canh-ca-quynh-coi.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "canh-hoa-thien-ly-nau-cua-dong": [
+      {
+        "url": "/images/dishes/canh-hoa-thien-ly-nau-cua-dong.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "canh-rau-san-nau-ca": [
+      {
+        "url": "/images/dishes/canh-rau-san-nau-ca.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "chao-au-tau": [
+      {
+        "url": "/images/dishes/chao-au-tau.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "com-lam-hoa-binh": [
+      {
+        "url": "/images/dishes/com-lam-hoa-binh.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "de-nui-ninh-binh": [
+      {
+        "url": "/images/dishes/de-nui-ninh-binh.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ga-dong-tao": [
+      {
+        "url": "/images/dishes/ga-dong-tao.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "hoa-thien-ly-xao-thit-bo": [
+      {
+        "url": "/images/dishes/hoa-thien-ly-xao-thit-bo.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "mien-luon-tron": [
+      {
+        "url": "/images/dishes/mien-luon-tron.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "nam-pia": [
+      {
+        "url": "/images/dishes/nam-pia.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "nem-cua-be-hai-phong": [
+      {
+        "url": "/images/dishes/nem-cua-be-hai-phong.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "nem-nam-giao-thuy": [
+      {
+        "url": "/images/dishes/nem-nam-giao-thuy.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "nham-tram": [
+      {
+        "url": "/images/dishes/nham-tram.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "pho-bo-nam-dinh": [
+      {
+        "url": "/images/dishes/pho-bo-nam-dinh.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "pho-chien-phong": [
+      {
+        "url": "/images/dishes/pho-chien-phong.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "pho-chua-lang-son": [
+      {
+        "url": "/images/dishes/pho-chua-lang-son.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "pho-cuon": [
+      {
+        "url": "/images/dishes/pho-cuon.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "thit-chua-thanh-son": [
+      {
+        "url": "/images/dishes/thit-chua-thanh-son.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "vit-quay-lang-son": [
+      {
+        "url": "/images/dishes/vit-quay-lang-son.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "xoi-tu-le": [
+      {
+        "url": "/images/dishes/xoi-tu-le.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-canh-cha-ca-phan-thiet": [
+      {
+        "url": "/images/dishes/banh-canh-cha-ca-phan-thiet.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-canh-he-phu-yen": [
+      {
+        "url": "/images/dishes/banh-canh-he-phu-yen.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-it-la-gai-binh-dinh": [
+      {
+        "url": "/images/dishes/banh-it-la-gai-binh-dinh.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-mi-hoi-an": [
+      {
+        "url": "/images/dishes/banh-mi-hoi-an.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-xeo-tom-nhay-quy-nhon": [
+      {
+        "url": "/images/dishes/banh-xeo-tom-nhay-quy-nhon.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "bun-cha-ca-quy-nhon": [
+      {
+        "url": "/images/dishes/bun-cha-ca-quy-nhon.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "bun-sua-nha-trang": [
+      {
+        "url": "/images/dishes/bun-sua-nha-trang.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "ca-bong-song-tra": [
+      {
+        "url": "/images/dishes/ca-bong-song-tra.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "che-bap-cam-nam": [
+      {
+        "url": "/images/dishes/che-bap-cam-nam.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "com-ga-hoi-an": [
+      {
+        "url": "/images/dishes/com-ga-hoi-an.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "don-quang-ngai": [
+      {
+        "url": "/images/dishes/don-quang-ngai.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "goi-ca-mai": [
+      {
+        "url": "/images/dishes/goi-ca-mai.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "goi-ca-nam-o": [
+      {
+        "url": "/images/dishes/goi-ca-nam-o.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "keo-guong-quang-ngai": [
+      {
+        "url": "/images/dishes/keo-guong-quang-ngai.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "mat-ca-ngu-dai-duong": [
+      {
+        "url": "/images/dishes/mat-ca-ngu-dai-duong.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "nem-cho-huyen": [
+      {
+        "url": "/images/dishes/nem-cho-huyen.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "thit-de-phan-rang": [
+      {
+        "url": "/images/dishes/thit-de-phan-rang.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-bo-thot-not": [
+      {
+        "url": "/images/dishes/banh-bo-thot-not.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-canh-ben-co": [
+      {
+        "url": "/images/dishes/banh-canh-ben-co.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-chuoi-nuong": [
+      {
+        "url": "/images/dishes/banh-chuoi-nuong.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-tam-bi-bac-lieu": [
+      {
+        "url": "/images/dishes/banh-tam-bi-bac-lieu.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "banh-tet-tra-cuon": [
+      {
+        "url": "/images/dishes/banh-tet-tra-cuon.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "bun-ca-chau-doc": [
+      {
+        "url": "/images/dishes/bun-ca-chau-doc.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "bun-ken-phu-quoc": [
+      {
+        "url": "/images/dishes/bun-ken-phu-quoc.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "goi-ca-trich-phu-quoc": [
+      {
+        "url": "/images/dishes/goi-ca-trich-phu-quoc.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "hu-tieu-sa-dec": [
+      {
+        "url": "/images/dishes/hu-tieu-sa-dec.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "lap-xuong-can-duoc": [
+      {
+        "url": "/images/dishes/lap-xuong-can-duoc.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "lau-mam": [
+      {
+        "url": "/images/dishes/lau-mam.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "com-lam-ga-nuong-tay-nguyen": [
+      {
+        "url": "/images/dishes/com-lam-ga-nuong-tay-nguyen.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "goi-ca-dang": [
+      {
+        "url": "/images/dishes/goi-ca-dang.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "goi-la-kon-tum": [
+      {
+        "url": "/images/dishes/goi-la-kon-tum.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "kem-bo-da-lat": [
+      {
+        "url": "/images/dishes/kem-bo-da-lat.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
+      }
+    ],
+    "lau-ga-la-e": [
+      {
+        "url": "/images/dishes/lau-ga-la-e.webp",
+        "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+        "license": "Provided by K's Experience (AI-generated)"
       }
     ]
   }

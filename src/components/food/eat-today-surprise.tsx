@@ -155,6 +155,8 @@ function SurpriseCard({ dish, slide, index, total, active, places, ref, L }: {
         {/* eslint-disable-next-line @next/next/no-img-element -- licensed Commons photo; static export */}
         {photo && !failed ? <img src={sized(photo.url, 960)} alt={`${dish.nameVi} — ${dish.nameEn}`} className="size-full object-cover" loading="lazy" onError={() => setFailed(true)} />
           : <span className="grid size-full place-items-center"><DishArt type={dish.dishType} category={dish.category} size={160} /></span>}
+        {/* D175: AI-generated images are labelled as such (no credit line on this card). */}
+        {photo && !failed && /AI-generated/i.test(photo.credit) && <span className="absolute left-2 top-2 rounded-full bg-charcoal/70 px-2 py-0.5 text-[10px] font-semibold text-paper" data-testid="ai-image-tag">{locale === "vi" ? "Ảnh AI" : "AI image"}</span>}
       </div>
       <div className="space-y-2 p-3.5 sm:space-y-2.5 sm:p-4">
         <div>
