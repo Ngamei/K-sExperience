@@ -289,7 +289,9 @@ test("D124: a dish page has a 'Find it elsewhere' panel under the first row — 
   expect(panelY).toBeLessThan((await page.getByTestId("hcmc-block").boundingBox())!.y);
 });
 
-test("D128: a dish without a photo has the same layout — large illustration beside the title, origin below", async ({ page, isMobile }) => {
+test("D128: a dish whose photo cannot load keeps the same layout — large illustration beside the title, origin below", async ({ page, isMobile }) => {
+  // D175: every dish has an image now, so the fallback is checked by making the photo fail to load.
+  await page.route(/\/images\/dishes\/banh-chuoi-nuong\.webp/, (r) => r.fulfill({ status: 404 }));
   await page.goto("/dishes/banh-chuoi-nuong/");
   const art = page.getByTestId("dish-hero-art").filter({ visible: true });
   await expect(art).toBeVisible();
