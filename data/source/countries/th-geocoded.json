@@ -852,5 +852,52 @@
 "name": "ถนนสามเสน",
 "osm": "https://www.openstreetmap.org/way/934251786"
 }
+],
+"Lung Pratunam Boat Noodles, Bangkok": [],
+"30 Phetchaburi Rd, Ratchathewi, Bangkok": [
+{
+"lon": 100.5379068,
+"lat": 13.751271,
+"class": "shop",
+"type": "fabric",
+"addresstype": "shop",
+"name": "วิชัยนำโชค",
+"osm": "https://www.openstreetmap.org/way/555997866"
+},
+{
+"lon": 100.5375576,
+"lat": 13.7512333,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเพชรบุรี",
+"osm": "https://www.openstreetmap.org/way/850808764"
+},
+{
+"lon": 100.5409085,
+"lat": 13.7499392,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "ถนนเพชรบุรี",
+"osm": "https://www.openstreetmap.org/way/1315261188"
+}
+],
+"Doy Kuay Teow Reua, Bangkok": [],
+"ต้อยก๋วยเตี๋ยวเรือ, Bangkok": [],
+"Soi Ratchawithi 18 (Wat Makok), Ratchawithi Rd, Bangkok": [],
+"Thong Smith (Central Embassy), Bangkok": [],
+"5th Floor, Central Embassy, 1031 Ploenchit Rd, Lumphini, Pathum Wan, Bangkok": [],
+"Floor, Central Embassy, 1031 Ploenchit Rd, Lumphini, Pathum Wan, Bangkok": [],
+"Ek Teng Phu Ki, Bangkok": [
+{
+"lon": 100.5109732,
+"lat": 13.7391568,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "เอ็กเต็งผู่กี่",
+"osm": "https://www.openstreetmap.org/node/3096836174"
+}
 ]
 }

@@ -4,8 +4,8 @@
     "label": "SEED — MY dish research (D179), sourced, not yet reviewed",
     "generatedAt": "2026-12-02",
     "sourceFile": "data/source/countries/my-dishes.research.json",
-    "recordCount": 204,
-    "seedCount": 204
+    "recordCount": 264,
+    "seedCount": 264
   },
   "dishes": [
     {
@@ -7873,6 +7873,4131 @@
       "halalCommon": true
     },
     {
+      "id": "char-siu-rice",
+      "nameVi": "Char siu fan",
+      "nameEn": "Barbecued pork rice",
+      "altNames": [
+        "char siew rice",
+        "叉燒飯"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "char siu (barbecued pork)",
+        "white rice",
+        "cucumber",
+        "sweet gravy or dark soy sauce"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "smoky",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Sticky-sweet Cantonese barbecued pork sliced over rice with cucumber and a drizzle of sweet gravy or dark soy.",
+        "vi": "Sticky-sweet Cantonese barbecued pork sliced over rice with cucumber and a drizzle of sweet gravy or dark soy."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Char siu – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Char_siu"
+        },
+        {
+          "title": "Siu mei – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Siu_mei"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese siu mei (roast meat) stall dish, sold alongside roast duck and roast pork. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "siu-yuk",
+      "nameVi": "Siu yuk",
+      "nameEn": "Crispy roast pork belly",
+      "altNames": [
+        "sio bak",
+        "燒肉"
+      ],
+      "category": "savory",
+      "dishType": "grilled",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "pork belly",
+        "salt",
+        "vinegar",
+        "seasonings",
+        "mustard (optional)"
+      ],
+      "taste": [
+        "savory",
+        "salty",
+        "rich",
+        "crunchy"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Cantonese roast pork with crackling skin and juicy meat, served over rice or with wonton noodles.",
+        "vi": "Cantonese roast pork with crackling skin and juicy meat, served over rice or with wonton noodles."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Siu yuk – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Siu_yuk"
+        },
+        {
+          "title": "Siu mei – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Siu_mei"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese siu mei roasted in a charcoal furnace; sold at roast-meat stalls with rice or noodles. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "roast-duck-rice",
+      "nameVi": "Siu ngap fan",
+      "nameEn": "Cantonese roast duck rice",
+      "altNames": [
+        "燒鴨飯",
+        "roast duck rice"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "roast duck",
+        "white rice",
+        "soy-based sauce"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "smoky"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Glossy Cantonese roast duck chopped over rice, a staple of siu mei stalls next to char siu and roast pork.",
+        "vi": "Glossy Cantonese roast duck chopped over rice, a staple of siu mei stalls next to char siu and roast pork."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Siu mei – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Siu_mei"
+        },
+        {
+          "title": "Char siu – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Char_siu"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese siu mei; roast duck is sold at the same shaola stalls as char siu and roast pork, which are generally non-halal."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "wat-tan-hor",
+      "nameVi": "Wat tan hor",
+      "nameEn": "Flat rice noodles in egg gravy",
+      "altNames": [
+        "滑旦河",
+        "wa tan hor"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "hor fun (flat rice noodles)",
+        "egg",
+        "cornstarch",
+        "sliced lean pork",
+        "seafood",
+        "choy sum"
+      ],
+      "taste": [
+        "savory",
+        "smoky",
+        "umami",
+        "light"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Wok-charred flat rice noodles smothered in silky egg gravy with sliced meat, seafood and choy sum.",
+        "vi": "Wok-charred flat rice noodles smothered in silky egg gravy with sliced meat, seafood and choy sum."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese-style zi char dish; traditional version uses sliced pork, so not halal by default."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "cantonese-fried-noodles",
+      "nameVi": "Cantonese fried noodles",
+      "nameEn": "Crispy noodles in egg gravy",
+      "altNames": [
+        "廣府炒麵",
+        "yuen yong",
+        "sang mee"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "noodles fried crisp",
+        "egg and cornstarch white sauce",
+        "sliced lean pork",
+        "seafood",
+        "choy sum"
+      ],
+      "taste": [
+        "savory",
+        "crunchy",
+        "umami"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Noodles fried to a crisp, then drowned in thick egg-white sauce with lean pork, seafood and greens.",
+        "vi": "Noodles fried to a crisp, then drowned in thick egg-white sauce with lean pork, seafood and greens."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese zi char dish; yuen yong mixes crispy bee hoon with charred hor fun. Usually cooked with pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "ku-lo-yuk",
+      "nameVi": "Ku lo yuk",
+      "nameEn": "Sweet and sour pork",
+      "altNames": [
+        "咕嚕肉",
+        "goo lou yok"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "pork",
+        "cornstarch batter",
+        "ketchup",
+        "rice vinegar",
+        "chilli",
+        "pineapple"
+      ],
+      "taste": [
+        "sweet",
+        "sour",
+        "savory",
+        "crunchy"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Battered pork tossed in a tangy, slightly spicy ketchup-vinegar sauce; a fixture of Chinese banquet meals.",
+        "vi": "Battered pork tossed in a tangy, slightly spicy ketchup-vinegar sauce; a fixture of Chinese banquet meals."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Sweet and sour pork – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sweet_and_sour_pork"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese banquet staple adapted in Malaysia with a tangier, slightly spicier sauce. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "kam-heong-seafood",
+      "nameVi": "Kam heong",
+      "nameEn": "Golden-fragrance stir-fry",
+      "altNames": [
+        "金香",
+        "kam heong lala",
+        "kam heong crab"
+      ],
+      "category": "savory",
+      "dishType": "seafood",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "clams, crabs, prawns or squid",
+        "bird's eye chilli",
+        "curry leaves",
+        "dried shrimp",
+        "curry powder",
+        "oyster sauce"
+      ],
+      "taste": [
+        "spicy",
+        "savory",
+        "fragrant",
+        "umami"
+      ],
+      "dietary": [
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Malaysian-born stir-fry of clams, crab or prawns tossed with curry leaves, dried shrimp, chilli and curry powder.",
+        "vi": "Malaysian-born stir-fry of clams, crab or prawns tossed with curry leaves, dried shrimp, chilli and curry powder."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: A stir-fry style developed in Malaysia by Chinese cooks mixing Indian curry leaves and curry powder with Chinese oyster sauce; halal status depends on restaurant."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2,
+      "nationwide": true
+    },
+    {
+      "id": "marmite-chicken",
+      "nameVi": "Marmite chicken",
+      "nameEn": "Marmite-glazed fried chicken",
+      "altNames": [
+        "媽蜜雞"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "chicken",
+        "Marmite",
+        "soy sauce",
+        "maltose",
+        "honey"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "salty",
+        "umami"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Fried chicken glazed in a sticky, salty-sweet sauce of Marmite, soy sauce, maltose and honey.",
+        "vi": "Fried chicken glazed in a sticky, salty-sweet sauce of Marmite, soy sauce, maltose and honey."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Malaysian Chinese zi char creation; also made with pork ribs or prawns. Halal status depends on restaurant."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "cheong-cheng-steamed-fish",
+      "nameVi": "Cheong cheng fish",
+      "nameEn": "Fermented-bean sauce steamed fish",
+      "altNames": [
+        "醬蒸魚",
+        "jeung jing yu"
+      ],
+      "category": "savory",
+      "dishType": "seafood",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "tilapia or pomfret",
+        "fermented bean paste",
+        "chilli"
+      ],
+      "taste": [
+        "savory",
+        "salty",
+        "umami",
+        "fermented"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Whole tilapia or pomfret steamed under a savoury blanket of fermented bean paste and chilli.",
+        "vi": "Whole tilapia or pomfret steamed under a savoury blanket of fermented bean paste and chilli."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese 'sauce-steamed' fish, typically tilapia or pomfret; halal status depends on restaurant."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true
+    },
+    {
+      "id": "yam-rice",
+      "nameVi": "Yam rice",
+      "nameEn": "Savoury taro rice",
+      "altNames": [
+        "芋頭飯",
+        "woo tau fan"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice",
+        "taro",
+        "Chinese sausage",
+        "chicken",
+        "dried prawns",
+        "mushrooms"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-poultry",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Rice cooked with taro, Chinese sausage, chicken, dried prawns and mushrooms; a classic side for bak kut teh.",
+        "vi": "Rice cooked with taro, Chinese sausage, chicken, dried prawns and mushrooms; a classic side for bak kut teh."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese home-style rice often served with bak kut teh or yong tau foo. Contains Chinese sausage (pork)."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "steamboat",
+      "nameVi": "Steamboat",
+      "nameEn": "Chinese hot pot",
+      "altNames": [
+        "火鍋",
+        "hot pot",
+        "lou"
+      ],
+      "category": "savory",
+      "dishType": "hotpot",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "simmering stock",
+        "raw meats",
+        "seafood",
+        "fish balls",
+        "vegetables",
+        "tofu products"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "light"
+      ],
+      "dietary": [],
+      "mealTimes": [
+        "dinner"
+      ],
+      "description": {
+        "en": "A pot of stock simmering at the table for dipping raw meats, seafood, fish balls, tofu and greens.",
+        "vi": "A pot of stock simmering at the table for dipping raw meats, seafood, fish balls, tofu and greens."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Hot pot – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hot_pot"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese hot pot, called steamboat in Malaysia; Cantonese diners may mix raw egg into condiments. Halal steamboat outlets exist alongside pork-based ones."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "nationwide": true
+    },
+    {
+      "id": "dim-sum",
+      "nameVi": "Dim sum",
+      "nameEn": "Cantonese small plates",
+      "altNames": [
+        "点心",
+        "yum cha",
+        "Ipoh dim sum"
+      ],
+      "category": "savory",
+      "dishType": "rolls",
+      "origins": [
+        {
+          "provinceId": "my-perak",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "siu mai",
+        "har gow",
+        "char siu bao",
+        "lo mai gai",
+        "chee cheong fun",
+        "tea"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "light"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-seafood",
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Bamboo baskets of dumplings, buns and rice parcels with Chinese tea; Ipoh is famed for its morning dim sum.",
+        "vi": "Bamboo baskets of dumplings, buns and rice parcels with Chinese tea; Ipoh is famed for its morning dim sum."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ipoh cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ipoh_cuisine"
+        },
+        {
+          "title": "Dim sum – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dim_sum"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese brunch tradition widely enjoyed nationwide and especially associated with Ipoh; most dim sum shops use pork."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "ipoh-salt-baked-chicken",
+      "nameVi": "Yim guk gai",
+      "nameEn": "Ipoh salt-baked chicken",
+      "altNames": [
+        "盐锔鸡",
+        "Ipoh salted chicken"
+      ],
+      "category": "savory",
+      "dishType": "grilled",
+      "origins": [
+        {
+          "provinceId": "my-perak",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "whole chicken",
+        "salt",
+        "Chinese herbs",
+        "grease paper"
+      ],
+      "taste": [
+        "savory",
+        "salty",
+        "herbal"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "A whole chicken wrapped in paper with salt and Chinese herbs and baked for hours, keeping it tender and fragrant.",
+        "vi": "A whole chicken wrapped in paper with salt and Chinese herbs and baked for hours, keeping it tender and fragrant."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ipoh cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ipoh_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Traditional Hakka dish, an Ipoh speciality; halal status varies by maker."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "seremban-siew-pau",
+      "nameVi": "Seremban siew pau",
+      "nameEn": "Seremban baked BBQ pork bun",
+      "altNames": [
+        "芙蓉燒包",
+        "siew pao"
+      ],
+      "category": "snack",
+      "dishType": "bread",
+      "origins": [
+        {
+          "provinceId": "my-negeri-sembilan",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "flaky pastry",
+        "char siu",
+        "green peas"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Flaky, oven-baked bun stuffed with sweet barbecued pork and peas; Seremban's famous take on char siu bao.",
+        "vi": "Flaky, oven-baked bun stuffed with sweet barbecued pork and peas; Seremban's famous take on char siu bao."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Seremban – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Seremban#Cuisine"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese Seremban speciality, a baked variant of cha siu bao. Traditional filling is pork; chicken fillings exist as a halal option."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "seremban-beef-noodles",
+      "nameVi": "Seremban beef noodles",
+      "nameEn": "Seremban beef noodles",
+      "altNames": [
+        "芙蓉牛腩粉",
+        "ngau nam fun"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "my-negeri-sembilan",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "noodles",
+        "beef",
+        "thick gravy",
+        "peanuts",
+        "salted vegetables",
+        "spring onions",
+        "sesame seeds"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "umami"
+      ],
+      "dietary": [
+        "contains-beef",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Noodles coated in thick, peppery gravy with beef, crushed peanuts, salted vegetables and sesame seeds.",
+        "vi": "Noodles coated in thick, peppery gravy with beef, crushed peanuts, salted vegetables and sesame seeds."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Seremban – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Seremban#Cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese hawker stalls in Seremban, some running for more than a generation; halal status varies by stall."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "yee-sang",
+      "nameVi": "Yee sang",
+      "nameEn": "Prosperity toss raw fish salad",
+      "altNames": [
+        "魚生",
+        "yusheng",
+        "lo sahng",
+        "prosperity toss"
+      ],
+      "category": "savory",
+      "dishType": "salad",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "raw fish",
+        "daikon",
+        "carrot",
+        "pickled ginger",
+        "pomelo",
+        "crushed peanuts",
+        "sesame seeds",
+        "plum sauce"
+      ],
+      "taste": [
+        "sweet",
+        "sour",
+        "crunchy",
+        "fresh"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "dinner"
+      ],
+      "description": {
+        "en": "Festive raw fish salad tossed high with chopsticks at Chinese New Year for luck, with shredded veg, peanuts and plum sauce.",
+        "vi": "Festive raw fish salad tossed high with chopsticks at Chinese New Year for luck, with shredded veg, peanuts and plum sauce."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Yusheng – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yusheng"
+        },
+        {
+          "title": "Seremban – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Seremban#Cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese Chinese New Year dish; Malaysia credits its development to Loke Ching Fatt of Seremban, a claim Singapore disputes."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "fish-head-bee-hoon",
+      "nameVi": "Fish head bee hoon",
+      "nameEn": "Fish head rice vermicelli soup",
+      "altNames": [
+        "魚頭米粉",
+        "fish soup bee hoon"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice vermicelli",
+        "fried fish head",
+        "fish stock",
+        "milk",
+        "tomatoes",
+        "pickled vegetables"
+      ],
+      "taste": [
+        "savory",
+        "creamy",
+        "rich",
+        "umami"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Chunks of fried fish head in a creamy fish-and-milk broth with vermicelli, tomato and tangy pickled greens.",
+        "vi": "Chunks of fried fish head in a creamy fish-and-milk broth with vermicelli, tomato and tangy pickled greens."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        },
+        {
+          "title": "Fish soup bee hoon – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fish_soup_bee_hoon"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese hawker dish shared with Singapore; the creamy soup often uses milk and some cooks add Chinese wine. Halal status varies."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "fish-ball-noodles",
+      "nameVi": "Fish ball noodles",
+      "nameEn": "Fish ball noodle soup",
+      "altNames": [
+        "魚丸粉",
+        "yu wan mee"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "fish balls",
+        "rice vermicelli or yellow noodles",
+        "clear soup",
+        "bean sprouts",
+        "spring onions",
+        "chilli padi in soy sauce"
+      ],
+      "taste": [
+        "savory",
+        "light",
+        "umami"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Bouncy fish balls and fishcake in clear broth with vermicelli or yellow noodles and soy-chilli dip.",
+        "vi": "Bouncy fish balls and fishcake in clear broth with vermicelli or yellow noodles and soy-chilli dip."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        },
+        {
+          "title": "Ipoh cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ipoh_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese hawker staple, notable in Ipoh and Kampar; some stalls add pork meatballs. Halal status varies."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "chai-tow-kway",
+      "nameVi": "Chai tow kway",
+      "nameEn": "Fried radish cake",
+      "altNames": [
+        "菜頭粿",
+        "char koay kak",
+        "fried carrot cake",
+        "炒粿角"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice flour cake",
+        "preserved radish",
+        "garlic",
+        "eggs",
+        "bean sprouts",
+        "dark soy sauce"
+      ],
+      "taste": [
+        "savory",
+        "smoky",
+        "chewy"
+      ],
+      "dietary": [
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch",
+        "late-night"
+      ],
+      "description": {
+        "en": "Cubes of rice-flour radish cake wok-fried with egg, preserved radish and bean sprouts, light or in dark soy.",
+        "vi": "Cubes of rice-flour radish cake wok-fried with egg, preserved radish and bean sprouts, light or in dark soy."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Turnip cake – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Turnip_cake"
+        },
+        {
+          "title": "Penang cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Penang_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Teochew/Cantonese rice-flour cake stir-fried by hawkers; Penang's char koay kak is a local version. Often pork-free but halal status varies."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true
+    },
+    {
+      "id": "lor-bak",
+      "nameVi": "Lor bak",
+      "nameEn": "Five-spice pork rolls",
+      "altNames": [
+        "滷肉",
+        "ngo hiang",
+        "loh bak"
+      ],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "minced pork",
+        "five-spice powder",
+        "water chestnut",
+        "beancurd skin",
+        "lor (egg-thickened broth)",
+        "chilli sauce"
+      ],
+      "taste": [
+        "savory",
+        "fragrant",
+        "crunchy"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Five-spice pork rolled in beancurd skin and deep-fried, with a thick 'lor' dipping broth and chilli sauce.",
+        "vi": "Five-spice pork rolled in beancurd skin and deep-fried, with a thick 'lor' dipping broth and chilli sauce."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ngo hiang – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ngo_hiang"
+        },
+        {
+          "title": "Penang cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Penang_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Hokkien/Teochew dish especially associated with Penang hawkers. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": false
+    },
+    {
+      "id": "oyster-omelette",
+      "nameVi": "Oh chien",
+      "nameEn": "Oyster omelette",
+      "altNames": [
+        "蚵煎",
+        "o-chien",
+        "orh jian"
+      ],
+      "category": "savory",
+      "dishType": "seafood",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "small oysters",
+        "eggs",
+        "sweet potato starch",
+        "chilli sauce",
+        "coriander"
+      ],
+      "taste": [
+        "savory",
+        "chewy",
+        "rich"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Plump oysters in a crisp, chewy starch-and-egg omelette, served with chilli-garlic dip instead of gravy.",
+        "vi": "Plump oysters in a crisp, chewy starch-and-egg omelette, served with chilli-garlic dip instead of gravy."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        },
+        {
+          "title": "Penang cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Penang_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Hokkien/Teochew hawker dish; Malaysian versions skip the gravy and serve chilli sauce on the side. Often fried in pork lard."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1
+    },
+    {
+      "id": "penang-lor-mee",
+      "nameVi": "Loh mee",
+      "nameEn": "Penang braised gravy noodles",
+      "altNames": [
+        "滷麵",
+        "lor mee"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "yellow noodles",
+        "rice vermicelli",
+        "five-spice gravy",
+        "egg",
+        "pork slices",
+        "bean sprouts"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Noodles in a thick, five-spice gravy streaked with egg, topped with pork slices, egg and bean sprouts.",
+        "vi": "Noodles in a thick, five-spice gravy streaked with egg, topped with pork slices, egg and bean sprouts."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Lor mee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lor_mee"
+        },
+        {
+          "title": "Penang cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Penang_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Hokkien noodle dish from Zhangzhou; Penang's version is lighter than Singapore's. Typically topped with pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": false
+    },
+    {
+      "id": "kway-chap",
+      "nameVi": "Kway chap",
+      "nameEn": "Rice sheets with braised pork and offal",
+      "altNames": [
+        "粿汁",
+        "kueh chap",
+        "kuay chap"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "broad rice sheets",
+        "dark soy gravy",
+        "pork belly",
+        "pig offal",
+        "tofu",
+        "boiled eggs"
+      ],
+      "taste": [
+        "savory",
+        "herbal",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-offal",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Slippery rice sheets in dark soy broth with braised pork, intestines, tofu and egg.",
+        "vi": "Slippery rice sheets in dark soy broth with braised pork, intestines, tofu and egg."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Kway chap – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kway_chap"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Teochew dish popular among Malaysian Chinese. Non-halal: contains pork and pork offal."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "teochew-porridge",
+      "nameVi": "Teochew muay",
+      "nameEn": "Teochew rice porridge with sides",
+      "altNames": [
+        "潮州糜",
+        "muay"
+      ],
+      "category": "savory",
+      "dishType": "porridge",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "thin rice porridge",
+        "salted egg",
+        "pickled vegetables",
+        "preserved radish",
+        "braised pork",
+        "salted fish"
+      ],
+      "taste": [
+        "light",
+        "salty",
+        "savory"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg",
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Watery rice porridge with whole grains, eaten with an array of salty sides like braised pork and salted egg.",
+        "vi": "Watery rice porridge with whole grains, eaten with an array of salty sides like braised pork and salted egg."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Teochew porridge – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teochew_porridge"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Teochew dish adapted by immigrants in Malaysia; side dishes typically include braised pork, so not halal by default."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "pig-organ-soup",
+      "nameVi": "Chu chap thng",
+      "nameEn": "Pig's organ soup",
+      "altNames": [
+        "豬雜湯",
+        "chheng-thng",
+        "pork offal soup"
+      ],
+      "category": "savory",
+      "dishType": "soup",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "pig liver",
+        "intestines",
+        "stomach",
+        "pig blood curd",
+        "pork slices",
+        "salted vegetables",
+        "white pepper"
+      ],
+      "taste": [
+        "savory",
+        "light",
+        "herbal"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-offal"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Clear peppery soup of pork slices, liver, intestines and blood curd with salted vegetables, eaten with rice.",
+        "vi": "Clear peppery soup of pork slices, liver, intestines and blood curd with salted vegetables, eaten with rice."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Pig's organ soup – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pig%27s_organ_soup"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Malaysian/Singaporean Chinese soup. Non-halal: pork and pork offal."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "penang-bee-tai-bak",
+      "nameVi": "Bee tai bak",
+      "nameEn": "Silver needle noodle soup",
+      "altNames": [
+        "米苔目",
+        "loh shu fun",
+        "rat noodles",
+        "mee tai mak"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "silver needle rice noodles",
+        "clear soup",
+        "minced pork"
+      ],
+      "taste": [
+        "light",
+        "savory",
+        "chewy"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Short, slippery silver needle noodles in clear soup with minced pork; a Penang hawker favourite.",
+        "vi": "Short, slippery silver needle noodles in clear soup with minced pork; a Penang hawker favourite."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Penang cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Penang_cuisine"
+        },
+        {
+          "title": "Silver needle noodles – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Silver_needle_noodles"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese short rice noodles, called 'rat noodles' in Malaysia; Penang version uses minced pork."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "penang-duck-mee-sua",
+      "nameVi": "Ak twee mee sua",
+      "nameEn": "Herbal duck leg noodle soup",
+      "altNames": [
+        "鴨腿麵線",
+        "duck soup noodles"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "duck drumstick",
+        "thin wheat vermicelli (mee sua)",
+        "herbal soup"
+      ],
+      "taste": [
+        "herbal",
+        "savory",
+        "rich"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "A braised duck leg in a complex herbal broth with fine mee sua vermicelli.",
+        "vi": "A braised duck leg in a complex herbal broth with fine mee sua vermicelli."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Penang cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Penang_cuisine"
+        },
+        {
+          "title": "Duck soup noodles – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Duck_soup_noodles"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Hokkien dish found in Penang; halal status varies."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "bakkwa",
+      "nameVi": "Bak kwa",
+      "nameEn": "Barbecued meat jerky",
+      "altNames": [
+        "肉干",
+        "bakkwa",
+        "long yoke"
+      ],
+      "category": "snack",
+      "dishType": "cured",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "pork (traditional)",
+        "sugar",
+        "soy sauce",
+        "spices"
+      ],
+      "taste": [
+        "sweet",
+        "savory",
+        "smoky",
+        "chewy"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Sweet, smoky sheets of air-dried meat grilled over charcoal; a must-buy for Chinese New Year.",
+        "vi": "Sweet, smoky sheets of air-dried meat grilled over charcoal; a must-buy for Chinese New Year."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Bakkwa – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bakkwa"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese dried meat, smokier and sweeter in Malaysia; big seller at Chinese New Year. Traditionally pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "bak-chang",
+      "nameVi": "Bak chang",
+      "nameEn": "Glutinous rice dumpling",
+      "altNames": [
+        "肉粽",
+        "zongzi",
+        "bacang"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "glutinous rice",
+        "pork belly",
+        "shiitake",
+        "Chinese sausage",
+        "salted egg yolk",
+        "peanuts",
+        "bamboo leaves"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "chewy"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Glutinous rice packed with pork belly, mushroom and salted egg yolk, wrapped in bamboo leaves and boiled.",
+        "vi": "Glutinous rice packed with pork belly, mushroom and salted egg yolk, wrapped in bamboo leaves and boiled."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Zongzi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zongzi"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese leaf-wrapped dumpling eaten for the Duanwu (Dragon Boat) festival. Savoury versions use pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "tau-sar-pneah",
+      "nameVi": "Tau sar pneah",
+      "nameEn": "Tambun mung bean biscuit",
+      "altNames": [
+        "豆沙餅",
+        "Tambun biscuit",
+        "淡汶餅"
+      ],
+      "category": "snack",
+      "dishType": "confection",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "wheat flour",
+        "mung bean paste",
+        "sugar",
+        "fried shallots",
+        "lard",
+        "salt"
+      ],
+      "taste": [
+        "sweet",
+        "savory",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Flaky Penang pastry filled with sweet-salty mung bean paste and fried shallots; a classic souvenir.",
+        "vi": "Flaky Penang pastry filled with sweet-salty mung bean paste and fried shallots; a classic souvenir."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Tambun biscuit – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tambun_biscuit"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Penang Hokkien pastry believed to originate in Bukit Tambun; the traditional recipe contains lard."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "ham-chim-peng",
+      "nameVi": "Ham chim peng",
+      "nameEn": "Fried five-spice dough pancake",
+      "altNames": [
+        "鹹煎餅",
+        "haam ji peng"
+      ],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "wheat dough",
+        "sesame seeds",
+        "five-spice or red bean filling"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "chewy"
+      ],
+      "dietary": [],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Chewy deep-fried Cantonese dough pancake, sometimes sesame-coated, eaten for breakfast.",
+        "vi": "Chewy deep-fried Cantonese dough pancake, sometimes sesame-coated, eaten for breakfast."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ham chim peng – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ham_chim_peng"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Cantonese fried pastry sold at Chinese breakfast stalls."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "yau-char-kway",
+      "nameVi": "Yau char kway",
+      "nameEn": "Chinese fried dough sticks",
+      "altNames": [
+        "油炸鬼",
+        "cakoi",
+        "youtiao",
+        "eu char koay"
+      ],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "wheat flour dough",
+        "oil"
+      ],
+      "taste": [
+        "savory",
+        "crunchy",
+        "chewy"
+      ],
+      "dietary": [],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Twin sticks of fried dough eaten with coffee or soy milk, dipped in congee or bak kut teh.",
+        "vi": "Twin sticks of fried dough eaten with coffee or soy milk, dipped in congee or bak kut teh."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Youtiao – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Youtiao"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese cruller adopted nationwide as cakoi, sold at morning and night markets; dipped in bak kut teh or coffee."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "heong-peng",
+      "nameVi": "Heong peng",
+      "nameEn": "Ipoh fragrant biscuit",
+      "altNames": [
+        "香餅",
+        "heong peah"
+      ],
+      "category": "snack",
+      "dishType": "confection",
+      "origins": [
+        {
+          "provinceId": "my-perak",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "flaky pastry",
+        "maltose",
+        "shallots",
+        "sesame seeds"
+      ],
+      "taste": [
+        "sweet",
+        "fragrant",
+        "savory"
+      ],
+      "dietary": [],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Flaky round biscuits with a sticky malt-and-shallot filling and sesame crust; Ipoh's favourite souvenir.",
+        "vi": "Flaky round biscuits with a sticky malt-and-shallot filling and sesame crust; Ipoh's favourite souvenir."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Heong peng – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heong_peng"
+        },
+        {
+          "title": "Ipoh cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ipoh_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Malaysian Chinese pastry that originated in Teluk Intan and is famous in Ipoh."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "curry-chicken-bread",
+      "nameVi": "Kampar curry chicken bread",
+      "nameEn": "Curry chicken in a bread bowl",
+      "altNames": [
+        "咖喱面包鸡",
+        "golden pillow bread"
+      ],
+      "category": "savory",
+      "dishType": "bread",
+      "origins": [
+        {
+          "provinceId": "my-perak",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "bread bowl",
+        "chicken curry"
+      ],
+      "taste": [
+        "spicy",
+        "rich",
+        "savory"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "A hollowed loaf filled with chicken curry, mopped up with the bread; a Kampar speciality.",
+        "vi": "A hollowed loaf filled with chicken curry, mopped up with the bread; a Kampar speciality."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ipoh cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ipoh_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Speciality of Kampar near Ipoh (also Lukut, Negeri Sembilan), sold by Chinese eateries; halal status varies."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 2
+    },
+    {
+      "id": "lei-cha",
+      "nameVi": "Lei cha",
+      "nameEn": "Hakka thunder tea rice",
+      "altNames": [
+        "擂茶",
+        "thunder tea rice",
+        "ground tea"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "green tea leaves",
+        "mint and herbs",
+        "sesame seeds",
+        "peanuts",
+        "rice",
+        "chopped vegetables"
+      ],
+      "taste": [
+        "herbal",
+        "nutty",
+        "fresh",
+        "savory"
+      ],
+      "dietary": [
+        "vegan",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "lunch"
+      ],
+      "description": {
+        "en": "Rice topped with chopped greens and nuts, eaten with a soup of pounded tea leaves, herbs and sesame.",
+        "vi": "Rice topped with chopped greens and nuts, eaten with a soup of pounded tea leaves, herbs and sesame."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Lei cha – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lei_cha"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Hakka tradition brought to Malaysia; a plant-based dish with a pounded tea, herb, nut and seed soup."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "hakka-mee",
+      "nameVi": "Hakka mee",
+      "nameEn": "Hakka minced meat noodles",
+      "altNames": [
+        "客家麵",
+        "dabu mian"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "egg noodles",
+        "minced pork gravy"
+      ],
+      "taste": [
+        "savory",
+        "umami"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Springy noodles topped with a savoury minced pork gravy; a simple Hakka hawker classic.",
+        "vi": "Springy noodles topped with a savoury minced pork gravy; a simple Hakka hawker classic."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        },
+        {
+          "title": "Ipoh cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ipoh_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Hakka hawker dish based on dabu mian from Dabu County, China; usually topped with minced pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "abacus-seeds",
+      "nameVi": "Suan pan zi",
+      "nameEn": "Hakka abacus seeds",
+      "altNames": [
+        "算盘子",
+        "abacus beads"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "taro and tapioca dumplings",
+        "minced pork",
+        "shiitake or wood ear",
+        "dried shrimp",
+        "dried cuttlefish",
+        "firm bean curd"
+      ],
+      "taste": [
+        "savory",
+        "chewy",
+        "umami"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Chewy taro dumplings shaped like abacus beads, stir-fried with pork, mushroom and dried shrimp.",
+        "vi": "Chewy taro dumplings shaped like abacus beads, stir-fried with pork, mushroom and dried shrimp."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Abacus seeds – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Abacus_seeds"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Hakka festive dish eaten at Chinese New Year for wealth. Contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "kampua-mee",
+      "nameVi": "Kampua mee",
+      "nameEn": "Sibu Foochow dry noodles",
+      "altNames": [
+        "干盘面",
+        "kampua"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "wheat-and-egg noodles",
+        "pork lard",
+        "shallots",
+        "soy sauce",
+        "sliced pork"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Sibu's signature dry noodles tossed in lard and shallot oil, topped with sliced pork; plain, dark or red.",
+        "vi": "Sibu's signature dry noodles tossed in lard and shallot oil, topped with sliced pork; plain, dark or red."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Sibu – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sibu#Cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Foochow noodles brought to Sibu by Fuzhou migrants; tossed in pork lard. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "kompia",
+      "nameVi": "Kompia",
+      "nameEn": "Foochow bagel",
+      "altNames": [
+        "光饼",
+        "kompyang",
+        "guang bing",
+        "gong pian"
+      ],
+      "category": "snack",
+      "dishType": "bread",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "wheat flour",
+        "lard",
+        "onions",
+        "salt",
+        "sesame seeds",
+        "minced pork filling"
+      ],
+      "taste": [
+        "savory",
+        "chewy",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Small clay-oven bread with a hole, often stuffed with stewed pork mince; nicknamed the Foochow bagel.",
+        "vi": "Small clay-oven bread with a hole, often stuffed with stewed pork mince; nicknamed the Foochow bagel."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Kompyang – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kompyang"
+        },
+        {
+          "title": "Sibu – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sibu#Cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Fuzhou bread found in Sibu and Sitiawan (Perak); traditionally contains lard and is often filled with pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "dian-mian-hu",
+      "nameVi": "Dian mian hu",
+      "nameEn": "Foochow wok-edge rice noodle soup",
+      "altNames": [
+        "鼎边糊",
+        "ding bian hu"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice flour batter noodles",
+        "pork and cuttlefish stock",
+        "Sarawak white pepper"
+      ],
+      "taste": [
+        "savory",
+        "light",
+        "umami"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Rice batter set on a hot wok's rim and scraped into pork-and-cuttlefish broth; finished with Sarawak pepper.",
+        "vi": "Rice batter set on a hot wok's rim and scraped into pork-and-cuttlefish broth; finished with Sarawak pepper."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Sibu – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sibu#Cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Fuzhou dish in Sibu; broth usually made with pork and cuttlefish."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": false
+    },
+    {
+      "id": "bian-nyuk",
+      "nameVi": "Bian nyuk",
+      "nameEn": "Foochow pork wonton",
+      "altNames": [
+        "扁肉"
+      ],
+      "category": "savory",
+      "dishType": "soup",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "thin yanpi skin",
+        "lean minced pork",
+        "soup or dark soy dressing"
+      ],
+      "taste": [
+        "savory",
+        "light"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "breakfast"
+      ],
+      "description": {
+        "en": "Featherlight Foochow wontons of lean pork, served in soup or tossed dry alongside kampua.",
+        "vi": "Featherlight Foochow wontons of lean pork, served in soup or tossed dry alongside kampua."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Sibu – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sibu#Cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Sibu Foochow breakfast staple often eaten with kampua. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "chicken-chop",
+      "nameVi": "Chicken chop",
+      "nameEn": "Hainanese chicken chop",
+      "altNames": [
+        "Hainanese chicken chop"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "chicken thigh or breast",
+        "breadcrumbs or marinade",
+        "black pepper or brown sauce",
+        "fries",
+        "vegetables"
+      ],
+      "taste": [
+        "savory",
+        "rich"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Fried or grilled boneless chicken in black pepper or Hainanese brown sauce with fries and veg.",
+        "vi": "Fried or grilled boneless chicken in black pepper or Hainanese brown sauce with fries and veg."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Chicken chop – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chicken_chop"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Created by Hainanese cooks for British officers in colonial Malaya; a kopitiam staple. Halal status varies."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "mee-hailam",
+      "nameVi": "Mee Hailam",
+      "nameEn": "Hainanese braised noodles",
+      "altNames": [
+        "海南麵"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "egg noodles",
+        "meat or seafood",
+        "vegetables",
+        "dark soy gravy",
+        "calamansi lime"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "sour"
+      ],
+      "dietary": [
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Egg noodles stir-fried with meat or seafood and plenty of vegetables in dark soy gravy, with calamansi.",
+        "vi": "Egg noodles stir-fried with meat or seafood and plenty of vegetables in dark soy gravy, with calamansi."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Ubiquitous at Hainanese-run eateries; halal status varies."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "ngiu-chap",
+      "nameVi": "Ngiu chap",
+      "nameEn": "Sabah mixed beef noodle soup",
+      "altNames": [
+        "牛什",
+        "ngau chap",
+        "sup daging kerbau campur"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-sabah",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "beef or buffalo",
+        "beef offal (tripe, tongue, liver)",
+        "meatballs",
+        "daikon",
+        "noodles"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "herbal",
+        "umami"
+      ],
+      "dietary": [
+        "contains-beef",
+        "contains-offal"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Kota Kinabalu's beef noodle soup loaded with sliced beef, brisket, tendon, tripe and meatballs.",
+        "vi": "Kota Kinabalu's beef noodle soup loaded with sliced beef, brisket, tendon, tripe and meatballs."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ngiu chap – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ngiu_chap"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Brought by Hainanese migrants into Hakka Jesselton (Kota Kinabalu) in the 1930s; halal status varies."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "sang-nyuk-mee",
+      "nameVi": "Sang nyuk mee",
+      "nameEn": "Tawau pork noodles",
+      "altNames": [
+        "生肉面",
+        "mee sang nyuk"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-sabah",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "yellow noodles or vermicelli",
+        "marinated pork slices",
+        "pork bone broth",
+        "pork lard",
+        "offal"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "umami"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-offal"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Tawau's 'raw meat noodles': poached marinated pork in lard-scented pork broth, noodles dry or in soup.",
+        "vi": "Tawau's 'raw meat noodles': poached marinated pork in lard-scented pork broth, noodles dry or in soup."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Sang nyuk mee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sang_nyuk_mee"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Created in 1979 by two Chinese brothers in Tawau, from Teochew pork soup. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "beaufort-mee",
+      "nameVi": "Beaufort mee",
+      "nameEn": "Sabah wok-charred gravy noodles",
+      "altNames": [
+        "保佛面",
+        "mee Beaufort"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "my-sabah",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "handmade egg noodles",
+        "char siu or roast pork",
+        "chicken",
+        "choy sum",
+        "thick gravy"
+      ],
+      "taste": [
+        "savory",
+        "smoky",
+        "umami"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Charred handmade noodles with char siu, chicken and lots of choy sum in a thick gravy.",
+        "vi": "Charred handmade noodles with char siu, chicken and lots of choy sum in a thick gravy."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Beaufort mee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Beaufort_mee"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese speciality of Beaufort town, Sabah. Usually includes char siu or roast pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "manok-kacangma",
+      "nameVi": "Manok kacangma",
+      "nameEn": "Motherwort ginger chicken",
+      "altNames": [
+        "益母草鸡",
+        "ayam kacangma"
+      ],
+      "category": "savory",
+      "dishType": "stew",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "chicken",
+        "ginger",
+        "kacangma (motherwort)",
+        "Chinese wine or tuak (optional)"
+      ],
+      "taste": [
+        "herbal",
+        "savory",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Chicken braised with lots of ginger and dark motherwort herb; traditional confinement food in Sarawak.",
+        "vi": "Chicken braised with lots of ginger and dark motherwort herb; traditional confinement food in Sarawak."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Chinese-influenced Sarawak confinement dish for new mothers; non-Muslim cooks often add Chinese wine or tuak."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0
+    },
+    {
+      "id": "ayam-buah-keluak",
+      "nameVi": "Ayam buah keluak",
+      "nameEn": "Chicken with black keluak nuts",
+      "altNames": [
+        "buah keluak"
+      ],
+      "category": "savory",
+      "dishType": "stew",
+      "origins": [
+        {
+          "provinceId": "my-melaka",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "chicken",
+        "buah keluak nuts",
+        "tamarind",
+        "candlenuts",
+        "turmeric",
+        "chilli",
+        "galangal",
+        "belacan",
+        "lemongrass"
+      ],
+      "taste": [
+        "savory",
+        "sour",
+        "spicy",
+        "rich",
+        "bitter"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Chicken braised in tangy tamarind-spice gravy with earthy black keluak nuts, their flesh scooped and restuffed.",
+        "vi": "Chicken braised in tangy tamarind-spice gravy with earthy black keluak nuts, their flesh scooped and restuffed."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Ayam buah keluak – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ayam_buah_keluak"
+        },
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan dish; keluak came to Malacca from Java and Sumatra. Chicken version is pork-free but pork ribs are sometimes used."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2
+    },
+    {
+      "id": "babi-pongteh",
+      "nameVi": "Babi pongteh",
+      "nameEn": "Nyonya braised pork in bean paste",
+      "altNames": [
+        "pongteh"
+      ],
+      "category": "savory",
+      "dishType": "stew",
+      "origins": [
+        {
+          "provinceId": "my-melaka",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "pork belly",
+        "tauchu (fermented soybean)",
+        "gula melaka"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "salty",
+        "fermented"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Pork braised with fermented soybean paste and palm sugar until salty-sweet and tender; the original pongteh.",
+        "vi": "Pork braised with fermented soybean paste and palm sugar until salty-sweet and tender; the original pongteh."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan version of Chinese braised pork belly. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "nyonya-chap-chye",
+      "nameVi": "Nyonya chap chye",
+      "nameEn": "Nyonya braised mixed vegetables",
+      "altNames": [
+        "雜菜",
+        "cap cai"
+      ],
+      "category": "savory",
+      "dishType": "stew",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "cabbage",
+        "mixed vegetables",
+        "tauchu",
+        "dried prawns"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "light"
+      ],
+      "dietary": [
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Cabbage and mixed vegetables braised with fermented soybean paste and dried prawns, Nyonya style.",
+        "vi": "Cabbage and mixed vegetables braised with fermented soybean paste and dried prawns, Nyonya style."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        },
+        {
+          "title": "Cap cai – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cap_cai"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan take on a Hokkien mixed-vegetable dish, seasoned with tauchu and dried or fresh prawns."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "itik-tim",
+      "nameVi": "Itik tim",
+      "nameEn": "Nyonya duck and salted vegetable soup",
+      "altNames": [
+        "kiam chye ark th'ng",
+        "itek tim"
+      ],
+      "category": "savory",
+      "dishType": "soup",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "duck",
+        "preserved mustard greens",
+        "cabbage",
+        "nutmeg",
+        "Chinese mushrooms",
+        "tomatoes",
+        "peppercorns"
+      ],
+      "taste": [
+        "sour",
+        "salty",
+        "savory",
+        "herbal"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Duck simmered with salted mustard greens, tomato, nutmeg and peppercorns into a tangy, peppery soup.",
+        "vi": "Duck simmered with salted mustard greens, tomato, nutmeg and peppercorns into a tangy, peppery soup."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan (Nyonya) soup; halal status varies."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "perut-ikan",
+      "nameVi": "Perut ikan",
+      "nameEn": "Penang Nyonya fish-maw herb curry",
+      "altNames": [
+        "gulai perut ikan"
+      ],
+      "category": "savory",
+      "dishType": "curry",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "brined fish bellies",
+        "daun kaduk (wild pepper leaf)",
+        "herbs",
+        "vegetables",
+        "chilli",
+        "tamarind"
+      ],
+      "taste": [
+        "spicy",
+        "sour",
+        "herbal",
+        "fermented"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Spicy-sour Penang Nyonya stew of brined fish belly with wild pepper leaves and shredded herbs.",
+        "vi": "Spicy-sour Penang Nyonya stew of brined fish belly with wild pepper leaves and shredded herbs."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Classic Penang Nyonya dish, similar in flavour to asam pedas."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 2
+    },
+    {
+      "id": "kuih-pie-tee",
+      "nameVi": "Kuih pie tee",
+      "nameEn": "Crispy top hat tartlets",
+      "altNames": [
+        "pai ti",
+        "kuih jambang",
+        "top hats"
+      ],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "crispy flour cups",
+        "jicama",
+        "carrot",
+        "prawns",
+        "chilli sauce"
+      ],
+      "taste": [
+        "sweet",
+        "savory",
+        "crunchy",
+        "spicy"
+      ],
+      "dietary": [
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Crisp fried pastry cups filled with braised jicama and prawn, topped with chilli; a Nyonya party snack.",
+        "vi": "Crisp fried pastry cups filled with braised jicama and prawn, topped with chilli; a Nyonya party snack."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Kueh pie tee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pie_tee"
+        },
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan and Malay snack served at weddings, tea parties and Chinese New Year; Malay kuih jambang may use spiced beef."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true
+    },
+    {
+      "id": "kari-kapitan",
+      "nameVi": "Kari kapitan",
+      "nameEn": "Penang Nyonya captain's curry",
+      "altNames": [
+        "captain's chicken curry"
+      ],
+      "category": "savory",
+      "dishType": "curry",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "chicken",
+        "coconut milk",
+        "kaffir lime leaves",
+        "rempah spice paste"
+      ],
+      "taste": [
+        "spicy",
+        "rich",
+        "creamy",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "A rich, thick and drier Nyonya chicken curry with coconut milk and kaffir lime leaves.",
+        "vi": "A rich, thick and drier Nyonya chicken curry with coconut milk and kaffir lime leaves."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Kari kapitan – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kari_kapitan"
+        },
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Classic Penang Nyonya chicken curry; each family has its own recipe."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2
+    },
+    {
+      "id": "jiu-hu-char",
+      "nameVi": "Jiu hu char",
+      "nameEn": "Nyonya cuttlefish and jicama stir-fry",
+      "altNames": [
+        "炒鱿鱼丝"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "jicama or turnip",
+        "carrot",
+        "cabbage",
+        "dried cuttlefish"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "crunchy"
+      ],
+      "dietary": [
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Shredded jicama, carrot and cabbage fried with fine strips of dried cuttlefish; a Nyonya festive favourite.",
+        "vi": "Shredded jicama, carrot and cabbage fried with fine strips of dried cuttlefish; a Nyonya festive favourite."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan festive vegetable dish."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true
+    },
+    {
+      "id": "kerabu-bee-hoon",
+      "nameVi": "Kerabu bee hoon",
+      "nameEn": "Nyonya spicy vermicelli salad",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "salad",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "rice vermicelli",
+        "sambal belacan",
+        "calamansi lime",
+        "chopped herbs",
+        "spices"
+      ],
+      "taste": [
+        "spicy",
+        "sour",
+        "fresh",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Rice vermicelli tossed with sambal belacan, calamansi lime and finely chopped herbs.",
+        "vi": "Rice vermicelli tossed with sambal belacan, calamansi lime and finely chopped herbs."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Nyonya salad; one of many Peranakan kerabu dishes."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 2,
+      "nationwide": true
+    },
+    {
+      "id": "udang-masak-lemak-nenas",
+      "nameVi": "Udang masak lemak nenas",
+      "nameEn": "Prawns in pineapple coconut gravy",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "curry",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "prawns",
+        "pineapple",
+        "coconut milk",
+        "spice paste"
+      ],
+      "taste": [
+        "sour",
+        "sweet",
+        "creamy",
+        "spicy"
+      ],
+      "dietary": [
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Prawns and pineapple simmered in a sweet-sour, spiced coconut gravy.",
+        "vi": "Prawns and pineapple simmered in a sweet-sour, spiced coconut gravy."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan sweet-and-sour prawn dish."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 2,
+      "nationwide": true
+    },
+    {
+      "id": "nyonya-acar",
+      "nameVi": "Acar awak",
+      "nameEn": "Nyonya pickled vegetables",
+      "altNames": [
+        "Nyonya acar",
+        "acar"
+      ],
+      "category": "savory",
+      "dishType": "salad",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "cucumber",
+        "carrot",
+        "eggplant",
+        "long beans",
+        "vinegar",
+        "aromatic spices"
+      ],
+      "taste": [
+        "sour",
+        "sweet",
+        "spicy",
+        "crunchy"
+      ],
+      "dietary": [],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Tangy, spiced pickle of cucumber, carrot, eggplant and beans;; served as a Nyonya side dish.",
+        "vi": "Tangy, spiced pickle of cucumber, carrot, eggplant and beans;; served as a Nyonya side dish."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Acar – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Acar"
+        },
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Nyonya pickle more elaborate than Malay acar; localised from Indian achar."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true
+    },
+    {
+      "id": "masak-titik",
+      "nameVi": "Masak titik",
+      "nameEn": "Nyonya white pepper soup",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "soup",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "watermelon rind or green papaya",
+        "white peppercorns"
+      ],
+      "taste": [
+        "light",
+        "spicy",
+        "savory"
+      ],
+      "dietary": [],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Peppery Nyonya vegetable soup made with watermelon rind or green papaya.",
+        "vi": "Peppery Nyonya vegetable soup made with watermelon rind or green papaya."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan home-style vegetable soup."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true
+    },
+    {
+      "id": "ter-thor-thng",
+      "nameVi": "Ter thor th'ng",
+      "nameEn": "Nyonya pig stomach pepper soup",
+      "altNames": [
+        "tu tor th'ng",
+        "猪肚汤"
+      ],
+      "category": "savory",
+      "dishType": "soup",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "pig stomach",
+        "white peppercorns",
+        "salt"
+      ],
+      "taste": [
+        "savory",
+        "spicy",
+        "light"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-offal"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Pig stomach simmered with white peppercorns into a clear, peppery Nyonya soup.",
+        "vi": "Pig stomach simmered with white peppercorns into a clear, peppery Nyonya soup."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan soup requiring careful cleaning of the stomach. Non-halal: pork offal."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "seh-bak",
+      "nameVi": "Seh bak",
+      "nameEn": "Nyonya slow-braised spiced pork",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "stew",
+      "origins": [
+        {
+          "provinceId": "my-melaka",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "pork loin",
+        "herbs and spices",
+        "soy sauce"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "fragrant",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Pork marinated overnight in herbs and spices, then simmered slowly until meltingly tender.",
+        "vi": "Pork marinated overnight in herbs and spices, then simmered slowly until meltingly tender."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan dish also traditional to Malacca's Eurasian community. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": false
+    },
+    {
+      "id": "roti-babi",
+      "nameVi": "Roti babi",
+      "nameEn": "Nyonya fried pork sandwich",
+      "altNames": [],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "bread",
+        "spiced minced pork",
+        "egg wash",
+        "Worcestershire sauce",
+        "red chilli"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "crunchy"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Bread stuffed with spiced minced pork, dipped in egg and deep-fried; served with Worcestershire and chilli.",
+        "vi": "Bread stuffed with spiced minced pork, dipped in egg and deep-fried; served with Worcestershire and chilli."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Nyonya/Straits Chinese snack. Non-halal: contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 1,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "nyonya-chang",
+      "nameVi": "Nyonya chang",
+      "nameEn": "Nyonya rice dumpling",
+      "altNames": [
+        "娘惹粽",
+        "kueh chang"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "glutinous rice",
+        "minced pork",
+        "candied winter melon",
+        "spice mix",
+        "ground peanuts",
+        "butterfly pea flower",
+        "pandan leaves"
+      ],
+      "taste": [
+        "sweet",
+        "savory",
+        "fragrant",
+        "chewy"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Blue-and-white glutinous rice dumpling filled with sweet-savoury pork and candied winter melon.",
+        "vi": "Blue-and-white glutinous rice dumpling filled with sweet-savoury pork and candied winter melon."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Zongzi – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zongzi"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D179 research: Peranakan zongzi, often blue-tinted with butterfly pea and wrapped in pandan. Contains pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": false
+    },
+    {
       "id": "roti-tisu",
       "nameVi": "Roti tisu",
       "nameEn": "Paper-thin crispy flatbread",
@@ -9430,202 +13555,6 @@
       "country": "my",
       "nationwide": true,
       "halalCommon": true
-    },
-    {
-      "id": "ngiu-chap",
-      "nameVi": "Ngiu chap",
-      "nameEn": "Sabah mixed beef noodle soup",
-      "altNames": [
-        "ngau chap",
-        "sup daging kerbau campur"
-      ],
-      "category": "savory",
-      "dishType": "noodle-soup",
-      "origins": [
-        {
-          "provinceId": "my-sabah",
-          "regionId": "my-borneo",
-          "role": "primary"
-        }
-      ],
-      "regionIds": [
-        "my-borneo"
-      ],
-      "ingredients": [
-        "beef broth",
-        "sliced beef",
-        "beef balls",
-        "tendon",
-        "tripe and offal",
-        "rice vermicelli or yellow noodles",
-        "daikon"
-      ],
-      "taste": [
-        "savory",
-        "rich",
-        "herbal",
-        "umami"
-      ],
-      "dietary": [
-        "contains-beef",
-        "contains-offal"
-      ],
-      "mealTimes": [
-        "breakfast",
-        "lunch"
-      ],
-      "description": {
-        "en": "Iconic Sabah bowl of noodles in long-simmered beef broth with sliced beef, balls, tendon and assorted offal.",
-        "vi": "Iconic Sabah bowl of noodles in long-simmered beef broth with sliced beef, balls, tendon and assorted offal."
-      },
-      "photos": [],
-      "sources": [
-        {
-          "title": "Ngiu chap – Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Ngiu_chap"
-        },
-        {
-          "title": "Sabahan cuisine – Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
-        }
-      ],
-      "verification": {
-        "status": "seed-unverified",
-        "notes": "D179 research: Chinese (Hainanese, then Hakka) beef noodle dish from Kota Kinabalu and Penampang; pork-free but not necessarily halal."
-      },
-      "dataset": "seed",
-      "prominence": 1,
-      "country": "my",
-      "spiceLevel": 0
-    },
-    {
-      "id": "sang-nyuk-mee",
-      "nameVi": "Sang nyuk mee",
-      "nameEn": "Tawau raw-pork noodles",
-      "altNames": [
-        "sang nyuk mian"
-      ],
-      "category": "savory",
-      "dishType": "noodle-soup",
-      "origins": [
-        {
-          "provinceId": "my-sabah",
-          "regionId": "my-borneo",
-          "role": "primary"
-        }
-      ],
-      "regionIds": [
-        "my-borneo"
-      ],
-      "ingredients": [
-        "yellow noodles",
-        "marinated pork slices",
-        "pork broth",
-        "fried lard",
-        "meatballs",
-        "offal"
-      ],
-      "taste": [
-        "savory",
-        "rich",
-        "umami"
-      ],
-      "dietary": [
-        "contains-pork",
-        "contains-offal"
-      ],
-      "mealTimes": [
-        "breakfast",
-        "lunch"
-      ],
-      "description": {
-        "en": "Tawau noodles with tender poached pork slices in lard-scented pork broth, served dry or in soup.",
-        "vi": "Tawau noodles with tender poached pork slices in lard-scented pork broth, served dry or in soup."
-      },
-      "photos": [],
-      "sources": [
-        {
-          "title": "Sang nyuk mee – Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sang_nyuk_mee"
-        },
-        {
-          "title": "Sabahan cuisine – Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
-        }
-      ],
-      "verification": {
-        "status": "seed-unverified",
-        "notes": "D179 research: Created in 1979 by Chinese brothers in Tawau; Hakka for 'raw meat'. Pork-based, not halal."
-      },
-      "dataset": "seed",
-      "prominence": 2,
-      "country": "my",
-      "spiceLevel": 0,
-      "halalCommon": false
-    },
-    {
-      "id": "beaufort-mee",
-      "nameVi": "Beaufort mee",
-      "nameEn": "Beaufort gravy noodles",
-      "altNames": [
-        "mee Beaufort"
-      ],
-      "category": "savory",
-      "dishType": "noodles",
-      "origins": [
-        {
-          "provinceId": "my-sabah",
-          "regionId": "my-borneo",
-          "role": "primary"
-        }
-      ],
-      "regionIds": [
-        "my-borneo"
-      ],
-      "ingredients": [
-        "smoked handmade noodles",
-        "char siu",
-        "chicken",
-        "choy sum",
-        "garlic gravy"
-      ],
-      "taste": [
-        "savory",
-        "smoky",
-        "umami"
-      ],
-      "dietary": [
-        "contains-pork",
-        "contains-poultry"
-      ],
-      "mealTimes": [
-        "breakfast",
-        "lunch"
-      ],
-      "description": {
-        "en": "Smoked handmade noodles wok-fried with char siu, chicken and choy sum, finished with a thick gravy.",
-        "vi": "Smoked handmade noodles wok-fried with char siu, chicken and choy sum, finished with a thick gravy."
-      },
-      "photos": [],
-      "sources": [
-        {
-          "title": "Beaufort mee – Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Beaufort_mee"
-        },
-        {
-          "title": "Sabahan cuisine – Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Sabahan_cuisine"
-        }
-      ],
-      "verification": {
-        "status": "seed-unverified",
-        "notes": "D179 research: Chinese speciality of Beaufort town; typically uses char siu pork."
-      },
-      "dataset": "seed",
-      "prominence": 2,
-      "country": "my",
-      "spiceLevel": 0,
-      "halalCommon": false
     },
     {
       "id": "mee-tauhu",
