@@ -8,7 +8,7 @@
 | 2 | `tests/unit/pilot-sheet.test.ts` (new) | ✅ 6: hours parser (per day, split shifts, closed, `daily`; a missing day is an error); a filled row → a valid batch intake accepts → the enrichment makes a street-level venue pin + hours + price; incomplete facts skipped with a reason, second row adds a dish |
 | 3 | Real round trip (trial row, then removed) | `npm run data:pilot-sheet` → `npm run intake` dry run: ✅ 1 accepted (enrich). `--apply`: the importer log shows `enriched bun-cha-dong-xuan-…: openingHours, pin, mapsLink, price`, then the run **stopped and restored** — not because of this change: on clean `main`, `npm run data:restaurants` rebuilds 1,007 of 1,042 venues (the 6 cafés of D176 and 29 beer places of D178 were written straight into `data/hcmc-restaurants.json`), so the no-lost-ids guard refuses every Food import. Reported as a separate task; trial files removed, `data/` untouched |
 | 4 | `npm run data:pilot-brief` | ✅ `research-exchange/briefs/S6-02-PILOT.md` + `.csv`: 180 venues (District 1 65 not ready of 68 — 9 miss one fact, 23 two, 33 three; Thảo Điền 115 of 115) |
-| 5 | `npm run qa` | see below |
+| 5 | `npm run qa` | ✅ typecheck · lint · **334** unit/integration · build · e2e **210** + 2 skipped · auth e2e **86** · modules e2e **74** |
 
 ## D176 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
 
