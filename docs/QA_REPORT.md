@@ -1,5 +1,15 @@
 # QA report
 
+## S6-02 pin import + regenerated pilot brief — D179 (2026-12-02, branch `claude/laughing-babbage-ohmvtv` from `main` @ `6ab595d`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `tests/unit/enrich.test.ts` | ✅ 15 (4 new): a pin needs both coordinates, precision exact/building and a source also in `sources`; a search link is refused as `googleMapsUrl`; `pinProblem` refuses a downgrade and a move beyond 1.5 km; `applyEnrichment` sets pin + precision + place link and cites the page, never applies a refused pin; intake dry run accepts a nearby exact pin for a real street-level venue and rejects far, outside-HCMC and downgrade pins |
+| 2 | `tests/unit/pilot-sheet.test.ts` (new) | ✅ 6: hours parser (per day, split shifts, closed, `daily`; a missing day is an error); a filled row → a valid batch intake accepts → the enrichment makes a street-level venue pin + hours + price; incomplete facts skipped with a reason, second row adds a dish |
+| 3 | Real round trip (trial row, then removed) | `npm run data:pilot-sheet` → `npm run intake` dry run: ✅ 1 accepted (enrich). `--apply`: the importer log shows `enriched bun-cha-dong-xuan-…: openingHours, pin, mapsLink, price`, then the run **stopped and restored** — not because of this change: on clean `main`, `npm run data:restaurants` rebuilds 1,007 of 1,042 venues (the 6 cafés of D176 and 29 beer places of D178 were written straight into `data/hcmc-restaurants.json`), so the no-lost-ids guard refuses every Food import. Reported as a separate task; trial files removed, `data/` untouched |
+| 4 | `npm run data:pilot-brief` | ✅ `research-exchange/briefs/S6-02-PILOT.md` + `.csv`: 180 venues (District 1 65 not ready of 68 — 9 miss one fact, 23 two, 33 three; Thảo Điền 115 of 115) |
+| 5 | `npm run qa` | see below |
+
 ## D176 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
 
 | Check | Result |

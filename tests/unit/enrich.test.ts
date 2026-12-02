@@ -1,7 +1,7 @@
 /** Enrichment of existing business profiles through the research exchange (CC-ENRICH-*). */
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { applyEnrichment, enrichProblems, type EnrichableRecord } from "@/lib/data/enrich";
+import { applyEnrichment, enrichProblems, pinProblem, PIN_MOVE_LIMIT_KM, type EnrichableRecord } from "@/lib/data/enrich";
 import { BatchDishSchema, BatchSchema, validateVenues, type Batch } from "@/lib/data/exchange";
 import { DishRestaurantLinkSchema, RestaurantSchema } from "@/lib/data/schema";
 
@@ -45,7 +45,8 @@ describe("enrichment — contract", () => {
     expect(enrichProblems({ sources: ["https://a.vn/x"], openingHours: H })).toEqual(expect.arrayContaining([expect.stringMatching(/existing establishment id/), expect.stringMatching(/fieldSources.openingHours/)]));
     expect(enrichProblems({ id: "x", sources: ["https://a.vn/x"], priceRange: "$", fieldSources: { priceRange: "https://b.vn/y" } })).toEqual([expect.stringMatching(/must also be listed in sources/)]);
     expect(enrichProblems({ id: "x", sources: ["https://a.vn/x"], dishes: [{ dishId: "pho-sai-gon", priceVnd: { min: 50000, max: 60000 } }] })).toEqual([expect.stringMatching(/needs the url/)]);
-    expect(enrichProblems({ id: "x", sources: ["https://a.vn/x"], lon: 106.7, lat: 10.7 })).toEqual(expect.arrayContaining([expect.stringMatching(/omit lon\/lat/)]));
+    // S6-02: a pin now needs its precision (exact | building) and the place page it was read from
+    expect(enrichProblems({ id: "x", sources: ["https://a.vn/x"], lon: 106.7, lat: 10.7 })).toEqual(expect.arrayContaining([expect.stringMatching(/coordinatePrecision must be exact or building/), expect.stringMatching(/needs coordinateSource/)]));
     expect(enrichProblems({ id: "x", sources: ["https://a.vn/x"], contact: { phone: "028 1234 5678" }, fieldSources: { phone: "https://a.vn/x" } })).toEqual([]);
   });
 
@@ -126,5 +127,51 @@ describe("enrichment — canonical data provenance", () => {
   it("every venue with a phone cites the source of that phone", () => {
     for (const r of read("data/hcmc-restaurants.json").restaurants as { id: string; contact?: { phone?: string }; sources: { note?: string }[] }[])
       if (r.contact?.phone) expect(r.sources.some((s) => /Source for: [^)]*phone/.test(s.note ?? "")), r.id).toBe(true);
+  });
+});
+
+// S6-02: a better pin (and the Maps place link) for an EXISTING venue, so researched pins can make a branch pilot-ready.
+describe("enrichment — pin and Maps link (S6-02)", () => {
+  const PAGE = "https://maps.app.goo.gl/AbCdEf123";
+  const street = (read("data/hcmc-restaurants.json").restaurants as { id: string; coordinates: [number, number]; coordinatePrecision?: string; isSample?: boolean }[])
+    .find((r) => r.coordinatePrecision === "street" && !r.isSample)!;
+  const near = (p: [number, number], dLat = 0.0005): [number, number] => [p[0], p[1] + dLat]; // ≈ 55 m north
+  const pinVenue = (over: object = {}) => ({ id: street.id, enrich: true, name: "Quán X", address: "1 Lê Lợi", sources: [PAGE],
+    lon: near(street.coordinates)[0], lat: near(street.coordinates)[1], coordinatePrecision: "exact", coordinateSource: PAGE, googleMapsUrl: PAGE, ...over });
+
+  it("contract: both coordinates, exact|building, and a source that is also in sources; a search link is refused", () => {
+    expect(enrichProblems({ id: "x", sources: [PAGE], lon: 106.7, lat: 10.77, coordinatePrecision: "exact", coordinateSource: PAGE })).toEqual([]);
+    expect(enrichProblems({ id: "x", sources: [PAGE], lon: 106.7, coordinatePrecision: "exact", coordinateSource: PAGE })).toEqual([expect.stringMatching(/both lon and lat/)]);
+    expect(enrichProblems({ id: "x", sources: [PAGE], lon: 106.7, lat: 10.77, coordinatePrecision: "street", coordinateSource: PAGE })).toEqual([expect.stringMatching(/exact or building/)]);
+    expect(enrichProblems({ id: "x", sources: ["https://a.vn/x"], lon: 106.7, lat: 10.77, coordinatePrecision: "exact", coordinateSource: PAGE })).toEqual([expect.stringMatching(/also be listed in sources/)]);
+    expect(enrichProblems({ id: "x", sources: [PAGE], googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=pho" })).toEqual([expect.stringMatching(/place link/)]);
+    expect(enrichProblems({ id: "x", sources: [PAGE], googleMapsUrl: PAGE })).toEqual([]); // a Maps link alone is a valid enrichment
+  });
+
+  it("pinProblem: never a downgrade, never a jump beyond the limit; an upgrade nearby is fine", () => {
+    const at: [number, number] = [106.7, 10.77];
+    expect(pinProblem({ coordinates: at, coordinatePrecision: "street" }, { lon: 106.7, lat: 10.7705, coordinatePrecision: "exact" })).toBeNull();
+    expect(pinProblem({ coordinates: at, coordinatePrecision: "exact" }, { lon: 106.7, lat: 10.7705, coordinatePrecision: "building" })).toMatch(/downgrade/);
+    expect(pinProblem({ coordinates: at, coordinatePrecision: "street" }, { lon: 106.7, lat: 10.77 + (PIN_MOVE_LIMIT_KM + 0.5) / 111, coordinatePrecision: "exact" })).toMatch(/km from the recorded pin/);
+  });
+
+  it("applyEnrichment sets the pin, precision and place link, citing the place page", () => {
+    const rec = { ...record(), coordinates: [106.7, 10.77] as [number, number], coordinatePrecision: "street" as const };
+    const changes = applyEnrichment(rec, { sources: [PAGE], lon: 106.7, lat: 10.7704, coordinatePrecision: "exact", coordinateSource: PAGE, googleMapsUrl: PAGE }, "2026-12-02");
+    expect(changes).toEqual(["pin", "mapsLink"]);
+    expect(rec).toMatchObject({ coordinates: [106.7, 10.7704], coordinatePrecision: "exact", googleMapsPlaceUrl: PAGE, lastVerified: "2026-12-02" });
+    expect(rec.sources.find((x) => x.url === PAGE)?.note).toMatch(/map pin \(exact\).*Google Maps place link/);
+    // a refused pin is never applied
+    const exact = { ...record(), coordinates: [106.7, 10.77] as [number, number], coordinatePrecision: "exact" as const };
+    expect(applyEnrichment(exact, { sources: [PAGE], lon: 106.7, lat: 10.7704, coordinatePrecision: "building", coordinateSource: PAGE }, "2026-12-02")).toEqual([]);
+    expect(exact.coordinates).toEqual([106.7, 10.77]);
+  });
+
+  it("validateVenues (intake dry run): a nearby exact pin for a street-level venue is accepted; far, outside HCMC or downgrades are rejected", () => {
+    expect(validateVenues(batch([pinVenue()]), ctx)[0]).toMatchObject({ decision: "accept", action: "enrich" });
+    expect(validateVenues(batch([pinVenue({ lat: street.coordinates[1] + 0.05 })]), ctx)[0].reasons.join()).toMatch(/km from the recorded pin/);
+    expect(validateVenues(batch([pinVenue({ lon: 105.0, lat: 10.0 })]), ctx)[0].reasons.join()).toMatch(/outside Ho Chi Minh City/);
+    const exact = (read("data/hcmc-restaurants.json").restaurants as { id: string; coordinates: [number, number]; coordinatePrecision?: string }[]).find((r) => r.coordinatePrecision === "exact")!;
+    expect(validateVenues(batch([pinVenue({ id: exact.id, lon: exact.coordinates[0], lat: exact.coordinates[1] + 0.0004, coordinatePrecision: "building" })]), ctx)[0].reasons.join()).toMatch(/downgrade/);
   });
 });

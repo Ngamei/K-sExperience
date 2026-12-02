@@ -8,7 +8,7 @@ import { z } from "zod";
 import { normalizeVi, slugify } from "../search/normalize";
 import { pointInGeometry, haversineKm, type GeoJsonGeometry, type LngLat } from "../geo/geo";
 import { LinkPhotoSchema, OpeningHoursSchema, PRICE_RANGES, VENUE_TYPES } from "./schema";
-import { enrichProblems } from "./enrich";
+import { enrichProblems, pinProblem } from "./enrich";
 
 export const EXCHANGE_EXPERIENCES = ["food", "coffee", "bars", "spa", "beauty", "shopping", "sport"] as const; // D109 · D110: beauty + shopping
 export const AGENTS = ["claude-code", "chatgpt", "codex", "product-owner"] as const;
@@ -54,7 +54,8 @@ export const BatchVenueSchema = z.object({
   }).optional(),
   /**
    * Enrichment of an EXISTING establishment (`id` required): adds contact / openingHours / priceRange / closure and
-   * dish-link prices without re-geocoding or creating anything. See src/lib/data/enrich.ts.
+   * dish-link prices, a better pin (exact|building, with coordinateSource) and the Maps place link — never creates
+   * anything or re-geocodes. See src/lib/data/enrich.ts.
    */
   enrich: z.boolean().optional(),
   /** Field-level provenance: the URL each profile field was read from (must also be in `sources`). */
@@ -95,7 +96,7 @@ export const streetOf = (address: string) => normalizeVi(address.split(",")[0].r
 /** Base house number for matching branches of the same building ("144/3" ↔ "144", "181-185" ↔ "181"). */
 export const numberOf = (address: string) => ((address.split(",")[0].match(HOUSE)?.[1] ?? "").match(/^\d+/) ?? [""])[0];
 
-export interface ExistingEstablishment { id: string; experience: string; name: string; address: string; coordinates: LngLat }
+export interface ExistingEstablishment { id: string; experience: string; name: string; address: string; coordinates: LngLat; coordinatePrecision?: "exact" | "building" | "street" }
 export interface ValidationCtx {
   dishIds: Set<string>;
   moduleItems: Record<string, Set<string>>;
@@ -123,6 +124,11 @@ export function validateVenues(batch: Batch, ctx: ValidationCtx): VenueVerdict[]
       if (batch.experience !== "food") reasons.push("enrich venues are supported for Food establishments only (module establishments: not yet)");
       const ex = ctx.establishments.find((e) => e.id === v.id && e.experience === batch.experience);
       if (v.id && !ex) reasons.push(`enrich: no existing ${batch.experience} establishment with id "${v.id}"`);
+      if (ex && v.lon != null && v.lat != null) {
+        const why = pinProblem(ex, v);
+        if (why) reasons.push(why);
+        if (!ctx.hcmc.some((g) => pointInGeometry([v.lon!, v.lat!], g))) reasons.push("pin: outside Ho Chi Minh City");
+      }
       let offerings = 0, priced = 0;
       for (const d of v.dishes ?? []) {
         const dishId = typeof d === "string" ? d : d.dishId;
