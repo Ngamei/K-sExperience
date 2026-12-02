@@ -15,6 +15,9 @@ import { lbl, VENUE_LABELS } from "@/lib/i18n/labels";
 import { PRICE_RANGES, VENUE_TYPES } from "@/lib/data/schema";
 import { Button } from "@/components/ui/button";
 import { Chip } from "@/components/ui/chip";
+import { Leaf } from "lucide-react";
+import { VegBadge, useVegLevels } from "@/components/food/veg-badge";
+import { VEG_LABEL, type VegLevel } from "@/lib/food/vegetarian";
 import { Badge } from "@/components/ui/badge";
 import { SampleBadge } from "@/components/food/badges";
 import { useBrowseAvailability, useFoodData } from "@/components/food/food-data";
@@ -39,14 +42,18 @@ export function NearbyView() {
   // Nearby keeps its own radius (the Catalogue's distance filter is separate): undefined = automatic
   // (1 km, widened to 3 km when fewer than 5 places are that close), null = all of HCMC.
   const [chosenKm, setChosenKm] = useState<number | null | undefined>(undefined);
+  // D171: vegetarian filter — "only" = vegetarian restaurants; "any" = vegetarian restaurants + places with vegetarian dishes.
+  const veg = useVegLevels();
+  const [vegFilter, setVegFilter] = useState<"only" | "any" | null>(null);
 
   const all = useMemo(() => {
     const f = { ...filters, maxDistanceKm: null };
     return [...availability.restaurants.values()]
       .filter((r) => restaurantMatches(r, f, { availability, saved: new Set(), tried: new Set(), origin, now }))
+      .filter((r) => !vegFilter || (vegFilter === "only" ? veg.get(r.id) === "only" : veg.has(r.id)))
       .map((r) => ({ r, km: haversineKm(origin, r.coordinates) }))
       .sort((a, b) => a.km - b.km);
-  }, [availability, filters, origin, now]);
+  }, [availability, filters, origin, now, veg, vegFilter]);
   const radiusKm = chosenKm === undefined ? autoRadiusKm(all.map((v) => v.km)) : chosenKm;
   const venues = useMemo(() => (radiusKm === null ? all : all.filter((v) => v.km <= radiusKm)), [all, radiusKm]);
   // D119: the place tapped on the map moves to the top of the list.
@@ -82,6 +89,8 @@ export function NearbyView() {
             {[1, 3, 5].map((km) => <Chip key={km} active={radiusKm === km} onClick={() => setChosenKm(km)} data-testid={`nearby-km-${km}`}>≤ {km} km</Chip>)}
             <Chip active={radiusKm === null} onClick={() => setChosenKm(null)} data-testid="nearby-km-all">{locale === "vi" ? "Tất cả" : "All"}</Chip>
             <Chip active={filters.openNow} onClick={() => set({ openNow: !filters.openNow })}>{t("filters.openNow")}</Chip>
+            <Chip active={vegFilter === "only"} onClick={() => setVegFilter((v) => (v === "only" ? null : "only"))} data-testid="nearby-veg-only"><Leaf className="size-3.5" /> {VEG_LABEL.only[locale]}</Chip>
+            <Chip active={vegFilter === "any"} onClick={() => setVegFilter((v) => (v === "any" ? null : "any"))} data-testid="nearby-veg-any"><Leaf className="size-3.5" /> {VEG_LABEL.options[locale]}</Chip>
           </div>
           <div className="no-scrollbar -mx-3 flex gap-1.5 overflow-x-auto px-3 lg:mx-0 lg:gap-2 lg:px-0">
             {PRICE_RANGES.map((p) => <Chip key={p} active={filters.budget.includes(p)} onClick={() => set({ budget: toggleIn(filters.budget, p) })}>{p}</Chip>)}
@@ -95,7 +104,7 @@ export function NearbyView() {
             <Store className="mx-auto size-8 text-muted" />
             <h2 className="mt-2 font-display text-xl">{t("nearby.emptyFiltered")}</h2>
             <p className="mx-auto mt-1 max-w-sm text-sm text-muted">{t("nearby.emptyFilteredBody", { n: availability.restaurants.size })}</p>
-            <Button className="mt-4" variant="outline" onClick={() => { setChosenKm(null); set({ maxDistanceKm: null, openNow: false, budget: [], venueTypes: [] }); }} data-testid="nearby-clear-filters">{t("nearby.clearFilters")}</Button>
+            <Button className="mt-4" variant="outline" onClick={() => { setChosenKm(null); setVegFilter(null); set({ maxDistanceKm: null, openNow: false, budget: [], venueTypes: [] }); }} data-testid="nearby-clear-filters">{t("nearby.clearFilters")}</Button>
           </div>
         ) : venues.length === 0 ? (
           <div className="mt-6 rounded-3xl border border-dashed border-line bg-paper p-6 text-center" data-testid="nearby-empty" data-kind="no-venues">
@@ -111,14 +120,14 @@ export function NearbyView() {
               const open = isOpenAt(r.openingHours, now);
               return (
                 <li key={r.id} data-venue-id={r.id}>
-                  {selected === r.id ? <SelectedCard r={r} km={km} open={open} photo={photoFor(r.id)} art={artFor(r.id, 84)} dishes={ls.map((l) => dishById.get(l.dishId)?.nameVi).filter((x): x is string => !!x)} /> : (
+                  {selected === r.id ? <SelectedCard r={r} veg={veg.get(r.id)} km={km} open={open} photo={photoFor(r.id)} art={artFor(r.id, 84)} dishes={ls.map((l) => dishById.get(l.dishId)?.nameVi).filter((x): x is string => !!x)} /> : (
                   <button type="button" onClick={() => setSelected(r.id)} aria-label={`${r.name} — ${t("nearby.showOnMap")}`}
                     className="flex w-full gap-3 rounded-2xl border border-line/80 bg-paper p-3 text-left transition hover:border-forest/30" data-testid="venue-card">
                     <Thumb photo={photoFor(r.id)} art={artFor(r.id, 64)} />
                     <div className="min-w-0 flex-1">
                       <div className="flex items-start justify-between gap-2">
                         <div className="min-w-0">
-                          <div className="flex flex-wrap items-center gap-1.5"><span className="font-medium">{r.name}</span>{r.isSample && <SampleBadge />}</div>
+                          <div className="flex flex-wrap items-center gap-1.5"><span className="font-medium">{r.name}</span>{r.isSample && <SampleBadge />}<VegBadge level={veg.get(r.id)} /></div>
                           <p className="text-xs text-muted"><MapPin className="mr-0.5 inline size-3" />{r.neighbourhood} · {lbl(VENUE_LABELS, r.venueType, locale)}{r.priceRange ? ` · ${r.priceRange}` : ""}</p>
                         </div>
                         <div className="shrink-0 text-right text-xs">
@@ -143,8 +152,8 @@ export function NearbyView() {
 }
 
 /** D119 — the place tapped on the map: a slightly larger card with its address and quick actions. */
-function SelectedCard({ r, km, open, photo, art, dishes }: {
-  r: Restaurant; km: number; open: boolean | null; photo: { url: string; label: string } | null; art: string; dishes: string[];
+function SelectedCard({ r, veg, km, open, photo, art, dishes }: {
+  r: Restaurant; veg?: VegLevel; km: number; open: boolean | null; photo: { url: string; label: string } | null; art: string; dishes: string[];
 }) {
   const { t } = useT();
   const saved = useUser((s) => s.savedVenues.includes(r.id));
@@ -168,6 +177,7 @@ function SelectedCard({ r, km, open, photo, art, dishes }: {
           <h2 className="truncate text-lg font-semibold">{r.name}</h2>
           <span className="shrink-0 text-sm font-semibold text-forest">{t("nearby.km", { n: km.toFixed(1) })}</span>
         </div>
+        {veg && <div className="mt-0.5"><VegBadge level={veg} /></div>}
         <p className="text-xs text-charcoal/80" data-testid="selected-address">{r.address}</p>
         <div className="mt-1.5 flex flex-wrap gap-1">
           {dishes.map((d) => <Badge key={d} tone="ochre">{d}</Badge>)}

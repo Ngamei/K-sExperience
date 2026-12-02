@@ -344,3 +344,24 @@ test("D134/D149: on the Food Map, clicking a dish in the list opens its card ove
   await preview.getByTestId("preview-view-dish").click();
   await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
 });
+
+test("D171: vegetarian badges and Nearby filters — vegetarian only vs vegetarian options", async ({ page }) => {
+  await page.goto("/nearby/");
+  await page.getByTestId("nearby-km-all").click();
+  const cards = page.getByTestId("venue-card");
+  await cards.first().waitFor();
+  const all = await cards.count();
+  await page.getByTestId("nearby-veg-only").click();
+  await expect.poll(() => cards.count()).toBeLessThan(all);
+  const only = await cards.count();
+  expect(only).toBeGreaterThan(0);
+  for (const c of (await cards.all()).slice(0, 8)) await expect(c.getByTestId("veg-only")).toBeVisible();
+  await page.getByTestId("nearby-veg-any").click(); // vegetarian restaurants + places with vegetarian dishes
+  await expect.poll(() => cards.count()).toBeGreaterThan(only);
+  for (const c of (await cards.all()).slice(0, 12)) await expect(c.locator('[data-testid="veg-only"], [data-testid="veg-options"]')).toHaveCount(1);
+  // a vegetarian restaurant's page says so; a mixed restaurant with a chay dish says "options"
+  await page.goto("/places/pho-sol-thao-dien-37-xuan-thuy/");
+  await expect(page.getByTestId("place-detail").getByTestId("veg-options")).toBeVisible();
+  await page.goto("/places/pho-hoa-pasteur/");
+  await expect(page.getByTestId("place-detail").locator('[data-testid^="veg-"]')).toHaveCount(0);
+});
