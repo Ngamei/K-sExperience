@@ -50,7 +50,14 @@ export function TriedStampButton({ dishId, regionId, onStamped, testid = "tried-
           if (typeof navigator !== "undefined") navigator.vibrate?.(30);
           onStamped?.();
         }}
-        onPointerDown={() => { if (!tried) return; setHolding(true); timer.current = setTimeout(remove, HOLD_MS); }}
+        onPointerDown={(e) => {
+          if (!tried) return;
+          // Keep the pointer on the button for the whole hold: a late layout shift (e.g. the dish photo loading) must
+          // not move the button out from under a still finger/mouse and cancel the hold (pointerleave).
+          e.currentTarget.setPointerCapture?.(e.pointerId);
+          setHolding(true);
+          timer.current = setTimeout(remove, HOLD_MS);
+        }}
         onPointerUp={stop}
         onPointerLeave={stop}
         onPointerCancel={stop}
