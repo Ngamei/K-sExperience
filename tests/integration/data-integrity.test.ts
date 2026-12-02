@@ -116,6 +116,8 @@ describe("HCMC establishments", () => {
       expect(p.credit).toBeTruthy();
       // Allow-list (D89): CC / public-domain photos from Wikimedia Commons or Flickr; the Pexels License only for a
       // pexels.com source. Any other licence or host fails.
+      // D175: AI-generated images supplied by the PO — self-hosted, no outside source, and labelled as AI-generated.
+      if (/AI-generated/.test(p.credit)) { expect(p.url, d.id).toMatch(/^\/images\/dishes\/.+\.webp$/); expect(p.license, d.id).toMatch(/AI-generated/); expect(p.sourceUrl, d.id).toBeUndefined(); continue; }
       if (/^https:\/\/www\.pexels\.com\/photo\//.test(p.sourceUrl)) expect(p.license, d.id).toBe("Pexels License");
       else {
         expect(p.license, d.id).toMatch(/CC|Public domain|CC0/i);

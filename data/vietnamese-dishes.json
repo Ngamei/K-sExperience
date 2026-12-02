@@ -163,7 +163,13 @@
         "vi": "Phở Nam Định — một trong những cái nôi của phở, nước dùng đậm vị nước mắm.",
         "en": "The Nam Định tradition often credited as a cradle of phở, with a deeper, fish-sauce-seasoned broth."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pho-bo-nam-dinh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -212,7 +218,13 @@
         "vi": "Bánh phở lá cuốn thịt bò xào và rau thơm, đặc sản phố Ngũ Xã.",
         "en": "Wide sheets of fresh phở noodle rolled around stir-fried beef and herbs, a Ngũ Xã specialty."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pho-cuon.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -264,7 +276,13 @@
         "vi": "Phở trộn nguội với nước sốt chua ngọt, thịt quay, lòng và lạc rang.",
         "en": "A cold, dry phở dressed in a tangy sweet-sour sauce with roast pork, offal and peanuts."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pho-chua-lang-son.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1202,7 +1220,13 @@
         "vi": "Nem hình vuông nhân cua bể, rán giòn.",
         "en": "Square spring rolls packed with sea crab, fried until shattering-crisp."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nem-cua-be-hai-phong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1303,7 +1327,13 @@
         "vi": "Bún cá cay với cá rán, chả cá và cần tây.",
         "en": "Spicy fish noodle soup with fried fish, fish cake and celery."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-ca-cay-hai-phong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1456,7 +1486,13 @@
         "vi": "Bánh gai đen dẻo làm từ lá gai và bột nếp, đặc sản Ninh Giang.",
         "en": "Black, chewy cakes of ramie leaf and glutinous rice from Ninh Giang."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-gai-ninh-giang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1555,7 +1591,13 @@
         "vi": "Bánh canh với cá đồng trong nước dùng cay nồng, đặc sản Quỳnh Côi.",
         "en": "Thick noodles with freshwater fish in a peppery broth, from Quỳnh Côi."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/canh-ca-quynh-coi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1603,7 +1645,13 @@
         "vi": "Cá trắm kho niêu đất nhiều giờ đến khi xương mềm.",
         "en": "Black carp braised for many hours in clay pots until the bones soften."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ca-kho-lang-vu-dai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1649,7 +1697,13 @@
         "vi": "Nem làm từ thịt và bì lợn, thính gạo, ăn kèm lá sung.",
         "en": "Fermented pork and pork-skin parcels eaten with fig leaves."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nem-nam-giao-thuy.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1747,7 +1801,13 @@
         "vi": "Thịt dê núi tái chanh, hấp hoặc nướng, chấm tương bần.",
         "en": "Mountain goat served rare, steamed or grilled with herbs and fermented bean dip."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/de-nui-ninh-binh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1846,7 +1906,13 @@
         "vi": "Gà Đông Tảo chân to, đặc sản Hưng Yên, luộc hoặc hấp.",
         "en": "The famed thick-legged chicken breed of Hưng Yên, steamed or braised."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ga-dong-tao.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -1954,7 +2020,13 @@
         "vi": "Cháo nấu cùng củ ấu tẩu đã khử độc, chân giò, món ăn đêm Hà Giang.",
         "en": "A bitter-warm porridge made with carefully detoxified ấu tẩu root, a Hà Giang night food."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chao-au-tau.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2001,7 +2073,13 @@
         "vi": "Bánh cuốn chan nước dùng xương nóng thay vì chấm nước mắm.",
         "en": "Rice rolls served in a hot bone broth rather than with dipping sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-cuon-cao-bang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2047,7 +2125,13 @@
         "vi": "Vịt quay nhồi lá mắc mật, da giòn bóng.",
         "en": "Duck roasted with fragrant mắc mật leaves until the skin is lacquered."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/vit-quay-lang-son.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2206,7 +2290,13 @@
         "vi": "Bánh nếp hình sừng bò của người Tày, ngọt vị đường phên.",
         "en": "Cone-shaped Tày sticky rice cakes sweetened with brown sugar."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-cooc-mo.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2313,7 +2403,13 @@
         "vi": "Món hầm lòng có vị đắng của người Thái, dùng để đãi khách quý.",
         "en": "A bitter Thái stew of offal, prized as a dish for honoured guests."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nam-pia.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2422,7 +2518,13 @@
         "vi": "Xôi nếp Tú Lệ dẻo thơm, ăn với muối vừng.",
         "en": "Famously fragrant sticky rice from the Tú Lệ valley."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/xoi-tu-le.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2467,7 +2569,13 @@
         "vi": "Gạo nếp nướng trong ống nứa, chấm muối vừng.",
         "en": "Sticky rice roasted inside bamboo tubes, eaten with sesame salt."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-lam-hoa-binh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2571,7 +2679,13 @@
         "vi": "Thịt lợn lên men gói lá ổi của người Mường.",
         "en": "Mường-style fermented pork wrapped in guava leaves."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/thit-chua-thanh-son.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2615,7 +2729,13 @@
         "vi": "Bánh đa vừng nướng làng Kế.",
         "en": "Grilled sesame rice crackers from Kế village."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-da-ke.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2661,7 +2781,13 @@
         "vi": "Cá chép ướp thính gạo rang và riềng trong nhiều tuần.",
         "en": "Carp cured with roasted rice powder and galangal for weeks."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ca-thinh-lap-thach.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2710,7 +2836,13 @@
         "vi": "Nem chua gói lá chuối, chua cay — món ăn vặt nổi tiếng nhất xứ Thanh.",
         "en": "Tangy fermented pork in banana-leaf parcels — the north-central coast's favourite snack."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nem-chua-thanh-hoa.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2812,7 +2944,13 @@
         "vi": "Cháo với lươn xào nghệ, cay nồng, đặc trưng xứ Nghệ.",
         "en": "Thick rice porridge with stir-fried turmeric eel and plenty of chilli."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chao-luon-nghe-an.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -2964,7 +3102,13 @@
         "vi": "Ram cuốn nhỏ rán giòn, ăn kèm bánh mướt và rau sống.",
         "en": "Small, crisp fried rolls served with soft rice sheets and herbs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ram-ha-tinh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3011,7 +3155,13 @@
         "vi": "Sợi bánh canh cắt tay trong nước dùng cá lóc, món quen của người Quảng Bình.",
         "en": "Thick hand-cut rice noodles in a fish broth, Quảng Bình's everyday bowl."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chao-canh-quang-binh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3110,7 +3260,13 @@
         "vi": "Bánh canh có sợi như vạt giường, ăn với cá, đặc sản Quảng Trị.",
         "en": "Quảng Trị's thick rice noodles named for their bed-slat shape, served in fish broth."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chao-vat-giuong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3485,7 +3641,13 @@
         "vi": "Chè hạt sen bọc long nhãn, món chè cung đình Huế.",
         "en": "An imperial-style sweet soup of lotus seeds wrapped in longan."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/che-hat-sen-long-nhan.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3532,7 +3694,13 @@
         "vi": "Kẹo mè xửng dẻo, quà đặc sản Huế.",
         "en": "Chewy malt-and-sesame candy, a classic Huế souvenir."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/me-xung-hue.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3745,7 +3913,13 @@
         "vi": "Cơm nấu nước gà nghệ vàng, gà xé phay và rau răm.",
         "en": "Turmeric rice cooked in chicken stock, topped with shredded chicken and herbs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-ga-hoi-an.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3794,7 +3968,13 @@
         "vi": "Bánh mì Hội An với nước sốt đậm, nổi tiếng khắp miền Trung.",
         "en": "Hội An's richly sauced bánh mì, among the most celebrated in central Vietnam."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-mi-hoi-an.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3838,7 +4018,13 @@
         "vi": "Chè bắp Cẩm Nam ngọt thanh, rưới nước cốt dừa.",
         "en": "Sweet corn pudding from Cẩm Nam island, topped with coconut cream."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/che-bap-cam-nam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -3997,7 +4183,13 @@
         "vi": "Gỏi cá trích tái chanh, thính, cuốn nhiều loại lá rừng.",
         "en": "Raw fish cured with lime and roasted rice powder, wrapped with dozens of leaves."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/goi-ca-nam-o.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4042,7 +4234,13 @@
         "vi": "Canh don sông Trà Khúc, ăn kèm bánh tráng.",
         "en": "A light soup of tiny don clams from the Trà Khúc river, eaten with rice crackers."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/don-quang-ngai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4088,7 +4286,13 @@
         "vi": "Cá bống sông Trà kho tiêu.",
         "en": "Tiny goby fish braised in fish sauce and pepper."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ca-bong-song-tra.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4135,7 +4339,13 @@
         "vi": "Kẹo mạch nha đậu phộng mỏng, trong như gương.",
         "en": "Thin, glassy malt-and-peanut candy discs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/keo-guong-quang-ngai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4181,7 +4391,13 @@
         "vi": "Bánh xèo nhỏ đổ khuôn đất với tôm nhảy tươi.",
         "en": "Small crisp pancakes cooked in clay moulds with fresh shrimp."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-xeo-tom-nhay-quy-nhon.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4228,7 +4444,13 @@
         "vi": "Bún chả cá Quy Nhơn với chả dai và nước trong.",
         "en": "Quy Nhơn's version with chewy fish cakes and a clear broth."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-cha-ca-quy-nhon.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4274,7 +4496,13 @@
         "vi": "Bánh ít lá gai hình chóp, nhân đậu xanh dừa.",
         "en": "Pyramid-shaped dumplings of ramie leaf and glutinous rice."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-it-la-gai-binh-dinh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4320,7 +4548,13 @@
         "vi": "Nem chua chợ Huyện, đặc sản Bình Định.",
         "en": "Bình Định's take on fermented pork, from Chợ Huyện."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nem-cho-huyen.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4418,7 +4652,13 @@
         "vi": "Mắt cá ngừ hầm thuốc bắc, đặc sản Phú Yên.",
         "en": "Tuna eyes stewed with herbs, a Phú Yên coastal specialty."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mat-ca-ngu-dai-duong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4464,7 +4704,13 @@
         "vi": "Bánh canh với nhiều lá hẹ và chả cá.",
         "en": "Thick noodles with plenty of garlic chives and fish cake."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-canh-he-phu-yen.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4513,7 +4759,13 @@
         "vi": "Sứa giòn và chả cá trong nước dùng cá trong.",
         "en": "Crunchy jellyfish and fish cake in a clear fish broth."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-sua-nha-trang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4674,7 +4926,13 @@
         "vi": "Thịt dê đồng cát Ninh Thuận nướng hoặc nấu lẩu.",
         "en": "Goat from Ninh Thuận's dry pastures, grilled or in hotpot."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/thit-de-phan-rang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4718,7 +4976,13 @@
         "vi": "Bánh canh với chả cá Phan Thiết dai giòn.",
         "en": "Thick noodles with Phan Thiết's springy fish cakes."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-canh-cha-ca-phan-thiet.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4767,7 +5031,13 @@
         "vi": "Cá mai tái chanh trộn thính, cuốn bánh tráng.",
         "en": "Lime-cured anchovies with roasted rice powder, wrapped in rice paper."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/goi-ca-mai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4816,7 +5086,13 @@
         "vi": "Hàng chục loại lá rừng cuốn thịt, tôm, chấm nước sốt đặc biệt.",
         "en": "Up to dozens of forest leaves wrapped around pork and shrimp."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/goi-la-kon-tum.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -4873,7 +5149,13 @@
         "vi": "Cơm lam ống nứa ăn cùng gà nướng than.",
         "en": "Bamboo-tube rice with charcoal-grilled free-range chicken."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-lam-ga-nuong-tay-nguyen.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5030,7 +5312,13 @@
         "vi": "Lẩu gà thơm mùi lá é, the the cay nhẹ.",
         "en": "Chicken hotpot perfumed with lá é, a minty-peppery herb."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/lau-ga-la-e.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5076,7 +5364,13 @@
         "vi": "Bơ dằm phủ kem dừa.",
         "en": "Mashed avocado topped with coconut ice cream."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kem-bo-da-lat.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5419,7 +5713,13 @@
         "vi": "Bò bía gốc Triều Châu với củ sắn, lạp xưởng, trứng.",
         "en": "Teochew-derived fresh rolls of jicama, sausage and egg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bo-bia.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5467,7 +5767,13 @@
         "vi": "Ốc các loại xào me, nướng mỡ hành, xào bơ tỏi — thú ăn chơi về đêm.",
         "en": "Sea snails and shellfish cooked a dozen ways — tamarind, coconut, butter garlic — over beers."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/oc-sai-gon.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5740,7 +6046,13 @@
         "vi": "Bánh canh với ghẹ nguyên con, nước dùng đậm.",
         "en": "Thick noodles with whole flower crab in a rich broth."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-canh-ghe-vung-tau.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5787,7 +6099,13 @@
         "vi": "Bánh tráng phơi sương mềm dẻo, cuốn thịt luộc và nhiều loại rau rừng.",
         "en": "Rice paper softened by night dew, rolled with boiled pork and many herbs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-trang-phoi-suong-trang-bang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5833,7 +6151,13 @@
         "vi": "Bánh canh bột gạo làm tay với giò heo.",
         "en": "Hand-made rice noodles with pork leg, a Trảng Bàng speciality."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-canh-trang-bang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5880,7 +6204,13 @@
         "vi": "Gỏi măng cụt non trộn gà, đặc sản vườn Lái Thiêu theo mùa.",
         "en": "A seasonal salad of young mangosteen and chicken from the Lái Thiêu orchards."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/goi-ga-mang-cut-lai-thieu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -5924,7 +6254,13 @@
         "vi": "Hạt điều rang muối còn vỏ lụa, từ thủ phủ điều Bình Phước.",
         "en": "Cashews roasted in their skins with salt, from Vietnam's cashew heartland."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hat-dieu-rang-muoi-binh-phuoc.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6028,7 +6364,13 @@
         "vi": "Hủ tiếu làm từ sợi hủ tiếu Sa Đéc.",
         "en": "Đồng Tháp's version, made with Sa Đéc's own rice noodles."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hu-tieu-sa-dec.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6205,7 +6547,13 @@
         "vi": "Lẩu nấu từ mắm cá, ăn cùng hải sản và rất nhiều rau đồng.",
         "en": "A pungent hotpot of fermented fish broth with seafood and baskets of Mekong vegetables."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/lau-mam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6529,7 +6877,13 @@
         "vi": "Bánh tằm với bì heo, nước cốt dừa, rau thơm.",
         "en": "Thick \"silkworm\" rice noodles with shredded pork skin and coconut cream."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-tam-bi-bac-lieu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6630,7 +6984,13 @@
         "vi": "Nước dùng vàng nghệ với cá lóc, ngải bún.",
         "en": "Turmeric-yellow broth with snakehead fish and fingerroot."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-ca-chau-doc.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6676,7 +7036,13 @@
         "vi": "Bánh bò làm từ đường thốt nốt vùng Bảy Núi.",
         "en": "Spongy cakes sweetened with the palmyra palm sugar of the Bảy Núi area."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-bo-thot-not.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6723,7 +7089,13 @@
         "vi": "Bún với nước cá nấu cốt dừa, sả, ăn kèm đu đủ bào.",
         "en": "Coconut-milk fish curry over vermicelli with fresh vegetables."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-ken-phu-quoc.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6772,7 +7144,13 @@
         "vi": "Cá trích sống trộn dừa nạo, chanh, cuốn bánh tráng.",
         "en": "Raw herring with shredded coconut and lime, rolled in rice paper."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/goi-ca-trich-phu-quoc.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6873,7 +7251,13 @@
         "vi": "Bánh tét Trà Cuôn nhân đậu xanh, thịt, trứng muối.",
         "en": "Trà Vinh's renowned cylindrical Tết cake with mung bean, pork and salted egg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-tet-tra-cuon.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -6919,7 +7303,13 @@
         "vi": "Bánh canh Bến Có với thịt và hải sản, món sáng của Trà Vinh.",
         "en": "Thick noodles with pork and seafood, a Trà Vinh breakfast classic."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-canh-ben-co.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -7019,7 +7409,13 @@
         "vi": "Lạp xưởng tươi Cần Đước ngọt thơm.",
         "en": "Sweet dried pork sausages from Cần Đước."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/lap-xuong-can-duoc.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -7069,7 +7465,13 @@
         "vi": "Bánh chuối nướng với nước cốt dừa.",
         "en": "Bananas baked in a coconut custard, often served with coconut cream."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-chuoi-nuong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -7172,7 +7574,13 @@
         "vi": "Cơm ăn với gà da giòn, nước chấm gừng và đồ chua. Cách chế biến này gắn với cộng đồng người Hoa ở Chợ Lớn.",
         "en": "Crisp-skinned chicken served with rice, ginger dipping sauce and pickles. This Vietnamese preparation is associated with the Hoa community in Chợ Lớn."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-ga-xoi-mo.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Go Vietnam Travel — Cơm gà xối mỡ Thành phố Hồ Chí Minh",
@@ -7351,7 +7759,13 @@
         "vi": "Bún ăn cùng bò nướng lá lốt.",
         "en": "Vermicelli served with grilled betel leaf beef."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bun-bo-cuon-la-lot.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/vi/things-to-do/21-must-try-vietnamese-dishes/",
@@ -7586,7 +8000,13 @@
         "vi": "Bánh mì kẹp trứng.",
         "en": "Baguette with cooked egg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-mi-trung.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/vi/things-to-do/vietnamese-home-recipes/",
@@ -7675,7 +8095,13 @@
         "vi": "Bánh mì với nhân chay.",
         "en": "Baguette with vegetarian fillings."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-mi-chay.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/things-to-do/vegetarian-guide-vietnam/",
@@ -7862,7 +8288,13 @@
         "vi": "Thịt viên sốt cà, ăn với bánh mì hoặc cơm.",
         "en": "Meatballs in tomato sauce, served with rice or bread."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/xiu-mai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/doi-song/cooking/mon-an/mon-ngon-hang-ngay-25532-p8",
@@ -7904,7 +8336,13 @@
         "vi": "Canh cua đồng nấu hoa thiên lý.",
         "en": "Field crab soup with tonkin jasmine flowers."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/canh-hoa-thien-ly-nau-cua-dong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/doi-song/cooking/mon-an/mon-ngon-hang-ngay-25532-p8",
@@ -7946,7 +8384,13 @@
         "vi": "Hoa thiên lý xào thịt bò.",
         "en": "Beef stir-fried with tonkin jasmine flowers."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hoa-thien-ly-xao-thit-bo.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/doi-song/cooking/mon-an/mon-ngon-hang-ngay-25532-p8",
@@ -7988,7 +8432,13 @@
         "vi": "Thịt kho cùng măng khô.",
         "en": "Pork braised with dried bamboo shoots."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/thit-kho-mang-kho.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/doi-song-cooking-thit-kho-mang-kho-4560595.html",
@@ -8027,7 +8477,13 @@
         "vi": "Món hủ tiếu kiểu Hoa phổ biến ở Sài Gòn.",
         "en": "Chinese-Vietnamese noodle dish found in Saigon."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hu-tieu-ho.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/chu-de/mon-ngon-am-thuc-sai-gon-3514-p5",
@@ -8119,7 +8575,13 @@
         "vi": "Bánh phở chiên phồng ăn cùng thịt bò và rau.",
         "en": "Puffed fried phở squares with beef and vegetables."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pho-chien-phong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vietnam.travel/things-to-do/noodles-of-vietnam/",
@@ -8162,7 +8624,13 @@
         "vi": "Mướp xào cùng lòng gà.",
         "en": "Luffa stir-fried with chicken giblets."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/muop-xao-long-ga.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "https://vnexpress.net/doi-song/cooking/mon-ngon-hang-ngay-25532-p6",
@@ -8289,7 +8757,13 @@
         "vi": "Miến trộn ăn cùng lươn giòn.",
         "en": "Glass noodles tossed with crispy eel."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mien-luon-tron.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Vietnam Tourism culinary guide",
@@ -8417,7 +8891,13 @@
         "vi": "Cá cơm nhỏ rim với đậu phộng.",
         "en": "Small anchovies braised with peanuts."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ca-com-sua-rim-dau-phong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8455,7 +8935,13 @@
         "vi": "Canh chua nấu đầu cá diêu hồng và đậu rồng.",
         "en": "Sour soup with red tilapia head and winged beans."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/canh-chua-dau-ca-dieu-hong-nau-dau-rong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8493,7 +8979,13 @@
         "vi": "Cá trích kho cùng cà chua.",
         "en": "Herring braised with tomatoes."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ca-trich-kho-ca-chua.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8532,7 +9024,13 @@
         "vi": "Canh rau sắn nấu cùng cá.",
         "en": "Cassava leaf soup with fish."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/canh-rau-san-nau-ca.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8570,7 +9068,13 @@
         "vi": "Chân gà trộn nước tương.",
         "en": "Chicken feet tossed with soy sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chan-ga-tron-xi-dau.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8608,7 +9112,13 @@
         "vi": "Thịt bò tái trộn với chanh.",
         "en": "Rare beef dressed with lime."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bo-tai-chanh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8691,7 +9201,13 @@
         "vi": "Tôm rang cùng thịt ba chỉ.",
         "en": "Shrimp cooked with pork belly."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/tom-rang-thit-ba-chi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8729,7 +9245,13 @@
         "vi": "Mực nhồi thịt nấu sốt cà chua.",
         "en": "Meat-stuffed squid in tomato sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/muc-nhoi-thit-sot-ca-chua.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8767,7 +9289,13 @@
         "vi": "Thịt ba chỉ rang vàng cạnh.",
         "en": "Pork belly fried until browned at the edges."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ba-chi-rang-chay-canh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8805,7 +9333,13 @@
         "vi": "Cá lóc kho với tiêu.",
         "en": "Snakehead fish braised with pepper."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ca-loc-kho-tieu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8843,7 +9377,13 @@
         "vi": "Cá chim dùng với sốt nấm linh chi.",
         "en": "Pomfret served with mushroom sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ca-chim-sot-nam-linh-chi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8881,7 +9421,13 @@
         "vi": "Canh thịt bò nấu cùng khế.",
         "en": "Beef soup with starfruit."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/canh-bo-nau-khe.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8920,7 +9466,13 @@
         "vi": "Món nham làm từ quả trám đen ở Hà Châu.",
         "en": "A black olive preparation from Hà Châu."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nham-tram.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -8959,7 +9511,13 @@
         "vi": "Gỏi cà đắng được giới thiệu trong ẩm thực Đắk Nông.",
         "en": "Bitter eggplant salad associated with Đắk Nông."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/goi-ca-dang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "VnExpress culinary coverage",
@@ -9010,7 +9568,13 @@
         "vi": "Bánh trôi nhân đường phên, làm trong dịp Tết Hàn Thực.",
         "en": "Glutinous rice balls filled with palm sugar, made for the Hàn Thực festival."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-troi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [],
       "verification": {
         "status": "seed-unverified"
@@ -9053,7 +9617,14 @@
         "vi": "Sợi bánh canh trong nước dùng cua sánh đặc, ăn với thịt cua, chả cua và trứng cút — món quen của Sài Gòn.",
         "en": "Thick noodles in a rich, thickened crab broth with crab meat, crab cake and quail eggs — a Saigon favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-canh-cua.webp",
+          "credit": "avlxyz / Flickr — Hoa Tran, Melbourne (cropped to 4:3, converted to WebP)",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://www.flickr.com/photos/10559879@N00/4735017807"
+        }
+      ],
       "sources": [
         {
           "title": "Bánh canh — Wikipedia (English), variants",
@@ -9110,7 +9681,14 @@
         "vi": "Cơm ăn với các món chay — đậu hũ, nấm, rau củ, món giả mặn — món quen của các quán chay Sài Gòn, nhất là ngày rằm, mùng một.",
         "en": "Rice served with plant-based dishes — tofu, mushrooms, vegetables and mock meats — the everyday plate of Saigon's vegetarian (chay) eateries."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-chay.webp",
+          "credit": "photo by Minh / Flickr (cropped to 4:3, converted to WebP)",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://www.flickr.com/photos/159177741@N05/29363220637"
+        }
+      ],
       "sources": [
         {
           "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
@@ -9164,7 +9742,13 @@
         "vi": "Lẩu nước dùng rau củ với nhiều loại nấm, đậu hũ và rau, món chính của nhiều nhà hàng chay.",
         "en": "A vegetable-broth hotpot loaded with mushrooms, tofu and greens — a centrepiece at many vegetarian restaurants."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/lau-nam-chay.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
@@ -9212,7 +9796,13 @@
         "vi": "Bánh xèo phiên bản chay, nhân nấm, đậu hũ và giá thay cho tôm thịt.",
         "en": "The vegetarian take on bánh xèo, filled with mushrooms, tofu and bean sprouts instead of shrimp and pork."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banh-xeo-chay.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
@@ -9262,7 +9852,14 @@
         "vi": "Gỏi cuốn nhân đậu hũ, bún và rau thơm, chấm tương — phiên bản chay của gỏi cuốn.",
         "en": "Fresh rice-paper rolls with tofu, vermicelli and herbs, dipped in bean sauce — the vegetarian version of gỏi cuốn."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/goi-cuon-chay.webp",
+          "credit": "T.Tseng / Flickr (cropped to 4:3, converted to WebP)",
+          "license": "CC BY 2.0",
+          "sourceUrl": "https://www.flickr.com/photos/68147320@N02/25362876363"
+        }
+      ],
       "sources": [
         {
           "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
@@ -9308,7 +9905,13 @@
         "vi": "Cơm tấm phiên bản chay, ăn với sườn, bì, chả làm từ đậu hũ và nấm.",
         "en": "The vegetarian take on Saigon's broken-rice plate, with 'ribs', shredded 'skin' and 'egg meatloaf' made from tofu and mushrooms."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/com-tam-chay.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ẩm thực chay — Wikipedia (Vietnamese)",
@@ -9355,7 +9958,13 @@
         "vi": "Hủ tiếu nước dùng rau củ ngọt thanh với đậu hũ, nấm.",
         "en": "Clear rice-noodle soup in a sweet vegetable broth with tofu and mushrooms."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hu-tieu-chay.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ẩm thực chay — Wikipedia (Vietnamese)",

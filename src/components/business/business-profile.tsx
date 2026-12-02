@@ -188,7 +188,9 @@ export interface ProfileActions {
   mapsTestId?: string;
 }
 
-export function BusinessProfile({ model: researched, back, actions, offeringTestId = "offering-row", testid, thumb, children, media }: {
+export function BusinessProfile({ model: researched, back, actions, offeringTestId = "offering-row", testid, thumb, children, media, badge }: {
+  /** D171: an extra badge under the name (e.g. Vegetarian only / options). */
+  badge?: React.ReactNode;
   model: BusinessProfileModel; back: { href: string; label: string }; actions: ProfileActions; offeringTestId?: string; testid: string; children?: React.ReactNode;
   /** D145: the wide (2/3) slot beside the Menu — e.g. the place's videos. Without it the Google Map takes that slot. */
   media?: React.ReactNode;
@@ -248,6 +250,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
           <header data-testid="branch-identity">
             <h1 className="font-display text-3xl text-forest md:text-4xl">{m.name}</h1>
             <p className="mt-1 text-sm text-muted">{[m.area, loc(def.label, locale)].filter(Boolean).join(" · ")}</p>
+            {badge && <div className="mt-1.5">{badge}</div>}
             <p className="mt-0.5 flex items-center gap-1 text-xs text-muted" data-testid="profile-management" data-management={m.partner ? "partner" : "platform"}><Store className="size-3.5" aria-hidden /> {m.partner ? s.partnerManaged : s.managed}</p>
             {m.partner && <p className="mt-2"><Badge tone="forest" data-testid="badge-contact-verified"><BadgeCheck className="size-3.5" aria-hidden /> {s.contactVerified}</Badge></p>}
             {m.partner?.description && <p className="mt-3 max-w-prose text-sm" data-testid="partner-description">{m.partner.description}</p>}

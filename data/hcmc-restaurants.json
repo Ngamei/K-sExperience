@@ -37495,6 +37495,771 @@
       "lastVerified": "2026-12-01"
     },
     {
+      "id": "banh-xeo-co-ba-mien-tay-duong-54-2-duong-so-54",
+      "name": "Bánh Xèo Cô Ba Miền Tây - Đường 54",
+      "isSample": false,
+      "address": "2 Đường số 54, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Thảo Điền",
+      "coordinates": [
+        106.7291311,
+        10.8019138
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20X%C3%A8o%20C%C3%B4%20Ba%20Mi%E1%BB%81n%20T%C3%A2y%20-%20%C4%90%C6%B0%E1%BB%9Dng%2054%2C%202%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2054%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-xeo-co-ba-mien-tay-duong-54",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "bo-kho-cau-ba-quan-2-2-duong-so-54",
+      "name": "Bò Kho Cậu Ba - Quận 2",
+      "isSample": false,
+      "address": "2 Đường số 54, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Thảo Điền",
+      "coordinates": [
+        106.7291311,
+        10.8019138
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%B2%20Kho%20C%E1%BA%ADu%20Ba%20-%20Qu%E1%BA%ADn%202%2C%202%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2054%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/bo-kho-cau-ba-quan-2",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "xoi-cua-kim-thu-thao-dien-3b-duong-so-54",
+      "name": "Xôi Cua Kim Thư - Thảo Điền",
+      "isSample": false,
+      "address": "3B Đường số 54, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Thảo Điền",
+      "coordinates": [
+        106.7291311,
+        10.8019138
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=X%C3%B4i%20Cua%20Kim%20Th%C6%B0%20-%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%203B%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2054%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/xoi-cua-kim-thu-thao-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "nem-nuong-di-hong-duong-so-38-5-7-duong-so-38",
+      "name": "Nem Nướng Dì Hồng - Đường Số 38",
+      "isSample": false,
+      "address": "5-7 Đường số 38, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Thảo Điền",
+      "coordinates": [
+        106.7328387,
+        10.8026743
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nem%20N%C6%B0%E1%BB%9Bng%20D%C3%AC%20H%E1%BB%93ng%20-%20%C4%90%C6%B0%E1%BB%9Dng%20S%E1%BB%91%2038%2C%205-7%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2038%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "shopeefood.vn",
+          "url": "https://shopeefood.vn/ho-chi-minh/nem-nuong-di-hong-duong-so-38",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/nem-nuong-di-hong-duong-so-38",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "banh-loc-my-chanh-31-duong-so-47",
+      "name": "Bánh Lọc Mỹ Chánh",
+      "isSample": false,
+      "address": "31 Đường số 47, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.729534,
+        10.810521
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20L%E1%BB%8Dc%20M%E1%BB%B9%20Ch%C3%A1nh%2C%2031%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2047%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-loc-my-chanh",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "man-moi-thao-dien-32-duong-so-11",
+      "name": "Mặn Mòi - Thảo Điền",
+      "isSample": false,
+      "address": "32 Đường số 11, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Thảo Điền",
+      "coordinates": [
+        106.7461236,
+        10.8050147
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=M%E1%BA%B7n%20M%C3%B2i%20-%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%2032%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2011%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/man-moi-thao-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/an-gi-o-thao-dien-17028",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "greensm.com",
+          "url": "https://www.greensm.com/vn-vi/news/quan-an-thao-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "du-yen-nha-hang-chay-26b-duong-so-10",
+      "name": "Du Yên - Nhà Hàng Chay",
+      "isSample": false,
+      "address": "26B Đường số 10, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Thảo Điền",
+      "coordinates": [
+        106.7444657,
+        10.804257
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Du%20Y%C3%AAn%20-%20Nh%C3%A0%20H%C3%A0ng%20Chay%2C%2026B%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2010%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/du-yen",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "vinwonders.com",
+          "url": "https://vinwonders.com/en/wonderpedia/news/vegetarian-restaurants-in-ho-chi-minh-city/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "openstreetmap.org",
+          "url": "https://www.openstreetmap.org/node/12412162635",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "hum-vegetarian-garden-restaurant-32-duong-d10",
+      "name": "Hum Vegetarian - Garden & Restaurant",
+      "isSample": false,
+      "address": "32 Đường D10, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Thảo Điền",
+      "coordinates": [
+        106.7441455,
+        10.804141
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hum%20Vegetarian%20-%20Garden%20%26%20Restaurant%2C%2032%20%C4%90%C6%B0%E1%BB%9Dng%20D10%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/hum-vegetarian-garden-restaurant",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "greensm.com",
+          "url": "https://www.greensm.com/vn-vi/news/hum-vegetarian-quan-2",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "openstreetmap.org",
+          "url": "https://www.openstreetmap.org/node/7059458285",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "bep-chi-ba-com-ga-hai-nam-23b-le-van-mien",
+      "name": "Bếp Chị Ba - Cơm Gà Hải Nam",
+      "isSample": false,
+      "address": "23B Lê Văn Miến, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.73333,
+        10.805222
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20Ch%E1%BB%8B%20Ba%20-%20C%C6%A1m%20G%C3%A0%20H%E1%BA%A3i%20Nam%2C%2023B%20L%C3%AA%20V%C4%83n%20Mi%E1%BA%BFn%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/bep-chi-ba-com-ga-hai-nam",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "bun-rieu-canh-bun-so-1-le-van-mien-1-le-van-mien",
+      "name": "Bún Riêu & Canh Bún Số 1 - Lê Văn Miến",
+      "isSample": false,
+      "address": "1 Lê Văn Miến, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.73333,
+        10.805222
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20Ri%C3%AAu%20%26%20Canh%20B%C3%BAn%20S%E1%BB%91%201%20-%20L%C3%AA%20V%C4%83n%20Mi%E1%BA%BFn%2C%201%20L%C3%AA%20V%C4%83n%20Mi%E1%BA%BFn%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-rieu-canh-bun-so-1-le-van-mien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "memory-lane-thao-dien-25-le-van-mien",
+      "name": "Memory Lane - Thảo Điền",
+      "isSample": false,
+      "address": "25 Lê Văn Miến, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.73333,
+        10.805222
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Memory%20Lane%20-%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%2025%20L%C3%AA%20V%C4%83n%20Mi%E1%BA%BFn%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/memory-lane-thao-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "can-tin-gau-ngo-quang-huy-44-ngo-quang-huy",
+      "name": "Căn Tin Gấu - Ngô Quang Huy",
+      "isSample": false,
+      "address": "44 Ngô Quang Huy, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.734087,
+        10.804356
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C4%83n%20Tin%20G%E1%BA%A5u%20-%20Ng%C3%B4%20Quang%20Huy%2C%2044%20Ng%C3%B4%20Quang%20Huy%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/can-tin-gau-ngo-quang-huy",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "shopeefood.vn",
+          "url": "https://shopeefood.vn/ho-chi-minh/can-tin-gau-ngo-quang-huy",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "xoi-ga-gia-hoi-41-xuan-thuy",
+      "name": "Xôi Gà Gia Hội",
+      "isSample": false,
+      "address": "41 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.730746,
+        10.803054
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=X%C3%B4i%20G%C3%A0%20Gia%20H%E1%BB%99i%2C%2041%20Xu%C3%A2n%20Th%E1%BB%A7y%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/xoi-ga-gia-hoi",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "ngoc-linh-quan-dac-san-de-ninh-binh-47-1-quoc-huong",
+      "name": "Ngọc Linh Quán - Đặc Sản Dê Ninh Bình",
+      "isSample": false,
+      "address": "47/1 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.730888,
+        10.807384
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ng%E1%BB%8Dc%20Linh%20Qu%C3%A1n%20-%20%C4%90%E1%BA%B7c%20S%E1%BA%A3n%20D%C3%AA%20Ninh%20B%C3%ACnh%2C%2047%2F1%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/ngoc-linh-quan-dac-san-de-ninh-binh",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "the-snap-cafe-ca-phe-nha-hang-32-tran-ngoc-dien-32-tran-ngoc-dien",
+      "name": "The Snap Cafe - Cà Phê & Nhà Hàng - 32 Trần Ngọc Diện",
+      "isSample": false,
+      "address": "32 Trần Ngọc Diện, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Thảo Điền",
+      "coordinates": [
+        106.7404338,
+        10.805285
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Snap%20Cafe%20-%20C%C3%A0%20Ph%C3%AA%20%26%20Nh%C3%A0%20H%C3%A0ng%20-%2032%20Tr%E1%BA%A7n%20Ng%E1%BB%8Dc%20Di%E1%BB%87n%2C%2032%20Tr%E1%BA%A7n%20Ng%E1%BB%8Dc%20Di%E1%BB%87n%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/the-snap-cafe-ca-phe-nha-hang-32-tran-ngoc-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "greensm.com",
+          "url": "https://www.greensm.com/vn-vi/news/an-sang-quan-2",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "am-thuc-que-nha-thao-dien-169-nguyen-van-huong",
+      "name": "Ẩm Thực Quê Nhà - Thảo Điền",
+      "isSample": false,
+      "address": "169 Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.726016,
+        10.813823
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E1%BA%A8m%20Th%E1%BB%B1c%20Qu%C3%AA%20Nh%C3%A0%20-%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20169%20Nguy%E1%BB%85n%20V%C4%83n%20H%C6%B0%E1%BB%9Fng%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "greensm.com",
+          "url": "https://www.greensm.com/vn-vi/news/quan-an-thao-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "greensm.com",
+          "url": "https://www.greensm.com/vn-vi/news/nha-hang-quan-2",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "trong-com-chao-ca-com-viet-cha-ca-la-vong-vincom-mega-mall-161-vo-nguyen-giap",
+      "name": "Trống Cơm Chảo Cá - Cơm Việt & Chả Cá Lã Vọng - Vincom Mega Mall",
+      "isSample": false,
+      "address": "161 Võ Nguyên Giáp, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.740878,
+        10.802367
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tr%E1%BB%91ng%20C%C6%A1m%20Ch%E1%BA%A3o%20C%C3%A1%20-%20C%C6%A1m%20Vi%E1%BB%87t%20%26%20Ch%E1%BA%A3%20C%C3%A1%20L%C3%A3%20V%E1%BB%8Dng%20-%20Vincom%20Mega%20Mall%2C%20161%20V%C3%B5%20Nguy%C3%AAn%20Gi%C3%A1p%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "shopeefood.vn",
+          "url": "https://shopeefood.vn/ho-chi-minh/chao-ca-vincom-mega-mall-thao-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/trong-com-chao-ca-com-viet-cha-ca-la-vong-vincom-mega-mall",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "noodles-rice-vincom-mega-mall-thao-dien-161-vo-nguyen-giap",
+      "name": "Noodles & Rice - Vincom Mega Mall Thảo Điền",
+      "isSample": false,
+      "address": "161 Võ Nguyên Giáp, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.740878,
+        10.802367
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Noodles%20%26%20Rice%20-%20Vincom%20Mega%20Mall%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20161%20V%C3%B5%20Nguy%C3%AAn%20Gi%C3%A1p%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/noodles-rice-vincom-thao-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "banh-mi-sai-gon-thao-dien-30-duong-so-10",
+      "name": "Bánh Mì Sài Gòn - Thảo Điền",
+      "isSample": false,
+      "address": "30 Đường số 10, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Thảo Điền",
+      "coordinates": [
+        106.7464839,
+        10.8045293
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20M%C3%AC%20S%C3%A0i%20G%C3%B2n%20-%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%2030%20%C4%90%C6%B0%E1%BB%9Dng%20s%E1%BB%91%2010%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "shopeefood.vn",
+          "url": "https://shopeefood.vn/ho-chi-minh/banh-mi-sai-gon-thao-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/banh-mi-sai-gon-thao-dien",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "pho-com-tam-36-36-quoc-huong",
+      "name": "Phở & Cơm Tấm 36",
+      "isSample": false,
+      "address": "36 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.730888,
+        10.807384
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20%26%20C%C6%A1m%20T%E1%BA%A5m%2036%2C%2036%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/pho-com-tam-36",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "banh-trang-tron-123-quoc-huong-123-quoc-huong",
+      "name": "Bánh Tráng Trộn 123 - Quốc Hương",
+      "isSample": false,
+      "address": "123 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.73245,
+        10.802776
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%A1nh%20Tr%C3%A1ng%20Tr%E1%BB%99n%20123%20-%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20123%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "street-stall",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "shopeefood.vn",
+          "url": "https://shopeefood.vn/ho-chi-minh/banh-trang-tron-123-quoc-huong",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "bun-bo-hue-ngu-binh-quoc-huong-16-quoc-huong",
+      "name": "Bún Bò Huế Ngự Bình - Quốc Hương",
+      "isSample": false,
+      "address": "16 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.73245,
+        10.802776
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%BAn%20B%C3%B2%20Hu%E1%BA%BF%20Ng%E1%BB%B1%20B%C3%ACnh%20-%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%2016%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/bun-bo-hue-ngu-binh-quoc-huong",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "cafe-hue-cuisine-bun-bo-hue-ca-phe-quoc-huong-76-quoc-huong",
+      "name": "Cafe & Huế Cuisine - Bún Bò Huế & Cà Phê - Quốc Hương",
+      "isSample": false,
+      "address": "76 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.730888,
+        10.807384
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Cafe%20%26%20Hu%E1%BA%BF%20Cuisine%20-%20B%C3%BAn%20B%C3%B2%20Hu%E1%BA%BF%20%26%20C%C3%A0%20Ph%C3%AA%20-%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%2076%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/cafe-hue-cuisine-bun-bo-hue-ca-phe-quoc-huong",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "com-tam-dem-nguyen-van-huong-245-nguyen-van-huong",
+      "name": "Cơm Tấm Đêm - Nguyễn Văn Hưởng",
+      "isSample": false,
+      "address": "245 Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.728014,
+        10.80226
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20T%E1%BA%A5m%20%C4%90%C3%AAm%20-%20Nguy%E1%BB%85n%20V%C4%83n%20H%C6%B0%E1%BB%9Fng%2C%20245%20Nguy%E1%BB%85n%20V%C4%83n%20H%C6%B0%E1%BB%9Fng%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "street-stall",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/com-tam-dem-nguyen-van-huong",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "id": "bep-vo-kitchen-cafe-restaurant-90-quoc-huong",
+      "name": "Bếp Võ Kitchen - Cafe & Restaurant",
+      "isSample": false,
+      "address": "90 Quốc Hương, Thảo Điền, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.730888,
+        10.807384
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%BFp%20V%C3%B5%20Kitchen%20-%20Cafe%20%26%20Restaurant%2C%2090%20Qu%E1%BB%91c%20H%C6%B0%C6%A1ng%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/bep-vo-kitchen-cafe-restauran/album-anh",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "tripadvisor.com",
+          "url": "https://www.tripadvisor.com/Restaurant_Review-g293925-d12670349-Reviews-Bep_Vo-Ho_Chi_Minh_City.html",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-02"
+        }
+      ],
+      "lastVerified": "2026-12-02"
+    },
+    {
       "id": "banh-mi-que-pate-gia-truyen-quan-mau-hai-phong-154-duong-so-2",
       "name": "Bánh mì que - Pate gia truyền Quán Mau Hải Phòng",
       "isSample": false,

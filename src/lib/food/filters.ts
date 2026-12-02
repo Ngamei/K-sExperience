@@ -4,10 +4,17 @@ import { type AvailabilityIndex, statusOf } from "./availability";
 import { isOpenAt } from "./hours";
 import { haversineKm, type LngLat } from "../geo/geo";
 
-/** Dietary preference filters (a preference may exclude several tags). */
+/** Tags for animal flesh: a vegetarian or vegan result must never carry one (pâté, shrimp paste, pork, fish sauce…). */
+export const MEAT_FISH_TAGS = ["contains-pork", "contains-beef", "contains-poultry", "contains-seafood", "contains-fish", "contains-offal", "contains-goat", "contains-game"] as const;
+
+/**
+ * Dietary preference filters (a preference may exclude several tags). Vegetarian and vegan are STRICT (PO 2026-12-02,
+ * D175): a dish is shown only when it is vegetarian/vegan as normally served — never a meat dish that merely has a
+ * common vegetarian version — and the exclude list guards against a dish carrying a contradicting tag.
+ */
 export const DIET_PREFS = {
-  vegetarian: { include: ["vegetarian", "vegan", "vegetarian-version-common"] },
-  vegan: { include: ["vegan"] },
+  vegetarian: { include: ["vegetarian", "vegan"], exclude: [...MEAT_FISH_TAGS] },
+  vegan: { include: ["vegan"], exclude: [...MEAT_FISH_TAGS, "contains-egg", "contains-dairy"] },
   "no-pork": { exclude: ["contains-pork"] },
   "no-beef": { exclude: ["contains-beef"] },
   "no-seafood": { exclude: ["contains-seafood", "contains-fish"] },

@@ -8,6 +8,7 @@ import type { BusinessProfileModel } from "@/lib/business/profile";
 import { VideosPanel } from "@/components/media/videos-panel";
 import { videosForPlace } from "@/lib/media/videos";
 import { PlaceTriedHere } from "@/components/passport/place-tried-here";
+import { VegBadge, useVegLevels } from "@/components/food/veg-badge";
 
 /** Food establishment page — the shared Business Profile Engine with a Food (restaurant) model. */
 export function PlaceView({ id }: { id: string }) {
@@ -19,6 +20,7 @@ export function PlaceView({ id }: { id: string }) {
   const toggleVisited = useUser((s) => s.toggleVisited);
   const r = restaurants.find((x) => x.id === id)!;
   const videos = videosForPlace(id);
+  const veg = useVegLevels().get(id);
   const idx = buildAvailabilityIndex(restaurants, links, { includeSamples: r.isSample });
   // D67: a closed venue is not in the index (never recommended); its page still lists what it was known for.
   const ls = r.closure ? links.filter((l) => l.restaurantId === id && l.status !== "candidate" && l.isSample === r.isSample) : idx.linksByRestaurant.get(id) ?? [];
@@ -36,7 +38,7 @@ export function PlaceView({ id }: { id: string }) {
     }),
   };
   return (
-    <BusinessProfile model={model} testid="place-detail" back={{ href: "/nearby/", label: t("nav.nearby") }} offeringTestId="place-offering"
+    <BusinessProfile model={model} testid="place-detail" badge={<VegBadge level={veg} />} back={{ href: "/nearby/", label: t("nav.nearby") }} offeringTestId="place-offering"
       actions={{ saved, onSave: () => toggleSavedVenue(id), saveTestId: "save-venue", visitedOn: visited, onVisited: () => toggleVisited(id), visitedTestId: "visited-venue", mapsTestId: "google-maps-link",
         visitedSlot: <PlaceTriedHere id={r.id} name={r.name} area={r.neighbourhood} dishes={[...new Set(ls.map((l) => l.dishId))].flatMap((d) => dishById.get(d) ?? [])} /> }}
       media={videos.length ? <VideosPanel videos={videos} testid="place-videos" /> : undefined} />

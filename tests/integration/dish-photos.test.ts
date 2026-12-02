@@ -11,7 +11,8 @@ describe("dish photos", () => {
     for (const p of photos) {
       expect(p.credit.length, p.id).toBeGreaterThan(2);
       expect(p.license.length, p.id).toBeGreaterThan(1);
-      expect(p.sourceUrl, p.id).toMatch(/^https:\/\//);
+      if (/AI-generated/.test(p.credit)) expect(p.sourceUrl, p.id).toBeUndefined(); // D175: no outside source; labelled AI
+      else expect(p.sourceUrl, p.id).toMatch(/^https:\/\//);
     }
   });
   it("self-hosted photos exist as WebP files under 600 KB", () => {

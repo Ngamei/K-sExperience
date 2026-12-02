@@ -41,15 +41,45 @@ test.describe("Guest passport (local mode)", () => {
     await btn.click(); // a tap never removes
     await expect(page.getByTestId("stamp-hint")).toBeVisible();
     await expect(btn).toHaveAttribute("aria-pressed", "true");
-    await btn.hover();
+    await expect(page.getByTestId("stamp-hint")).toBeHidden({ timeout: 5000 }); // the hint is gone, nothing moves under the pointer
+    const box = (await btn.boundingBox())!;
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
     await page.mouse.down();
-    await page.waitForTimeout(1000);
+    await page.waitForTimeout(1500); // well past the 700 ms hold
     await page.mouse.up();
     await expect(btn).toHaveAttribute("aria-pressed", "false");
     await btn.click();
     await btn.focus();
     await page.keyboard.press("Delete"); // keyboard users remove with Delete
     await expect(btn).toHaveAttribute("aria-pressed", "false");
+  });
+
+  test("D150: press and hold still removes the stamp when the page layout shifts during the hold (late photo load)", async ({ page }) => {
+    await page.goto("/dishes/bun-bo-hue/");
+    const btn = page.getByTestId("tried-dish");
+    await btn.click();
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
+    await btn.hover();
+    await page.mouse.down();
+    // Simulate the dish photo arriving mid-hold: everything moves down under a still mouse.
+    await page.evaluate(() => { const d = document.createElement("div"); d.style.height = "120px"; document.querySelector('[data-testid="dish-detail"]')!.prepend(d); });
+    await page.waitForTimeout(1000);
+    await page.mouse.up();
+    await expect(btn).toHaveAttribute("aria-pressed", "false");
+  });
+
+  test("D150: sliding the pointer away during the hold cancels it (the stamp stays)", async ({ page }) => {
+    await page.goto("/dishes/bun-bo-hue/");
+    const btn = page.getByTestId("tried-dish");
+    await btn.click();
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
+    const box = (await btn.boundingBox())!;
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    await page.mouse.down();
+    await page.mouse.move(box.x + box.width / 2 + 60, box.y + box.height / 2 + 40, { steps: 4 });
+    await page.waitForTimeout(1000);
+    await page.mouse.up();
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
   });
 
   test("D150: the Food Passport is a booklet — cover, identity, region stamp pages, visa, memories", async ({ page }) => {

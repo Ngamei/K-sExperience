@@ -72,7 +72,6 @@
 {"at":"2026-12-01T16:53:15.413Z","batchId":"CC-TDFOOD-001","action":"dry-run","result":"ok","accepted":31,"rejected":2,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-001.json"}
 {"at":"2026-12-01T16:55:22.202Z","batchId":"CC-TDFOOD-001","action":"dry-run","result":"ok","accepted":32,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-001.json"}
 {"at":"2026-12-01T16:56:20.621Z","batchId":"CC-TDFOOD-001","action":"apply","result":"ok","accepted":32,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-001.json"}
-<<<<<<< Updated upstream
 {"at":"2026-12-01T16:47:00.847Z","batchId":"CC-BEAUTY-001","action":"validate","result":"schema-error","issues":1}
 {"at":"2026-12-01T16:47:01.375Z","batchId":"CC-SHOP-001","action":"validate","result":"schema-error","issues":1}
 {"at":"2026-12-01T16:47:39.958Z","batchId":"CC-BEAUTY-001","action":"dry-run","result":"ok","accepted":8,"rejected":2,"warnings":0,"file":"research-exchange/inbox/CC-BEAUTY-001.json"}
@@ -82,7 +81,6 @@
 {"at":"2026-12-01T16:50:18.627Z","batchId":"CC-SHOP-001","action":"apply","result":"ok","accepted":6,"rejected":2,"warnings":1,"file":"research-exchange/inbox/CC-SHOP-001.json"}
 {"at":"2026-12-01T16:45:59.896Z","batchId":"CC-CAT-004","action":"dry-run","result":"ok","accepted":7,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-CAT-004.json"}
 {"at":"2026-12-01T16:46:09.459Z","batchId":"CC-CAT-004","action":"apply","result":"ok","accepted":7,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-CAT-004.json"}
-=======
 {"at":"2026-12-01T17:05:28.034Z","batchId":"CC-TDFOOD-002","action":"validate","result":"schema-error","issues":1}
 {"at":"2026-12-01T17:05:51.389Z","batchId":"CC-TDFOOD-002","action":"dry-run","result":"ok","accepted":10,"rejected":4,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
 {"at":"2026-12-01T17:10:28.302Z","batchId":"CC-TDFOOD-002","action":"dry-run","result":"ok","accepted":10,"rejected":29,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
@@ -90,9 +88,13 @@
 {"at":"2026-12-01T17:15:23.025Z","batchId":"CC-TDFOOD-002","action":"dry-run","result":"ok","accepted":44,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
 {"at":"2026-12-01T17:17:22.269Z","batchId":"CC-TDFOOD-002","action":"dry-run","result":"ok","accepted":51,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
 {"at":"2026-12-01T17:18:45.856Z","batchId":"CC-TDFOOD-002","action":"dry-run","result":"ok","accepted":51,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
->>>>>>> Stashed changes
 {"at":"2026-12-02T01:26:57.001Z","batchId":"CC-TDFOOD-002","action":"dry-run","result":"ok","accepted":51,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
 {"at":"2026-12-02T01:27:00.096Z","batchId":"CC-TDFOOD-002","action":"apply","result":"ok","accepted":51,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
+{"at":"2026-12-02T02:09:13.094Z","batchId":"CC-TDFOOD-003","action":"validate","result":"schema-error","issues":1}
+{"at":"2026-12-02T02:09:42.758Z","batchId":"CC-TDFOOD-003","action":"dry-run","result":"ok","accepted":12,"rejected":9,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-003.json"}
+{"at":"2026-12-02T02:15:17.424Z","batchId":"CC-TDFOOD-003","action":"dry-run","result":"ok","accepted":25,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-003.json"}
+{"at":"2026-12-02T02:16:07.126Z","batchId":"CC-TDFOOD-003","action":"dry-run","result":"ok","accepted":25,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-003.json"}
+{"at":"2026-12-02T02:16:47.246Z","batchId":"CC-TDFOOD-003","action":"apply","result":"ok","accepted":25,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-003.json"}
 {"at":"2026-12-02T02:36:05.970Z","batchId":"CC-BEAUTY-002","action":"dry-run","result":"ok","accepted":7,"rejected":2,"warnings":0,"file":"research-exchange/inbox/CC-BEAUTY-002.json"}
 {"at":"2026-12-02T02:36:11.620Z","batchId":"CC-SHOP-002","action":"dry-run","result":"ok","accepted":3,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-SHOP-002.json"}
 {"at":"2026-12-02T02:36:40.432Z","batchId":"CC-BEAUTY-003","action":"dry-run","result":"ok","accepted":13,"rejected":4,"warnings":0,"file":"research-exchange/inbox/CC-BEAUTY-003.json"}

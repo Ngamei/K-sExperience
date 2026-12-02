@@ -16,7 +16,7 @@ export const TASTE_LABELS: L = {
   crunchy: { en: "Crunchy", vi: "Giòn" }, chewy: { en: "Chewy", vi: "Dai" }, nutty: { en: "Nutty", vi: "Bùi" }, fragrant: { en: "Fragrant", vi: "Thơm" },
 };
 export const DIET_LABELS: L = {
-  vegetarian: { en: "Vegetarian-friendly", vi: "Có thể ăn chay" }, vegan: { en: "Vegan", vi: "Thuần chay" }, "no-pork": { en: "No pork", vi: "Không thịt heo" },
+  vegetarian: { en: "Vegetarian", vi: "Ăn chay" }, vegan: { en: "Vegan", vi: "Thuần chay" }, "no-pork": { en: "No pork", vi: "Không thịt heo" },
   "no-beef": { en: "No beef", vi: "Không thịt bò" }, "no-seafood": { en: "No fish/seafood", vi: "Không cá, hải sản" }, "no-peanut": { en: "No peanuts", vi: "Không đậu phộng" }, "no-offal": { en: "No offal", vi: "Không nội tạng" },
 };
 export const DIETARY_TAG_LABELS: L = {

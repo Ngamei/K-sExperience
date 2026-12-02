@@ -36,7 +36,7 @@ export interface OfferingRowProps {
  * Shows the offering photo (with fallback to the icon), name, address, type, price, phone and directions. D123 (PO): no per-card photo credit, evidence note, evidence-status chip or last-checked date — the evidence stays on the
  * place page and in Admin; photo credits are listed once under the list (OfferingPhotoCredits).
  */
-export function OfferingRow({ establishment: e, typeLabel, href, offering: o, priceText, image, itemName, itemNoun, fallback }: OfferingRowProps) {
+export function OfferingRow({ establishment: e, typeLabel, href, offering: o, priceText, image, itemName, itemNoun, fallback, badge }: OfferingRowProps & { badge?: React.ReactNode }) {
   const { t, locale } = useT();
   const noun = itemNoun ?? (locale === "vi" ? "món" : "dish");
   // Captions never present a reference image as the venue's own photo.
@@ -53,6 +53,7 @@ export function OfferingRow({ establishment: e, typeLabel, href, offering: o, pr
           <div className="flex flex-wrap items-center gap-1.5">
             <Link href={href} className="font-medium hover:text-forest hover:underline">{e.name}</Link>
             {e.isSample && <SampleBadge />}
+            {badge}
           </div>
           <p className="text-xs text-muted">{e.address}</p>
           <p className="text-xs text-muted">{e.neighbourhood} · {typeLabel}{e.priceRange ? ` · ${e.priceRange}` : ""}{priceText ? ` · ${priceText}` : ""}</p>
