@@ -299,8 +299,6 @@ export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recomme
   const lifestyleDiets = f.diet.filter((p) => !ALLERGEN_DIETS[p]);
   if (lifestyleDiets.length) {
     reasons.push(r("Fits your dietary choice (by ingredient tags)", "Hợp chế độ ăn bạn chọn (theo thành phần)"));
-    if ((f.diet.includes("vegetarian") || f.diet.includes("vegan")) && !d.dietary.includes("vegan") && !d.dietary.includes("vegetarian") && d.dietary.includes("vegetarian-version-common"))
-      cautions.push(r("Usually made with meat — ask for the vegetarian version", "Thường có thịt — hãy hỏi phiên bản chay"));
   }
 
   // history & variety

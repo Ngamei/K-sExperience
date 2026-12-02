@@ -62,7 +62,7 @@ export function whatToEatReport(dishes: Dish[], restaurants: Restaurant[], links
   const prof = new Map(dishes.map((d) => [d.id, eatingProfile(d)]));
   const filters: FilterSupport[] = [
     ...meals.map((m) => sup("meal", m, (d) => d.mealTimes.includes(mealTag[m] as never) || (m === "snack" && d.category === "snack"))),
-    ...(Object.keys(DIET_PREFS) as DietPref[]).map((p) => sup("diet", p, (d) => dishMatchesDiet(d, [p]), p === "vegetarian" ? "includes dishes with a common vegetarian version" : undefined)),
+    ...(Object.keys(DIET_PREFS) as DietPref[]).map((p) => sup("diet", p, (d) => dishMatchesDiet(d, [p]))),
     sup("goal", "balanced", (d) => { const p = prof.get(d.id)!; return p.vegetables.value === "high" || d.taste.includes("fresh") || d.taste.includes("herbal") || (p.cookingMethods.value ?? []).some((c) => ["simmered", "steamed", "raw-fresh"].includes(c)); }, "derived from taste/cooking tags"),
     sup("goal", "weight", (d) => { const p = prof.get(d.id)!; const c = p.cookingMethods.value ?? []; return d.category !== "sweet" && !c.includes("fried") && (p.vegetables.value === "high" || d.taste.includes("fresh") || c.some((x) => ["simmered", "steamed", "raw-fresh"].includes(x))); }, "derived; no calorie data"),
     sup("goal", "protein", (d) => (prof.get(d.id)!.proteins.value ?? []).length > 0, "derived from contains-* tags"),

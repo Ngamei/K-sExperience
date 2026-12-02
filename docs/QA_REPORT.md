@@ -1,5 +1,15 @@
 # QA report
 
+## D170 strict vegetarian / vegan filters (2026-12-02, branch `ccr-c7f17011-pwjj0v`, PR #57)
+
+| Check | Result |
+| --- | --- |
+| Before (production build, Catalogue, Playwright) | Vegan 22 — all correct. Vegetarian-friendly 40 — included Bánh mì Sài Gòn (pâté, cold cuts), Bún đậu mắm tôm (pork, shrimp paste), Xôi xéo, Đậu hũ sốt cà chua, shown with no warning |
+| After (same test) | Vegetarian 36 — none tagged with meat/fish/seafood; Vegan 22 — none with meat/fish/seafood/egg/dairy |
+| Unit | `food-logic.test.ts`: vegetarian excludes the 2 reported dishes and every meat/fish tag, keeps phở/cơm/bún riêu chay; vegan excludes egg/dairy; contradicting tags are rejected |
+| Data guard | `tests/integration/diet-integrity.test.ts` (ingredients vs tags; Unicode-aware boundaries checked against cá kho, chả lụa, nước mắm, pâté vs tofu, mock meat, coconut milk, eggplant) — current data passes |
+| `npm run qa` | exit 0 — 47 files / 320 tests ✓ · build ✓ · e2e 190 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+
 ## Dish photos: Bánh canh cua, Gỏi cuốn chay, Cơm chay (2026-12-02, branch `ccr-c7f17011-pwjj0v` from `main` @ `6dacd05`)
 
 | Check | Result |

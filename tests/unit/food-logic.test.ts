@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { buildAvailabilityIndex, statusOf } from "@/lib/food/availability";
-import { activeChips, EMPTY_FILTERS, filterDishes, removeChip } from "@/lib/food/filters";
+import { activeChips, dishMatchesDiet, EMPTY_FILTERS, filterDishes, MEAT_FISH_TAGS, removeChip } from "@/lib/food/filters";
 import { isOpenAt, opensDuring } from "@/lib/food/hours";
 import { surpriseMe, DEFAULT_PREFERENCES } from "@/lib/food/recommend";
 import { passportProgress } from "@/lib/food/passport";
@@ -42,11 +42,33 @@ describe("dish filters", () => {
     const r = filterDishes(data.dishes, { ...EMPTY_FILTERS, query: "soc trang" }, { ...ctx, provincesById });
     expect(r.some((d) => d.id === "banh-pia-soc-trang")).toBe(true);
   });
-  it("dietary: no-pork excludes pork dishes; vegetarian includes vegetarian-friendly", () => {
+  it("dietary: no-pork excludes pork dishes; vegetarian includes vegetarian dishes", () => {
     const noPork = filterDishes(data.dishes, { ...EMPTY_FILTERS, diet: ["no-pork"] }, ctx);
     expect(noPork.some((d) => d.dietary.includes("contains-pork"))).toBe(false);
     const veg = filterDishes(data.dishes, { ...EMPTY_FILTERS, diet: ["vegetarian"] }, ctx);
     expect(veg.map((d) => d.id)).toContain("keo-dua-ben-tre");
+  });
+  // D170 (PO 2026-12-02): "vegetarian is not supposed to have pâté, shrimp and pork" — both filters are strict.
+  it("dietary: vegetarian never shows meat, fish or seafood — not even dishes that only have a common vegetarian version", () => {
+    const veg = filterDishes(data.dishes, { ...EMPTY_FILTERS, diet: ["vegetarian"] }, ctx);
+    const ids = veg.map((d) => d.id);
+    for (const id of ["banh-mi-sai-gon", "bun-dau-mam-tom"]) expect(ids).not.toContain(id);
+    expect(veg.filter((d) => d.dietary.some((t) => (MEAT_FISH_TAGS as readonly string[]).includes(t))).map((d) => d.id)).toEqual([]);
+    expect(veg.every((d) => d.dietary.includes("vegetarian") || d.dietary.includes("vegan"))).toBe(true);
+    for (const id of ["pho-chay", "com-chay", "bun-rieu-chay"]) expect(ids).toContain(id);
+  });
+  it("dietary: vegan never shows meat, fish, seafood, egg or dairy", () => {
+    const vegan = filterDishes(data.dishes, { ...EMPTY_FILTERS, diet: ["vegan"] }, ctx);
+    expect(vegan.length).toBeGreaterThan(0);
+    const banned = [...MEAT_FISH_TAGS, "contains-egg", "contains-dairy"] as readonly string[];
+    expect(vegan.filter((d) => !d.dietary.includes("vegan") || d.dietary.some((t) => banned.includes(t))).map((d) => d.id)).toEqual([]);
+  });
+  it("dietary: a contradicting tag keeps a dish out (guard against bad data)", () => {
+    const base = data.dishes.find((d) => d.dietary.includes("vegan"))!;
+    expect(dishMatchesDiet({ ...base, dietary: ["vegan", "contains-dairy"] }, ["vegan"])).toBe(false);
+    expect(dishMatchesDiet({ ...base, dietary: ["vegetarian", "contains-fish"] }, ["vegetarian"])).toBe(false);
+    expect(dishMatchesDiet({ ...base, dietary: ["vegetarian", "contains-egg"] }, ["vegetarian"])).toBe(true);
+    expect(dishMatchesDiet({ ...base, dietary: ["vegetarian-version-common", "contains-pork"] }, ["vegetarian"])).toBe(false);
   });
   it("spice level ceiling", () => {
     const r = filterDishes(data.dishes, { ...EMPTY_FILTERS, maxSpice: 0 }, ctx);
