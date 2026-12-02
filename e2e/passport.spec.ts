@@ -68,6 +68,20 @@ test.describe("Guest passport (local mode)", () => {
     await expect(btn).toHaveAttribute("aria-pressed", "false");
   });
 
+  test("D150: sliding the pointer away during the hold cancels it (the stamp stays)", async ({ page }) => {
+    await page.goto("/dishes/bun-bo-hue/");
+    const btn = page.getByTestId("tried-dish");
+    await btn.click();
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
+    const box = (await btn.boundingBox())!;
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    await page.mouse.down();
+    await page.mouse.move(box.x + box.width / 2 + 60, box.y + box.height / 2 + 40, { steps: 4 });
+    await page.waitForTimeout(1000);
+    await page.mouse.up();
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
+  });
+
   test("D150: the Food Passport is a booklet — cover, identity, region stamp pages, visa, memories", async ({ page }) => {
     await page.goto("/dishes/mi-quang/");
     await page.getByTestId("tried-dish").click();

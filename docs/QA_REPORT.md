@@ -13,6 +13,8 @@
 
 CI `e2e (main)` failed intermittently on `passport.spec.ts:33` (also on `main` at `239b569`, `05bdb6a`). Root cause: `TriedStampButton` cancels the hold on `pointerleave`; on CI the dish photo (hot-linked from Commons, blocked in the sandbox) loads during the hold, the layout shifts and the button moves out from under the still mouse. Reproduced locally by inserting 120 px above the dish card mid-hold (stamp stayed). Fix: `setPointerCapture` on pointer down. New e2e test "press and hold still removes the stamp when the page layout shifts": fails on desktop without the fix, passes with it. `npm run qa`: exit 0 — 320 unit/integration · e2e 192 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓.
 
+Follow-up: the new layout-shift test still failed once on CI (`36c57d2`), so the hold no longer listens to `pointerleave` at all: it ends only on release, cancel, or a real pointer move of more than 12 px (pointer still captured). New e2e: sliding the pointer away keeps the stamp. Passport hold tests `--repeat-each 4`: 32/32 ✓; `npm run qa`: exit 0 (e2e 196 ✓).
+
 ## D171 strict vegetarian / vegan filters (2026-12-02, branch `ccr-c7f17011-pwjj0v`, PR #57)
 
 | Check | Result |
