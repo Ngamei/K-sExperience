@@ -70,31 +70,31 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 1088,
+    "total": 1117,
     "fields": {
       "nameCategory": {
-        "count": 1088,
+        "count": 1117,
         "pct": 100
       },
       "address": {
-        "count": 1085,
+        "count": 1114,
         "pct": 99.7
       },
       "location": {
-        "count": 299,
-        "pct": 27.5
+        "count": 312,
+        "pct": 27.9
       },
       "status": {
         "count": 301,
-        "pct": 27.7
+        "pct": 26.9
       },
       "contact": {
         "count": 18,
-        "pct": 1.7
+        "pct": 1.6
       },
       "hours": {
         "count": 292,
-        "pct": 26.8
+        "pct": 26.1
       },
       "menu": {
         "count": 0,
@@ -102,7 +102,7 @@
       },
       "prices": {
         "count": 39,
-        "pct": 3.6
+        "pct": 3.5
       },
       "photo": {
         "count": 1,
@@ -110,10 +110,10 @@
       },
       "phone": {
         "count": 18,
-        "pct": 1.7
+        "pct": 1.6
       },
       "fresh90": {
-        "count": 1088,
+        "count": 1117,
         "pct": 100
       }
     },
@@ -126,19 +126,19 @@
       "label": "Thảo Điền & An Phú",
       "owner": "ChatGPT",
       "rule": "inside the Thảo Điền or An Phú – An Khánh polygon",
-      "total": 122,
+      "total": 126,
       "fields": {
         "nameCategory": {
-          "count": 122,
+          "count": 126,
           "pct": 100
         },
         "address": {
-          "count": 122,
+          "count": 126,
           "pct": 100
         },
         "location": {
-          "count": 34,
-          "pct": 27.9
+          "count": 35,
+          "pct": 27.8
         },
         "status": {
           "count": 0,
@@ -158,7 +158,7 @@
         },
         "prices": {
           "count": 12,
-          "pct": 9.8
+          "pct": 9.5
         },
         "photo": {
           "count": 0,
@@ -169,7 +169,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 122,
+          "count": 126,
           "pct": 100
         }
       },
@@ -181,18 +181,18 @@
       "label": "Sala & Thủ Thiêm",
       "owner": "ChatGPT",
       "rule": "inside the Sala – Thủ Thiêm polygon",
-      "total": 2,
+      "total": 4,
       "fields": {
         "nameCategory": {
-          "count": 2,
+          "count": 4,
           "pct": 100
         },
         "address": {
-          "count": 2,
+          "count": 4,
           "pct": 100
         },
         "location": {
-          "count": 1,
+          "count": 2,
           "pct": 50
         },
         "status": {
@@ -224,7 +224,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 2,
+          "count": 4,
           "pct": 100
         }
       },
@@ -236,23 +236,23 @@
       "label": "Q7 & Phú Mỹ Hưng",
       "owner": "ChatGPT",
       "rule": "inside the Phú Mỹ Hưng polygon or address in former Quận 7",
-      "total": 59,
+      "total": 61,
       "fields": {
         "nameCategory": {
-          "count": 59,
+          "count": 61,
           "pct": 100
         },
         "address": {
-          "count": 59,
+          "count": 61,
           "pct": 100
         },
         "location": {
-          "count": 16,
-          "pct": 27.1
+          "count": 17,
+          "pct": 27.9
         },
         "status": {
           "count": 13,
-          "pct": 22
+          "pct": 21.3
         },
         "contact": {
           "count": 0,
@@ -260,7 +260,7 @@
         },
         "hours": {
           "count": 13,
-          "pct": 22
+          "pct": 21.3
         },
         "menu": {
           "count": 0,
@@ -279,7 +279,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 59,
+          "count": 61,
           "pct": 100
         }
       },
@@ -291,31 +291,31 @@
       "label": "Q1 & Q3",
       "owner": "Claude Code",
       "rule": "address in former Quận 1 or Quận 3",
-      "total": 215,
+      "total": 218,
       "fields": {
         "nameCategory": {
-          "count": 215,
+          "count": 218,
           "pct": 100
         },
         "address": {
-          "count": 215,
+          "count": 218,
           "pct": 100
         },
         "location": {
-          "count": 51,
-          "pct": 23.7
+          "count": 53,
+          "pct": 24.3
         },
         "status": {
           "count": 92,
-          "pct": 42.8
+          "pct": 42.2
         },
         "contact": {
           "count": 15,
-          "pct": 7
+          "pct": 6.9
         },
         "hours": {
           "count": 86,
-          "pct": 40
+          "pct": 39.4
         },
         "menu": {
           "count": 0,
@@ -323,7 +323,7 @@
         },
         "prices": {
           "count": 23,
-          "pct": 10.7
+          "pct": 10.6
         },
         "photo": {
           "count": 1,
@@ -331,10 +331,10 @@
         },
         "phone": {
           "count": 15,
-          "pct": 7
+          "pct": 6.9
         },
         "fresh90": {
-          "count": 215,
+          "count": 218,
           "pct": 100
         }
       },
@@ -456,23 +456,23 @@
       "label": "District not in address",
       "owner": "unassigned",
       "rule": "address omits the district (pin-only)",
-      "total": 174,
+      "total": 192,
       "fields": {
         "nameCategory": {
-          "count": 174,
+          "count": 192,
           "pct": 100
         },
         "address": {
-          "count": 171,
-          "pct": 98.3
+          "count": 189,
+          "pct": 98.4
         },
         "location": {
-          "count": 136,
-          "pct": 78.2
+          "count": 144,
+          "pct": 75
         },
         "status": {
           "count": 3,
-          "pct": 1.7
+          "pct": 1.6
         },
         "contact": {
           "count": 0,
@@ -480,7 +480,7 @@
         },
         "hours": {
           "count": 2,
-          "pct": 1.1
+          "pct": 1
         },
         "menu": {
           "count": 0,
@@ -499,7 +499,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 174,
+          "count": 192,
           "pct": 100
         }
       },
@@ -510,31 +510,31 @@
   "byExperience": [
     {
       "experience": "food",
-      "total": 1013,
+      "total": 1042,
       "fields": {
         "nameCategory": {
-          "count": 1013,
+          "count": 1042,
           "pct": 100
         },
         "address": {
-          "count": 1010,
+          "count": 1039,
           "pct": 99.7
         },
         "location": {
-          "count": 275,
-          "pct": 27.1
+          "count": 288,
+          "pct": 27.6
         },
         "status": {
           "count": 299,
-          "pct": 29.5
+          "pct": 28.7
         },
         "contact": {
           "count": 18,
-          "pct": 1.8
+          "pct": 1.7
         },
         "hours": {
           "count": 292,
-          "pct": 28.8
+          "pct": 28
         },
         "menu": {
           "count": 0,
@@ -542,7 +542,7 @@
         },
         "prices": {
           "count": 39,
-          "pct": 3.8
+          "pct": 3.7
         },
         "photo": {
           "count": 1,
@@ -550,10 +550,10 @@
         },
         "phone": {
           "count": 18,
-          "pct": 1.8
+          "pct": 1.7
         },
         "fresh90": {
-          "count": 1013,
+          "count": 1042,
           "pct": 100
         }
       },
@@ -1314,6 +1314,20 @@
         },
         {
           "id": "belgica-brewpub-198a-nguyen-van-huong",
+          "experience": "food",
+          "name": "Belgica Brewpub",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "belgica-brewpub-198a-nguyen-van-huong",
           "experience": "bars",
           "name": "Belgica Brewpub",
           "links": 1,
@@ -1902,6 +1916,20 @@
         },
         {
           "id": "pasteur-street-craft-beer-thao-dien-120-xuan-thuy",
+          "experience": "food",
+          "name": "Pasteur Street Craft Beer – Thảo Điền",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pasteur-street-craft-beer-thao-dien-120-xuan-thuy",
           "experience": "bars",
           "name": "Pasteur Street Craft Beer – Thảo Điền",
           "links": 1,
@@ -2098,6 +2126,20 @@
         },
         {
           "id": "tiem-bia-ga-thao-dien-26b-xuan-thuy",
+          "experience": "food",
+          "name": "Tiệm Bia Gà – Thảo Điền",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "tiem-bia-ga-thao-dien-26b-xuan-thuy",
           "experience": "bars",
           "name": "Tiệm Bia Gà – Thảo Điền",
           "links": 1,
@@ -2156,6 +2198,19 @@
           "id": "ba-thao-bun-cha-gia-truyen-ha-noi-nguyen-cu-64-nguyen-cu",
           "experience": "food",
           "name": "Bà Thảo - Bún Chả Gia Truyền Hà Nội - Nguyễn Cừ",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "biacraft-thao-dien-90-xuan-thuy",
+          "experience": "food",
+          "name": "BiaCraft – Thảo Điền",
           "links": 1,
           "missing": [
             "status",
@@ -2548,11 +2603,38 @@
       "venues": [
         {
           "id": "pasteur-street-craft-beer-metropole-20-nguyen-thien-thanh",
+          "experience": "food",
+          "name": "Pasteur Street Craft Beer – Metropole",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pasteur-street-craft-beer-metropole-20-nguyen-thien-thanh",
           "experience": "bars",
           "name": "Pasteur Street Craft Beer – Metropole",
           "links": 1,
           "missing": [
             "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pasteur-street-craft-beer-sala-74-nguyen-co-thach",
+          "experience": "food",
+          "name": "Pasteur Street Craft Beer – Sala",
+          "links": 1,
+          "missing": [
             "status",
             "contact",
             "hours",
@@ -2914,6 +2996,20 @@
         },
         {
           "id": "pasteur-street-craft-beer-nguyen-duc-canh-123-nguyen-duc-canh",
+          "experience": "food",
+          "name": "Pasteur Street Craft Beer – Nguyễn Đức Cảnh",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pasteur-street-craft-beer-nguyen-duc-canh-123-nguyen-duc-canh",
           "experience": "bars",
           "name": "Pasteur Street Craft Beer – Nguyễn Đức Cảnh",
           "links": 1,
@@ -3147,6 +3243,19 @@
           "id": "oc-linh-19-phan-khiem-ich",
           "experience": "food",
           "name": "Ốc Linh",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pasteur-street-craft-beer-phu-my-hung-cr5-01",
+          "experience": "food",
+          "name": "Pasteur Street Craft Beer – Phú Mỹ Hưng",
           "links": 1,
           "missing": [
             "status",
@@ -3829,6 +3938,20 @@
           "id": "bep-vung-cao-thang-co-thit-ngua-51-38-cao-thang",
           "experience": "food",
           "name": "Bếp Vùng Cao - Thắng Cố Thịt Ngựa",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "bia-saigon-73-bui-vien",
+          "experience": "food",
+          "name": "Bia Saigon 73",
           "links": 1,
           "missing": [
             "location",
@@ -4929,6 +5052,19 @@
         },
         {
           "id": "east-west-brewing-ly-tu-trong",
+          "experience": "food",
+          "name": "East West Brewing Co.",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "east-west-brewing-ly-tu-trong",
           "experience": "bars",
           "name": "East West Brewing Co.",
           "links": 1,
@@ -5064,6 +5200,19 @@
           "links": 1,
           "missing": [
             "location",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "pasteur-street-brewing-pasteur",
+          "experience": "food",
+          "name": "Pasteur Street Brewing Company",
+          "links": 1,
+          "missing": [
+            "status",
             "contact",
             "hours",
             "menu",

@@ -195,3 +195,11 @@ ca-phe-muoi,Cà phê muối,Salt coffee,ca phe muoi|salted coffee,,drink,coffee,
 ca-phe-cot-dua,Cà phê cốt dừa,Coconut coffee,ca phe cot dua,,drink,coffee,ha-noi,afternoon,contains-dairy,seed-unverified,seed
 ca-phe-vot,Cà phê vợt,Sock-filter coffee,ca phe vot|cloth-filter coffee,,drink,coffee,ho-chi-minh,breakfast|afternoon,,seed-unverified,seed
 tra-sen,Trà sen,Lotus tea,tra sen,,drink,tea,ha-noi,afternoon,vegan,seed-unverified,seed
+bia-hoi,Bia hơi,Bia hoi (Hanoi fresh draught beer),Bia hơi Hà Nội|fresh beer|draught beer,,drink,beer,ha-noi,dinner|late-night,,seed-unverified,seed
+bia-ha-noi,Bia Hà Nội,Hanoi Beer,Habeco|Bia Hanoi,,drink,beer,ha-noi,dinner|late-night,,seed-unverified,seed
+bia-sai-gon,Bia Sài Gòn,Saigon Beer,Sài Gòn Đỏ (Saigon Export)|Sài Gòn Xanh (Saigon Lager)|Saigon Special|Sabeco,,drink,beer,ho-chi-minh,dinner|late-night,,seed-unverified,seed
+bia-333,Bia 333,333 Premium Export Beer,Ba Ba Ba|33 Export,,drink,beer,ho-chi-minh,dinner|late-night,,seed-unverified,seed
+huda,Huda,Huda Beer,Bia Huda|Bia Huế,,drink,beer,thua-thien-hue,dinner|late-night,,seed-unverified,seed
+larue,Larue,Larue Beer,Bia Larue|Bière Larue,,drink,beer,da-nang,dinner|late-night,,seed-unverified,seed
+bia-truc-bach,Bia Trúc Bạch,Truc Bach Beer,Trúc Bạch,,drink,beer,ha-noi,dinner|late-night,,seed-unverified,seed
+bia-thu-cong,Bia thủ công,Vietnamese craft beer,craft beer|Pasteur Street|BiaCraft|East West Brewing,,drink,beer,ho-chi-minh,dinner|late-night,,seed-unverified,seed

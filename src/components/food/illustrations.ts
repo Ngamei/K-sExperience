@@ -32,6 +32,8 @@ const ART: Record<string, string> = {
   // D176: drinks — a phin glass of coffee, and a teacup with a lotus petal.
   coffee: steam + `<path d="M20 26h24l-3 26c0 2-2 4-4 4H27c-2 0-4-2-4-4z" fill="#FFFDF8" ${W}/><path d="M21.3 36h21.4l-1.8 16c0 1.6-1.4 2.6-3 2.6H26c-1.6 0-3-1-3-2.6z" fill="#7A4B2E"/><path d="M21.6 32h20.8l-.5 4H22.1z" fill="#E8D3B5"/><rect x="22" y="18" width="20" height="8" rx="1.5" fill="#B9BCB4" ${W}/><path d="M18 26h28" ${W}/>`,
   tea: steam + `<path d="M12 30h36c0 12-8 20-18 20s-18-8-18-20z" fill="#FFFDF8" ${W}/><path d="M48 34c6 0 6 8 0 8" fill="none" ${W}/><ellipse cx="30" cy="31" rx="15" ry="2.5" fill="#C9A85C"/><path d="M26 30c2-4 6-5 8-4-1 3-4 5-8 4z" fill="#E8A5A0" ${W}/><path d="M8 54h44" ${W}/>`,
+  // D178: a beer mug with foam.
+  beer: `<path d="M16 22h26v28c0 3-2 5-5 5H21c-3 0-5-2-5-5z" fill="#E9B44C" ${W}/><path d="M42 28h5c3 0 5 2 5 5v6c0 3-2 5-5 5h-5" fill="none" ${W}/><path d="M14 22c0-5 4-8 8-7 2-4 9-4 11 0 4-2 10 1 9 7z" fill="#FFFDF8" ${W}/><path d="M23 30v18M29 30v18M35 30v18" stroke="#C4923A" stroke-width="2" opacity=".8"/>`,
   confection: `<path d="M18 26h28v14H18z" fill="#F4EDE1" ${W}/><path d="M18 26l-10-6v26l10-6M46 26l10-6v26l-10-6" fill="#D79D86" ${W}/><path d="M24 30v6M30 30v6M36 30v6M42 30v6" stroke="#C4923A" stroke-width="2"/>`,
 };
 

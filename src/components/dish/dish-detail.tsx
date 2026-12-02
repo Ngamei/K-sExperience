@@ -138,6 +138,7 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
             </div>
           </div>
           <p className="mt-6 max-w-2xl text-[15px] leading-relaxed text-charcoal/85">{d.description[locale]}</p>
+          {d.dishType === "beer" && <p className="mt-2 inline-flex items-center gap-1.5 rounded-full bg-[#fff1c2] px-3 py-1 text-xs font-semibold text-[#6b5210] ring-1 ring-[#e4c35a]" data-testid="alcohol-note">18+ · {locale === "vi" ? "Đồ uống có cồn — uống có trách nhiệm, không lái xe sau khi uống" : "Contains alcohol — drink responsibly, never drink and drive"}</p>}
           <div className="mt-6 flex flex-wrap gap-2">
             <Button variant={saved ? "accent" : "outline"} onClick={() => toggleSaved(id)} data-testid="save-dish" aria-pressed={saved}>
               <Bookmark className={saved ? "fill-current" : ""} /> {saved ? t("dish.saved") : t("dish.save")}

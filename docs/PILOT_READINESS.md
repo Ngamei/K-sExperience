@@ -6,20 +6,20 @@ Pilot gate (plan D91): **20–25 featured branches in District 1 and 10–15 in 
 
 | Catchment | Venues | Featured-ready (pin + hours + price) | Target | Gap |
 | --- | ---: | ---: | ---: | ---: |
-| District 1 – CBD | 55 | **3** | 20–25 | 17 |
-| Thảo Điền | 111 | **0** | 10–15 | 10 |
+| District 1 – CBD | 68 | **3** | 20–25 | 17 |
+| Thảo Điền | 115 | **0** | 10–15 | 10 |
 
 ## Field coverage
 
 | Field | District 1 – CBD | Thảo Điền |
 | --- | ---: | ---: |
-| Validated pin (exact/building) *(gate)* | 18/55 (33 %) | 32/111 (29 %) |
-| Opening hours *(gate)* | 18/55 (33 %) | 0/111 (0 %) |
-| ≥ 1 confirmed dish price *(gate)* | 7/55 (13 %) | 12/111 (11 %) |
-| Google Maps share link | 7/55 (13 %) | 3/111 (3 %) |
-| Price unit | 0/55 (0 %) | 0/111 (0 %) |
-| Phone / contact | 3/55 (5 %) | 0/111 (0 %) |
-| Source date (lastVerified) | 55/55 (100 %) | 111/111 (100 %) |
+| Validated pin (exact/building) *(gate)* | 25/68 (37 %) | 33/115 (29 %) |
+| Opening hours *(gate)* | 18/68 (26 %) | 0/115 (0 %) |
+| ≥ 1 confirmed dish price *(gate)* | 7/68 (10 %) | 12/115 (10 %) |
+| Google Maps share link | 14/68 (21 %) | 5/115 (4 %) |
+| Price unit | 0/68 (0 %) | 0/115 (0 %) |
+| Phone / contact | 3/68 (4 %) | 0/115 (0 %) |
+| Source date (lastVerified) | 68/68 (100 %) | 115/115 (100 %) |
 
 ## Worklist — District 1 – CBD
 
@@ -40,11 +40,15 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Hủ tiếu Nam Vang Quốc Ký `hu-tieu-nam-vang-quoc-ky-24-ky-con` | 1 | · | ✓ | ✓ | · | · | · | ✓ | pin, shareLink, priceUnit, contact |
 | Kẹo Dừa Bến Tre Sài Gòn `keo-dua-ben-tre-sai-gon-93-nguyen-thai-binh` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Ngõ Nhỏ Phố Nhỏ `ngo-nho-pho-nho-158-pasteur` | 1 | ✓ | ✓ | · | · | · | · | ✓ | price, shareLink, priceUnit, contact |
+| Pasteur Street Craft Beer – Bùi Viện `pasteur-street-craft-beer-bui-vien-212-de-tham` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Phở Phú Vương `pho-phu-vuong-120-nguyen-thai-binh` | 1 | ✓ | ✓ | · | · | · | · | ✓ | price, shareLink, priceUnit, contact |
 | Quán Ngon `quan-ngon-209-de-tham` | 1 | · | ✓ | ✓ | · | · | · | ✓ | pin, shareLink, priceUnit, contact |
+| Tiệm Bia Gà – Bùi Viện `tiem-bia-ga-bui-vien-40-bui-vien` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Vua Chả Cá - Số 42-44-46 Trần Hưng Đạo, Q.1, TP. HCM `vua-cha-ca-so-42-44-46-tran-hung-dao-q-1-tp-hcm-42-tran-hung-dao` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Góc Huế – Nguyễn Thái Bình `goc-hue-nguyen-thai-binh-155-nguyen-thai-binh` | 2 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Okkio Caffe (Lê Lợi) `okkio-caffe-le-loi` | 2 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| 7 Bridges – Đông Du `7-bridges-dong-du-38-dong-du` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
+| 7 Bridges – Little Japan `7-bridges-little-japan-15b-12-le-thanh-ton` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Bánh Canh Cua Dì Năm - Bùi Viện `banh-canh-cua-di-nam-bui-vien-198-bui-vien` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh `bao-tang-my-thuat-thanh-pho-ho-chi-minh-97a-pho-duc-chinh` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bò Kho Ông Bà Già `bo-kho-ong-ba-gia-84-34-bui-vien` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
@@ -52,11 +56,19 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Bún đậu mắm tôm `bun-dau-mam-tom-01-nguyen-van-trang` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bún Riêu Gánh Chợ Bến Thành `bun-rieu-ganh-cho-ben-thanh-163-le-thanh-ton` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Cộng Cà Phê (Lý Tự Trọng) `cong-caphe-ly-tu-trong` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| East West Brewing Co. `east-west-brewing-ly-tu-trong` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Heart of Darkness `heart-of-darkness-31d-ly-tu-trong` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Hủ Tiếu Mì Bò Viên, Bò Kho 158 Nguyễn Công Trứ `hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Hủ tiếu Nam Vang Kim Quán `hu-tieu-nam-vang-kim-quan-28-pho-duc-chinh` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
+| Malt Saigon `malt-saigon-46-48-mac-thi-buoi` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Nam Giao `nam-giao-136-15-le-thanh-ton` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Nam Giao Quán `nam-giao-quan-242-de-tham` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Ốc Chị Em `oc-chi-em-24-nguyen-thai-binh` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Pasteur Street Brewing Company `pasteur-street-brewing-pasteur` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Pasteur Street Craft Beer – Đồng Khởi `pasteur-street-craft-beer-dong-khoi-8-ngo-duc-ke` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
+| Pasteur Street Craft Beer – Lê Thánh Tôn `pasteur-street-craft-beer-le-thanh-ton-26a-le-thanh-ton` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
+| Pasteur Street Craft Beer – Lý Tự Trọng `pasteur-street-craft-beer-ly-tu-trong-110-112-ly-tu-trong` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Reham Saigon Taproom `reham-saigon-taproom-165-37-nguyen-thai-binh` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Anh Lâm - Bánh Chuối Nướng `anh-lam-banh-chuoi-nuong-45-ly-tu-trong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình `ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Canh Cua Anh Vũ `banh-canh-cua-anh-vu-19-calmette` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
@@ -65,6 +77,7 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Bánh Mì Chảo Anh Mập `banh-mi-chao-anh-map-93-mac-thi-buoi` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Mì Như Lan `banh-mi-nhu-lan-68-ham-nghi` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Xèo Bếp Mẹ Ỉn `banh-xeo-bep-me-in-74-7-hai-ba-trung` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Bia Saigon 73 `bia-saigon-73-bui-vien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bò Kho Ti Ti `bo-kho-ti-ti-353-37-pham-ngu-lao` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún Chả Hà Nội 26 `bun-cha-ha-noi-26-8a-9c2-thai-van-lung` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún đậu 46 `bun-dau-46-240-tran-hung-dao` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
@@ -108,6 +121,7 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Quán Phở Quỳnh Anh - Nguyễn Bá Huân `quan-pho-quynh-anh-nguyen-ba-huan-6-nguyen-ba-huan` | 2 | · | · | ✓ | · | · | · | ✓ | pin, hours, shareLink, priceUnit, contact |
 | THIỆN TÂM - Cơm Tấm Chay - Đỗ Quang `thien-tam-com-tam-chay-do-quang-45b-do-quang` | 2 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bà Thảo - Bún Chả Gia Truyền Hà Nội - Nguyễn Cừ `ba-thao-bun-cha-gia-truyen-ha-noi-nguyen-cu-64-nguyen-cu` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| BiaCraft – Thảo Điền `biacraft-thao-dien-90-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bún Bò Huế - Cố Đô Thảo Điền `bun-bo-hue-co-do-thao-dien-13-nguyen-van-huong` | 1 | · | · | ✓ | · | · | · | ✓ | pin, hours, shareLink, priceUnit, contact |
 | Bún Bò Huế - Xuân Thủy `bun-bo-hue-xuan-thuy-13-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bún Thịt Nướng Phúc Hoàng `bun-thit-nuong-phuc-hoang-16-duong-so-43` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
@@ -121,12 +135,14 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Noodles & Rice - Vincom Mega Mall Thảo Điền `noodles-rice-vincom-mega-mall-thao-dien-161-vo-nguyen-giap` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Ốc 30 - Nguyễn Cừ `oc-30-nguyen-cu-30-nguyen-cu` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Ốc Nhiên - Đường 49B `oc-nhien-duong-49b-8-duong-49b` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Pasteur Street Craft Beer – Thảo Điền `pasteur-street-craft-beer-thao-dien-120-xuan-thuy` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Phở Bắc Hải Hà Nội - Thảo Điền `pho-bac-hai-ha-noi-thao-dien-28-thao-dien` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Phở Bùi Gia `pho-bui-gia-56-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Phở Thìn 13 Lò Đúc Hà Nội - Cơ Sở Thảo Điền `pho-thin-13-lo-duc-ha-noi-co-so-thao-dien-8-13-duong-49b` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Quán Ông Diệm - Hủ Tiếu Mực & Bún Bò Huế - Xuân Thủy `quan-ong-diem-hu-tieu-muc-bun-bo-hue-xuan-thuy-9c-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | TAO Banhmi Cafe - Xuân Thủy `tao-banhmi-cafe-xuan-thuy-44-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | The Snap Cafe - Cà Phê & Nhà Hàng - 32 Trần Ngọc Diện `the-snap-cafe-ca-phe-nha-hang-32-tran-ngoc-dien-32-tran-ngoc-dien` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
+| Tiệm Bia Gà – Thảo Điền `tiem-bia-ga-thao-dien-26b-xuan-thuy` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Tiệm Xôi Mềm - Thảo Điền `tiem-xoi-mem-thao-dien-28-thao-dien` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Trống Cơm Chảo Cá - Cơm Việt & Chả Cá Lã Vọng - Vincom Mega Mall `trong-com-chao-ca-com-viet-cha-ca-la-vong-vincom-mega-mall-161-vo-nguyen-giap` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Tuyền Ký - Bánh Mì Heo Quay - Xuân Thủy `tuyen-ky-banh-mi-heo-quay-xuan-thuy-56-xuan-thuy` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
@@ -147,6 +163,7 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Bánh Tráng Trộn 123 - Quốc Hương `banh-trang-tron-123-quoc-huong-123-quoc-huong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Tráng Trộn Thảo Điền `banh-trang-tron-thao-dien-48a-nguyen-duy-hieu` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bánh Xèo Cô Ba Miền Tây - Đường 54 `banh-xeo-co-ba-mien-tay-duong-54-2-duong-so-54` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Belgica Brewpub `belgica-brewpub-198a-nguyen-van-huong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bếp Chị Ba - Cơm Gà Hải Nam `bep-chi-ba-com-ga-hai-nam-23b-le-van-mien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bếp Võ Kitchen - Cafe & Restaurant `bep-vo-kitchen-cafe-restaurant-90-quoc-huong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bò Kho Cậu Ba - Quận 2 `bo-kho-cau-ba-quan-2-2-duong-so-54` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |

@@ -7,7 +7,7 @@ export const REGION_IDS = ["mien-bac", "bac-trung-bo", "nam-trung-bo", "tay-nguy
 export const CATEGORIES = ["savory", "sweet", "snack", "drink"] as const;
 export const DISH_TYPES = [
   "noodle-soup", "noodles", "rice", "banh", "bread", "rolls", "hotpot", "grilled", "salad",
-  "stew", "porridge", "soup", "che", "dessert", "fried", "cured", "seafood", "confection", "coffee", "tea",
+  "stew", "porridge", "soup", "che", "dessert", "fried", "cured", "seafood", "confection", "coffee", "tea", "beer",
 ] as const;
 export const TASTES = [
   "savory", "sweet", "sour", "salty", "spicy", "bitter", "umami", "herbal", "rich", "light",
@@ -176,7 +176,7 @@ export { LINK_STATUSES as AVAILABILITY_STATUSES } from "./evidence";
 import { EVIDENCE_TYPES, LINK_STATUSES, evidenceProblem, type LinkStatus } from "./evidence";
 export type AvailabilityStatus = LinkStatus | "none-found";
 
-export const VENUE_TYPES = ["street-stall", "eatery", "restaurant", "market-stall", "cafe-dessert", "food-court"] as const;
+export const VENUE_TYPES = ["street-stall", "eatery", "restaurant", "market-stall", "cafe-dessert", "food-court", "bar"] as const;
 export const PRICE_RANGES = ["$", "$$", "$$$", "$$$$"] as const;
 
 const dayHours = z.array(z.tuple([z.string().regex(/^\d{2}:\d{2}$/), z.string().regex(/^\d{2}:\d{2}$/)]));
