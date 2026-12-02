@@ -7,16 +7,16 @@
       20,
       25
     ],
-    "venues": 51,
+    "venues": 55,
     "ready": 3,
     "fields": {
-      "pin": 16,
+      "pin": 18,
       "hours": 18,
       "price": 7,
       "shareLink": 7,
       "priceUnit": 0,
       "contact": 3,
-      "sourceDate": 51
+      "sourceDate": 55
     },
     "worklist": [
       {
@@ -184,6 +184,17 @@
         ]
       },
       {
+        "id": "okkio-caffe-le-loi",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
         "id": "banh-canh-cua-di-nam-bui-vien-198-bui-vien",
         "ready": false,
         "missing": [
@@ -243,6 +254,17 @@
         "ready": false,
         "missing": [
           "pin",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "cong-caphe-ly-tu-trong",
+        "ready": false,
+        "missing": [
+          "hours",
           "price",
           "shareLink",
           "priceUnit",
@@ -570,6 +592,30 @@
       },
       {
         "id": "quan-pho-hai-thien-14-bui-vien",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "runam-bistro-dong-khoi",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "tra-viet-hai-trieu",
         "ready": false,
         "missing": [
           "pin",

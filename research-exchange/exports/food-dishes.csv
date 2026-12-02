@@ -187,3 +187,11 @@ banh-xeo-chay,Bánh xèo chay,Vegetarian sizzling crêpe,,banh-xeo,savory,banh,h
 goi-cuon-chay,Gỏi cuốn chay,Vegetarian fresh spring rolls,,,savory,rolls,ho-chi-minh,,vegetarian,pending-review,master
 com-tam-chay,Cơm tấm chay,Vegetarian broken rice,,,savory,rice,ho-chi-minh,,vegetarian,pending-review,master
 hu-tieu-chay,Hủ tiếu chay,Vegetarian clear noodle soup,,hu-tieu,savory,noodle-soup,ho-chi-minh,,vegetarian,pending-review,master
+ca-phe-sua-da,Cà phê sữa đá,Iced coffee with condensed milk,ca phe sua da|Vietnamese iced coffee,,drink,coffee,region:dong-nam-bo,breakfast|afternoon,contains-dairy,seed-unverified,seed
+ca-phe-den-da,Cà phê đen đá,Iced black coffee,ca phe den da,,drink,coffee,region:dong-nam-bo,breakfast|afternoon,vegan,seed-unverified,seed
+bac-xiu,Bạc xỉu,White coffee (bạc xỉu),bac xiu,,drink,coffee,ho-chi-minh,breakfast|afternoon,contains-dairy,seed-unverified,seed
+ca-phe-trung,Cà phê trứng,Egg coffee,ca phe trung,,drink,coffee,ha-noi,breakfast|afternoon,contains-egg|contains-dairy,seed-unverified,seed
+ca-phe-muoi,Cà phê muối,Salt coffee,ca phe muoi|salted coffee,,drink,coffee,thua-thien-hue,breakfast|afternoon,contains-dairy,seed-unverified,seed
+ca-phe-cot-dua,Cà phê cốt dừa,Coconut coffee,ca phe cot dua,,drink,coffee,ha-noi,afternoon,contains-dairy,seed-unverified,seed
+ca-phe-vot,Cà phê vợt,Sock-filter coffee,ca phe vot|cloth-filter coffee,,drink,coffee,ho-chi-minh,breakfast|afternoon,,seed-unverified,seed
+tra-sen,Trà sen,Lotus tea,tra sen,,drink,tea,ha-noi,afternoon,vegan,seed-unverified,seed

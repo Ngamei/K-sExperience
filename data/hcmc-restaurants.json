@@ -41819,6 +41819,199 @@
         }
       ],
       "lastVerified": "2026-11-28"
+    },
+    {
+      "id": "cong-caphe-ly-tu-trong",
+      "name": "Cộng Cà Phê (Lý Tự Trọng)",
+      "isSample": false,
+      "address": "26 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.701026,
+        10.778168
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%E1%BB%99ng%20C%C3%A0%20Ph%C3%AA%2C%2026%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "trvlogue.com",
+          "url": "https://www.trvlogue.com/en/cong-caphe-ho-chi-minh-review",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/cong-ca-phe-saigon-ly-tu-trong/binh-luan",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "lastVerified": "2026-11-27",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "okkio-caffe-le-loi",
+      "name": "Okkio Caffe (Lê Lợi)",
+      "isSample": false,
+      "address": "122 Lê Lợi, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.698948,
+        10.772524
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Okkio%20Caffe%2C%20122%20L%C3%AA%20L%E1%BB%A3i%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "wanderingwheatleys.com",
+          "url": "https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "tablejourney.com",
+          "url": "https://tablejourney.com/vietnam/ho-chi-minh-city/cafes/okkio-caffe/",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "lastVerified": "2026-11-27",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "goc-ha-noi-nguyen-van-thu",
+      "name": "Góc Hà Nội",
+      "isSample": false,
+      "address": "102 Nguyễn Văn Thủ, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Định",
+      "coordinates": [
+        106.701032,
+        10.792089
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%B3c%20H%C3%A0%20N%E1%BB%99i%2C%20102%20Nguy%E1%BB%85n%20V%C4%83n%20Th%E1%BB%A7%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "wanderingwheatleys.com",
+          "url": "https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "vietnamescapetours.com",
+          "url": "https://www.vietnamescapetours.com/travel-blog/where-to-drink-egg-coffee-in-saigon.html",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "lastVerified": "2026-11-27",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "tra-viet-hai-trieu",
+      "name": "Trà Việt — Tea Experience & Boutique",
+      "isSample": false,
+      "address": "19 Hải Triều, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.704876,
+        10.771668
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tr%C3%A0%20Vi%E1%BB%87t%20%E2%80%94%20Tea%20Experience%20%26%20Boutique%2C%2019%20H%E1%BA%A3i%20Tri%E1%BB%81u%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "en.traviet.com",
+          "url": "https://en.traviet.com/p/lotus-tea-experience/",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "lastVerified": "2026-11-27",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "ong-chu-cuoi-hem-cong-quynh",
+      "name": "Ông Chú Cuội Hẻm",
+      "isSample": false,
+      "address": "117/28A Cống Quỳnh, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Cầu Ông Lãnh",
+      "coordinates": [
+        106.689818,
+        10.765738
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://maps.app.goo.gl/g7jBZwhJoZGJh3148",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "wanderingwheatleys.com",
+          "url": "https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/",
+          "accessed": "2026-11-28"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "lastVerified": "2026-11-28",
+      "closure": {
+        "status": "permanently-closed",
+        "reportedOn": "2026-11-28",
+        "source": "Google Maps listing shows \"Permanently closed\" (https://maps.app.goo.gl/g7jBZwhJoZGJh3148); checked by the PO's operator"
+      },
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "runam-bistro-dong-khoi",
+      "name": "Runam Bistro (Đồng Khởi)",
+      "isSample": false,
+      "address": "2-4-6 Đồng Khởi, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.702866,
+        10.77624
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Runam%20Bistro%2C%202-4-6%20%C4%90%E1%BB%93ng%20Kh%E1%BB%9Fi%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "vietnamairlines.com",
+          "url": "https://www.vietnamairlines.com/en/useful-information/travel-guide/egg-coffee-saigon",
+          "accessed": "2026-11-28"
+        },
+        {
+          "title": "wanderingwheatleys.com",
+          "url": "https://wanderingwheatleys.com/best-egg-coffee-in-saigon-vietnam-ho-chi-minh-city/",
+          "accessed": "2026-11-28"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "lastVerified": "2026-11-28",
+      "venueType": "cafe-dessert"
     }
   ]
 }

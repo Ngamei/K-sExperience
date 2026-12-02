@@ -4,23 +4,23 @@ Generated 2026-12-02 by `npm run data:profile-completeness` from the canonical d
 
 **Targets** are the PO's proposed launch quality standard (2026-11-28) — target coverage, not measured coverage. **Current** is measured from the records; a field counts only if the record carries it. Real records only (no samples). ✅ meets target · 🟡 at least half way · 🔴 below half.
 
-**1073 real establishments** (Food 1007 · Coffee 9 · Bars 30 · Spa 6 · Sport 8). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 3; checked in the last 90 days: 100 %.
+**1079 real establishments** (Food 1013 · Coffee 9 · Bars 30 · Spa 6 · Sport 8). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 3; checked in the last 90 days: 100 %.
 
 ## Overall vs launch standard
 
 | Field | Target | Current | Count | |
 | --- | --- | --- | --- | --- |
-| Business name & category | 100 % | 100 % | 1073/1073 | ✅ |
-| Verified address | 100 % | 99.7 % | 1070/1073 | 🟡 |
-| Validated location | 100 % | 27.6 % | 296/1073 | 🔴 |
-| Operating status | 90 % | 28 % | 300/1073 | 🔴 |
-| Phone or contact channel | 85 % | 1.7 % | 18/1073 | 🔴 |
-| Opening hours | 80 % | 27.2 % | 292/1073 | 🔴 |
-| Menu or service list | 80 % | 0 % | 0/1073 | 🔴 |
-| Published prices | 70 % | 3.6 % | 39/1073 | 🔴 |
-| Actual business photography | 50 % | 0.1 % | 1/1073 | 🔴 |
-| ↳ of which phone number | — | 1.7 % | 18/1073 | |
-| Source freshness (≤ 90 days) | — | 100 % | 1073/1073 | |
+| Business name & category | 100 % | 100 % | 1079/1079 | ✅ |
+| Verified address | 100 % | 99.7 % | 1076/1079 | 🟡 |
+| Validated location | 100 % | 27.6 % | 298/1079 | 🔴 |
+| Operating status | 90 % | 27.9 % | 301/1079 | 🔴 |
+| Phone or contact channel | 85 % | 1.7 % | 18/1079 | 🔴 |
+| Opening hours | 80 % | 27.1 % | 292/1079 | 🔴 |
+| Menu or service list | 80 % | 0 % | 0/1079 | 🔴 |
+| Published prices | 70 % | 3.6 % | 39/1079 | 🔴 |
+| Actual business photography | 50 % | 0.1 % | 1/1079 | 🔴 |
+| ↳ of which phone number | — | 1.7 % | 18/1079 | |
+| Source freshness (≤ 90 days) | — | 100 % | 1079/1079 | |
 
 ## By research area
 
@@ -31,7 +31,7 @@ Areas follow the PO's research split. An establishment is counted in the first a
 | Thảo Điền & An Phú | ChatGPT | 122 | 0 | 100 % | 100 % | 27.9 % | 0 % | 0 % | 0 % | 0 % | 9.8 % | 0 % | 0 % | 100 % |
 | Sala & Thủ Thiêm | ChatGPT | 2 | 0 | 100 % | 100 % | 50 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Q7 & Phú Mỹ Hưng | ChatGPT | 54 | 0 | 100 % | 100 % | 29.6 % | 24.1 % | 0 % | 24.1 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| Q1 & Q3 | Claude Code | 209 | 0 | 100 % | 100 % | 23.4 % | 43.5 % | 7.2 % | 41.1 % | 0 % | 11 % | 0.5 % | 7.2 % | 100 % |
+| Q1 & Q3 | Claude Code | 215 | 0 | 100 % | 100 % | 23.7 % | 42.8 % | 7 % | 40 % | 0 % | 10.7 % | 0.5 % | 7 % | 100 % |
 | Phú Nhuận & Bình Thạnh | Claude Code | 81 | 0 | 100 % | 100 % | 7.4 % | 35.8 % | 3.7 % | 33.3 % | 0 % | 4.9 % | 0 % | 3.7 % | 100 % |
 | Other districts | unassigned | 435 | 0 | 100 % | 100 % | 12.6 % | 37.7 % | 0 % | 37.7 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | District not in address | unassigned | 170 | 0 | 100 % | 98.2 % | 79.4 % | 1.8 % | 0 % | 1.2 % | 0 % | 0 % | 0 % | 0 % | 100 % |
@@ -42,7 +42,7 @@ Columns: Name = Business name & category (target 100 %) · Address = Verified ad
 
 | Experience | Profiles | Launch-ready | Name | Address | Pin | Status | Contact | Hours | Menu | Prices | Photo |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| food | 1007 | 0 | 100 % | 99.7 % | 27.1 % | 29.6 % | 1.8 % | 29 % | 0 % | 3.9 % | 0.1 % |
+| food | 1013 | 0 | 100 % | 99.7 % | 27.1 % | 29.5 % | 1.8 % | 28.8 % | 0 % | 3.8 % | 0.1 % |
 | coffee | 9 | 0 | 100 % | 100 % | 33.3 % | 11.1 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | bars | 30 | 0 | 100 % | 100 % | 46.7 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
 | spa | 6 | 0 | 100 % | 100 % | 0 % | 16.7 % | 0 % | 0 % | 0 % | 0 % | 0 % |
@@ -115,7 +115,7 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Lẩu Mắm Bà Dú (`lau-mam-ba-du-436-nguyen-thi-thap`) | food | 1 | location, status, contact, hours, menu, prices |
 | Mì Vằn Thắn - Tường Huyền (`mi-van-than-tuong-huyen-280-nguyen-luong-bang`) | food | 1 | location, status, contact, hours, menu, prices |
 
-### Q1 & Q3 — Claude Code (209 profiles missing fields)
+### Q1 & Q3 — Claude Code (215 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |
@@ -126,6 +126,7 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Bánh Bèo Huế O Trinh (`banh-beo-hue-o-trinh-126-bui-thi-xuan`) | food | 2 | location, status, contact, hours, menu, prices |
 | Bún riêu cua ốc Cô Thủy (`bun-rieu-cua-oc-co-thuy-287-66-nguyen-dinh-chieu`) | food | 2 | location, status, contact, hours, menu, prices |
 | Góc Huế – Nguyễn Thái Bình (`goc-hue-nguyen-thai-binh-155-nguyen-thai-binh`) | food | 2 | location, status, contact, hours, menu, prices |
+| Okkio Caffe (Lê Lợi) (`okkio-caffe-le-loi`) | food | 2 | status, contact, hours, menu, prices |
 | Okkio Caffe (Lê Lợi) (`okkio-caffe-le-loi`) | coffee | 2 | status, contact, hours, menu, prices |
 | Phở Minh (`pho-minh-63-6-pasteur`) | food | 2 | location, menu |
 | An Miên Spa (`an-mien-spa-dinh-tien-hoang`) | spa | 1 | location, status, contact, hours, menu, prices |
@@ -133,7 +134,6 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình (`ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Bèo Huế Thùy Linh (`banh-beo-hue-thuy-linh-209-le-van-sy`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bánh Bèo Xíu (`banh-beo-xiu-284-le-van-sy`) | food | 1 | location, status, contact, hours, menu, prices |
-| Bánh Canh Cua Anh Vũ (`banh-canh-cua-anh-vu-19-calmette`) | food | 1 | location, status, contact, hours, menu, prices |
 
 ### Phú Nhuận & Bình Thạnh — Claude Code (81 profiles missing fields)
 

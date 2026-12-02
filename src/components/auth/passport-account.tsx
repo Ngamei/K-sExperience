@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { Lock } from "lucide-react";
-import { EXPERIENCES, isSelectable, loc } from "@/experiences/registry";
+import { EXPERIENCES, isSelectable, loc, isListed } from "@/experiences/registry";
 import { NAV_ICONS } from "@/components/shell/icons";
 import { supabaseEnabled } from "@/lib/supabase/client";
 import { authDict } from "@/lib/i18n/auth-dict";
@@ -16,7 +16,7 @@ export function ExperienceModules() {
   const { locale } = useT();
   return (
     <div className="no-scrollbar mb-4 flex gap-2 overflow-x-auto" data-testid="experience-passports" aria-label="My Experience Passport">
-      {EXPERIENCES.map((m) => {
+      {EXPERIENCES.filter((x) => isListed(x)).map((m) => {
         const Icon = NAV_ICONS[m.icon];
         const active = isSelectable(m);
         return (

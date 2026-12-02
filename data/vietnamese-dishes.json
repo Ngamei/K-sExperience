@@ -4,7 +4,7 @@
     "label": "Master catalogue merged with remaining seed dishes",
     "generatedAt": "2026-12-01",
     "sourceFile": "../../../tmp/intake-S3dQCB/dishes.json",
-    "recordCount": 188,
+    "recordCount": 196,
     "seedCount": 131
   },
   "dishes": [
@@ -9977,6 +9977,433 @@
       },
       "dataset": "master",
       "prominence": 3
+    },
+    {
+      "id": "ca-phe-sua-da",
+      "nameVi": "Cà phê sữa đá",
+      "nameEn": "Iced coffee with condensed milk",
+      "altNames": [
+        "ca phe sua da",
+        "Vietnamese iced coffee"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "regionId": "dong-nam-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "sweet",
+        "bitter",
+        "creamy"
+      ],
+      "spiceLevel": 0,
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "vi": "Cà phê pha phin pha cùng sữa đặc, uống với đá.",
+        "en": "Phin-filtered coffee stirred with sweetened condensed milk and poured over ice."
+      },
+      "photos": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A0_ph%C3%AA_s%E1%BB%AFa_%C4%91%C3%A1.jpg?width=960",
+          "credit": "하나두리 / Wikimedia Commons",
+          "license": "CC BY 2.0 KR",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_s%E1%BB%AFa_%C4%91%C3%A1.jpg"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Vietnamese iced coffee",
+          "url": "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D176: moved from the Coffee module. Drunk nationwide; shown under Đông Nam Bộ (Sài Gòn café culture) — origin region approximate."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "ca-phe-den-da",
+      "nameVi": "Cà phê đen đá",
+      "nameEn": "Iced black coffee",
+      "altNames": [
+        "ca phe den da"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "regionId": "dong-nam-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "bitter"
+      ],
+      "spiceLevel": 0,
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "vi": "Cà phê đen pha phin, thường thêm đường và uống với đá.",
+        "en": "Strong phin-filtered black coffee, usually sweetened and served over ice."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Vietnamese iced coffee",
+          "url": "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D176: moved from the Coffee module. Drunk nationwide; shown under Đông Nam Bộ — origin region approximate."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "bac-xiu",
+      "nameVi": "Bạc xỉu",
+      "nameEn": "White coffee (bạc xỉu)",
+      "altNames": [
+        "bac xiu"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "sweet",
+        "creamy"
+      ],
+      "spiceLevel": 0,
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "vi": "Món quen thuộc của Sài Gòn với nhiều sữa hơn cà phê.",
+        "en": "A Saigon favourite with much more milk than coffee."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Wikipedia — Vietnamese iced coffee",
+          "url": "https://en.wikipedia.org/wiki/Vietnamese_iced_coffee"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D176: moved from the Coffee module. Sài Gòn milk-heavy coffee (source: Wikipedia, Vietnamese iced coffee)."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "ca-phe-trung",
+      "nameVi": "Cà phê trứng",
+      "nameEn": "Egg coffee",
+      "altNames": [
+        "ca phe trung"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "provinceId": "ha-noi",
+          "regionId": "mien-bac",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "mien-bac"
+      ],
+      "ingredients": [],
+      "taste": [
+        "sweet",
+        "creamy",
+        "rich"
+      ],
+      "spiceLevel": 0,
+      "dietary": [
+        "contains-egg",
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "vi": "Cà phê gốc Hà Nội, phủ lớp lòng đỏ trứng đánh bông với đường và sữa đặc.",
+        "en": "Hanoi-born coffee topped with egg yolk whipped with sugar and condensed milk."
+      },
+      "photos": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg?width=960",
+          "credit": "travel oriented / Wikimedia Commons",
+          "license": "CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Egg coffee",
+          "url": "https://en.wikipedia.org/wiki/Egg_coffee"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D176: moved from the Coffee module. Hà Nội (source: Wikipedia, Egg coffee)."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "ca-phe-muoi",
+      "nameVi": "Cà phê muối",
+      "nameEn": "Salt coffee",
+      "altNames": [
+        "ca phe muoi",
+        "salted coffee"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "provinceId": "thua-thien-hue",
+          "regionId": "bac-trung-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "bac-trung-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "salty",
+        "sweet",
+        "creamy"
+      ],
+      "spiceLevel": 0,
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "vi": "Đặc sản Huế: cà phê phin phủ lớp kem sữa có chút muối.",
+        "en": "A Huế speciality: phin coffee topped with lightly salted cream."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "VnExpress International — Salted coffee: a Hue specialty",
+          "url": "https://e.vnexpress.net/news/food/salted-coffee-a-hue-specialty-4554556.html"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D176: moved from the Coffee module. Huế speciality (source: VnExpress)."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "ca-phe-cot-dua",
+      "nameVi": "Cà phê cốt dừa",
+      "nameEn": "Coconut coffee",
+      "altNames": [
+        "ca phe cot dua"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "provinceId": "ha-noi",
+          "regionId": "mien-bac",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "mien-bac"
+      ],
+      "ingredients": [],
+      "taste": [
+        "sweet",
+        "creamy"
+      ],
+      "spiceLevel": 0,
+      "dietary": [
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "vi": "Cà phê xay cùng nước cốt dừa, sữa đặc và đá.",
+        "en": "Coffee blended with coconut milk, condensed milk and ice."
+      },
+      "photos": [],
+      "sources": [
+        {
+          "title": "Vietnam Airlines travel guide — coconut coffee",
+          "url": "https://www.vietnamairlines.com/at/en/plan-book/travel/travel-guide/coconut-coffee-hanoi"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D176: moved from the Coffee module. Hà Nội (source: Vietnam Airlines travel guide, coconut coffee Hanoi)."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "ca-phe-vot",
+      "nameVi": "Cà phê vợt",
+      "nameEn": "Sock-filter coffee",
+      "altNames": [
+        "ca phe vot",
+        "cloth-filter coffee"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "provinceId": "ho-chi-minh",
+          "regionId": "dong-nam-bo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "dong-nam-bo"
+      ],
+      "ingredients": [],
+      "taste": [
+        "bitter"
+      ],
+      "spiceLevel": 0,
+      "dietary": [],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "vi": "Cà phê Sài Gòn xưa, lọc qua vợt vải.",
+        "en": "Old-Saigon coffee strained through a cloth ‘sock’ filter."
+      },
+      "photos": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Net-filter_coffee_in_Cheo_Leo_Caf%C3%A9%2C_Ho_Chi_Minh_City.jpg?width=960",
+          "credit": "Trương Minh Khải / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Net-filter_coffee_in_Cheo_Leo_Caf%C3%A9%2C_Ho_Chi_Minh_City.jpg"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Saigoneer — Hẻm Gems: a cuppa in Saigon's oldest café",
+          "url": "https://saigoneer.com/saigon-street-food-restaurants/8085-hem-gems-a-cuppa-in-saigon-s-oldest-cafe"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D176: moved from the Coffee module. Old Sài Gòn sock-filtered coffee (source: Saigoneer)."
+      },
+      "dataset": "seed",
+      "prominence": 2
+    },
+    {
+      "id": "tra-sen",
+      "nameVi": "Trà sen",
+      "nameEn": "Lotus tea",
+      "altNames": [
+        "tra sen"
+      ],
+      "category": "drink",
+      "dishType": "tea",
+      "origins": [
+        {
+          "provinceId": "ha-noi",
+          "regionId": "mien-bac",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "mien-bac"
+      ],
+      "ingredients": [],
+      "taste": [
+        "fragrant",
+        "light"
+      ],
+      "spiceLevel": 0,
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "vi": "Trà xanh ướp hương hoa sen.",
+        "en": "Green tea scented with lotus flowers."
+      },
+      "photos": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tra_sen_-_Vietnamese_Lotus_Tea.JPG?width=960",
+          "credit": "VuThiAnh / Wikimedia Commons",
+          "license": "Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tra_sen_-_Vietnamese_Lotus_Tea.JPG"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikipedia — Lotus tea",
+          "url": "https://en.wikipedia.org/wiki/Lotus_tea"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D176: moved from the Coffee module. Hà Nội West Lake lotus tea (source: Wikipedia, Lotus tea)."
+      },
+      "dataset": "seed",
+      "prominence": 2
     }
   ]
 }

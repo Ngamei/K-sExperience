@@ -3,7 +3,8 @@
     "categories": [
       "savory",
       "sweet",
-      "snack"
+      "snack",
+      "drink"
     ],
     "dishTypes": [
       "noodle-soup",
@@ -23,7 +24,9 @@
       "fried",
       "cured",
       "seafood",
-      "confection"
+      "confection",
+      "coffee",
+      "tea"
     ],
     "tastes": [
       "savory",
@@ -672,7 +675,15 @@
       "banh-xeo-chay",
       "goi-cuon-chay",
       "com-tam-chay",
-      "hu-tieu-chay"
+      "hu-tieu-chay",
+      "ca-phe-sua-da",
+      "ca-phe-den-da",
+      "bac-xiu",
+      "ca-phe-trung",
+      "ca-phe-muoi",
+      "ca-phe-cot-dua",
+      "ca-phe-vot",
+      "tra-sen"
     ]
   },
   "evidence": {

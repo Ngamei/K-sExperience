@@ -1,4 +1,5 @@
 "use client";
+import { usePathname, useRouter } from "next/navigation";
 import Link from "next/link";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useMemo } from "react";
@@ -63,6 +64,13 @@ export function useModuleData(id: ExperienceId): { data: ModuleData | null; erro
  * "not available yet" notice — feature flags can never make an unfinished module look functional.
  * Visiting a module's URL makes it the active experience (navigation labels follow).
  */
+/** Food page that replaces a retired module page (e.g. /coffee/nearby/ → /nearby/). */
+export const retiredTarget = (base: string, path: string) => {
+  const rest = path.startsWith(base) ? path.slice(base.length) : "";
+  const map: Record<string, string> = { "": "/", "discover/": "/discover/", "catalogue/": "/catalogue/", "nearby/": "/nearby/", "passport/": "/passport/" };
+  return map[rest] ?? "/";
+};
+
 export function ModuleGate({ id, children }: { id: ExperienceId; children: (d: ModuleData) => React.ReactNode }) {
   const { locale } = useT();
   const mod = EXPERIENCES.find((e) => e.id === id)!;
@@ -70,7 +78,13 @@ export function ModuleGate({ id, children }: { id: ExperienceId; children: (d: M
   const setExperience = useUser((s) => s.setExperience);
   const hydrated = useUser((s) => s.hydrated);
   useEffect(() => { if (selectable && hydrated) setExperience(id); }, [selectable, hydrated, id, setExperience]);
+  // D176: a retired module (Coffee → Vietnamese Food) sends old links to the matching Food page.
+  const router = useRouter();
+  const path = usePathname() ?? "";
+  const retiredTo = !selectable && mod.retired ? retiredTarget(mod.basePath, path) : null;
+  useEffect(() => { if (retiredTo) { setExperience("food"); router.replace(retiredTo); } }, [retiredTo, router, setExperience]);
   const { data, error, retry } = useModuleData(id);
+  if (retiredTo) return <div className="py-20 text-center text-sm text-muted" data-testid="module-retired">…</div>;
   if (!selectable)
     return (
       <div className="mx-auto max-w-md px-4 py-20 text-center" data-testid="module-unavailable">

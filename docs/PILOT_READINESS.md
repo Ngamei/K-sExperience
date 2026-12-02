@@ -6,20 +6,20 @@ Pilot gate (plan D91): **20–25 featured branches in District 1 and 10–15 in 
 
 | Catchment | Venues | Featured-ready (pin + hours + price) | Target | Gap |
 | --- | ---: | ---: | ---: | ---: |
-| District 1 – CBD | 51 | **3** | 20–25 | 17 |
+| District 1 – CBD | 55 | **3** | 20–25 | 17 |
 | Thảo Điền | 111 | **0** | 10–15 | 10 |
 
 ## Field coverage
 
 | Field | District 1 – CBD | Thảo Điền |
 | --- | ---: | ---: |
-| Validated pin (exact/building) *(gate)* | 16/51 (31 %) | 32/111 (29 %) |
-| Opening hours *(gate)* | 18/51 (35 %) | 0/111 (0 %) |
-| ≥ 1 confirmed dish price *(gate)* | 7/51 (14 %) | 12/111 (11 %) |
-| Google Maps share link | 7/51 (14 %) | 3/111 (3 %) |
-| Price unit | 0/51 (0 %) | 0/111 (0 %) |
-| Phone / contact | 3/51 (6 %) | 0/111 (0 %) |
-| Source date (lastVerified) | 51/51 (100 %) | 111/111 (100 %) |
+| Validated pin (exact/building) *(gate)* | 18/55 (33 %) | 32/111 (29 %) |
+| Opening hours *(gate)* | 18/55 (33 %) | 0/111 (0 %) |
+| ≥ 1 confirmed dish price *(gate)* | 7/55 (13 %) | 12/111 (11 %) |
+| Google Maps share link | 7/55 (13 %) | 3/111 (3 %) |
+| Price unit | 0/55 (0 %) | 0/111 (0 %) |
+| Phone / contact | 3/55 (5 %) | 0/111 (0 %) |
+| Source date (lastVerified) | 55/55 (100 %) | 111/111 (100 %) |
 
 ## Worklist — District 1 – CBD
 
@@ -44,12 +44,14 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Quán Ngon `quan-ngon-209-de-tham` | 1 | · | ✓ | ✓ | · | · | · | ✓ | pin, shareLink, priceUnit, contact |
 | Vua Chả Cá - Số 42-44-46 Trần Hưng Đạo, Q.1, TP. HCM `vua-cha-ca-so-42-44-46-tran-hung-dao-q-1-tp-hcm-42-tran-hung-dao` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Góc Huế – Nguyễn Thái Bình `goc-hue-nguyen-thai-binh-155-nguyen-thai-binh` | 2 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
+| Okkio Caffe (Lê Lợi) `okkio-caffe-le-loi` | 2 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bánh Canh Cua Dì Năm - Bùi Viện `banh-canh-cua-di-nam-bui-vien-198-bui-vien` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bảo tàng Mỹ thuật Thành phố Hồ Chí Minh `bao-tang-my-thuat-thanh-pho-ho-chi-minh-97a-pho-duc-chinh` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bò Kho Ông Bà Già `bo-kho-ong-ba-gia-84-34-bui-vien` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Bún chả `bun-cha-121-ly-tu-trong` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bún đậu mắm tôm `bun-dau-mam-tom-01-nguyen-van-trang` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bún Riêu Gánh Chợ Bến Thành `bun-rieu-ganh-cho-ben-thanh-163-le-thanh-ton` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
+| Cộng Cà Phê (Lý Tự Trọng) `cong-caphe-ly-tu-trong` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Hủ Tiếu Mì Bò Viên, Bò Kho 158 Nguyễn Công Trứ `hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Hủ tiếu Nam Vang Kim Quán `hu-tieu-nam-vang-kim-quan-28-pho-duc-chinh` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Nam Giao `nam-giao-136-15-le-thanh-ton` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
@@ -78,6 +80,8 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Hủ Tiếu Sa Đéc Làng Hoa - Lê Thánh Tôn `hu-tieu-sa-dec-lang-hoa-le-thanh-ton-13-1-le-thanh-ton` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Phở Hà `pho-ha-17-19-hai-trieu` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Quán Phở Hai Thiền `quan-pho-hai-thien-14-bui-vien` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Runam Bistro (Đồng Khởi) `runam-bistro-dong-khoi` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Trà Việt — Tea Experience & Boutique `tra-viet-hai-trieu` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 
 
 ## Worklist — Thảo Điền

@@ -4,10 +4,10 @@ import { z } from "zod";
  * Controlled vocabularies
  * ------------------------------------------------------------------------------------------- */
 export const REGION_IDS = ["mien-bac", "bac-trung-bo", "nam-trung-bo", "tay-nguyen", "dong-nam-bo", "tay-nam-bo"] as const;
-export const CATEGORIES = ["savory", "sweet", "snack"] as const;
+export const CATEGORIES = ["savory", "sweet", "snack", "drink"] as const;
 export const DISH_TYPES = [
   "noodle-soup", "noodles", "rice", "banh", "bread", "rolls", "hotpot", "grilled", "salad",
-  "stew", "porridge", "soup", "che", "dessert", "fried", "cured", "seafood", "confection",
+  "stew", "porridge", "soup", "che", "dessert", "fried", "cured", "seafood", "confection", "coffee", "tea",
 ] as const;
 export const TASTES = [
   "savory", "sweet", "sour", "salty", "spicy", "bitter", "umami", "herbal", "rich", "light",

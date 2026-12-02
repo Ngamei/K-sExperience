@@ -10,21 +10,21 @@
   },
   "rules": "distinct non-sample venues inside the HCMC boundary with a public link (status ≠ candidate, ≠ temporarily-unavailable); buckets 0 · 1-4 · 5+",
   "reconciliation": {
-    "dishes": 188,
-    "bucketSum": 188,
-    "dishesWithVenue": 128,
-    "realVenues": 1005,
+    "dishes": 196,
+    "bucketSum": 196,
+    "dishesWithVenue": 131,
+    "realVenues": 1010,
     "realVenuesOutsideHcmc": 0,
-    "venuesWithAtLeastOneDish": 1005,
-    "publicRealLinks": 1053,
+    "venuesWithAtLeastOneDish": 1010,
+    "publicRealLinks": 1059,
     "candidateLinksExcluded": 0,
     "sampleLinksExcluded": 0,
     "temporarilyUnavailableLinksExcluded": 0,
     "ok": true
   },
   "buckets": {
-    "0": 60,
-    "1-4": 73,
+    "0": 65,
+    "1-4": 76,
     "5+": 55
   },
   "scouting": [
@@ -264,7 +264,7 @@
       "formerDistrict": "Quận 1",
       "researchOwner": "claude-code (CC-CBDFOOD-001)",
       "overlapsGptFood001": false,
-      "dishesWithVenueInArea": 28,
+      "dishesWithVenueInArea": 31,
       "topDishesToScout": [
         {
           "id": "banh-da-cua-hai-phong",
@@ -3871,6 +3871,150 @@
         "thao-dien": 0,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "ca-phe-sua-da",
+      "nameVi": "Cà phê sữa đá",
+      "nameEn": "Iced coffee with condensed milk",
+      "dishType": "coffee",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "ca-phe-den-da",
+      "nameVi": "Cà phê đen đá",
+      "nameEn": "Iced black coffee",
+      "dishType": "coffee",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "bac-xiu",
+      "nameVi": "Bạc xỉu",
+      "nameEn": "White coffee (bạc xỉu)",
+      "dishType": "coffee",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "ca-phe-trung",
+      "nameVi": "Cà phê trứng",
+      "nameEn": "Egg coffee",
+      "dishType": "coffee",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 3,
+      "venuesIncludingTemporarilyUnavailable": 3,
+      "bucket": "1-4",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 2,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "ca-phe-muoi",
+      "nameVi": "Cà phê muối",
+      "nameEn": "Salt coffee",
+      "dishType": "coffee",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "ca-phe-cot-dua",
+      "nameVi": "Cà phê cốt dừa",
+      "nameEn": "Coconut coffee",
+      "dishType": "coffee",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 2,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "ca-phe-vot",
+      "nameVi": "Cà phê vợt",
+      "nameEn": "Sock-filter coffee",
+      "dishType": "coffee",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 0,
+      "venuesIncludingTemporarilyUnavailable": 0,
+      "bucket": "0",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 0,
+        "phu-my-hung": 0
+      }
+    },
+    {
+      "id": "tra-sen",
+      "nameVi": "Trà sen",
+      "nameEn": "Lotus tea",
+      "dishType": "tea",
+      "prominence": 2,
+      "lunch": false,
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
+      "pricedVenues": 0,
+      "byArea": {
+        "thao-dien": 0,
+        "sala-thu-thiem": 0,
+        "q1-cbd": 1,
         "phu-my-hung": 0
       }
     }

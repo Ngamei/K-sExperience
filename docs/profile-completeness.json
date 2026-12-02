@@ -70,23 +70,23 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 1073,
+    "total": 1079,
     "fields": {
       "nameCategory": {
-        "count": 1073,
+        "count": 1079,
         "pct": 100
       },
       "address": {
-        "count": 1070,
+        "count": 1076,
         "pct": 99.7
       },
       "location": {
-        "count": 296,
+        "count": 298,
         "pct": 27.6
       },
       "status": {
-        "count": 300,
-        "pct": 28
+        "count": 301,
+        "pct": 27.9
       },
       "contact": {
         "count": 18,
@@ -94,7 +94,7 @@
       },
       "hours": {
         "count": 292,
-        "pct": 27.2
+        "pct": 27.1
       },
       "menu": {
         "count": 0,
@@ -113,7 +113,7 @@
         "pct": 1.7
       },
       "fresh90": {
-        "count": 1073,
+        "count": 1079,
         "pct": 100
       }
     },
@@ -291,31 +291,31 @@
       "label": "Q1 & Q3",
       "owner": "Claude Code",
       "rule": "address in former Quận 1 or Quận 3",
-      "total": 209,
+      "total": 215,
       "fields": {
         "nameCategory": {
-          "count": 209,
+          "count": 215,
           "pct": 100
         },
         "address": {
-          "count": 209,
+          "count": 215,
           "pct": 100
         },
         "location": {
-          "count": 49,
-          "pct": 23.4
+          "count": 51,
+          "pct": 23.7
         },
         "status": {
-          "count": 91,
-          "pct": 43.5
+          "count": 92,
+          "pct": 42.8
         },
         "contact": {
           "count": 15,
-          "pct": 7.2
+          "pct": 7
         },
         "hours": {
           "count": 86,
-          "pct": 41.1
+          "pct": 40
         },
         "menu": {
           "count": 0,
@@ -323,7 +323,7 @@
         },
         "prices": {
           "count": 23,
-          "pct": 11
+          "pct": 10.7
         },
         "photo": {
           "count": 1,
@@ -331,10 +331,10 @@
         },
         "phone": {
           "count": 15,
-          "pct": 7.2
+          "pct": 7
         },
         "fresh90": {
-          "count": 209,
+          "count": 215,
           "pct": 100
         }
       },
@@ -510,23 +510,23 @@
   "byExperience": [
     {
       "experience": "food",
-      "total": 1007,
+      "total": 1013,
       "fields": {
         "nameCategory": {
-          "count": 1007,
+          "count": 1013,
           "pct": 100
         },
         "address": {
-          "count": 1004,
+          "count": 1010,
           "pct": 99.7
         },
         "location": {
-          "count": 273,
+          "count": 275,
           "pct": 27.1
         },
         "status": {
-          "count": 298,
-          "pct": 29.6
+          "count": 299,
+          "pct": 29.5
         },
         "contact": {
           "count": 18,
@@ -534,7 +534,7 @@
         },
         "hours": {
           "count": 292,
-          "pct": 29
+          "pct": 28.8
         },
         "menu": {
           "count": 0,
@@ -542,7 +542,7 @@
         },
         "prices": {
           "count": 39,
-          "pct": 3.9
+          "pct": 3.8
         },
         "photo": {
           "count": 1,
@@ -553,7 +553,7 @@
           "pct": 1.8
         },
         "fresh90": {
-          "count": 1007,
+          "count": 1013,
           "pct": 100
         }
       },
@@ -3399,6 +3399,19 @@
         },
         {
           "id": "okkio-caffe-le-loi",
+          "experience": "food",
+          "name": "Okkio Caffe (Lê Lợi)",
+          "links": 2,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "okkio-caffe-le-loi",
           "experience": "coffee",
           "name": "Okkio Caffe (Lê Lợi)",
           "links": 2,
@@ -4136,6 +4149,20 @@
         },
         {
           "id": "goc-ha-noi-nguyen-van-thu",
+          "experience": "food",
+          "name": "Góc Hà Nội",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "goc-ha-noi-nguyen-van-thu",
           "experience": "coffee",
           "name": "Góc Hà Nội",
           "links": 1,
@@ -4486,8 +4513,36 @@
         },
         {
           "id": "runam-bistro-dong-khoi",
+          "experience": "food",
+          "name": "Runam Bistro (Đồng Khởi)",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "runam-bistro-dong-khoi",
           "experience": "coffee",
           "name": "Runam Bistro (Đồng Khởi)",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "tra-viet-hai-trieu",
+          "experience": "food",
+          "name": "Trà Việt — Tea Experience & Boutique",
           "links": 1,
           "missing": [
             "location",
@@ -4752,6 +4807,19 @@
         },
         {
           "id": "cong-caphe-ly-tu-trong",
+          "experience": "food",
+          "name": "Cộng Cà Phê (Lý Tự Trọng)",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "cong-caphe-ly-tu-trong",
           "experience": "coffee",
           "name": "Cộng Cà Phê (Lý Tự Trọng)",
           "links": 1,
@@ -4900,6 +4968,19 @@
           "links": 1,
           "missing": [
             "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "ong-chu-cuoi-hem-cong-quynh",
+          "experience": "food",
+          "name": "Ông Chú Cuội Hẻm",
+          "links": 1,
+          "missing": [
+            "location",
             "contact",
             "hours",
             "menu",
