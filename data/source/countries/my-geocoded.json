@@ -1108,5 +1108,123 @@
 "name": "Shangri-La Hotel",
 "osm": "https://www.openstreetmap.org/node/2021291518"
 }
+],
+"Jalan Sultan, Kuala Lumpur": [
+{
+"lon": 101.6986475,
+"lat": 3.1442146,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Sultan",
+"osm": "https://www.openstreetmap.org/way/318479147"
+},
+{
+"lon": 101.6956796,
+"lat": 3.1427549,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Sultan",
+"osm": "https://www.openstreetmap.org/way/169207794"
+}
+],
+"Jalan Brunei, Kuala Lumpur": [
+{
+"lon": 101.7133202,
+"lat": 3.1388292,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Brunei",
+"osm": "https://www.openstreetmap.org/way/1116161236"
+},
+{
+"lon": 101.7138783,
+"lat": 3.139574,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Brunei",
+"osm": "https://www.openstreetmap.org/way/170067208"
+},
+{
+"lon": 101.7115558,
+"lat": 3.1371992,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Brunei",
+"osm": "https://www.openstreetmap.org/way/1116069106"
+}
+],
+"Jalan Sultan Ismail Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7013095,
+"lat": 3.1593343,
+"class": "amenity",
+"type": "university",
+"addresstype": "amenity",
+"name": "Universiti Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/node/5426265524"
+},
+{
+"lon": 101.7080775,
+"lat": 3.1531026,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Hyatt Centric City Centre Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/way/290642285"
+},
+{
+"lon": 101.7121165,
+"lat": 3.1446137,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Pan Pacific Serviced Suites Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/node/9946288714"
+}
+],
+"Jalan Pudu Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7017784,
+"lat": 3.1460212,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "Bangunan Kwang Tung",
+"osm": "https://www.openstreetmap.org/way/24581944"
+},
+{
+"lon": 101.7016098,
+"lat": 3.145964,
+"class": "office",
+"type": "ngo",
+"addresstype": "office",
+"name": "Persatuan Kwang Tung Selangor Dan Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/node/13158978027"
+},
+{
+"lon": 101.7090438,
+"lat": 3.1412597,
+"class": "office",
+"type": "ngo",
+"addresstype": "office",
+"name": "Persatuan Nam Hoi Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/node/14442216757"
+}
+],
+"Jalan Sarikei, Kuala Lumpur": [
+{
+"lon": 101.6993654,
+"lat": 3.1779768,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Sarikei",
+"osm": "https://www.openstreetmap.org/way/27820830"
+}
 ]
 }
