@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { THEMES } from "@/experiences/registry";
 import { appearanceVars, contrast, NEON_COLOURS, NEON_ORDER, type Appearance } from "@/lib/appearance";
 
-// D177: every experience × appearance × neon colour keeps the app's common colour pairs readable.
+// D178: every experience × appearance × neon colour keeps the app's common colour pairs readable.
 const cases: [string, Appearance, string?][] = Object.keys(THEMES).flatMap((id) => [
   [id, "light"] as [string, Appearance], [id, "dark"] as [string, Appearance], ...NEON_ORDER.map((n) => [id, "neon", n] as [string, Appearance, string]),
 ]);

@@ -11,7 +11,7 @@ import { FoodDataProvider } from "@/components/food/food-data";
 import { appearanceVars, NEON_ORDER } from "@/lib/appearance";
 import { THEMES } from "@/experiences/registry";
 
-/** D177: before React loads, paint the saved appearance (Food colours; the shell re-tints for other experiences). */
+/** D178: before React loads, paint the saved appearance (Food colours; the shell re-tints for other experiences). */
 const EARLY_VARS = {
   dark: appearanceVars(THEMES.food, "dark"),
   neon: Object.fromEntries(NEON_ORDER.map((n) => [n, appearanceVars(THEMES.food, "neon", n)])),

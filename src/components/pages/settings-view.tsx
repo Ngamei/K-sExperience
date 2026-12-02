@@ -175,7 +175,7 @@ function MembershipCard() {
   );
 }
 
-/** D177: Light · Dark · Neon in one row; Neon adds its colour family (one hue each, never mixed pairs). */
+/** D178: Light · Dark · Neon in one row; Neon adds its colour family (one hue each, never mixed pairs). */
 const PREVIEW: Record<Appearance, string> = {
   light: "linear-gradient(160deg, #f8f5ee 55%, #dfe6da 55%)",
   dark: "linear-gradient(160deg, #161917 55%, #2b332e 55%)",

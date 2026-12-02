@@ -220,11 +220,11 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 If District 1 passes and Thảo Điền's data does not, launch District 1 and give Thảo Điền until week 4. Don't widen either catchment.
 Later (weeks 3–12, "Not now" list and KEX-02 before any charging): see the plan; tracked in D91.
 
-### Appearance & rimless phone menus (D177)
+### Appearance & rimless phone menus (D178)
 
 | ID | Pri | Owner | Ticket | Acceptance | Status |
 | --- | --- | --- | --- | --- | --- |
-| UX-APP-01 | P1 | CC | Settings → Appearance: Light · Dark · Neon (6 one-family neon colours); rimless icon-only phone menu; header floats over maps | e2e `settings.spec.ts` D177 tests; unit `appearance.test.ts` (WCAG AA for every experience × appearance × colour) | ✅ built (PR pending merge) |
+| UX-APP-01 | P1 | CC | Settings → Appearance: Light · Dark · Neon (6 one-family neon colours); rimless icon-only phone menu; header floats over maps | e2e `settings.spec.ts` D178 tests; unit `appearance.test.ts` (WCAG AA for every experience × appearance × colour) | ✅ built (PR pending merge) |
 | UX-APP-02 | P2 | CC | Sync the appearance choice to the signed-in account (today: per device) | same choice on a second device after sign-in | ⬜ |
 | UX-APP-03 | P2 | CC | Nearby as a full-screen map with a pull-up list (mockup "Nearby · rimless") | e2e: list sheet drags up/down; map stays usable | ⬜ |
 | UX-APP-04 | P3 | CC | Dark/Neon map style from the map provider (today: tiles darkened with a filter) | labels crisp in Dark and Neon | ⬜ |

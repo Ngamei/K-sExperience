@@ -91,7 +91,7 @@ body {
 }
 @keyframes fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
-/* D177 — Appearance: Dark and Neon ------------------------------------------------------------
+/* D178 — Appearance: Dark and Neon ------------------------------------------------------------
    The shell and <html> carry the colour variables (app-shell applyTheme). In Dark/Neon the shell's own inline
    (light) variables give way to <html>'s, which the early script paints before React loads — no cream flash. */
 html[data-appearance="dark"] [data-shell], html[data-appearance="neon"] [data-shell] {
@@ -114,12 +114,12 @@ html[data-appearance="dark"] .stamp-ink, html[data-appearance="neon"] .stamp-ink
 html[data-appearance="neon"] .neon-glow { box-shadow: 0 0 0 1px color-mix(in srgb, var(--neon) 55%, transparent), 0 0 18px color-mix(in srgb, var(--neon) 28%, transparent); }
 html[data-appearance="neon"] .paper-grain { background-image: none; }
 
-/* D177 — rimless phone menus (like Inspo): no bar, no rim; icons sit on a soft fade of the page colour. */
+/* D178 — rimless phone menus (like Inspo): no bar, no rim; icons sit on a soft fade of the page colour. */
 .rimless-fade-b { background: linear-gradient(to bottom, color-mix(in srgb, var(--ivory) 0%, transparent), color-mix(in srgb, var(--ivory) 92%, transparent) 55%); }
 .rimless-fade-t { background: linear-gradient(to top, color-mix(in srgb, var(--ivory) 0%, transparent), color-mix(in srgb, var(--ivory) 90%, transparent) 60%); }
 .rimless-halo { filter: drop-shadow(0 0 2px color-mix(in srgb, var(--ivory) 95%, transparent)) drop-shadow(0 0 1px var(--ivory)); }
 
-/* D177 — hard-coded notice/warning colours made readable on Dark and Neon paper. */
+/* D178 — hard-coded notice/warning colours made readable on Dark and Neon paper. */
 html[data-appearance="dark"] .text-\[\#8a3f26\], html[data-appearance="neon"] .text-\[\#8a3f26\] { color: #f0a98f; }
 html[data-appearance="dark"] .text-\[\#5f4a0f\], html[data-appearance="neon"] .text-\[\#5f4a0f\] { color: #e9cf7a; }
 html[data-appearance="dark"] .bg-\[\#fff1c2\], html[data-appearance="neon"] .bg-\[\#fff1c2\] { background-color: #3a3216; }

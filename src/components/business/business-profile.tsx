@@ -216,7 +216,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
   const def = BUSINESS_TYPE_DEFS[m.type];
   const open = isOpenAt(m.hours, new Date());
   const action = "h-11 justify-center rounded-xl";
-  const appearance = useUser((st) => st.appearance) ?? "light"; // D177
+  const appearance = useUser((st) => st.appearance) ?? "light"; // D178
   const neon = useUser((st) => st.neon) ?? "aqua";
   return (
     <article className="mx-auto max-w-4xl space-y-5 px-4 py-6 md:px-6 md:py-10" style={themeVars(def.experience, appearance, neon) as React.CSSProperties} data-testid={testid} data-business-type={m.type}>

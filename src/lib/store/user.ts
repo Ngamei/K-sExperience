@@ -12,7 +12,7 @@ export interface Collection { id: string; name: string; dishIds: string[] }
 
 interface UserState {
   locale: Locale;
-  /** D177: Light / Dark / Neon, and the Neon colour family. A device preference, kept when the device is cleared. */
+  /** D178: Light / Dark / Neon, and the Neon colour family. A device preference, kept when the device is cleared. */
   appearance: Appearance;
   neon: NeonColour;
   experience: ExperienceId;
