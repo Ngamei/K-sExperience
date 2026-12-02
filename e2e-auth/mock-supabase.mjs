@@ -39,6 +39,9 @@ const subOf = (req) => {
   const t = (req.headers.authorization ?? "").replace(/^Bearer /, "").split(".")[1];
   try { return JSON.parse(Buffer.from(t, "base64url").toString()).sub ?? null; } catch { return null; }
 };
+// Honour PostgREST paging (offset + limit, as supabase-js .range() sends them). Ignoring the offset made a client that
+// pages through >1000 rows receive the first page again and again, looping forever once the venues passed 1000.
+const page = (list, url) => { const off = Number(url.searchParams.get("offset") ?? 0); return list.slice(off, off + Number(url.searchParams.get("limit") ?? 50)); };
 const send = (res, status, body, headers = {}) => {
   res.writeHead(status, { "content-type": "application/json", "access-control-allow-origin": "*", "access-control-allow-headers": "*", "access-control-allow-methods": "GET,POST,PUT,PATCH,DELETE,OPTIONS", "access-control-expose-headers": "*", ...headers });
   res.end(body === undefined ? "" : JSON.stringify(body));
@@ -379,7 +382,7 @@ createServer(async (req, res) => {
       if (or) { const term = (or.match(/ilike\.%(.*?)%/) ?? [])[1]?.toLowerCase() ?? ""; list = list.filter((r) => r.name.toLowerCase().includes(term) || r.address.toLowerCase().includes(term)); }
       if (inIds) list = list.filter((r) => inIds.includes(r.id));
       const fs = filters(url).filter(([k, v]) => k !== "or" && !(k === "id" && v.startsWith("in.")));
-      return one(list.filter((r) => match(r, fs)).slice(0, Number(url.searchParams.get("limit") ?? 50)));
+      return one(page(list.filter((r) => match(r, fs)), url));
     }
     if (t === "establishment_experiences" && req.method === "GET") {
       const est = url.searchParams.get("establishment_id"), exp = url.searchParams.get("experience_id");
@@ -394,7 +397,7 @@ createServer(async (req, res) => {
       const or = url.searchParams.get("or"), idf = url.searchParams.get("id");
       if (or) { const term = ((or.match(/ilike\.%(.*?)%/) ?? [])[1] ?? "").toLowerCase(); list = list.filter((d) => d.name_vi.toLowerCase().includes(term) || d.name_en.toLowerCase().includes(term)); }
       if (idf?.startsWith("in.")) { const ids = idf.slice(4, -1).split(",").map((x) => x.replace(/"/g, "")); list = list.filter((d) => ids.includes(d.id)); }
-      return send(res, 200, list.slice(0, Number(url.searchParams.get("limit") ?? 50)));
+      return send(res, 200, page(list, url));
     }
     if (t === "partner_publications" && req.method === "GET") return rows(Object.values(P.pubs).filter((x) => !x.hidden || isPartner(x.establishment_id) || staffP));
     if (t === "partner_drafts") {

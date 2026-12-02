@@ -41,9 +41,11 @@ test.describe("Guest passport (local mode)", () => {
     await btn.click(); // a tap never removes
     await expect(page.getByTestId("stamp-hint")).toBeVisible();
     await expect(btn).toHaveAttribute("aria-pressed", "true");
-    await btn.hover();
+    await expect(page.getByTestId("stamp-hint")).toBeHidden({ timeout: 5000 }); // the hint is gone, nothing moves under the pointer
+    const box = (await btn.boundingBox())!;
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
     await page.mouse.down();
-    await page.waitForTimeout(1000);
+    await page.waitForTimeout(1500); // well past the 700 ms hold
     await page.mouse.up();
     await expect(btn).toHaveAttribute("aria-pressed", "false");
     await btn.click();
