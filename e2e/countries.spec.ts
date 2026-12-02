@@ -78,7 +78,7 @@ test("Nearby lists Bangkok places in Thailand and KL places in Malaysia, never H
   await expect(rows.first()).toBeVisible();
   const bkk = new Set(BKK.map((r) => r.id));
   for (const id of await rows.evaluateAll((els) => els.map((e) => e.getAttribute("data-venue-id") ?? ""))) expect(bkk.has(id), id).toBe(true);
-  await expect(page.getByTestId("origin-select-input").first()).toContainText("Siam");
+  await expect(page.getByTestId("nearby-origin-input").first()).toContainText("Siam");
 
   await pick(page, "my-kl");
   await expect(rows.first()).toBeVisible();
