@@ -29,6 +29,8 @@ import { supabaseEnabled } from "@/lib/supabase/client";
 import { applyPartnerOverlay, useManagesListing, usePageFlags, usePartnerDraftOverlay, usePartnerPublication } from "@/lib/partner/overlay";
 import { fill, partnerDict } from "@/lib/i18n/partner-dict";
 import { priceText, type PartnerOffer } from "@/lib/partner/content";
+import { PartnerPhoto } from "@/components/partner/partner-photo";
+import { PilatesClasses, PilatesMedia, PilatesStudioFacts } from "./pilates-public";
 
 const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
 
@@ -219,7 +221,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
   const appearance = useUser((st) => st.appearance) ?? "light"; // D179
   const neon = useUser((st) => st.neon) ?? "aqua";
   return (
-    <article className="mx-auto max-w-4xl space-y-5 px-4 py-6 md:px-6 md:py-10" style={themeVars(def.experience, appearance, neon) as React.CSSProperties} data-testid={testid} data-business-type={m.type}>
+    <article className={cn("mx-auto space-y-5 px-4 py-6 md:px-6 md:py-10", m.type === "pilates" && m.partner ? "max-w-6xl" : "max-w-4xl")} style={themeVars(def.experience, appearance, neon) as React.CSSProperties} data-testid={testid} data-business-type={m.type}>
       <Link href={back.href} className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-forest"><ArrowLeft className="size-4" /> {back.label}</Link>
       {previewing && (
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-forest px-4 py-2.5 text-sm text-paper" data-testid="owner-preview-bar">
@@ -246,7 +248,9 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
       )}
 
       <section className="space-y-4 rounded-3xl border border-line/80 bg-paper p-4 md:p-5">
-        <HeroMedia def={def} s={s} venueId={m.id} name={m.name} mapsUrl={m.isSample ? undefined : m.mapsUrl} />
+        {/* D183: the business's own first photo is the banner; otherwise K's licensed photo or illustration. */}
+        {m.partner?.photos?.length ? <PartnerPhoto path={m.partner.photos[0]} alt={m.name} className="h-48 w-full md:h-64" fallbackLabel={s.illustration} testid="hero-partner-photo" />
+          : <HeroMedia def={def} s={s} venueId={m.id} name={m.name} mapsUrl={m.isSample ? undefined : m.mapsUrl} />}
         {/* D147: under the photo, the details take 2/3 and "On the map" the right 1/3. */}
         <div className="grid gap-5 md:grid-cols-3">
           <div className="min-w-0 space-y-4 md:col-span-2">
@@ -299,7 +303,20 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
         </div>
       </section>
 
-      {/* D147: Videos 2/3 on the left, the Menu 1/3 on the right (under the map). */}
+      {/* D183: a Pilates studio's own content — classes & packages 2/3, studio facts + videos & photos 1/3. */}
+      {m.type === "pilates" && m.partner ? (<>
+        <div className="grid gap-5 md:grid-cols-3" data-testid="pilates-public">
+          <div className="min-w-0 md:col-span-2">
+            <PilatesClasses p={m.partner} s={s} researched={m.offerings.length ? <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} /> : undefined} />
+          </div>
+          <div className="min-w-0 space-y-5">
+            <PilatesStudioFacts p={m.partner} s={s} />
+            <PilatesMedia p={m.partner} s={s} name={m.name} />
+          </div>
+        </div>
+        {(media || children) && <div className="min-w-0 space-y-4" data-testid="profile-media">{media}{children}</div>}
+      </>) : (
+      /* D147: Videos 2/3 on the left, the Menu 1/3 on the right (under the map). */
       <div className="grid gap-5 md:grid-cols-3">
         {media || children ? (
           <div className="min-w-0 space-y-4 md:col-span-2" data-testid="profile-media">
@@ -313,6 +330,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
           <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} />
         </section>
       </div>
+      )}
       <div className="grid gap-5 md:grid-cols-3" data-testid="profile-details">
         <div className="min-w-0">
           <div className="rounded-3xl border border-line/80 bg-paper p-5" data-testid="hours-panel">

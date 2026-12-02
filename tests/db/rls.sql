@@ -1081,6 +1081,41 @@ insert into results select 'N: a short generic listing name ("Quán") does not f
 insert into results select 'N: submissions are audited', count(*) >= 3 from content_audit where table_name = 'partner_business_submissions';
 insert into results select 'N: duplicate helpers not executable by API roles', not has_function_privilege('authenticated', 'partner_possible_duplicates(text, text)', 'execute')
   and not has_function_privilege('anon', 'partner_norm(text)', 'execute');
+-- 0030 D183: Pilates studios (studio facts, photos, videos, class format / weekly slots / packages)
+reset role;
+insert into results select 'P: content accepts Pilates studio facts, photos, videos and class fields', partner_content_valid('{"studio":{"languages":["Tiếng Việt","English"],"equipment":["Reformer","Spine Corrector"],"bring":"Tất chống trượt"},"photos":["ufitu-pilates-thao-dien-3-38-quoc-huong/0a1b2c3d4e.jpg"],"videos":[{"url":"https://www.youtube.com/watch?v=abc","title":"Một buổi Reformer"}],"offers":[{"kind":"trial","title":"Buổi tập thử · Reformer","format":"Nhóm nhỏ","max_people":6,"equipment":"Reformer","duration_min":50,"slots":["tue-18:00","sat-09:00"],"price_vnd":350000},{"kind":"package","title":"Gói 10 buổi","sessions":10,"valid_months":3,"covers":"Reformer nhóm nhỏ","price_vnd":4000000}]}'::jsonb);
+insert into results select 'P: bad slots, unknown studio keys, foreign video hosts and odd photo paths refused',
+  not partner_content_valid('{"offers":[{"kind":"class","title":"Mat","slots":["monday-7"]}]}'::jsonb)
+  and not partner_content_valid('{"studio":{"secret":"x"}}'::jsonb)
+  and not partner_content_valid('{"videos":[{"url":"https://evil.example.com/v"}]}'::jsonb)
+  and not partner_content_valid('{"photos":["../etc/passwd"]}'::jsonb)
+  and not partner_content_valid('{"photos":["a/b.jpg","a/c.jpg","a/d.jpg","a/e.jpg","a/f.jpg","a/g.jpg","a/h.jpg"]}'::jsonb)
+  and not partner_content_valid('{"offers":[{"kind":"class","title":"Mat","max_people":0}]}'::jsonb);
+insert into results select 'P: Pilates trial/class needs a format; a package needs no schedule',
+  'offer_format' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"booking_url":"https://b.example.com","offers":[{"kind":"class","title":"Mat","slots":["sat-08:00"]}]}'::jsonb))
+  and not ('offer_schedule' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"booking_url":"https://b.example.com","offers":[{"kind":"package","title":"Gói 10","sessions":10,"price_vnd":4000000}]}'::jsonb)))
+  and not ('offer_schedule' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"booking_url":"https://b.example.com","offers":[{"kind":"class","title":"1 kèm 1","format":"1 kèm 1","by_appointment":true}]}'::jsonb)))
+  and 'offer_schedule' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"booking_url":"https://b.example.com","offers":[{"kind":"class","title":"Mat","format":"Nhóm"}]}'::jsonb));
+insert into results select 'P: a complete Pilates class passes (slots count as its schedule)', not ('offer_format' = any(m) or 'offer_schedule' = any(m) or 'offer_booking' = any(m))
+  from (select partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"booking_url":"https://b.example.com","offers":[{"kind":"trial","title":"Thử","format":"Nhóm nhỏ","slots":["tue-18:00"]}]}'::jsonb) m) x;
+insert into results select 'P: pickleball keeps the 0020 rule (no format needed, packages need a schedule)',
+  not ('offer_format' = any(m)) and 'offer_schedule' = any(m)
+  from (select partner_page_missing('pickoland-thao-dien', '{"booking_url":"https://b.example.com","offers":[{"kind":"package","title":"10 giờ sân"}]}'::jsonb) m) x;
+insert into results select 'P: photos from another branch''s folder are refused at publish',
+  'foreign_photo' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"photos":["pho-hoa-pasteur/0a1b2c3d4e.jpg"]}'::jsonb))
+  and not ('foreign_photo' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"photos":["ufitu-pilates-thao-dien-3-38-quoc-huong/0a1b2c3d4e.jpg"]}'::jsonb)));
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+insert into storage.objects (bucket_id, name) values ('partner-media', 'pho-hoa-pasteur/0a1b2c3d4e.jpg');
+do $$ begin
+  begin insert into storage.objects (bucket_id, name) values ('partner-media', 'banh-mi-huynh-hoa/0a1b2c3d4e.jpg'); exception when others then null; end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000002';
+do $$ begin
+  begin insert into storage.objects (bucket_id, name) values ('partner-media', 'pho-hoa-pasteur/ffffffffff.jpg'); exception when others then null; end;
+end $$;
+reset role;
+insert into results select 'P: partner photos only go into a branch the user manages', count(*) = 1 from storage.objects where bucket_id = 'partner-media';
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;

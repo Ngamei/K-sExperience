@@ -21,6 +21,12 @@ RESTAURANTS.push({ id: "test-nail-salon", name: "[TEST] Tiệm Nail Mẫu", addr
 // other modules keep falling back to their bundled files, as before.
 const BEAUTY_ITEMS = JSON.parse(readFileSync(new URL("../data/experiences/beauty.json", import.meta.url), "utf8")).items.map((i) => ({ id: i.id, experience_id: "beauty", name_vi: i.nameVi, name_en: i.nameEn, alt_names: i.altNames, category: i.category, attributes: i.attributes, description_vi: i.description.vi, description_en: i.description.en, photos: i.photos, sources: i.sources, verification_status: i.verification.status, dataset: i.dataset }));
 const NAIL_TAG = { establishment_id: "test-nail-salon", experience_id: "beauty" };
+// D183: the Thảo Điền Pilates studio from the bundled Sport data, so the Pilates editor and page can be exercised.
+const PILATES_ID = "ufitu-pilates-thao-dien-3-38-quoc-huong";
+{ const e = JSON.parse(readFileSync(new URL("../data/experiences/sport.json", import.meta.url), "utf8")).establishments.find((x) => x.id === PILATES_ID);
+  RESTAURANTS.push({ id: e.id, name: e.name, address: e.address, neighbourhood: e.neighbourhood, venue_type: e.venueType, is_sample: false, opening_hours: e.openingHours ?? null, contact: e.contact ?? null }); }
+const SPORT_TAG = { establishment_id: PILATES_ID, experience_id: "sport" };
+const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
 const reset = () => { db = { partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
@@ -131,6 +137,19 @@ createServer(async (req, res) => {
     if (!sub || path.split("/")[0] !== sub) return send(res, 403, { statusCode: "403", error: "Unauthorized", message: "new row violates row-level security policy" });
     db.objects[path] = Buffer.concat(chunks);
     return send(res, 200, { Key: `report-evidence/${path}`, Id: randomUUID() });
+  }
+  // D183: public partner-media bucket — the branch's own team uploads into <branch id>/…; anyone reads.
+  if (p.startsWith("/storage/v1/object/partner-media/") && req.method === "POST") {
+    const sub = subOf(req), path = decodeURIComponent(p.slice("/storage/v1/object/partner-media/".length));
+    const chunks = []; for await (const c of req) chunks.push(c);
+    const est = path.split("/")[0];
+    if (!sub || !db.partner.access.some((a) => a.establishment_id === est && a.user_id === sub && !a.revoked_at)) return send(res, 403, { statusCode: "403", error: "Unauthorized", message: "new row violates row-level security policy" });
+    db.objects[`partner-media/${path}`] = Buffer.concat(chunks);
+    return send(res, 200, { Key: `partner-media/${path}`, Id: randomUUID() });
+  }
+  if (p.startsWith("/storage/v1/object/public/partner-media/") && req.method === "GET") {
+    res.writeHead(200, { "content-type": "image/png", "access-control-allow-origin": "*" });
+    return res.end(PNG);
   }
   if (p.startsWith(SIGN) && req.method === "POST") { // signed URL: staff only
     const path = decodeURIComponent(p.slice(SIGN.length));
@@ -323,7 +342,7 @@ createServer(async (req, res) => {
         if (!i.accepted_at) i.revoked_at = i.revoked_at ?? new Date().toISOString();
         return send(res, 200, null);
       }
-      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: ["food"], draft_updated_at: P.drafts[x.establishment_id]?.updated_at ?? null, draft_by_me: P.drafts[x.establishment_id]?.updated_by === sub })));
+      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: x.establishment_id === PILATES_ID ? ["sport"] : ["food"], draft_updated_at: P.drafts[x.establishment_id]?.updated_at ?? null, draft_by_me: P.drafts[x.establishment_id]?.updated_by === sub })));
       if (fn === "publish_partner_page") {
         if (!isPartner(a.est)) return denied("not_partner");
         const d = P.drafts[a.est]?.content; if (!d) return refuse("no_draft");
@@ -336,6 +355,16 @@ createServer(async (req, res) => {
           if (!(d.walk_in || d.phone || base.contact?.phone || d.zalo || d.booking_url)) miss.push("booking_method");
         }
         if ((d.offers ?? []).some((o) => o.catalogue_id && !DISHES.some((x) => x.id === o.catalogue_id))) miss.push("unknown_dish");
+        // 0030 (D183): Pilates — format for each trial/class; a time (slots, by appointment or schedule text) except for packages; a booking link; own photos only
+        if (a.est === PILATES_ID) {
+          for (const o of d.offers ?? []) {
+            if (!["trial", "class", "package"].includes(o.kind)) continue;
+            if (o.kind !== "package" && !o.format) miss.push("offer_format");
+            if (o.kind !== "package" && !(o.slots?.length || o.by_appointment || o.schedule)) miss.push("offer_schedule");
+            if (!(o.booking_url || d.booking_url)) miss.push("offer_booking");
+          }
+          if ([...(d.photos ?? []), ...(d.offers ?? []).map((o) => o.photo).filter(Boolean)].some((x) => x.split("/")[0] !== a.est)) miss.push("foreign_photo");
+        }
         if (miss.length) return refuse("page_incomplete:" + miss.join(","));
         const prev = P.pubs[a.est]?.content ?? {};
         const changed = (d.name ?? base.name) !== (prev.name ?? base.name) || (d.address ?? base.address) !== (prev.address ?? base.address);
@@ -386,8 +415,8 @@ createServer(async (req, res) => {
     }
     if (t === "establishment_experiences" && req.method === "GET") {
       const est = url.searchParams.get("establishment_id"), exp = url.searchParams.get("experience_id");
-      if (exp === "eq.beauty" || est?.startsWith("in.")) return send(res, 200, exp === "eq.beauty" || est.includes("test-nail-salon") ? [NAIL_TAG] : []);
-      return send(res, 200, [{ experience_id: est === "eq.test-nail-salon" ? "beauty" : "food" }]);
+      if (exp === "eq.beauty" || est?.startsWith("in.")) return send(res, 200, [...(exp === "eq.beauty" || est.includes("test-nail-salon") ? [NAIL_TAG] : []), ...(est?.includes(PILATES_ID) ? [SPORT_TAG] : [])]);
+      return send(res, 200, [{ experience_id: est === "eq.test-nail-salon" ? "beauty" : est === `eq.${PILATES_ID}` ? "sport" : "food" }]);
     }
     if (t === "experience_items" && req.method === "GET" && url.searchParams.get("experience_id") === "eq.beauty") return send(res, 200, BEAUTY_ITEMS);
     if (t === "restaurant_sources" && req.method === "GET" && url.searchParams.get("restaurant_id")?.includes("test-nail-salon")) return send(res, 200, []);
