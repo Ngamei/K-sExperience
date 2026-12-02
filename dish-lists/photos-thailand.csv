@@ -1,0 +1,237 @@
+#,file name,dish,local script,english,category,what it looks like (description)
+1,nam-prik-long-ruea.webp,'Boat' chilli dip,น้ำพริกลงเรือ,'Boat' chilli dip,Savory,"Royal-era fried chilli dip with crispy catfish and sweet pork, served with vegetables and salted egg."
+2,aep-mu.webp,Aep mu,แอ็บหมู,Aep mu (banana-leaf grilled pork and egg),Savory,"Soufflé-like parcel of egg, minced pork, herbs and curry paste slow-grilled in banana leaf over charcoal."
+3,khao-pad-american.webp,American fried rice,ข้าวผัดอเมริกัน,American fried rice,Savory,"Ketchup-fried rice with fried chicken, ham, hot dogs and a fried egg; a retro Thai invention."
+4,bai-liang-pad-kai.webp,Bai liang pad kai,,Bai liang pad kai (stir-fried Gnetum leaves with egg),Savory,"Tender southern bai liang greens stir-fried with egg; mild, nutty and home-style."
+5,pla-kapong-pad-khuen-chai.webp,Barramundi with Chinese celery,ปลากะพงผัดขึ้นฉ่าย,Barramundi with Chinese celery,Savory,"Barramundi stir-fried with Chinese celery, ginger and fermented soybeans."
+6,boat-noodles.webp,Boat noodles,ก๋วยเตี๋ยวเรือ,Boat noodles,Savory,"Small bowls of intense, dark pork or beef noodle soup, once sold from canal boats."
+7,kaeng-khilek.webp,Cassod tree leaf curry,แกงขี้เหล็ก,Cassod tree leaf curry,Savory,Creamy curry of slightly bitter Senna siamea leaves and flower buds.
+8,kai-ho-bai-toei.webp,Chicken in pandan leaves,ไก่ห่อใบเตย,Chicken in pandan leaves,Savory,Marinated chicken parcels wrapped in pandan leaves and deep-fried for a fragrant finish.
+9,kai-tun-ya-chin.webp,Chicken stewed with Chinese herbs,ไก่ตุ๋นยาจีน,Chicken stewed with Chinese herbs,Savory,Chicken slow-stewed with Chinese medicinal herbs and goji berries into a dark tonic broth.
+10,kai-pad-khing.webp,Chicken stir-fried with ginger,ไก่ผัดขิง,Chicken stir-fried with ginger,Savory,"Sliced chicken stir-fried with plenty of fresh ginger, soy and fish sauce."
+11,kai-pad-med-mamuang.webp,Chicken with cashew nuts,ไก่ผัดเม็ดมะม่วงหิมพานต์,Chicken with cashew nuts,Savory,"Thai-Chinese stir-fry of chicken, roasted cashews and whole dried chillies in a sweet-savoury sauce."
+12,chin-hum.webp,Chin hum,จิ๊นฮุ่ม,Chin hum (slow-stewed Lanna meat curry),Savory,"Slowly stewed northern Thai meat curry, often made with beef until tender."
+13,chin-som-mok.webp,Chin som mok,จิ๊นส้มหมก,Chin som mok (grilled northern sour pork),Savory,Northern fermented sour pork wrapped in banana leaf and grilled before serving.
+14,pad-khana-mu-krop.webp,Chinese kale with crispy pork,ผัดคะน้าหมูกรอบ,Chinese kale with crispy pork,Savory,"Gailan stir-fried with crunchy pork belly, garlic and oyster sauce; a staple of made-to-order stalls."
+15,chu-chee-pla.webp,Chu chee fish,ฉู่ฉี่ปลากะพง,Chu chee fish (snapper in thick red curry),Savory,"Fried fish smothered in a thick, semi-dry red coconut curry sauce."
+16,chuchi-pla-thu-sot.webp,Chuchi pla thu sot,ฉู่ฉี่ปลาทูสด,Chuchi pla thu sot (fresh mackerel in thick curry),Savory,"Fresh mackerel in a thick, semi-dry coconut curry sauce."
+17,tom-jued.webp,Clear soup,แกงจืด,Clear soup (tom jued),Savory,"Mild, clear broth with minced pork, soft tofu, glass noodles and vegetables; the gentle bowl in a Thai meal."
+18,khanom-jeen-sao-nam.webp,Cold rice noodles with coconut and pineapple,ขนมจีนซาวน้ำ,Cold rice noodles with coconut and pineapple,Savory,"Cold fermented rice noodles with coconut milk, pineapple, ginger, garlic and dried prawn."
+19,pu-pad-pong-kari.webp,Crab stir-fried with curry powder,ปูผัดผงกะหรี่,Crab stir-fried with curry powder,Savory,"Crab stir-fried with egg and curry powder into a soft, golden, mildly spiced sauce."
+20,yam-pla-duk-fu.webp,Crispy fluffy catfish salad,ยำปลาดุกฟู,Crispy fluffy catfish salad,Savory,"Shredded catfish fried into a crispy fluff, served with a tangy, spicy green-mango salad."
+21,mu-krop.webp,Crispy pork belly,หมูกรอบ,Crispy pork belly,Savory,Pork belly fried until the rind blisters crisp; eaten on rice or in stir-fries like kale or kaphrao.
+22,khao-mu-krop.webp,Crispy pork on rice,ข้าวหมูกรอบ,Crispy pork on rice,Savory,Crackling pork belly on rice with sweet dark gravy and a boiled egg.
+23,pad-kee-mao.webp,Drunken noodles,ผัดขี้เมา,Drunken noodles,Savory,"Wide rice noodles fried hot with chillies, garlic and holy basil; a spicier cousin of pad see ew."
+24,bamee-haeng-ped.webp,Dry egg noodles with braised duck,บะหมี่แห้งเป็ด,Dry egg noodles with braised duck,Savory,"Egg noodles served dry with braised duck slices and often blood tofu, broth on the side."
+25,bamee-moo-daeng.webp,Egg noodles with red pork,บะหมี่หมูแดง,Egg noodles with red pork,Savory,"Springy egg noodles with Thai char siu and often wontons, served in broth or dry."
+26,khai-palo.webp,Five-spice braised eggs and pork,ไข่พะโล้,Five-spice braised eggs and pork,Savory,Eggs and pork belly braised in sweet soy and five-spice; a Thai-Chinese home favourite.
+27,gai-yang.webp,Gai yang,ไก่ย่าง,Gai yang (grilled chicken),Savory,"Marinated chicken grilled over charcoal, classically eaten with som tam and sticky rice."
+28,green-curry.webp,Green curry,แกงเขียวหวาน,Green curry,Savory,"Coconut curry made with green chili paste, Thai eggplant and basil; the name means 'sweet green curry'."
+29,yam-nua.webp,Grilled beef salad,ยำเนื้อย่าง,Grilled beef salad,Savory,"Sliced grilled beef tossed with shallots, herbs, lime and chilli."
+30,gai-tod-hat-yai.webp,Hat Yai fried chicken,ไก่ทอดหาดใหญ่,Hat Yai fried chicken,Savory,"Spiced fried chicken buried in crispy fried shallots, eaten with sticky rice and chili sauce."
+31,hor-mok-pla.webp,Hor mok,ห่อหมกปลา,Hor mok (steamed fish curry custard),Savory,"Fish, curry paste, coconut milk and egg steamed in banana-leaf cups into a soft, spicy custard."
+32,hoy-tod.webp,Hoy tod,หอยทอด,Hoy tod (crispy oyster or mussel omelette),Savory,"Oysters or mussels fried in a crisp egg batter on a hot griddle, served over bean sprouts."
+33,jok.webp,Jok,โจ๊ก,Jok (rice porridge),Savory,"Silky rice porridge with pork meatballs, ginger and a soft egg; a classic Thai breakfast."
+34,kaeng-pa.webp,Jungle curry,แกงป่า,Jungle curry (forest curry),Savory,"Highly spicy, watery curry without coconut milk, packed with herbs, green peppercorns and pea eggplants."
+35,kaeng-dok-salae.webp,Kaeng dok salae,แกงดอกสะแล,Kaeng dok salae (seasonal flower-bud curry),Savory,"Seasonal northern curry of unopened salae flower buds, found only from February to March."
+36,kaeng-hang-le.webp,Kaeng hang le,แกงฮังเล,Kaeng hang le (northern pork curry),Savory,"Rich, mildly spiced Burmese-style pork belly curry with ginger and tamarind; a Lanna festive dish."
+37,kaeng-ho.webp,Kaeng ho,แกงโฮะ,Kaeng ho (refried mixed curry with glass noodles),Savory,"Leftover northern curries, including hang le, refried with glass noodles, bamboo shoots and lime leaves."
+38,kaeng-khae.webp,Kaeng khae,แกงแค,Kaeng khae (northern herb and vegetable curry),Savory,"Brothy coconut-free curry packed with leafy herbs and forest vegetables, often cooked with chicken or frog."
+39,kaeng-khanun.webp,Kaeng khanun,แกงขนุน,Kaeng khanun (young jackfruit curry),Savory,"Green jackfruit stewed with pork, tomato and peppery chakhan vine in a coconut-free northern broth."
+40,kaeng-khua.webp,Kaeng khua,แกงคั่ว,Kaeng khua (turmeric-rich coconut curry),Savory,"Stew-like coconut curry heavy on turmeric, often with prawns and pineapple."
+41,kaeng-kradang.webp,Kaeng kradang,แกงกระด้าง,Kaeng kradang (cold pork curry jelly),Savory,Northern pork curry set into a savory jelly and eaten cold.
+42,kaeng-lueang.webp,Kaeng lueang,แกงเหลือง,Kaeng lueang (southern turmeric sour curry),Savory,"Fiery yellow sour curry of fish and vegetables coloured with turmeric, made without coconut milk."
+43,kaeng-om.webp,Kaeng om,แกงอ่อม,Kaeng om (Lanna meat curry),Savory,"Spicy, coconut-free Lanna stewed meat curry, commonly made with beef."
+44,kaeng-phak-wan-pa.webp,Kaeng phak wan pa,แกงผักหวานป่า,Kaeng phak wan pa (wild sweet-leaf curry),Savory,Light northern curry of wild phak wan leaves with glass noodles and dried fish.
+45,kaeng-ranchuan.webp,Kaeng ranchuan,แกงรัญจวน,Kaeng ranchuan (royal leftover beef soup-curry),Savory,"Tom yam-like soup-curry of beef and shrimp-paste chilli dip, born of palace leftovers."
+46,kaeng-som.webp,Kaeng som,แกงส้ม,Kaeng som (sour tamarind fish curry),Savory,"Thin, fiery tamarind-soured curry with fish or prawns and vegetables such as green papaya; no coconut milk."
+47,kaeng-tai-pla.webp,Kaeng tai pla,แกงไตปลา,Kaeng tai pla (fermented fish entrails curry),Savory,Fiery southern curry flavoured with pungent fermented fish entrails; intensely umami.
+48,kaeng-thepho.webp,Kaeng thepho,แกงเทโพ,Kaeng thepho (pork belly & water spinach curry),Savory,"Old royal-era red curry of fatty pork belly and water spinach, originally made with thepho catfish."
+49,khai-jiao.webp,Khai jiao,ไข่เจียว,Khai jiao (Thai fluffy omelette),Savory,"Puffy deep-fried omelette with crisp edges, served on rice with sriracha; Jay Fai makes a crab version."
+50,khanom-jeen-nam-ngiao.webp,Khanom jeen nam ngiao,ขนมจีนน้ำเงี้ยว,Khanom jeen nam ngiao (rice noodles in pork-tomato broth),Savory,Fresh rice noodles in a tangy tomato and pork broth with blood cubes and dried cotton-tree flowers.
+51,khanom-jeen-nam-ya.webp,Khanom jeen nam ya,ขนมจีนน้ำยา,Khanom jeen nam ya (rice noodles with fish curry),Savory,"Fresh fermented rice noodles under a coconut fish curry, with heaps of raw herbs and vegetables."
+52,khanom-jeen-phuket.webp,Khanom jeen Phuket,,Khanom jeen Phuket (Phuket breakfast rice noodles),Savory,"Phuket breakfast of rice noodles with curry sauces, heaps of fresh vegetables and fried dough sticks."
+53,khao-kan-jin.webp,Khao kan jin,ข้าวกั๊นจิ๊น,Khao kan jin (steamed rice with pork and blood),Savory,"Rice mixed with minced pork and pork blood, steamed in banana leaf and topped with fried garlic and dried chilies."
+54,khao-kha-moo.webp,Khao kha moo,ข้าวขาหมู,Khao kha moo (stewed pork leg on rice),Savory,"Pork leg braised until tender in a soy-spice stock, sliced over rice with egg and greens."
+55,khao-kluk-kapi.webp,Khao kluk kapi,ข้าวคลุกกะปิ,Khao kluk kapi (shrimp paste rice),Savory,"Rice mixed with shrimp paste and topped with sweet pork, green mango, shallots and egg."
+56,khao-man-gai.webp,Khao man gai,ข้าวมันไก่,Khao man gai (Thai chicken rice),Savory,"Poached chicken on garlicky rice cooked in chicken fat, with a ginger-soybean chili sauce and broth."
+57,khao-mok-gai.webp,Khao mok gai,ข้าวหมกไก่,Khao mok gai (Thai chicken biryani),Savory,"Spiced yellow rice baked with chicken, served with fried shallots and a sweet-sour mint sauce."
+58,khao-niao.webp,Khao niao,ข้าวเหนียว,Khao niao (sticky rice),Savory,"Steamed glutinous rice eaten by hand with Isan and northern dishes like som tam, larb and grilled meats."
+59,khao-pad.webp,Khao pad,ข้าวผัด,Khao pad (Thai fried rice),Savory,"Wok-fried jasmine rice with egg and a choice of meat or seafood, served with lime and cucumber."
+60,khao-phan-phak.webp,Khao phan phak,ข้าวพันผัก,Khao phan phak (steamed rice sheet vegetable wraps),Savory,Thin steamed sheets of fermented rice batter wrapped around stir-fried vegetables; an Uttaradit specialty.
+61,khao-soi.webp,Khao soi,ข้าวซอย,Khao soi (northern curry noodle soup),Savory,Egg noodles in coconut curry broth topped with crispy noodles; Chiang Mai's signature dish.
+62,khao-soi-mae-sai.webp,Khao soi Mae Sai,ข้าวซอยแม่สาย,Khao soi Mae Sai (Chiang Rai rice-noodle soup),Savory,"Spicy Chiang Rai noodle soup with a tomato-pork broth like nam ngiao, quite unlike coconut khao soi."
+63,khao-soi-nam-na.webp,Khao soi nam na,ข้าวซอยน้ำหน้า,Khao soi nam na (noodles topped with pork-tomato chili sauce),Savory,Wide rice noodles in clear pork broth topped with a spoonful of nam phrik ong pork-tomato chili sauce.
+64,khao-yam.webp,Khao yam,ข้าวยำ,Khao yam (southern rice salad),Savory,"Rice tossed with shredded herbs, toasted coconut and budu fermented fish sauce, often tinted blue."
+65,khua-chin-som-sai-khai.webp,Khua chin som sai khai,คั่วจิ๊นส้มใส่ไข่,Khua chin som sai khai (sour pork fried with egg),Savory,Tangy northern fermented pork stir-fried with egg; simple home-style Lanna cooking.
+66,khua-kling.webp,Khua kling,คั่วกลิ้ง,Khua kling (southern dry curry),Savory,Fiery dry-fried minced meat in a turmeric-rich curry paste with makrut lime leaves.
+67,khua-kraduk.webp,Khua kraduk,คั่วกระดูกหมู,Khua kraduk (dry-fried pork rib curry),Savory,Very spicy southern dry curry of pork ribs fried in chili paste.
+68,koi.webp,Koi,ก้อย,Koi (Isan raw meat or fish salad),Savory,"Raw minced meat or fish dressed with lime, chili, herbs and red ants; raw versions carry a parasite risk."
+69,kuay-jap.webp,Kuay jap,ก๋วยจั๊บ,Kuay jap (rolled rice noodle soup),Savory,"Rolled rice noodles in a peppery clear broth with pork, offal and crispy pork belly."
+70,kung-ten.webp,Kung ten,กุ้งเต้น,Kung ten ('dancing shrimp' salad),Savory,"Live freshwater shrimp tossed in a sour, spicy yam dressing, so they 'dance' in the bowl."
+71,larb.webp,Larb,ลาบ,Larb (minced meat salad),Savory,"Minced meat tossed with lime, chili, mint and toasted rice powder, eaten with sticky rice."
+72,larb-lanna.webp,Larb Lanna,,Larb Lanna (northern spiced minced-meat salad),Savory,"Drier, smoky northern larb seasoned with a dried-spice mix instead of lime and fish sauce."
+73,lo-ba.webp,Lo bah,,Lo bah (Phuket fried pork offal),Savory,"Deep-fried pork offal and tofu with a sweet and spicy dipping sauce, a Phuket snack-meal."
+74,massaman-curry.webp,Massaman curry,แกงมัสมั่น,Massaman curry,Savory,"Mild, rich coconut curry with dry spices, potatoes and peanuts, reflecting Persian-Muslim influence."
+75,mee-krob.webp,Mee krob,หมี่กรอบ,Mee krob (crispy sweet-sour noodles),Savory,Deep-fried rice vermicelli tossed in a sticky sweet-sour sauce with shrimp and tofu; citrusy som sa peel.
+76,moo-hong.webp,Moo hong,หมูฮ้อง,Moo hong (Phuket braised pork belly),Savory,"Phuket's Hokkien-style pork belly braised with dark soy, sugar, garlic and pepper, eaten with rice."
+77,moo-kata.webp,Moo kata,หมูกระทะ,Moo kata (Thai barbecue hot pot),Savory,Grill-and-soup feast: meat sears on a central dome while broth simmers in the moat around it.
+78,moo-ping.webp,Moo ping,หมูปิ้ง,Moo ping (grilled pork skewers),Savory,"Sweet-savoury marinated pork grilled on skewers, a classic grab-and-go breakfast with sticky rice."
+79,mu-wan.webp,Mu wan,หมูหวาน,Mu wan (sweet soy-glazed pork),Savory,Sliced pork simmered with sugar and soy until sticky and glazed; a mild foil for fiery curries.
+80,mu-yang.webp,Mu yang,หมูย่าง,Mu yang (Isan grilled pork),Savory,"Grilled fatty pork with crisp edges, served with nam chim chaeo chili-toasted rice dip and sticky rice."
+81,mu-yang-trang.webp,Mu yang Trang,,Mu yang Trang (Trang crispy roast pork),Savory,"Trang's famous crispy-skinned roast piglet, a Cantonese-influenced festive favourite."
+82,nam-prik-kha.webp,Nam prik kha,น้ำพริกข่า,Nam prik kha (galangal chili paste),Savory,"Thick roasted chili and galangal relish, classically a dip for steamed mushrooms or sliced beef shank."
+83,nam-prik-maeng-da.webp,Nam prik maeng da,,Nam prik maeng da (giant water bug chili dip),Savory,"Very thick chili dip pounded with pungent giant water bugs, eaten with sticky rice and vegetables."
+84,nam-prik-noom.webp,Nam prik noom,น้ำพริกหนุ่ม,Nam prik noom (grilled green chili dip),Savory,"Smoky pounded dip of grilled green chilies, shallots and garlic, eaten with sticky rice and pork crackling."
+85,nam-prik-ong.webp,Nam prik ong,น้ำพริกอ่อง,Nam prik ong (pork and tomato chili relish),Savory,"Bolognese-like relish of minced pork, tomato and dried chilies, scooped up with vegetables and sticky rice."
+86,nam-prik-pla-chi.webp,Nam prik pla chi,น้ำพริกปลาจี่,Nam prik pla chi (grilled fish chili paste),Savory,"Smoky paste of grilled fish and roasted chilies, eaten with steamed and raw vegetables."
+87,nam-tok-moo.webp,Nam tok moo,น้ำตกหมู,Nam tok moo (grilled pork 'waterfall' salad),Savory,"Sliced grilled pork in a larb-style dressing of lime, chili, mint and toasted rice."
+88,no-yat-sai-thot.webp,No yat sai thot,หน่อยัดไส้ทอด,No yat sai thot (stuffed fried bamboo shoots),Savory,Bamboo shoots stuffed with minced pork and deep-fried until crisp.
+89,kaolao.webp,Noodle-less noodle soup,เกาเหลา,Noodle-less noodle soup,Savory,"Chinese-style soup of pork, offal and eggs — or any noodle soup ordered without the noodles."
+90,o-tao.webp,O tao,,O tao (Phuket oyster and taro omelette),Savory,"Phuket fried oysters with egg, flour and taro, served with bean sprouts and crispy pork."
+91,pad-kra-pao.webp,Pad kra pao,ผัดกะเพรา,Pad kra pao (holy basil stir-fry),Savory,"Minced meat stir-fried with holy basil, garlic and chili over rice, often topped with a crispy fried egg."
+92,pad-prik-khing.webp,Pad prik khing,ผัดพริกขิง,Pad prik khing (dry red curry stir-fry),Savory,"Pork and long beans fried in a sweet, dry red curry paste with kaffir lime leaves."
+93,pad-sator.webp,Pad sator,หมูผัดสะตอ,Pad sator (stir-fried stink beans with pork),Savory,"Pungent stink beans fried with pork and copious chilies and chili paste, southern style."
+94,pad-see-ew.webp,Pad see ew,ผัดซีอิ๊ว,Pad see ew (soy sauce stir-fried noodles),Savory,"Wide rice noodles wok-charred with soy sauce, egg and Chinese broccoli."
+95,pad-thai.webp,Pad thai,ผัดไทย,Pad thai (stir-fried rice noodles),Savory,"Stir-fried rice noodles with egg, tofu, shrimp and tamarind; Thailand's best-known noodle dish."
+96,pam-khai-mot.webp,Pam khai mot,ป่ามไข่มด,Pam khai mot (grilled ant-egg custard cups),Savory,Ant eggs and chicken eggs grilled in banana-leaf cups into a creamy savory custard.
+97,panang-curry.webp,Panang curry,พะแนง,Panang curry,Savory,"Thick, salty-sweet red curry with lots of coconut milk and makrut lime; milder than kaeng phet."
+98,phat-mi-khorat.webp,Phat mi Khorat,ผัดหมี่โคราช,Phat mi Khorat (Korat stir-fried rice noodles),Savory,"Korat-style stir-fried dried rice noodles with pork and soybean sauce, eaten with som tam."
+99,tom-phak-kat-dong.webp,Pickled mustard greens and pork rib soup,ต้มผักกาดดองหมู,Pickled mustard greens and pork rib soup,Savory,Pork ribs simmered with tangy pickled cabbage in a clear Chinese-style soup.
+100,khao-pad-sapparot.webp,Pineapple fried rice,ข้าวผัดสับปะรด,Pineapple fried rice,Savory,"Fried rice with pineapple, often served in a hollowed-out pineapple with cashews and raisins."
+101,pla-ping-top.webp,Pla ping top,ปลาปิ้งตบ,Pla ping top (Tai Dam stuffed grilled fish),Savory,"Tai Dam fish split along the spine, stuffed with spices and grilled over embers."
+102,pla-ra.webp,Pla ra,ปลาร้า,Pla ra (fermented fish),Savory,"Pungent fermented fish that seasons Isan papaya salads, dips and curries."
+103,pla-thot-khamin.webp,Pla thot khamin,ปลาทอดขมิ้น,Pla thot khamin (turmeric fried fish),Savory,"Fish marinated in turmeric and garlic, deep-fried and topped with crispy garlic."
+104,khao-tom-kui.webp,Plain rice congee with side dishes,ข้าวต้มกุ๊ย,Plain rice congee with side dishes,Savory,"Plain rice porridge eaten with a spread of salty, Chinese-style side dishes."
+105,yam-som-o.webp,Pomelo salad,ยำส้มโอ,Pomelo salad,Savory,"Juicy pomelo segments with peanuts, chilli, dried fish and a sweet-sour dressing."
+106,kaeng-khua-mu-bai-chamuang.webp,Pork curry with chamuang leaves,แกงคั่วหมูใบชะมวง,Pork curry with chamuang leaves,Savory,"Thick pork curry soured by the leaves of chamuang, a mangosteen relative."
+107,mu-manao.webp,Pork with lime and chilli,หมูมะนาว,Pork with lime and chilli,Savory,"Sliced pork drenched in a sharp garlic, green chilli and lime dressing over chilled kale."
+108,pu-ong.webp,Pu ong,ปูอ่อง,Pu ong (grilled crab fat in the shell),Savory,Rice-field crab fat grilled in its shell and eaten as a pungent dip for sticky rice.
+109,rad-na.webp,Rad na,ราดหน้า,Rad na (noodles in gravy),Savory,Seared wide rice noodles smothered in a glossy thickened gravy with meat and greens.
+110,kung-chae-nam-pla.webp,Raw prawns in fish sauce,กุ้งแช่น้ำปลา,Raw prawns in fish sauce,Savory,"Raw prawns cured in fish sauce, with bitter gourd, garlic and a fierce lime-chilli sauce."
+111,red-curry.webp,Red curry,แกงเผ็ด,Red curry,Savory,Red chili paste simmered in coconut milk with meat or shrimp; spicier than green curry.
+112,kaeng-phet-pet-yang.webp,Red curry with roast duck,แกงเผ็ดเป็ดย่าง,Red curry with roast duck,Savory,"Red coconut curry with Chinese-style roast duck, often with pineapple and grapes for sweetness."
+113,khao-moo-daeng.webp,Red pork rice,ข้าวหมูแดง,Red pork rice,Savory,"Rice with red char siu, crispy pork, Chinese sausage and egg under a sweet, thick gravy."
+114,khao-na-ped.webp,Roast duck on rice,ข้าวหน้าเป็ด,Roast duck on rice,Savory,"Sliced red-roast duck over rice with sweet gravy, cucumber and a bowl of duck broth."
+115,sa-nuea.webp,Sa nuea,ส้าเนื้อ,Sa nuea (Lanna blanched beef salad),Savory,"Thinly sliced medium-rare beef tossed with Lanna lap spices, onions, a little broth and fresh herbs."
+116,sai-ua.webp,Sai ua,ไส้อั่ว,Sai ua (northern Thai herb sausage),Savory,"Grilled pork sausage packed with curry paste and herbs, a Chiang Mai market favourite."
+117,nam-prik-kapi.webp,Shrimp paste chilli dip,น้ำพริกกะปิ,Shrimp paste chilli dip,Savory,"Pungent pounded dip of shrimp paste, chilli and lime, eaten with fried mackerel and vegetables."
+118,tom-khlong.webp,Smoked fish sour soup,ต้มโคล้ง,Smoked fish sour soup,Savory,"Tom yum-like sour soup with smoked dried fish, tamarind and roasted herbs."
+119,som-tam.webp,Som tam,ส้มตำ,Som tam (green papaya salad),Savory,"Pounded green papaya salad with chili, lime and fish sauce; the signature dish of Isan."
+120,khai-luk-khoei.webp,Son-in-law eggs,ไข่ลูกเขย,Son-in-law eggs,Savory,Boiled eggs fried crisp outside and sauced with sweet-sour tamarind and fried shallots.
+121,yam-thale.webp,Spicy mixed seafood salad,ยำทะเล,Spicy mixed seafood salad,Savory,"Mixed seafood tossed with lime, fish sauce, chilli, shallots and Thai celery."
+122,phla-kung.webp,Spicy prawn salad with lemongrass,พล่ากุ้ง,Spicy prawn salad with lemongrass,Savory,"Prawns dressed with lime, roasted chilli paste, lemongrass and herbs."
+123,leng-saep.webp,Spicy sour pork spine soup,เล้งแซ่บ,Spicy sour pork spine soup,Savory,"Pork spine bones in a fiercely spicy, sour lime-and-chilli broth."
+124,pla-nueng-manao.webp,Steamed fish with lime and chilli,ปลานึ่งมะนาว,Steamed fish with lime and chilli,Savory,"Whole fish steamed and drenched in a hot, sour garlic, chilli and lime broth."
+125,kuay-teow-nuea-pueay.webp,Stewed beef noodle soup,ก๋วยเตี๋ยวเนื้อเปื่อย,Stewed beef noodle soup,Savory,"Rice noodles with slow-stewed, very tender beef in rich broth."
+126,pad-woon-sen.webp,Stir-fried glass noodles,ผัดวุ้นเส้น,Stir-fried glass noodles,Savory,"Glass noodles stir-fried with egg, vegetables and meat or seafood."
+127,pad-pak-bung.webp,Stir-fried morning glory,ผักบุ้งไฟแดง,Stir-fried morning glory,Savory,"Water spinach flash-fried with yellow bean sauce, garlic and chillies; a ubiquitous Thai vegetable dish."
+128,tom-mara.webp,Stuffed bitter melon soup,ต้มมะระ,Stuffed bitter melon soup,Savory,"Bitter melon stuffed with minced pork, simmered in a clear peppery broth."
+129,suea-rong-hai.webp,Suea rong hai,เสือร้องไห้,Suea rong hai ('crying tiger' grilled beef),Savory,"Grilled beef sliced rare and dipped in tangy, spicy jaew sauce; an Isan grill favourite."
+130,kuay-teow-sukhothai.webp,Sukhothai noodles,ก๋วยเตี๋ยวสุโขทัย,Sukhothai noodles,Savory,"Thin rice noodles with pork, green beans, salted radish, crushed peanuts and lime."
+131,sup-no-mai.webp,Sup no mai,ซุปหน่อไม้,Sup no mai (Isan bamboo shoot salad),Savory,"Shredded bamboo shoots in yanang leaf juice with chili, lime and toasted rice, eaten with sticky rice."
+132,tam-khanun.webp,Tam khanun,ตำขนุน,Tam khanun (pounded jackfruit salad),Savory,"Boiled young jackfruit pounded with minced pork and chili, eaten with sticky rice and pork cracklings."
+133,tam-makhuea.webp,Tam makhuea,ตำมะเขือ,Tam makhuea (pounded grilled eggplant),Savory,"Grilled long eggplant pounded with roasted green chilies, garlic and boiled egg, eaten with sticky rice."
+134,tam-som-o-nam-pu.webp,Tam som-o nam pu,ตำส้มโอน้ำปู,Tam som-o nam pu (pomelo salad with crab paste),Savory,"Pounded pomelo tossed with garlic, lemongrass and pungent black rice-paddy crab paste."
+135,tam-sua.webp,Tam sua,,Tam sua (papaya salad with rice vermicelli),Savory,Fiery papaya salad pounded together with soft rice vermicelli noodles.
+136,tam-taeng.webp,Tam taeng,,Tam taeng (pounded cucumber salad),Savory,"Crunchy cucumber pounded in the som tam style with chili, lime and fermented fish."
+137,tod-man-pla.webp,Thai fish cakes,ทอดมันปลา,Thai fish cakes,Savory,"Springy fried fish cakes with red curry paste, long beans and lime leaves, with sweet cucumber relish."
+138,khao-tom.webp,Thai rice soup,ข้าวต้ม,Thai rice soup,Savory,"Thin rice soup with minced pork, fish or shrimp; a breakfast and late-night comfort bowl."
+139,thai-suki.webp,Thai suki,สุกี้,Thai suki (hot pot),Savory,"Table-side hot pot of meats, seafood and vegetables dipped in tangy, spicy suki sauce."
+140,pla-sam-rot.webp,Three-flavour fish,ปลาสามรส,Three-flavour fish,Savory,"Whole crispy fried fish under a sweet, tangy, spicy tamarind sauce."
+141,tom-kha-gai.webp,Tom kha gai,ต้มข่าไก่,Tom kha gai (chicken galangal coconut soup),Savory,"Creamy coconut soup with chicken, galangal and lemongrass, sharpened with lime."
+142,tom-saep.webp,Tom saep,ต้มแซ่บ,Tom saep (Isan hot and sour soup),Savory,"Fiercely hot and sour Isan meat soup with roasted herbs, toasted rice and lots of lime."
+143,tom-yum-goong.webp,Tom yum goong,ต้มยำกุ้ง,Tom yum goong (hot and sour shrimp soup),Savory,"Hot and sour prawn soup scented with lemongrass, galangal and lime leaves; UNESCO-listed in 2024."
+144,kuay-teow-tom-yum.webp,Tom yum noodles,ก๋วยเตี๋ยวต้มยำ,Tom yum noodles,Savory,"Noodles in a spicy, sour, slightly sweet tom yum broth with pork, crushed chilli and peanuts."
+145,yam-thua-phu.webp,Winged bean salad,ยำถั่วพู,Winged bean salad,Savory,"Crisp winged beans with salted egg, toasted coconut, shallots and a lime-chilli dressing."
+146,kuay-teow-kua-gai.webp,Wok-fried noodles with chicken,ก๋วยเตี๋ยวคั่วไก่,Wok-fried noodles with chicken,Savory,"Wide noodles seared in the wok with chicken, squid and egg, served on lettuce; a Bangkok Chinatown classic."
+147,yam-chin-kai.webp,Yam chin kai,ยำจิ๊นไก่,Yam chin kai (northern chicken curry-salad),Savory,"Northern chicken dish between curry and salad, sometimes with sliced banana flower."
+148,yam-naem-khao-thot.webp,Yam naem khao thot,,Yam naem khao thot (crispy rice ball and sour pork salad),Savory,"Crumbled crispy curried rice balls tossed with sour fermented pork, lime, chili and herbs."
+149,yam-tao.webp,Yam tao,,Yam tao (paddy algae salad with crab),Savory,"Isan salad of paddy-field algae with eggplant, boiled crabs and fresh bird's eye chilies."
+150,yam-woon-sen.webp,Yam woon sen,ยำวุ้นเส้น,Yam woon sen (spicy glass noodle salad),Savory,"Glass noodles tossed with minced pork, seafood, lime and chili in a tangy dressing."
+151,kaeng-kari.webp,Yellow curry,แกงกะหรี่,Yellow curry,Savory,"Mild, turmeric-tinted coconut curry with chicken or beef and potatoes, eaten with rice or khanom chin."
+152,yen-ta-fo.webp,Yen ta fo,เย็นตาโฟ,Yen ta fo (pink noodle soup),Savory,"Noodle soup tinted pink with fermented bean-curd sauce, with fish balls, tofu and squid."
+153,bua-loy.webp,Bua loy,บัวลอย,Bua loy (rice balls in coconut milk),Sweet,Chewy little rice-flour balls served warm in sweet salted coconut milk.
+154,cha-mongkut.webp,Cha mongkut,จ่ามงกุฎ,Cha mongkut (royal stirred sweet),Sweet,"Sticky stirred sweet of rice and mung-bean flour with coconut milk, topped with peanuts."
+155,chaokuai.webp,Chao kuai,เฉาก๊วย,Chao kuai (grass jelly),Sweet,"Dark herbal grass jelly served on shaved ice with brown sugar, sometimes with milk or fruit."
+156,foi-thong.webp,Foi thong,ฝอยทอง,Foi thong (golden egg threads),Sweet,"Fine golden threads of egg yolk cooked in syrup, a Portuguese-inspired auspicious Thai sweet."
+157,khanom-babin.webp,Khanom babin,ขนมบ้าบิ่น,Khanom babin (coconut cake),Sweet,"Griddled cake of young coconut, rice flour, coconut milk and egg, crisp outside and chewy inside."
+158,khanom-chan.webp,Khanom chan,ขนมชั้น,Khanom chan (layered pandan coconut dessert),Sweet,"Steamed layered pudding of rice and tapioca flour with coconut milk, scented with pandan or jasmine; symbolises advancement."
+159,khanom-khai-pla.webp,Khanom khai pla,ขนมไข่ปลา,Khanom khai pla (toddy palm 'fish roe' sweets),Sweet,"Rare toddy-palm dumplings shaped like fish roe, boiled and sprinkled with coconut."
+160,khanom-kho.webp,Khanom kho,ขนมโค,Khanom kho (palm-sugar rice balls),Sweet,"Colourful boiled rice dumplings with a molten palm-sugar centre, rolled in shredded coconut."
+161,khanom-krok.webp,Khanom krok,ขนมครก,Khanom krok (coconut-rice pancakes),Sweet,"Little coconut-rice cups, crisp outside and creamy inside, cooked in a dimpled pan."
+162,khanom-mo-kaeng.webp,Khanom mo kaeng,ขนมหม้อแกง,Khanom mo kaeng (Thai baked custard),Sweet,"Flan-like baked custard of coconut milk, egg and palm sugar, often with taro or mung bean, topped with fried shallots."
+163,khanom-phing.webp,Khanom phing,ขนมผิง,Khanom phing (coconut cookies),Sweet,"Small round cookies of tapioca flour, coconut milk and egg yolk that melt in the mouth."
+164,khanom-piak-pun.webp,Khanom piak pun,ขนมเปียกปูน,Khanom piak pun (coconut-ash pudding),Sweet,"Jet-black, smoky stirred pudding of rice and tapioca flour coloured with coconut-husk ash."
+165,khanom-sane-chan.webp,Khanom sane chan,ขนมเสน่ห์จันทร์,Khanom sane chan (nutmeg-scented cake),Sweet,"Nutmeg-scented little cake of flour, egg and coconut milk, given at weddings for love and charm."
+166,khanom-sot-sai.webp,Khanom sot sai,ขนมสอดไส้,Khanom sot sai (coconut-filled banana-leaf parcels),Sweet,"Coconut and palm-sugar filling under steamed rice-flour coconut cream, wrapped in banana leaf."
+167,khanom-tako.webp,Khanom tako,ขนมตะโก้,Khanom tako (coconut pudding in pandan cups),Sweet,Jasmine-scented coconut pudding set in little cups of fragrant pandan leaf.
+168,khanom-tan.webp,Khanom tan,ขนมตาล,Khanom tan (toddy palm cakes),Sweet,"Small fluffy steamed cakes flavoured with toddy palm and coconut milk, topped with grated coconut."
+169,khanom-thian.webp,Khanom thian,ขนมเทียน,Khanom thian (candle-shaped pudding),Sweet,"Sweet rice-flour pudding steamed in cone-shaped banana-leaf packets, used as a ceremonial offering."
+170,khanom-thuai.webp,Khanom thuai,ขนมถ้วยตะไล,Khanom thuai (coconut cream cups),Sweet,Steamed cups with a sweet rice-flour base and a salty coconut-cream top; often eaten alongside boat noodles.
+171,khanom-tom.webp,Khanom tom,ขนมต้ม,Khanom tom (coconut-filled rice balls),Sweet,"Boiled glutinous-rice balls with caramelised coconut filling, rolled in grated coconut."
+172,khanom-wun.webp,Khanom wun,ขนมวุ้น,Khanom wun (Thai agar jelly),Sweet,"Colourful agar jellies, often layered or moulded, each colour a different flavour."
+173,khao-lam.webp,Khao lam,ข้าวหลาม,Khao lam (sticky rice roasted in bamboo),Sweet,"Sticky rice with beans, coconut milk and sugar roasted in bamboo tubes; peel and eat as a snack."
+174,khao-tom-mat.webp,Khao tom mat,ข้าวต้มมัด,Khao tom mat (banana sticky rice parcels),Sweet,"Sticky rice, coconut milk and banana wrapped in banana leaf and steamed; the banana turns pink."
+175,kluai-buat-chi.webp,Kluai buat chi,กล้วยบวชชี,Kluai buat chi (bananas in coconut milk),Sweet,"Bananas simmered in sweet-salty coconut milk and cream, served warm or cold."
+176,krayasat.webp,Krayasat,กระยาสารท,Krayasat (rice and peanut sweet bar),Sweet,"Sticky granola-like bar of rice, peanuts, sesame and coconut, offered to monks at the Sat festival."
+177,khanom-farang-kudi-chin.webp,Kudi Chin Portuguese cupcakes,ขนมฝรั่งกุฎีจีน,Kudi Chin Portuguese cupcakes,Sweet,"Yeast-free little cakes topped with raisins and candied gourd, baked by a few Thai-Portuguese families."
+178,lot-chong-nam-kathi.webp,Lod chong,ลอดช่องน้ำกะทิ,Lod chong (pandan noodles in coconut milk),Sweet,Green pandan rice-flour strands in sweet coconut milk over ice; Thailand's version of cendol.
+179,luk-chup.webp,Luk chup,ลูกชุบ,Luk chup (fruit-shaped mung bean sweets),Sweet,Mung bean paste moulded into miniature fruits and glazed in jelly; once a royal court sweet.
+180,mango-sticky-rice.webp,Mango sticky rice,ข้าวเหนียวมะม่วง,Mango sticky rice,Sweet,"Sweet coconut sticky rice with ripe mango slices; Thailand's best-loved dessert, especially in mango season."
+181,thua-khiao-tom-namtan.webp,Mung beans in sweet syrup,ถั่วเขียวต้มน้ำตาล,Mung beans in sweet syrup,Sweet,Simple sweet soup of mung beans boiled with sugar.
+182,o-aew.webp,O-aew,โอ๋เอ๋ว,O-aew (Phuket shaved-ice jelly),Sweet,"Phuket shaved ice with jelly from creeping-fig seeds, red beans and syrup; a Hokkien legacy."
+183,sangkhaya-fak-thong.webp,Pumpkin-coconut custard,สังขยาฟักทอง,Pumpkin-coconut custard,Sweet,"Whole pumpkin steamed with an egg-and-coconut custard inside, sold by the slice at markets."
+184,roti-sai-mai.webp,Roti sai mai,โรตีสายไหม,Roti sai mai (Ayutthaya cotton-candy crepes),Sweet,Thin roti wrapped around colourful hand-spun sugar floss; Ayutthaya's signature sweet souvenir.
+185,ruam-mit.webp,Ruam mit,รวมมิตร,Ruam mit (mixed sweets in coconut milk),Sweet,"Chilled mix of jackfruit, lotus root, tapioca, lot chong and more in sweet coconut milk."
+186,khao-niao-sangkhaya.webp,Sticky rice with coconut custard,ข้าวเหนียวสังขยา,Sticky rice with coconut custard,Sweet,Sweet coconut sticky rice topped with egg-and-coconut custard (sangkhaya).
+187,sakhu-thua-dam.webp,Tapioca pearls with black beans,สาคูถั่วดำ,Tapioca pearls with black beans,Sweet,Tapioca pearls and black beans in sweet coconut milk with young coconut flesh.
+188,i-tim-kathi.webp,Thai coconut ice cream,ไอติมกะทิ,Thai coconut ice cream,Sweet,"Coconut milk ice cream from street carts, served in a cup, cone or soft bread bun with toppings."
+189,that-khai.webp,Thai egg tart,ทาร์ตไข่,Thai egg tart,Sweet,"Thai take on the Portuguese custard tart, sold at bakeries."
+190,roti.webp,Thai roti,โรตี,Thai roti (sweet pan-fried flatbread),Sweet,"Crispy griddled flatbread folded around banana and egg, drizzled with condensed milk and sugar."
+191,thong-ek.webp,Thong ek,ทองเอก,Thong ek (gold-leaf egg-yolk sweet),Sweet,Flower-shaped golden egg-yolk dumpling topped with gold leaf; an auspicious gift for career success.
+192,thong-yip.webp,Thong yip,ทองหยิบ,Thong yip (pinched golden egg-yolk flowers),Sweet,Egg yolk cooked in jasmine syrup and pinched into golden flower shapes; an auspicious sweet for weddings.
+193,thong-yot.webp,Thong yot,ทองหยอด,Thong yot (golden egg-yolk drops),Sweet,"Golden teardrops of egg yolk and flour boiled in syrup; one of the nine auspicious desserts, wishing wealth."
+194,thuai-fu.webp,Thuai fu,ถ้วยฟู,Thuai fu (rising-bowl cake),Sweet,Fluffy steamed cup cake scented with jasmine water; its rise symbolises improvement in life.
+195,thapthim-krop.webp,Tub tim krob,ทับทิมกรอบ,Tub tim krob (crispy rubies in coconut milk),Sweet,"Water chestnut cubes coated in red-tinted tapioca, served in sweet coconut milk over ice."
+196,chingrit-thot.webp,Chingrit thot,จิ้งหรีดทอด,Chingrit thot (fried crickets),Snack,"Crunchy deep-fried crickets, a popular bar snack eaten with drinks."
+197,tua-mai-thot.webp,Fried silkworm pupae,ตัวไหมทอด,Fried silkworm pupae,Snack,"Crispy deep-fried silkworm pupae, a snack to go with drinks."
+198,mamuang-nam-pla-wan.webp,Green mango with sweet fish sauce,มะม่วงน้ำปลาหวาน,Green mango with sweet fish sauce,Snack,Tart green mango dipped in a sticky sweet-salty-spicy fish sauce with shallots and dried shrimp.
+199,karipap.webp,Karipap,กะหรี่ปั๊บ,Karipap (Thai curry puff),Snack,"Crimped pastry filled with curried chicken, potato and onion."
+200,khaep-mu.webp,Khaep mu,แคบหมู,Khaep mu (northern crispy pork rinds),Snack,"Puffy deep-fried pork rinds, the classic crunchy partner to northern chili dips."
+201,khanom-buang.webp,Khanom buang,ขนมเบื้อง,Khanom buang (Thai crispy crepes),Snack,Taco-shaped crisp crepes filled with meringue cream and sweet or savoury toppings.
+202,khanom-chip.webp,Khanom jeeb,ขนมจีบ,Khanom jeeb (Thai siu mai),Snack,"Steamed dumplings of minced pork, sometimes with crab, drizzled with fried garlic and dipped in sweet soy."
+203,khanom-kuichai.webp,Khanom kuichai,ขนมกุยช่าย,Khanom kuichai (chive dumplings),Snack,"Chewy rice-flour dumplings stuffed with garlic chives, steamed or pan-fried, with sweet soy sauce."
+204,khanom-thang-taek.webp,Khanom thang taek,ขนมถังแตก,Khanom thang taek (poor man's pancake),Snack,"Bubbly folded pancake topped with shredded coconut, sugar and sesame; a temple-fair favourite."
+205,khanom-tokyo.webp,Khanom Tokyo,ขนมโตเกียว,Khanom Tokyo (Thai rolled pancake),Snack,Thin pancake rolled around sweet custard or a savoury sausage filling; a school-gate street snack.
+206,kluay-khaek.webp,Kluay khaek,กล้วยแขก,Kluay khaek (Thai fried bananas),Snack,"Banana slices in a coconut-sesame batter, deep-fried until crisp; a common street snack."
+207,kung-sarong.webp,Kung sarong,กุ้งโสร่ง,Kung sarong (noodle-wrapped fried prawns),Snack,"Prawns wrapped in fine noodles and deep-fried, served as an appetiser with chili or plum sauce."
+208,la-tiang.webp,La tiang,ล่าเตียง,La tiang (egg-net shrimp parcels),Snack,"Shrimp, pork and peanut filling wrapped in a lacy omelette net, folded into squares."
+209,luk-chin-ping.webp,Luk chin ping,ลูกชิ้นปิ้ง,Luk chin ping (grilled meatball skewers),Snack,"Meatballs of pork, beef, chicken or fish grilled on sticks with a spicy, tangy dipping sauce."
+210,miang-kham.webp,Miang kham,เมี่ยงคำ,Miang kham (one-bite leaf wraps),Snack,"Leaf wraps filled with toasted coconut, lime, ginger, shallot, chili, peanuts and dried shrimp, eaten in one bite."
+211,mu-daet-diao.webp,Moo dad deaw,หมูแดดเดียว,Moo dad deaw (fried sun-dried pork),Snack,"Strips of sun-dried pork deep-fried, often with sesame, and served with sriracha; a drinking snack."
+212,pa-thong-ko.webp,Pa thong ko,ปาท่องโก๋,Pa thong ko (Thai fried dough sticks),Snack,"Golden fried dough sticks dipped in pandan custard or condensed milk, with hot soy milk at breakfast."
+213,mamuang-dong.webp,Pickled green mango,มะม่วงดอง,Pickled green mango,Snack,"Pickled green mango eaten as a tangy, semi-sweet snack."
+214,pla-muek-yang.webp,Pla muek yang,ปลาหมึกย่าง,Pla muek yang (grilled squid),Snack,Squid or cuttlefish grilled on the street and eaten with spicy-sour seafood sauce.
+215,sai-krok-isan.webp,Sai krok Isan,ไส้กรอกอีสาน,Sai krok Isan (fermented Isan sausage),Snack,"Tangy fermented pork-and-rice sausage, grilled and eaten with fresh ginger, chili and cabbage."
+216,sakhu-sai-mu.webp,Sakhu sai mu,สาคูไส้หมู,Sakhu sai mu (tapioca balls with pork),Snack,"Translucent tapioca dumplings stuffed with sweet-savoury pork and peanut, eaten with lettuce and chili."
+217,sate.webp,Thai satay,สะเต๊ะ,Thai satay,Snack,Marinated meat grilled on bamboo skewers with peanut sauce and pickled cucumber.
+218,thung-thong.webp,Thung thong,ถุงทอง,Thung thong (golden money bags),Snack,"Crisp fried pastry purses filled with minced meat, prawn and water chestnut, with sweet plum sauce."
+219,thot-man-kung.webp,Tod mun goong,ทอดมันกุ้ง,Tod mun goong (fried prawn cakes),Snack,"Crisp golden cakes of minced shrimp or prawn, served with sweet plum sauce."
+220,thot-man-pla.webp,Tod mun pla,ทอดมันปลา,Tod mun pla (Thai fish cakes),Snack,"Springy fried patties of minced fish, red curry paste, long beans and lime leaves with cucumber relish."
+221,archa.webp,Archa,,Archa (Thai lager),Drink,"Thai Beverage's mass-market, non-premium lager."
+222,cha-dam-yen.webp,Cha dam yen,ชาดำเย็น,Cha dam yen (Thai black iced tea),Drink,"Strong Thai black tea sweetened with sugar and poured over ice, no milk."
+223,cha-manao.webp,Cha manao,ชามะนาว,Cha manao (Thai lime iced tea),Drink,"Thai tea brewed strong, sweetened and sharpened with fresh lime over ice; milk-free."
+224,cha-ron.webp,Cha ron,ชาร้อน,Cha ron (Thai hot milk tea),Drink,Hot version of Thai tea: strong black tea sweetened with sugar and condensed milk.
+225,chang.webp,Chang beer,ช้าง,Chang beer,Drink,"Popular Thai pale lager from ThaiBev, recognisable by its elephant logo; Singha's main rival."
+226,cheers-beer.webp,Cheers,,Cheers (Thai lager),Drink,Thai lager brewed by Thai Asia Pacific Brewery in Nonthaburi; the X-Tra version is 6.5% ABV.
+227,federbrau.webp,Federbräu,,Federbräu (Thai pure-malt lager),Drink,Thai lager brewed to the German Reinheitsgebot purity law.
+228,kafae-boran.webp,Kafae boran,กาแฟโบราณ,Kafae boran (traditional Thai coffee),Drink,"Old-style strong coffee served with sweetened condensed milk, hot or iced."
+229,leo.webp,Leo beer,ลีโอ,Leo beer,Drink,"Budget-friendly Boon Rawd lager with a leopard logo, widely poured in Thai bars and restaurants."
+230,nam-dok-anchan.webp,Nam dok anchan,น้ำดอกอัญชัน,Nam dok anchan (butterfly pea drink),Drink,Deep-blue iced drink brewed from butterfly pea flowers and sweetened with sugar.
+231,nam-takhrai.webp,Nam takhrai,น้ำตะไคร้,Nam takhrai (lemongrass tea),Drink,Refreshing lemongrass infusion served hot or over ice.
+232,nom-yen.webp,Nom yen,นมเย็น,Nom yen (Thai pink milk),Drink,"Bright pink iced milk sweetened with sala syrup and condensed milk, sold by street vendors."
+233,oliang.webp,Oliang,โอเลี้ยง,Oliang (Thai iced coffee),Drink,Sweet black iced coffee brewed through a cloth sock from robusta blended with roasted grains.
+234,phuket-beer.webp,Phuket Lager,,Phuket Lager,Drink,Premium 5% lager brewed with German hops and Thai jasmine rice; first Thai beer with Monde Selection gold.
+235,singha.webp,Singha beer,สิงห์,Singha beer,Drink,"Thailand's original pale lager, brewed by Boon Rawd since 1933; the lion on the label is its emblem."
+236,cha-yen.webp,Thai iced tea,ชาเย็น,Thai iced tea,Drink,Strong orange-hued black tea sweetened with condensed milk and poured over ice.
