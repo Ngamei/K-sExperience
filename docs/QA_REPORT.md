@@ -1,14 +1,27 @@
 # QA report
 
-## S6-02 pin import + regenerated pilot brief — D180 (2026-12-02, branch `claude/laughing-babbage-ohmvtv` from `main` @ `6ab595d`)
+## S6-02 pin import + regenerated pilot brief — D182 (2026-12-02, branch `claude/laughing-babbage-ohmvtv` from `main` @ `6ab595d`)
 
 | # | Check | Result |
 | --- | --- | --- |
 | 1 | `tests/unit/enrich.test.ts` | ✅ 15 (4 new): a pin needs both coordinates, precision exact/building and a source also in `sources`; a search link is refused as `googleMapsUrl`; `pinProblem` refuses a downgrade and a move beyond 1.5 km; `applyEnrichment` sets pin + precision + place link and cites the page, never applies a refused pin; intake dry run accepts a nearby exact pin for a real street-level venue and rejects far, outside-HCMC and downgrade pins |
 | 2 | `tests/unit/pilot-sheet.test.ts` (new) | ✅ 6: hours parser (per day, split shifts, closed, `daily`; a missing day is an error); a filled row → a valid batch intake accepts → the enrichment makes a street-level venue pin + hours + price; incomplete facts skipped with a reason, second row adds a dish |
-| 3 | Real round trip (trial row, then removed) | `npm run data:pilot-sheet` → `npm run intake` dry run: ✅ 1 accepted (enrich). `--apply`: the importer log shows `enriched bun-cha-dong-xuan-…: openingHours, pin, mapsLink, price`, then the run **stopped and restored** — not because of this change: on clean `main`, `npm run data:restaurants` rebuilds 1,007 of 1,042 venues (the 6 cafés of D176 and 29 beer places of D178 were written straight into `data/hcmc-restaurants.json`), so the no-lost-ids guard refuses every Food import. Reported as a separate task; trial files removed, `data/` untouched |
+| 3 | Real round trip (trial row, then removed) | `npm run data:pilot-sheet` → `npm run intake` dry run: ✅ 1 accepted (enrich). `--apply`: the importer log shows `enriched bun-cha-dong-xuan-…: openingHours, pin, mapsLink, price`, then the run **stopped and restored** — not because of this change: on clean `main`, `npm run data:restaurants` rebuilds 1,007 of 1,042 venues (the 6 cafés of D176 and 29 beer places of D178 were written straight into `data/hcmc-restaurants.json`), so the no-lost-ids guard refuses every Food import. Fixed on `main` by D181 (venues moved into source batches) before this merged; trial files removed, `data/` untouched |
 | 4 | `npm run data:pilot-brief` | ✅ `research-exchange/briefs/S6-02-PILOT.md` + `.csv`: 180 venues (District 1 65 not ready of 68 — 9 miss one fact, 23 two, 33 three; Thảo Điền 115 of 115) |
 | 5 | `npm run qa` | ✅ typecheck · lint · **334** unit/integration · build · e2e **210** + 2 skipped · auth e2e **86** · modules e2e **74** |
+
+## D181 Food rebuilds from its sources again; Coffee decision renumbered D176 → D180 (2026-12-02, branch `claude/blissful-bardeen-euyn3v`)
+
+| Check | Result |
+| --- | --- |
+| Before, `main` @ `6ab595d`: `npm run data:restaurants` | 1,007 venues / 1,055 links rebuilt vs 1,042 / 1,091 canonical: 35 venues (6 cafés, 29 beer places) and 36 links lost; every Food `intake --apply` restored from backup |
+| After: `npm run data:restaurants` | 1,042 venues / 1,091 links, same order; `dish-restaurant-mapping.json` byte-identical; `hcmc-restaurants.json`: same ids, coordinates, precision, sources, links. Only data change: 25 beer-place addresses gain district + "TP. Hồ Chí Minh" (Google Maps links unchanged); key order inside 35 records |
+| Food intake | `npm run intake -- research-exchange/inbox/CC-FOOD-016.json --apply` → "4 accepted … applied" (no rollback); queue/report side effects reverted |
+| New guard `tests/unit/restaurants-rebuild.test.ts` | passes; fails (2/2) when `batch-drinks-*.json` are removed |
+| Generators | `db:seed-sql`, `data:report`, `data:coverage`, `data:what-to-eat`, `data:neighbourhoods`, `data:food-coverage`, `data:gaps`, `data:profile-completeness`, `data:pilot`, `data:experiences`, `exchange:export` re-run after merging `main` @ `62df625`: no further changes |
+| `npm run qa` (after merging `main`) | exit 0 — 384 unit/integration · e2e 213 ✓ (3 skipped) · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+| Known issue | First run (before the merge) had 1 failure: `business-profile.spec.ts:56` [desktop], Phở Hòa Pasteur hero photo fell back to the illustration. The photo is hot-linked from Commons and falls back on load error; the mobile run passed and the re-run passed. Not related to this change |
+| Not run | `npm run db:pull` (D112): no Supabase public env in this session |
 
 ## D176 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
 

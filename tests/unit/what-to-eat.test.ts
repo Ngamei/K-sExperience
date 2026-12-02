@@ -25,10 +25,10 @@ describe("Hôm nay ăn gì? — PO scenarios on the real dataset", () => {
     expect(r.results).toHaveLength(6);
     for (const x of r.results) expect(x.venues.length).toBeGreaterThan(0);
     for (const x of r.withoutPlaces) expect(x.venues).toHaveLength(0);
-    expect(r.eligible).toBe(data.dishes.filter((d) => d.category !== "drink").length) /* D176: drinks are not meal suggestions */; // nothing is hidden just because a place is not listed
+    expect(r.eligible).toBe(data.dishes.filter((d) => d.category !== "drink").length) /* D180: drinks are not meal suggestions */; // nothing is hidden just because a place is not listed
     expect(r.withVenue + r.withoutVenue).toBe(r.eligible);
     const realIds = new Set(data.restaurants.filter((x) => !x.isSample && !x.closure).map((x) => x.id)); // D67: closed venues are not places to go
-    const drinks = new Set(data.dishes.filter((d) => d.category === "drink").map((d) => d.id)); // D176: cafés serving only drinks are not meal places
+    const drinks = new Set(data.dishes.filter((d) => d.category === "drink").map((d) => d.id)); // D180: cafés serving only drinks are not meal places
     const linked = new Set(data.links.filter((l) => !l.isSample && realIds.has(l.restaurantId) && !drinks.has(l.dishId)).map((l) => l.restaurantId));
     expect(r.establishments).toBe(linked.size); // deduplicated
   });
@@ -45,7 +45,7 @@ describe("Hôm nay ăn gì? — PO scenarios on the real dataset", () => {
 
   it("meal time ranks by default and is strict only when asked", () => {
     const soft = recommend(data.dishes, f({ meal: "breakfast" }), mk());
-    expect(soft.eligible).toBe(data.dishes.filter((d) => d.category !== "drink").length) /* D176: drinks are not meal suggestions */;
+    expect(soft.eligible).toBe(data.dishes.filter((d) => d.category !== "drink").length) /* D180: drinks are not meal suggestions */;
     expect(soft.results[0].dish.mealTimes).toContain("breakfast");
     const strict = recommend(data.dishes, f({ meal: "breakfast", strictMeal: true }), mk());
     expect(strict.eligible).toBeLessThan(soft.eligible);

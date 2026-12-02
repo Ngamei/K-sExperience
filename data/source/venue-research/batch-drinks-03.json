@@ -1,0 +1,51 @@
+{
+  "batchId": "DRINKS-03",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-11-27",
+  "method": "Source batch for the beer places serving the Vietnamese beers added to Food (Drinks) (D178). These venues were first written straight into data/hcmc-restaurants.json and data/dish-restaurant-mapping.json; this batch moves them to the importer's sources so `npm run data:restaurants` rebuilds them (QA 2026-12-02). Ids, names, coordinates and precision, sources with their access dates, and dish links with evidence are copied from the canonical records as they stood on main at 6ab595d; nothing was re-researched. Coordinates are in geocoded.json under each venue's name|address|district key. Status: source-listed.",
+  "venues": [
+    {
+      "id": "pasteur-street-brewing-pasteur",
+      "name": "Pasteur Street Brewing Company",
+      "address": "144 Pasteur",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "sources": [
+        "https://saigoneer.com/saigon-street-food-restaurants/3635-hẻm-gems-craft-beer-makes-its-debut-in-saigon-pasteur-street-brewing",
+        "https://e.vnexpress.net/news/travel-life/three-really-cool-crafty-draughty-weekend-haunts-in-saigon-3868280.html",
+        "https://www.pasteurstreet.com/taprooms"
+      ],
+      "sourceRecords": [
+        {
+          "title": "saigoneer.com",
+          "url": "https://saigoneer.com/saigon-street-food-restaurants/3635-hẻm-gems-craft-beer-makes-its-debut-in-saigon-pasteur-street-brewing",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "e.vnexpress.net",
+          "url": "https://e.vnexpress.net/news/travel-life/three-really-cool-crafty-draughty-weekend-haunts-in-saigon-3868280.html",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "pasteurstreet.com",
+          "url": "https://www.pasteurstreet.com/taprooms",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "Saigoneer and VnExpress International feature Pasteur Street Brewing's craft-beer taproom at 144 Pasteur.",
+          "url": "https://e.vnexpress.net/news/travel-life/three-really-cool-crafty-draughty-weekend-haunts-in-saigon-3868280.html"
+        }
+      ]
+    }
+  ]
+}
