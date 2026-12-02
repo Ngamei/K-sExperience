@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
 import { DishThumb } from "./dish-image";
 import { useFoodData } from "./food-data";
-import { CategoryBadge, StatusDot } from "./badges";
+import { CategoryBadge, SignatureBadge, StatusDot } from "./badges";
 
 export function DishCard({ dish, status, compact, places, onSelect, thumb }: {
   dish: Dish; status?: AvailabilityStatus; compact?: boolean; /** Unique real HCMC establishments offering this dish. */ places?: number;
@@ -42,6 +42,7 @@ export function DishCard({ dish, status, compact, places, onSelect, thumb }: {
         <p className="truncate text-xs text-muted">{dish.nameEn}</p>
         <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
           <CategoryBadge category={dish.category} />
+          <SignatureBadge dish={dish} />
           <Badge tone="outline">{place}</Badge>
           {status && status !== "none-found" && <StatusDot status={status} />}
           {places !== undefined && places > 0 && <span className="inline-flex items-center gap-0.5 text-[11px] text-forest" data-testid="dish-places"><MapPin className="size-3" />{places === 1 ? t("common.place") : t("common.places", { n: places })}</span>}

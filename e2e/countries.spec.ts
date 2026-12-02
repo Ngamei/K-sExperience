@@ -95,3 +95,13 @@ test("the choice is remembered and the Passport counts the chosen country", asyn
   await page.goto("/passport/");
   await expect(page.getByTestId("passport-tried").first()).toContainText(`/${MY.length}`);
 });
+
+test("signature drinks carry a Signature badge (Thai iced tea, teh tarik); other drinks do not", async ({ page }) => {
+  await page.goto("/dishes/cha-yen/");
+  await expect(page.getByTestId("signature-badge")).toContainText("Signature");
+  await page.goto("/dishes/cha-ron/");
+  await expect(page.getByTestId("dish-title")).toBeVisible();
+  await expect(page.getByTestId("signature-badge")).toHaveCount(0);
+  await page.goto("/dishes/teh-tarik/");
+  await expect(page.getByTestId("signature-badge")).toContainText("Signature");
+});

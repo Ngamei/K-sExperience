@@ -38,3 +38,14 @@ export function StatusDot({ status }: { status: AvailabilityStatus }) {
 export function SampleBadge() {
   return <Badge tone="sample" data-testid="sample-badge">Sample · not real</Badge>;
 }
+
+/** D179 — a country's signature drink (catalogue prominence 1): Thai iced tea, Singha, Chang, teh tarik, kopi, Ipoh white coffee. */
+export function SignatureBadge({ dish }: { dish: { category: string; prominence: number } }) {
+  const { locale } = useT();
+  if (dish.category !== "drink" || dish.prominence !== 1) return null;
+  return (
+    <span className="inline-flex items-center gap-1 rounded-full bg-[#C4923A]/15 px-2 py-0.5 text-[11px] font-semibold text-[#8a6420]" data-testid="signature-badge">
+      ★ {locale === "vi" ? "Đặc trưng" : "Signature"}
+    </span>
+  );
+}

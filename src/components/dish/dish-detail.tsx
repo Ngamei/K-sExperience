@@ -23,7 +23,7 @@ import { MyNotes } from "./my-notes";
 import { VegBadge, useVegLevels } from "@/components/food/veg-badge";
 import { TriedStampButton } from "@/components/passport/tried-stamp-button";
 import { DishStamp, primaryRegion } from "@/components/passport/stamps";
-import { CategoryBadge } from "@/components/food/badges";
+import { CategoryBadge, SignatureBadge } from "@/components/food/badges";
 import { DishCard } from "@/components/food/dish-card";
 import { useFoodData } from "@/components/food/food-data";
 import type { Dish, DishRestaurantLink, Restaurant } from "@/lib/data/schema";
@@ -135,6 +135,7 @@ function DishDetailInner({ id, locator }: { id: string; locator: React.ReactNode
             <div className="min-w-0">
               <div className="mb-2 flex flex-wrap gap-1.5">
                 <CategoryBadge category={d.category} />
+                <SignatureBadge dish={d} />
                 <Badge tone="outline">{lbl(DISH_TYPE_LABELS, d.dishType, locale)}</Badge>
                 {d.nationwide ? <Badge tone="forest">{here(locale === "vi" ? "Khắp Việt Nam" : "Nationwide")}</Badge> : d.regionIds.map((r) => <Badge key={r} tone="forest">{regionById.get(r)?.nameVi}</Badge>)}
               </div>
