@@ -899,5 +899,107 @@
 "name": "เอ็กเต็งผู่กี่",
 "osm": "https://www.openstreetmap.org/node/3096836174"
 }
+],
+"เอ็กเต็งผู่กี่, Bangkok": [
+{
+"lon": 100.5109732,
+"lat": 13.7391568,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "เอ็กเต็งผู่กี่",
+"osm": "https://www.openstreetmap.org/node/3096836174"
+}
+],
+"Kope Hya Tai Kee, Bangkok": [
+{
+"lon": 100.5459578,
+"lat": 13.7268555,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "โกปี๊เฮี้ยะไถ่กี่",
+"osm": "https://www.openstreetmap.org/node/12648108106"
+},
+{
+"lon": 100.5023018,
+"lat": 13.7531573,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "โกปี๊เฮี้ยะไถ่กี่",
+"osm": "https://www.openstreetmap.org/way/1466733743"
+}
+],
+"โกปี๊เฮี๊ยะไถ่กี่, Bangkok": [
+{
+"lon": 100.5459578,
+"lat": 13.7268555,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "โกปี๊เฮี้ยะไถ่กี่",
+"osm": "https://www.openstreetmap.org/node/12648108106"
+},
+{
+"lon": 100.5023018,
+"lat": 13.7531573,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "โกปี๊เฮี้ยะไถ่กี่",
+"osm": "https://www.openstreetmap.org/way/1466733743"
+},
+{
+"lon": 100.5043544,
+"lat": 13.7572354,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "โกปี้เฮี้ยะไถ่กี่",
+"osm": "https://www.openstreetmap.org/node/3387487155"
+}
+],
+"Siri Phong Rd (by the Giant Swing), Samran Rat, Phra Nakhon, Bangkok": [],
+"ChaTraMue (Yaowarat), Bangkok": [],
+"ชาตรามือ, Bangkok": [
+{
+"lon": 100.5356731,
+"lat": 13.7296663,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "ชาตรามือ",
+"osm": "https://www.openstreetmap.org/node/11228672030"
+},
+{
+"lon": 100.5283766,
+"lat": 13.7378794,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "ชาตรามือ",
+"osm": "https://www.openstreetmap.org/node/7058297155"
+},
+{
+"lon": 100.5376564,
+"lat": 13.7506475,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "ชาตรามือ",
+"osm": "https://www.openstreetmap.org/node/13235067601"
+}
+],
+"Mont Nomsod (Dinso), Bangkok": [
+{
+"lon": 100.5011392,
+"lat": 13.7541585,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "มนต์นมสด",
+"osm": "https://www.openstreetmap.org/way/1524460621"
+}
 ]
 }
