@@ -93,3 +93,8 @@
 >>>>>>> Stashed changes
 {"at":"2026-12-02T01:26:57.001Z","batchId":"CC-TDFOOD-002","action":"dry-run","result":"ok","accepted":51,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
 {"at":"2026-12-02T01:27:00.096Z","batchId":"CC-TDFOOD-002","action":"apply","result":"ok","accepted":51,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-002.json"}
+{"at":"2026-12-02T02:09:13.094Z","batchId":"CC-TDFOOD-003","action":"validate","result":"schema-error","issues":1}
+{"at":"2026-12-02T02:09:42.758Z","batchId":"CC-TDFOOD-003","action":"dry-run","result":"ok","accepted":12,"rejected":9,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-003.json"}
+{"at":"2026-12-02T02:15:17.424Z","batchId":"CC-TDFOOD-003","action":"dry-run","result":"ok","accepted":25,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-003.json"}
+{"at":"2026-12-02T02:16:07.126Z","batchId":"CC-TDFOOD-003","action":"dry-run","result":"ok","accepted":25,"rejected":0,"warnings":0,"file":"research-exchange/inbox/CC-TDFOOD-003.json"}
+{"at":"2026-12-02T02:16:47.246Z","batchId":"CC-TDFOOD-003","action":"apply","result":"ok","accepted":25,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-TDFOOD-003.json"}

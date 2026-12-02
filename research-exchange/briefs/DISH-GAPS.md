@@ -80,9 +80,9 @@ Best candidates for your own photos — you can eat these in HCMC today.
 - [ ] Bánh canh cua `banh-canh-cua` — 74 venues
 - [ ] Ốc Sài Gòn `oc-sai-gon` — 60 venues
 - [ ] Cơm chay `com-chay` — 26 venues
-- [ ] Lẩu mắm `lau-mam` — 9 venues
+- [ ] Lẩu mắm `lau-mam` — 10 venues
 - [ ] Bánh mì Hội An `banh-mi-hoi-an` — 8 venues
-- [ ] Lẩu nấm chay `lau-nam-chay` — 7 venues
+- [ ] Lẩu nấm chay `lau-nam-chay` — 8 venues
 - [ ] Cháo lươn Nghệ An `chao-luon-nghe-an` — 6 venues — search Maps for “Cháo lươn”
 - [ ] Lẩu gà lá é `lau-ga-la-e` — 6 venues
 - [ ] Cơm gà xối mỡ `com-ga-xoi-mo` — 6 venues
@@ -90,16 +90,18 @@ Best candidates for your own photos — you can eat these in HCMC today.
 - [ ] Phở cuốn `pho-cuon` — 5 venues
 - [ ] Nem cua bể Hải Phòng `nem-cua-be-hai-phong` — 5 venues — search Maps for “Nem cua bể”
 - [ ] Bún cá cay Hải Phòng `bun-ca-cay-hai-phong` — 5 venues — search Maps for “Bún cá cay”
+- [ ] Dê núi Ninh Bình `de-nui-ninh-binh` — 5 venues — search Maps for “Dê núi”
 - [ ] Bánh cuốn Cao Bằng `banh-cuon-cao-bang` — 5 venues
 - [ ] Bún sứa Nha Trang `bun-sua-nha-trang` — 5 venues — search Maps for “Bún sứa”
 - [ ] Cơm lam gà nướng Tây Nguyên `com-lam-ga-nuong-tay-nguyen` — 5 venues — search Maps for “Cơm lam gà nướng”
 - [ ] Bún cá Châu Đốc `bun-ca-chau-doc` — 5 venues
 - [ ] Gỏi cá trích Phú Quốc `goi-ca-trich-phu-quoc` — 5 venues — search Maps for “Gỏi cá trích”
-- [ ] Dê núi Ninh Bình `de-nui-ninh-binh` — 4 venues — search Maps for “Dê núi”
 - [ ] Vịt quay Lạng Sơn `vit-quay-lang-son` — 4 venues
 - [ ] Kem bơ Đà Lạt `kem-bo-da-lat` — 4 venues — search Maps for “Kem bơ”
 - [ ] Bánh tằm bì Bạc Liêu `banh-tam-bi-bac-lieu` — 4 venues — search Maps for “Bánh tằm bì”
 - [ ] Bánh chuối nướng `banh-chuoi-nuong` — 4 venues
+- [ ] Bánh mì chay `banh-mi-chay` — 4 venues
+- [ ] Gỏi cuốn chay `goi-cuon-chay` — 4 venues
 - [ ] Phở chua Lạng Sơn `pho-chua-lang-son` — 3 venues — search Maps for “Phở chua”
 - [ ] Canh cá Quỳnh Côi `canh-ca-quynh-coi` — 3 venues
 - [ ] Nem chua Thanh Hóa `nem-chua-thanh-hoa` — 3 venues — search Maps for “Nem chua”
@@ -109,7 +111,6 @@ Best candidates for your own photos — you can eat these in HCMC today.
 - [ ] Hủ tiếu Sa Đéc `hu-tieu-sa-dec` — 3 venues
 - [ ] Hủ tiếu hồ `hu-tieu-ho` — 3 venues
 - [ ] Phở chiên phồng `pho-chien-phong` — 3 venues
-- [ ] Gỏi cuốn chay `goi-cuon-chay` — 3 venues
 - [ ] Cơm tấm chay `com-tam-chay` — 3 venues
 - [ ] Hủ tiếu chay `hu-tieu-chay` — 3 venues
 - [ ] Cá kho làng Vũ Đại `ca-kho-lang-vu-dai` — 2 venues
@@ -122,8 +123,8 @@ Best candidates for your own photos — you can eat these in HCMC today.
 - [ ] Bánh tét Trà Cuôn `banh-tet-tra-cuon` — 2 venues
 - [ ] Bánh canh Bến Có `banh-canh-ben-co` — 2 venues
 - [ ] Bánh mì trứng `banh-mi-trung` — 2 venues
-- [ ] Bánh mì chay `banh-mi-chay` — 2 venues
 - [ ] Xíu mại `xiu-mai` — 2 venues
+- [ ] Bánh xèo chay `banh-xeo-chay` — 2 venues
 - [ ] Bún chả cá Quy Nhơn `bun-cha-ca-quy-nhon` — 1 venue
 - [ ] Mắt cá ngừ đại dương `mat-ca-ngu-dai-duong` — 1 venue — search Maps for “Mắt cá ngừ”
 - [ ] Gỏi cá mai `goi-ca-mai` — 1 venue
@@ -132,7 +133,6 @@ Best candidates for your own photos — you can eat these in HCMC today.
 - [ ] Hạt điều rang muối Bình Phước `hat-dieu-rang-muoi-binh-phuoc` — 1 venue — search Maps for “Hạt điều rang muối”
 - [ ] Cá lóc kho tiêu `ca-loc-kho-tieu` — 1 venue
 - [ ] Bánh trôi `banh-troi` — 1 venue
-- [ ] Bánh xèo chay `banh-xeo-chay` — 1 venue
 
 ## 3. Have a photo, need a venue (15)
 

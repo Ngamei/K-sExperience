@@ -1978,6 +1978,68 @@
       },
       "updatedAt": "2026-12-02",
       "notes": "PO request 2026-12-01 round 2 (target 100 in the Thảo Điền box; 35 before this batch). Dry run only; not applied. 51 accepted, all pins inside the approved box (39 street-level, 12 exact)."
+    },
+    {
+      "batchId": "CC-TDFOOD-003",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "Neighbourhood-first · Thảo Điền round 3 — street-by-street and new dish angles beyond rounds 1–2 (Đường số streets, Quốc Hương and hẻm, Lê Văn Miến, Vincom Mega Mall; xôi, bánh xèo, bò kho, nem nướng, bánh lọc, dê Ninh Bình, chả cá Lã Vọng, vegetarian restaurants…) linked to existing catalogue dishes",
+      "claims": {
+        "districts": [
+          "Thảo Điền"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/banh-xeo-co-ba-mien-tay-duong-54",
+        "https://www.foody.vn/ho-chi-minh/bo-kho-cau-ba-quan-2",
+        "https://www.foody.vn/ho-chi-minh/xoi-cua-kim-thu-thao-dien",
+        "https://shopeefood.vn/ho-chi-minh/nem-nuong-di-hong-duong-so-38",
+        "https://www.foody.vn/ho-chi-minh/nem-nuong-di-hong-duong-so-38",
+        "https://www.foody.vn/ho-chi-minh/banh-loc-my-chanh",
+        "https://www.foody.vn/ho-chi-minh/man-moi-thao-dien",
+        "https://mia.vn/cam-nang-du-lich/an-gi-o-thao-dien-17028",
+        "https://www.greensm.com/vn-vi/news/quan-an-thao-dien",
+        "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/du-yen",
+        "https://vinwonders.com/en/wonderpedia/news/vegetarian-restaurants-in-ho-chi-minh-city/",
+        "https://www.openstreetmap.org/node/12412162635",
+        "https://www.foody.vn/ho-chi-minh/hum-vegetarian-garden-restaurant",
+        "https://www.greensm.com/vn-vi/news/hum-vegetarian-quan-2",
+        "https://www.openstreetmap.org/node/7059458285",
+        "https://www.foody.vn/ho-chi-minh/bep-chi-ba-com-ga-hai-nam",
+        "https://www.foody.vn/ho-chi-minh/bun-rieu-canh-bun-so-1-le-van-mien",
+        "https://www.foody.vn/ho-chi-minh/memory-lane-thao-dien",
+        "https://www.foody.vn/ho-chi-minh/can-tin-gau-ngo-quang-huy",
+        "https://shopeefood.vn/ho-chi-minh/can-tin-gau-ngo-quang-huy",
+        "https://www.foody.vn/ho-chi-minh/xoi-ga-gia-hoi",
+        "https://www.foody.vn/ho-chi-minh/ngoc-linh-quan-dac-san-de-ninh-binh",
+        "https://www.foody.vn/ho-chi-minh/the-snap-cafe-ca-phe-nha-hang-32-tran-ngoc-dien",
+        "https://www.greensm.com/vn-vi/news/an-sang-quan-2",
+        "https://www.greensm.com/vn-vi/news/nha-hang-quan-2",
+        "https://shopeefood.vn/ho-chi-minh/chao-ca-vincom-mega-mall-thao-dien",
+        "https://www.foody.vn/ho-chi-minh/trong-com-chao-ca-com-viet-cha-ca-la-vong-vincom-mega-mall",
+        "https://www.foody.vn/ho-chi-minh/noodles-rice-vincom-thao-dien",
+        "https://shopeefood.vn/ho-chi-minh/banh-mi-sai-gon-thao-dien",
+        "https://www.foody.vn/ho-chi-minh/banh-mi-sai-gon-thao-dien",
+        "https://www.foody.vn/ho-chi-minh/pho-com-tam-36",
+        "https://shopeefood.vn/ho-chi-minh/banh-trang-tron-123-quoc-huong",
+        "https://www.foody.vn/ho-chi-minh/bun-bo-hue-ngu-binh-quoc-huong",
+        "https://www.foody.vn/ho-chi-minh/cafe-hue-cuisine-bun-bo-hue-ca-phe-quoc-huong",
+        "https://www.foody.vn/ho-chi-minh/com-tam-dem-nguyen-van-huong",
+        "https://www.foody.vn/ho-chi-minh/bep-vo-kitchen-cafe-restauran/album-anh",
+        "https://www.tripadvisor.com/Restaurant_Review-g293925-d12670349-Reviews-Bep_Vo-Ho_Chi_Minh_City.html"
+      ],
+      "importStatus": "imported 2026-12-02 (25 venues)",
+      "validation": {
+        "at": "2026-12-02",
+        "accepted": 25,
+        "rejected": 0,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-TDFOOD-003.md"
+      },
+      "updatedAt": "2026-12-02",
+      "notes": "PO request 2026-12-02 round 3 (target 40+ more in the Thảo Điền box; 86 before this batch). Dry run only; not applied. 25 accepted, all pins inside the approved box (19 street-level: 13 geocoder + 6 OSM-way; 6 exact: 3 geocoder + 3 OSM POI nodes). Stopped short of 40 at the session's web-search limit."
     }
   ]
 }

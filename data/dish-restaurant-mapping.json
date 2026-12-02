@@ -10912,6 +10912,398 @@
       "lastVerified": "2026-12-01"
     },
     {
+      "dishId": "banh-xeo-nam-bo",
+      "restaurantId": "banh-xeo-co-ba-mien-tay-duong-54-2-duong-so-54",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Bánh Xèo Cô Ba Miền Tây - Đường 54” at 2 Đường 54, P. Thảo Điền — Mekong-delta (miền Tây) bánh xèo in the venue's name, afternoon–late service.",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-xeo-co-ba-mien-tay-duong-54"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "bo-kho-cau-ba-quan-2-2-duong-so-54",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Bò Kho Cậu Ba - Quận 2” at 02 Đường Số 54, P. Thảo Điền — bò kho in the venue's name (beef dishes, morning and lunch service).",
+        "url": "https://www.foody.vn/ho-chi-minh/bo-kho-cau-ba-quan-2"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "xoi-man",
+      "restaurantId": "xoi-cua-kim-thu-thao-dien-3b-duong-so-54",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Xôi Cua Kim Thư - Thảo Điền” at 3B Đường Số 54, P. Thảo Điền — savoury crab-topped sticky rice (xôi cua) in the venue's name.",
+        "url": "https://www.foody.vn/ho-chi-minh/xoi-cua-kim-thu-thao-dien"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "nem-nuong-ninh-hoa",
+      "restaurantId": "nem-nuong-di-hong-duong-so-38-5-7-duong-so-38",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Nem Nướng Dì Hồng - Đường Số 38” at 5-7 Đường Số 38, P. Thảo Điền sells nem nướng sets (8–60 pieces) with herbs, green mango, rice paper and peanut dipping sauce; a one-person nem set is listed at 85.000đ. Regional style not confirmed.",
+        "url": "https://shopeefood.vn/ho-chi-minh/nem-nuong-di-hong-duong-so-38"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "banh-bot-loc-hue",
+      "restaurantId": "banh-loc-my-chanh-31-duong-so-47",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn street-food listing “Bánh Lọc Mỹ Chánh” at 31 Đường Số 47, P. Thảo Điền — bánh lọc stall (listed average 2.000–5.000đ per person); Mỹ Chánh is a Quảng Trị bánh lọc place-name. Regional style not confirmed.",
+        "url": "https://www.foody.vn/ho-chi-minh/banh-loc-my-chanh"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "bun-thit-nuong",
+      "restaurantId": "man-moi-thao-dien-32-duong-so-11",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Mặn Mòi - Thảo Điền” at 32 Đường Số 11, P. Thảo Điền (Vietnamese garden restaurant): a reviewer describes ordering bún thịt nướng chả giò.",
+        "url": "https://www.foody.vn/ho-chi-minh/man-moi-thao-dien"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "banh-xeo-chay",
+      "restaurantId": "du-yen-nha-hang-chay-26b-duong-so-10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "VinWonders vegetarian guide places Du Yên Vegetarian in Thảo Điền and names vegetarian Vietnamese pancake (bánh xèo chay) among its popular dishes.",
+        "url": "https://vinwonders.com/en/wonderpedia/news/vegetarian-restaurants-in-ho-chi-minh-city/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pho-chay",
+      "restaurantId": "du-yen-nha-hang-chay-26b-duong-so-10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same guide names vegetarian phở among Du Yên's popular dishes.",
+        "url": "https://vinwonders.com/en/wonderpedia/news/vegetarian-restaurants-in-ho-chi-minh-city/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "lau-nam-chay",
+      "restaurantId": "hum-vegetarian-garden-restaurant-32-duong-d10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Hum Vegetarian - Garden & Restaurant” at 32 Đường D10, P. Thảo Điền: a reviewer lists Lẩu Nấm (vegetarian mushroom hotpot) among favourite dishes.",
+        "url": "https://www.foody.vn/ho-chi-minh/hum-vegetarian-garden-restaurant"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "goi-cuon-chay",
+      "restaurantId": "hum-vegetarian-garden-restaurant-32-duong-d10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Xanh SM guide to Hum Vegetarian Thảo Điền (32 Đường số 10) names gỏi cuốn chay among its signature dishes.",
+        "url": "https://www.greensm.com/vn-vi/news/hum-vegetarian-quan-2"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "bo-kho",
+      "restaurantId": "bep-chi-ba-com-ga-hai-nam-23b-le-van-mien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Bếp Chị Ba - Cơm Gà Hải Nam” at 23B Lê Văn Miến, P. Thảo Điền: a reviewer notes that in the mornings it sells bánh mì chảo, bún mọc and bò kho.",
+        "url": "https://www.foody.vn/ho-chi-minh/bep-chi-ba-com-ga-hai-nam/binh-luan"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "bun-rieu-cua",
+      "restaurantId": "bun-rieu-canh-bun-so-1-le-van-mien-1-le-van-mien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Bún Riêu & Canh Bún Số 1 - Lê Văn Miến” at 1 Lê Văn Miến, P. Thảo Điền — bún riêu in the venue's name (06:00–21:00 noodle shop).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-rieu-canh-bun-so-1-le-van-mien"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "banh-mi-sai-gon",
+      "restaurantId": "memory-lane-thao-dien-25-le-van-mien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Memory Lane - Thảo Điền” at 25 Lê Văn Miến, P. Thảo Điền lists bánh mì, bún, cơm văn phòng among its dishes (15.000–50.000đ per person). Regional style not confirmed.",
+        "url": "https://www.foody.vn/ho-chi-minh/memory-lane-thao-dien"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "banh-mi-sai-gon",
+      "restaurantId": "can-tin-gau-ngo-quang-huy-44-ngo-quang-huy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Căn Tin Gấu - Ngô Quang Huy” (44 Ngô Quang Huy, P. Thảo Điền; Vietnamese and Western food per foody) has a bánh mì section. Regional style not confirmed.",
+        "url": "https://shopeefood.vn/ho-chi-minh/can-tin-gau-ngo-quang-huy"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "bun-rieu-cua",
+      "restaurantId": "can-tin-gau-ngo-quang-huy-44-ngo-quang-huy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same ShopeeFood menu lists Bún Riêu Cua Ốc (crab bún riêu with snails) at 80.000đ.",
+        "url": "https://shopeefood.vn/ho-chi-minh/can-tin-gau-ngo-quang-huy"
+      },
+      "priceVnd": {
+        "min": 80000,
+        "max": 80000
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "xoi-man",
+      "restaurantId": "xoi-ga-gia-hoi-41-xuan-thuy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn street-food listing “Xôi Gà Gia Hội” at 41 Xuân Thủy, P. Thảo Điền — savoury chicken sticky rice (xôi gà) in the venue's name, 07:00–21:00.",
+        "url": "https://www.foody.vn/ho-chi-minh/xoi-ga-gia-hoi"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "de-nui-ninh-binh",
+      "restaurantId": "ngoc-linh-quan-dac-san-de-ninh-binh-47-1-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Ngọc Linh Quán - Đặc Sản Dê Ninh Bình” at 47/1 Quốc Hương, P. Thảo Điền — northern quán nhậu specialising in Ninh Bình goat (dish in the venue's name); a reviewer notes the goat meat has no gamey smell.",
+        "url": "https://www.foody.vn/ho-chi-minh/ngoc-linh-quan-dac-san-de-ninh-binh"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "bun-bo-hue",
+      "restaurantId": "the-snap-cafe-ca-phe-nha-hang-32-tran-ngoc-dien-32-tran-ngoc-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Xanh SM breakfast guide (Quận 2) lists The SNAP Cafe in Thảo Điền serving breakfast dishes including bánh mì kẹp thịt and bún bò. Regional style not confirmed.",
+        "url": "https://www.greensm.com/vn-vi/news/an-sang-quan-2"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "goi-cuon",
+      "restaurantId": "am-thuc-que-nha-thao-dien-169-nguyen-van-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Xanh SM guide “15+ quán ăn Thảo Điền” lists Ẩm Thực Quê Nhà (CN Thảo Điền, 169 Nguyễn Văn Hưởng) with a menu of rustic dishes such as gỏi cuốn, cá kho tộ and lẩu mắm.",
+        "url": "https://www.greensm.com/vn-vi/news/quan-an-thao-dien"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "ca-kho-to",
+      "restaurantId": "am-thuc-que-nha-thao-dien-169-nguyen-van-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same guide names cá kho tộ on its menu.",
+        "url": "https://www.greensm.com/vn-vi/news/quan-an-thao-dien"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "lau-mam",
+      "restaurantId": "am-thuc-que-nha-thao-dien-169-nguyen-van-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same guide names lẩu mắm on its menu.",
+        "url": "https://www.greensm.com/vn-vi/news/quan-an-thao-dien"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "cha-ca-la-vong",
+      "restaurantId": "trong-com-chao-ca-com-viet-cha-ca-la-vong-vincom-mega-mall-161-vo-nguyen-giap",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn/ShopeeFood listing “Trống Cơm Chảo Cá - Cơm Việt & Chả Cá Lã Vọng” on the 5th floor of Vincom Mega Mall Thảo Điền — chả cá Lã Vọng in the venue's name; a reviewer ordered the Chả Cá Lã Vọng.",
+        "url": "https://www.foody.vn/ho-chi-minh/trong-com-chao-ca-com-viet-cha-ca-la-vong-vincom-mega-mall"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "mi-van-than",
+      "restaurantId": "noodles-rice-vincom-mega-mall-thao-dien-161-vo-nguyen-giap",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Noodles & Rice - Vincom Mega Mall Thảo Điền” (food-court counter) lists mì hoành thánh (wonton noodle soup); a reviewer reports a wonton noodle bowl.",
+        "url": "https://www.foody.vn/ho-chi-minh/noodles-rice-vincom-thao-dien"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "banh-mi-sai-gon",
+      "restaurantId": "banh-mi-sai-gon-thao-dien-30-duong-so-10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Bánh Mì Sài Gòn - Thảo Điền” (30 Đường Số 10, P. Thảo Điền) lists bánh mì thịt chả, gà xé, pâté xíu mại, thịt xíu, pâté 2 trứng and cá hầm at 30.000–40.000đ per sandwich.",
+        "url": "https://shopeefood.vn/ho-chi-minh/banh-mi-sai-gon-thao-dien"
+      },
+      "priceVnd": {
+        "min": 30000,
+        "max": 40000
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "banh-mi-chay",
+      "restaurantId": "banh-mi-sai-gon-thao-dien-30-duong-so-10",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same ShopeeFood menu lists a vegetarian (chay) bánh mì.",
+        "url": "https://shopeefood.vn/ho-chi-minh/banh-mi-sai-gon-thao-dien"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pho-sai-gon",
+      "restaurantId": "pho-com-tam-36-36-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Phở & Cơm Tấm 36” at 36 Quốc Hương, P. Thảo Điền — phở in the venue's name (Vietnamese eatery, 25.000–35.000đ per person). Regional style not confirmed.",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-com-tam-36"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "com-tam-sai-gon",
+      "restaurantId": "pho-com-tam-36-36-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same foody.vn listing — cơm tấm in the venue's name.",
+        "url": "https://www.foody.vn/ho-chi-minh/pho-com-tam-36"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "banh-trang-tron",
+      "restaurantId": "banh-trang-tron-123-quoc-huong-123-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "ShopeeFood listing “Bánh Tráng Trộn 123 - Quốc Hương” at 123 Quốc Hương, P. Thảo Điền — bánh tráng trộn in the venue's name.",
+        "url": "https://shopeefood.vn/ho-chi-minh/banh-trang-tron-123-quoc-huong"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "bun-bo-hue",
+      "restaurantId": "bun-bo-hue-ngu-binh-quoc-huong-16-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Bún Bò Huế Ngự Bình - Quốc Hương” at 16 Quốc Hương, P. Thảo Điền — bún bò Huế in the venue's name (08:00–22:00, delivery and takeaway).",
+        "url": "https://www.foody.vn/ho-chi-minh/bun-bo-hue-ngu-binh-quoc-huong"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "bun-bo-hue",
+      "restaurantId": "cafe-hue-cuisine-bun-bo-hue-ca-phe-quoc-huong-76-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Cafe & Huế Cuisine - Bún Bò Huế & Cà Phê - Quốc Hương” at 76 Quốc Hương, P. Thảo Điền — café that serves bún bò Huế (dish in the venue's name; 30.000–80.000đ per person).",
+        "url": "https://www.foody.vn/ho-chi-minh/cafe-hue-cuisine-bun-bo-hue-ca-phe-quoc-huong"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "com-tam-sai-gon",
+      "restaurantId": "com-tam-dem-nguyen-van-huong-245-nguyen-van-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "foody.vn listing “Cơm Tấm Đêm - Nguyễn Văn Hưởng” at 245 Nguyễn Văn Hưởng, P. Thảo Điền — roadside cơm tấm stall; a reviewer praises the broken rice, marinated pork chop and fish sauce.",
+        "url": "https://www.foody.vn/ho-chi-minh/com-tam-dem-nguyen-van-huong"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "banh-mi-chay",
+      "restaurantId": "bep-vo-kitchen-cafe-restaurant-90-quoc-huong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Tripadvisor page for Bep Vo (90 Quốc Hương, Thảo Điền; a Quy Nhơn family kitchen serving Vietnamese food): a reviewer writes that the veggie baguettes (bánh mì chay) are excellent.",
+        "url": "https://www.tripadvisor.com/Restaurant_Review-g293925-d12670349-Reviews-Bep_Vo-Ho_Chi_Minh_City.html"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "banh-mi-que-hai-phong",
       "restaurantId": "banh-mi-que-pate-gia-truyen-quan-mau-hai-phong-154-duong-so-2",
       "status": "source-listed",
