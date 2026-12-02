@@ -181,11 +181,13 @@ const kindOf = (d: { category: string; dishType: string }): MapKind => (d.catego
 /** D176/D178: Food / Coffee & tea / Beer switch for the Food Map (icons, with names for screen readers and on hover). */
 function KindToggle({ kind, onChange }: { kind: MapKind; onChange: (k: MapKind) => void }) {
   const { locale } = useT();
+  // D179: a country with no beer in its catalogue (Malaysia) shows no Beer icon.
+  const hasBeer = useFoodData().dishes.some((d) => d.dishType === "beer");
   const opts = [
     { id: "food" as const, Icon: Utensils, label: locale === "vi" ? "Món ăn" : "Food" },
     { id: "coffee" as const, Icon: Coffee, label: locale === "vi" ? "Cà phê & trà" : "Coffee & tea" },
     { id: "beer" as const, Icon: Beer, label: locale === "vi" ? "Bia" : "Beer" },
-  ];
+  ].filter((o) => o.id !== "beer" || hasBeer);
   return (
     <div className="pointer-events-auto inline-flex shrink-0 rounded-full border border-line bg-paper p-0.5 shadow-sm" role="radiogroup" aria-label={locale === "vi" ? "Hiển thị" : "Show"} data-testid="map-kind">
       {opts.map(({ id, Icon, label }) => (
