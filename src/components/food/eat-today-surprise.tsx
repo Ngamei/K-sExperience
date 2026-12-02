@@ -54,7 +54,9 @@ export function EatTodaySurprise() {
   const center = (k: number, smooth: boolean) => {
     const el = track.current, c = cards.current[k];
     if (!el || !c) return;
-    el.scrollTo({ left: c.offsetLeft - (el.clientWidth - c.clientWidth) / 2, behavior: smooth ? "smooth" : "instant" });
+    // D172: phones line the card up on the left (only the next card peeks on the right); computers centre it.
+    const phone = window.matchMedia("(max-width: 639px)").matches;
+    el.scrollTo({ left: phone ? c.offsetLeft - 16 : c.offsetLeft - (el.clientWidth - c.clientWidth) / 2, behavior: smooth ? "smooth" : "instant" });
   };
   const recenter = (k: number) => {
     if (!n || (k >= n && k < 2 * n)) return;
@@ -107,7 +109,7 @@ export function EatTodaySurprise() {
         <div className="relative mx-auto mt-5 max-w-5xl">
           <div
             ref={track}
-            className="no-scrollbar flex snap-x snap-mandatory gap-0 overflow-x-auto px-[9%] py-4 sm:px-[calc(50%-17rem)]"
+            className="no-scrollbar flex snap-x snap-mandatory gap-3 overflow-x-auto scroll-pl-4 px-4 py-4 sm:gap-0 sm:scroll-pl-0 sm:px-[calc(50%-17rem)]"
             tabIndex={0}
             aria-label={L("swipe")}
             onKeyDown={(e) => { if (e.key === "ArrowRight") { e.preventDefault(); go(active + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); go(active - 1); } }}
@@ -144,12 +146,12 @@ function SurpriseCard({ dish, slide, index, total, active, places, ref, L }: {
   const photo = dish.photos[0];
   return (
     <article ref={ref} data-slide={slide} data-index={index} aria-roledescription="slide" aria-label={`${index + 1} / ${total}: ${dish.nameVi}`}
-      className={cn("relative -mx-[3%] w-[82%] shrink-0 sm:-mx-8 snap-center overflow-hidden rounded-3xl border border-line/80 bg-paper text-left transition-[transform,box-shadow] duration-300 sm:w-[34rem]",
+      className={cn("relative w-[calc(100%-3rem)] shrink-0 snap-start overflow-hidden sm:-mx-8 sm:snap-center rounded-3xl border border-line/80 bg-paper text-left transition-[transform,box-shadow] duration-300 sm:w-[34rem]",
         // D161: the middle card is the big one with a deep shadow; the side cards are smaller and dimmed.
-        active ? "z-10 scale-100 shadow-[0_28px_60px_-22px_rgba(20,30,25,.55)]" : "scale-[.72] shadow-none")}
+        active ? "z-10 scale-100 shadow-[0_28px_60px_-22px_rgba(20,30,25,.55)]" : "origin-left scale-[.9] shadow-none sm:origin-center sm:scale-[.72]")}
       data-testid="eat-surprise-card" data-dish-id={dish.id} data-category={dish.category} data-active={active ? "1" : undefined}>
       {!active && <span className="pointer-events-none absolute inset-0 z-10 bg-gradient-to-b from-charcoal/50 to-charcoal/70 transition-opacity" aria-hidden data-testid="eat-surprise-dim" />}
-      <div className="relative aspect-[16/9] w-full bg-ivory-deep">
+      <div className="relative aspect-[4/3] w-full bg-ivory-deep sm:aspect-[16/9]">
         {/* eslint-disable-next-line @next/next/no-img-element -- licensed Commons photo; static export */}
         {photo && !failed ? <img src={sized(photo.url, 960)} alt={`${dish.nameVi} — ${dish.nameEn}`} className="size-full object-cover" loading="lazy" onError={() => setFailed(true)} />
           : <span className="grid size-full place-items-center"><DishArt type={dish.dishType} category={dish.category} size={140} /></span>}
