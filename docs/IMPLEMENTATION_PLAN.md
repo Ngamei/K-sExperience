@@ -108,3 +108,13 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
 - [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview
+
+## Booking & promotion — step 4: Promotion (D190, branch `claude/promotion-balance`, migration 0033)
+- [x] DB: settings (all prices + K's bank NULL, off), append-only ledger (never below 0, idempotent refs), top-ups with `KSAD XXXXX` references (admin credits), campaigns (per booking ★ / per tap, placements, area, daily cap, offer, auto-stop), weekly slots (capacity per area/week), events (view/tap dedupe), `get_sponsored`, `record_ad_tap`, booking-charge seam — 42 `AD:` checks in `npm run test:db`
+- [x] Owner tab `/partner/promotion/?id=` (tabs with the page editor): balance, top-up chips + local VietQR, history, campaign, 7-day stats, weekly grid, trust rules; "coming soon" while off; sample note
+- [x] Admin → Promotion: settings, top-ups to credit, ledger + adjustments, campaigns with pause/resume
+- [x] Sponsored card in Nearby (food) and the experience category lists; "Why am I seeing this?" + report
+- [x] Tests: unit (VietQR payload/CRC, QR encoder round trip, insertion rule), e2e-auth (owner tab on `sample-pilates-studio`, public label, off → none)
+- [ ] **Needs PO:** prices, K's company bank account, VAT invoicing for top-ups, unused-balance refund terms, per-booking attribution rule, auto-credit provider (rule 8)
+- [ ] Wire the seam after D189 merges: confirmed booking → `promotion_charge_booking`, no-show → `promotion_refund_booking` (orchestrator)
+- [ ] Later: map pins for ads; "Gợi ý tuần này" block outside the list top slot

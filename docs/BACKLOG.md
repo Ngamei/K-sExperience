@@ -246,3 +246,14 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | S6-05 | CC + GPT | Photos: reviewed replacement import for Thịt kho trứng and Bánh flan; Ốc Sài Gòn photo; lunch-shortlist dishes first | ⬜ needs the reviewed photo package in `research-exchange/inbox/` |
 | S6-06 | CC | Shopping status: hub feed (`coming-soon`) and app (open) derived from one release state | ✅ `releaseState()` in the registry feeds Settings badges and `/hub/snapshot.json` (schema /2): Shopping, Coffee, Spa, Bars, Nail & beauty, Sport → `pilot`, Food → `live` (D116) |
 | S6-07 | CX | Hosted account + Partner checks (S5-B3/B4) before widening access | ⬜ needs QA environment (S5-B1) |
+
+## Booking & promotion — Promotion (D190, build-order step 4)
+
+| ID | Owner | Item | Status |
+| --- | --- | --- | --- |
+| PROMO-01 | CC | Prepaid balance, VietQR top-up (admin credits), campaigns, weekly slots, sponsored slot, owner tab + Admin section (migration 0033) | ✅ built on `claude/promotion-balance`; tests in `docs/QA_REPORT.md` |
+| PROMO-02 | PO | Real prices (per booking, per tap, weekly slot), top-up chips, K's company bank account → Admin → Promotion → Settings, then switch on | ⬜ needs PO |
+| PROMO-03 | PO | VAT invoices for top-ups; terms for unused balance; whether a per-booking charge needs the booking to come from the ad | ⬜ needs PO |
+| PROMO-04 | Orchestrator | Wire `promotion_charge_booking` / `promotion_refund_booking` into the D189 booking confirm / no-show functions | ⬜ after D189 merges |
+| PROMO-05 | PO | Automatic top-up credit from a bank-notification service (payOS / SePay / Casso) — paid/external service (rule 8) | ⬜ needs PO |
+| PROMO-06 | CC | Map pins for ads ("later" on the B4 board); a "Gợi ý tuần này" block beyond the list's top slot | ⬜ later |
