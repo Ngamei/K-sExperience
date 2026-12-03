@@ -34,6 +34,7 @@ Legend: ✅ Implemented & verified · 🟡 Implemented but unverified · 🟠 Pa
 | Admin CMS (overview, review, dishes, establishments, evidence, photos, import, audit) | 🟠 | Sprint 3: editors + validation + review e2e-tested in local mode; Supabase auth/persistence implemented and DB-tested locally, **not verified against a live project** (not provisioned) |
 | PWA manifest + service worker | 🟡 | SW active during e2e; offline mode not tested |
 | Offline static preview | ✅ | e2e run against static export |
+| Photos for every business type (D195): editor banner "Change photo", shared gallery (≤6, cover, reorder, remove), public cover + gallery after Publish, Admin remove-update covers photos | ✅ | `tests/unit/partner-photos.test.ts`; `e2e-auth/partner-portal.spec.ts` "Photos for every business type (D195)" desktop + mobile |
 | Booking requests + pay at the studio (D189): customer sheet on the Pilates week grid, My bookings, studio Bookings tab, settings, attendance → Passport | 🟡 | `test:db` 54 `B:` checks (RLS, every transition, capacity, cutoff/horizon, sample rule, expiry, stamp); unit `booking-slots`; auth e2e `bookings.spec.ts` confirm + suggest paths (desktop + mobile) against the mock. Not yet verified on the live Supabase project; email/Zalo alerts need PO |
 
 ## Data
