@@ -1140,6 +1140,44 @@ insert into results select 'X: the test owner reads their sample and nothing els
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
 insert into results select 'X: another signed-in user cannot read it', count(*) = 0 from restaurants where id like 'sample-%';
 reset role;
+-- 0034 D191: Q&A (suggested + own questions) goes through the same draft → publish flow
+insert into results select 'Q: content accepts suggested and own questions, answered or not yet',
+  partner_content_valid('{"qa":[{"key":"beginners","a":"Có, lớp nhóm nhỏ có huấn luyện viên kèm."},{"key":"parking"},{"q":"Có phòng tắm không?","a":"Có."}]}'::jsonb);
+insert into results select 'Q: both/neither, short/long text, unknown fields, bad keys, duplicates and too many refused',
+  not partner_content_valid('{"qa":[{"key":"parking","q":"Có chỗ gửi xe không?"}]}'::jsonb)
+  and not partner_content_valid('{"qa":[{"a":"Có."}]}'::jsonb)
+  and not partner_content_valid('{"qa":[{"q":"Hả?"}]}'::jsonb)
+  and not partner_content_valid(jsonb_build_object('qa', jsonb_build_array(jsonb_build_object('key', 'parking', 'a', repeat('x', 1001)))))
+  and not partner_content_valid('{"qa":[{"key":"parking","a":"   "}]}'::jsonb)
+  and not partner_content_valid('{"qa":[{"key":"Bad Key!"}]}'::jsonb)
+  and not partner_content_valid('{"qa":[{"key":null,"q":"Có phòng tắm không?"}]}'::jsonb)
+  and not partner_content_valid('{"qa":[{"key":"parking","secret":"x"}]}'::jsonb)
+  and not partner_content_valid('{"qa":[{"key":"parking"},{"key":"parking"}]}'::jsonb)
+  and not partner_content_valid(jsonb_build_object('qa', (select jsonb_agg(jsonb_build_object('q', 'Câu hỏi số ' || i || '?')) from generate_series(1, 9) i)))
+  and not partner_content_valid(jsonb_build_object('qa', (select jsonb_agg(jsonb_build_object('key', 'k' || i || 'x')) from generate_series(1, 21) i)))
+  and not partner_content_valid('{"qa":{"key":"parking"}}'::jsonb);
+insert into results select 'Q: eight own questions and twenty long answers fit',
+  partner_content_valid(jsonb_build_object('qa', (select jsonb_agg(case when i <= 8 then jsonb_build_object('q', 'Câu hỏi riêng số ' || i || '?', 'a', repeat('Trả lời ', 125))
+    else jsonb_build_object('key', 'k' || i || 'x', 'a', repeat('Trả lời ', 125)) end) from generate_series(1, 20) i)));
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+insert into partner_drafts (establishment_id, content) values ('sample-pilates-studio', '{"hours":{"mon":[["07:00","20:00"]]},"qa":[{"key":"beginners","a":"Có, mọi lớp đều có người mới."},{"key":"parking"}]}')
+  on conflict (establishment_id) do update set content = excluded.content;
+do $$ begin
+  begin update partner_drafts set content = '{"qa":[{"key":"parking","q":"Có chỗ gửi xe không?"}]}' where establishment_id = 'sample-pilates-studio';
+    insert into results values ('Q: an invalid Q&A draft is refused', false);
+  exception when others then insert into results values ('Q: an invalid Q&A draft is refused', sqlerrm like '%check%'); end;
+end $$;
+select publish_partner_page('sample-pilates-studio');
+insert into results select 'Q: the owner publishes Q&A; the publication keeps it (unanswered stays unanswered)',
+  content->'qa' = '[{"key":"beginners","a":"Có, mọi lớp đều có người mới."},{"key":"parking"}]'::jsonb from partner_publications where establishment_id = 'sample-pilates-studio';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
+do $$ begin
+  begin insert into partner_drafts (establishment_id, content) values ('sample-pilates-studio', '{"qa":[{"key":"parking","a":"Không."}]}');
+    insert into results values ('Q: a non-partner cannot write Q&A', false);
+  exception when others then insert into results values ('Q: a non-partner cannot write Q&A', true); end;
+end $$;
+reset role;
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;
