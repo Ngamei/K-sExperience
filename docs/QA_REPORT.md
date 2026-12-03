@@ -21,6 +21,7 @@ CI `e2e (main)` [desktop] failed intermittently on `passport.spec.ts:58` (press 
 | `npm run intake -- research-exchange/inbox/CC-SHOP-004.json` | first dry run 17/28 accepted; manual review found LIBÉ 52 Nguyễn Trãi geocoded `exact` in former Quận 5 (source: Phường Bến Thành) → Quận 1 Nguyễn Trãi / Phan Chu Trinh shops pinned to OSM street ways, LIBÉ Lý Tự Trọng to The New Playground node; 5 withheld → 23/23 accepted; apply: 23 venues, 23 offerings |
 | README step 6 generators | seed.sql shopping 11 items / 38 establishments / 42 offerings; export 1146 establishments, 1221 offerings |
 | `npm run qa` | exit 0 — 408 unit/integration · e2e 229 ✓ (3 skipped) · e2e-auth 88 ✓ · e2e-modules 74 ✓ |
+| `npm run qa` after merging `main` @ `2e56d07` | exit 0 — 408 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 88 ✓ · e2e-modules 74 ✓ |
 
 Known issue: intake accepts a geocoder `exact` pin without comparing its ward to the ward the source names (caught manually here) — proposed check in AGENT_HANDOVER.
 
