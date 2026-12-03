@@ -44,6 +44,16 @@ No SQL changed (0030/0034 already allow `photos` for every type), so `test:db` w
 | 4 | Existing Pilates photo test (D184) and test business (D187) | ✅ unchanged behaviour (shared gallery, `pilates-*` test ids kept) |
 
 Evidence: screenshots of the editor and the published sample page (desktop + mobile) taken during test 3. Known issue: removed / unpublished photo files stay in the public bucket (unlinked) — PARTNER-19 follow-up.
+## Book on K's counts as the booking method — D198, migration 0037 (2026-12-03, branch `claude/book-on-ks-publish`, `main` @ `1cf087d` merged in)
+
+| # | Command / check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS 3) | ✅ ALL DB TESTS PASSED (358 checks), incl. 6 new `K:` — `ks_booking` boolean only; ks_booking + weekly times needs no link; refused without a link and without ks_booking, for by-appointment, with no times, for packages; publish refused without either; publish succeeds with ks_booking + slots and no link; publish creates `booking_settings` (request, spots = max people); republish keeps the owner's "off" |
+| 2 | `npm run qa` | ✅ exit 0 — typecheck, lint, unit 430 passed (55 files), build, e2e 231 passed (3 skipped), auth e2e 104 passed, modules e2e 74 passed |
+| 3 | auth e2e `bookings.spec.ts` "D198" (desktop + mobile) | ✅ seeded class without link blocks publish → toggle on → package without link still blocks (removed) → new class has the toggle on, needs times → Publish without any link → Bookings tab shows the new class in Request mode with 4 places → customer sees K's time buttons and no outside link, opens the booking sheet |
+
+Known: a Pilates **package** still needs a booking link (it cannot be booked on K's) — open point for the PO.
+
 ## KEX-SEC-01 Admin role race — D194 (2026-12-03, branch `claude/admin-role-race`, `main` @ `9efca1c` merged in)
 
 | # | Check | Result |

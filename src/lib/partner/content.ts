@@ -56,6 +56,8 @@ export const PartnerOfferSchema = z.object({
   equipment: z.string().trim().min(1).max(40).optional(),
   slots: z.array(z.string().regex(SLOT_RE)).max(50).optional(),
   by_appointment: z.boolean().optional(),
+  // D198 · "customers book on K's" (D189 booking requests): with weekly times it counts as the booking method
+  ks_booking: z.boolean().optional(),
   sessions: z.number().int().min(0).max(200).optional(),
   valid_months: z.number().int().min(1).max(24).optional(),
   covers: z.string().max(120).optional(),
@@ -122,13 +124,16 @@ export interface BaseListing { address?: string | null; hasHours: boolean; sport
 /** D184: a class has a time when it has weekly slots, is by appointment, or (older pages) a schedule text. */
 export const hasSchedule = (o: PartnerOffer) => Boolean(o.slots?.length || o.by_appointment || o.schedule?.trim());
 
+/** D198: a trial / class with weekly times whose customers book on K's (no outside link needed). */
+export const booksOnKs = (o: PartnerOffer) => Boolean((o.kind === "trial" || o.kind === "class") && o.ks_booking && !o.by_appointment && o.slots?.length);
+
 /** D184: what is still missing on one Pilates trial / class / package (shown on that row in the editor). */
 export function offerMissing(o: PartnerOffer, c: PartnerContent, base: BaseListing): MissingItem[] {
   const out: MissingItem[] = [];
   if (!["trial", "class", "package"].includes(o.kind)) return out;
   if (base.pilates && o.kind !== "package" && !o.format?.trim()) out.push("offer_format");
   if (o.kind !== "package" || !base.pilates) { if (!hasSchedule(o)) out.push("offer_schedule"); }
-  if (!(o.booking_url?.trim() || c.booking_url?.trim())) out.push("offer_booking");
+  if (!(o.booking_url?.trim() || c.booking_url?.trim() || booksOnKs(o))) out.push("offer_booking");
   return out;
 }
 
