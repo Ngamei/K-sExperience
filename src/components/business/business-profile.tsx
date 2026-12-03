@@ -30,6 +30,7 @@ import { applyPartnerOverlay, useManagesListing, usePageFlags, usePartnerDraftOv
 import { fill, partnerDict } from "@/lib/i18n/partner-dict";
 import { priceText, type PartnerOffer } from "@/lib/partner/content";
 import { PartnerPhoto } from "@/components/partner/partner-photo";
+import { isTestBusiness } from "@/lib/partner/api";
 import { PilatesClasses, PilatesMedia, PilatesStudioFacts } from "./pilates-public";
 
 const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
@@ -203,11 +204,13 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
   const { locale } = useT();
   const s = businessDict(locale);
   // D99: the business's own published update (Partner Portal), overlaid and labelled separately. Never on samples.
-  const published = usePartnerPublication(researched.isSample ? null : researched.id);
+  // D187: K's labelled test businesses ("sample-…") show their owner's update; other samples never do.
+  const overlayId = researched.isSample && !isTestBusiness(researched.id) ? null : researched.id;
+  const published = usePartnerPublication(overlayId);
   // D101: view-only for everyone. Owners only get one-time notices and, from the editor, a preview of their draft.
   const { user } = useAuth();
   const flags = usePageFlags();
-  const manages = useManagesListing(researched.isSample ? null : researched.id, Boolean(user));
+  const manages = useManagesListing(overlayId, Boolean(user));
   const draft = usePartnerDraftOverlay(flags.preview && manages ? researched.id : null);
   const previewing = flags.preview && manages;
   const overlay = previewing ? draft : published;
