@@ -1,5 +1,13 @@
 # QA report
 
+## KEX-SEC-01 Admin role race — D194 (2026-12-03, branch `claude/admin-role-race`, `main` @ `9efca1c` merged in)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `e2e-auth/access-control.spec.ts` "KEX-SEC-01 (D194)" on the **old** code (role lookups held 3 s, sign-out while pending) | ❌ as expected: after the stale "admin" answer the Admin Portal opened for the signed-out visitor (`admin-locked` gone) — desktop + mobile |
+| 2 | Same test with the fix | ✅ desktop + mobile; whole `access-control.spec.ts` 20/20 |
+| 3 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **414** unit/integration · build · e2e **231** + 3 skipped · auth e2e **94** · modules e2e **74** |
+
 ## D192 / KEX-QA-04 ward check + two pin fixes (2026-12-03, branch `claude/shop-ward-check`, `main` @ `9efca1c` merged in)
 
 | Check | Result |
