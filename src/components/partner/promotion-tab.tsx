@@ -217,7 +217,6 @@ function History({ id }: { id: string }) {
 }
 
 function CampaignCard({ id, st, area }: { id: string; st: PromotionSettings; area: string }) {
-  const p = usePromotionStrings();
   const sb = getSupabase()!;
   const camp = useQuery({ queryKey: ["promo-campaign", id], queryFn: () => campaigns(sb, id) });
   const pub = useQuery({ queryKey: ["partner-pub", id], queryFn: () => getPublication(sb, id) });
