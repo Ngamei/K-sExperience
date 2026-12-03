@@ -31,7 +31,7 @@ Legend: ✅ Implemented & verified · 🟡 Implemented but unverified · 🟠 Pa
 | Settings → Experience Mode (Food active; Bars/Coffee/Spa/Shopping disabled "Coming soon") | ✅ | e2e priority journey |
 | EN/VI switch (active language highlighted) | ✅ | e2e |
 | Sample venues opt-in, labelled, never recommended | ✅ | e2e + unit |
-| Admin CMS (overview, review, dishes, establishments, evidence, photos, import, audit) | 🟠 | Sprint 3: editors + validation + review e2e-tested in local mode; Supabase auth/persistence implemented and DB-tested locally, **not verified against a live project** (not provisioned) |
+| Admin CMS (overview, review, dishes, establishments, evidence, photos, import, audit) | 🟠 | Sprint 3: editors + validation + review e2e-tested in local mode; Supabase auth/persistence implemented and DB-tested locally, **not verified against a live project** (not provisioned). Access gate: fails closed (KEX-SEC-01, D64); role checks sequenced so a late role answer cannot reopen Admin after sign-out (D194, auth e2e "KEX-SEC-01 (D194)") |
 | PWA manifest + service worker | 🟡 | SW active during e2e; offline mode not tested |
 | Offline static preview | ✅ | e2e run against static export |
 
