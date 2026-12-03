@@ -9,7 +9,26 @@
 | 3 | `npm run data:validate` | ✅ 50 tests |
 | 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **431** unit/integration · build · e2e **231** + 3 skipped · auth e2e **102** · modules e2e **74** |
 
+| 5 | `npm run qa` after merging `main` @ `0ea7fe9` (ward check → renumbered D196) and `8c95a60` (0036 promotion) | ✅ exit 0 — **445** unit/integration · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74**; CI green on `1681e94` |
+
 Not run: `npm run db:pull -- --check` (no Supabase public settings in this session).
+
+## Ward labels for two Pasteur Street taprooms (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
+
+PO asked to check the Bùi Viện taproom location (flagged in the D181 handover). **The pin is right.** Bars CC-BARS-003 (KEX-QA-02, 2026-11-28) replaced the street-segment point rejected in GPT-BARS-001 with OSM node 13541335701. That node is `amenity=bar`, "Pasteur Street Craft Beer", on Đường Đề Thám, Phường Bến Thành (Nominatim reverse, 2026-12-03), about 40 m from Bùi Viện. That matches the official directory entry recorded in CC-BARS-003: "212 Đề Thám, Bến Thành Ward". The node has no house number, and pasteurstreet.com is not reachable from this session, so "212" rests on the directory as recorded.
+
+Only the ward label was wrong: two taprooms showed the city ("TP. Hồ Chí Minh"), carried over unchanged into `batch-drinks-04` (D181).
+
+| Venue | Ward (Nominatim reverse of the stored point) | Before → after |
+| --- | --- | --- |
+| `pasteur-street-craft-beer-bui-vien-212-de-tham` | node 13541335701 → Phường Bến Thành | TP. Hồ Chí Minh → Phường Bến Thành |
+| `pasteur-street-craft-beer-phu-my-hung-cr5-01` | way 1510577907 (Crescent Residence 5, 8 Trần Văn Trà) → Phường Tân Mỹ | TP. Hồ Chí Minh → Phường Tân Mỹ |
+
+Changed in `data/source/venue-research/geocoded.json` only; `npm run data:restaurants` changes exactly these two `neighbourhood` values (ids, coordinates, links unchanged). Seed and exports regenerated.
+
+**Known issue (not fixed here):** ~130 other Food venues also show "TP. Hồ Chí Minh" as their neighbourhood, mostly from Google Maps place-link batches (PO-GMAPS-*) whose geocodes carry no ward. They need a ward lookup pass from their stored coordinates.
+
+`npm run qa` (after merging `main` @ `1cf087d`): typecheck · lint · 429 unit/integration · build ✅ · e2e 230 ✓ (3 skipped) + **1 failed**: `[mobile] business-profile.spec.ts:56` (venue photo header; not touched by this PR) timed out under full-suite load — re-run alone `--repeat-each=5`: 5/5 ✓. Auth and modules e2e did not run after the failure; CI runs the full suite.
 
 ## Promotion: self-serve prepaid balance — D190 (2026-12-03, branch `claude/promotion-balance`, migration 0036)
 
