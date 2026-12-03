@@ -29,6 +29,9 @@ const SPORT_TAG = { establishment_id: PILATES_ID, experience_id: "sport" };
 // D187 (0031): one of K's labelled test businesses — a sample the PO / QA can take over to try the Pilates editor.
 const SAMPLE_PILATES_ID = "sample-pilates-studio";
 RESTAURANTS.push({ id: SAMPLE_PILATES_ID, name: "[SAMPLE] Studio Pilates thử nghiệm · K's test", address: "Địa chỉ mẫu, không có thật · Quận 1, TP. Hồ Chí Minh", neighbourhood: "Phường Bến Thành", venue_type: "pilates studio", is_sample: true, opening_hours: null, contact: null });
+// D195: the labelled test boutique (0031) — photo upload for a non-Pilates type.
+const SAMPLE_BOUTIQUE_ID = "sample-boutique";
+RESTAURANTS.push({ id: SAMPLE_BOUTIQUE_ID, name: "[SAMPLE] Cửa hàng thử nghiệm · K's test", address: "Địa chỉ mẫu, không có thật · Quận 1, TP. Hồ Chí Minh", neighbourhood: "Phường Bến Thành", venue_type: "boutique", is_sample: true, opening_hours: null, contact: null });
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
@@ -465,7 +468,7 @@ createServer(async (req, res) => {
         if (!i.accepted_at) i.revoked_at = i.revoked_at ?? new Date().toISOString();
         return send(res, 200, null);
       }
-      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: x.establishment_id === PILATES_ID || x.establishment_id === SAMPLE_PILATES_ID ? ["sport"] : ["food"], draft_updated_at: P.drafts[x.establishment_id]?.updated_at ?? null, draft_by_me: P.drafts[x.establishment_id]?.updated_by === sub })));
+      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: x.establishment_id === PILATES_ID || x.establishment_id === SAMPLE_PILATES_ID ? ["sport"] : x.establishment_id === SAMPLE_BOUTIQUE_ID ? ["shopping"] : ["food"], draft_updated_at: P.drafts[x.establishment_id]?.updated_at ?? null, draft_by_me: P.drafts[x.establishment_id]?.updated_by === sub })));
       if (fn === "publish_partner_page") {
         if (!isPartner(a.est)) return denied("not_partner");
         const d = P.drafts[a.est]?.content; if (!d) return refuse("no_draft");
@@ -488,8 +491,9 @@ createServer(async (req, res) => {
             const onKs = ["trial", "class"].includes(o.kind) && o.ks_booking && !o.by_appointment && (o.slots ?? []).length > 0;
             if (!(o.booking_url || d.booking_url || onKs)) miss.push("offer_booking");
           }
-          if ([...(d.photos ?? []), ...(d.offers ?? []).map((o) => o.photo).filter(Boolean)].some((x) => x.split("/")[0] !== a.est)) miss.push("foreign_photo");
         }
+        // 0030 (D184, every type since D195): photos must be this branch's own uploads
+        if ([...(d.photos ?? []), ...(d.offers ?? []).map((o) => o.photo).filter(Boolean)].some((x) => x.split("/")[0] !== a.est)) miss.push("foreign_photo");
         if (miss.length) return refuse("page_incomplete:" + miss.join(","));
         const prev = P.pubs[a.est]?.content ?? {};
         const changed = (d.name ?? base.name) !== (prev.name ?? base.name) || (d.address ?? base.address) !== (prev.address ?? base.address);
@@ -546,8 +550,8 @@ createServer(async (req, res) => {
     }
     if (t === "establishment_experiences" && req.method === "GET") {
       const est = url.searchParams.get("establishment_id"), exp = url.searchParams.get("experience_id");
-      if (exp === "eq.beauty" || est?.startsWith("in.")) return send(res, 200, [...(exp === "eq.beauty" || est.includes("test-nail-salon") ? [NAIL_TAG] : []), ...(est?.includes(PILATES_ID) ? [SPORT_TAG] : []), ...(est?.includes(SAMPLE_PILATES_ID) ? [{ establishment_id: SAMPLE_PILATES_ID, experience_id: "sport" }] : [])]);
-      return send(res, 200, [{ experience_id: est === "eq.test-nail-salon" ? "beauty" : est === `eq.${PILATES_ID}` || est === `eq.${SAMPLE_PILATES_ID}` ? "sport" : "food" }]);
+      if (exp === "eq.beauty" || est?.startsWith("in.")) return send(res, 200, [...(exp === "eq.beauty" || est.includes("test-nail-salon") ? [NAIL_TAG] : []), ...(est?.includes(PILATES_ID) ? [SPORT_TAG] : []), ...(est?.includes(SAMPLE_PILATES_ID) ? [{ establishment_id: SAMPLE_PILATES_ID, experience_id: "sport" }] : []), ...(est?.includes(SAMPLE_BOUTIQUE_ID) ? [{ establishment_id: SAMPLE_BOUTIQUE_ID, experience_id: "shopping" }] : [])]);
+      return send(res, 200, [{ experience_id: est === "eq.test-nail-salon" ? "beauty" : est === `eq.${PILATES_ID}` || est === `eq.${SAMPLE_PILATES_ID}` ? "sport" : est === `eq.${SAMPLE_BOUTIQUE_ID}` ? "shopping" : "food" }]);
     }
     if (t === "experience_items" && req.method === "GET" && url.searchParams.get("experience_id") === "eq.beauty") return send(res, 200, BEAUTY_ITEMS);
     if (t === "restaurant_sources" && req.method === "GET" && url.searchParams.get("restaurant_id")?.includes("test-nail-salon")) return send(res, 200, []);

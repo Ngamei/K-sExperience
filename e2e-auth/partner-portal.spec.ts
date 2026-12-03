@@ -501,6 +501,100 @@ test("K's test business (D187): Admin invites to a labelled sample, the tester e
   await expect(tester.getByTestId("sample-warning")).toBeVisible();
 });
 
+test("Photos for every business type (D195): the test boutique's owner changes the banner, builds a gallery, publishes; Admin can remove it", async ({ browser }) => {
+  const SAMPLE = "sample-boutique";
+  const PNG = { mimeType: "image/png", buffer: Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64") };
+  const testerEmail = unique("boutique-owner");
+  const tester = await signedIn(browser, testerEmail);
+  const adminEmail = unique("admin");
+  const admin = await signedIn(browser, adminEmail);
+  await mock(`/__role?email=${encodeURIComponent(adminEmail)}&role=admin`);
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-invitations").click();
+  await admin.locator("#ai-est").fill(SAMPLE);
+  await admin.locator("#ai-email").fill(testerEmail);
+  await admin.locator("#ai-note").fill("PO test account.");
+  await admin.getByTestId("admin-create-invite").click();
+  const inv = new URL(await admin.getByTestId("admin-invite-url").inputValue());
+  await tester.goto(inv.pathname + inv.search);
+  await tester.getByTestId("partner-terms").check();
+  await tester.getByTestId("partner-accept").click();
+  await expect(tester).toHaveURL(new RegExp(`/partner/sample/\\?id=${SAMPLE}&welcome=owner`));
+  await expect(tester.getByTestId("hero-partner-photo")).toHaveCount(0); // K's labelled default until a photo is published
+
+  await tester.goto(`/partner/edit/?id=${SAMPLE}`);
+  await expect(tester.getByTestId("partner-business-type")).toHaveText("Boutique");
+  await expect(tester.getByText("Photos: coming later")).toHaveCount(0);
+  const hero = tester.getByTestId("partner-hero-change");
+  await expect(hero).toHaveAttribute("data-has-photo", "false");
+  await expect(hero).toContainText("Add cover photo");
+  // Tap the banner → pick a photo: it becomes the cover
+  const chooser = tester.waitForEvent("filechooser");
+  await hero.click();
+  await (await chooser).setFiles({ name: "front.png", ...PNG });
+  await expect(hero).toHaveAttribute("data-has-photo", "true");
+  await expect(hero).toContainText("Change photo");
+  await expect(tester.getByTestId("partner-banner")).toBeVisible();
+  // Gallery: add a second photo, make it the cover, check the order
+  await tester.getByTestId("partner-photo-input").setInputFiles({ name: "inside.png", ...PNG });
+  const tiles = tester.getByTestId("partner-photo");
+  await expect(tiles).toHaveCount(2);
+  const first = await tiles.nth(0).getAttribute("data-path");
+  const second = await tiles.nth(1).getAttribute("data-path");
+  expect(first!.startsWith(`${SAMPLE}/`) && second!.startsWith(`${SAMPLE}/`)).toBe(true);
+  await tiles.nth(1).getByTestId("partner-photo-make-cover").click();
+  await expect(tiles.nth(0)).toHaveAttribute("data-path", second!);
+  await expect(tiles.nth(0)).toHaveAttribute("data-cover", "true");
+  await expect(tester.getByTestId("partner-banner")).toHaveAttribute("src", new RegExp(second!.replace(".", "\\.")));
+  // Change photo again from the banner: the new one is the cover, the old cover stays as photo 2
+  const chooser2 = tester.waitForEvent("filechooser");
+  await hero.click();
+  await (await chooser2).setFiles({ name: "new-front.png", ...PNG });
+  await expect(tiles).toHaveCount(3);
+  await expect(tiles.nth(1)).toHaveAttribute("data-path", second!);
+  const cover = (await tiles.nth(0).getAttribute("data-path"))!;
+  // Remove one photo; a wrong file type is refused with a readable message
+  await tiles.nth(2).getByTestId("partner-photo-remove").click();
+  await expect(tiles).toHaveCount(2);
+  await tester.getByTestId("partner-photo-input").setInputFiles({ name: "notes.txt", mimeType: "text/plain", buffer: Buffer.from("x") });
+  await expect(tester.getByTestId("partner-photo-error")).toBeVisible();
+  await expect(tester.getByTestId("partner-changed")).toContainText("Photos");
+
+  for (const d of ["mon", "tue", "wed", "thu", "fri", "sat"]) await tester.getByTestId(`pe-hours-${d}`).fill("09:00–21:00");
+  await tester.getByTestId("partner-save").click();
+  await expect(tester.getByTestId("partner-editor-msg")).toBeVisible();
+  // Saved but not published: customers (and the plain page) still see the default
+  expect((await (await mock("/__partner")).json()).pubs[SAMPLE]).toBeUndefined();
+  await tester.goto(`/partner/sample/?id=${SAMPLE}`);
+  await expect(tester.getByTestId("test-business-detail")).toBeVisible();
+  await expect(tester.getByTestId("hero-partner-photo")).toHaveCount(0);
+  await expect(tester.getByTestId("hero-media")).toBeVisible();
+
+  await tester.goto(`/partner/edit/?id=${SAMPLE}`);
+  await tester.getByTestId("partner-publish").click();
+  await expect(tester).toHaveURL(new RegExp(`/partner/sample/\\?id=${SAMPLE}&published=1`));
+  const pub = (await (await mock("/__partner")).json()).pubs[SAMPLE].content;
+  expect(pub.photos).toEqual([cover, second]);
+  // Public page: the cover is the banner, the gallery shows both
+  await expect(tester.getByTestId("hero-partner-photo")).toHaveAttribute("src", new RegExp(cover.replace(".", "\\.")), { timeout: 15000 });
+  await expect(tester.getByTestId("partner-public-gallery")).toBeVisible();
+  await expect(tester.getByTestId("partner-public-photo")).toHaveCount(2);
+  await expect(tester.getByTestId("sample-warning")).toBeVisible();
+
+  // Admin "remove an update" takes the photos down with the rest of the update
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-updates").click();
+  const row = admin.getByTestId("admin-update-row").first();
+  await row.getByPlaceholder("Reason (shown to the owner)").fill("Photo is not of this shop.");
+  await row.getByTestId("admin-remove-update").click();
+  await expect(admin.getByTestId("admin-update-row")).toHaveCount(0);
+  await tester.goto(`/partner/sample/?id=${SAMPLE}`);
+  await expect(tester.getByTestId("test-business-detail")).toBeVisible();
+  await expect(tester.getByTestId("hero-media")).toBeVisible();
+  await expect(tester.getByTestId("hero-partner-photo")).toHaveCount(0);
+  await expect(tester.getByTestId("partner-public-gallery")).toHaveCount(0);
+});
+
 test("Q&A (D191): the owner picks suggested questions, answers, reorders, adds their own; only answered ones are published and shown", async ({ browser }) => {
   const SAMPLE = "sample-pilates-studio";
   const testerEmail = unique("qa-owner");
