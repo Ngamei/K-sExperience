@@ -1140,6 +1140,163 @@ insert into results select 'X: the test owner reads their sample and nothing els
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
 insert into results select 'X: another signed-in user cannot read it', count(*) = 0 from restaurants where id like 'sample-%';
 reset role;
+-- 0033 D190: promotion — prepaid balance, campaigns, weekly slots, sponsored slot, booking-charge seam ------------
+reset role;
+insert into auth.users (id, email, email_confirmed_at) values
+  ('00000000-0000-0000-0000-000000000201', 'promo-a@example.com', now()),
+  ('00000000-0000-0000-0000-000000000202', 'promo-b@example.com', now());
+-- A owns pho-bo-nam-dinh-725-tan-son, B owns goi-cuon-chi-lien-67-bui-quang-la (same neighbourhood); both pages published.
+insert into partner_access (establishment_id, user_id, role, source) values
+  ('pho-bo-nam-dinh-725-tan-son', '00000000-0000-0000-0000-000000000201', 'owner', 'invitation'),
+  ('goi-cuon-chi-lien-67-bui-quang-la', '00000000-0000-0000-0000-000000000202', 'owner', 'invitation');
+insert into partner_publications (establishment_id, content) values ('pho-bo-nam-dinh-725-tan-son', '{}'), ('goi-cuon-chi-lien-67-bui-quang-la', '{}'), ('sample-pilates-studio', '{}');
+create temp table promo (k text primary key, v text);
+grant all on promo to anon, authenticated;
+insert into promo select 'lat', lat::text from restaurants where id = 'pho-bo-nam-dinh-725-tan-son';
+insert into promo select 'lon', lon::text from restaurants where id = 'pho-bo-nam-dinh-725-tan-son';
+insert into results select 'AD: off by default — disabled, no prices, no bank account (the PO sets them)', s.enabled = false and s.price_per_booking is null and s.price_per_tap is null
+  and s.weekly_slot_price is null and s.bank_bin is null and s.bank_account_no is null and s.bank_account_name is null and s.max_weekly_slots_per_area = 2 from promotion_settings s;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+do $$ begin
+  begin perform create_topup('pho-bo-nam-dinh-725-tan-son', 500000); insert into results values ('AD: top-up closed until K''s bank account is set', false);
+  exception when others then insert into results values ('AD: top-up closed until K''s bank account is set', sqlerrm like '%topup_not_open%'); end;
+  begin perform staff_save_promotion_settings('{"enabled":true,"price_per_booking":1000}'); insert into results values ('AD: an owner cannot change promotion settings', false);
+  exception when others then insert into results values ('AD: an owner cannot change promotion settings', sqlerrm like '%not_admin%'); end;
+end $$;
+-- Test values only (not real prices): the admin switches promotion on.
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select staff_save_promotion_settings('{"enabled":true,"price_per_booking":50000,"price_per_tap":2000,"weekly_slot_price":300000,"max_weekly_slots_per_area":1,"topup_amounts":[500000,200000],"bank_bin":"970436","bank_account_no":"0123456789","bank_account_name":"cong ty test"}');
+insert into results select 'AD: admin saves settings (account name upper-cased, amounts sorted)', enabled and bank_account_name = 'CONG TY TEST' and topup_amounts = '{200000,500000}' from promotion_settings;
+do $$ begin
+  begin perform staff_save_promotion_settings('{"enabled":true,"bank_bin":"12"}'); insert into results values ('AD: a bad bank BIN is refused', false);
+  exception when others then insert into results values ('AD: a bad bank BIN is refused', sqlerrm like '%bad_settings%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into promo select 'topup', (create_topup('pho-bo-nam-dinh-725-tan-son', 100000))->>'id';
+insert into results select 'AD: the owner gets a unique "KSAD XXXXX" transfer reference', reference ~ '^KSAD [A-HJ-NP-Z2-9]{5}$' and status = 'pending' from promotion_topups where id = (select v::uuid from promo where k = 'topup');
+do $$ begin
+  begin perform staff_credit_topup((select v from promo where k = 'topup')); insert into results values ('AD: an owner cannot credit their own top-up', false);
+  exception when others then insert into results values ('AD: an owner cannot credit their own top-up', sqlerrm like '%not_admin%'); end;
+  begin insert into promotion_ledger (establishment_id, amount, kind) values ('pho-bo-nam-dinh-725-tan-son', 1000000, 'topup'); exception when others then null; end;
+  begin perform promotion_charge_booking('pho-bo-nam-dinh-725-tan-son', 'BK-X'); insert into results values ('AD: the booking-charge seam is not callable from the API', false);
+  exception when insufficient_privilege then insert into results values ('AD: the booking-charge seam is not callable from the API', true); end;
+end $$;
+insert into results select 'AD: an owner cannot write the ledger directly', count(*) = 0 from promotion_ledger;
+insert into results select 'AD: an owner sees no other business''s top-ups', count(*) = 0 from promotion_topups where establishment_id <> 'pho-bo-nam-dinh-725-tan-son';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'AD: admin credits the top-up → balance', staff_credit_topup((select v from promo where k = 'topup')) = 100000;
+do $$ begin
+  begin perform staff_credit_topup((select v from promo where k = 'topup')); insert into results values ('AD: a top-up is credited once', false);
+  exception when others then insert into results values ('AD: a top-up is credited once', sqlerrm like '%topup_not_pending%'); end;
+  begin perform staff_adjust_balance('pho-bo-nam-dinh-725-tan-son', -100001, 'Test correction'); insert into results values ('AD: the balance never goes below 0', false);
+  exception when others then insert into results values ('AD: the balance never goes below 0', sqlerrm like '%insufficient_balance%'); end;
+  begin update promotion_ledger set amount = 999999; exception when others then null; end;
+end $$;
+reset role;
+insert into results select 'AD: the ledger is append-only', (select sum(amount) from promotion_ledger) = 100000;
+do $$ begin
+  begin delete from promotion_ledger; insert into results values ('AD: ledger rows cannot be deleted', false);
+  exception when others then insert into results values ('AD: ledger rows cannot be deleted', sqlerrm like '%append_only%'); end;
+end $$;
+-- campaign: per booking, Nearby, 3 km, daily cap = one booking
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select save_campaign('pho-bo-nam-dinh-725-tan-son', '{"pay_model":"per_booking","placements":["nearby"],"radius_km":3,"daily_cap":50000}');
+do $$ begin
+  begin perform save_campaign('pho-bo-nam-dinh-725-tan-son', '{"pay_model":"per_booking","placements":["passport"],"daily_cap":50000}'); insert into results values ('AD: ads only in Nearby / category lists (never passport, dishes, reviews)', false);
+  exception when others then insert into results values ('AD: ads only in Nearby / category lists (never passport, dishes, reviews)', sqlerrm like '%bad_campaign%'); end;
+end $$;
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'AD: the public sees the eligible ad near its area', (get_sponsored('nearby', 'food', (select v::float8 from promo where k = 'lat'), (select v::float8 from promo where k = 'lon'), 'viewer-aaaa1111'))->>'establishment_id' = 'pho-bo-nam-dinh-725-tan-son';
+insert into results select 'AD: not in a placement it did not choose, nor far away', get_sponsored('category_list', 'food') is null
+  and get_sponsored('nearby', 'food', (select v::float8 + 0.2 from promo where k = 'lat'), (select v::float8 from promo where k = 'lon')) is null;
+insert into results select 'AD: anon cannot read campaigns, ledger, events or settings', (select count(*) from promotion_campaigns) + (select count(*) from promotion_ledger) + (select count(*) from promotion_events) + (select count(*) from promotion_settings) = 0;
+reset role;
+-- the seam: charge once per booking ref; then the daily cap is reached and the ad stops for today
+-- (one call per statement: a statement does not see what a function called in it wrote)
+insert into promo select 'c1', promotion_charge_booking('pho-bo-nam-dinh-725-tan-son', 'BK-1');
+insert into promo select 'c2', promotion_charge_booking('pho-bo-nam-dinh-725-tan-son', 'BK-1');
+insert into results select 'AD: booking charge is idempotent per booking', (select v from promo where k = 'c1') = 'charged'
+  and (select v from promo where k = 'c2') = 'already' and promotion_balance('pho-bo-nam-dinh-725-tan-son') = 50000;
+insert into results select 'AD: the daily cap stops the ad and further charges', get_sponsored('nearby', 'food') is null and promotion_charge_booking('pho-bo-nam-dinh-725-tan-son', 'BK-2') = 'not_eligible';
+insert into promo select 'r1', promotion_refund_booking('pho-bo-nam-dinh-725-tan-son', 'BK-1');
+insert into promo select 'r2', promotion_refund_booking('pho-bo-nam-dinh-725-tan-son', 'BK-1');
+insert into results select 'AD: a no-show refunds that booking once', (select v from promo where k = 'r1') = 'refunded'
+  and (select v from promo where k = 'r2') = 'already' and promotion_refund_booking('pho-bo-nam-dinh-725-tan-son', 'BK-9') = 'not_charged'
+  and promotion_balance('pho-bo-nam-dinh-725-tan-son') = 100000;
+-- per tap: counted once per viewer per day, only after a view; charged while the balance + cap allow
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into promo select 'cid', save_campaign('pho-bo-nam-dinh-725-tan-son', '{"pay_model":"per_tap","placements":["nearby","category_list"],"radius_km":3,"daily_cap":4000}')::text;
+set role anon;
+set request.jwt.claim.sub = '';
+select get_sponsored('category_list', 'food', null, null, 'viewer-bbbb2222');
+insert into promo select 't1', record_ad_tap((select v from promo where k = 'cid'), 'viewer-bbbb2222', 'category_list');
+insert into promo select 't2', record_ad_tap((select v from promo where k = 'cid'), 'viewer-bbbb2222', 'category_list');
+insert into results select 'AD: a tap is counted and charged once per viewer per day', (select v::jsonb->>'charged' from promo where k = 't1') = 'true'
+  and (select v::jsonb->>'counted' from promo where k = 't2') = 'false';
+insert into results select 'AD: a tap without a view is not counted', (record_ad_tap((select v from promo where k = 'cid'), 'viewer-cccc3333'))->>'counted' = 'false';
+reset role;
+insert into results select 'AD: one tap charge in the ledger', (select count(*) from promotion_ledger where kind = 'tap') = 1 and promotion_balance('pho-bo-nam-dinh-725-tan-son') = 98000;
+-- the owner pauses; an automatic stop (3 open reports) can only be lifted by staff
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'AD: owner pauses → no ad', pause_campaign('pho-bo-nam-dinh-725-tan-son', true) = 'paused' and get_sponsored('category_list', 'food') is null;
+insert into results select 'AD: owner resumes their own pause', pause_campaign('pho-bo-nam-dinh-725-tan-son', false) = 'active';
+reset role;
+insert into info_reports (establishment_id, experience, category, details) select 'pho-bo-nam-dinh-725-tan-son', 'food', 'other', 'Test report ' || g from generate_series(1, 3) g;
+insert into results select 'AD: 3 open reports stop the campaign automatically', status = 'stopped_auto' and stop_reason = 'reports' from promotion_campaigns where establishment_id = 'pho-bo-nam-dinh-725-tan-son';
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+do $$ begin
+  begin perform pause_campaign('pho-bo-nam-dinh-725-tan-son', false); insert into results values ('AD: only staff lift an automatic stop', false);
+  exception when others then insert into results values ('AD: only staff lift an automatic stop', sqlerrm like '%staff_must_resume%'); end;
+end $$;
+-- weekly slots: capacity per area / experience / week (test max = 1), paid from the balance
+insert into results select 'AD: weekly grid shows 4 upcoming Mondays', jsonb_array_length(g) = 4 and (g->0->>'capacity')::int = 1 and extract(isodow from (g->0->>'week_start')::date) = 1
+  from (select promotion_weekly_grid('pho-bo-nam-dinh-725-tan-son', 'food') g) x;
+do $$ begin
+  begin perform buy_weekly_slot('pho-bo-nam-dinh-725-tan-son', 'food', promotion_next_monday()); insert into results values ('AD: a slot needs enough balance (nothing bought)', false);
+  exception when others then insert into results values ('AD: a slot needs enough balance (nothing bought)', sqlerrm like '%insufficient_balance%'); end;
+end $$;
+insert into results select 'AD: the refused purchase left no slot', count(*) = 0 from promotion_weekly_slots;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select staff_adjust_balance('pho-bo-nam-dinh-725-tan-son', 300000, 'Test credit for a slot'), staff_adjust_balance('goi-cuon-chi-lien-67-bui-quang-la', 300000, 'Test credit for a slot');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'AD: A buys next week''s slot from the balance', buy_weekly_slot('pho-bo-nam-dinh-725-tan-son', 'food', promotion_next_monday()) = 98000;
+insert into results select 'AD: the grid shows it as mine', (promotion_weekly_grid('pho-bo-nam-dinh-725-tan-son', 'food')->0->>'mine')::boolean;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+do $$ begin
+  begin perform buy_weekly_slot('goi-cuon-chi-lien-67-bui-quang-la', 'food', promotion_next_monday()); insert into results values ('AD: weekly capacity per area is enforced', false);
+  exception when others then insert into results values ('AD: weekly capacity per area is enforced', sqlerrm like '%week_full%'); end;
+  begin perform buy_weekly_slot('goi-cuon-chi-lien-67-bui-quang-la', 'food', promotion_next_monday() + 1); insert into results values ('AD: a week starts on Monday', false);
+  exception when others then insert into results values ('AD: a week starts on Monday', sqlerrm like '%bad_week%'); end;
+  begin perform pause_campaign('pho-bo-nam-dinh-725-tan-son', true); insert into results values ('AD: another owner cannot touch my campaign', false);
+  exception when others then insert into results values ('AD: another owner cannot touch my campaign', sqlerrm like '%not_partner%'); end;
+end $$;
+insert into results select 'AD: the next week is still free for B', buy_weekly_slot('goi-cuon-chi-lien-67-bui-quang-la', 'food', promotion_next_monday() + 7) = 0;
+insert into results select 'AD: B sees taken / capacity but not who', (g->0->>'taken')::int = 1 and not (g->0->>'mine')::boolean and (select count(*) from promotion_weekly_slots where establishment_id <> 'goi-cuon-chi-lien-67-bui-quang-la') = 0
+  from (select promotion_weekly_grid('goi-cuon-chi-lien-67-bui-quang-la', 'food') g) x;
+-- samples are never promoted: the test owner (104) of sample-pilates-studio can try the tab, but nothing is shown or sold
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+select save_campaign('sample-pilates-studio', '{"pay_model":"per_booking","placements":["nearby","category_list"],"radius_km":20,"daily_cap":500000}');
+do $$ begin
+  begin perform buy_weekly_slot('sample-pilates-studio', 'sport', promotion_next_monday()); insert into results values ('AD: a sample cannot buy a weekly slot', false);
+  exception when others then insert into results values ('AD: a sample cannot buy a weekly slot', sqlerrm like '%sample_never_promoted%'); end;
+end $$;
+reset role;
+insert into promotion_ledger (establishment_id, amount, kind, note) values ('sample-pilates-studio', 1000000, 'adjustment', 'test');
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'AD: a sample with a campaign and balance is never sponsored', get_sponsored('category_list', 'sport') is null and get_sponsored('nearby', 'sport', 10.7769, 106.7009) is null;
+reset role;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select staff_save_promotion_settings('{"enabled":false}');
+reset role;
+insert into results select 'AD: switched off → nothing is shown', get_sponsored('category_list', 'food') is null;
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;
