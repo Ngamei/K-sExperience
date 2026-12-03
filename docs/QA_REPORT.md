@@ -11,7 +11,7 @@ CI `e2e (main)` [desktop] failed intermittently on `passport.spec.ts:58` (press 
 | Fix | `TriedStampButton`: on release, a hold of ≥ 700 ms (event timestamps) removes the stamp even if the timer has not run; a shorter press still only cancels |
 | After the fix | same 3 busy-page cases: stamp removed 3/3 |
 | New e2e | "a full hold still removes the stamp when the page is busy as the hold ends": fails without the fix (Received "true"), passes with it; `passport.spec.ts` ×5 on desktop + mobile: 80 passed |
-| `npm run qa` | QA_PENDING |
+| `npm run qa` | exit 0 — 408 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 88 ✓ · e2e-modules 74 ✓ |
 
 ## Pilates studio editor + page — D184 (2026-12-02, branch `claude/pilates-portal`, `main` @ `51b8fd6` merged in)
 
