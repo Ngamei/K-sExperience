@@ -263,3 +263,13 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | PROMO-04 | CC | Wire `promotion_charge_booking` / `promotion_refund_booking` into the D189 booking confirm / no-show functions (attribution: signed-in ad tap ≤ 7 days before the request) | ✅ in 0036; final attribution rule needs PO |
 | PROMO-05 | PO | Automatic top-up credit from a bank-notification service (payOS / SePay / Casso) — paid/external service (rule 8) | ⬜ needs PO |
 | PROMO-06 | CC | Map pins for ads ("later" on the B4 board); a "Gợi ý tuần này" block beyond the list's top slot | ⬜ later |
+## Dishes with places (D192, PO 2026-12-03)
+
+| ID | Owner | Item | Status |
+| --- | --- | --- | --- |
+| DP-01 | CC | Thailand / Malaysia publish a dish only with a sourced venue; full catalogue kept in source | ✅ build + test |
+| DP-02 | CC + R | Research rounds for dishes without a place (Bangkok, KL, HCMC) | 🟡 rounds 1–2 imported: Bangkok 80/236, KL 121/264, HCMC 144/204; ~140 Thai/Malay dishes not searched yet (search budget per turn) → round 3 |
+| DP-03 | CC | Vietnam: hide dishes without an HCMC place (needs a `published` flag in the database for Supabase mode) | ⬜ follow-up |
+| DP-04 | CC | Thai catalogue duplicate `tod-man-pla` / `thot-man-pla` → one dish | ⬜ |
+| DP-05 | PO | Allow food sites (Time Out, Wongnai, Burpple, Malay Mail, Michelin, SAYS) in the environment network so researchers read pages, not excerpts | ⬜ PO setting |
+

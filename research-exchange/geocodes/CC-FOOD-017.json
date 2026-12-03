@@ -1,0 +1,145 @@
+{
+  "at": "2026-12-03T16:26:34.783Z",
+  "pins": {
+    "Vịt Quay Khâu Nhục - Đặc Sản Lạng Sơn|576 Đường 3 Tháng 2, Phường 14|Quận 10": {
+      "lon": 106.679969,
+      "lat": 10.775534,
+      "precision": "street",
+      "ward": "Phường Hòa Hưng",
+      "displayName": "3 Tháng 2, Khu phố 1, Phường Hòa Hưng, Thành phố Hồ Chí Minh, 72523, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Xôi Ngũ Sắc Cô Ba|27/138 Điện Biên Phủ, Phường 15|Bình Thạnh": {
+      "lon": 106.703013,
+      "lat": 10.796012,
+      "precision": "street",
+      "ward": "Phường Gia Định",
+      "displayName": "Điện Biên Phủ, Khu phố 58, Phường Gia Định, Thành phố Hồ Chí Minh, 72330, Việt Nam",
+      "origin": "geocoder"
+    },
+    "DoTa Food - Ram & Bánh Mướt Hà Tĩnh|128/30 Huỳnh Tấn Phát, Phường Tân Thuận Tây|Quận 7": {
+      "lon": 106.73004,
+      "lat": 10.740434,
+      "precision": "street",
+      "ward": "Phường Tân Thuận",
+      "displayName": "Huỳnh Tấn Phát, Khu phố 13, Phường Tân Thuận, Thành phố Hồ Chí Minh, 72917, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Gỏi Cá Trích Nam Ô 1 - Ấp Đông Lân 2C|24/6C Ấp Đông Lân 2C, X. Bà Điểm, Huyện Hóc Môn, TP. HCM|": {
+      "failed": true,
+      "reason": "not found"
+    },
+    "Cheo Leo Cafe|109/36 Nguyễn Thiện Thuật|Quận 3": {
+      "lon": 106.699182,
+      "lat": 10.805488,
+      "precision": "street",
+      "ward": "Phường Bình Thạnh",
+      "displayName": "Nguyễn Thiện Thuật, Khu phố 3, Phường Bình Thạnh, Thành phố Hồ Chí Minh, 72326, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cà phê Vợt (Phan Đình Phùng)|330/2 Phan Đình Phùng|Phú Nhuận": {
+      "lon": 106.68297,
+      "lat": 10.795009,
+      "precision": "street",
+      "ward": "Phường Phú Nhuận",
+      "displayName": "Phan Đình Phùng, Khu phố 23, Phường Phú Nhuận, Thành phố Hồ Chí Minh, 72221, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cộng Cà Phê (Lý Tự Trọng)|26 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh|Quận 1": {
+      "lon": 106.701136,
+      "lat": 10.778196,
+      "precision": "exact",
+      "ward": "Phường Sài Gòn",
+      "displayName": "Cửa Hàng Thời Trang The New Playground, 26, Lý Tự Trọng, Khu phố 3, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cộng Cà Phê (Hai Bà Trưng)|274 Hai Bà Trưng|Quận 1": {
+      "lon": 106.690777,
+      "lat": 10.788868,
+      "precision": "exact",
+      "ward": "Phường Xuân Hòa",
+      "displayName": "Cộng Cà Phê, 274, Hai Bà Trưng, Khu phố 9, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Tôn Cũ Cà Phê|1199 Lê Đức Thọ|Gò Vấp": {
+      "lon": 106.650229,
+      "lat": 10.860418,
+      "precision": "street",
+      "ward": "Phường Tân Thới Hiệp",
+      "displayName": "Lê Đức Thọ, Khu phố 1, Phường Tân Thới Hiệp, Thành phố Hồ Chí Minh, 71500, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Alien Coffee|328 Phạm Văn Đồng|Gò Vấp": {
+      "lon": 106.682479,
+      "lat": 10.81564,
+      "precision": "street",
+      "ward": "Phường Hạnh Thông",
+      "displayName": "Phạm Văn Đồng, Khu phố 36, Phường Hạnh Thông, Thành phố Hồ Chí Minh, 71423, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cà Phê Muối Chú Long – Nguyễn Huệ|66 Nguyễn Huệ|Quận 1": {
+      "lon": 106.704078,
+      "lat": 10.773461,
+      "precision": "street",
+      "ward": "Phường Sài Gòn",
+      "displayName": "Nguyễn Huệ, Khu phố 9, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Giang Cafe|Y12 Hồng Lĩnh|Quận 10": {
+      "lon": 106.66268,
+      "lat": 10.779634,
+      "precision": "street",
+      "ward": "Phường Hòa Hưng",
+      "displayName": "Hồng Lĩnh, Khu phố 15, Phường Hòa Hưng, Thành phố Hồ Chí Minh, 72523, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bò Tơ Quán Mộc (Cư xá Bắc Hải)|O/1 Trường Sơn, Cư xá Bắc Hải|Quận 10": {
+      "lon": 106.662709,
+      "lat": 10.781404,
+      "precision": "exact",
+      "ward": "Phường Hòa Hưng",
+      "displayName": "BÒ TƠ QUÁN MỘC Số O1 Trường Sơn, O/1, Trường Sơn, Khu phố 15, Phường Hòa Hưng, Thành phố Hồ Chí Minh, 72523, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Quán nhậu 63|93 Trần Khắc Chân|Phú Nhuận": {
+      "lon": 106.679664,
+      "lat": 10.797908,
+      "precision": "street",
+      "ward": "Phường Cầu Kiệu",
+      "displayName": "Trần Khắc Chân, Khu phố 24, Phường Cầu Kiệu, Thành phố Hồ Chí Minh, 72222, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Lươn Xứ Nghệ 37|282 Lý Thường Kiệt|Quận 10": {
+      "lon": 106.659124,
+      "lat": 10.767116,
+      "precision": "street",
+      "ward": "Phường Diên Hồng",
+      "displayName": "Lý Thường Kiệt, Khu phố 3, Phường Diên Hồng, Thành phố Hồ Chí Minh, 72521, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Cơm Bắc Làng Cua Đồng|18A Hẻm 18A Nguyễn Thị Minh Khai, Đa Kao|Quận 1": {
+      "lon": 106.700253,
+      "lat": 10.786415,
+      "precision": "street",
+      "ward": "Phường Sài Gòn",
+      "displayName": "Hẻm 18A Nguyễn Thị Minh Khai, Khu phố 10, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Khế Việt Restaurant|15 Nguyễn Thị Diệu|Quận 3": {
+      "lon": 106.689483,
+      "lat": 10.776731,
+      "precision": "exact",
+      "ward": "Phường Xuân Hòa",
+      "displayName": "khe Viet restaurant, 15, Nguyễn Thị Diệu, Khu phố 3, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Bún ốc Thanh Hải|14/12 Kỳ Đồng, Quận 3, TP. Hồ Chí Minh|Quận 3": {
+      "lon": 106.682823,
+      "lat": 10.783991,
+      "precision": "street",
+      "ward": "Phường Nhiêu Lộc",
+      "displayName": "Kỳ Đồng, Khu phố 1, Phường Nhiêu Lộc, Thành phố Hồ Chí Minh, 72422, Việt Nam",
+      "origin": "geocoder"
+    }
+  }
+}
