@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-03T17:34:00.286Z",
+  "pins": {
+    "Heo quay Tây Bắc Mr Nhoi|110b Ngô Thị Thu Minh, Phường 2|Tân Bình": {
+      "lon": 106.66277,
+      "lat": 10.796771,
+      "precision": "street",
+      "ward": "Phường Tân Sơn Hòa",
+      "displayName": "Ngô Thị Thu Minh, Khu phố 11, Phường Tân Sơn Hòa, Thành phố Hồ Chí Minh, 72122, Việt Nam",
+      "origin": "geocoder"
+    }
+  }
+}

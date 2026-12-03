@@ -31930,6 +31930,34 @@
       "lastVerified": "2026-12-03"
     },
     {
+      "id": "heo-quay-tay-bac-mr-nhoi-110b-ngo-thi-thu-minh",
+      "name": "Heo quay Tây Bắc Mr Nhoi",
+      "isSample": false,
+      "address": "110b Ngô Thị Thu Minh, Tân Bình, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Sơn Hòa",
+      "coordinates": [
+        106.66277,
+        10.796771
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heo%20quay%20T%C3%A2y%20B%E1%BA%AFc%20Mr%20Nhoi%2C%20110b%20Ng%C3%B4%20Th%E1%BB%8B%20Thu%20Minh%2C%20T%C3%A2n%20B%C3%ACnh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/nha-hang-tay-bac-sai-gon-19772",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
       "id": "pho-nam-dinh-xua-28-duong-so-1",
       "name": "Phở Nam Định Xưa",
       "isSample": false,

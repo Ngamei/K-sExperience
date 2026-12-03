@@ -1,0 +1,26 @@
+{
+  "batchId": "CC-FOOD-020",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-03",
+  "method": "D192 round 3 for HCMC dishes without a place: guides and listings naming the dish at an addressed venue (read in full where the site opened). Reviewed by Claude Code.",
+  "venues": [
+    {
+      "name": "Heo quay Tây Bắc Mr Nhoi",
+      "address": "110b Ngô Thị Thu Minh, Phường 2",
+      "district": "Tân Bình",
+      "venueType": "eatery",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/nha-hang-tay-bac-sai-gon-19772"
+      ],
+      "dishes": [
+        {
+          "dishId": "khau-nhuc",
+          "evidence": "mia.vn guide to Tây Bắc restaurants in Saigon (read in full) lists 'Heo quay Tây Bắc Mr Nhoi', 110b Ngô Thị Thu Minh, Phường 2, Tân Bình, with a menu of heo quay Tây Bắc, dồi sụn nướng, thịt xiên nướng, bắp giò nạc khoanh, khâu nhục and cơm lam.",
+          "url": "https://mia.vn/cam-nang-du-lich/nha-hang-tay-bac-sai-gon-19772"
+        }
+      ]
+    }
+  ]
+}
