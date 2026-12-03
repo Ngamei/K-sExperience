@@ -15,9 +15,9 @@ export type BookingMode = "off" | "request";
 export interface OfferBooking {
   offer_key: string; title: string; kind: "trial" | "class"; max_people: number | null; has_times: boolean;
   mode: BookingMode; spots: number; free_cancel_hours: number; reply_hours: 2 | 12 | 24; cutoff_hours: number; payment_mode: PaymentMode;
-  /** D192 */ price_vnd: number | null; deposit_type: DepositType | null; deposit_value: number | null; pay_window_min: number;
+  /** D196 */ price_vnd: number | null; deposit_type: DepositType | null; deposit_value: number | null; pay_window_min: number;
 }
-/** D192 · the business's first-visit offer when it can be booked now (always prepaid, one per customer). */
+/** D196 · the business's first-visit offer when it can be booked now (always prepaid, one per customer). */
 export interface FirstVisitOffer {
   offer_key: string; title: string; price_vnd: number; published_price_vnd: number; unit: string | null; discount_pct: number;
   spots_per_week: number; starts_on: string; ends_on: string; used: { week: string; n: number }[]; mine_used: boolean;
@@ -29,7 +29,7 @@ export interface Booking {
   slot_start: string; slot_end: string; party_size: number; first_time: boolean; note: string | null; share_phone: boolean; customer_phone: string | null;
   status: BookingStatus; suggested_start: string | null; suggested_end: string | null; studio_message: string | null;
   payment_mode: PaymentMode; price_vnd: number | null; price_unit: string | null; free_cancel_hours: number; reply_deadline: string; late_cancel: boolean;
-  /** D192 */ amount_due_vnd: number | null; published_price_vnd: number | null; first_visit_offer: boolean; pay_deadline: string | null;
+  /** D196 */ amount_due_vnd: number | null; published_price_vnd: number | null; first_visit_offer: boolean; pay_deadline: string | null;
   customer_paid_at: string | null; paid_at: string | null;
   created_at: string; updated_at: string; decided_at: string | null;
 }
@@ -85,7 +85,7 @@ export async function markAttendance(sb: SupabaseClient, id: string, attended: b
   const { error } = await sb.rpc("mark_attendance", { bid: id, attended }); fail(error);
 }
 
-// ------------------------------------------------------------ D192 · prepaid bookings (migration 0037)
+// ------------------------------------------------------------ D196 · prepaid bookings (migration 0038)
 export interface PayoutAccount { bank_bin: string; account_no: string; account_name: string; updated_at: string; verified_by_ks?: boolean }
 export interface BookingPayment { bank_bin: string; account_no: string; account_name: string; amount_vnd: number; message: string; pay_deadline: string }
 export interface SavedFirstVisit { offer_key: string; price_vnd: number; spots_per_week: number; starts_on: string; ends_on: string; active: boolean; live: boolean }

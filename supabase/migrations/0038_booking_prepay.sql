@@ -1,5 +1,5 @@
--- 0037 · Prepaid bookings: deposit / full payment by VietQR straight to the studio, manual "Đã nhận tiền / Received",
--- and the first-visit offer (D192, WS2 of the booking plan; PO approved 03/12/2026).
+-- 0038 · Prepaid bookings: deposit / full payment by VietQR straight to the studio, manual "Đã nhận tiền / Received",
+-- and the first-visit offer (D196, WS2 of the booking plan; PO approved 03/12/2026).
 --
 --   * Money goes from the customer to the studio's own bank account (VietQR). K's never holds booking money, takes no
 --     cut and runs no payment-webhook service (payOS / SePay / Casso need PO approval, rule 8). Seam: "auto-confirm when

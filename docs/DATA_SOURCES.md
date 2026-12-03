@@ -101,7 +101,7 @@ unknown provinces/categories/types and duplicate ids, warns on unknown vocabular
 link, `status` + `menuEvidence {type, note, url?}` + `lastVerified` for `verified-available`. Enforced by
 `tests/integration/data-integrity.test.ts` and by DB constraints/trigger in `supabase/migrations/0001_init.sql`.
 
-## NAPAS bank list for VietQR (D192)
+## NAPAS bank list for VietQR (D196)
 `src/lib/payments/banks.ts` — the banks a studio can pick for its payout account (6-digit NAPAS BIN, short name, full
 name). **Source:** the VietQR bank list bundled in the open-source vietqr-node library,
 https://github.com/vietqr/vietqr-node/blob/main/lib/banks.json (read 03/12/2026; licence: the repository's own; only

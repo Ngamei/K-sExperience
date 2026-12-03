@@ -28,7 +28,7 @@ const vnd = (n: number) => n.toLocaleString("vi-VN");
 const field = "h-11 w-full rounded-xl border border-line bg-paper px-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-forest/40";
 const MIN = 60 * 1000;
 
-/** D192: `firstVisit` books the business's first-visit offer on this class (always prepaid, 1 person). */
+/** D196: `firstVisit` books the business's first-visit offer on this class (always prepaid, 1 person). */
 export interface BookingPick { offer: PartnerOffer; booking: OfferBooking; slot: string; firstVisit?: FirstVisitOffer }
 
 export function BookingSheet({ est, pick, taken, isSample, onClose }: { est: string; pick: BookingPick | null; taken: Taken[]; isSample?: boolean; onClose: () => void }) {
@@ -49,7 +49,7 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
   const qc = useQueryClient();
   const { offer, booking: ob, slot, firstVisit: fv } = pick;
   const dates = useMemo(() => upcomingOccurrences(slot, new Date(), 14, ob.cutoff_hours), [slot, ob.cutoff_hours]);
-  // D192: a first-visit offer counts its own places per week and only runs between its dates.
+  // D196: a first-visit offer counts its own places per week and only runs between its dates.
   const fvLeft = (at: Date) => fv ? fv.spots_per_week - (fv.used.find((u) => u.week === weekOf(at))?.n ?? 0) : Infinity;
   const fvIn = (at: Date) => !fv || (hcmcDate(at) >= fv.starts_on && hcmcDate(at) <= fv.ends_on);
   const left = (at: Date) => (fvIn(at) ? Math.min(ob.spots - takenAt(taken, ob.offer_key, at), fvLeft(at) > 0 ? Infinity : 0) : 0);

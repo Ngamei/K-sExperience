@@ -4,7 +4,7 @@ import { hcmcDate, weekOf } from "@/lib/booking/slots";
 import { BANKS, bankByBin } from "@/lib/payments/banks";
 import { parseEmv, vietQrPayload } from "@/lib/payments/vietqr";
 
-describe("prepaid booking amounts (D192, same rule as booking_amount_due in 0037)", () => {
+describe("prepaid booking amounts (D196, same rule as booking_amount_due in 0038)", () => {
   it("full = price × people; at the studio = nothing up front", () => {
     expect(amountDue("full", 450000, 2)).toBe(900000);
     expect(amountDue("at_studio", 450000, 2)).toBeNull();

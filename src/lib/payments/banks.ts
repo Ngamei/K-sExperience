@@ -1,5 +1,5 @@
 /**
- * D192 · NAPAS 247 member banks a studio can receive a VietQR transfer into (bank BIN = the 6-digit NAPAS acquirer
+ * D196 · NAPAS 247 member banks a studio can receive a VietQR transfer into (bank BIN = the 6-digit NAPAS acquirer
  * id that goes in the VietQR payload). Source: the VietQR bank list bundled in the open-source vietqr-node library,
  * https://github.com/vietqr/vietqr-node/blob/main/lib/banks.json (fetched 03/12/2026; entries with
  * transferSupported = 1; e-wallets left out). See docs/DATA_SOURCES.md. Re-check against https://api.vietqr.io/v2/banks

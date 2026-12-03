@@ -107,9 +107,9 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D117 "My business isn't listed" (migration 0026, S6-04): submission with duplicate check → Admin calls back, links a listing (owner invite) or declines; Verified business endpoint, K's Partner optional
 - [x] D189 Booking requests + pay at the studio (migration 0035, WS1): per-class settings, customer sheet, My bookings, studio Bookings tab, attendance → Passport — `test:db`, unit, auth e2e
 - [ ] D189 follow-ups blocked on PO (rule 8): booking email / Zalo notifications (BOOK-02)
-- [x] D192 Prepaid bookings (migration 0037, WS2): payout account, deposit / full per class, awaiting payment + VietQR to the studio + I've paid + Received, expiry + late payment, first-visit offer (BOOK-03)
-- [ ] D192 follow-ups blocked on PO: automatic confirmation via payOS / SePay / Casso (BOOK-04); payment window + first-visit discount cap defaults; phone verification for one-offer-per-customer
-- [ ] WS3 Book now (instant + holds, migration 0038, D193) — after WS2 merges
+- [x] D196 Prepaid bookings (migration 0038, WS2): payout account, deposit / full per class, awaiting payment + VietQR to the studio + I've paid + Received, expiry + late payment, first-visit offer (BOOK-03)
+- [ ] D196 follow-ups blocked on PO: automatic confirmation via payOS / SePay / Casso (BOOK-04); payment window + first-visit discount cap defaults; phone verification for one-offer-per-customer
+- [ ] WS3 Book now (instant + holds, migration 0039, D197) — after WS2 merges
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
 - [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview

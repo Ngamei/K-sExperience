@@ -1,6 +1,6 @@
 "use client";
 /**
- * D192 · "Pay to secure your place": a booking the studio accepted waits for the customer's transfer. VietQR to the
+ * D196 · "Pay to secure your place": a booking the studio accepted waits for the customer's transfer. VietQR to the
  * studio's OWN account (amount + booking code as the transfer message), drawn in the browser (src/lib/payments), the
  * same details as text with copy buttons, a countdown to the deadline, and "I've paid" (only tells the studio; the
  * studio still taps "Received"). K's never holds the money. Payment-webhook auto-confirm is a PO-approval seam.

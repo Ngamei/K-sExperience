@@ -1,5 +1,5 @@
 /**
- * D192 — prepaid bookings end to end against the mock (mock-supabase.mjs emulates the 0037 rules; the real RLS +
+ * D196 — prepaid bookings end to end against the mock (mock-supabase.mjs emulates the 0038 rules; the real RLS +
  * functions are tested in PostgreSQL by `npm run test:db`). K's test business sample-pilates-studio (D187): its test
  * owner adds the studio's own payout account, turns on a 30% deposit and a first-visit offer; K's staff is the customer.
  * VietQR goes to the studio's account; the studio taps "Đã nhận tiền / Received". K's never holds the money.
@@ -63,7 +63,7 @@ async function setup(browser: Browser, deposit: boolean) {
 
 test.beforeEach(async () => { await mock("/__reset"); });
 
-test("deposit by VietQR to the studio: request → studio confirms → customer pays by QR → studio marks Received → confirmed (D192)", async ({ browser }) => {
+test("deposit by VietQR to the studio: request → studio confirms → customer pays by QR → studio marks Received → confirmed (D196)", async ({ browser }) => {
   const { owner, customer } = await setup(browser, true);
 
   await customer.goto(`/partner/sample/?id=${SAMPLE}`);
@@ -117,7 +117,7 @@ test("deposit by VietQR to the studio: request → studio confirms → customer 
   await expect(customer.getByTestId("my-booking-payment")).toContainText("135.000");
 });
 
-test("unpaid in time → expired; a late transfer can still be marked Received while there is room (D192)", async ({ browser }) => {
+test("unpaid in time → expired; a late transfer can still be marked Received while there is room (D196)", async ({ browser }) => {
   const { owner, customer } = await setup(browser, true);
   await customer.goto(`/partner/sample/?id=${SAMPLE}`);
   await customer.locator('[data-testid="pilates-slot-book"][data-slot="wed-18:00"]').click();
@@ -140,7 +140,7 @@ test("unpaid in time → expired; a late transfer can still be marked Received w
   await expect(owner.getByTestId("booking-upcoming").getByTestId("booking-scheduled")).toHaveAttribute("data-status", "confirmed");
 });
 
-test("first-visit offer: owner sets it below the published price → card on top → prepaid booking, once per customer (D192)", async ({ browser }) => {
+test("first-visit offer: owner sets it below the published price → card on top → prepaid booking, once per customer (D196)", async ({ browser }) => {
   const { owner, customer } = await setup(browser, false);
   const ed = owner.getByTestId("first-visit-editor");
   await ed.getByTestId("first-visit-price").fill("450000");

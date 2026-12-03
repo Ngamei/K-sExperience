@@ -1344,7 +1344,7 @@ insert into results select 'B: API functions never take a uuid; internal helpers
   not has_function_privilege('authenticated', 'booking_expire()', 'execute') and not has_function_privilege('authenticated', 'booking_published_offer(text, text)', 'execute')
   and not has_function_privilege('anon', 'my_bookings()', 'execute');
 -- end 0035 ------------------------------------------------------------------------------------------------
--- 0037 D192: prepaid bookings (VietQR to the studio, Received), payout account, first-visit offer -------------
+-- 0038 D196: prepaid bookings (VietQR to the studio, Received), payout account, first-visit offer -------------
 reset role;
 insert into auth.users (id, email, email_confirmed_at) values
   ('00000000-0000-0000-0000-000000000205', 'studiomgr@example.com', now()), ('00000000-0000-0000-0000-000000000206', 'custd@example.com', now()),
@@ -1585,7 +1585,7 @@ insert into results select 'P2: amount rule in SQL matches the app (30% of 333.3
   booking_amount_due('deposit', 'percent', 30, 333333, 1) = 100000 and booking_amount_due('deposit', 'percent', 10, 355000, 1) = 36000
   and booking_amount_due('deposit', 'percent', 10, 2000, 1) = 1000 and booking_amount_due('deposit', 'amount', 100000, 80000, 1) = 80000
   and booking_amount_due('full', null, null, 450000, 2) = 900000 and booking_amount_due('at_studio', null, null, 450000, 2) is null;
--- end 0037 ------------------------------------------------------------------------------------------------
+-- end 0038 ------------------------------------------------------------------------------------------------
 -- 0034 D191: Q&A (suggested + own questions) goes through the same draft → publish flow
 insert into results select 'Q: content accepts suggested and own questions, answered or not yet',
   partner_content_valid('{"qa":[{"key":"beginners","a":"Có, lớp nhóm nhỏ có huấn luyện viên kèm."},{"key":"parking"},{"q":"Có phòng tắm không?","a":"Có."}]}'::jsonb);
