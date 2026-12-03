@@ -2229,7 +2229,7 @@
         "at": "2026-12-03",
         "accepted": 23,
         "rejected": 0,
-        "warnings": 1,
+        "warnings": 2,
         "report": "research-exchange/reports/CC-SHOP-004.md"
       },
       "updatedAt": "2026-12-03"
@@ -2284,6 +2284,11 @@
       "experience": "food",
       "kind": "venues",
       "scope": "D192 round 3: HCMC venues for catalogue dishes that had no place.",
+      "claims": {
+        "districts": [
+          "TP. Hồ Chí Minh"
+        ]
+      },
       "assignedTo": "claude-code",
       "status": "imported",
       "sources": [
@@ -2297,12 +2302,7 @@
         "warnings": 1,
         "report": "research-exchange/reports/CC-FOOD-020.md"
       },
-      "updatedAt": "2026-12-03",
-      "claims": {
-        "districts": [
-          "TP. Hồ Chí Minh"
-        ]
-      }
+      "updatedAt": "2026-12-03"
     }
   ]
 }

@@ -117,3 +117,7 @@
 {"at":"2026-12-03T16:26:41.387Z","batchId":"CC-FOOD-017","action":"apply","result":"ok","accepted":12,"rejected":6,"warnings":1,"file":"research-exchange/inbox/CC-FOOD-017.json"}
 {"at":"2026-12-03T17:01:16.019Z","batchId":"CC-FOOD-020","action":"dry-run","result":"ok","accepted":1,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-FOOD-020.json"}
 {"at":"2026-12-03T17:01:24.178Z","batchId":"CC-FOOD-020","action":"apply","result":"ok","accepted":1,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-FOOD-020.json"}
+{"at":"2026-12-03T16:38:06.914Z","batchId":"CC-SHOP-004","action":"dry-run","result":"ok","accepted":21,"rejected":2,"warnings":1,"file":"research-exchange/inbox/CC-SHOP-004.json"}
+{"at":"2026-12-03T16:38:17.707Z","batchId":"CC-SHOP-004","action":"dry-run","result":"ok","accepted":23,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-SHOP-004.json"}
+{"at":"2026-12-03T16:38:29.640Z","batchId":"CC-SHOP-004","action":"apply","result":"ok","accepted":23,"rejected":0,"warnings":2,"file":"research-exchange/inbox/CC-SHOP-004.json"}
+{"at":"2026-12-03T17:34:00.299Z","batchId":"CC-FOOD-020","action":"dry-run","result":"ok","accepted":1,"rejected":0,"warnings":1,"file":"research-exchange/inbox/CC-FOOD-020.json"}
