@@ -46,7 +46,7 @@ const vi = {
   // studio (B2)
   tabPage: "Trang công khai", tabBookings: "Đặt chỗ", newCount: "{n} mới",
   studioTitle: "Đặt chỗ",
-  newRequests: "Yêu cầu mới · cần trả lời", noNew: "Không có yêu cầu mới.",
+  newBadge: "Mới", newRequests: "Yêu cầu mới · cần trả lời", noNew: "Không có yêu cầu mới.",
   firstTimer: "lần đầu", expiresIn: "Trả tại studio · hết hạn sau {left}", hoursMinutes: "{h} giờ {m} phút", minutes: "{m} phút",
   phoneShared: "SĐT: {phone}",
   confirm: "Xác nhận", suggest: "Đề xuất giờ khác", decline: "Từ chối",
@@ -123,7 +123,7 @@ const en: typeof vi = {
   },
   tabPage: "Public page", tabBookings: "Bookings", newCount: "{n} new",
   studioTitle: "Bookings",
-  newRequests: "New requests · need an answer", noNew: "No new requests.",
+  newBadge: "New", newRequests: "New requests · need an answer", noNew: "No new requests.",
   firstTimer: "first time", expiresIn: "Pay at the studio · expires in {left}", hoursMinutes: "{h} h {m} min", minutes: "{m} min",
   phoneShared: "Phone: {phone}",
   confirm: "Confirm", suggest: "Suggest another time", decline: "Decline",

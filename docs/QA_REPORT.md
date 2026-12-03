@@ -1,5 +1,16 @@
 # QA report
 
+## Booking requests + pay at the studio — D189, migration 0032 (2026-12-03, branch `claude/booking-request` from `main` @ `8bf6ac7`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` | ✅ ALL DB TESTS PASSED; 54 new `B:` checks — guests read settings only; booking off by default, only the studio turns it on (trial without times / packages refused); class times only, no past / inside cutoff / beyond 2 weeks; one open booking per time; capacity (requested places count, full refuses, a moved booking frees its place); phone stored only when shared and only shown to the studio; customers see only their own; the studio never sees the account id; staff read-only; confirm / suggest → accept / decline / cancel (customer + studio) / attendance transitions incl. refused ones; late-cancel flag; expiry on read; Attended writes the Passport `visited` row; samples bookable only by their test owner and staff; no API function takes a uuid (KEX-01) |
+| 2 | `tests/unit/booking-slots.test.ts` | ✅ 10 tests: weekly slot → dates in HCMC time (device-zone independent, month end, cutoff), labels, next free times, datetime-local → HCMC, `.ics` escaping, error codes |
+| 3 | `e2e-auth/bookings.spec.ts` | ✅ 3 tests × desktop + mobile: owner turns booking on (Book now / VietQR shown disabled) → customer taps a time → sheet → request → studio badge + note + shared phone → Confirm → customer sees confirmed with KS- code, `.ics` download, duplicate refused, cancel; suggest-time path → accept → confirmed at the new time; guests asked to sign in, strangers denied the Bookings tab |
+| 4 | `npm run qa` (branch up to date with `main` @ `8bf6ac7`) | ✅ exit 0 — typecheck · lint · **418** unit/integration · build · e2e **231** + 3 skipped · auth e2e **96** · modules e2e **74** |
+
+Not verified: the live Supabase project (migration not applied — merge to `main` applies it, D65); email / Zalo alerts (needs PO).
+
 ## K's test businesses — D187 (2026-12-03, branch `claude/partner-test-businesses`)
 
 | # | Check | Result |

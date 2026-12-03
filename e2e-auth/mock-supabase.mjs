@@ -32,7 +32,7 @@ RESTAURANTS.push({ id: SAMPLE_PILATES_ID, name: "[SAMPLE] Studio Pilates thử n
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
-const reset = () => { db = { partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
+const reset = () => { db = { booking: { settings: {}, rows: [] }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
 reset();
 
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
@@ -185,6 +185,126 @@ createServer(async (req, res) => {
       return send(res, 204);
     }
     return send(res, 403, { code: "42501", message: "permission denied" }); // no delete
+  }
+  // ---- 0032 D189: booking requests. Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -----
+  // Test hook: make a signed-up user the test owner of sample-pilates-studio with a published class (every day 07:00 + 18:00).
+  if (p === "/__seed-booking-studio") {
+    const u = db.users.find((x) => x.email === url.searchParams.get("email"));
+    if (!u) return send(res, 404, { message: "no such user" });
+    db.partner.access.push({ id: randomUUID(), establishment_id: SAMPLE_PILATES_ID, user_id: u.id, role: "owner", source: "invitation", created_at: new Date().toISOString(), revoked_at: null });
+    const slots = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"].flatMap((d) => [`${d}-07:00`, `${d}-18:00`]);
+    db.partner.pubs[SAMPLE_PILATES_ID] = { establishment_id: SAMPLE_PILATES_ID, published_at: new Date().toISOString(), hidden: false, content: { hours: { mon: [["07:00", "20:00"]], tue: [], wed: [], thu: [], fri: [], sat: [], sun: [] }, offers: [
+      { kind: "class", title: "Reformer nhóm nhỏ", format: "Nhóm nhỏ", max_people: 6, duration_min: 50, price_vnd: 450000, unit: "buổi", slots },
+      { kind: "package", title: "Gói 10 buổi", sessions: 10, price_vnd: 4000000 }] } };
+    return send(res, 200, { ok: true });
+  }
+  if (p === "/__bookings") return send(res, 200, db.booking);
+  if (p.startsWith("/rest/v1/rpc/") && ["booking_offer_settings", "set_booking_settings", "request_booking", "my_bookings", "partner_bookings", "partner_booking_badges",
+    "respond_booking", "accept_suggestion", "cancel_booking", "mark_attendance"].includes(p.slice(13))) {
+    const fn = p.slice(13), a = await readBody(req), sub = subOf(req), B = db.booking, P = db.partner;
+    const staff = Boolean(sub && ["admin", "editor", "researcher", "reviewer"].includes(db.roles[sub]));
+    const isPartner = (est) => P.access.some((x) => x.establishment_id === est && x.user_id === sub && !x.revoked_at);
+    const refuse = (code) => send(res, 400, { code: "P0001", message: `booking_refused:${code}`, details: null, hint: null });
+    const HOUR = 3600e3, OFF = 7 * HOUR, now = Date.now();
+    const key = (t) => createHash("sha256").update(String(t ?? "").trim().toLowerCase()).digest("hex").slice(0, 12);
+    const slotOf = (ms) => { const d = new Date(ms + OFF); return `${["sun", "mon", "tue", "wed", "thu", "fri", "sat"][d.getUTCDay()]}-${String(d.getUTCHours()).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`; };
+    const offers = (est) => (P.pubs[est] && !P.pubs[est].hidden ? P.pubs[est].content.offers ?? [] : []).filter((o) => o.kind === "trial" || o.kind === "class");
+    const offer = (est, k) => offers(est).find((o) => key(o.title) === k);
+    const canSee = (est) => { const r = RESTAURANTS.find((x) => x.id === est); return Boolean(r && (!r.is_sample || isPartner(est) || staff)); };
+    const settingsOf = (est, k) => B.settings[`${est}|${k}`];
+    const t = (iso) => new Date(iso).getTime();
+    const taken = (est, k, ms, except) => B.rows.filter((b) => b.establishment_id === est && b.offer_key === k && b.id !== except
+      && ((["requested", "confirmed"].includes(b.status) && t(b.slot_start) === ms) || (b.status === "suggested" && t(b.suggested_start) === ms))).reduce((n, b) => n + b.party_size, 0);
+    const expire = () => B.rows.forEach((b) => {
+      const cut = (settingsOf(b.establishment_id, b.offer_key)?.cutoff_hours ?? 0) * HOUR;
+      if ((b.status === "requested" && (t(b.reply_deadline) <= now || t(b.slot_start) <= now)) || (b.status === "suggested" && t(b.suggested_start) <= now + cut)) b.status = "expired";
+    });
+    const row = (b, studio) => { const r = RESTAURANTS.find((x) => x.id === b.establishment_id); const out = { ...b, establishment_name: P.pubs[b.establishment_id]?.content?.name ?? r?.name, establishment_address: r?.address ?? null, lat: null, lon: null, is_sample: Boolean(r?.is_sample) }; if (studio) delete out.customer_id; return out; };
+    expire();
+    if (fn === "booking_offer_settings") {
+      if (!canSee(a.est)) return send(res, 200, { offers: [], taken: [] });
+      const list = offers(a.est).map((o) => { const k = key(o.title), st = settingsOf(a.est, k) ?? {}; return { offer_key: k, title: o.title, kind: o.kind, max_people: o.max_people ?? null, has_times: (o.slots ?? []).length > 0,
+        mode: st.mode ?? "off", spots: st.spots ?? o.max_people ?? 1, free_cancel_hours: st.free_cancel_hours ?? 12, reply_hours: st.reply_hours ?? 12, cutoff_hours: st.cutoff_hours ?? 2, payment_mode: st.payment_mode ?? "at_studio" }; });
+      const m = new Map();
+      for (const b of B.rows.filter((x) => x.establishment_id === a.est && ["requested", "confirmed", "suggested"].includes(x.status))) { const at = b.suggested_start ?? b.slot_start, k2 = `${b.offer_key}|${t(at)}`; m.set(k2, { offer_key: b.offer_key, slot_start: new Date(t(at)).toISOString(), taken: (m.get(k2)?.taken ?? 0) + b.party_size }); }
+      return send(res, 200, { offers: list, taken: [...m.values()] });
+    }
+    if (!sub) return send(res, 401, { message: "not_authenticated" });
+    if (fn === "partner_booking_badges") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, new_requests: B.rows.filter((b) => b.establishment_id === x.establishment_id && b.status === "requested").length })));
+    if (fn === "my_bookings") return send(res, 200, B.rows.filter((b) => b.customer_id === sub).sort((x, y) => y.slot_start.localeCompare(x.slot_start)).map((b) => row(b, false)));
+    if (fn === "partner_bookings") return isPartner(a.est) || staff ? send(res, 200, B.rows.filter((b) => b.establishment_id === a.est).sort((x, y) => x.slot_start.localeCompare(y.slot_start)).map((b) => row(b, true))) : send(res, 403, { code: "42501", message: "not_partner" });
+    if (fn === "set_booking_settings") {
+      if (!isPartner(a.est)) return send(res, 403, { code: "42501", message: "not_partner" });
+      const o = offer(a.est, a.okey);
+      if (!o) return refuse("offer_not_published");
+      if (a.settings.mode === "request" && !(o.slots ?? []).length) return refuse("offer_has_no_times");
+      B.settings[`${a.est}|${a.okey}`] = { mode: "off", spots: 1, free_cancel_hours: 12, reply_hours: 12, cutoff_hours: 2, payment_mode: "at_studio", ...a.settings };
+      return send(res, 204);
+    }
+    if (fn === "request_booking") {
+      if (!canSee(a.est)) return refuse("unknown_listing");
+      const o = offer(a.est, a.okey), st = settingsOf(a.est, a.okey), ms = t(a.slot);
+      if (!o || !st || st.mode !== "request") return refuse("booking_off");
+      if (!(o.slots ?? []).includes(slotOf(ms))) return refuse("not_a_class_time");
+      if (ms <= now + st.cutoff_hours * HOUR) return refuse("too_late");
+      if (ms > now + 15 * 24 * HOUR) return refuse("too_far");
+      if (!(a.party >= 1 && a.party <= 20)) return refuse("party_size");
+      if (a.share && !/^\+?[0-9 .-]{8,20}$/.test(a.phone ?? "")) return refuse("phone");
+      if (B.rows.some((b) => b.customer_id === sub && b.establishment_id === a.est && b.offer_key === a.okey && t(b.slot_start) === ms && ["requested", "suggested", "confirmed"].includes(b.status))) return refuse("already_booked");
+      if (taken(a.est, a.okey, ms) + a.party > st.spots) return refuse("full");
+      const name = db.tables.user_profiles.find((x) => x.user_id === sub)?.display_name || "Khách";
+      const code = "KS-" + Array.from(randomBytes(5)).map((x) => "23456789ABCDEFGHJKLMNPQRSTUVWXYZ"[x % 32]).join("");
+      const b = { id: randomUUID(), code, establishment_id: a.est, customer_id: sub, customer_name: name, offer_key: a.okey, offer_title: o.title, offer_kind: o.kind,
+        slot_start: new Date(ms).toISOString(), slot_end: new Date(ms + (o.duration_min ?? 60) * 60e3).toISOString(), party_size: a.party, first_time: Boolean(a.first), note: a.customer_note?.trim() || null,
+        share_phone: Boolean(a.share), customer_phone: a.share ? a.phone.trim() : null, status: "requested", suggested_start: null, suggested_end: null, studio_message: null, payment_mode: st.payment_mode,
+        price_vnd: o.price_vnd ?? null, price_unit: o.unit ?? null, free_cancel_hours: st.free_cancel_hours, reply_deadline: new Date(Math.min(now + st.reply_hours * HOUR, ms - st.cutoff_hours * HOUR)).toISOString(),
+        late_cancel: false, created_at: new Date().toISOString(), updated_at: new Date().toISOString(), decided_at: null };
+      B.rows.push(b);
+      return send(res, 200, { id: b.id, code, reply_deadline: b.reply_deadline });
+    }
+    const b = B.rows.find((x) => x.id === a.bid);
+    if (fn === "respond_booking") {
+      if (!b || !isPartner(b.establishment_id)) return refuse("not_found");
+      if (b.status !== "requested") return refuse("bad_transition");
+      const msg = a.message?.trim() || null;
+      if (a.action === "confirm" || a.action === "decline") { Object.assign(b, { status: a.action === "confirm" ? "confirmed" : "declined", studio_message: msg, decided_at: new Date().toISOString() }); return send(res, 200, b.status); }
+      if (a.action === "suggest") {
+        const ms = t(a.suggested), st = settingsOf(b.establishment_id, b.offer_key);
+        if (!a.suggested || ms <= now + (st?.cutoff_hours ?? 0) * HOUR || ms === t(b.slot_start)) return refuse("bad_suggestion");
+        if (taken(b.establishment_id, b.offer_key, ms, b.id) + b.party_size > (st?.spots ?? 1)) return refuse("full");
+        Object.assign(b, { status: "suggested", suggested_start: new Date(ms).toISOString(), suggested_end: new Date(ms + t(b.slot_end) - t(b.slot_start)).toISOString(), studio_message: msg, decided_at: new Date().toISOString() });
+        return send(res, 200, "suggested");
+      }
+      return refuse("bad_action");
+    }
+    if (fn === "accept_suggestion") {
+      if (!b || b.customer_id !== sub) return refuse("not_found");
+      if (b.status !== "suggested") return refuse("bad_transition");
+      if (!a.accept) { b.status = "cancelled_by_customer"; return send(res, 200, b.status); }
+      const st = settingsOf(b.establishment_id, b.offer_key);
+      if (taken(b.establishment_id, b.offer_key, t(b.suggested_start), b.id) + b.party_size > (st?.spots ?? 1)) return refuse("full");
+      Object.assign(b, { status: "confirmed", slot_start: b.suggested_start, slot_end: b.suggested_end, suggested_start: null, suggested_end: null });
+      return send(res, 200, "confirmed");
+    }
+    if (fn === "cancel_booking") {
+      if (!b || !(b.customer_id === sub || isPartner(b.establishment_id))) return refuse("not_found");
+      if (t(b.slot_start) <= now) return refuse("bad_transition");
+      if (b.customer_id === sub) {
+        if (!["requested", "suggested", "confirmed"].includes(b.status)) return refuse("bad_transition");
+        Object.assign(b, { late_cancel: b.status === "confirmed" && now > t(b.slot_start) - b.free_cancel_hours * HOUR, status: "cancelled_by_customer" });
+        return send(res, 200, b.status);
+      }
+      if (!["confirmed", "suggested"].includes(b.status)) return refuse("bad_transition");
+      Object.assign(b, { status: "cancelled_by_studio", studio_message: a.message?.trim() || b.studio_message });
+      return send(res, 200, b.status);
+    }
+    if (fn === "mark_attendance") {
+      if (!b || !isPartner(b.establishment_id)) return refuse("not_found");
+      if (!(b.status === "confirmed" || (b.status === "no_show" && a.attended))) return refuse("bad_transition");
+      if (now < t(b.slot_start) - HOUR) return refuse("not_yet");
+      b.status = a.attended ? "attended" : "no_show";
+      return send(res, 200, b.status);
+    }
   }
   // ---- 0020 Partner Portal (D99). Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -------
   if (p === "/__partner") return send(res, 200, db.partner);

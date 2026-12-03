@@ -131,7 +131,7 @@ function NewRequests({ rows, offers, facts, taken, b, est }: { rows: Booking[]; 
             <li key={r.id} className="border-b border-line/60 py-3 last:border-0" data-testid="booking-request" data-code={r.code}>
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div className="min-w-0 text-sm">
-                  <Badge tone="forest">{b.status.requested}</Badge> <strong className="font-medium" data-testid="booking-request-name">{r.customer_name}</strong>{r.first_time && <span className="text-muted"> · {b.firstTimer}</span>}
+                  <Badge tone="forest">{b.newBadge}</Badge> <strong className="font-medium" data-testid="booking-request-name">{r.customer_name}</strong>{r.first_time && <span className="text-muted"> · {b.firstTimer}</span>}
                   <span className="block text-[13.5px]">{r.offer_title} · {whenLabel(start, end, locale)} · {fill(b.people, { n: String(r.party_size) })}</span>
                   {r.note && <span className="block text-xs text-muted">“{r.note}”</span>}
                   {r.customer_phone && <span className="block text-xs" data-testid="booking-request-phone">{fill(b.phoneShared, { phone: r.customer_phone })}</span>}
