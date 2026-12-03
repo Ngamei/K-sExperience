@@ -32,7 +32,7 @@ RESTAURANTS.push({ id: SAMPLE_PILATES_ID, name: "[SAMPLE] Studio Pilates thử n
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
-const reset = () => { db = { booking: { settings: {}, rows: [] }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
+const reset = () => { db = { booking: { settings: {}, rows: [], payout: {}, firstVisit: {} }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
 reset();
 
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
@@ -199,8 +199,12 @@ createServer(async (req, res) => {
     return send(res, 200, { ok: true });
   }
   if (p === "/__bookings") return send(res, 200, db.booking);
+  // D192 test hook: the money "arrived" late — push a waiting booking's payment deadline into the past.
+  if (p === "/__expire-payment") { const b = db.booking.rows.find((x) => x.code === url.searchParams.get("code")); if (b) b.pay_deadline = new Date(Date.now() - 60e3).toISOString(); return send(res, 200, { ok: Boolean(b) }); }
   if (p.startsWith("/rest/v1/rpc/") && ["booking_offer_settings", "set_booking_settings", "request_booking", "my_bookings", "partner_bookings", "partner_booking_badges",
-    "respond_booking", "accept_suggestion", "cancel_booking", "mark_attendance"].includes(p.slice(13))) {
+    "respond_booking", "accept_suggestion", "cancel_booking", "mark_attendance",
+    // 0037 D192: prepaid bookings
+    "payout_account", "set_payout_account", "set_first_visit_offer", "my_first_visit_offer", "booking_payment", "booking_customer_paid", "mark_booking_paid"].includes(p.slice(13))) {
     const fn = p.slice(13), a = await readBody(req), sub = subOf(req), B = db.booking, P = db.partner;
     const staff = Boolean(sub && ["admin", "editor", "researcher", "reviewer"].includes(db.roles[sub]));
     const isPartner = (est) => P.access.some((x) => x.establishment_id === est && x.user_id === sub && !x.revoked_at);
@@ -214,23 +218,71 @@ createServer(async (req, res) => {
     const settingsOf = (est, k) => B.settings[`${est}|${k}`];
     const t = (iso) => new Date(iso).getTime();
     const taken = (est, k, ms, except) => B.rows.filter((b) => b.establishment_id === est && b.offer_key === k && b.id !== except
-      && ((["requested", "confirmed"].includes(b.status) && t(b.slot_start) === ms) || (b.status === "suggested" && t(b.suggested_start) === ms))).reduce((n, b) => n + b.party_size, 0);
+      && ((["requested", "awaiting_payment", "confirmed"].includes(b.status) && t(b.slot_start) === ms) || (b.status === "suggested" && t(b.suggested_start) === ms))).reduce((n, b) => n + b.party_size, 0);
     const expire = () => B.rows.forEach((b) => {
       const cut = (settingsOf(b.establishment_id, b.offer_key)?.cutoff_hours ?? 0) * HOUR;
-      if ((b.status === "requested" && (t(b.reply_deadline) <= now || t(b.slot_start) <= now)) || (b.status === "suggested" && t(b.suggested_start) <= now + cut)) b.status = "expired";
+      if ((b.status === "requested" && (t(b.reply_deadline) <= now || t(b.slot_start) <= now)) || (b.status === "suggested" && t(b.suggested_start) <= now + cut)
+        || (b.status === "awaiting_payment" && (t(b.pay_deadline) <= now || t(b.slot_start) <= now))) b.status = "expired";
     });
+    const isOwner = (est) => P.access.some((x) => x.establishment_id === est && x.user_id === sub && !x.revoked_at && x.role === "owner");
+    const hcmcDate = (ms) => new Date(ms + OFF).toISOString().slice(0, 10);
+    const weekOf = (ms) => { const d = new Date(ms + OFF); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7)); return d.toISOString().slice(0, 10); };
+    const due = (mode, dt, dv, price, party) => mode === "full" ? price * party : mode === "deposit" && dt === "amount" ? Math.min(dv * party, price * party)
+      : mode === "deposit" && dt === "percent" ? Math.min(price * party, Math.max(1000, Math.round((price * party * dv) / 100 / 1000) * 1000)) : null;
+    const counts = (b) => !["declined", "expired", "cancelled_by_customer", "cancelled_by_studio"].includes(b.status);
+    const firstVisit = (est) => {
+      const f = B.firstVisit[est]; if (!f || !f.active || f.ends_on < hcmcDate(now)) return null;
+      const o = offer(est, f.offer_key), st = settingsOf(est, f.offer_key);
+      if (!o || !(o.price_vnd > f.price_vnd) || !st || st.mode === "off" || !B.payout[est]) return null;
+      return { offer_key: f.offer_key, title: o.title, price_vnd: f.price_vnd, published_price_vnd: o.price_vnd, unit: o.unit ?? null, discount_pct: Math.round(100 - (f.price_vnd * 100) / o.price_vnd),
+        spots_per_week: f.spots_per_week, starts_on: f.starts_on, ends_on: f.ends_on };
+    };
+    const fvUsed = (est, week) => B.rows.filter((b) => b.establishment_id === est && b.first_visit_offer && weekOf(t(b.slot_start)) === week && counts(b)).length;
+    const afterYes = (b) => { if (b.amount_due_vnd == null) return "confirmed"; const st = settingsOf(b.establishment_id, b.offer_key); b.pay_deadline = new Date(Math.min(now + (st?.pay_window_min ?? 30) * 60e3, t(b.suggested_start ?? b.slot_start))).toISOString(); return "awaiting_payment"; };
     const row = (b, studio) => { const r = RESTAURANTS.find((x) => x.id === b.establishment_id); const out = { ...b, establishment_name: P.pubs[b.establishment_id]?.content?.name ?? r?.name, establishment_address: r?.address ?? null, lat: null, lon: null, is_sample: Boolean(r?.is_sample) }; if (studio) delete out.customer_id; return out; };
     expire();
     if (fn === "booking_offer_settings") {
-      if (!canSee(a.est)) return send(res, 200, { offers: [], taken: [] });
+      if (!canSee(a.est)) return send(res, 200, { offers: [], taken: [], first_visit: null });
       const list = offers(a.est).map((o) => { const k = key(o.title), st = settingsOf(a.est, k) ?? {}; return { offer_key: k, title: o.title, kind: o.kind, max_people: o.max_people ?? null, has_times: (o.slots ?? []).length > 0,
-        mode: st.mode ?? "off", spots: st.spots ?? o.max_people ?? 1, free_cancel_hours: st.free_cancel_hours ?? 12, reply_hours: st.reply_hours ?? 12, cutoff_hours: st.cutoff_hours ?? 2, payment_mode: st.payment_mode ?? "at_studio" }; });
+        mode: st.mode ?? "off", spots: st.spots ?? o.max_people ?? 1, free_cancel_hours: st.free_cancel_hours ?? 12, reply_hours: st.reply_hours ?? 12, cutoff_hours: st.cutoff_hours ?? 2, payment_mode: st.payment_mode ?? "at_studio",
+        price_vnd: o.price_vnd ?? null, deposit_type: st.deposit_type ?? null, deposit_value: st.deposit_value ?? null, pay_window_min: st.pay_window_min ?? 30 }; });
       const m = new Map();
-      for (const b of B.rows.filter((x) => x.establishment_id === a.est && ["requested", "confirmed", "suggested"].includes(x.status))) { const at = b.suggested_start ?? b.slot_start, k2 = `${b.offer_key}|${t(at)}`; m.set(k2, { offer_key: b.offer_key, slot_start: new Date(t(at)).toISOString(), taken: (m.get(k2)?.taken ?? 0) + b.party_size }); }
-      return send(res, 200, { offers: list, taken: [...m.values()] });
+      for (const b of B.rows.filter((x) => x.establishment_id === a.est && ["requested", "awaiting_payment", "confirmed", "suggested"].includes(x.status))) { const at = b.suggested_start ?? b.slot_start, k2 = `${b.offer_key}|${t(at)}`; m.set(k2, { offer_key: b.offer_key, slot_start: new Date(t(at)).toISOString(), taken: (m.get(k2)?.taken ?? 0) + b.party_size }); }
+      let fv = firstVisit(a.est);
+      if (fv) fv = { ...fv, used: [...new Set(Array.from({ length: 16 }, (_, d) => weekOf(now + d * 24 * HOUR)))].map((w) => ({ week: w, n: fvUsed(a.est, w) })),
+        mine_used: Boolean(sub && B.rows.some((b) => b.customer_id === sub && b.establishment_id === a.est && ((b.first_visit_offer && counts(b)) || b.status === "attended"))) };
+      return send(res, 200, { offers: list, taken: [...m.values()], first_visit: fv });
     }
     if (!sub) return send(res, 401, { message: "not_authenticated" });
-    if (fn === "partner_booking_badges") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, new_requests: B.rows.filter((b) => b.establishment_id === x.establishment_id && b.status === "requested").length })));
+    if (fn === "partner_booking_badges") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id,
+      new_requests: B.rows.filter((b) => b.establishment_id === x.establishment_id && b.status === "requested").length, payments_due: B.rows.filter((b) => b.establishment_id === x.establishment_id && b.status === "awaiting_payment").length })));
+    if (fn === "payout_account") { if (!isPartner(a.est) && !staff) return send(res, 403, { code: "42501", message: "not_partner" }); const x = B.payout[a.est]; return send(res, 200, x ? { bank_bin: x.bank_bin, account_no: x.account_no, account_name: x.account_name, updated_at: x.updated_at, ...(staff ? { verified_by_ks: false } : {}) } : null); }
+    if (fn === "set_payout_account") {
+      if (!isOwner(a.est)) return send(res, 403, { code: "42501", message: "not_owner" });
+      if (a.bin == null && a.account == null && a.holder == null) {
+        if (Object.entries(B.settings).some(([k, v]) => k.startsWith(a.est + "|") && v.payment_mode !== "at_studio") || B.firstVisit[a.est]?.active) return refuse("payout_in_use");
+        delete B.payout[a.est]; return send(res, 204);
+      }
+      if (!/^\d{6}$/.test(a.bin ?? "")) return refuse("bad_bank");
+      if (!/^[0-9A-Za-z]{4,19}$/.test((a.account ?? "").trim())) return refuse("bad_account");
+      const nm = (a.holder ?? "").trim().toUpperCase(); if (!/^[A-Z0-9 .-]{2,50}$/.test(nm)) return refuse("bad_account_name");
+      B.payout[a.est] = { bank_bin: a.bin, account_no: a.account.trim(), account_name: nm, updated_at: new Date().toISOString() };
+      return send(res, 204);
+    }
+    if (fn === "my_first_visit_offer") { if (!isPartner(a.est) && !staff) return send(res, 403, { code: "42501", message: "not_partner" }); const f = B.firstVisit[a.est]; return send(res, 200, f ? { ...f, live: Boolean(firstVisit(a.est)) } : null); }
+    if (fn === "set_first_visit_offer") {
+      if (!isPartner(a.est)) return send(res, 403, { code: "42501", message: "not_partner" });
+      if (!a.details) { if (B.firstVisit[a.est]) B.firstVisit[a.est].active = false; return send(res, 204); }
+      const d = a.details, o = offer(a.est, d.offer_key), st = settingsOf(a.est, d.offer_key);
+      if (!o) return refuse("offer_not_published");
+      if (!st || st.mode === "off") return refuse("booking_off");
+      if (!B.payout[a.est]) return refuse("no_payout_account");
+      if (!(o.price_vnd > 0)) return refuse("price_unpublished");
+      if (!(d.price_vnd >= 1000 && d.price_vnd < o.price_vnd)) return refuse("offer_not_below_price");
+      if (!d.starts_on || !d.ends_on || d.ends_on < d.starts_on || d.ends_on < hcmcDate(now)) return refuse("bad_dates");
+      B.firstVisit[a.est] = { offer_key: d.offer_key, price_vnd: d.price_vnd, spots_per_week: d.spots_per_week, starts_on: d.starts_on, ends_on: d.ends_on, active: true };
+      return send(res, 204);
+    }
     if (fn === "my_bookings") return send(res, 200, B.rows.filter((b) => b.customer_id === sub).sort((x, y) => y.slot_start.localeCompare(x.slot_start)).map((b) => row(b, false)));
     if (fn === "partner_bookings") return isPartner(a.est) || staff ? send(res, 200, B.rows.filter((b) => b.establishment_id === a.est).sort((x, y) => x.slot_start.localeCompare(y.slot_start)).map((b) => row(b, true))) : send(res, 403, { code: "42501", message: "not_partner" });
     if (fn === "set_booking_settings") {
@@ -238,7 +290,8 @@ createServer(async (req, res) => {
       const o = offer(a.est, a.okey);
       if (!o) return refuse("offer_not_published");
       if (a.settings.mode === "request" && !(o.slots ?? []).length) return refuse("offer_has_no_times");
-      B.settings[`${a.est}|${a.okey}`] = { mode: "off", spots: 1, free_cancel_hours: 12, reply_hours: 12, cutoff_hours: 2, payment_mode: "at_studio", ...a.settings };
+      if ((a.settings.payment_mode ?? "at_studio") !== "at_studio") { if (!(o.price_vnd > 0)) return refuse("price_unpublished"); if (!B.payout[a.est]) return refuse("no_payout_account"); }
+      B.settings[`${a.est}|${a.okey}`] = { mode: "off", spots: 1, free_cancel_hours: 12, reply_hours: 12, cutoff_hours: 2, payment_mode: "at_studio", pay_window_min: 30, ...a.settings };
       return send(res, 204);
     }
     if (fn === "request_booking") {
@@ -250,24 +303,36 @@ createServer(async (req, res) => {
       if (ms > now + 15 * 24 * HOUR) return refuse("too_far");
       if (!(a.party >= 1 && a.party <= 20)) return refuse("party_size");
       if (a.share && !/^\+?[0-9 .-]{8,20}$/.test(a.phone ?? "")) return refuse("phone");
-      if (B.rows.some((b) => b.customer_id === sub && b.establishment_id === a.est && b.offer_key === a.okey && t(b.slot_start) === ms && ["requested", "suggested", "confirmed"].includes(b.status))) return refuse("already_booked");
+      if (B.rows.some((b) => b.customer_id === sub && b.establishment_id === a.est && b.offer_key === a.okey && t(b.slot_start) === ms && ["requested", "suggested", "awaiting_payment", "confirmed"].includes(b.status))) return refuse("already_booked");
+      let price = o.price_vnd ?? null, pm = st.payment_mode;
+      if (a.first_visit) {
+        const fv = firstVisit(a.est);
+        if (!fv || fv.offer_key !== a.okey) return refuse("offer_unavailable");
+        if (hcmcDate(ms) < fv.starts_on || hcmcDate(ms) > fv.ends_on) return refuse("offer_dates");
+        if (a.party !== 1) return refuse("offer_one_person");
+        if (B.rows.some((b) => b.customer_id === sub && b.establishment_id === a.est && b.status === "attended")) return refuse("not_first_visit");
+        if (B.rows.some((b) => b.customer_id === sub && b.establishment_id === a.est && b.first_visit_offer && counts(b))) return refuse("offer_used");
+        if (fvUsed(a.est, weekOf(ms)) >= fv.spots_per_week) return refuse("offer_full");
+        price = fv.price_vnd; pm = "full";
+      } else if (pm !== "at_studio" && !(price > 0)) return refuse("price_unpublished");
       if (taken(a.est, a.okey, ms) + a.party > st.spots) return refuse("full");
       const name = db.tables.user_profiles.find((x) => x.user_id === sub)?.display_name || "Khách";
       const code = "KS-" + Array.from(randomBytes(5)).map((x) => "23456789ABCDEFGHJKLMNPQRSTUVWXYZ"[x % 32]).join("");
       const b = { id: randomUUID(), code, establishment_id: a.est, customer_id: sub, customer_name: name, offer_key: a.okey, offer_title: o.title, offer_kind: o.kind,
         slot_start: new Date(ms).toISOString(), slot_end: new Date(ms + (o.duration_min ?? 60) * 60e3).toISOString(), party_size: a.party, first_time: Boolean(a.first), note: a.customer_note?.trim() || null,
-        share_phone: Boolean(a.share), customer_phone: a.share ? a.phone.trim() : null, status: "requested", suggested_start: null, suggested_end: null, studio_message: null, payment_mode: st.payment_mode,
-        price_vnd: o.price_vnd ?? null, price_unit: o.unit ?? null, free_cancel_hours: st.free_cancel_hours, reply_deadline: new Date(Math.min(now + st.reply_hours * HOUR, ms - st.cutoff_hours * HOUR)).toISOString(),
+        share_phone: Boolean(a.share), customer_phone: a.share ? a.phone.trim() : null, status: "requested", suggested_start: null, suggested_end: null, studio_message: null, payment_mode: pm,
+        price_vnd: price, published_price_vnd: o.price_vnd ?? null, amount_due_vnd: due(pm, st.deposit_type, st.deposit_value, price, a.party), first_visit_offer: Boolean(a.first_visit),
+        pay_deadline: null, customer_paid_at: null, paid_at: null, price_unit: o.unit ?? null, free_cancel_hours: st.free_cancel_hours, reply_deadline: new Date(Math.min(now + st.reply_hours * HOUR, ms - st.cutoff_hours * HOUR)).toISOString(),
         late_cancel: false, created_at: new Date().toISOString(), updated_at: new Date().toISOString(), decided_at: null };
       B.rows.push(b);
-      return send(res, 200, { id: b.id, code, reply_deadline: b.reply_deadline });
+      return send(res, 200, { id: b.id, code, reply_deadline: b.reply_deadline, amount_due_vnd: b.amount_due_vnd, pay_window_min: st.pay_window_min ?? 30 });
     }
     const b = B.rows.find((x) => x.id === a.bid);
     if (fn === "respond_booking") {
       if (!b || !isPartner(b.establishment_id)) return refuse("not_found");
       if (b.status !== "requested") return refuse("bad_transition");
       const msg = a.message?.trim() || null;
-      if (a.action === "confirm" || a.action === "decline") { Object.assign(b, { status: a.action === "confirm" ? "confirmed" : "declined", studio_message: msg, decided_at: new Date().toISOString() }); return send(res, 200, b.status); }
+      if (a.action === "confirm" || a.action === "decline") { Object.assign(b, { status: a.action === "confirm" ? afterYes(b) : "declined", studio_message: msg, decided_at: new Date().toISOString() }); return send(res, 200, b.status); }
       if (a.action === "suggest") {
         const ms = t(a.suggested), st = settingsOf(b.establishment_id, b.offer_key);
         if (!a.suggested || ms <= now + (st?.cutoff_hours ?? 0) * HOUR || ms === t(b.slot_start)) return refuse("bad_suggestion");
@@ -283,20 +348,44 @@ createServer(async (req, res) => {
       if (!a.accept) { b.status = "cancelled_by_customer"; return send(res, 200, b.status); }
       const st = settingsOf(b.establishment_id, b.offer_key);
       if (taken(b.establishment_id, b.offer_key, t(b.suggested_start), b.id) + b.party_size > (st?.spots ?? 1)) return refuse("full");
-      Object.assign(b, { status: "confirmed", slot_start: b.suggested_start, slot_end: b.suggested_end, suggested_start: null, suggested_end: null });
-      return send(res, 200, "confirmed");
+      const nxt = afterYes(b);
+      Object.assign(b, { status: nxt, slot_start: b.suggested_start, slot_end: b.suggested_end, suggested_start: null, suggested_end: null });
+      return send(res, 200, nxt);
     }
     if (fn === "cancel_booking") {
       if (!b || !(b.customer_id === sub || isPartner(b.establishment_id))) return refuse("not_found");
       if (t(b.slot_start) <= now) return refuse("bad_transition");
       if (b.customer_id === sub) {
-        if (!["requested", "suggested", "confirmed"].includes(b.status)) return refuse("bad_transition");
+        if (!["requested", "suggested", "awaiting_payment", "confirmed"].includes(b.status)) return refuse("bad_transition");
         Object.assign(b, { late_cancel: b.status === "confirmed" && now > t(b.slot_start) - b.free_cancel_hours * HOUR, status: "cancelled_by_customer" });
         return send(res, 200, b.status);
       }
-      if (!["confirmed", "suggested"].includes(b.status)) return refuse("bad_transition");
+      if (!["confirmed", "suggested", "awaiting_payment"].includes(b.status)) return refuse("bad_transition");
       Object.assign(b, { status: "cancelled_by_studio", studio_message: a.message?.trim() || b.studio_message });
       return send(res, 200, b.status);
+    }
+    if (fn === "booking_payment") {
+      if (!b || !(b.customer_id === sub || isPartner(b.establishment_id))) return refuse("not_found");
+      if (b.status !== "awaiting_payment") return refuse("bad_transition");
+      const x = B.payout[b.establishment_id]; if (!x) return refuse("no_payout_account");
+      return send(res, 200, { bank_bin: x.bank_bin, account_no: x.account_no, account_name: x.account_name, amount_vnd: b.amount_due_vnd, message: b.code.replace("-", ""), pay_deadline: b.pay_deadline });
+    }
+    if (fn === "booking_customer_paid") {
+      if (!b || b.customer_id !== sub) return refuse("not_found");
+      if (b.status !== "awaiting_payment") return refuse("bad_transition");
+      b.customer_paid_at ??= new Date().toISOString();
+      return send(res, 204);
+    }
+    if (fn === "mark_booking_paid") {
+      if (!b || !isPartner(b.establishment_id)) return refuse("not_found");
+      if (b.amount_due_vnd == null) return refuse("nothing_to_pay");
+      if (!(b.status === "awaiting_payment" || (b.status === "expired" && b.pay_deadline && !b.paid_at))) return refuse("bad_transition");
+      if (b.status === "expired") {
+        if (t(b.slot_start) <= now) return refuse("too_late");
+        if (taken(b.establishment_id, b.offer_key, t(b.slot_start), b.id) + b.party_size > (settingsOf(b.establishment_id, b.offer_key)?.spots ?? 1)) return refuse("full");
+      }
+      Object.assign(b, { status: "confirmed", paid_at: new Date().toISOString() });
+      return send(res, 200, "confirmed");
     }
     if (fn === "mark_attendance") {
       if (!b || !isPartner(b.establishment_id)) return refuse("not_found");

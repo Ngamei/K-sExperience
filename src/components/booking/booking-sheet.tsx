@@ -18,22 +18,25 @@ import { useT } from "@/lib/i18n/use-t";
 import { bookingDict } from "@/lib/i18n/booking-dict";
 import { fill } from "@/lib/i18n/partner-dict";
 import type { PartnerOffer } from "@/lib/partner/content";
-import { bookingErrorCode, requestBooking, type OfferBooking } from "@/lib/booking/api";
-import { dateLabel, takenAt, timeLabel, upcomingOccurrences, whenLabel, type Taken } from "@/lib/booking/slots";
+import { bookingErrorCode, requestBooking, type FirstVisitOffer, type OfferBooking } from "@/lib/booking/api";
+import { dateLabel, hcmcDate, takenAt, timeLabel, upcomingOccurrences, weekOf, whenLabel, type Taken } from "@/lib/booking/slots";
+import { amountDue, discountPct } from "@/lib/booking/payment";
+import { payDict } from "@/lib/i18n/pay-dict";
 import { cn } from "@/lib/utils";
 
 const vnd = (n: number) => n.toLocaleString("vi-VN");
 const field = "h-11 w-full rounded-xl border border-line bg-paper px-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-forest/40";
 const MIN = 60 * 1000;
 
-export interface BookingPick { offer: PartnerOffer; booking: OfferBooking; slot: string }
+/** D192: `firstVisit` books the business's first-visit offer on this class (always prepaid, 1 person). */
+export interface BookingPick { offer: PartnerOffer; booking: OfferBooking; slot: string; firstVisit?: FirstVisitOffer }
 
 export function BookingSheet({ est, pick, taken, isSample, onClose }: { est: string; pick: BookingPick | null; taken: Taken[]; isSample?: boolean; onClose: () => void }) {
   const { locale } = useT();
   const b = bookingDict(locale);
   return (
-    <Sheet open={Boolean(pick)} onOpenChange={(o) => { if (!o) onClose(); }} title={b.sheetTitle}>
-      {pick && <SheetBody key={`${pick.booking.offer_key}:${pick.slot}`} est={est} pick={pick} taken={taken} isSample={isSample} />}
+    <Sheet open={Boolean(pick)} onOpenChange={(o) => { if (!o) onClose(); }} title={pick?.firstVisit ? payDict(locale).fvSheetTitle : b.sheetTitle}>
+      {pick && <SheetBody key={`${pick.booking.offer_key}:${pick.slot}:${pick.firstVisit ? "fv" : ""}`} est={est} pick={pick} taken={taken} isSample={isSample} />}
     </Sheet>
   );
 }
@@ -41,11 +44,15 @@ export function BookingSheet({ est, pick, taken, isSample, onClose }: { est: str
 function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingPick; taken: Taken[]; isSample?: boolean }) {
   const { locale } = useT();
   const b = bookingDict(locale);
+  const p = payDict(locale);
   const { user, status } = useAuth();
   const qc = useQueryClient();
-  const { offer, booking: ob, slot } = pick;
+  const { offer, booking: ob, slot, firstVisit: fv } = pick;
   const dates = useMemo(() => upcomingOccurrences(slot, new Date(), 14, ob.cutoff_hours), [slot, ob.cutoff_hours]);
-  const left = (at: Date) => ob.spots - takenAt(taken, ob.offer_key, at);
+  // D192: a first-visit offer counts its own places per week and only runs between its dates.
+  const fvLeft = (at: Date) => fv ? fv.spots_per_week - (fv.used.find((u) => u.week === weekOf(at))?.n ?? 0) : Infinity;
+  const fvIn = (at: Date) => !fv || (hcmcDate(at) >= fv.starts_on && hcmcDate(at) <= fv.ends_on);
+  const left = (at: Date) => (fvIn(at) ? Math.min(ob.spots - takenAt(taken, ob.offer_key, at), fvLeft(at) > 0 ? Infinity : 0) : 0);
   const [at, setAt] = useState<Date | null>(() => dates.find((d) => left(d) > 0) ?? null);
   const [party, setParty] = useState(1);
   const [first, setFirst] = useState(false);
@@ -77,11 +84,15 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
   const room = at ? left(at) : 0;
   const deadline = at ? new Date(Math.min(now + ob.reply_hours * 60 * MIN, at.getTime() - ob.cutoff_hours * 60 * MIN)) : null;
   const phoneOk = !share || /^\+?[0-9 .-]{8,20}$/.test(phone.trim());
+  const unit = fv ? fv.price_vnd : ob.price_vnd ?? offer.price_vnd ?? null;
+  const due = unit != null && unit > 0 ? (fv ? unit : amountDue(ob.payment_mode, unit, party, { type: ob.deposit_type, value: ob.deposit_value })) : null;
+  const dueText = due != null ? `${vnd(due)}₫` : "";
+  const maxParty = fv ? 1 : Math.min(room, 20);
   const send = async () => {
     if (!at) return;
     setBusy(true); setErr("");
     try {
-      const r = await requestBooking(getSupabase()!, { est, offerKey: ob.offer_key, slot: at, party, firstTime: first, note, sharePhone: share, phone });
+      const r = await requestBooking(getSupabase()!, { est, offerKey: ob.offer_key, slot: at, party, firstTime: first, note, sharePhone: share, phone, firstVisit: Boolean(fv) });
       setDone({ code: r.code });
       await qc.invalidateQueries({ queryKey: ["booking-facts", est] });
       await qc.invalidateQueries({ queryKey: ["my-bookings"] });
@@ -102,7 +113,7 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
                   className={cn("min-h-11 rounded-xl border px-3 py-1.5 text-left text-sm", on ? "border-forest bg-forest text-paper" : "border-line bg-paper", l <= 0 && "opacity-50")}
                   data-testid="booking-date" data-at={d.toISOString()}>
                   <span className="block font-medium">{dateLabel(d, locale)} · {timeLabel(d)}</span>
-                  <span className={cn("block text-[11px]", on ? "text-paper/80" : "text-muted")}>{l <= 0 ? b.full : fill(b.left, { n: String(l) })}</span>
+                  <span className={cn("block text-[11px]", on ? "text-paper/80" : "text-muted")}>{!fvIn(d) ? p.fvOutside : fv && fvLeft(d) <= 0 ? p.fvFullWeek : l <= 0 ? b.full : fill(b.left, { n: String(l) })}</span>
                 </button>); })}
             </div>
           )}
@@ -112,23 +123,32 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
           <span className="flex items-center gap-3">
             <button type="button" className="inline-flex size-11 items-center justify-center rounded-full border border-line text-forest disabled:opacity-40" aria-label={b.fewer} disabled={party <= 1} onClick={() => setParty((p) => p - 1)}><Minus className="size-4" /></button>
             <strong data-testid="booking-party">{party}</strong>
-            <button type="button" className="inline-flex size-11 items-center justify-center rounded-full border border-line text-forest disabled:opacity-40" aria-label={b.more} disabled={party >= Math.min(room, 20)} onClick={() => setParty((p) => p + 1)}><Plus className="size-4" /></button>
+            <button type="button" className="inline-flex size-11 items-center justify-center rounded-full border border-line text-forest disabled:opacity-40" aria-label={b.more} disabled={party >= maxParty} onClick={() => setParty((p) => p + 1)}><Plus className="size-4" /></button>
           </span>
         </div>
         <div className={row}><span className="text-muted">{b.price}</span>
-          {offer.price_vnd === undefined ? <span className="text-muted">{b.priceUnpublished}</span>
+          {fv ? <span className="text-right" data-testid="booking-fv-price"><strong className="font-semibold text-forest">{vnd(fv.price_vnd)}₫</strong> <s className="text-xs text-muted">{vnd(fv.published_price_vnd)}₫</s> <span className="text-xs font-semibold text-[#b06a00]">−{discountPct(fv.price_vnd, fv.published_price_vnd)}%</span></span>
+          : offer.price_vnd === undefined ? <span className="text-muted">{b.priceUnpublished}</span>
             : <strong className="font-semibold text-forest">{vnd(offer.price_vnd)}₫{offer.unit && <span className="ml-1 text-xs font-normal text-muted">/ {offer.unit}</span>}</strong>}
         </div>
       </div>
-      <label className="flex min-h-11 items-center gap-2 text-sm"><input type="checkbox" className="size-5 accent-forest" checked={first} onChange={(e) => setFirst(e.target.checked)} data-testid="booking-first" /> {b.firstTime}</label>
+      {!fv && <label className="flex min-h-11 items-center gap-2 text-sm"><input type="checkbox" className="size-5 accent-forest" checked={first} onChange={(e) => setFirst(e.target.checked)} data-testid="booking-first" /> {b.firstTime}</label>}
       <input className={field} value={note} maxLength={500} onChange={(e) => setNote(e.target.value)} placeholder={b.note} aria-label={b.note} data-testid="booking-note" />
       <label className="flex min-h-11 items-center gap-2 text-sm"><input type="checkbox" className="size-5 accent-forest" checked={share} onChange={(e) => setShare(e.target.checked)} data-testid="booking-share-phone" /> {b.sharePhone}</label>
       {share && <input className={field} value={phone} inputMode="tel" onChange={(e) => setPhone(e.target.value)} placeholder={b.phone} aria-label={b.phone} data-testid="booking-phone" />}
       <p className="text-xs text-muted">{b.privacy}</p>
+      {due != null && (fv || ob.payment_mode !== "at_studio") ? (
+        <div className="rounded-2xl bg-sage-soft px-3 py-2.5 text-[13px] leading-snug text-[#1d5a4f]" data-testid="booking-prepay-note" data-amount={due}>
+          <strong>{fill(p.prepayNote, { amount: dueText, min: String(ob.pay_window_min ?? 30) })}</strong>
+          <span className="block">{p.prepayBody}</span>
+          {!fv && ob.payment_mode === "deposit" && <span className="block">{p.restAtStudio}</span>}
+          {fv && <span className="block">{p.fvRules}</span>}
+        </div>
+      ) : (
       <div className="rounded-2xl bg-[#fff1c2] px-3 py-2.5 text-[13px] leading-snug text-[#5f4a0f]" data-testid="booking-pay-note">
         <strong>{b.payNote}</strong>
         {deadline && <span className="block">{fill(b.payNoteBody, { hours: String(ob.reply_hours), deadline: `${timeLabel(deadline)}, ${dateLabel(deadline, locale)}` })}</span>}
-      </div>
+      </div>)}
       {err && <p className="text-sm text-[#8a3f26]" role="alert" data-testid="booking-error">{err}</p>}
       <Button className="h-12 w-full" disabled={!at || busy || !phoneOk || room < party} onClick={send} data-testid="booking-send">{b.send}</Button>
       <p className="text-center text-xs text-muted">{fill(b.cancelRule, { hours: String(ob.free_cancel_hours) })}</p>

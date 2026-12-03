@@ -23,6 +23,9 @@ import {
 } from "@/lib/booking/api";
 import { dateLabel, fromHcmcLocal, nextFreeTimes, sameHcmcDay, timeLabel, whenLabel, type Taken } from "@/lib/booking/slots";
 import { card, field, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
+import { FirstVisitEditor, PaymentsDue, PayoutCard, usePayout } from "./booking-payments";
+import { payDict } from "@/lib/i18n/pay-dict";
+import { amountDue } from "@/lib/booking/payment";
 import { cn } from "@/lib/utils";
 
 const small = "text-[12px] font-semibold uppercase tracking-[0.1em] text-forest";
@@ -78,9 +81,14 @@ function Studio({ id, userId }: { id: string; userId: string }) {
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
         <div className="space-y-5">
           <NewRequests rows={rows.filter((r) => r.status === "requested")} offers={offers} facts={facts.data?.offers ?? []} taken={facts.data?.taken ?? []} b={b} est={id} />
+          <PaymentsDue rows={rows} b={b} />
           <Schedule rows={rows} facts={facts.data?.offers ?? []} b={b} est={id} locale={locale} />
         </div>
-        <SettingsPanel est={id} offers={facts.data?.offers ?? []} b={b} />
+        <div className="space-y-5">
+          <SettingsPanel est={id} offers={facts.data?.offers ?? []} b={b} />
+          <FirstVisitEditor est={id} offers={facts.data?.offers ?? []} b={b} />
+          <PayoutCard est={id} owner={mine.role === "owner"} b={b} />
+        </div>
       </div>
       <p className="text-xs text-muted">{b.notifySeam}</p>
     </div>
@@ -135,6 +143,8 @@ function NewRequests({ rows, offers, facts, taken, b, est }: { rows: Booking[]; 
                   <span className="block text-[13.5px]">{r.offer_title} · {whenLabel(start, end, locale)} · {fill(b.people, { n: String(r.party_size) })}</span>
                   {r.note && <span className="block text-xs text-muted">“{r.note}”</span>}
                   {r.customer_phone && <span className="block text-xs" data-testid="booking-request-phone">{fill(b.phoneShared, { phone: r.customer_phone })}</span>}
+                  {r.first_visit_offer && <span className="block text-xs font-semibold text-[#8a5300]" data-testid="booking-request-first-visit">★ {payDict(locale).fvBadge}</span>}
+                  {r.amount_due_vnd != null && <span className="block text-xs font-medium" data-testid="booking-request-prepay">{fill(payDict(locale).fullOf, { amount: `${r.amount_due_vnd.toLocaleString("vi-VN")}₫` })}</span>}
                   <span className="block text-xs text-muted">{fill(b.expiresIn, { left: leftText(r.reply_deadline, b) })}</span>
                 </div>
                 {!isOpen && (
@@ -197,7 +207,7 @@ function Schedule({ rows, facts, b, est, locale }: { rows: Booking[]; facts: Off
     return (
       <li key={r.id} className="flex flex-wrap items-center justify-between gap-2 border-b border-line/60 py-2 text-sm last:border-0" data-testid="booking-scheduled" data-code={r.code} data-status={r.status}>
         <span className="min-w-0"><strong className="font-medium">{r.customer_name}</strong> · {r.code} · {!attend && <>{r.offer_title} · {whenLabel(start, new Date(r.slot_end), locale)} · </>}
-          {r.status === "suggested" ? <Badge tone="outline">{b.waitingCustomer}</Badge> : r.status === "confirmed" ? <Badge tone="outline">{b.atStudioNoPrice}</Badge> : <Badge tone={r.status === "attended" ? "forest" : "warn"}>{b.status[r.status]}</Badge>}
+          {r.status === "suggested" ? <Badge tone="outline">{b.waitingCustomer}</Badge> : r.status === "confirmed" ? (r.paid_at && r.amount_due_vnd != null ? <Badge tone="forest">{fill(payDict(locale).paidBadge, { amount: `${r.amount_due_vnd.toLocaleString("vi-VN")}₫` })}</Badge> : <Badge tone="outline">{b.atStudioNoPrice}</Badge>) : <Badge tone={r.status === "attended" ? "forest" : "warn"}>{b.status[r.status]}</Badge>}
           {r.customer_phone && <span className="block text-xs">{fill(b.phoneShared, { phone: r.customer_phone })}</span>}</span>
         {attend && (r.status === "confirmed" || r.status === "no_show") && (
           <span className="flex gap-1.5">
@@ -278,13 +288,22 @@ function SettingsPanel({ est, offers, b }: { est: string; offers: OfferBooking[]
 function SettingsForm({ est, o, b }: { est: string; o: OfferBooking; b: BookingStrings }) {
   const sb = getSupabase()!;
   const { busy, err, run } = useRun(est, b);
-  const [v, setV] = useState<BookingSettingsInput>({ mode: o.mode, spots: o.spots, free_cancel_hours: o.free_cancel_hours, reply_hours: o.reply_hours, cutoff_hours: o.cutoff_hours, payment_mode: o.payment_mode });
+  const { locale } = useT();
+  const p = payDict(locale);
+  const payout = usePayout(est);
+  const [v, setV] = useState<BookingSettingsInput>({ mode: o.mode, spots: o.spots, free_cancel_hours: o.free_cancel_hours, reply_hours: o.reply_hours, cutoff_hours: o.cutoff_hours, payment_mode: o.payment_mode,
+    deposit_type: o.deposit_type, deposit_value: o.deposit_value, pay_window_min: o.pay_window_min ?? 30 });
   const [customCancel, setCustomCancel] = useState(![2, 12, 24].includes(o.free_cancel_hours));
   const [ok, setOk] = useState(false);
   const set = <K extends keyof BookingSettingsInput>(k: K, x: BookingSettingsInput[K]) => { setOk(false); setV((s) => ({ ...s, [k]: x })); };
   const lbl = "text-xs font-semibold text-muted";
   const hrs = (n: number) => fill(b.hours, { n: String(n) });
-  const valid = v.spots >= 1 && v.spots <= 100 && v.free_cancel_hours >= 0 && v.free_cancel_hours <= 168 && v.cutoff_hours >= 0 && v.cutoff_hours <= 72;
+  const canPrepay = (o.price_vnd ?? 0) > 0 && Boolean(payout.data);
+  const depositOk = v.payment_mode !== "deposit" || (v.deposit_type === "percent" ? (v.deposit_value ?? 0) >= 10 && (v.deposit_value ?? 0) <= 100 : (v.deposit_value ?? 0) >= 1000);
+  const valid = v.spots >= 1 && v.spots <= 100 && v.free_cancel_hours >= 0 && v.free_cancel_hours <= 168 && v.cutoff_hours >= 0 && v.cutoff_hours <= 72
+    && depositOk && v.pay_window_min >= 10 && v.pay_window_min <= 1440;
+  const example = o.price_vnd ? amountDue(v.payment_mode, o.price_vnd, 1, { type: v.deposit_type, value: v.deposit_value }) : null;
+  const toSave: BookingSettingsInput = v.payment_mode === "deposit" ? v : { ...v, deposit_type: null, deposit_value: null };
   return (
     <div className="space-y-4" data-testid="booking-settings-form" data-offer={o.title}>
       <p className="font-display text-lg text-forest">{o.title}</p>
@@ -296,8 +315,24 @@ function SettingsForm({ est, o, b }: { est: string; o: OfferBooking; b: BookingS
       <label className="block space-y-1.5"><span className={lbl}>{b.spots}</span>
         <input type="number" min={1} max={100} className={field + " w-28"} value={v.spots} onChange={(e) => set("spots", Number(e.target.value))} data-testid="booking-spots" /></label>
       <div className="space-y-1.5"><span className={lbl}>{b.paymentLabel}</span>
-        <Seg value={v.payment_mode} label={b.paymentLabel} testid="booking-payment" onChange={(x) => set("payment_mode", x)}
-          options={[{ v: "at_studio", label: b.payAtStudio }, { v: "deposit" as "at_studio", label: b.payDeposit, disabled: true }, { v: "full" as "at_studio", label: b.payFull, disabled: true }]} />
+        <Seg value={v.payment_mode} label={b.paymentLabel} testid="booking-payment"
+          onChange={(x) => { set("payment_mode", x); if (x === "deposit" && !v.deposit_type) setV((s) => ({ ...s, deposit_type: "percent", deposit_value: 30 })); }}
+          options={[{ v: "at_studio", label: b.payAtStudio }, { v: "deposit", label: b.payDeposit, disabled: !canPrepay }, { v: "full", label: b.payFull, disabled: !canPrepay }]} />
+        {!canPrepay && <p className="text-xs text-muted" data-testid="booking-prepay-blocked">{(o.price_vnd ?? 0) > 0 ? p.needPayout : p.needPrice}</p>}
+        {v.payment_mode === "deposit" && (
+          <div className="flex flex-wrap items-end gap-2">
+            <Seg value={v.deposit_type ?? "percent"} label={p.depositKind} testid="booking-deposit-type" onChange={(x) => setV((s) => ({ ...s, deposit_type: x, deposit_value: x === "percent" ? 30 : 100000 }))}
+              options={[{ v: "percent", label: p.depositPercent }, { v: "amount", label: p.depositAmount }]} />
+            <input type="number" className={field + " w-32"} aria-label={p.depositValue} min={v.deposit_type === "percent" ? 10 : 1000} max={v.deposit_type === "percent" ? 100 : undefined}
+              step={v.deposit_type === "percent" ? 5 : 1000} value={v.deposit_value ?? ""} onChange={(e) => set("deposit_value", Number(e.target.value))} data-testid="booking-deposit-value" />
+          </div>
+        )}
+        {v.payment_mode !== "at_studio" && <>
+          {example != null && <p className="text-xs font-medium text-forest" data-testid="booking-deposit-example">{fill(p.exampleDue, { amount: `${example.toLocaleString("vi-VN")}₫` })}</p>}
+          <label className="block space-y-1"><span className="text-xs font-semibold text-muted">{p.payWindow}</span>
+            <input type="number" min={10} max={1440} className={field + " w-28"} value={v.pay_window_min} onChange={(e) => set("pay_window_min", Number(e.target.value))} data-testid="booking-pay-window" /></label>
+          <p className="text-xs text-muted">{p.payWindowHint}</p>
+        </>}
       </div>
       <div className="space-y-1.5"><span className={lbl}>{b.freeCancelLabel}</span>
         <Seg value={customCancel ? -1 : v.free_cancel_hours} label={b.freeCancelLabel} testid="booking-free-cancel"
@@ -313,7 +348,7 @@ function SettingsForm({ est, o, b }: { est: string; o: OfferBooking; b: BookingS
         <input type="number" min={0} max={72} className={field + " w-28"} value={v.cutoff_hours} onChange={(e) => set("cutoff_hours", Number(e.target.value))} data-testid="booking-cutoff" /></label>
       <p className="rounded-xl bg-[#fff1c2] px-3 py-2 text-[12.5px] text-[#5f4a0f]">{b.stepNote}</p>
       <div className="flex items-center gap-3">
-        <Button disabled={busy || !valid} onClick={async () => { if (await run(() => setBookingSettings(sb, est, o.offer_key, v))) setOk(true); }} data-testid="booking-settings-save">{b.save}</Button>
+        <Button disabled={busy || !valid} onClick={async () => { if (await run(() => setBookingSettings(sb, est, o.offer_key, toSave))) setOk(true); }} data-testid="booking-settings-save">{b.save}</Button>
         {ok && <span className="text-sm text-forest" role="status" data-testid="booking-settings-saved">{b.saved}</span>}
       </div>
       {err && <p className="text-sm text-[#8a3f26]" role="alert">{err}</p>}

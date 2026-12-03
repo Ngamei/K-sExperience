@@ -10,7 +10,10 @@ import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { BadgeCheck, MessageCircle, Play } from "lucide-react";
 import { getSupabase, supabaseEnabled } from "@/lib/supabase/client";
-import { bookingFacts, type OfferBooking } from "@/lib/booking/api";
+import { bookingFacts, type FirstVisitOffer, type OfferBooking } from "@/lib/booking/api";
+import { discountPct } from "@/lib/booking/payment";
+import { weekOf } from "@/lib/booking/slots";
+import { payDict } from "@/lib/i18n/pay-dict";
 import { BookingSheet, type BookingPick } from "@/components/booking/booking-sheet";
 import { useT } from "@/lib/i18n/use-t";
 import { bookingDict } from "@/lib/i18n/booking-dict";
@@ -89,12 +92,51 @@ function OfferRow({ o, p, s, trial, booking, onPick }: { o: PartnerOffer; p: Par
   );
 }
 
+/**
+ * D192 · the first-visit offer on top of "Classes & packages", like the trial card: offer price against the class's
+ * own published price (never an invented "before" price), places left this week, dates, always prepaid. Tapping a
+ * class time opens the booking sheet in offer mode.
+ */
+function FirstVisitCard({ fv, o, s, booking, name, onPick }: { fv: FirstVisitOffer; o: PartnerOffer; s: BusinessStrings; booking: OfferBooking; name: string; onPick: (pick: BookingPick) => void }) {
+  const { locale } = useT();
+  const p = payDict(locale);
+  const used = fv.used.find((u) => u.week === weekOf(new Date()))?.n ?? 0;
+  const d = (iso: string) => { const [y, m, dd] = iso.split("-"); return locale === "vi" ? `${+dd}/${+m}/${y}` : `${+dd}/${+m}/${y}`; };
+  return (
+    <li className="grid gap-4 rounded-2xl border-2 border-[#b06a00]/50 bg-[#FFF8EA] p-3.5 sm:grid-cols-2" data-testid="first-visit-card">
+      <div className="relative min-h-40">
+        <PartnerPhoto path={o.photo} alt={o.title} className="absolute inset-0 h-full w-full" fallbackLabel={s.pilates.illustration} testid="first-visit-photo" />
+        <span className="absolute left-2.5 top-2.5 rounded-full bg-[#b06a00] px-2.5 py-0.5 text-[11px] font-semibold text-paper">★ {p.fvKicker}</span>
+      </div>
+      <div className="flex min-w-0 flex-col justify-center gap-2.5">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#8a5300]">{fill(p.fvTitle, { name })}</p>
+        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          <h3 className="min-w-0 flex-1 font-display text-2xl text-forest">{fv.title}</h3>
+          <span className="text-right" data-testid="first-visit-price">
+            <strong className="whitespace-nowrap text-lg font-semibold text-forest">{vnd(fv.price_vnd)}₫</strong>
+            <span className="block text-xs text-muted"><s>{vnd(fv.published_price_vnd)}₫</s> · <span className="font-semibold text-[#8a5300]">−{discountPct(fv.price_vnd, fv.published_price_vnd)}%</span></span>
+          </span>
+        </div>
+        <ul className="flex flex-wrap gap-1.5 text-xs">
+          <li className="rounded-full border border-line bg-ivory px-2.5 py-0.5" data-testid="first-visit-left">{fill(p.fvSpots, { n: String(Math.max(0, fv.spots_per_week - used)), spots: String(fv.spots_per_week) })}</li>
+          <li className="rounded-full border border-line bg-ivory px-2.5 py-0.5">{fill(p.fvDates, { from: d(fv.starts_on), to: d(fv.ends_on) })}</li>
+        </ul>
+        <p className="text-[13px] text-muted">{p.fvRules}</p>
+        {fv.mine_used ? <p className="text-xs font-medium text-[#8a3f26]" data-testid="first-visit-used">{p.fvUsed}</p> : <>
+          <p className="text-xs font-medium text-forest">{p.fvBook}</p>
+          {o.slots?.length ? <WeekGrid o={o} s={s} onPick={(slot) => onPick({ offer: o, booking, slot, firstVisit: fv })} /> : null}
+        </>}
+      </div>
+    </li>
+  );
+}
+
 /** D189: the studio's booking settings + places taken (public RPC). Off when the live service is not configured. */
 function useBookingFacts(est?: string) {
   return useQuery({ queryKey: ["booking-facts", est], queryFn: () => bookingFacts(getSupabase()!, est!), enabled: Boolean(est && supabaseEnabled), retry: false, staleTime: 30_000 });
 }
 
-export function PilatesClasses({ p, s, researched, est, isSample }: { p: Partner; s: BusinessStrings; researched?: React.ReactNode; est?: string; isSample?: boolean }) {
+export function PilatesClasses({ p, s, researched, est, isSample, name }: { p: Partner; s: BusinessStrings; researched?: React.ReactNode; est?: string; isSample?: boolean; name?: string }) {
   const sp = s.pilates;
   const facts = useBookingFacts(est);
   const [pick, setPick] = useState<BookingPick | null>(null);
@@ -103,11 +145,15 @@ export function PilatesClasses({ p, s, researched, est, isSample }: { p: Partner
   const classes = p.offers.filter((o) => o.kind === "class");
   const packs = p.offers.filter((o) => o.kind === "package");
   const others = p.offers.filter((o) => !["trial", "class", "package"].includes(o.kind));
+  const fv = facts.data?.first_visit ?? null;
+  const fvOffer = fv ? p.offers.find((o) => o.title === fv.title && (o.kind === "class" || o.kind === "trial")) : undefined;
+  const fvBooking = fv && fvOffer ? facts.data?.offers.find((b) => b.offer_key === fv.offer_key && b.mode !== "off") : undefined;
   return (
     <section className="min-w-0 rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="pilates-public-classes">
       <h2 className="font-display text-2xl text-forest">{sp.classes}</h2>
       <p className="mb-3 text-xs text-muted">{fill(sp.updated, { date: p.publishedAt })}</p>
       {p.description && <p className="mb-3 max-w-prose text-sm">{p.description}</p>}
+      {fv && fvOffer && fvBooking && <ul className="mb-3"><FirstVisitCard fv={fv} o={fvOffer} s={s} booking={fvBooking} name={name ?? ""} onPick={setPick} /></ul>}
       {trials.length > 0 && <ul className="space-y-3">{trials.map((o, i) => <OfferRow key={`t${i}`} o={o} p={p} s={s} trial booking={bookable(o)} onPick={setPick} />)}</ul>}
       {[...classes, ...others].length > 0 && <>
         <p className="mt-5 text-xs font-semibold uppercase tracking-[0.1em] text-muted">{sp.classGroup}</p>

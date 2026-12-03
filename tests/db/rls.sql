@@ -1344,6 +1344,248 @@ insert into results select 'B: API functions never take a uuid; internal helpers
   not has_function_privilege('authenticated', 'booking_expire()', 'execute') and not has_function_privilege('authenticated', 'booking_published_offer(text, text)', 'execute')
   and not has_function_privilege('anon', 'my_bookings()', 'execute');
 -- end 0035 ------------------------------------------------------------------------------------------------
+-- 0037 D192: prepaid bookings (VietQR to the studio, Received), payout account, first-visit offer -------------
+reset role;
+insert into auth.users (id, email, email_confirmed_at) values
+  ('00000000-0000-0000-0000-000000000205', 'studiomgr@example.com', now()), ('00000000-0000-0000-0000-000000000206', 'custd@example.com', now()),
+  ('00000000-0000-0000-0000-000000000207', 'custe@example.com', now());
+insert into partner_access (establishment_id, user_id, source, role) values ('ufitu-pilates-dang-thi-nhu', '00000000-0000-0000-0000-000000000205', 'invitation', 'manager');
+-- T3 = in 4 days 18:00 HCMC; T4 = in 5 days 18:00; T5 = in 5 days 07:00 (same week as T4 unless T4 is a Monday 07:00 split — both are the same date)
+insert into bk values
+  ('T3', (((now() at time zone 'Asia/Ho_Chi_Minh')::date + 4 + time '18:00') at time zone 'Asia/Ho_Chi_Minh')::text),
+  ('T4', (((now() at time zone 'Asia/Ho_Chi_Minh')::date + 5 + time '18:00') at time zone 'Asia/Ho_Chi_Minh')::text),
+  ('T5', (((now() at time zone 'Asia/Ho_Chi_Minh')::date + 5 + time '07:00') at time zone 'Asia/Ho_Chi_Minh')::text);
+set role authenticated;
+-- (a) payment modes need a published price and a payout account
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+do $$ begin
+  begin perform set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"request","spots":2,"payment_mode":"full"}');
+    insert into results values ('P2: no prepayment without a payout account', false);
+  exception when others then insert into results values ('P2: no prepayment without a payout account', sqlerrm like '%no_payout_account%'); end;
+  begin perform set_payout_account('ufitu-pilates-dang-thi-nhu', '97043', '0123456789', 'NGUYEN VAN A'); insert into results values ('P2: a bank BIN has 6 digits', false);
+  exception when others then insert into results values ('P2: a bank BIN has 6 digits', sqlerrm like '%bad_bank%'); end;
+  begin perform set_payout_account('ufitu-pilates-dang-thi-nhu', '970436', '01-23', 'NGUYEN VAN A'); insert into results values ('P2: an account number is 4–19 letters/digits', false);
+  exception when others then insert into results values ('P2: an account number is 4–19 letters/digits', sqlerrm like '%bad_account%'); end;
+  begin perform set_payout_account('ufitu-pilates-dang-thi-nhu', '970436', '0123456789', 'Nguyễn Văn A'); insert into results values ('P2: account names are upper-case ASCII', false);
+  exception when others then insert into results values ('P2: account names are upper-case ASCII', sqlerrm like '%bad_account_name%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000205';
+do $$ begin
+  begin perform set_payout_account('ufitu-pilates-dang-thi-nhu', '970436', '0123456789', 'NGUYEN VAN A'); insert into results values ('P2: a manager cannot set the payout account', false);
+  exception when others then insert into results values ('P2: a manager cannot set the payout account', sqlerrm like '%not_owner%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_payout_account('ufitu-pilates-dang-thi-nhu', '970436', '0123456789', 'nguyen van a');
+insert into results select 'P2: the owner sets the payout account (name upper-cased)', payout_account('ufitu-pilates-dang-thi-nhu')->>'account_name' = 'NGUYEN VAN A'
+  and not (payout_account('ufitu-pilates-dang-thi-nhu') ? 'verified_by_ks');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000205';
+insert into results select 'P2: a manager reads it (without the staff flag)', payout_account('ufitu-pilates-dang-thi-nhu')->>'account_no' = '0123456789'
+  and not (payout_account('ufitu-pilates-dang-thi-nhu') ? 'verified_by_ks');
+insert into results select 'P2: partners never read the table directly', count(*) = 0 from partner_payout_accounts;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000206';
+insert into results select 'P2: a customer cannot read payout accounts', count(*) = 0 from partner_payout_accounts;
+do $$ begin
+  begin perform payout_account('ufitu-pilates-dang-thi-nhu'); insert into results values ('P2: a customer cannot call payout_account', false);
+  exception when others then insert into results values ('P2: a customer cannot call payout_account', sqlerrm like '%not_partner%'); end;
+  begin insert into partner_payout_accounts (establishment_id, bank_bin, account_no, account_name) values ('pickoland-thao-dien', '970436', '9999999999', 'THIEF');
+    insert into results values ('P2: payout accounts are never written directly', false);
+  exception when others then insert into results values ('P2: payout accounts are never written directly', true); end;
+  begin perform staff_verify_payout_account('ufitu-pilates-dang-thi-nhu', true); insert into results values ('P2: only staff verify an account', false);
+  exception when others then insert into results values ('P2: only staff verify an account', sqlerrm like '%not_staff%'); end;
+end $$;
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'P2: guests cannot read payout accounts', count(*) = 0 from partner_payout_accounts;
+insert into results select 'P2: guests cannot call payout_account', not has_function_privilege('anon', 'payout_account(text)', 'execute');
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select staff_verify_payout_account('ufitu-pilates-dang-thi-nhu', true);
+insert into results select 'P2: K''s staff read accounts with the verified flag', (payout_account('ufitu-pilates-dang-thi-nhu')->>'verified_by_ks')::boolean
+  and (select count(*) from partner_payout_accounts where establishment_id = 'ufitu-pilates-dang-thi-nhu') = 1;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_payout_account('ufitu-pilates-dang-thi-nhu', '970436', '0123456789', 'NGUYEN VAN A');   -- same account: stays verified
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'P2: re-saving the same account keeps the check', (payout_account('ufitu-pilates-dang-thi-nhu')->>'verified_by_ks')::boolean;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_payout_account('ufitu-pilates-dang-thi-nhu', '970436', '0987654321', 'NGUYEN VAN A');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'P2: a changed account must be checked again', not (payout_account('ufitu-pilates-dang-thi-nhu')->>'verified_by_ks')::boolean;
+-- (b) deposit settings
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+do $$ begin
+  begin perform set_booking_settings('sample-pilates-studio', (select v from bk where k = 'skey'), '{"mode":"request","spots":5,"payment_mode":"full"}');
+    insert into results values ('P2: no prepayment for a class without a published price', false);
+  exception when others then insert into results values ('P2: no prepayment for a class without a published price', sqlerrm like '%price_unpublished%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+do $$ begin
+  begin perform set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"request","spots":2,"payment_mode":"deposit","deposit_type":"percent","deposit_value":5}');
+    insert into results values ('P2: a % deposit is 10–100', false);
+  exception when others then insert into results values ('P2: a % deposit is 10–100', sqlerrm like '%bad_settings%'); end;
+end $$;
+select set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"request","spots":2,"payment_mode":"deposit","deposit_type":"percent","deposit_value":30,"pay_window_min":30}');
+insert into results select 'P2: guests see the deposit rule of a class', o->>'payment_mode' = 'deposit' and (o->>'deposit_value')::int = 30 and (o->>'price_vnd')::int = 450000
+  from jsonb_array_elements(booking_offer_settings('ufitu-pilates-dang-thi-nhu')->'offers') o where o->>'offer_key' = (select v from bk where k = 'key');
+-- (c) request → confirm → awaiting_payment → "I've paid" → Received → confirmed (paid)
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000206';
+insert into bk select 'D', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T3')::timestamptz)->>'id';
+insert into results select 'P2: a 30% deposit of 450.000₫ is 135.000₫, snapshotted on the request', amount_due_vnd = 135000 and payment_mode = 'deposit' and status = 'requested' and pay_deadline is null
+  from bookings where id = (select v from bk where k = 'D')::uuid;
+do $$ begin
+  begin perform booking_payment((select v from bk where k = 'D')); insert into results values ('P2: nothing to pay before the studio says yes', false);
+  exception when others then insert into results values ('P2: nothing to pay before the studio says yes', sqlerrm like '%bad_transition%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'P2: the studio confirms a paid class → awaiting payment', respond_booking((select v from bk where k = 'D'), 'confirm') = 'awaiting_payment';
+insert into results select 'P2: the payment deadline is the studio''s window (30 min)', pay_deadline between now() + interval '29 minutes' and now() + interval '31 minutes'
+  from bookings where id = (select v from bk where k = 'D')::uuid;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000207';
+do $$ begin
+  begin perform booking_payment((select v from bk where k = 'D')); insert into results values ('P2: another customer never sees the studio''s account', false);
+  exception when others then insert into results values ('P2: another customer never sees the studio''s account', sqlerrm like '%not_found%'); end;
+  begin perform mark_booking_paid((select v from bk where k = 'D')); insert into results values ('P2: only the studio marks Received', false);
+  exception when others then insert into results values ('P2: only the studio marks Received', sqlerrm like '%not_found%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000206';
+insert into results select 'P2: the customer reads what to pay: the studio''s own account, amount, code as message',
+  j->>'bank_bin' = '970436' and j->>'account_no' = '0987654321' and (j->>'amount_vnd')::int = 135000 and j->>'message' = replace((select code from bookings where id = (select v from bk where k = 'D')::uuid), '-', '')
+  from (select booking_payment((select v from bk where k = 'D')) j) x;
+insert into results select 'P2: the customer still cannot read the account table', count(*) = 0 from partner_payout_accounts;
+do $$ begin
+  begin perform mark_booking_paid((select v from bk where k = 'D')); insert into results values ('P2: a customer cannot mark their own booking paid', false);
+  exception when others then insert into results values ('P2: a customer cannot mark their own booking paid', sqlerrm like '%not_found%'); end;
+end $$;
+select booking_customer_paid((select v from bk where k = 'D'));
+insert into results select 'P2: "I''ve paid" only informs the studio', status = 'awaiting_payment' and customer_paid_at is not null and paid_at is null
+  from bookings where id = (select v from bk where k = 'D')::uuid;
+reset role;
+insert into results select 'P2: the studio gets an in-app "booking-paid" notice', count(*) >= 1 from partner_notifications where kind = 'booking-paid' and establishment_id = 'ufitu-pilates-dang-thi-nhu';
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'P2: the badge counts payments due', payments_due = 1 from partner_booking_badges() where establishment_id = 'ufitu-pilates-dang-thi-nhu';
+do $$ begin
+  begin perform set_payout_account('ufitu-pilates-dang-thi-nhu', null, null, null); insert into results values ('P2: the account cannot be removed while in use', false);
+  exception when others then insert into results values ('P2: the account cannot be removed while in use', sqlerrm like '%payout_in_use%'); end;
+end $$;
+insert into results select 'P2: "Received" confirms the booking (paid)', mark_booking_paid((select v from bk where k = 'D')) = 'confirmed';
+insert into results select 'P2: a paid booking records when and by whom', paid_at is not null and paid_marked_by = '00000000-0000-0000-0000-000000000201' and status = 'confirmed'
+  from bookings where id = (select v from bk where k = 'D')::uuid;
+do $$ begin
+  begin perform mark_booking_paid((select v from bk where k = 'D')); insert into results values ('P2: Received only once', false);
+  exception when others then insert into results values ('P2: Received only once', sqlerrm like '%bad_transition%'); end;
+end $$;
+-- (d) unpaid in time → expired, the place is released; a late transfer can still be accepted while there is room
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000203';
+insert into bk select 'E', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T3')::timestamptz)->>'id';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select respond_booking((select v from bk where k = 'E'), 'confirm');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T3')::timestamptz);
+    insert into results values ('P2: a booking waiting for payment holds its place', false);
+  exception when others then insert into results values ('P2: a booking waiting for payment holds its place', sqlerrm like '%full%'); end;
+end $$;
+reset role;
+update bookings set pay_deadline = now() - interval '1 minute' where id = (select v from bk where k = 'E')::uuid;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000203';
+insert into results select 'P2: unpaid in time → expired', (select e->>'status' from jsonb_array_elements(my_bookings()) e where e->>'id' = (select v from bk where k = 'E')) = 'expired';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+insert into bk select 'F', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T3')::timestamptz)->>'id';
+insert into results select 'P2: an expired unpaid booking releases its place', (select v from bk where k = 'F') is not null;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+do $$ begin
+  begin perform mark_booking_paid((select v from bk where k = 'E')); insert into results values ('P2: a late payment cannot overfill the class', false);
+  exception when others then insert into results values ('P2: a late payment cannot overfill the class', sqlerrm like '%full%'); end;
+  begin perform mark_booking_paid((select v from bk where k = 'F')); insert into results values ('P2: an unconfirmed request cannot be marked paid', false);
+  exception when others then insert into results values ('P2: an unconfirmed request cannot be marked paid', sqlerrm like '%bad_transition%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+select cancel_booking((select v from bk where k = 'F'));
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'P2: a late transfer is accepted while the class has room', mark_booking_paid((select v from bk where k = 'E')) = 'confirmed';
+-- (e) first-visit offer
+do $$ begin
+  begin perform set_first_visit_offer('ufitu-pilates-dang-thi-nhu', jsonb_build_object('offer_key', (select v from bk where k = 'key'), 'price_vnd', 450000, 'spots_per_week', 1,
+      'starts_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date, 'ends_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date + 20));
+    insert into results values ('P2: the offer price must be below the published price (rule 1)', false);
+  exception when others then insert into results values ('P2: the offer price must be below the published price (rule 1)', sqlerrm like '%offer_not_below_price%'); end;
+  begin perform set_first_visit_offer('ufitu-pilates-dang-thi-nhu', jsonb_build_object('offer_key', (select v from bk where k = 'pkey'), 'price_vnd', 35000, 'spots_per_week', 1,
+      'starts_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date, 'ends_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date + 20));
+    insert into results values ('P2: an offer is on a bookable class', false);
+  exception when others then insert into results values ('P2: an offer is on a bookable class', sqlerrm like '%offer_not_published%'); end;
+  begin perform staff_set_booking_admin('{"max_first_visit_discount_pct":50}'); insert into results values ('P2: only K''s admins set the discount cap', false);
+  exception when others then insert into results values ('P2: only K''s admins set the discount cap', sqlerrm like '%not_admin%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select staff_set_booking_admin('{"max_first_visit_discount_pct":50}');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+do $$ begin
+  begin perform set_first_visit_offer('ufitu-pilates-dang-thi-nhu', jsonb_build_object('offer_key', (select v from bk where k = 'key'), 'price_vnd', 35000, 'spots_per_week', 1,
+      'starts_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date, 'ends_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date + 20));
+    insert into results values ('P2: a staff cap on the discount is enforced', false);
+  exception when others then insert into results values ('P2: a staff cap on the discount is enforced', sqlerrm like '%discount_over_cap%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select staff_set_booking_admin('{"max_first_visit_discount_pct":null}');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_first_visit_offer('ufitu-pilates-dang-thi-nhu', jsonb_build_object('offer_key', (select v from bk where k = 'key'), 'price_vnd', 35000, 'spots_per_week', 1,
+  'starts_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date, 'ends_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date + 20));
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'P2: guests see the offer against the real published price (−92%)', (f->>'price_vnd')::int = 35000 and (f->>'published_price_vnd')::int = 450000
+  and (f->>'discount_pct')::int = 92 and (f->>'spots_per_week')::int = 1 and not (f->>'mine_used')::boolean
+  from (select booking_offer_settings('ufitu-pilates-dang-thi-nhu')->'first_visit' f) x;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000207';
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T4')::timestamptz, 2, false, null, false, null, true);
+    insert into results values ('P2: the first-visit offer is for one person', false);
+  exception when others then insert into results values ('P2: the first-visit offer is for one person', sqlerrm like '%offer_one_person%'); end;
+end $$;
+insert into bk select 'G', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T4')::timestamptz, 1, false, null, false, null, true)->>'id';
+insert into results select 'P2: a first-visit booking is always prepaid in full at the offer price', first_visit_offer and payment_mode = 'full' and amount_due_vnd = 35000
+  and price_vnd = 35000 and published_price_vnd = 450000 from bookings where id = (select v from bk where k = 'G')::uuid;
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T5')::timestamptz, 1, false, null, false, null, true);
+    insert into results values ('P2: one first-visit offer per customer per business', false);
+  exception when others then insert into results values ('P2: one first-visit offer per customer per business', sqlerrm like '%offer_used%'); end;
+end $$;
+insert into results select 'P2: the customer sees they used the offer', (booking_offer_settings('ufitu-pilates-dang-thi-nhu')->'first_visit'->>'mine_used')::boolean;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000204';
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T5')::timestamptz, 1, false, null, false, null, true);
+    insert into results values ('P2: offer places per week are enforced', false);
+  exception when others then insert into results values ('P2: offer places per week are enforced', sqlerrm like '%offer_full%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T4')::timestamptz + interval '7 days', 1, false, null, false, null, true);
+    insert into results values ('P2: someone who already attended is not a first visit', false);
+  exception when others then insert into results values ('P2: someone who already attended is not a first visit', sqlerrm like '%not_first_visit%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'P2: the studio accepts the offer booking → awaiting payment', respond_booking((select v from bk where k = 'G'), 'confirm') = 'awaiting_payment';
+reset role;
+do $$ begin
+  begin insert into bookings (code, establishment_id, customer_id, customer_name, offer_key, offer_title, offer_kind, slot_start, slot_end, party_size, free_cancel_hours, reply_deadline,
+                              payment_mode, price_vnd, published_price_vnd, amount_due_vnd, first_visit_offer)
+    values ('KS-DUPL2', 'ufitu-pilates-dang-thi-nhu', '00000000-0000-0000-0000-000000000207', 'E', (select v from bk where k = 'key'), 'Reformer nhóm nhỏ', 'class',
+            (select v from bk where k = 'T5')::timestamptz, (select v from bk where k = 'T5')::timestamptz + interval '50 minutes', 1, 12, now() + interval '1 hour', 'full', 35000, 450000, 35000, true);
+    insert into results values ('P2: the database itself allows one open first-visit booking per customer', false);
+  exception when unique_violation then insert into results values ('P2: the database itself allows one open first-visit booking per customer', true); end;
+  begin update bookings set price_vnd = 450000 where id = (select v from bk where k = 'G')::uuid;
+    insert into results values ('P2: a first-visit price is always below the published price (check)', false);
+  exception when check_violation then insert into results values ('P2: a first-visit price is always below the published price (check)', true); end;
+end $$;
+insert into results select 'P2: payment helpers are internal',
+  not has_function_privilege('authenticated', 'booking_confirm_paid(bookings, uuid)', 'execute') and not has_function_privilege('authenticated', 'booking_first_visit(text)', 'execute')
+  and not has_function_privilege('authenticated', 'booking_after_yes(bookings)', 'execute') and not has_function_privilege('anon', 'booking_payment(text)', 'execute');
+insert into results select 'P2: amount rule in SQL matches the app (30% of 333.333 → 100.000; 10% of 355.000 → 36.000; floor 1.000)',
+  booking_amount_due('deposit', 'percent', 30, 333333, 1) = 100000 and booking_amount_due('deposit', 'percent', 10, 355000, 1) = 36000
+  and booking_amount_due('deposit', 'percent', 10, 2000, 1) = 1000 and booking_amount_due('deposit', 'amount', 100000, 80000, 1) = 80000
+  and booking_amount_due('full', null, null, 450000, 2) = 900000 and booking_amount_due('at_studio', null, null, 450000, 2) is null;
+-- end 0037 ------------------------------------------------------------------------------------------------
 -- 0034 D191: Q&A (suggested + own questions) goes through the same draft → publish flow
 insert into results select 'Q: content accepts suggested and own questions, answered or not yet',
   partner_content_valid('{"qa":[{"key":"beginners","a":"Có, lớp nhóm nhỏ có huấn luyện viên kèm."},{"key":"parking"},{"q":"Có phòng tắm không?","a":"Có."}]}'::jsonb);
