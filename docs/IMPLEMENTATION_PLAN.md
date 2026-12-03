@@ -107,6 +107,7 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D117 "My business isn't listed" (migration 0026, S6-04): submission with duplicate check → Admin calls back, links a listing (owner invite) or declines; Verified business endpoint, K's Partner optional
 - [x] D189 Booking requests + pay at the studio (migration 0035, WS1): per-class settings, customer sheet, My bookings, studio Bookings tab, attendance → Passport — `test:db`, unit, auth e2e
 - [ ] D189 follow-ups blocked on PO (rule 8): booking email / Zalo notifications (BOOK-02)
+- [x] D198 Customers book on K's counts as the booking method (migration 0037): publish without an outside link, booking auto-on in request mode — `test:db` (`K:`), unit, auth e2e
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
 - [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview

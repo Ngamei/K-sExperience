@@ -55,7 +55,8 @@ function OfferRow({ o, p, s, trial, booking, onPick }: { o: PartnerOffer; p: Par
   const sp = s.pilates;
   const { locale } = useT();
   const isPack = o.kind === "package";
-  const book = o.booking_url ?? p.bookingUrl;
+  // D198: a class customers book on K's shows K's booking sheet (its time buttons) instead of the outside link.
+  const book = booking ? undefined : o.booking_url ?? p.bookingUrl;
   const chips = isPack ? [] : [o.format && (o.max_people && o.format !== "1 kèm 1" ? `${o.format} · ${fill(sp.max, { n: String(o.max_people) })}` : o.format), o.equipment, o.duration_min ? fill(sp.minutes, { n: String(o.duration_min) }) : null, o.by_appointment ? sp.byAppointment : null].filter(Boolean) as string[];
   const packLine = isPack ? [o.sessions ? fill(sp.sessions, { n: String(o.sessions) }) : sp.unlimited, o.valid_months ? (o.valid_months === 1 ? sp.validOne : fill(sp.validFor, { n: String(o.valid_months) })) : null, o.covers ? fill(sp.forClass, { name: o.covers }) : sp.forAll].filter(Boolean).join(" · ") : "";
   const perSession = isPack && o.sessions && o.price_vnd ? fill(sp.perSessionApprox, { price: vnd(Math.round(o.price_vnd / o.sessions)) }) : "";

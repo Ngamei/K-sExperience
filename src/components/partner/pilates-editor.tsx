@@ -5,7 +5,7 @@
  *   • "+ Add" menu with three types only (trial / class / package). One row open at a time; closed rows show a summary.
  *   • Trial / class: format (+ max people), equipment, length, price, a weekly timetable picked on a week calendar
  *     ("tue-18:00" slots) or "by appointment", optional photo. Package: sessions, validity, the class it covers, price.
- * The per-row checks are offerMissing(), the same rule the database applies at publish (partner_page_missing, 0030).
+ * The per-row checks are offerMissing(), the same rule the database applies at publish (partner_page_missing, 0030 / 0037).
  */
 import { useRef, useState } from "react";
 import { ChevronDown, ChevronUp, ImagePlus, Plus, Trash2, X } from "lucide-react";
@@ -193,7 +193,7 @@ export function PilatesOffers({ id, c, set, base }: { id: string; c: PartnerCont
   const remove = (i: number) => { set("offers", offers.filter((_, j) => j !== i)); setOpen(null); };
   const add = (kind: "trial" | "class" | "package") => {
     const title = kind === "trial" ? s.newTrial : kind === "class" ? s.newClass : s.newPackage;
-    const o: PartnerOffer = kind === "package" ? { kind, title, sessions: 10, valid_months: 3 } : { kind, title, duration_min: 50, unit: kind === "trial" ? "người" : "buổi" };
+    const o: PartnerOffer = kind === "package" ? { kind, title, sessions: 10, valid_months: 3 } : { kind, title, duration_min: 50, unit: kind === "trial" ? "người" : "buổi", ks_booking: true }; // D198: new classes book on K's by default
     const next = kind === "trial" ? [o, ...offers] : [...offers, o];
     set("offers", next); setOpen(kind === "trial" ? 0 : next.length - 1); setMenu(false);
   };
@@ -236,7 +236,7 @@ export function PilatesOffers({ id, c, set, base }: { id: string; c: PartnerCont
                 <Button type="button" size="sm" variant="ghost" className="text-[#9a3a24]" onClick={() => remove(i)} aria-label={`${s.remove} ${o.title}`} data-testid="pilates-offer-remove"><Trash2 /></Button>
               </div>
               {!isOpen && <p className="-mt-1 text-[13px] text-muted" data-testid="pilates-offer-summary">{summary(o, s)}</p>}
-              {miss.map((m) => <p key={m} className="text-[12.5px] font-medium text-[#9a3a24]" role="alert" data-testid="pilates-offer-missing" data-missing={m}>! {s.rowMissing[m] ?? ps.missing[m]}</p>)}
+              {miss.map((m) => <p key={m} className="text-[12.5px] font-medium text-[#9a3a24]" role="alert" data-testid="pilates-offer-missing" data-missing={m}>! {s.rowMissing[m === "offer_booking" && isPack ? "offer_booking_package" : m] ?? ps.missing[m]}</p>)}
               {isOpen && known && !isPack && <ClassFields id={id} o={o} i={i} offers={offers} studioEquipment={c.studio?.equipment} update={update} />}
               {isOpen && isPack && <PackageFields o={o} i={i} classTitles={classTitles} update={update} />}
             </li>
@@ -303,6 +303,12 @@ function ClassFields({ id, o, i, offers, studioEquipment, update }: { id: string
           <label className="inline-flex cursor-pointer items-center gap-2 text-sm"><input type="checkbox" className="size-[18px] accent-[var(--color-forest,#22665A)]" checked={Boolean(o.by_appointment)} onChange={(e) => update(i, { by_appointment: e.target.checked || undefined })} data-testid="pilates-offer-appointment" /> {s.byAppointment}</label>
         </div>
         {!o.by_appointment && <WeekCalendar o={o} others={offers.filter((x, j) => j !== i && x.kind !== "package" && !x.by_appointment)} onChange={(slots) => update(i, { slots: slots.length ? sortSlots(slots) : undefined })} />}
+      </div>
+
+      {/* D198: customers book this class on K's (booking requests); with weekly times no outside link is needed. */}
+      <div className="rounded-2xl bg-sage-soft/60 p-3">
+        <label className="inline-flex cursor-pointer items-center gap-2 text-sm font-medium"><input type="checkbox" className="size-[18px] accent-[var(--color-forest,#22665A)]" checked={Boolean(o.ks_booking)} onChange={(e) => update(i, { ks_booking: e.target.checked || undefined })} data-testid="pilates-offer-ks-booking" /> {s.ksBooking}</label>
+        <p className="mt-1 text-xs text-muted">{o.by_appointment ? s.ksBookingAppointment : s.ksBookingHint}</p>
       </div>
 
       <div className="flex flex-wrap items-center gap-3" data-testid="pilates-offer-photo">
