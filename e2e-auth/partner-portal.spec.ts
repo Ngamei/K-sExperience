@@ -501,6 +501,70 @@ test("K's test business (D187): Admin invites to a labelled sample, the tester e
   await expect(tester.getByTestId("sample-warning")).toBeVisible();
 });
 
+test("Q&A (D191): the owner picks suggested questions, answers, reorders, adds their own; only answered ones are published and shown", async ({ browser }) => {
+  const SAMPLE = "sample-pilates-studio";
+  const testerEmail = unique("qa-owner");
+  const tester = await signedIn(browser, testerEmail);
+  const adminEmail = unique("admin");
+  const admin = await signedIn(browser, adminEmail);
+  await mock(`/__role?email=${encodeURIComponent(adminEmail)}&role=admin`);
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-invitations").click();
+  await admin.locator("#ai-est").fill(SAMPLE);
+  await admin.locator("#ai-email").fill(testerEmail);
+  await admin.locator("#ai-note").fill("PO test account.");
+  await admin.getByTestId("admin-create-invite").click();
+  const inv = new URL(await admin.getByTestId("admin-invite-url").inputValue());
+  await tester.goto(inv.pathname + inv.search);
+  await tester.getByTestId("partner-terms").check();
+  await tester.getByTestId("partner-accept").click();
+  await expect(tester).toHaveURL(new RegExp(`/partner/sample/\\?id=${SAMPLE}&welcome=owner`));
+  await expect(tester.getByTestId("business-qa")).toHaveCount(0);
+
+  await tester.goto(`/partner/edit/?id=${SAMPLE}`);
+  for (const d of ["mon", "tue", "wed", "thu", "fri", "sat"]) await tester.getByTestId(`pe-hours-${d}`).fill("07:00–20:00");
+  const qa = tester.getByTestId("partner-qa");
+  await expect(qa.locator('[data-testid="partner-qa-suggest"][data-key="beginners"]')).toHaveText("Can complete beginners join?");
+  await qa.locator('[data-testid="partner-qa-suggest"][data-key="beginners"]').click();
+  await qa.locator('[data-testid="partner-qa-suggest"][data-key="trial_class"]').click();
+  await qa.locator('[data-testid="partner-qa-suggest"][data-key="parking"]').click();
+  await expect(qa.locator('[data-testid="partner-qa-suggest"][data-key="beginners"]')).toHaveCount(0); // picked once only
+  await expect(qa.getByTestId("partner-qa-item")).toHaveCount(3);
+  await expect(qa.getByTestId("partner-qa-unanswered")).toHaveCount(3);
+  await qa.getByTestId("partner-qa-answer").nth(0).fill("Yes — small groups, the coach adjusts every exercise.");
+  await qa.getByTestId("partner-qa-answer").nth(1).fill("Yes, one trial class at 350,000₫.");
+  // own question: too short is refused, then added
+  await qa.getByTestId("partner-qa-own-input").fill("Hả?");
+  await expect(qa.getByTestId("partner-qa-own-add")).toBeDisabled();
+  await qa.getByTestId("partner-qa-own-input").fill("Có phòng tắm không?");
+  await qa.getByTestId("partner-qa-own-add").click();
+  await qa.getByTestId("partner-qa-answer").nth(3).fill("Có, có 2 phòng tắm.");
+  // reorder: the trial question goes first; remove nothing, parking stays unanswered
+  await qa.getByTestId("partner-qa-up").nth(1).click();
+  await expect(qa.getByTestId("partner-qa-item").first()).toHaveAttribute("data-key", "trial_class");
+  await expect(qa.getByTestId("partner-qa-unanswered")).toHaveCount(1);
+  await expect(tester.getByTestId("partner-missing")).toHaveCount(0);
+  await tester.getByTestId("partner-publish").click();
+  await expect(tester).toHaveURL(new RegExp(`/partner/sample/\\?id=${SAMPLE}&published=1`));
+
+  const pub = (await (await mock("/__partner")).json()).pubs[SAMPLE].content;
+  expect(pub.qa).toEqual([
+    { key: "trial_class", a: "Yes, one trial class at 350,000₫." },
+    { key: "beginners", a: "Yes — small groups, the coach adjusts every exercise." },
+    { key: "parking" },
+    { q: "Có phòng tắm không?", a: "Có, có 2 phòng tắm." },
+  ]);
+  // Public page: only answered questions, in the owner's order; the unanswered parking question is not shown
+  const pubQa = tester.getByTestId("business-qa");
+  await expect(pubQa).toBeVisible({ timeout: 15000 });
+  await expect(pubQa.getByTestId("business-qa-item")).toHaveCount(3);
+  await expect(pubQa.getByTestId("business-qa-item").first()).toContainText("Is there a trial class?");
+  await expect(pubQa).not.toContainText("Is there parking?");
+  await pubQa.getByTestId("business-qa-item").nth(2).locator("summary").click();
+  await expect(pubQa.getByTestId("business-qa-answer").nth(2)).toHaveText("Có, có 2 phòng tắm.");
+  await expect(pubQa.getByTestId("business-qa-item").nth(2)).toHaveAttribute("data-own", "true");
+});
+
 test("signed-out visitors are asked to sign in; the partner workspace never shows partner data to guests", async ({ page }) => {
   await page.goto("/partner/");
   await expect(page.getByTestId("partner-signin")).toBeVisible();

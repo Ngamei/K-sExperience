@@ -118,3 +118,4 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] **Needs PO:** prices, K's company bank account, VAT invoicing for top-ups, unused-balance refund terms, per-booking attribution rule, auto-credit provider (rule 8)
 - [ ] Wire the seam after D189 merges: confirmed booking → `promotion_charge_booking`, no-show → `promotion_refund_booking` (orchestrator)
 - [ ] Later: map pins for ads; "Gợi ý tuần này" block outside the list top slot
+- [ ] D191 Q&A (migration 0034, PARTNER-17): suggested questions per business type + own questions in the editor, public "Hỏi đáp" accordion (answered only) — PR open; next: customer questions / chat (PARTNER-18, later)
