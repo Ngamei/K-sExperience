@@ -37,6 +37,8 @@ import { HeroPhoto, PhotoThumb, VenueThumb } from "@/components/food/dish-image"
 import type { ModuleData } from "./experience-data";
 import { BusinessProfile } from "@/components/business/business-profile";
 import { businessTypeOf, type BusinessProfileModel } from "@/lib/business/profile";
+import { SponsoredCard, useSponsored } from "@/components/business/sponsored-card";
+import { insertSponsored } from "@/lib/promotion/sponsored";
 
 const HcmcMap = dynamic(() => import("@/components/nearby/hcmc-map").then((m) => m.HcmcMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
@@ -302,6 +304,8 @@ export function EstablishmentsView({ d, title }: { d: ModuleData; title: L }) {
     () => filterEstablishments([...d.index.establishments.values()], f).map((e) => ({ e, km: haversineKm(HCMC_CENTER, e.coordinates) })).sort((a, b) => a.km - b.km),
     [d.index, f],
   );
+  // D190: the category list may carry one labelled ad (whole-HCMC list, so no point); never on a detail page.
+  const sponsored = useSponsored("category_list", m.id, null, !id);
   const estFilters = m.establishmentAttributes.filter((a) => a.filterable);
   const detail = id ? d.index.establishments.get(id) : undefined;
   if (detail) {
@@ -375,7 +379,9 @@ export function EstablishmentsView({ d, title }: { d: ModuleData; title: L }) {
           );
         })() : (
           <div className="grid gap-2" data-testid="establishment-list">
-            {list.map(({ e, km }) => (
+            {insertSponsored(list, sponsored.data ? [sponsored.data] : []).map((row) => row.kind === "ad" ? (
+              <SponsoredCard key={`ad-${row.ad.establishment_id}`} ad={row.ad} placement="category_list" href={`${m.routes.establishment}?id=${row.ad.establishment_id}`} />
+            ) : (({ e, km }) => (
               <Link key={e.id} href={`${m.routes.establishment}?id=${e.id}`} className="flex items-center gap-3 rounded-2xl border border-line/80 bg-paper p-3 hover:border-forest/30" data-testid="establishment-card">
                 <EstablishmentArt d={d} id={e.id} />
                 <span className="min-w-0 flex-1">
@@ -384,7 +390,7 @@ export function EstablishmentsView({ d, title }: { d: ModuleData; title: L }) {
                   <span className="mt-1 block truncate text-[11.5px] text-forest">{(d.index.byEstablishment.get(e.id) ?? []).map((o) => d.itemById.get(o.itemId)?.nameVi).filter(Boolean).join(" · ")}</span>
                 </span>
               </Link>
-            ))}
+            ))(row.item))}
           </div>
         )}
       </section>
