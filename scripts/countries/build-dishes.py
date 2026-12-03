@@ -21,6 +21,14 @@ def slug(s):
     s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
+def photo_for(dish_id):
+    """D185 — the PO's AI-generated images (same label as the Vietnamese set, D175), when the file exists."""
+    if not os.path.exists(f"{ROOT}/public/images/dishes/{dish_id}.webp"):
+        return []
+    return [{"url": f"/images/dishes/{dish_id}.webp", "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+             "license": "Provided by K's Experience (AI-generated)"}]
+
+
 def short_name(item, cc):
     # Title shown in the app: the common local name in Latin script.
     if cc == "my":
@@ -93,7 +101,7 @@ def build(cc):
             "dietary": it.get("dietary", []), "mealTimes": it.get("mealTimes", []),
             # English UI for these countries (D183): the Vietnamese text falls back to English.
             "description": {"en": it["description"]["en"], "vi": it["description"]["en"]},
-            "photos": [], "sources": it["sources"],
+            "photos": photo_for(it["id"]), "sources": it["sources"],
             "verification": {"status": "seed-unverified", "notes": f"D183 research: {it.get('originNote', '')}".strip()},
             "dataset": "seed", "prominence": it.get("prominence", 2),
             "country": cc,

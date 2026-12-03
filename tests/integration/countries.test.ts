@@ -3,7 +3,7 @@
  * that are unique across countries (a /dishes/<id> or /places/<id> URL resolves to exactly one country).
  */
 import { describe, expect, it } from "vitest";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { DishCatalogueSchema, MappingFileSchema, ProvinceSchema, RegionSchema, RestaurantFileSchema } from "@/lib/data/schema";
 import { pointInGeometry, type GeoJsonGeometry } from "@/lib/geo/geo";
@@ -55,6 +55,13 @@ for (const c of COUNTRIES) {
           }
         }
         if (d.nationwide) expect([...d.regionIds].sort()).toEqual([...c.regions].sort());
+        // D185: the PO's AI-generated images — self-hosted, one per dish, labelled as AI (same rule as Vietnam, D175).
+        for (const p of d.photos) {
+          expect(p.url, d.id).toBe(`/images/dishes/${d.id}.webp`);
+          expect(p.credit, d.id).toMatch(/AI-generated/);
+          expect(p.license, d.id).toMatch(/AI-generated/);
+          expect(existsSync(path.join(__dirname, "../../public", p.url)), p.url).toBe(true);
+        }
       }
       expect(new Set(cat.dishes.map((d) => d.category))).toEqual(new Set(["savory", "sweet", "snack", "drink"]));
     });

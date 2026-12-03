@@ -58,7 +58,13 @@
         "en": "Coconut-milk rice with fiery sambal, crispy anchovies, peanuts and egg, often wrapped in banana leaf.",
         "vi": "Coconut-milk rice with fiery sambal, crispy anchovies, peanuts and egg, often wrapped in banana leaf."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-lemak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi lemak – Wikipedia",
@@ -128,7 +134,13 @@
         "en": "Stretched, griddled flaky flatbread served with dhal and curry at round-the-clock mamak stalls.",
         "vi": "Stretched, griddled flaky flatbread served with dhal and curry at round-the-clock mamak stalls."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/roti-canai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Roti canai – Wikipedia",
@@ -202,7 +214,13 @@
         "en": "Smoky, wok-charred flat rice noodles with prawns, cockles, egg and bean sprouts; Penang's is the benchmark.",
         "vi": "Smoky, wok-charred flat rice noodles with prawns, cockles, egg and bean sprouts; Penang's is the benchmark."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/char-kway-teow.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Iconic dishes: char koay teow – MICHELIN Guide",
@@ -274,7 +292,13 @@
         "en": "Tangy, spicy fish-and-tamarind broth over thick rice noodles, topped with herbs, pineapple and sticky prawn paste.",
         "vi": "Tangy, spicy fish-and-tamarind broth over thick rice noodles, topped with herbs, pineapple and sticky prawn paste."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/penang-asam-laksa.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa – Wikipedia",
@@ -347,7 +371,13 @@
         "en": "Rich coconut-curry broth with noodles, tofu puffs, bean sprouts and seafood; a KL breakfast favourite.",
         "vi": "Rich coconut-curry broth with noodles, tofu puffs, bean sprouts and seafood; a KL breakfast favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/curry-laksa.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa – Wikipedia",
@@ -419,7 +449,13 @@
         "en": "Kuching's spiced broth of sambal belacan, tamarind and coconut with vermicelli, prawns, chicken and omelette.",
         "vi": "Kuching's spiced broth of sambal belacan, tamarind and coconut with vermicelli, prawns, chicken and omelette."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sarawak-laksa.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "How to make Borneo's 'Breakfast of the Gods' – Sarawak Tourism",
@@ -491,7 +527,13 @@
         "en": "Charcoal-grilled marinated chicken or beef skewers with peanut sauce, rice cakes, cucumber and onion.",
         "vi": "Charcoal-grilled marinated chicken or beef skewers with peanut sauce, rice cakes, cucumber and onion."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/satay.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Satay – Wikipedia",
@@ -563,7 +605,13 @@
         "en": "Beef slow-cooked in coconut milk and spices until dark and dry; a festive staple, often with ketupat or lemang.",
         "vi": "Beef slow-cooked in coconut milk and spices until dark and dry; a festive staple, often with ketupat or lemang."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/rendang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Rendang – Wikipedia",
@@ -633,7 +681,13 @@
         "en": "Penang's rice piled with your choice of curries and sides, finished with a flood ('banjir') of mixed gravies.",
         "vi": "Penang's rice piled with your choice of curries and sides, finished with a flood ('banjir') of mixed gravies."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-kandar.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi kandar – Wikipedia",
@@ -707,7 +761,13 @@
         "en": "Spicy, slightly sweet fried yellow noodles with tofu, potato and egg, a mamak-stall late-night classic.",
         "vi": "Spicy, slightly sweet fried yellow noodles with tofu, potato and egg, a mamak-stall late-night classic."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mee-goreng-mamak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Mee goreng – Wikipedia",
@@ -777,7 +837,13 @@
         "en": "Thick yellow noodles braised in glossy dark soy with pork, seafood and crispy lard; a KL late-night staple.",
         "vi": "Thick yellow noodles braised in glossy dark soy with pork, seafood and crispy lard; a KL late-night staple."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kl-hokkien-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Hokkien mee – Wikipedia",
@@ -847,7 +913,13 @@
         "en": "Pork ribs simmered in a dark, garlicky herbal broth, eaten with rice, fried dough sticks and Chinese tea.",
         "vi": "Pork ribs simmered in a dark, garlicky herbal broth, eaten with rice, fried dough sticks and Chinese tea."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bak-kut-teh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bak kut teh – Wikipedia",
@@ -917,7 +989,13 @@
         "en": "Silky poached chicken with fragrant rice cooked in chicken stock, chilli-ginger sauce and soy.",
         "vi": "Silky poached chicken with fragrant rice cooked in chicken stock, chilli-ginger sauce and soy."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hainanese-chicken-rice.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Hainanese chicken rice – Wikipedia",
@@ -990,7 +1068,13 @@
         "en": "Springy egg noodles in dark soy with char siu and greens, wonton soup on the side; KL's dry style.",
         "vi": "Springy egg noodles in dark soy with char siu and greens, wonton soup on the side; KL's dry style."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/wantan-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Koon Kee Wantan Mee – Time Out Kuala Lumpur",
@@ -1061,7 +1145,13 @@
         "en": "Silky rolled rice sheets doused in sweet sauce, prawn paste or mushroom gravy, sprinkled with sesame.",
         "vi": "Silky rolled rice sheets doused in sweet sauce, prawn paste or mushroom gravy, sprinkled with sesame."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chee-cheong-fun.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Rice noodle roll – Wikipedia",
@@ -1130,7 +1220,13 @@
         "en": "Rice on a banana leaf with vegetable sides, dhal, papadum and curries; eat with your right hand.",
         "vi": "Rice on a banana leaf with vegetable sides, dhal, papadum and curries; eat with your right hand."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/banana-leaf-rice.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Banana leaf rice – The Star",
@@ -1197,7 +1293,13 @@
         "en": "Blue butterfly-pea rice with shredded raw herbs, toasted coconut, fried fish or chicken and crackers.",
         "vi": "Blue butterfly-pea rice with shredded raw herbs, toasted coconut, fried fish or chicken and crackers."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-kerabu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi kerabu – Wikipedia",
@@ -1261,7 +1363,13 @@
         "en": "Fenugreek-scented coconut rice with tuna curry and pickles, an east-coast breakfast.",
         "vi": "Fenugreek-scented coconut rice with tuna curry and pickles, an east-coast breakfast."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-dagang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi dagang – Wikipedia",
@@ -1326,7 +1434,13 @@
         "en": "Chicken grilled over charcoal and basted repeatedly with a spiced coconut gravy; sweet, smoky and creamy.",
         "vi": "Chicken grilled over charcoal and basted repeatedly with a spiced coconut gravy; sweet, smoky and creamy."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ayam-percik.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Aromatic, rustic ayam percik – The Star",
@@ -1390,7 +1504,13 @@
         "en": "Spiced fish paste wrapped in palm or banana leaves and grilled over charcoal; Muar's is famous.",
         "vi": "Spiced fish paste wrapped in palm or banana leaves and grilled over charcoal; Muar's is famous."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/otak-otak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Otak-otak – Wikipedia",
@@ -1455,7 +1575,13 @@
         "en": "Silky poached chicken with crunchy, plump Ipoh bean sprouts in soy and oil, eaten with rice or noodles.",
         "vi": "Silky poached chicken with crunchy, plump Ipoh bean sprouts in soy and oil, eaten with rice or noodles."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ipoh-bean-sprout-chicken.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bean sprouts chicken – Wikipedia",
@@ -1522,7 +1648,13 @@
         "en": "Tofu and vegetables stuffed with fish paste, served in clear broth or dry with sweet and chilli sauces.",
         "vi": "Tofu and vegetables stuffed with fish paste, served in clear broth or dry with sweet and chilli sauces."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/yong-tau-foo.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Yong tau foo – Wikipedia",
@@ -1592,7 +1724,13 @@
         "en": "Hand-made noodles in clear anchovy broth with minced meat and crispy anchovies, or dry with fiery chilli.",
         "vi": "Hand-made noodles in clear anchovy broth with minced meat and crispy anchovies, or dry with fiery chilli."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pan-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Banmian – Wikipedia",
@@ -1659,7 +1797,13 @@
         "en": "Rice and chicken cooked in a charcoal-fired claypot with Chinese sausage and salted fish; prize the crust.",
         "vi": "Rice and chicken cooked in a charcoal-fired claypot with Chinese sausage and salted fish; prize the crust."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/claypot-chicken-rice.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Jalan Ipoh Claypot Chicken Rice – MICHELIN Guide",
@@ -1725,7 +1869,13 @@
         "en": "Kuching's springy dry noodles tossed in shallot oil with minced meat and char siu.",
         "vi": "Kuching's springy dry noodles tossed in shallot oil with minced meat and char siu."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kolo-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kolo mee – Wikipedia",
@@ -1788,7 +1938,13 @@
         "en": "Sabah's raw mackerel 'cooked' in lime juice with chilli, ginger, shallots and grated bambangan seed.",
         "vi": "Sabah's raw mackerel 'cooked' in lime juice with chilli, ginger, shallots and grated bambangan seed."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hinava.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Hinava – Wikipedia",
@@ -1849,7 +2005,13 @@
         "en": "Sabah's golden egg-yolk noodles wok-fried until springy, with char siu, egg roll and greens.",
         "vi": "Sabah's golden egg-yolk noodles wok-fried until springy, with char siu, egg roll and greens."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/tuaran-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Tuaran mee: Sabah's most famous noodle dish – Malay Mail",
@@ -1913,7 +2075,13 @@
         "en": "Chicken with lemongrass and torch ginger sealed in a bamboo tube and cooked over an open fire.",
         "vi": "Chicken with lemongrass and torch ginger sealed in a bamboo tube and cooked over an open fire."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/manok-pansoh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ayam pansuh – Wikipedia",
@@ -1979,7 +2147,13 @@
         "en": "Negeri Sembilan's yellow coconut curry blazing with bird's eye chillies, often with smoked duck or beef.",
         "vi": "Negeri Sembilan's yellow coconut curry blazing with bird's eye chillies, often with smoked duck or beef."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/masak-lemak-cili-api.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Masak lemak lada api – Wikipedia",
@@ -2045,7 +2219,13 @@
         "en": "Melaka Nyonya chicken and potatoes braised in fermented soybean paste and palm sugar; salty-sweet.",
         "vi": "Melaka Nyonya chicken and potatoes braised in fermented soybean paste and palm sugar; salty-sweet."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ayam-pongteh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ayam pongteh – The Star",
@@ -2105,7 +2285,13 @@
         "en": "Melaka's chicken rice rolled into golf-ball-sized rice balls, served with poached chicken and chilli.",
         "vi": "Melaka's chicken rice rolled into golf-ball-sized rice balls, served with poached chicken and chilli."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chicken-rice-balls.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Melaka's balls of deliciousness – Free Malaysia Today",
@@ -2172,7 +2358,13 @@
         "en": "Johor's royal laksa: spaghetti in thick fish-and-coconut gravy with fresh herbs and vegetables.",
         "vi": "Johor's royal laksa: spaghetti in thick fish-and-coconut gravy with fresh herbs and vegetables."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/laksa-johor.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa Johor – Arts and Culture Information Gateway (JKKN)",
@@ -2234,7 +2426,13 @@
         "en": "Chewy fried rolls of fish and sago flour from Terengganu, dipped in sweet chilli sauce.",
         "vi": "Chewy fried rolls of fish and sago flour from Terengganu, dipped in sweet chilli sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/keropok-lekor.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Lekor – Wikipedia",
@@ -2301,7 +2499,13 @@
         "en": "Roti dough folded around spiced minced meat, egg and onion, griddled crisp and served with curry.",
         "vi": "Roti dough folded around spiced minced meat, egg and onion, griddled crisp and served with curry."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/murtabak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Murtabak – Wikipedia",
@@ -2366,7 +2570,13 @@
         "en": "Crunchy tropical fruit and vegetables tossed in a thick, funky-sweet prawn paste sauce with peanuts.",
         "vi": "Crunchy tropical fruit and vegetables tossed in a thick, funky-sweet prawn paste sauce with peanuts."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/penang-rojak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Will the real Penang rojak please stand up – Malay Mail",
@@ -2438,7 +2648,13 @@
         "en": "Shredded vegetables, fritters, tofu and seafood smothered in a sweet, spicy peanut sauce.",
         "vi": "Shredded vegetables, fritters, tofu and seafood smothered in a sweet, spicy peanut sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pasembur.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Pasembur – Wikipedia",
@@ -2507,7 +2723,13 @@
         "en": "Toast with coconut-egg kaya jam and butter, with runny half-boiled eggs and kopi; the kopitiam breakfast.",
         "vi": "Toast with coconut-egg kaya jam and butter, with runny half-boiled eggs and kopi; the kopitiam breakfast."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kaya-toast.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kaya toast – Wikipedia",
@@ -2575,7 +2797,13 @@
         "en": "Crimped pastry stuffed with curried potato and chicken, fried until crisp; a tea-time staple.",
         "vi": "Crimped pastry stuffed with curried potato and chicken, fried until crisp; a tea-time staple."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/curry-puff.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Curry puff – Wikipedia",
@@ -2642,7 +2870,13 @@
         "en": "Fish simmered in a tangy, fiery tamarind-chilli gravy with okra and tomato; Melaka's signature.",
         "vi": "Fish simmered in a tangy, fiery tamarind-chilli gravy with okra and tomato; Melaka's signature."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/asam-pedas.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Asam pedas – Wikipedia",
@@ -2708,7 +2942,13 @@
         "en": "Fish or stingray slathered in sambal and grilled on banana leaf over charcoal, served with lime.",
         "vi": "Fish or stingray slathered in sambal and grilled on banana leaf over charcoal, served with lime."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ikan-bakar.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sambal stingray – Wikipedia",
@@ -2779,7 +3019,13 @@
         "en": "Yellow noodles in a thick, sweet-savoury sweet potato gravy topped with egg, tofu, lime and chillies.",
         "vi": "Yellow noodles in a thick, sweet-savoury sweet potato gravy topped with egg, tofu, lime and chillies."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mee-rebus.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Mee rebus – Wikipedia",
@@ -2847,7 +3093,13 @@
         "en": "Penang's spicy prawn broth with noodles, prawns, pork slices, egg and greens.",
         "vi": "Penang's spicy prawn broth with noodles, prawns, pork slices, egg and greens."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/penang-hokkien-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Hokkien mee – Wikipedia",
@@ -2913,7 +3165,13 @@
         "en": "Silky Ipoh flat rice noodles in a clear chicken-and-prawn broth with shredded chicken and prawns.",
         "vi": "Silky Ipoh flat rice noodles in a clear chicken-and-prawn broth with shredded chicken and prawns."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kai-si-hor-fun.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ipoh kai si hor fun – Free Malaysia Today",
@@ -2975,7 +3233,13 @@
         "en": "Pick skewers of seafood, meat and vegetables and cook them at your table in bubbling peanut satay sauce.",
         "vi": "Pick skewers of seafood, meat and vegetables and cook them at your table in bubbling peanut satay sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/satay-celup.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Satay celup – Wikipedia",
@@ -3035,7 +3299,13 @@
         "en": "Glutinous rice and coconut milk slow-roasted in bamboo over fire, eaten with rendang at Hari Raya.",
         "vi": "Glutinous rice and coconut milk slow-roasted in bamboo over fire, eaten with rendang at Hari Raya."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/lemang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Lemang – Wikipedia",
@@ -3111,7 +3381,13 @@
         "en": "Soft crepe rolled around braised jicama, egg, bean sprouts and sweet sauce; fresh, not fried.",
         "vi": "Soft crepe rolled around braised jicama, egg, bean sprouts and sweet sauce; fresh, not fried."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/popiah.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Popiah – Wikipedia",
@@ -3180,7 +3456,13 @@
         "en": "Point-and-pick rice buffet: choose curries, fried chicken, fish and vegetables to pile on your rice.",
         "vi": "Point-and-pick rice buffet: choose curries, fried chicken, fish and vegetables to pile on your rice."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-campur.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi campur – Wikipedia",
@@ -3249,7 +3531,13 @@
         "en": "Pick skewers from a roadside van, boil or fry them, then dip in peanut, chilli or sweet sauce.",
         "vi": "Pick skewers from a roadside van, boil or fry them, then dip in peanut, chilli or sweet sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/lok-lok.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Lok-lok – Wikipedia",
@@ -3311,7 +3599,13 @@
         "en": "Green pandan jelly noodles over shaved ice with coconut milk and smoky gula melaka syrup.",
         "vi": "Green pandan jelly noodles over shaved ice with coconut milk and smoky gula melaka syrup."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/cendol.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Cendol – Wikipedia",
@@ -3383,7 +3677,13 @@
         "en": "A mound of shaved ice over red beans, corn and jelly, drenched in colourful syrups and milk.",
         "vi": "A mound of shaved ice over red beans, corn and jelly, drenched in colourful syrups and milk."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ais-kacang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ais kacang – Wikipedia",
@@ -3450,7 +3750,13 @@
         "en": "Thick or crispy griddle pancake folded over crushed peanuts, sugar and creamed corn.",
         "vi": "Thick or crispy griddle pancake folded over crushed peanuts, sugar and creamed corn."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/apam-balik.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Apam balik – Wikipedia",
@@ -3513,7 +3819,13 @@
         "en": "Chewy, rainbow-layered steamed cake of rice flour and coconut milk, peeled apart layer by layer.",
         "vi": "Chewy, rainbow-layered steamed cake of rice flour and coconut milk, peeled apart layer by layer."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-lapis.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kuih – Wikipedia",
@@ -3578,7 +3890,13 @@
         "en": "Pandan rice balls that burst with molten palm sugar, rolled in fresh grated coconut.",
         "vi": "Pandan rice balls that burst with molten palm sugar, rolled in fresh grated coconut."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/onde-onde.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kuih – Wikipedia",
@@ -3643,7 +3961,13 @@
         "en": "Battered, deep-fried bananas from roadside stalls; crisp outside, soft and sweet inside.",
         "vi": "Battered, deep-fried bananas from roadside stalls; crisp outside, soft and sweet inside."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pisang-goreng.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Banana fritter – Wikipedia",
@@ -3707,7 +4031,13 @@
         "en": "Strong black tea and condensed milk 'pulled' between cups from a height into a frothy, sweet brew.",
         "vi": "Strong black tea and condensed milk 'pulled' between cups from a height into a frothy, sweet brew."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/teh-tarik.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Teh tarik – Wikipedia",
@@ -3774,7 +4104,13 @@
         "en": "Dark, thick kopitiam coffee brewed through a cloth sock; order kopi (condensed milk), kopi O or kopi C.",
         "vi": "Dark, thick kopitiam coffee brewed through a cloth sock; order kopi (condensed milk), kopi O or kopi C."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kopi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kopi (drink) – Wikipedia",
@@ -3835,7 +4171,13 @@
         "en": "Ipoh's lighter, margarine-roasted coffee whipped with condensed milk into a smooth, caramelly cup.",
         "vi": "Ipoh's lighter, margarine-roasted coffee whipped with condensed milk into a smooth, caramelly cup."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ipoh-white-coffee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ipoh white coffee – Wikipedia",
@@ -3899,7 +4241,13 @@
         "en": "Iced Milo crowned with a mountain of dry Milo powder; a mamak-stall sugar rush.",
         "vi": "Iced Milo crowned with a mountain of dry Milo powder; a mamak-stall sugar rush."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/milo-dinosaur.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Milo dinosaur – Wikipedia",
@@ -3963,7 +4311,13 @@
         "en": "Bright pink iced drink of rose syrup and evaporated milk, sweet and floral; a Ramadan favourite.",
         "vi": "Bright pink iced drink of rose syrup and evaporated milk, sweet and floral; a Ramadan favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sirap-bandung.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bandung (drink) – Wikipedia",
@@ -4023,7 +4377,13 @@
         "en": "Cooling iced brew of dried longan, monk fruit and winter melon, a Petaling Street classic.",
         "vi": "Cooling iced brew of dried longan, monk fruit and winter melon, a Petaling Street classic."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/air-mata-kucing.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Petaling Street air mata kucing – Time Out Kuala Lumpur",
@@ -4084,7 +4444,13 @@
         "en": "Sarawak's iced tea in three striking layers of palm sugar, evaporated milk and black tea.",
         "vi": "Sarawak's iced tea in three striking layers of palm sugar, evaporated milk and black tea."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/teh-c-peng-special.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawak's famous 3-layer tea – Sarawak Tourism",
@@ -4147,7 +4513,13 @@
         "en": "Kelantanese rice layered with omelette, meat floss and fish or prawn curry, packed into a banana-leaf cone.",
         "vi": "Kelantanese rice layered with omelette, meat floss and fish or prawn curry, packed into a banana-leaf cone."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-tumpang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi tumpang – Wikipedia",
@@ -4207,7 +4579,13 @@
         "en": "Kelantan breakfast of rice with fish or chicken and vegetables in a turmeric-galangal yellow gravy.",
         "vi": "Kelantan breakfast of rice with fish or chicken and vegetables in a turmeric-galangal yellow gravy."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-berlauk.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kelantan (Cuisine) – Wikipedia",
@@ -4273,7 +4651,13 @@
         "en": "Wide rolled rice-flour noodles in a thick, slightly sweet white gravy of minced fish and coconut milk, with raw herbs.",
         "vi": "Wide rolled rice-flour noodles in a thick, slightly sweet white gravy of minced fish and coconut milk, with raw herbs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/laksam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa – Wikipedia",
@@ -4338,7 +4722,13 @@
         "en": "Round rice noodles in a rich fish-based gravy, slightly sweetened with palm sugar, served with ulam and belacan.",
         "vi": "Round rice noodles in a rich fish-based gravy, slightly sweetened with palm sugar, served with ulam and belacan."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/laksa-kelantan.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa – Wikipedia",
@@ -4402,7 +4792,13 @@
         "en": "Laksa noodles in a creamy, uncooked coconut-milk gravy with minced mackerel and pepper, with raw vegetables and chilli.",
         "vi": "Laksa noodles in a creamy, uncooked coconut-milk gravy with minced mackerel and pepper, with raw vegetables and chilli."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/laksa-terengganu-kuah-putih.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa – Wikipedia",
@@ -4459,7 +4855,13 @@
         "en": "Terengganu's spiced red-gravy laksa, akin to Johor laksa, served with laksa noodles and raw vegetables.",
         "vi": "Terengganu's spiced red-gravy laksa, akin to Johor laksa, served with laksa noodles and raw vegetables."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/laksa-terengganu-kuah-merah.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa – Wikipedia",
@@ -4521,7 +4923,13 @@
         "en": "Tangy fish laksa soured with asam gelugur instead of tamarind, topped with sliced boiled egg.",
         "vi": "Tangy fish laksa soured with asam gelugur instead of tamarind, topped with sliced boiled egg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/laksa-kedah.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa – Wikipedia",
@@ -4580,7 +4988,13 @@
         "en": "A thick, fish-heavy laksa from Perlis with blended mackerel, torch ginger and laksa leaf; brighter than Kedah's.",
         "vi": "A thick, fish-heavy laksa from Perlis with blended mackerel, torch ginger and laksa leaf; brighter than Kedah's."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/laksa-perlis.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa – Wikipedia",
@@ -4639,7 +5053,13 @@
         "en": "Pahang's laksa, like Terengganu's red version but spiced with salted fish, coriander, fennel and cumin.",
         "vi": "Pahang's laksa, like Terengganu's red version but spiced with salted fish, coriander, fennel and cumin."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/laksa-pahang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Laksa – Wikipedia",
@@ -4703,7 +5123,13 @@
         "en": "A very rich Kelantanese beef curry in coconut milk, eaten with rice, sambal belacan and ulam.",
         "vi": "A very rich Kelantanese beef curry in coconut milk, eaten with rice, sambal belacan and ulam."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kerutuk-daging.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kerutuk daging – Wikipedia",
@@ -4759,7 +5185,13 @@
         "en": "Kelantan's thick, aromatic chicken curry, also served at weddings alongside nasi minyak.",
         "vi": "Kelantan's thick, aromatic chicken curry, also served at weddings alongside nasi minyak."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuzi-ayam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kuzi ayam – Wikipedia",
@@ -4818,7 +5250,13 @@
         "en": "Chillies stuffed with minced fish and grated coconut, a classic side to Kelantan's nasi kerabu.",
         "vi": "Chillies stuffed with minced fish and grated coconut, a classic side to Kelantan's nasi kerabu."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/solok-lada.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kelantan (Cuisine) – Wikipedia",
@@ -4874,7 +5312,13 @@
         "en": "Pungent fermented anchovy sauce, mixed with lime, chilli and shallots and eaten with rice, grilled fish and ulam.",
         "vi": "Pungent fermented anchovy sauce, mixed with lime, chilli and shallots and eaten with rice, grilled fish and ulam."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/budu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Budu (sauce) – Wikipedia",
@@ -4935,7 +5379,13 @@
         "en": "A Kelantan salad of seaweed tossed with stewed fish, coconut, sambal and lime juice.",
         "vi": "A Kelantan salad of seaweed tossed with stewed fish, coconut, sambal and lime juice."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kerabu-sare.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "'Kerabu sare' traditional seaweed dish of Kelantanese – New Straits Times",
@@ -5000,7 +5450,13 @@
         "en": "Pyramids of spiced fish and coconut wrapped in banana leaf, skewered and grilled over charcoal.",
         "vi": "Pyramids of spiced fish and coconut wrapped in banana leaf, skewered and grilled over charcoal."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sata.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sata (food) – Wikipedia",
@@ -5057,7 +5513,13 @@
         "en": "Fresh seafood dipped in flour batter and deep-fried, served at Terengganu's beachfront eateries.",
         "vi": "Fresh seafood dipped in flour batter and deep-fried, served at Terengganu's beachfront eateries."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ikan-celup-tepung.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Terengganu (Cuisine) – Wikipedia",
@@ -5116,7 +5578,13 @@
         "en": "East Coast fish simmered in a light, tangy spiced broth; the north-eastern counterpart of pindang.",
         "vi": "East Coast fish simmered in a light, tangy spiced broth; the north-eastern counterpart of pindang."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/singgang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Pindang – Wikipedia",
@@ -5181,7 +5649,13 @@
         "en": "Buttery rice cooked with ghee and whole spices, the classic Malay wedding rice served with rendang and curries.",
         "vi": "Buttery rice cooked with ghee and whole spices, the classic Malay wedding rice served with rendang and curries."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-minyak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi minyak – Wikipedia",
@@ -5246,7 +5720,13 @@
         "en": "Johor's spiced biryani, with rice and chicken or mutton sealed and cooked together, a wedding favourite.",
         "vi": "Johor's spiced biryani, with rice and chicken or mutton sealed and cooked together, a wedding favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-beriani-gam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malay cuisine – Wikipedia",
@@ -5313,7 +5793,13 @@
         "en": "Rice cooked with tomato, milk and whole spices, the classic partner to ayam masak merah.",
         "vi": "Rice cooked with tomato, milk and whole spices, the classic partner to ayam masak merah."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-tomato.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ayam masak merah – Wikipedia",
@@ -5378,7 +5864,13 @@
         "en": "Turmeric-fried chicken braised in a sweet-spicy dried-chilli and tomato sauce, often with tomato rice.",
         "vi": "Turmeric-fried chicken braised in a sweet-spicy dried-chilli and tomato sauce, often with tomato rice."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ayam-masak-merah.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ayam masak merah – Wikipedia",
@@ -5440,7 +5932,13 @@
         "en": "A dark, sweet-spiced beef stew served at Malay weddings, typically alongside nasi minyak.",
         "vi": "A dark, sweet-spiced beef stew served at Malay weddings, typically alongside nasi minyak."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/daging-masak-hitam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi minyak – Wikipedia",
@@ -5504,7 +6002,13 @@
         "en": "Malay spice-marinated fried chicken, cooked until deep golden with crunchy spiced crumbs.",
         "vi": "Malay spice-marinated fried chicken, cooked until deep golden with crunchy spiced crumbs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ayam-goreng-berempah.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ayam goreng – Wikipedia",
@@ -5562,7 +6066,13 @@
         "en": "Rice tossed with finely shredded fresh herbs, vegetables and spices, served with assorted side dishes.",
         "vi": "Rice tossed with finely shredded fresh herbs, vegetables and spices, served with assorted side dishes."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-ulam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi ulam – Wikipedia",
@@ -5627,7 +6137,13 @@
         "en": "Dark rice cooked with lemuni herb and eaten like nasi lemak with sambal, chicken, anchovies and egg.",
         "vi": "Dark rice cooked with lemuni herb and eaten like nasi lemak with sambal, chicken, anchovies and egg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-lemuni.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi lemuni – Wikipedia",
@@ -5690,7 +6206,13 @@
         "en": "A spread of raw or blanched herbs and greens like pegaga and petai, eaten with sambal belacan or budu.",
         "vi": "A spread of raw or blanched herbs and greens like pegaga and petai, eaten with sambal belacan or budu."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ulam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ulam (salad) – Wikipedia",
@@ -5760,7 +6282,13 @@
         "en": "Malay salads of raw or blanched produce, such as bean sprouts with toasted coconut or tangy green mango.",
         "vi": "Malay salads of raw or blanched produce, such as bean sprouts with toasted coconut or tangy green mango."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kerabu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -5828,7 +6356,13 @@
         "en": "Rustic fried rice with chilli and pounded fried fish or crispy anchovies, often with water spinach.",
         "vi": "Rustic fried rice with chilli and pounded fried fish or crispy anchovies, often with water spinach."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-goreng-kampung.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malay cuisine – Wikipedia",
@@ -5897,7 +6431,13 @@
         "en": "Chicken fried rice wrapped in a thin omelette envelope, served with chilli sauce and ketchup.",
         "vi": "Chicken fried rice wrapped in a thin omelette envelope, served with chilli sauce and ketchup."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-goreng-pattaya.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi goreng pattaya – Wikipedia",
@@ -5958,7 +6498,13 @@
         "en": "Spiced rice porridge cooked in big pots at mosques during Ramadan and handed out free to break the fast.",
         "vi": "Spiced rice porridge cooked in big pots at mosques during Ramadan and handed out free to break the fast."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bubur-lambuk.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bubur lambuk – Wikipedia",
@@ -6029,7 +6575,13 @@
         "en": "Yellow spiced chicken broth with shredded chicken, served over compressed rice cubes or vermicelli.",
         "vi": "Yellow spiced chicken broth with shredded chicken, served over compressed rice cubes or vermicelli."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/soto-ayam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malay cuisine – Wikipedia",
@@ -6096,7 +6648,13 @@
         "en": "Yellow noodles in spicy soto broth with shredded chicken and bean sprouts.",
         "vi": "Yellow noodles in spicy soto broth with shredded chicken and bean sprouts."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mee-soto.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Soto mi – Wikipedia",
@@ -6160,7 +6718,13 @@
         "en": "Mutton or beef leg bones stewed in spices and cracked open so the marrow can be eaten.",
         "vi": "Mutton or beef leg bones stewed in spices and cracked open so the marrow can be eaten."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sup-tulang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malay cuisine – Wikipedia",
@@ -6224,7 +6788,13 @@
         "en": "Hearty mutton soup simmered with aromatic spices and herbs, topped with fried shallots and coriander.",
         "vi": "Hearty mutton soup simmered with aromatic spices and herbs, topped with fried shallots and coriander."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sup-kambing.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sup kambing – Wikipedia",
@@ -6291,7 +6861,13 @@
         "en": "Oxtail simmered in the same aromatic spice broth as sup kambing until tender.",
         "vi": "Oxtail simmered in the same aromatic spice broth as sup kambing until tender."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sup-ekor.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -6362,7 +6938,13 @@
         "en": "Yellow noodles in a thick dried-shrimp and chilli gravy with prawns, beef and a half-boiled egg.",
         "vi": "Yellow noodles in a thick dried-shrimp and chilli gravy with prawns, beef and a half-boiled egg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mee-bandung-muar.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Mee bandung – Wikipedia",
@@ -6426,7 +7008,13 @@
         "en": "Johor's rich broad-bean and minced-meat stew cooked with ghee, eaten with toast and a fried egg.",
         "vi": "Johor's rich broad-bean and minced-meat stew cooked with ghee, eaten with toast and a fried egg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kacang-pool.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ful medames – Wikipedia",
@@ -6493,7 +7081,13 @@
         "en": "Pineapple simmered in a sweet, sour and spiced curry gravy, a festive Malay side dish.",
         "vi": "Pineapple simmered in a sweet, sour and spiced curry gravy, a festive Malay side dish."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pajeri-nanas.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -6559,7 +7153,13 @@
         "en": "A shared platter of rice with chicken, rendang, sambal goreng, urap, begedil and fried noodles.",
         "vi": "A shared platter of rice with chicken, rendang, sambal goreng, urap, begedil and fried noodles."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-ambeng.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Nasi ambeng – Wikipedia",
@@ -6622,7 +7222,13 @@
         "en": "Hard-boiled eggs slowly simmered with spices, shallot skins and teak leaves until marbled brown.",
         "vi": "Hard-boiled eggs slowly simmered with spices, shallot skins and teak leaves until marbled brown."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/telur-pindang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Telur pindang – Wikipedia",
@@ -6689,7 +7295,13 @@
         "en": "Compressed rice cakes in a lightly spiced vegetable and coconut-milk gravy, a festive Malay breakfast.",
         "vi": "Compressed rice cakes in a lightly spiced vegetable and coconut-milk gravy, a festive Malay breakfast."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/lontong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -6750,7 +7362,13 @@
         "en": "Rice boiled in a woven palm-leaf pouch until compressed, cut and eaten with rendang or satay at Hari Raya.",
         "vi": "Rice boiled in a woven palm-leaf pouch until compressed, cut and eaten with rendang or satay at Hari Raya."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ketupat.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ketupat – Wikipedia",
@@ -6817,7 +7435,13 @@
         "en": "Lacy net-patterned pancakes made with a special ladle, eaten with chicken curry or a sweet serawa sauce.",
         "vi": "Lacy net-patterned pancakes made with a special ladle, eaten with chicken curry or a sweet serawa sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/roti-jala.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Roti jala – Wikipedia",
@@ -6884,7 +7508,13 @@
         "en": "Perak's very dry, dark beef rendang from Bukit Chandan, rich with toasted coconut and whole spices.",
         "vi": "Perak's very dry, dark beef rendang from Bukit Chandan, rich with toasted coconut and whole spices."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/rendang-tok.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Rendang – Wikipedia",
@@ -6941,7 +7571,13 @@
         "en": "Negeri Sembilan's rendang of smoked duck, slow-cooked dry in coconut milk and spices.",
         "vi": "Negeri Sembilan's rendang of smoked duck, slow-cooked dry in coconut milk and spices."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/rendang-itik.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Rendang – Wikipedia",
@@ -6999,7 +7635,13 @@
         "en": "Melaka's fiery rendang with bird's-eye chillies, often made with cockles as rendang kerang.",
         "vi": "Melaka's fiery rendang with bird's-eye chillies, often made with cockles as rendang kerang."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/rendang-cili-api.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Rendang – Wikipedia",
@@ -7060,7 +7702,13 @@
         "en": "Tender patin catfish in a tangy yellow curry of fermented durian, Pahang's signature dish.",
         "vi": "Tender patin catfish in a tangy yellow curry of fermented durian, Pahang's signature dish."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/gulai-tempoyak-ikan-patin.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Pahang (Cuisine) – Wikipedia",
@@ -7120,7 +7768,13 @@
         "en": "Patin catfish in a thin, sour and spicy gravy, a lighter cousin of Pahang's tempoyak curry.",
         "vi": "Patin catfish in a thin, sour and spicy gravy, a lighter cousin of Pahang's tempoyak curry."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/gulai-patin-asam-rebus.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Pahang (Cuisine) – Wikipedia",
@@ -7172,7 +7826,13 @@
         "en": "A sour, slightly bitter Pahang gulai made with processed rubber tree fruit.",
         "vi": "A sour, slightly bitter Pahang gulai made with processed rubber tree fruit."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/asam-rong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Pahang (Cuisine) – Wikipedia",
@@ -7228,7 +7888,13 @@
         "en": "Pahang's dark, long-cooked chilli sambal soured with belimbing, eaten with rice and ulam.",
         "vi": "Pahang's dark, long-cooked chilli sambal soured with belimbing, eaten with rice and ulam."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sambal-hitam-pahang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sambal – Wikipedia",
@@ -7286,7 +7952,13 @@
         "en": "Fermented durian kept in a jar, eaten as a relish or cooked into gulai and sambal tempoyak.",
         "vi": "Fermented durian kept in a jar, eaten as a relish or cooked into gulai and sambal tempoyak."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/tempoyak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Tempoyak – Wikipedia",
@@ -7349,7 +8021,13 @@
         "en": "A tangy dip of tamarind, chillies and belacan squeezed by hand, eaten with boiled or grilled fish and ulam.",
         "vi": "A tangy dip of tamarind, chillies and belacan squeezed by hand, eaten with boiled or grilled fish and ulam."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/air-asam-picit.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -7417,7 +8095,13 @@
         "en": "Freshwater fish fermented with salt, palm sugar, toasted rice and asam gelugur, then usually fried.",
         "vi": "Freshwater fish fermented with salt, palm sugar, toasted rice and asam gelugur, then usually fried."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pekasam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Pekasam – Wikipedia",
@@ -7481,7 +8165,13 @@
         "en": "Water spinach wok-fried hard with belacan shrimp paste and hot chillies.",
         "vi": "Water spinach wok-fried hard with belacan shrimp paste and hot chillies."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kangkung-belacan.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Stir-fried water spinach – Wikipedia",
@@ -7545,7 +8235,13 @@
         "en": "Pungent petai beans braised in spicy sambal, a bold Malay rice accompaniment.",
         "vi": "Pungent petai beans braised in spicy sambal, a bold Malay rice accompaniment."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sambal-petai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sambal – Wikipedia",
@@ -7610,7 +8306,13 @@
         "en": "Squid cooked in a sweet-spicy chilli sambal with tamarind and belacan, a nasi lemak favourite.",
         "vi": "Squid cooked in a sweet-spicy chilli sambal with tamarind and belacan, a nasi lemak favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sambal-sotong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malay cuisine – Wikipedia",
@@ -7667,7 +8369,13 @@
         "en": "Crispy flour fritters studded with whole prawns, a Malay tea-time snack eaten with chilli sauce.",
         "vi": "Crispy flour fritters studded with whole prawns, a Malay tea-time snack eaten with chilli sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/cucur-udang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -7728,7 +8436,13 @@
         "en": "Glutinous rice rolls stuffed with spiced dried prawn or coconut, wrapped in banana leaf and char-grilled.",
         "vi": "Glutinous rice rolls stuffed with spiced dried prawn or coconut, wrapped in banana leaf and char-grilled."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pulut-panggang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -7791,7 +8505,13 @@
         "en": "Shredded meat dry-fried with spices and sometimes coconut into a fragrant floss for rice cakes.",
         "vi": "Shredded meat dry-fried with spices and sometimes coconut into a fragrant floss for rice cakes."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/serunding.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malay cuisine – Wikipedia",
@@ -7851,7 +8571,13 @@
         "en": "Fried patties of mashed potato, sometimes with minced meat, served alongside soto and rice dishes.",
         "vi": "Fried patties of mashed potato, sometimes with minced meat, served alongside soto and rice dishes."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/begedil.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malay cuisine – Wikipedia",
@@ -7918,7 +8644,13 @@
         "en": "Sticky-sweet Cantonese barbecued pork sliced over rice with cucumber and a drizzle of sweet gravy or dark soy.",
         "vi": "Sticky-sweet Cantonese barbecued pork sliced over rice with cucumber and a drizzle of sweet gravy or dark soy."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/char-siu-rice.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Char siu – Wikipedia",
@@ -7987,7 +8719,13 @@
         "en": "Cantonese roast pork with crackling skin and juicy meat, served over rice or with wonton noodles.",
         "vi": "Cantonese roast pork with crackling skin and juicy meat, served over rice or with wonton noodles."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/siu-yuk.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Siu yuk – Wikipedia",
@@ -8053,7 +8791,13 @@
         "en": "Glossy Cantonese roast duck chopped over rice, a staple of siu mei stalls next to char siu and roast pork.",
         "vi": "Glossy Cantonese roast duck chopped over rice, a staple of siu mei stalls next to char siu and roast pork."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/roast-duck-rice.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Siu mei – Wikipedia",
@@ -8125,7 +8869,13 @@
         "en": "Wok-charred flat rice noodles smothered in silky egg gravy with sliced meat, seafood and choy sum.",
         "vi": "Wok-charred flat rice noodles smothered in silky egg gravy with sliced meat, seafood and choy sum."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/wat-tan-hor.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Chinese cuisine – Wikipedia",
@@ -8193,7 +8943,13 @@
         "en": "Noodles fried to a crisp, then drowned in thick egg-white sauce with lean pork, seafood and greens.",
         "vi": "Noodles fried to a crisp, then drowned in thick egg-white sauce with lean pork, seafood and greens."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/cantonese-fried-noodles.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Chinese cuisine – Wikipedia",
@@ -8263,7 +9019,13 @@
         "en": "Battered pork tossed in a tangy, slightly spicy ketchup-vinegar sauce; a fixture of Chinese banquet meals.",
         "vi": "Battered pork tossed in a tangy, slightly spicy ketchup-vinegar sauce; a fixture of Chinese banquet meals."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ku-lo-yuk.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sweet and sour pork – Wikipedia",
@@ -8335,7 +9097,13 @@
         "en": "Malaysian-born stir-fry of clams, crab or prawns tossed with curry leaves, dried shrimp, chilli and curry powder.",
         "vi": "Malaysian-born stir-fry of clams, crab or prawns tossed with curry leaves, dried shrimp, chilli and curry powder."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kam-heong-seafood.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Chinese cuisine – Wikipedia",
@@ -8402,7 +9170,13 @@
         "en": "Fried chicken glazed in a sticky, salty-sweet sauce of Marmite, soy sauce, maltose and honey.",
         "vi": "Fried chicken glazed in a sticky, salty-sweet sauce of Marmite, soy sauce, maltose and honey."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/marmite-chicken.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Chinese cuisine – Wikipedia",
@@ -8468,7 +9242,13 @@
         "en": "Whole tilapia or pomfret steamed under a savoury blanket of fermented bean paste and chilli.",
         "vi": "Whole tilapia or pomfret steamed under a savoury blanket of fermented bean paste and chilli."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/cheong-cheng-steamed-fish.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Chinese cuisine – Wikipedia",
@@ -8538,7 +9318,13 @@
         "en": "Rice cooked with taro, Chinese sausage, chicken, dried prawns and mushrooms; a classic side for bak kut teh.",
         "vi": "Rice cooked with taro, Chinese sausage, chicken, dried prawns and mushrooms; a classic side for bak kut teh."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/yam-rice.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Chinese cuisine – Wikipedia",
@@ -8601,7 +9387,13 @@
         "en": "A pot of stock simmering at the table for dipping raw meats, seafood, fish balls, tofu and greens.",
         "vi": "A pot of stock simmering at the table for dipping raw meats, seafood, fish balls, tofu and greens."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/steamboat.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Hot pot – Wikipedia",
@@ -8664,7 +9456,13 @@
         "en": "Bamboo baskets of dumplings, buns and rice parcels with Chinese tea; Ipoh is famed for its morning dim sum.",
         "vi": "Bamboo baskets of dumplings, buns and rice parcels with Chinese tea; Ipoh is famed for its morning dim sum."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/dim-sum.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ipoh cuisine – Wikipedia",
@@ -8727,7 +9525,13 @@
         "en": "A whole chicken wrapped in paper with salt and Chinese herbs and baked for hours, keeping it tender and fragrant.",
         "vi": "A whole chicken wrapped in paper with salt and Chinese herbs and baked for hours, keeping it tender and fragrant."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ipoh-salt-baked-chicken.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ipoh cuisine – Wikipedia",
@@ -8784,7 +9588,13 @@
         "en": "Flaky, oven-baked bun stuffed with sweet barbecued pork and peas; Seremban's famous take on char siu bao.",
         "vi": "Flaky, oven-baked bun stuffed with sweet barbecued pork and peas; Seremban's famous take on char siu bao."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/seremban-siew-pau.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Seremban – Wikipedia",
@@ -8851,7 +9661,13 @@
         "en": "Noodles coated in thick, peppery gravy with beef, crushed peanuts, salted vegetables and sesame seeds.",
         "vi": "Noodles coated in thick, peppery gravy with beef, crushed peanuts, salted vegetables and sesame seeds."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/seremban-beef-noodles.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Seremban – Wikipedia",
@@ -8919,7 +9735,13 @@
         "en": "Festive raw fish salad tossed high with chopsticks at Chinese New Year for luck, with shredded veg, peanuts and plum sauce.",
         "vi": "Festive raw fish salad tossed high with chopsticks at Chinese New Year for luck, with shredded veg, peanuts and plum sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/yee-sang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Yusheng – Wikipedia",
@@ -8989,7 +9811,13 @@
         "en": "Chunks of fried fish head in a creamy fish-and-milk broth with vermicelli, tomato and tangy pickled greens.",
         "vi": "Chunks of fried fish head in a creamy fish-and-milk broth with vermicelli, tomato and tangy pickled greens."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/fish-head-bee-hoon.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -9057,7 +9885,13 @@
         "en": "Bouncy fish balls and fishcake in clear broth with vermicelli or yellow noodles and soy-chilli dip.",
         "vi": "Bouncy fish balls and fishcake in clear broth with vermicelli or yellow noodles and soy-chilli dip."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/fish-ball-noodles.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -9128,7 +9962,13 @@
         "en": "Cubes of rice-flour radish cake wok-fried with egg, preserved radish and bean sprouts, light or in dark soy.",
         "vi": "Cubes of rice-flour radish cake wok-fried with egg, preserved radish and bean sprouts, light or in dark soy."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chai-tow-kway.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Turnip cake – Wikipedia",
@@ -9195,7 +10035,13 @@
         "en": "Five-spice pork rolled in beancurd skin and deep-fried, with a thick 'lor' dipping broth and chilli sauce.",
         "vi": "Five-spice pork rolled in beancurd skin and deep-fried, with a thick 'lor' dipping broth and chilli sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/lor-bak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ngo hiang – Wikipedia",
@@ -9261,7 +10107,13 @@
         "en": "Plump oysters in a crisp, chewy starch-and-egg omelette, served with chilli-garlic dip instead of gravy.",
         "vi": "Plump oysters in a crisp, chewy starch-and-egg omelette, served with chilli-garlic dip instead of gravy."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/oyster-omelette.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -9326,7 +10178,13 @@
         "en": "Noodles in a thick, five-spice gravy streaked with egg, topped with pork slices, egg and bean sprouts.",
         "vi": "Noodles in a thick, five-spice gravy streaked with egg, topped with pork slices, egg and bean sprouts."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/penang-lor-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Lor mee – Wikipedia",
@@ -9397,7 +10255,13 @@
         "en": "Slippery rice sheets in dark soy broth with braised pork, intestines, tofu and egg.",
         "vi": "Slippery rice sheets in dark soy broth with braised pork, intestines, tofu and egg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kway-chap.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kway chap – Wikipedia",
@@ -9469,7 +10333,13 @@
         "en": "Watery rice porridge with whole grains, eaten with an array of salty sides like braised pork and salted egg.",
         "vi": "Watery rice porridge with whole grains, eaten with an array of salty sides like braised pork and salted egg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/teochew-porridge.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Teochew porridge – Wikipedia",
@@ -9541,7 +10411,13 @@
         "en": "Clear peppery soup of pork slices, liver, intestines and blood curd with salted vegetables, eaten with rice.",
         "vi": "Clear peppery soup of pork slices, liver, intestines and blood curd with salted vegetables, eaten with rice."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pig-organ-soup.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Pig's organ soup – Wikipedia",
@@ -9606,7 +10482,13 @@
         "en": "Short, slippery silver needle noodles in clear soup with minced pork; a Penang hawker favourite.",
         "vi": "Short, slippery silver needle noodles in clear soup with minced pork; a Penang hawker favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/penang-bee-tai-bak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Penang cuisine – Wikipedia",
@@ -9668,7 +10550,13 @@
         "en": "A braised duck leg in a complex herbal broth with fine mee sua vermicelli.",
         "vi": "A braised duck leg in a complex herbal broth with fine mee sua vermicelli."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/penang-duck-mee-sua.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Penang cuisine – Wikipedia",
@@ -9734,7 +10622,13 @@
         "en": "Sweet, smoky sheets of air-dried meat grilled over charcoal; a must-buy for Chinese New Year.",
         "vi": "Sweet, smoky sheets of air-dried meat grilled over charcoal; a must-buy for Chinese New Year."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bakkwa.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bakkwa – Wikipedia",
@@ -9807,7 +10701,13 @@
         "en": "Glutinous rice packed with pork belly, mushroom and salted egg yolk, wrapped in bamboo leaves and boiled.",
         "vi": "Glutinous rice packed with pork belly, mushroom and salted egg yolk, wrapped in bamboo leaves and boiled."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bak-chang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Zongzi – Wikipedia",
@@ -9873,7 +10773,13 @@
         "en": "Flaky Penang pastry filled with sweet-salty mung bean paste and fried shallots; a classic souvenir.",
         "vi": "Flaky Penang pastry filled with sweet-salty mung bean paste and fried shallots; a classic souvenir."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/tau-sar-pneah.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Tambun biscuit – Wikipedia",
@@ -9936,7 +10842,13 @@
         "en": "Chewy deep-fried Cantonese dough pancake, sometimes sesame-coated, eaten for breakfast.",
         "vi": "Chewy deep-fried Cantonese dough pancake, sometimes sesame-coated, eaten for breakfast."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ham-chim-peng.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ham chim peng – Wikipedia",
@@ -10000,7 +10912,13 @@
         "en": "Twin sticks of fried dough eaten with coffee or soy milk, dipped in congee or bak kut teh.",
         "vi": "Twin sticks of fried dough eaten with coffee or soy milk, dipped in congee or bak kut teh."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/yau-char-kway.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Youtiao – Wikipedia",
@@ -10060,7 +10978,13 @@
         "en": "Flaky round biscuits with a sticky malt-and-shallot filling and sesame crust; Ipoh's favourite souvenir.",
         "vi": "Flaky round biscuits with a sticky malt-and-shallot filling and sesame crust; Ipoh's favourite souvenir."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/heong-peng.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Heong peng – Wikipedia",
@@ -10120,7 +11044,13 @@
         "en": "A hollowed loaf filled with chicken curry, mopped up with the bread; a Kampar speciality.",
         "vi": "A hollowed loaf filled with chicken curry, mopped up with the bread; a Kampar speciality."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/curry-chicken-bread.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ipoh cuisine – Wikipedia",
@@ -10185,7 +11115,13 @@
         "en": "Rice topped with chopped greens and nuts, eaten with a soup of pounded tea leaves, herbs and sesame.",
         "vi": "Rice topped with chopped greens and nuts, eaten with a soup of pounded tea leaves, herbs and sesame."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/lei-cha.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Lei cha – Wikipedia",
@@ -10248,7 +11184,13 @@
         "en": "Springy noodles topped with a savoury minced pork gravy; a simple Hakka hawker classic.",
         "vi": "Springy noodles topped with a savoury minced pork gravy; a simple Hakka hawker classic."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hakka-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -10318,7 +11260,13 @@
         "en": "Chewy taro dumplings shaped like abacus beads, stir-fried with pork, mushroom and dried shrimp.",
         "vi": "Chewy taro dumplings shaped like abacus beads, stir-fried with pork, mushroom and dried shrimp."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/abacus-seeds.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Abacus seeds – Wikipedia",
@@ -10380,7 +11328,13 @@
         "en": "Sibu's signature dry noodles tossed in lard and shallot oil, topped with sliced pork; plain, dark or red.",
         "vi": "Sibu's signature dry noodles tossed in lard and shallot oil, topped with sliced pork; plain, dark or red."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kampua-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sibu – Wikipedia",
@@ -10443,7 +11397,13 @@
         "en": "Small clay-oven bread with a hole, often stuffed with stewed pork mince; nicknamed the Foochow bagel.",
         "vi": "Small clay-oven bread with a hole, often stuffed with stewed pork mince; nicknamed the Foochow bagel."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kompia.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kompyang – Wikipedia",
@@ -10506,7 +11466,13 @@
         "en": "Rice batter set on a hot wok's rim and scraped into pork-and-cuttlefish broth; finished with Sarawak pepper.",
         "vi": "Rice batter set on a hot wok's rim and scraped into pork-and-cuttlefish broth; finished with Sarawak pepper."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/dian-mian-hu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sibu – Wikipedia",
@@ -10561,7 +11527,13 @@
         "en": "Featherlight Foochow wontons of lean pork, served in soup or tossed dry alongside kampua.",
         "vi": "Featherlight Foochow wontons of lean pork, served in soup or tossed dry alongside kampua."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bian-nyuk.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sibu – Wikipedia",
@@ -10622,7 +11594,13 @@
         "en": "Fried or grilled boneless chicken in black pepper or Hainanese brown sauce with fries and veg.",
         "vi": "Fried or grilled boneless chicken in black pepper or Hainanese brown sauce with fries and veg."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chicken-chop.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Chicken chop – Wikipedia",
@@ -10688,7 +11666,13 @@
         "en": "Egg noodles stir-fried with meat or seafood and plenty of vegetables in dark soy gravy, with calamansi.",
         "vi": "Egg noodles stir-fried with meat or seafood and plenty of vegetables in dark soy gravy, with calamansi."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mee-hailam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Chinese cuisine – Wikipedia",
@@ -10751,7 +11735,13 @@
         "en": "Kota Kinabalu's beef noodle soup loaded with sliced beef, brisket, tendon, tripe and meatballs.",
         "vi": "Kota Kinabalu's beef noodle soup loaded with sliced beef, brisket, tendon, tripe and meatballs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ngiu-chap.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ngiu chap – Wikipedia",
@@ -10815,7 +11805,13 @@
         "en": "Tawau's 'raw meat noodles': poached marinated pork in lard-scented pork broth, noodles dry or in soup.",
         "vi": "Tawau's 'raw meat noodles': poached marinated pork in lard-scented pork broth, noodles dry or in soup."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sang-nyuk-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sang nyuk mee – Wikipedia",
@@ -10880,7 +11876,13 @@
         "en": "Charred handmade noodles with char siu, chicken and lots of choy sum in a thick gravy.",
         "vi": "Charred handmade noodles with char siu, chicken and lots of choy sum in a thick gravy."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/beaufort-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Beaufort mee – Wikipedia",
@@ -10943,7 +11945,13 @@
         "en": "Chicken braised with lots of ginger and dark motherwort herb; traditional confinement food in Sarawak.",
         "vi": "Chicken braised with lots of ginger and dark motherwort herb; traditional confinement food in Sarawak."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/manok-kacangma.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -11008,7 +12016,13 @@
         "en": "Chicken braised in tangy tamarind-spice gravy with earthy black keluak nuts, their flesh scooped and restuffed.",
         "vi": "Chicken braised in tangy tamarind-spice gravy with earthy black keluak nuts, their flesh scooped and restuffed."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ayam-buah-keluak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ayam buah keluak – Wikipedia",
@@ -11069,7 +12083,13 @@
         "en": "Pork braised with fermented soybean paste and palm sugar until salty-sweet and tender; the original pongteh.",
         "vi": "Pork braised with fermented soybean paste and palm sugar until salty-sweet and tender; the original pongteh."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/babi-pongteh.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11135,7 +12155,13 @@
         "en": "Cabbage and mixed vegetables braised with fermented soybean paste and dried prawns, Nyonya style.",
         "vi": "Cabbage and mixed vegetables braised with fermented soybean paste and dried prawns, Nyonya style."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nyonya-chap-chye.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11205,7 +12231,13 @@
         "en": "Duck simmered with salted mustard greens, tomato, nutmeg and peppercorns into a tangy, peppery soup.",
         "vi": "Duck simmered with salted mustard greens, tomato, nutmeg and peppercorns into a tangy, peppery soup."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/itik-tim.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11270,7 +12302,13 @@
         "en": "Spicy-sour Penang Nyonya stew of brined fish belly with wild pepper leaves and shredded herbs.",
         "vi": "Spicy-sour Penang Nyonya stew of brined fish belly with wild pepper leaves and shredded herbs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/perut-ikan.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11337,7 +12375,13 @@
         "en": "Crisp fried pastry cups filled with braised jicama and prawn, topped with chilli; a Nyonya party snack.",
         "vi": "Crisp fried pastry cups filled with braised jicama and prawn, topped with chilli; a Nyonya party snack."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-pie-tee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kueh pie tee – Wikipedia",
@@ -11400,7 +12444,13 @@
         "en": "A rich, thick and drier Nyonya chicken curry with coconut milk and kaffir lime leaves.",
         "vi": "A rich, thick and drier Nyonya chicken curry with coconut milk and kaffir lime leaves."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kari-kapitan.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kari kapitan – Wikipedia",
@@ -11464,7 +12514,13 @@
         "en": "Shredded jicama, carrot and cabbage fried with fine strips of dried cuttlefish; a Nyonya festive favourite.",
         "vi": "Shredded jicama, carrot and cabbage fried with fine strips of dried cuttlefish; a Nyonya festive favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/jiu-hu-char.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11529,7 +12585,13 @@
         "en": "Rice vermicelli tossed with sambal belacan, calamansi lime and finely chopped herbs.",
         "vi": "Rice vermicelli tossed with sambal belacan, calamansi lime and finely chopped herbs."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kerabu-bee-hoon.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11593,7 +12655,13 @@
         "en": "Prawns and pineapple simmered in a sweet-sour, spiced coconut gravy.",
         "vi": "Prawns and pineapple simmered in a sweet-sour, spiced coconut gravy."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/udang-masak-lemak-nenas.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11656,7 +12724,13 @@
         "en": "Tangy, spiced pickle of cucumber, carrot, eggplant and beans;; served as a Nyonya side dish.",
         "vi": "Tangy, spiced pickle of cucumber, carrot, eggplant and beans;; served as a Nyonya side dish."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nyonya-acar.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Acar – Wikipedia",
@@ -11715,7 +12789,13 @@
         "en": "Peppery Nyonya vegetable soup made with watermelon rind or green papaya.",
         "vi": "Peppery Nyonya vegetable soup made with watermelon rind or green papaya."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/masak-titik.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11781,7 +12861,13 @@
         "en": "Pig stomach simmered with white peppercorns into a clear, peppery Nyonya soup.",
         "vi": "Pig stomach simmered with white peppercorns into a clear, peppery Nyonya soup."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ter-thor-thng.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11842,7 +12928,13 @@
         "en": "Pork marinated overnight in herbs and spices, then simmered slowly until meltingly tender.",
         "vi": "Pork marinated overnight in herbs and spices, then simmered slowly until meltingly tender."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/seh-bak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Peranakan cuisine – Wikipedia",
@@ -11907,7 +12999,13 @@
         "en": "Bread stuffed with spiced minced pork, dipped in egg and deep-fried; served with Worcestershire and chilli.",
         "vi": "Bread stuffed with spiced minced pork, dipped in egg and deep-fried; served with Worcestershire and chilli."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/roti-babi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -11975,7 +13073,13 @@
         "en": "Blue-and-white glutinous rice dumpling filled with sweet-savoury pork and candied winter melon.",
         "vi": "Blue-and-white glutinous rice dumpling filled with sweet-savoury pork and candied winter melon."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nyonya-chang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Zongzi – Wikipedia",
@@ -12043,7 +13147,13 @@
         "en": "Roti canai stretched paper-thin, crisped and folded into a tall cone, usually glazed with sugar or condensed milk.",
         "vi": "Roti canai stretched paper-thin, crisped and folded into a tall cone, usually glazed with sugar or condensed milk."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/roti-tisu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Roti tissue – Wikipedia",
@@ -12112,7 +13222,13 @@
         "en": "Thin fermented rice-and-black-gram crepe, soft or crisp, served with coconut chutney, sambar and dhal curry.",
         "vi": "Thin fermented rice-and-black-gram crepe, soft or crisp, served with coconut chutney, sambar and dhal curry."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/thosai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Dosa (food) – Wikipedia",
@@ -12175,7 +13291,13 @@
         "en": "Soft steamed cakes of fermented rice and black lentil, served in pairs with chutney, sambar and vadai.",
         "vi": "Soft steamed cakes of fermented rice and black lentil, served in pairs with chutney, sambar and vadai."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/idli.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Idli – Wikipedia",
@@ -12242,7 +13364,13 @@
         "en": "Crisp, often doughnut-shaped fritter of mashed lentils with onion, chilli and curry leaves; eaten with chutney.",
         "vi": "Crisp, often doughnut-shaped fritter of mashed lentils with onion, chilli and curry leaves; eaten with chutney."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/vadai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Vada (food) – Wikipedia",
@@ -12308,7 +13436,13 @@
         "en": "Nests of steamed rice-flour vermicelli topped with grated coconut and orange jaggery or palm sugar.",
         "vi": "Nests of steamed rice-flour vermicelli topped with grated coconut and orange jaggery or palm sugar."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/putu-mayam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Idiyappam – Wikipedia",
@@ -12378,7 +13512,13 @@
         "en": "Basmati rice layered or cooked with spices, yoghurt and chicken or mutton; served with curry and pickles.",
         "vi": "Basmati rice layered or cooked with spices, yoghurt and chicken or mutton; served with curry and pickles."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-briyani.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -12447,7 +13587,13 @@
         "en": "A whole red snapper head stewed in tangy, spicy curry with okra and brinjal; eaten with rice or bread.",
         "vi": "A whole red snapper head stewed in tangy, spicy curry with okra and brinjal; eaten with rice or bread."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kari-kepala-ikan.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Fish head curry – Wikipedia",
@@ -12518,7 +13664,13 @@
         "en": "Instant noodles wok-tossed mamak-style with egg, greens, chilli and meat, finished with a squeeze of calamansi.",
         "vi": "Instant noodles wok-tossed mamak-style with egg, greens, chilli and meat, finished with a squeeze of calamansi."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/maggi-goreng.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -12583,7 +13735,13 @@
         "en": "Bowl-shaped pancake of fermented rice batter and coconut milk, lacy at the edges and soft in the centre.",
         "vi": "Bowl-shaped pancake of fermented rice batter and coconut milk, lacy at the edges and soft in the centre."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/appam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Appam – Wikipedia",
@@ -12647,7 +13805,13 @@
         "en": "Deep-fried spirals of rice and urad dal flour with spices; a crunchy Deepavali favourite also sold year-round.",
         "vi": "Deep-fried spirals of rice and urad dal flour with spices; a crunchy Deepavali favourite also sold year-round."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/murukku.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Murukku – Wikipedia",
@@ -12712,7 +13876,13 @@
         "en": "Pre-cooked chicken or mutton sautéed dry in oil with liberal whole and ground spices, Chettinad style.",
         "vi": "Pre-cooked chicken or mutton sautéed dry in oil with liberal whole and ground spices, Chettinad style."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/varuval.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Indian cuisine – Wikipedia",
@@ -12773,7 +13943,13 @@
         "en": "Steamed cylinder of ground rice layered with coconut, eaten with banana and sugar or tamarind stew and sambal.",
         "vi": "Steamed cylinder of ground rice layered with coconut, eaten with banana and sugar or tamarind stew and sambal."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/puttu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Puttu – Wikipedia",
@@ -12836,7 +14012,13 @@
         "en": "Rice cooked with spices, vegetables and meat or seafood in a clay pot over low heat; Tamil for 'claypot rice'.",
         "vi": "Rice cooked with spices, vegetables and meat or seafood in a clay pot over low heat; Tamil for 'claypot rice'."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/satti-sorru.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Satti sorru – Wikipedia",
@@ -12902,7 +14084,13 @@
         "en": "Kerala-style fish gently cooked in a spiced coconut-milk gravy, signature of Malaysia's Malayalee community.",
         "vi": "Kerala-style fish gently cooked in a spiced coconut-milk gravy, signature of Malaysia's Malayalee community."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/fish-molee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Indian cuisine – Wikipedia",
@@ -12964,7 +14152,13 @@
         "en": "Unleavened whole-wheat discs browned on a dry griddle, torn to scoop up vegetable curry and dhal.",
         "vi": "Unleavened whole-wheat discs browned on a dry griddle, torn to scoop up vegetable curry and dhal."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/chapati.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Indian cuisine – Wikipedia",
@@ -13031,7 +14225,13 @@
         "en": "Boiled rice dish, sweet with milk and jaggery or savoury; the pot boiling over at Thai Pongal symbolises plenty.",
         "vi": "Boiled rice dish, sweet with milk and jaggery or savoury; the pot boiling over at Thai Pongal symbolises plenty."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pongal.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Indian cuisine – Wikipedia",
@@ -13096,7 +14296,13 @@
         "en": "Chicken marinated in yoghurt and spices, roasted in a clay tandoor oven; served at Malaysian Indian restaurants.",
         "vi": "Chicken marinated in yoghurt and spices, roasted in a clay tandoor oven; served at Malaysian Indian restaurants."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/tandoori-chicken.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Indian cuisine – Wikipedia",
@@ -13161,7 +14367,13 @@
         "en": "Assorted roasted or fried nuts, legumes and flour snacks, sold in paper cones from street vendors' carts.",
         "vi": "Assorted roasted or fried nuts, legumes and flour snacks, sold in paper cones from street vendors' carts."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kacang-putih.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian Indian cuisine – Wikipedia",
@@ -13223,7 +14435,13 @@
         "en": "Ball-shaped festive sweets of chickpea flour, semolina and coconut cooked in ghee; ubiquitous at Deepavali.",
         "vi": "Ball-shaped festive sweets of chickpea flour, semolina and coconut cooked in ghee; ubiquitous at Deepavali."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ladoo.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -13287,7 +14505,13 @@
         "en": "Sweet spiced pudding of rice or vermicelli, served at South Indian festivals and celebrations.",
         "vi": "Sweet spiced pudding of rice or vermicelli, served at South Indian festivals and celebrations."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/payasam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -13351,7 +14575,13 @@
         "en": "Strong sweet black tea brewed with ginger and milk or condensed milk, with or without the tarik pull.",
         "vi": "Strong sweet black tea brewed with ginger and milk or condensed milk, with or without the tarik pull."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/teh-halia.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ginger tea – Wikipedia",
@@ -13417,7 +14647,13 @@
         "en": "Black tea without milk, sweetened unless ordered 'kosong'; teh O ais adds ice.",
         "vi": "Black tea without milk, sweetened unless ordered 'kosong'; teh O ais adds ice."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/teh-o.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Teh tarik – Wikipedia",
@@ -13477,7 +14713,13 @@
         "en": "Strong dark-roasted kopitiam coffee served black with sugar; order 'kosong' for none, 'peng' for iced.",
         "vi": "Strong dark-roasted kopitiam coffee served black with sugar; order 'kosong' for none, 'peng' for iced."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kopi-o.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kopi (drink) – Wikipedia",
@@ -13535,7 +14777,13 @@
         "en": "Local dark-roasted coffee sweetened with condensed milk and pulled between jugs into a frothy top.",
         "vi": "Local dark-roasted coffee sweetened with condensed milk and pulled between jugs into a frothy top."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kopi-tarik.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Teh tarik – Wikipedia",
@@ -13595,7 +14843,13 @@
         "en": "Stir-fried yellow noodles in savoury taucu gravy with several kinds of tofu; a Tawau breakfast favourite.",
         "vi": "Stir-fried yellow noodles in savoury taucu gravy with several kinds of tofu; a Tawau breakfast favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mee-tauhu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Mee tauhu – Wikipedia",
@@ -13656,7 +14910,13 @@
         "en": "Tangy jar-fermented fish or meat preserved with rice, salt and pangi fruit; eaten raw as relish or cooked.",
         "vi": "Tangy jar-fermented fish or meat preserved with rice, salt and pangi fruit; eaten raw as relish or cooked."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bosou.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bosou – Wikipedia",
@@ -13718,7 +14978,13 @@
         "en": "Fish simmered dry with sour takob-akob fruit skin and turmeric; paired with rice, linopot or ambuyat.",
         "vi": "Fish simmered dry with sour takob-akob fruit skin and turmeric; paired with rice, linopot or ambuyat."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pinasakan.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Pinaasakan sada – Wikipedia",
@@ -13779,7 +15045,13 @@
         "en": "Hill rice, often mixed with sweet potato or yam, wrapped in tarap or banana leaves; a Kaamatan staple.",
         "vi": "Hill rice, often mixed with sweet potato or yam, wrapped in tarap or banana leaves; a Kaamatan staple."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/linopot.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Linopot – Wikipedia",
@@ -13840,7 +15112,13 @@
         "en": "Wild boar smoked over firewood and charcoal, then grilled and eaten with rice and dipping sauces.",
         "vi": "Wild boar smoked over firewood and charcoal, then grilled and eaten with rice and dipping sauces."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sinalau-bakas.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sinalau – Wikipedia",
@@ -13901,7 +15179,13 @@
         "en": "Chopped wild ginger stems pickled with lime or vinegar and chilli; a pungent sambal-like relish with rice.",
         "vi": "Chopped wild ginger stems pickled with lime or vinegar and chilli; a pungent sambal-like relish with rice."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/tuhau.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Tuhau – Wikipedia",
@@ -13962,7 +15246,13 @@
         "en": "Steamed cake of pounded white and black glutinous rice sweetened with palm sugar, wrapped in banana leaf.",
         "vi": "Steamed cake of pounded white and black glutinous rice sweetened with palm sugar, wrapped in banana leaf."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/hinompuka.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Hinompuka – Wikipedia",
@@ -14019,7 +15309,13 @@
         "en": "Puffy deep-fried crackers of Spanish mackerel and tapioca starch, sold in bags as a Sabah souvenir snack.",
         "vi": "Puffy deep-fried crackers of Spanish mackerel and tapioca starch, sold in bags as a Sabah souvenir snack."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/amplang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Amplang – Wikipedia",
@@ -14078,7 +15374,13 @@
         "en": "Sabah robusta from Tenom, traditionally firewood drum-roasted; drunk across the state and in Brunei.",
         "vi": "Sabah robusta from Tenom, traditionally firewood drum-roasted; drunk across the state and in Brunei."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kopi-tenom.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kopi (drink) – Wikipedia",
@@ -14134,7 +15436,13 @@
         "en": "Frothed milky tea poured over hot milk to create distinct layers; a Sabah and Labuan favourite.",
         "vi": "Frothed milky tea poured over hot milk to create distinct layers; a Sabah and Labuan favourite."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/teh-madras.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Teh tarik – Wikipedia",
@@ -14195,7 +15503,13 @@
         "en": "Mini butter sponge topped with egg custard and a caramelised meringue swirl; a Sandakan bakery icon.",
         "vi": "Mini butter sponge topped with egg custard and a caramelised meringue swirl; a Sandakan bakery icon."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/ufo-tart.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sabahan cuisine – Wikipedia",
@@ -14252,7 +15566,13 @@
         "en": "Jelly-like noodles of fresh sago flour in palm-sugar-sweetened coconut milk soup.",
         "vi": "Jelly-like noodles of fresh sago flour in palm-sugar-sweetened coconut milk soup."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nanggiu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -14306,7 +15626,13 @@
         "en": "Deep-fried ring-shaped dough pastry, a classic festive snack of East Malaysia's Muslim communities.",
         "vi": "Deep-fried ring-shaped dough pastry, a classic festive snack of East Malaysia's Muslim communities."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-cincin.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Cincin – Wikipedia",
@@ -14365,7 +15691,13 @@
         "en": "Rice batter drizzled from a perforated coconut shell into hot oil, frying into a crisp lacy lattice.",
         "vi": "Rice batter drizzled from a perforated coconut shell into hot oil, frying into a crisp lacy lattice."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-jala.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Jala (kuih) – Wikipedia",
@@ -14428,7 +15760,13 @@
         "en": "Saucer-shaped fried fritter, crisp at the edges and dense and chewy at the centre; East Malaysian market snack.",
         "vi": "Saucer-shaped fried fritter, crisp at the edges and dense and chewy at the centre; East Malaysian market snack."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-pinjaram.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Pinjaram – Wikipedia",
@@ -14493,7 +15831,13 @@
         "en": "Thinly sliced raw fish cured in lime juice with onion and chilli; eaten with toasted sago pearls.",
         "vi": "Thinly sliced raw fish cured in lime juice with onion and chilli; eaten with toasted sago pearls."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/umai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Umai (food) – Wikipedia",
@@ -14556,7 +15900,13 @@
         "en": "Crunchy young midin fern fronds stir-fried with garlic and belacan or dried shrimp.",
         "vi": "Crunchy young midin fern fronds stir-fried with garlic and belacan or dried shrimp."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/midin-goreng-belacan.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawakian cuisine – Wikipedia",
@@ -14612,7 +15962,13 @@
         "en": "Bland, glue-like sago starch twirled on bamboo forks and dipped into sour soups and sambal.",
         "vi": "Bland, glue-like sago starch twirled on bamboo forks and dipped into sour soups and sambal."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/linut.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Ambuyat – Wikipedia",
@@ -14665,7 +16021,13 @@
         "en": "Thin crisp sago biscuit, a traditional Melanau snack from Sarawak.",
         "vi": "Thin crisp sago biscuit, a traditional Melanau snack from Sarawak."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/tebaloi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawakian cuisine – Wikipedia",
@@ -14728,7 +16090,13 @@
         "en": "Dense multicoloured cake built layer by layer into intricate patterns; GI-protected and gifted at festivals.",
         "vi": "Dense multicoloured cake built layer by layer into intricate patterns; GI-protected and gifted at festivals."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kek-lapis-sarawak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawak layer cake – Wikipedia",
@@ -14787,7 +16155,13 @@
         "en": "Rice congee cooked with a spice paste of turmeric, lemongrass and galangal plus vegetables; a Ramadan dish.",
         "vi": "Rice congee cooked with a spice paste of turmeric, lemongrass and galangal plus vegetables; a Ramadan dish."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bubur-pedas.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bubur pedas – Wikipedia",
@@ -14845,7 +16219,13 @@
         "en": "Indigenous mustard greens brined, pressed and jar-fermented for weeks; an everyday Iban side dish.",
         "vi": "Indigenous mustard greens brined, pressed and jar-fermented for weeks; an everyday Iban side dish."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kasam-ensabi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kasam ensabi – Wikipedia",
@@ -14904,7 +16284,13 @@
         "en": "Rice dry-fried with garlic, onion and anchovies with almost no oil until smoky and slightly charred.",
         "vi": "Rice dry-fried with garlic, onion and anchovies with almost no oil until smoky and slightly charred."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-aruk.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawakian cuisine – Wikipedia",
@@ -14967,7 +16353,13 @@
         "en": "Rice vermicelli in chilli-belacan-tamarind gravy, topped with cuttlefish, century egg and cucumber.",
         "vi": "Rice vermicelli in chilli-belacan-tamarind gravy, topped with cuttlefish, century egg and cucumber."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/belacan-bihun.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawakian cuisine – Wikipedia",
@@ -15021,7 +16413,13 @@
         "en": "Springy kolo-style noodles served with beef broth, sliced beef and plenty of bean sprouts.",
         "vi": "Springy kolo-style noodles served with beef broth, sliced beef and plenty of bean sprouts."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/mee-sapi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawakian cuisine – Wikipedia",
@@ -15073,7 +16471,13 @@
         "en": "A popular Sarawak noodle dish served in tomato sauce.",
         "vi": "A popular Sarawak noodle dish served in tomato sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/tomato-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawakian cuisine – Wikipedia",
@@ -15130,7 +16534,13 @@
         "en": "Chicken and rice cooked in bamboo with ginger, lemongrass and tapioca leaves; a Bidayuh Gawai dish.",
         "vi": "Chicken and rice cooked in bamboo with ginger, lemongrass and tapioca leaves; a Bidayuh Gawai dish."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/asam-siok.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawakian cuisine – Wikipedia",
@@ -15186,7 +16596,13 @@
         "en": "Tart soup of a native round orange eggplant cooked with fish, prawns or smoked fish.",
         "vi": "Tart soup of a native round orange eggplant cooked with fish, prawns or smoked fish."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sup-terung-dayak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawakian cuisine – Wikipedia",
@@ -15241,7 +16657,13 @@
         "en": "Cassava leaves pounded to a pesto-like mash, then sautéed, boiled or roasted in bamboo.",
         "vi": "Cassava leaves pounded to a pesto-like mash, then sautéed, boiled or roasted in bamboo."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/daun-ubi-tumbuk.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Daun ubi tumbuk – Wikipedia",
@@ -15300,7 +16722,13 @@
         "en": "Chilled Kuching drink of milk, mango juice, longan and pineapple over shaved ice, invented in 1975.",
         "vi": "Chilled Kuching drink of milk, mango juice, longan and pineapple over shaved ice, invented in 1975."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/white-lady.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sarawakian cuisine – Wikipedia",
@@ -15366,7 +16794,13 @@
         "en": "Two-layer kuih: steamed coconut glutinous rice base topped with a silky green pandan custard.",
         "vi": "Two-layer kuih: steamed coconut glutinous rice base topped with a silky green pandan custard."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-seri-muka.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Seri muka – Wikipedia",
@@ -15430,7 +16864,13 @@
         "en": "Steamed tray kuih with a white coconut-milk rice-flour layer over a green pandan layer.",
         "vi": "Steamed tray kuih with a white coconut-milk rice-flour layer over a green pandan layer."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-talam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kue talam – Wikipedia",
@@ -15495,7 +16935,13 @@
         "en": "Glutinous rice dough filled with palm-sugar coconut, shaped into a pyramid and steamed in banana leaf.",
         "vi": "Glutinous rice dough filled with palm-sugar coconut, shaped into a pyramid and steamed in banana leaf."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-koci.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kue kochi – Wikipedia",
@@ -15558,7 +17004,13 @@
         "en": "Tiny crusty sponge cakes baked in button or goldfish moulds; made for festive occasions.",
         "vi": "Tiny crusty sponge cakes baked in button or goldfish moulds; made for festive occasions."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-bahulu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bahulu – Wikipedia",
@@ -15626,7 +17078,13 @@
         "en": "Green pandan crepe rolled around grated coconut sweetened with palm sugar.",
         "vi": "Green pandan crepe rolled around grated coconut sweetened with palm sugar."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-ketayap.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Dadar gulung – Wikipedia",
@@ -15688,7 +17146,13 @@
         "en": "Round steamed rice-flour cake with a palm-sugar-sweetened coconut or peanut filling.",
         "vi": "Round steamed rice-flour cake with a palm-sugar-sweetened coconut or peanut filling."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/putu-piring.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Putu piring – Wikipedia",
@@ -15753,7 +17217,13 @@
         "en": "Crisp coconut-egg wafers pressed in iron moulds and folded; nicknamed 'love letters'.",
         "vi": "Crisp coconut-egg wafers pressed in iron moulds and folded; nicknamed 'love letters'."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-kapit.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kuih – Wikipedia",
@@ -15816,7 +17286,13 @@
         "en": "Sticky toffee-like sweet of coconut milk, palm sugar and rice flour stirred for hours; durian versions popular.",
         "vi": "Sticky toffee-like sweet of coconut milk, palm sugar and rice flour stirred for hours; durian versions popular."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/dodol.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Dodol – Wikipedia",
@@ -15881,7 +17357,13 @@
         "en": "Compressed glutinous rice cooked in coconut milk and palm sugar until glossy and dark.",
         "vi": "Compressed glutinous rice cooked in coconut milk and palm sugar until glossy and dark."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/wajik.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Wajik – Wikipedia",
@@ -15948,7 +17430,13 @@
         "en": "Cubes of sweet potato and taro with banana and sago in pandan coconut milk, served hot or cold.",
         "vi": "Cubes of sweet potato and taro with banana and sago in pandan coconut milk, served hot or cold."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bubur-cha-cha.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bubur cha cha – Wikipedia",
@@ -16014,7 +17502,13 @@
         "en": "Bananas simmered in gula melaka and coconut milk; also made with jackfruit, durian or sweet potato.",
         "vi": "Bananas simmered in gula melaka and coconut milk; also made with jackfruit, durian or sweet potato."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pengat-pisang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -16073,7 +17567,13 @@
         "en": "Set pudding of translucent sago pearls drenched in gula melaka syrup and thick coconut milk.",
         "vi": "Set pudding of translucent sago pearls drenched in gula melaka syrup and thick coconut milk."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/sago-gula-melaka.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Sago pudding – Wikipedia",
@@ -16139,7 +17639,13 @@
         "en": "Velvety silken tofu pudding with brown sugar syrup, served warm or chilled.",
         "vi": "Velvety silken tofu pudding with brown sugar syrup, served warm or chilled."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/tau-fu-fa.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Douhua – Wikipedia",
@@ -16203,7 +17709,13 @@
         "en": "Glutinous rice topped with grated coconut candied in palm sugar, wrapped in a banana-leaf pyramid.",
         "vi": "Glutinous rice topped with grated coconut candied in palm sugar, wrapped in a banana-leaf pyramid."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/pulut-inti.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kuih – Wikipedia",
@@ -16264,7 +17776,13 @@
         "en": "Dense baked cake of grated cassava, eggs, sugar and coconut milk with a browned top.",
         "vi": "Dense baked cake of grated cassava, eggs, sugar and coconut milk with a browned top."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-bingka-ubi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kuih – Wikipedia",
@@ -16329,7 +17847,13 @@
         "en": "Steamed tapioca-rice cake flavoured with palm sugar and pandan, eaten with grated coconut.",
         "vi": "Steamed tapioca-rice cake flavoured with palm sugar and pandan, eaten with grated coconut."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-kosui.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kuih kosui – Wikipedia",
@@ -16393,7 +17917,13 @@
         "en": "Sweet potato doughnuts fried and coated in caster sugar or glazed with smoky gula melaka.",
         "vi": "Sweet potato doughnuts fried and coated in caster sugar or glazed with smoky gula melaka."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-keria.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kuih – Wikipedia",
@@ -16457,7 +17987,13 @@
         "en": "No-bake fridge cake of broken Marie biscuits set in chocolate sauce, sliced to show a batik-like pattern.",
         "vi": "No-bake fridge cake of broken Marie biscuits set in chocolate sauce, sliced to show a batik-like pattern."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kek-batik.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Batik cake – Wikipedia",
@@ -16520,7 +18056,13 @@
         "en": "Mung beans simmered soft with coconut milk and palm sugar, served warm or iced.",
         "vi": "Mung beans simmered soft with coconut milk and palm sugar, served warm or iced."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bubur-kacang-hijau.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Bubur kacang hijau – Wikipedia",
@@ -16584,7 +18126,13 @@
         "en": "Black glutinous rice cooked with palm sugar and pandan, served hot with coconut milk.",
         "vi": "Black glutinous rice cooked with palm sugar and pandan, served hot with coconut milk."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/bubur-pulut-hitam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -16643,7 +18191,13 @@
         "en": "Rich little cakes of eggs, coconut milk and brown sugar with a caramelised crust.",
         "vi": "Rich little cakes of eggs, coconut milk and brown sugar with a caramelised crust."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kuih-akok.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Kuih – Wikipedia",
@@ -16700,7 +18254,13 @@
         "en": "Oval fritters of mashed sweet potato dough with a sugar filling; a Kelantan and Terengganu snack.",
         "vi": "Oval fritters of mashed sweet potato dough with a sugar filling; a Kelantan and Terengganu snack."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/cek-mek-molek.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -16761,7 +18321,13 @@
         "en": "Pahang royal dessert of bananas, prunes, cherries and cashews with jala emas and a cold milk sauce.",
         "vi": "Pahang royal dessert of bananas, prunes, cherries and cashews with jala emas and a cold milk sauce."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/puding-diraja.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -16825,7 +18391,13 @@
         "en": "Chilled sweet soup of lotus seeds, longan and assorted cooked ingredients; often misnamed lai chi kang.",
         "vi": "Chilled sweet soup of lotus seeds, longan and assorted cooked ingredients; often misnamed lai chi kang."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/leng-chee-kang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Malaysian cuisine – Wikipedia",
@@ -16884,7 +18456,13 @@
         "en": "Lacy deep-fried rice-flour cracker studded with peanuts or anchovies; popular across Malaysia.",
         "vi": "Lacy deep-fried rice-flour cracker studded with peanuts or anchovies; popular across Malaysia."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/rempeyek.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Rempeyek – Wikipedia",
@@ -16948,7 +18526,13 @@
         "en": "Thin deep-fried cassava chips, salted or spiced with chilli.",
         "vi": "Thin deep-fried cassava chips, salted or spiced with chilli."
       },
-      "photos": [],
+      "photos": [
+        {
+          "url": "/images/dishes/kerepek-ubi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
       "sources": [
         {
           "title": "Tapioca chips – Wikipedia",
