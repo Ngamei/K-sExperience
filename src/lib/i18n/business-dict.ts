@@ -28,6 +28,8 @@ const en = {
     studio: "Studio", languages: "Languages", equipment: "Equipment", audience: "Classes for", amenities: "Amenities", bring: "What to bring",
     media: "Videos & photos", videos: "Videos", photos: "Photos", play: "Play video: {title}", mediaNote: "The studio's own videos and photos.",
   },
+  // D191 Q&A (answers written by the business)
+  qa: { title: "Q&A", note: "Answered by the business · shown as written", own: "Question from the business" },
   days: { mon: "Mon", tue: "Tue", wed: "Wed", thu: "Thu", fri: "Fri", sat: "Sat", sun: "Sun" },
 };
 const vi: typeof en = {
@@ -57,6 +59,8 @@ const vi: typeof en = {
     studio: "Thông tin studio", languages: "Ngôn ngữ", equipment: "Thiết bị", audience: "Lớp dành cho", amenities: "Tiện ích", bring: "Cần mang theo",
     media: "Video & hình ảnh", videos: "Video", photos: "Hình ảnh", play: "Phát video: {title}", mediaNote: "Video và ảnh do chính studio đăng.",
   },
+  // D191 Hỏi đáp (doanh nghiệp tự trả lời)
+  qa: { title: "Hỏi đáp", note: "Doanh nghiệp tự trả lời · hiển thị đúng như đã viết", own: "Câu hỏi do doanh nghiệp đặt" },
   days: { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" },
 };
 export type BusinessStrings = typeof en;

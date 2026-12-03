@@ -1,12 +1,21 @@
 # QA report
 
-## KEX-SEC-01 Admin role race — D194 (2026-12-03, branch `claude/admin-role-race`, `main` @ `8bf6ac7`)
+## KEX-SEC-01 Admin role race — D194 (2026-12-03, branch `claude/admin-role-race`, `main` @ `29c2c51` merged in)
 
 | # | Check | Result |
 | --- | --- | --- |
 | 1 | `e2e-auth/access-control.spec.ts` "KEX-SEC-01 (D194)" on the **old** code (role lookups held 3 s, sign-out while pending) | ❌ as expected: after the stale "admin" answer the Admin Portal opened for the signed-out visitor (`admin-locked` gone) — desktop + mobile |
 | 2 | Same test with the fix | ✅ desktop + mobile; whole `access-control.spec.ts` 20/20 |
 | 3 | `npm run qa` | ✅ typecheck · lint · **408** unit/integration · build · e2e **231** + 3 skipped · auth e2e **92** · modules build; the run was cut by the 10-min sandbox limit during the last step, `npm run test:e2e-modules` re-run on the same build: **74** passed |
+
+## Partner Q&A — D191 (2026-12-03, branch `claude/partner-qa`, up to date with `main` @ `8bf6ac7`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (local PostgreSQL 16 + PostGIS) | ✅ ALL DB TESTS PASSED; 6 new `Q:` checks — suggested + own questions accepted (answered or not yet); both/neither, short/long/blank text, unknown fields, bad/null keys, duplicate keys, > 8 own and > 20 items refused; 8 own + 20 long answers fit (64 KB cap); an invalid Q&A draft is refused by the check; the test owner publishes Q&A on `sample-pilates-studio` and the publication keeps it; a non-partner cannot write a Q&A draft |
+| 2 | `tests/unit/partner-qa.test.ts` | ✅ 6 tests — suggested lists for every business type (Pilates' six PO questions first, vi + en), schema rules, `cleanContent` drops blank answers, `publicQa` shows answered only in the owner's order (unknown keys skipped), overlay carries `qa` |
+| 3 | `e2e-auth/partner-portal.spec.ts` "Q&A (D191)" | ✅ desktop + mobile: Admin invites to `sample-pilates-studio` → editor: pick 3 suggested (picked one disappears from suggestions), answer 2, too-short own question blocked, add + answer own, reorder → publish → publication `qa` exact → public accordion shows 3 answered (unanswered "parking" hidden), owner order, own question flagged |
+| 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **414** unit/integration · build · e2e **231** + 3 skipped · auth e2e **92** · modules e2e **74** |
 
 ## K's test businesses — D187 (2026-12-03, branch `claude/partner-test-businesses`)
 
