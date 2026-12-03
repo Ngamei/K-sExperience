@@ -109,6 +109,16 @@ const en = {
   ownDish: "Shop's own dish (not in the catalogue)", variant: "Your version (e.g. Tái, Chín)", linkedTo: "Catalogue: {name}", unlink: "Unlink",
   viewInCatalogue: "See the dish in the catalogue",
   noPublicPage: "Your public page opens when this section of K's Experience launches.", publishedNoPage: "Published. Customers will see it when this section launches.",
+  // D191 Q&A
+  qa: "Q&A",
+  qaEditor: {
+    title: "Q&A", hint: "Answer the questions customers ask most. Only answered questions appear on your page, exactly as you write them; K's never fills in an answer.",
+    suggested: "Suggested questions", suggestedHint: "Tap a question to add it.", allPicked: "All suggested questions are on your list.",
+    own: "Your own question", ownPlaceholder: "e.g. Is there a shower?", addOwn: "Add question", ownCount: "{n} / {max} own questions",
+    answer: "Answer", answerPlaceholder: "Write your answer…", unanswered: "Not answered yet · customers won't see it",
+    up: "Move up", down: "Move down", remove: "Remove question", ownTag: "Your question", count: "{n} / {max} questions",
+    problems: { too_many: "Up to 20 questions.", too_many_custom: "Up to 8 of your own questions.", duplicate: "A suggested question is on the list twice.", both_or_neither: "Each question needs its text (at least 5 characters)." } as Record<string, string>,
+  },
   // D184 Pilates studios
   pilates: {
     studio: "Studio", studioHint: "Customers see this on your page. Empty items show “Not published”; K's never fills them in.",
@@ -266,6 +276,16 @@ const vi: typeof en = {
   ownDish: "Món riêng của quán (không có trong danh mục)", variant: "Kiểu của quán (vd. Tái, Chín)", linkedTo: "Danh mục: {name}", unlink: "Bỏ liên kết",
   viewInCatalogue: "Xem món trong Danh mục",
   noPublicPage: "Trang công khai sẽ mở khi mục này của K’s Experience ra mắt.", publishedNoPage: "Đã đăng. Khách sẽ thấy khi mục này ra mắt.",
+  // D191 Hỏi đáp
+  qa: "Hỏi đáp",
+  qaEditor: {
+    title: "Hỏi đáp", hint: "Trả lời những câu khách hay hỏi. Chỉ câu đã trả lời mới hiện trên trang, đúng như bạn viết; K’s không tự điền câu trả lời.",
+    suggested: "Câu hỏi gợi ý", suggestedHint: "Bấm vào câu hỏi để thêm.", allPicked: "Bạn đã thêm hết câu hỏi gợi ý.",
+    own: "Câu hỏi riêng", ownPlaceholder: "vd. Có phòng tắm không?", addOwn: "Thêm câu hỏi", ownCount: "{n} / {max} câu hỏi riêng",
+    answer: "Câu trả lời", answerPlaceholder: "Viết câu trả lời…", unanswered: "Chưa trả lời · khách sẽ không thấy",
+    up: "Lên trên", down: "Xuống dưới", remove: "Xóa câu hỏi", ownTag: "Câu hỏi riêng", count: "{n} / {max} câu hỏi",
+    problems: { too_many: "Tối đa 20 câu hỏi.", too_many_custom: "Tối đa 8 câu hỏi riêng.", duplicate: "Một câu hỏi gợi ý bị lặp.", both_or_neither: "Mỗi câu hỏi cần có nội dung (ít nhất 5 ký tự)." } as Record<string, string>,
+  },
   // D184 Studio Pilates
   pilates: {
     studio: "Thông tin studio", studioHint: "Khách xem phần này trên trang. Mục để trống hiện “Chưa công bố”, K’s không tự điền.",
