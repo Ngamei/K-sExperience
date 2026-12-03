@@ -1810,6 +1810,97 @@ insert into results select 'P2: notification kinds keep every earlier kind (0020
   d like '%name-address-changed%' and d like '%booking-requested%' and d like '%promotion-topup-credited%' and d like '%booking-paid%'
   from (select pg_get_constraintdef(oid) d from pg_constraint where conname = 'partner_notifications_kind_check') x;
 -- end 0038 ------------------------------------------------------------------------------------------------
+-- 0039 D197: Book now (instant booking with spot holds) -------------------------------------------------------
+reset role;
+insert into bk values
+  ('T6', (((now() at time zone 'Asia/Ho_Chi_Minh')::date + 6 + time '18:00') at time zone 'Asia/Ho_Chi_Minh')::text),
+  ('T7', (((now() at time zone 'Asia/Ho_Chi_Minh')::date + 7 + time '18:00') at time zone 'Asia/Ho_Chi_Minh')::text);
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+do $$ begin
+  begin perform set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"instant","spots":2,"payment_mode":"at_studio","hold_min":90}');
+    insert into results values ('B3: a hold is 5–60 minutes', false);
+  exception when others then insert into results values ('B3: a hold is 5–60 minutes', sqlerrm like '%bad_settings%'); end;
+  begin perform set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'tkey'), '{"mode":"instant"}');
+    insert into results values ('B3: Book now needs weekly class times', false);
+  exception when others then insert into results values ('B3: Book now needs weekly class times', sqlerrm like '%offer_has_no_times%'); end;
+end $$;
+select set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"instant","spots":2,"payment_mode":"at_studio"}');
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'B3: guests see Book now with the default 15-min hold', o->>'mode' = 'instant' and (o->>'hold_min')::int = 15
+  from jsonb_array_elements(booking_offer_settings('ufitu-pilates-dang-thi-nhu')->'offers') o where o->>'offer_key' = (select v from bk where k = 'key');
+-- (a) at the studio: confirmed at once, the place counted; the promotion seam runs on → confirmed
+reset role;
+update promotion_settings set enabled = true, price_per_booking = 50000;
+insert into promotion_ledger (establishment_id, amount, kind, note) values ('ufitu-pilates-dang-thi-nhu', 200000, 'adjustment', 'test: instant seam');
+insert into promotion_events (campaign_id, establishment_id, kind, placement, viewer, customer_id, created_at)
+  values ((select v from bk where k = 'cid')::uuid, 'ufitu-pilates-dang-thi-nhu', 'tap', 'category_list', 'viewer-instant0203', '00000000-0000-0000-0000-000000000203', now() - interval '1 minute');
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000206';
+insert into bk select 'I1', j->>'id' from (select request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T6')::timestamptz) j) x;
+insert into results select 'B3: Book now at the studio is confirmed at once (no studio answer)', status = 'confirmed' and instant and amount_due_vnd is null and decided_at is not null and pay_deadline is null
+  from bookings where id = (select v from bk where k = 'I1')::uuid;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000203';
+insert into bk select 'I2', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T6')::timestamptz)->>'id';
+reset role;
+insert into results select 'B3: an ad-attributed Book now is charged once when confirmed',
+  (select count(*) from promotion_ledger l join bookings b on b.code = l.ref where l.kind = 'booking' and b.id = (select v from bk where k = 'I2')::uuid) = 1
+  and not exists (select 1 from promotion_ledger l join bookings b on b.code = l.ref where l.kind = 'booking' and b.id = (select v from bk where k = 'I1')::uuid);
+update promotion_settings set enabled = false, price_per_booking = null;
+insert into results select 'B3: the studio gets an in-app "booking-instant" notice', count(*) >= 2 from partner_notifications where kind = 'booking-instant';
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T6')::timestamptz);
+    insert into results values ('B3: Book now never overfills the owner''s places', false);
+  exception when others then insert into results values ('B3: Book now never overfills the owner''s places', sqlerrm like '%full%'); end;
+end $$;
+insert into results select 'B3: the page shows the places taken from real bookings only', (t->>'taken')::int = 2
+  from jsonb_array_elements(booking_offer_settings('ufitu-pilates-dang-thi-nhu')->'taken') t
+  where t->>'offer_key' = (select v from bk where k = 'key') and (t->>'slot_start')::timestamptz = (select v from bk where k = 'T6')::timestamptz;
+-- (b) paid in full: held for 15 minutes while paying, then Received → confirmed; unpaid → expired, the place is released
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"instant","spots":1,"payment_mode":"full","hold_min":15}');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000204';
+insert into bk select 'H1', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T7')::timestamptz)->>'id';
+insert into results select 'B3: Book now with payment holds the place for 15 minutes', status = 'held' and amount_due_vnd = 450000
+  and pay_deadline between now() + interval '14 minutes' and now() + interval '16 minutes' from bookings where id = (select v from bk where k = 'H1')::uuid;
+insert into results select 'B3: the customer reads what to pay for a held place', (booking_payment((select v from bk where k = 'H1'))->>'amount_vnd')::int = 450000;
+select booking_customer_paid((select v from bk where k = 'H1'));
+insert into results select 'B3: "I''ve paid" keeps the place held (the studio still confirms)', status = 'held' and customer_paid_at is not null from bookings where id = (select v from bk where k = 'H1')::uuid;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T7')::timestamptz);
+    insert into results values ('B3: a held place counts', false);
+  exception when others then insert into results values ('B3: a held place counts', sqlerrm like '%full%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'B3: held places are payments due on the badge', payments_due >= 1 from partner_booking_badges() where establishment_id = 'ufitu-pilates-dang-thi-nhu';
+reset role;
+update bookings set pay_deadline = now() - interval '1 minute' where id = (select v from bk where k = 'H1')::uuid;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+insert into bk select 'H2', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T7')::timestamptz)->>'id';
+reset role;
+insert into results select 'B3: an unpaid hold expires and releases the place', (select status from bookings where id = (select v from bk where k = 'H1')::uuid) = 'expired'
+  and (select status from bookings where id = (select v from bk where k = 'H2')::uuid) = 'held';
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+do $$ begin
+  begin perform mark_booking_paid((select v from bk where k = 'H1')); insert into results values ('B3: a late payment cannot take a place someone else holds', false);
+  exception when others then insert into results values ('B3: a late payment cannot take a place someone else holds', sqlerrm like '%full%'); end;
+end $$;
+insert into results select 'B3: Received confirms a held place', mark_booking_paid((select v from bk where k = 'H2')) = 'confirmed';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+insert into results select 'B3: the customer can cancel a confirmed Book now', cancel_booking((select v from bk where k = 'H2')) = 'cancelled_by_customer';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000207';
+insert into bk select 'H3', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T7')::timestamptz)->>'id';
+insert into results select 'B3: a held place can be cancelled by the customer', cancel_booking((select v from bk where k = 'H3')) = 'cancelled_by_customer';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"request","spots":2,"payment_mode":"at_studio"}');
+reset role;
+-- end 0039 ------------------------------------------------------------------------------------------------
 -- 0034 D191: Q&A (suggested + own questions) goes through the same draft → publish flow
 insert into results select 'Q: content accepts suggested and own questions, answered or not yet',
   partner_content_valid('{"qa":[{"key":"beginners","a":"Có, lớp nhóm nhỏ có huấn luyện viên kèm."},{"key":"parking"},{"q":"Có phòng tắm không?","a":"Có."}]}'::jsonb);
@@ -1879,4 +1970,4 @@ insert into results select 'K: republishing keeps the owner''s choice (booking s
 -- end 0037 ------------------------------------------------------------------------------------------------
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
-select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;
+select case when bool_and(coalesce(ok, false)) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;  -- a NULL check (e.g. a row RLS hid) is a failure
