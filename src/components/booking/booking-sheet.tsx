@@ -1,0 +1,137 @@
+"use client";
+/**
+ * D189 · B1 customer booking sheet. Opened by tapping a weekly class time on a studio's page when the studio takes
+ * booking requests for that class. The customer picks the date (next occurrences in the coming 2 weeks), people,
+ * first time, a note and (optionally) shares their phone; nothing is paid online ("pay at the studio · not guaranteed
+ * until confirmed"). Signing in is required (the shared AuthPanel). The database re-checks every rule.
+ */
+import Link from "next/link";
+import { useMemo, useState } from "react";
+import { useQueryClient } from "@tanstack/react-query";
+import { CheckCircle2, Minus, Plus } from "lucide-react";
+import { getSupabase } from "@/lib/supabase/client";
+import { useAuth } from "@/components/shell/auth-provider";
+import { AuthPanel } from "@/components/auth/auth-forms";
+import { Sheet } from "@/components/ui/sheet";
+import { Button } from "@/components/ui/button";
+import { useT } from "@/lib/i18n/use-t";
+import { bookingDict } from "@/lib/i18n/booking-dict";
+import { fill } from "@/lib/i18n/partner-dict";
+import type { PartnerOffer } from "@/lib/partner/content";
+import { bookingErrorCode, requestBooking, type OfferBooking } from "@/lib/booking/api";
+import { dateLabel, takenAt, timeLabel, upcomingOccurrences, whenLabel, type Taken } from "@/lib/booking/slots";
+import { cn } from "@/lib/utils";
+
+const vnd = (n: number) => n.toLocaleString("vi-VN");
+const field = "h-11 w-full rounded-xl border border-line bg-paper px-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-forest/40";
+const MIN = 60 * 1000;
+
+export interface BookingPick { offer: PartnerOffer; booking: OfferBooking; slot: string }
+
+export function BookingSheet({ est, pick, taken, isSample, onClose }: { est: string; pick: BookingPick | null; taken: Taken[]; isSample?: boolean; onClose: () => void }) {
+  const { locale } = useT();
+  const b = bookingDict(locale);
+  return (
+    <Sheet open={Boolean(pick)} onOpenChange={(o) => { if (!o) onClose(); }} title={b.sheetTitle}>
+      {pick && <SheetBody key={`${pick.booking.offer_key}:${pick.slot}`} est={est} pick={pick} taken={taken} isSample={isSample} />}
+    </Sheet>
+  );
+}
+
+function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingPick; taken: Taken[]; isSample?: boolean }) {
+  const { locale } = useT();
+  const b = bookingDict(locale);
+  const { user, status } = useAuth();
+  const qc = useQueryClient();
+  const { offer, booking: ob, slot } = pick;
+  const dates = useMemo(() => upcomingOccurrences(slot, new Date(), 14, ob.cutoff_hours), [slot, ob.cutoff_hours]);
+  const left = (at: Date) => ob.spots - takenAt(taken, ob.offer_key, at);
+  const [at, setAt] = useState<Date | null>(() => dates.find((d) => left(d) > 0) ?? null);
+  const [party, setParty] = useState(1);
+  const [first, setFirst] = useState(false);
+  const [note, setNote] = useState("");
+  const [share, setShare] = useState(false);
+  const [phone, setPhone] = useState(user?.phone ? `+${user.phone.replace(/^\+/, "")}` : "");
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+  const [done, setDone] = useState<{ code: string } | null>(null);
+  const [now] = useState(() => Date.now());
+
+  if (status === "loading") return <p className="text-sm text-muted">…</p>;
+  if (!user) return (
+    <div className="space-y-3" data-testid="booking-signin">
+      <p className="font-medium">{b.signInToBook}</p>
+      <AuthPanel next={typeof window === "undefined" ? "/" : window.location.pathname + window.location.search} />
+    </div>
+  );
+  if (done) return (
+    <div className="space-y-3 text-center" data-testid="booking-sent">
+      <CheckCircle2 className="mx-auto size-10 text-forest" aria-hidden />
+      <h3 className="font-display text-2xl text-forest">{fill(b.sent, { code: done.code })}</h3>
+      <p className="text-sm text-muted">{b.sentBody}</p>
+      <Button asChild className="w-full"><Link href="/bookings/" data-testid="booking-to-mine">{b.toMyBookings}</Link></Button>
+    </div>
+  );
+
+  const end = at ? new Date(at.getTime() + (offer.duration_min ?? 60) * MIN) : null;
+  const room = at ? left(at) : 0;
+  const deadline = at ? new Date(Math.min(now + ob.reply_hours * 60 * MIN, at.getTime() - ob.cutoff_hours * 60 * MIN)) : null;
+  const phoneOk = !share || /^\+?[0-9 .-]{8,20}$/.test(phone.trim());
+  const send = async () => {
+    if (!at) return;
+    setBusy(true); setErr("");
+    try {
+      const r = await requestBooking(getSupabase()!, { est, offerKey: ob.offer_key, slot: at, party, firstTime: first, note, sharePhone: share, phone });
+      setDone({ code: r.code });
+      await qc.invalidateQueries({ queryKey: ["booking-facts", est] });
+      await qc.invalidateQueries({ queryKey: ["my-bookings"] });
+    } catch (e) { setErr(b.errors[bookingErrorCode((e as Error).message)] ?? b.errors.unknown); } finally { setBusy(false); }
+  };
+  const row = "flex items-center justify-between gap-3 border-b border-line/70 py-2 text-sm last:border-0";
+  return (
+    <div className="space-y-3" data-testid="booking-sheet">
+      {isSample && <p className="rounded-xl bg-[#fff1c2] px-3 py-2 text-xs text-[#5f4a0f]">{b.sampleNote}</p>}
+      <div>
+        <div className={row}><span className="text-muted">{b.klass}</span><strong className="text-right font-medium">{offer.title}</strong></div>
+        <div className="border-b border-line/70 py-2 text-sm">
+          <span className="text-muted">{b.date}</span>
+          {dates.length === 0 ? <p className="mt-1 text-sm text-muted">{b.noDates}</p> : (
+            <div className="mt-2 flex flex-wrap gap-2" role="radiogroup" aria-label={b.date}>
+              {dates.map((d) => { const l = left(d); const on = at?.getTime() === d.getTime(); return (
+                <button key={d.toISOString()} type="button" role="radio" aria-checked={on} disabled={l <= 0} onClick={() => { setAt(d); setParty(1); }}
+                  className={cn("min-h-11 rounded-xl border px-3 py-1.5 text-left text-sm", on ? "border-forest bg-forest text-paper" : "border-line bg-paper", l <= 0 && "opacity-50")}
+                  data-testid="booking-date" data-at={d.toISOString()}>
+                  <span className="block font-medium">{dateLabel(d, locale)} · {timeLabel(d)}</span>
+                  <span className={cn("block text-[11px]", on ? "text-paper/80" : "text-muted")}>{l <= 0 ? b.full : fill(b.left, { n: String(l) })}</span>
+                </button>); })}
+            </div>
+          )}
+        </div>
+        {at && <div className={row}><span className="text-muted">{b.when}</span><strong className="font-medium" data-testid="booking-when">{whenLabel(at, end, locale)}</strong></div>}
+        <div className={row}><span className="text-muted">{b.party}</span>
+          <span className="flex items-center gap-3">
+            <button type="button" className="inline-flex size-11 items-center justify-center rounded-full border border-line text-forest disabled:opacity-40" aria-label={b.fewer} disabled={party <= 1} onClick={() => setParty((p) => p - 1)}><Minus className="size-4" /></button>
+            <strong data-testid="booking-party">{party}</strong>
+            <button type="button" className="inline-flex size-11 items-center justify-center rounded-full border border-line text-forest disabled:opacity-40" aria-label={b.more} disabled={party >= Math.min(room, 20)} onClick={() => setParty((p) => p + 1)}><Plus className="size-4" /></button>
+          </span>
+        </div>
+        <div className={row}><span className="text-muted">{b.price}</span>
+          {offer.price_vnd === undefined ? <span className="text-muted">{b.priceUnpublished}</span>
+            : <strong className="font-semibold text-forest">{vnd(offer.price_vnd)}₫{offer.unit && <span className="ml-1 text-xs font-normal text-muted">/ {offer.unit}</span>}</strong>}
+        </div>
+      </div>
+      <label className="flex min-h-11 items-center gap-2 text-sm"><input type="checkbox" className="size-5 accent-forest" checked={first} onChange={(e) => setFirst(e.target.checked)} data-testid="booking-first" /> {b.firstTime}</label>
+      <input className={field} value={note} maxLength={500} onChange={(e) => setNote(e.target.value)} placeholder={b.note} aria-label={b.note} data-testid="booking-note" />
+      <label className="flex min-h-11 items-center gap-2 text-sm"><input type="checkbox" className="size-5 accent-forest" checked={share} onChange={(e) => setShare(e.target.checked)} data-testid="booking-share-phone" /> {b.sharePhone}</label>
+      {share && <input className={field} value={phone} inputMode="tel" onChange={(e) => setPhone(e.target.value)} placeholder={b.phone} aria-label={b.phone} data-testid="booking-phone" />}
+      <p className="text-xs text-muted">{b.privacy}</p>
+      <div className="rounded-2xl bg-[#fff1c2] px-3 py-2.5 text-[13px] leading-snug text-[#5f4a0f]" data-testid="booking-pay-note">
+        <strong>{b.payNote}</strong>
+        {deadline && <span className="block">{fill(b.payNoteBody, { hours: String(ob.reply_hours), deadline: `${timeLabel(deadline)}, ${dateLabel(deadline, locale)}` })}</span>}
+      </div>
+      {err && <p className="text-sm text-[#8a3f26]" role="alert" data-testid="booking-error">{err}</p>}
+      <Button className="h-12 w-full" disabled={!at || busy || !phoneOk || room < party} onClick={send} data-testid="booking-send">{b.send}</Button>
+      <p className="text-center text-xs text-muted">{fill(b.cancelRule, { hours: String(ob.free_cancel_hours) })}</p>
+    </div>
+  );
+}

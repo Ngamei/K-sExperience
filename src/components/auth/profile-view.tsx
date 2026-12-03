@@ -3,7 +3,8 @@ import { contactOf, displayNameOf } from "@/lib/auth/methods";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { LogOut, UserRound } from "lucide-react";
+import { CalendarCheck, LogOut, UserRound } from "lucide-react";
+import { bookingDict } from "@/lib/i18n/booking-dict";
 import { getSupabase, supabaseEnabled } from "@/lib/supabase/client";
 import { saveProfile } from "@/lib/supabase/passport";
 import { authDict } from "@/lib/i18n/auth-dict";
@@ -71,6 +72,10 @@ function ProfileForm({ user, profile, refreshProfile, signOut }: Pick<ReturnType
         <Button onClick={async () => { try { await saveProfile(sb, user.id, { display_name: name || null, avatar_url: avatar || null, locale, share_passport: share }); await refreshProfile(); setMsg(a.saved); } catch (e) { setMsg((e as Error).message); } }} data-testid="profile-save">{a.save}</Button>
         {msg && <p className="text-sm text-forest" data-testid="profile-message">{msg}</p>}
       </section>
+
+      <Link href="/bookings/" className="flex min-h-11 items-center justify-between rounded-3xl border border-line/80 bg-paper p-5 text-sm hover:border-forest/40" data-testid="profile-bookings">
+        <span className="flex items-center gap-2 font-display text-xl"><CalendarCheck className="size-5 text-forest" aria-hidden /> {bookingDict(locale).myTitle}</span><span aria-hidden>›</span>
+      </Link>
 
       <section className="rounded-3xl border border-line/80 bg-paper p-5 text-sm">
         <h2 className="font-display text-xl">{a.providers}</h2>
