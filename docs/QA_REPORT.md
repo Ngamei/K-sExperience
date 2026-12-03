@@ -1,5 +1,18 @@
 # QA report
 
+## Passport stamp: a full hold is honoured when the page is busy (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
+
+CI `e2e (main)` [desktop] failed intermittently on `passport.spec.ts:58` (press and hold during a layout shift): runs 46935575242 and 46938328769 on `main` @ `576b41b`, and 46927638254 on another branch, while the identical tree passed on run 46934870467. In the failure the button was still stamped and no longer "holding", so the hold had been cancelled without any pointer movement.
+
+| Check | Result |
+| --- | --- |
+| Not the cause | 40× repeat of the test locally: 40 passed. Dish photo arriving at 0–1,300 ms during the hold (routed, delayed): 7/7 passed, pointer events clean (no move, release ~1 s after press) |
+| Root cause (reproduced) | Page main thread blocked from 400/600/650 ms for 600 ms during a 1 s hold: 3/3 kept the stamp. The removal timer (700 ms) and the release were both waiting; Chromium handled the release first and `onPointerUp` cancelled the overdue timer. A busy phone (photo decoding, slow render) would ignore a real long press the same way |
+| Fix | `TriedStampButton`: on release, a hold of ≥ 700 ms (event timestamps) removes the stamp even if the timer has not run; a shorter press still only cancels |
+| After the fix | same 3 busy-page cases: stamp removed 3/3 |
+| New e2e | "a full hold still removes the stamp when the page is busy as the hold ends": fails without the fix (Received "true"), passes with it; `passport.spec.ts` ×5 on desktop + mobile: 80 passed |
+| `npm run qa` | QA_PENDING |
+
 ## Pilates studio editor + page — D184 (2026-12-02, branch `claude/pilates-portal`, `main` @ `51b8fd6` merged in)
 
 | # | Check | Result |
