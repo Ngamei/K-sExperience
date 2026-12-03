@@ -173,6 +173,7 @@ const en = {
     "dispute-access-moved": "Access moved to another owner", "dispute-owner-kept": "Ownership review: current owner keeps access",
     "transfer-declined": "Transfer not approved", "transfer-completed": "Transfer completed", "access-granted": "You now manage this business", "manager-removed": "The owner removed you from this business",
     "new-business-listed": "K's added your business — open the invitation link K's sent you", "new-business-declined": "Your business was not added",
+    "promotion-topup-credited": "Promotion top-up received — your balance is updated", "promotion-paused": "K's paused your promotion", "promotion-stopped": "Your promotion stopped automatically",
   } as Record<string, string>,
   reasonLabel: "Reason",
 };
@@ -347,6 +348,7 @@ const vi: typeof en = {
     "dispute-access-moved": "Quyền quản lý đã chuyển cho người khác", "dispute-owner-kept": "Xem xét quyền: người đang quản lý giữ quyền",
     "transfer-declined": "Chuyển quyền không được duyệt", "transfer-completed": "Đã chuyển quyền xong", "access-granted": "Bạn đã có quyền quản lý cơ sở này", "manager-removed": "Chủ cơ sở đã gỡ bạn khỏi nhóm quản lý",
     "new-business-listed": "K’s đã thêm cơ sở của bạn — mở link lời mời K’s đã gửi", "new-business-declined": "Cơ sở của bạn không được thêm",
+    "promotion-topup-credited": "Đã nhận tiền nạp quảng cáo — số dư đã cập nhật", "promotion-paused": "K’s đã tạm dừng quảng cáo của bạn", "promotion-stopped": "Quảng cáo của bạn đã tự dừng",
   },
   reasonLabel: "Lý do",
 };
