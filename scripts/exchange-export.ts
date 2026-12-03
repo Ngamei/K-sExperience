@@ -69,7 +69,7 @@ w("templates/venues-batch.json", json({
   batchId: "GPT-FOOD-001", experience: "food", kind: "venues", agent: "chatgpt", researchedOn: "YYYY-MM-DD",
   method: "How the sources were found and read (e.g. official menu pages, delivery listings, food guides).",
   venues: [{
-    name: "Exact venue name as signed", address: "House number + street (no ward/district)", district: "Quận 1 (former district, used only to disambiguate geocoding)",
+    name: "Exact venue name as signed", address: "House number + street (no ward/district)", district: "Quận 1 (former district, used only to disambiguate geocoding)", ward: "Phường Bến Thành (the ward the source names, 2025 name — a geocoded pin in another ward is rejected; omit if unknown or a numbered pre-2025 ward)",
     venueType: "eatery", sources: ["https://source-naming-the-venue-and-its-address"],
     dishes: [{ dishId: "pho-bo-ha-noi", evidence: "What the source says about this dish at this venue", url: "https://source-url", priceVnd: { min: 50000, max: 70000 } }],
     lon: null, lat: null, openingHours: null, priceRange: null, note: "",

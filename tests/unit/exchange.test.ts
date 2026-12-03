@@ -1,7 +1,7 @@
 /** Research exchange: batch schema + venue validation against the real data (no fixtures for existing records). */
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { BatchSchema, establishmentId, geocodeProblem, pinKey, resolvePins, selectPin, snapshotMismatches, validateVenues, type Batch } from "@/lib/data/exchange";
+import { BatchSchema, establishmentId, geocodeProblem, pinKey, wardKey, wardProblem, resolvePins, selectPin, snapshotMismatches, validateVenues, type Batch } from "@/lib/data/exchange";
 import { RestaurantSchema } from "@/lib/data/schema";
 import { overlaps, type Queue } from "@/lib/data/exchange-queue";
 
@@ -69,6 +69,21 @@ describe("research exchange — batch validation", () => {
     const two = { "Quận 1": [106.700, 10.776] as [number, number], "Quận 3": [106.684, 10.783] as [number, number] };
     expect(geocodeProblem({ address: "393/7 Hai Bà Trưng", district: "Quận 3" }, { lon: 106.7004, lat: 10.7808, displayName: "Hai Bà Trưng, Sài Gòn", precision: "street" }, two)).toMatch(/nearer Quận 1/);
     expect(geocodeProblem({ address: "393/7 Hai Bà Trưng", district: "Quận 3" }, { lon: 106.7004, lat: 10.7808, displayName: "Hai Bà Trưng, Sài Gòn", precision: "exact" }, two)).toBeNull();
+  });
+
+  it("KEX-QA-04 ward check: a pin in another ward than the source names is rejected, exact pins included", () => {
+    const q = { "Quận 1": [106.700, 10.776] as [number, number], "Quận 5": [106.667, 10.755] as [number, number] };
+    // CC-SHOP-004: "52 Nguyễn Trãi, Phường Bến Thành" geocoded exact onto Nguyễn Trãi in former Quận 5 (Phường An Đông)
+    expect(geocodeProblem({ address: "52 Nguyễn Trãi", district: "Quận 1", ward: "Phường Bến Thành" },
+      { lon: 106.6805, lat: 10.7583, displayName: "52, Nguyễn Trãi, Phường An Đông", precision: "exact", ward: "Phường An Đông" }, q)).toMatch(/pin is in Phường An Đông, but the source names Phường Bến Thành/);
+    expect(geocodeProblem({ address: "52 Nguyễn Trãi", district: "Quận 1", ward: "P. Bến Thành" },
+      { lon: 106.6917, lat: 10.7702, displayName: "Nguyễn Trãi, Phường Bến Thành", precision: "street", ward: "Phường Bến Thành" }, q)).toBeNull();
+    // no ward in the batch, or a numbered pre-2025 ward: not compared
+    expect(geocodeProblem({ address: "52 Nguyễn Trãi", district: "Quận 1" }, { lon: 106.6917, lat: 10.7702, displayName: "Nguyễn Trãi", precision: "street", ward: "Phường An Đông" }, q)).toBeNull();
+    expect(wardProblem("Phường 6", "Phường Xuân Hòa")).toBeNull();
+    expect(wardKey("Phường Thông Tây Hội")).toBe("thong tay hoi");
+    expect(wardKey("Thao Dien Ward")).toBe("thao dien");
+    expect(wardProblem("Phường Gò Vấp", "Phường Thông Tây Hội")).toMatch(/Thông Tây Hội/);
   });
 
   it("queue: another agent's active claim on the same item + district is reported", () => {

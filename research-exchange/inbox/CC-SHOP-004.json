@@ -4,7 +4,7 @@
   "kind": "venues",
   "agent": "claude-code",
   "researchedOn": "2026-12-03",
-  "method": "SHOP-03 (D188 items). Designer fashion: each brand's OFFICIAL store page read in full (jm.com.vn, libeworkshop.com, dottie.vn, nosbyn.com, levents.asia, ninasaigon.com, kiatelier.webflow.io — allowlisted 2026-12-03); 'Vietnamese label' = business registered in Vietnam per the site footer, or a local shop selling its own designs. Mall units without a street number (Levents Vincom Đồng Khởi / AEON Tân Phú / Vạn Hạnh Mall) and JM's Bình Dương / Vũng Tàu branches left out. Silk & áo dài fabric and chocolate: Mytour.vn guides read in full (last updated 15/11/2026) naming shop + address + product with Vietnamese origin stated; Maison Marou also Wikipedia. Not used: Metiseko and Marou official sites (bot-verification page), Eva Darling-only boutiques (DAPHALE, Dear José, Cong Tri, DATT, CICI, Môi Điên, Devons Studio — single, undated blog source; Nosbyn's address there is outdated), La Belvie (Belgian-style, Vietnamese cacao not stated), silk shops with origin unstated or alley addresses (Thượng Uyển, Phương Mai, Cường Hoàn), áo dài fabric workshops, Tân Định Market (fabric origin unstated). No prices, hours or photos imported. Withheld after the dry run: Maison Marou 90 Xuân Thủy (same address already listed for BiaCraft – Thảo Điền), Dottie The Box Icon (geocoder matched an unrelated building; no OSM object), JM 382 Cách Mạng Tháng 8 / 288 & 468 Lê Văn Sỹ (street pins nearer a neighbouring district). Nguyễn Trãi and Phan Chu Trinh shops in former Quận 1 are pinned to the OSM street way in Phường Bến Thành (street precision), because the geocoder matched the same numbers in Quận 5 / Bình Thạnh.",
+  "method": "SHOP-03 (D188 items). Designer fashion: each brand's OFFICIAL store page read in full (jm.com.vn, libeworkshop.com, dottie.vn, nosbyn.com, levents.asia, ninasaigon.com, kiatelier.webflow.io — allowlisted 2026-12-03); 'Vietnamese label' = business registered in Vietnam per the site footer, or a local shop selling its own designs. Mall units without a street number (Levents Vincom Đồng Khởi / AEON Tân Phú / Vạn Hạnh Mall) and JM's Bình Dương / Vũng Tàu branches left out. Silk & áo dài fabric and chocolate: Mytour.vn guides read in full (last updated 15/11/2026) naming shop + address + product with Vietnamese origin stated; Maison Marou also Wikipedia. Not used: Metiseko and Marou official sites (bot-verification page), Eva Darling-only boutiques (DAPHALE, Dear José, Cong Tri, DATT, CICI, Môi Điên, Devons Studio — single, undated blog source; Nosbyn's address there is outdated), La Belvie (Belgian-style, Vietnamese cacao not stated), silk shops with origin unstated or alley addresses (Thượng Uyển, Phương Mai, Cường Hoàn), áo dài fabric workshops, Tân Định Market (fabric origin unstated). No prices, hours or photos imported. Withheld after the dry run: Maison Marou 90 Xuân Thủy (same address already listed for BiaCraft – Thảo Điền), Dottie The Box Icon (geocoder matched an unrelated building; no OSM object), JM 382 Cách Mạng Tháng 8 / 288 & 468 Lê Văn Sỹ (street pins nearer a neighbouring district). Nguyễn Trãi and Phan Chu Trinh shops in former Quận 1 are pinned to the OSM street way in Phường Bến Thành (street precision), because the geocoder matched the same numbers in Quận 5 / Bình Thạnh. 2026-12-03 correction: source wards added (`ward`); JM 120 Quang Trung and Levents 386/10 Lê Văn Sỹ re-pinned to the OSM street segment in the ward their store pages name (the geocoder had placed them in Thông Tây Hội / Phú Nhuận).",
   "venues": [
     {
       "name": "JM 178 Võ Văn Ngân",
@@ -25,7 +25,8 @@
           "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 178 Võ Văn Ngân” at 178 Võ Văn Ngân, TP. Hồ Chí Minh.",
           "url": "https://jm.com.vn/he-thong-cua-hang"
         }
-      ]
+      ],
+      "ward": "Phường Thủ Đức"
     },
     {
       "name": "JM 680 Sư Vạn Hạnh",
@@ -46,7 +47,8 @@
           "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 680 Sư Vạn Hạnh” at 680 Sư Vạn Hạnh, TP. Hồ Chí Minh.",
           "url": "https://jm.com.vn/he-thong-cua-hang"
         }
-      ]
+      ],
+      "ward": "Phường Hoà Hưng"
     },
     {
       "name": "JM 283 Nguyễn Trãi",
@@ -67,7 +69,8 @@
           "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 283 Nguyễn Trãi” at 283 Nguyễn Trãi, TP. Hồ Chí Minh.",
           "url": "https://jm.com.vn/he-thong-cua-hang"
         }
-      ]
+      ],
+      "ward": "Phường An Đông"
     },
     {
       "name": "JM 22 Nguyễn Trãi",
@@ -93,7 +96,8 @@
       "lat": 10.7702241,
       "coordinatePrecision": "street",
       "coordinateSource": "https://www.openstreetmap.org/way/35115101",
-      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used."
+      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used.",
+      "ward": "Phường Bến Thành"
     },
     {
       "name": "JM 120 Quang Trung",
@@ -114,7 +118,13 @@
           "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 120 Quang Trung” at 120 Quang Trung, TP. Hồ Chí Minh.",
           "url": "https://jm.com.vn/he-thong-cua-hang"
         }
-      ]
+      ],
+      "ward": "Phường Gò Vấp",
+      "lon": 106.6731759,
+      "lat": 10.8288432,
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/32584390",
+      "note": "Pin: OpenStreetMap way 32584390 (Quang Trung, Phường Gò Vấp — the ward JM's store page names); house number not mapped, street-level only. Corrected 2026-12-03: the geocoder's street point was in Phường Thông Tây Hội (KEX-QA-04)."
     },
     {
       "name": "JM 649 Quang Trung",
@@ -135,7 +145,8 @@
           "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 649 Quang Trung” at 649 Quang Trung, TP. Hồ Chí Minh.",
           "url": "https://jm.com.vn/he-thong-cua-hang"
         }
-      ]
+      ],
+      "ward": "Phường Thông Tây Hội"
     },
     {
       "name": "LIBÉ Nguyễn Trãi",
@@ -162,7 +173,8 @@
       "lat": 10.7702241,
       "coordinatePrecision": "street",
       "coordinateSource": "https://www.openstreetmap.org/way/35115101",
-      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used."
+      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used.",
+      "ward": "Phường Bến Thành"
     },
     {
       "name": "LIBÉ Lý Tự Trọng",
@@ -189,7 +201,8 @@
       "lon": 106.701136,
       "lat": 10.7781958,
       "coordinatePrecision": "building",
-      "coordinateSource": "https://www.openstreetmap.org/node/7110722696"
+      "coordinateSource": "https://www.openstreetmap.org/node/7110722696",
+      "ward": "Phường Sài Gòn"
     },
     {
       "name": "Dottie Nguyễn Trãi",
@@ -215,7 +228,8 @@
       "lat": 10.7702241,
       "coordinatePrecision": "street",
       "coordinateSource": "https://www.openstreetmap.org/way/35115101",
-      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used."
+      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used.",
+      "ward": "Phường Bến Thành"
     },
     {
       "name": "Dottie Lý Tự Trọng",
@@ -238,7 +252,8 @@
         }
       ],
       "note": "Inside The New Playground building (26 Lý Tự Trọng).",
-      "confirmDistinct": true
+      "confirmDistinct": true,
+      "ward": "Phường Sài Gòn"
     },
     {
       "name": "Dottie Lê Văn Sỹ",
@@ -259,7 +274,8 @@
           "evidence": "Dottie's official store page (dottie.vn; registered Hộ Kinh Doanh MNG, Vietnam — a Vietnamese womenswear label) lists Store 3: 26 Lê Văn Sỹ, Phường Phú Nhuận, Hồ Chí Minh.",
           "url": "https://dottie.vn/pages/cua-hang/"
         }
-      ]
+      ],
+      "ward": "Phường Phú Nhuận"
     },
     {
       "name": "Nosbyn",
@@ -285,7 +301,8 @@
       "lon": 106.6973621,
       "lat": 10.7725218,
       "coordinatePrecision": "street",
-      "coordinateSource": "https://www.openstreetmap.org/way/691380029"
+      "coordinateSource": "https://www.openstreetmap.org/way/691380029",
+      "ward": "Phường Bến Thành"
     },
     {
       "name": "Levents Nguyễn Trãi",
@@ -312,7 +329,8 @@
       "coordinatePrecision": "street",
       "coordinateSource": "https://www.openstreetmap.org/way/35115101",
       "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used. Distinct from Cô 7 Bạc Liêu (139L Nguyễn Trãi): different house number and business.",
-      "confirmDistinct": true
+      "confirmDistinct": true,
+      "ward": "Phường Bến Thành"
     },
     {
       "name": "Levents Lê Văn Sỹ",
@@ -333,7 +351,13 @@
           "evidence": "Levents' official store list (levents.asia; company registered in TP. Hồ Chí Minh, MSDN 0316737985 — a Vietnamese streetwear label): “Cửa hàng - Lê Văn Sỹ — 386/10 Lê Văn Sỹ, Nhiêu Lộc”.",
           "url": "https://www.levents.asia/"
         }
-      ]
+      ],
+      "ward": "Phường Nhiêu Lộc",
+      "lon": 106.676097,
+      "lat": 10.7888398,
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/154823449",
+      "note": "Pin: OpenStreetMap way 154823449 (Lê Văn Sỹ, Phường Nhiêu Lộc — the ward Levents' store list names; the shop is in alley 386/10); street-level only. Corrected 2026-12-03: the geocoder's street point was in Phường Phú Nhuận (KEX-QA-04)."
     },
     {
       "name": "Levents Sư Vạn Hạnh",
@@ -354,7 +378,8 @@
           "evidence": "Levents' official store list (levents.asia; company registered in TP. Hồ Chí Minh, MSDN 0316737985 — a Vietnamese streetwear label): “Cửa hàng - Sư Vạn Hạnh — 842 Sư Vạn Hạnh, Hòa Hưng”.",
           "url": "https://www.levents.asia/"
         }
-      ]
+      ],
+      "ward": "Phường Hòa Hưng"
     },
     {
       "name": "Nina Saigon (Saigon Concept)",
@@ -375,7 +400,8 @@
           "evidence": "Nina Saigon's official site: own linen and silk designs, “minimalism meets Vietnam sun-drenched days | Responsibly made” — Address: Saigon Concept, 14 Tran Ngoc Dien street, An Khanh ward (Thao Dien), Ho Chi Minh City.",
           "url": "https://ninasaigon.com/en/"
         }
-      ]
+      ],
+      "ward": "Phường An Khánh"
     },
     {
       "name": "Ki.atelier",
