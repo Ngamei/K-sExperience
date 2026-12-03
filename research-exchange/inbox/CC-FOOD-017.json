@@ -1,0 +1,333 @@
+{
+  "batchId": "CC-FOOD-017",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-03",
+  "method": "D189 research for HCMC dishes without a place: Foody.vn listings naming the dish (D113), MIA.vn / Mytour / Toplist articles naming the dish at an addressed venue, and search-result excerpts. Reviewed by Claude Code: online-only shops, listings inactive since 2019–2020, generic-name matches for regional dishes and draught-vs-bottled beer matches removed.",
+  "venues": [
+    {
+      "name": "Vịt Quay Khâu Nhục - Đặc Sản Lạng Sơn",
+      "address": "576 Đường 3 Tháng 2, Phường 14",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/vit-quay-khau-nhuc-dac-san-lang-son"
+      ],
+      "dishes": [
+        {
+          "dishId": "khau-nhuc",
+          "evidence": "Foody listing is named 'Vịt Quay Khâu Nhục - Đặc Sản Lạng Sơn' (Lạng Sơn-style khâu nhục and roast duck). Hours listed are 06:00-21:00 and there is no closure notice. The listing has 0 reviews and its menu only shows 'lẩu', so the dish is named only in the venue title.",
+          "url": "https://www.foody.vn/ho-chi-minh/vit-quay-khau-nhuc-dac-san-lang-son"
+        }
+      ]
+    },
+    {
+      "name": "Xôi Ngũ Sắc Cô Ba",
+      "address": "27/138 Điện Biên Phủ, Phường 15",
+      "district": "Bình Thạnh",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/xoi-ngu-sac-co-ba-xoi-ngu-sac-dien-bien-phu"
+      ],
+      "dishes": [
+        {
+          "dishId": "xoi-ngu-sac",
+          "evidence": "Foody listing is titled 'Xôi Ngũ Sắc Cô Ba - Xôi Ngũ Sắc - Điện Biên Phủ' and lists xôi among the dishes served. Hours listed are 07:00-10:00 and 11:00-14:30. There are 0 reviews and no closure notice. The source does not say whether this is the northern-highland (Tày/Thái) style.",
+          "url": "https://www.foody.vn/ho-chi-minh/xoi-ngu-sac-co-ba-xoi-ngu-sac-dien-bien-phu"
+        }
+      ]
+    },
+    {
+      "name": "DoTa Food - Ram & Bánh Mướt Hà Tĩnh",
+      "address": "128/30 Huỳnh Tấn Phát, Phường Tân Thuận Tây",
+      "district": "Quận 7",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/dota-food-ram-banh-muot-ha-tinh"
+      ],
+      "dishes": [
+        {
+          "dishId": "ram-ha-tinh",
+          "evidence": "Foody listing is titled 'DoTa Food - Ram & Bánh Mướt Hà Tĩnh'. Hours listed are 10:00-22:00. There are 0 reviews, and the ram is named only in the title.",
+          "url": "https://www.foody.vn/ho-chi-minh/dota-food-ram-banh-muot-ha-tinh"
+        }
+      ]
+    },
+    {
+      "name": "Gỏi Cá Trích Nam Ô 1 - Ấp Đông Lân 2C",
+      "address": "24/6C Ấp Đông Lân 2C, X. Bà Điểm, Huyện Hóc Môn, TP. HCM",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/goi-ca-trich-nam-o-1-ap-dong-lan-2c"
+      ],
+      "dishes": [
+        {
+          "dishId": "goi-ca-nam-o",
+          "evidence": "Read on Foody listing: name 'Gỏi Cá Trích Nam Ô 1' (D113 name match: gỏi cá Nam Ô, made with cá trích), hours 09:00-22:00; dish list shows only 'Bún'.",
+          "url": "https://www.foody.vn/ho-chi-minh/goi-ca-trich-nam-o-1-ap-dong-lan-2c"
+        }
+      ]
+    },
+    {
+      "name": "Cheo Leo Cafe",
+      "address": "109/36 Nguyễn Thiện Thuật",
+      "district": "Quận 3",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/cheo-leo-cafe",
+        "https://www.foody.vn/ho-chi-minh/cheo-leo-cafe/binh-luan",
+        "https://mia.vn/cam-nang-du-lich/ca-phe-vot-12377"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-vot",
+          "evidence": "MIA.vn (updated 2024-08) lists Cheo Leo Cafe at 109/36 Nguyễn Thiện Thuật, P.2, Q.3 as one of the oldest cà phê vợt (sock-filter) cafés, still brewing the traditional way, 3 generations; Foody reviewer Bình Ben (2018): \"vẫn giữ được cách pha cà phê vợt truyền thống\".",
+          "url": "https://mia.vn/cam-nang-du-lich/ca-phe-vot-12377"
+        },
+        {
+          "dishId": "ca-phe-sua-da",
+          "evidence": "Foody review by Bình Ben (13/07/2018) at Cheo Leo Cafe: \"mình uống cà phê sữa đá\" — coffee shaken with ice.",
+          "url": "https://www.foody.vn/ho-chi-minh/cheo-leo-cafe/binh-luan"
+        },
+        {
+          "dishId": "bac-xiu",
+          "evidence": "Foody review by Bình Ben (13/07/2018): \"Ở quán còn có cà phê sữa nóng, bạc sỉu nữa\" (spelling variant of bạc xỉu).",
+          "url": "https://www.foody.vn/ho-chi-minh/cheo-leo-cafe/binh-luan"
+        }
+      ]
+    },
+    {
+      "name": "Cà phê Vợt (Phan Đình Phùng)",
+      "address": "330/2 Phan Đình Phùng",
+      "district": "Phú Nhuận",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/ca-phe-vot-12377"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-vot",
+          "evidence": "MIA.vn top 4 cà phê vợt in Saigon: \"Cà phê Vợt - Quán cà phê vợt lâu đời tại Phú Nhuận\", Số 330/2 Phan Đình Phùng, P.1, Phú Nhuận; open 06:00–21:00; operating ~70 years from the same hẻm.",
+          "url": "https://mia.vn/cam-nang-du-lich/ca-phe-vot-12377"
+        }
+      ]
+    },
+    {
+      "id": "cong-caphe-ly-tu-trong",
+      "name": "Cộng Cà Phê (Lý Tự Trọng)",
+      "address": "26 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh",
+      "district": "Quận 1",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/cong-ca-phe-saigon-ly-tu-trong/binh-luan"
+      ],
+      "dishes": [
+        {
+          "dishId": "bac-xiu",
+          "evidence": "Foody listing \"Cộng Cà Phê Sài Gòn – Lý Tự Trọng\" (Tầng 1, Chung cư 26 Lý Tự Trọng): review by Nguyễn ngọc thiện (07/05/2020): \"Siêu ghiền bạc xỉu đá nhuyễn của quán\".",
+          "url": "https://www.foody.vn/ho-chi-minh/cong-ca-phe-saigon-ly-tu-trong/binh-luan"
+        }
+      ]
+    },
+    {
+      "name": "Cộng Cà Phê (Hai Bà Trưng)",
+      "address": "274 Hai Bà Trưng",
+      "district": "Quận 1",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/cong-caphe-hai-ba-trung/binh-luan",
+        "https://mia.vn/cam-nang-du-lich/cong-ca-phe-sai-gon-12594"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-sua-da",
+          "evidence": "Foody review by Kim Liên (30/06/2019) at Cộng Cà Phê 274 Hai Bà Trưng, P. Tân Định: \"gọi 3 ly CAFE SỮA ĐÁ SÀI GÒN\". MIA.vn on Cộng in Saigon also lists \"sữa đá Sài Gòn\" on the chain menu.",
+          "url": "https://www.foody.vn/ho-chi-minh/cong-caphe-hai-ba-trung/binh-luan"
+        },
+        {
+          "dishId": "bac-xiu",
+          "evidence": "Foody reviews at this branch: Thủy Trần (28/06/2020) \"Mình gọi 1 ly bạc xỉu nóng giá 35k\"; Hoả Tư Kỳ (30/10/2019) \"Bạc xỉu pha ngon, ngọt béo\".",
+          "url": "https://www.foody.vn/ho-chi-minh/cong-caphe-hai-ba-trung/binh-luan"
+        }
+      ]
+    },
+    {
+      "name": "Tôn Cũ Cà Phê",
+      "address": "1199 Lê Đức Thọ",
+      "district": "Gò Vấp",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/ton-cu-ca-phe-go-vap-21247"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-sua-da",
+          "evidence": "MIA.vn (10.08.2026): Tôn Cũ Cà Phê, 1199 Lê Đức Thọ (An Hội Đông, former Gò Vấp), 6h–23h; menu has \"cà phê đen, cà phê sữa đá, bạc xỉu\".",
+          "url": "https://mia.vn/cam-nang-du-lich/ton-cu-ca-phe-go-vap-21247"
+        },
+        {
+          "dishId": "bac-xiu",
+          "evidence": "Same MIA.vn article lists bạc xỉu on Tôn Cũ Cà Phê's traditional drinks menu.",
+          "url": "https://mia.vn/cam-nang-du-lich/ton-cu-ca-phe-go-vap-21247"
+        }
+      ]
+    },
+    {
+      "name": "Alien Coffee",
+      "address": "328 Phạm Văn Đồng",
+      "district": "Gò Vấp",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/alien-coffee-cafe-sai-gon-19675"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-den-da",
+          "evidence": "MIA.vn (15.09.2026): Alien Coffee, 328 Phạm Văn Đồng (P. Hạnh Thông, former Ward 1 Gò Vấp): \"cafe đen, cafe sữa, bạc xỉu được pha chế theo hai hình thức nóng hoặc đá\" — black coffee served iced.",
+          "url": "https://mia.vn/cam-nang-du-lich/alien-coffee-cafe-sai-gon-19675"
+        },
+        {
+          "dishId": "ca-phe-muoi",
+          "evidence": "Same article: \"Ngoài ra, bạn còn có thêm những lựa chọn khác như cafe muối hay espresso.\"",
+          "url": "https://mia.vn/cam-nang-du-lich/alien-coffee-cafe-sai-gon-19675"
+        },
+        {
+          "dishId": "bac-xiu",
+          "evidence": "Same article lists bạc xỉu (hot or iced) among Alien Coffee's traditional coffees.",
+          "url": "https://mia.vn/cam-nang-du-lich/alien-coffee-cafe-sai-gon-19675"
+        }
+      ]
+    },
+    {
+      "name": "Cà Phê Muối Chú Long – Nguyễn Huệ",
+      "address": "66 Nguyễn Huệ",
+      "district": "Quận 1",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/ca-phe-muoi-chu-long-nguyen-hue",
+        "https://mia.vn/cam-nang-du-lich/ca-phe-muoi-chu-long-vi-man-ngot-hai-hoa-day-an-tuong-12085"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-muoi",
+          "evidence": "Salt-coffee chain; MIA.vn (2024-06-19) lists the Phố đi bộ Nguyễn Huệ branch (given as 68 Nguyễn Huệ) and describes its cà phê muối (bitter coffee + salty cream), 20.000đ at this branch. Foody listing \"Cà Phê Muối Chú Long - Nguyễn Huệ\" gives 66 Nguyễn Huệ, P. Bến Nghé, Q.1.",
+          "url": "https://mia.vn/cam-nang-du-lich/ca-phe-muoi-chu-long-vi-man-ngot-hai-hoa-day-an-tuong-12085"
+        }
+      ]
+    },
+    {
+      "name": "Giang Cafe",
+      "address": "Y12 Hồng Lĩnh",
+      "district": "Quận 10",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/giang-cafe-sai-gon-19633"
+      ],
+      "dishes": [
+        {
+          "dishId": "ca-phe-muoi",
+          "evidence": "MIA.vn (16.11.2025): Giang Cafe, Y12 đường Hồng Lĩnh, P.15, Q.10, open 24/24; traditional coffees include \"cà phê đen, cà phê sữa, cà phê muối, sữa tươi cà phê\".",
+          "url": "https://mia.vn/cam-nang-du-lich/giang-cafe-sai-gon-19633"
+        }
+      ]
+    },
+    {
+      "name": "Bò Tơ Quán Mộc (Cư xá Bắc Hải)",
+      "address": "O/1 Trường Sơn, Cư xá Bắc Hải",
+      "district": "Quận 10",
+      "venueType": "restaurant",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/top-quan-an-ngon-quan-10-15221"
+      ],
+      "dishes": [
+        {
+          "dishId": "bo-tai-chanh",
+          "evidence": "MIA.vn (updated 07.01.2025) quán ăn ngon Q.10: Bò tơ quán Mộc, Số O/1 Trường Sơn, Cư xá Bắc Hải, Q.10, 10:00–22:00: \"phục vụ chủ yếu các món từ bò tơ như bò tái chanh, bò nhúng dấm, bắp bò cuốn bánh tráng, lẩu bò\".",
+          "url": "https://mia.vn/cam-nang-du-lich/top-quan-an-ngon-quan-10-15221"
+        }
+      ]
+    },
+    {
+      "name": "Quán nhậu 63",
+      "address": "93 Trần Khắc Chân",
+      "district": "Phú Nhuận",
+      "venueType": "eatery",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/quan-nhau-phu-nhuan-ngon-re-19222"
+      ],
+      "dishes": [
+        {
+          "dishId": "bo-tai-chanh",
+          "evidence": "MIA.vn (updated 2026-07) 15 quán nhậu Phú Nhuận: Quán nhậu 63, Số 93 Trần Khắc Chân, P. Đức Nhuận, 10:30–00:00: \"Thực đơn quán bao gồm ... tôm chiên giòn, bò tái chanh, cơm chiên hải sản, bò xào hành cần\".",
+          "url": "https://mia.vn/cam-nang-du-lich/quan-nhau-phu-nhuan-ngon-re-19222"
+        }
+      ]
+    },
+    {
+      "name": "Lươn Xứ Nghệ 37",
+      "address": "282 Lý Thường Kiệt",
+      "district": "Quận 10",
+      "venueType": "eatery",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-7-quan-mien-luon-ngon-nhat-tp-hcm.html"
+      ],
+      "dishes": [
+        {
+          "dishId": "mien-luon-tron",
+          "evidence": "Mytour \"Top 7 quán miến lươn ngon TP. HCM\" (updated 15/11/2026): Lươn Xứ Nghệ 37, 282 Lý Thường Kiệt, Q.10: dishes \"miến lươn trộn, súp lươn niêu, cháo lươn mềm đặc biệt, miến lươn trộn giòn\".",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-quan-mien-luon-ngon-nhat-tp-hcm.html"
+        }
+      ]
+    },
+    {
+      "name": "Cơm Bắc Làng Cua Đồng",
+      "address": "18A Hẻm 18A Nguyễn Thị Minh Khai, Đa Kao",
+      "district": "Quận 1",
+      "venueType": "eatery",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/com-nieu-quan-1-ngon-19368"
+      ],
+      "dishes": [
+        {
+          "dishId": "ba-chi-rang-chay-canh",
+          "evidence": "MIA.vn (2025-09-26) top cơm niêu Q.1: Cơm Bắc Làng Cua Đồng (Số 18a Hẻm 18A Nguyễn Thị Minh Khai, Đa Kao), Northern home-style menu \"tép rang, cá kho nồi đất, thịt rang cháy cạnh, gà rang gừng...\" (thịt rang cháy cạnh = the Northern pan-fried pork-belly dish; source does not say \"ba chỉ\" explicitly).",
+          "url": "https://mia.vn/cam-nang-du-lich/com-nieu-quan-1-ngon-19368"
+        }
+      ]
+    },
+    {
+      "name": "Khế Việt Restaurant",
+      "address": "15 Nguyễn Thị Diệu",
+      "district": "Quận 3",
+      "venueType": "restaurant",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/can-quet-quan-an-ngon-quan-3-15242"
+      ],
+      "dishes": [
+        {
+          "dishId": "ba-chi-rang-chay-canh",
+          "evidence": "MIA.vn (updated 2025-12) quán ăn ngon Q.3: Khế Việt Restaurant, 15 Nguyễn Thị Diệu, P.6, Q.3, menu includes \"heo mọi rang muối, chả ốc kim chi, thịt rang cháy cạnh, canh cua đồng\" (source says thịt rang cháy cạnh, not ba chỉ explicitly).",
+          "url": "https://mia.vn/cam-nang-du-lich/can-quet-quan-an-ngon-quan-3-15242"
+        }
+      ]
+    },
+    {
+      "id": "bun-oc-thanh-hai-14-12-ky-dong",
+      "name": "Bún ốc Thanh Hải",
+      "address": "14/12 Kỳ Đồng, Quận 3, TP. Hồ Chí Minh",
+      "district": "Quận 3",
+      "venueType": "eatery",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-tuyet-voi-top-14-nha-hang-quan-an-ngon-va-chat-luong-nhat-tai-duong-ky-dong-tp-hcm.html"
+      ],
+      "dishes": [
+        {
+          "dishId": "oc-om-chuoi-dau",
+          "evidence": "Mytour top-14 eateries on Kỳ Đồng: Bún Ốc Riêu Cua Thanh Hải, 14/12 Kỳ Đồng, Q.3 (07:00–12:30): menu \"Bún ốc riêu cua, Bún riêu cua, ốc nấu chuối đậu, và nước sấu miền Bắc\".",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-tuyet-voi-top-14-nha-hang-quan-an-ngon-va-chat-luong-nhat-tai-duong-ky-dong-tp-hcm.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1982,5 +1982,1326 @@
 "name": "Lorong Datuk Sulaiman",
 "osm": "https://www.openstreetmap.org/way/760234575"
 }
-]
+],
+"B-3-10, UTC Sentul, Jalan 7/48A, Sentul Perdana, Bandar Baru Sentul, Sentul, Kuala Lumpur": [],
+"UTC Sentul, Jalan 7/48A, Sentul Perdana, Bandar Baru Sentul, Sentul, Kuala Lumpur": [],
+"Jalan 7/48A, Kuala Lumpur": [
+{
+"lon": 101.6969198,
+"lat": 3.1846076,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan 7/48A",
+"osm": "https://www.openstreetmap.org/way/170185656"
+}
+],
+"Nasi Kerabu Mek (UTC Sentul), Kuala Lumpur": [],
+"No. 9, Jalan 46B/26, Taman Sri Rampai, Kuala Lumpur": [
+{
+"lon": 101.731091,
+"lat": 3.1964459,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan 46B/26",
+"osm": "https://www.openstreetmap.org/way/775078156"
+}
+],
+"Restoran Nasi Kerabu Keramat, Kuala Lumpur": [],
+"No. 653, Jalan Changkat, Sentul, Kuala Lumpur": [],
+"Jalan Changkat, Sentul, Kuala Lumpur": [],
+"Jalan Changkat, Kuala Lumpur": [
+{
+"lon": 101.6668775,
+"lat": 3.1531258,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Changkat Semantan",
+"osm": "https://www.openstreetmap.org/way/1066018342"
+},
+{
+"lon": 101.7125734,
+"lat": 3.1402784,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Changkat Thambi Dollah",
+"osm": "https://www.openstreetmap.org/way/772514940"
+}
+],
+"Kak La Nasi Berlauk (Sentul), Kuala Lumpur": [],
+"38G, Jalan Tun Mohd Fuad 2, Taman Tun Dr Ismail Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6286138,
+"lat": 3.1403811,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Tun Mohd Fuad 2",
+"osm": "https://www.openstreetmap.org/way/167423477"
+}
+],
+"Restoran Bok's Kito, Kuala Lumpur": [],
+"No. 67, Jalan Segambut, Taman Segambut Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6594125,
+"lat": 3.1946174,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Taman Sri Segambut",
+"osm": "https://www.openstreetmap.org/way/1174183347"
+},
+{
+"lon": 101.6562893,
+"lat": 3.1948131,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Taman Sri Segambut",
+"osm": "https://www.openstreetmap.org/way/776797459"
+},
+{
+"lon": 101.6519066,
+"lat": 3.1976195,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Taman Sri Segambut",
+"osm": "https://www.openstreetmap.org/way/146330064"
+}
+],
+"Segambut Yong Tau Foo (Ateng Stall), Kuala Lumpur": [],
+"32, Jalan Tun Mohd Fuad 1, Taman Tun Dr Ismail Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6291793,
+"lat": 3.141416,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Tun Mohd Fuad 1",
+"osm": "https://www.openstreetmap.org/way/760234566"
+}
+],
+"Jaipur Curry House (TTDI), Kuala Lumpur": [
+{
+"lon": 101.6293007,
+"lat": 3.1412866,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Jaipur Curry House",
+"osm": "https://www.openstreetmap.org/node/13194382008"
+}
+],
+"30 Jalan Nyonya, off Jalan Pudu, Pudu Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Nyonya, off Jalan Pudu, Pudu Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Nyonya, Kuala Lumpur": [
+{
+"lon": 101.7111907,
+"lat": 3.1392365,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Nyonya",
+"osm": "https://www.openstreetmap.org/way/772512415"
+}
+],
+"Wong Mei Kee, Kuala Lumpur": [
+{
+"lon": 101.7116447,
+"lat": 3.1386895,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Wong Mei Kee BBQ",
+"osm": "https://www.openstreetmap.org/node/7695193885"
+},
+{
+"lon": 101.711037,
+"lat": 3.1392448,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Wong Mei Kee BBQ",
+"osm": "https://www.openstreetmap.org/node/7695196885"
+}
+],
+"黃美記, Kuala Lumpur": [
+{
+"lon": 101.7259672,
+"lat": 3.0996129,
+"class": "amenity",
+"type": "university",
+"addresstype": "amenity",
+"name": "Universiti Kebangsaan Malaysia Kampus Kuala Lumpur (Zon Cheras)",
+"osm": "https://www.openstreetmap.org/node/9702462709"
+}
+],
+"313 Jalan Pudu, Pudu Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7120022,
+"lat": 3.1356647,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1566986373"
+},
+{
+"lon": 101.7121552,
+"lat": 3.1356307,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Restoran Sek Yuen",
+"osm": "https://www.openstreetmap.org/node/5417597021"
+}
+],
+"Sek Yuen, Kuala Lumpur": [
+{
+"lon": 101.7122396,
+"lat": 3.1355431,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Sek Yuen",
+"osm": "https://www.openstreetmap.org/node/14269562807"
+}
+],
+"適苑, Kuala Lumpur": [
+{
+"lon": 101.630537,
+"lat": 3.2123429,
+"class": "highway",
+"type": "trunk",
+"addresstype": "trunk",
+"name": "Jalan Lingkaran Tengah 2",
+"osm": "https://www.openstreetmap.org/way/146330040"
+},
+{
+"lon": 101.6306097,
+"lat": 3.2122975,
+"class": "highway",
+"type": "trunk",
+"addresstype": "trunk",
+"name": "Jalan Lingkaran Tengah 2",
+"osm": "https://www.openstreetmap.org/way/507412327"
+},
+{
+"lon": 101.6386867,
+"lat": 3.2226193,
+"class": "highway",
+"type": "trunk",
+"addresstype": "trunk",
+"name": "Jalan Lingkaran Tengah 2",
+"osm": "https://www.openstreetmap.org/way/146330058"
+}
+],
+"42 Jalan Landak, off Jalan Pudu Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Landak, off Jalan Pudu Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Landak, Kuala Lumpur": [
+{
+"lon": 101.712983,
+"lat": 3.1373077,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Landak",
+"osm": "https://www.openstreetmap.org/way/206829049"
+},
+{
+"lon": 101.7139809,
+"lat": 3.1359018,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Landak",
+"osm": "https://www.openstreetmap.org/way/1227391727"
+}
+],
+"Fatt Kee Roast Duck & Chicken Restaurant, Kuala Lumpur": [],
+"发记烧腊饭档, Kuala Lumpur": [],
+"39A Jalan 6/38D, Taman Sri Sinar, Segambut, Kuala Lumpur": [
+{
+"lon": 101.653202,
+"lat": 3.1891491,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan 6/38D",
+"osm": "https://www.openstreetmap.org/way/39914940"
+}
+],
+"Yu Xiang BM Yam Rice, Kuala Lumpur": [],
+"Unit 1-2 & 1-3, 1st Floor, The Sphere, No. 1 Avenue 1, Bangsar South City, 8 Jalan Kerinchi Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Kerinchi Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6680277,
+"lat": 3.1094276,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Kerinchi",
+"osm": "https://www.openstreetmap.org/way/771666252"
+}
+],
+"Oriental Treasure, Kuala Lumpur": [
+{
+"lon": 101.6676135,
+"lat": 3.1105639,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Oriental Treasure",
+"osm": "https://www.openstreetmap.org/node/8541853946"
+}
+],
+"宋城酒家, Kuala Lumpur": [
+{
+"lon": 101.6676135,
+"lat": 3.1105639,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Oriental Treasure",
+"osm": "https://www.openstreetmap.org/node/8541853946"
+}
+],
+"61 Jalan Raja Abdullah, Kampung Baru Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7028049,
+"lat": 3.1611546,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "Rumah Rohas",
+"osm": "https://www.openstreetmap.org/way/930075902"
+}
+],
+"Samudra Exotic River Fish Restaurant, Kuala Lumpur": [],
+"Lot 1F-28, Bangsar Village II, Bangsar Baru Kuala Lumpur, Kuala Lumpur": [],
+"Bunga Kantan by Little Penang Kafe, Kuala Lumpur": [],
+"Lot 734, Anjung Melayu, Jalan Bukit Petaling, Bukit Petaling Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Bukit Petaling, Kuala Lumpur": [
+{
+"lon": 101.6978587,
+"lat": 3.1311315,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Bukit Petaling",
+"osm": "https://www.openstreetmap.org/way/53784992"
+},
+{
+"lon": 101.7020915,
+"lat": 3.1304793,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Bukit Petaling",
+"osm": "https://www.openstreetmap.org/way/142500185"
+},
+{
+"lon": 101.7036039,
+"lat": 3.1317607,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Bukit Petaling",
+"osm": "https://www.openstreetmap.org/way/141171495"
+}
+],
+"The Ruai Room, Kuala Lumpur": [],
+"No. 9, Jalan Enggang, Taman Keramat Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Enggang, Taman Keramat Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Enggang, Kuala Lumpur": [
+{
+"lon": 101.7352774,
+"lat": 3.1682343,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Enggang",
+"osm": "https://www.openstreetmap.org/way/612855984"
+},
+{
+"lon": 101.7350398,
+"lat": 3.1681985,
+"class": "highway",
+"type": "primary_link",
+"addresstype": "road",
+"name": "Jalan Enggang",
+"osm": "https://www.openstreetmap.org/way/506730921"
+}
+],
+"Mira Cake House (Kuala Lumpur), Kuala Lumpur": [],
+"38G, Jalan 28/70A, Desa Sri Hartamas Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6489028,
+"lat": 3.1627749,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan 28/70A",
+"osm": "https://www.openstreetmap.org/way/106946582"
+}
+],
+"Savor Restaurant, Kuala Lumpur": [],
+"27-1, Jalan Raja Muda Musa, Kampung Baru Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7083237,
+"lat": 3.1640788,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Raja Muda Musa",
+"osm": "https://www.openstreetmap.org/way/512608698"
+},
+{
+"lon": 101.7041461,
+"lat": 3.1622786,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Raja Muda Musa",
+"osm": "https://www.openstreetmap.org/way/24405060"
+}
+],
+"Putu Piring Klasik, Kuala Lumpur": [],
+"51 Jalan Telawi 3, Bangsar Baru Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6708858,
+"lat": 3.1308048,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/805243984"
+},
+{
+"lon": 101.6709679,
+"lat": 3.1307986,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Mercat Barcelona",
+"osm": "https://www.openstreetmap.org/node/7531256276"
+}
+],
+"Heritage Food, Kuala Lumpur": [
+{
+"lon": 101.6967648,
+"lat": 3.1438506,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Drury Heritage",
+"osm": "https://www.openstreetmap.org/node/13933727189"
+},
+{
+"lon": 101.7118481,
+"lat": 3.1460691,
+"class": "amenity",
+"type": "fast_food",
+"addresstype": "amenity",
+"name": "Heritage Journey",
+"osm": "https://www.openstreetmap.org/node/6052536287"
+},
+{
+"lon": 101.6531936,
+"lat": 3.1490646,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "The Heritage",
+"osm": "https://www.openstreetmap.org/node/7513290691"
+}
+],
+"8 Jalan Seri Rejang 5, Taman Sri Rampai Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Seri Rejang 5, Taman Sri Rampai Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Seri Rejang 5, Kuala Lumpur": [
+{
+"lon": 101.726022,
+"lat": 3.1947302,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Seri Rejang 5",
+"osm": "https://www.openstreetmap.org/way/506838370"
+}
+],
+"Nasi Lemak Saleha, Kuala Lumpur": [],
+"Jalan Metro Wangsa, Wangsa Maju, Kuala Lumpur": [
+{
+"lon": 101.736867,
+"lat": 3.2042868,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Metro Wangsa",
+"osm": "https://www.openstreetmap.org/way/26765174"
+},
+{
+"lon": 101.7365072,
+"lat": 3.2039468,
+"class": "highway",
+"type": "service",
+"addresstype": "road",
+"name": "Jalan Metro Wangsa",
+"osm": "https://www.openstreetmap.org/way/606944534"
+},
+{
+"lon": 101.7355342,
+"lat": 3.2055537,
+"class": "highway",
+"type": "service",
+"addresstype": "road",
+"name": "Jalan Metro Wangsa",
+"osm": "https://www.openstreetmap.org/way/1395841528"
+}
+],
+"Kak Eita Sup Ekor Steamboat, Kuala Lumpur": [],
+"Jalan 2/83A, Bangsar, Kuala Lumpur": [
+{
+"lon": 101.6662016,
+"lat": 3.1168666,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan 2/83A",
+"osm": "https://www.openstreetmap.org/way/278144798"
+},
+{
+"lon": 101.668146,
+"lat": 3.1162305,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan 2/83A",
+"osm": "https://www.openstreetmap.org/way/243251447"
+}
+],
+"Pak Abu Sup Ekor, Kuala Lumpur": [],
+"231 Jalan Pudu Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7101961,
+"lat": 3.1373124,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1564629701"
+}
+],
+"Kedai Kopi Hock Seng Hin, Kuala Lumpur": [],
+"G-05-01, Steppes, No. 32 Jalan Kiara 3, Mont Kiara, Kuala Lumpur": [],
+"Steppes, No. 32 Jalan Kiara 3, Mont Kiara, Kuala Lumpur": [],
+"Jalan Kiara 3, Kuala Lumpur": [
+{
+"lon": 101.6483596,
+"lat": 3.1652839,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Kiara 3",
+"osm": "https://www.openstreetmap.org/way/1158094696"
+},
+{
+"lon": 101.6483235,
+"lat": 3.1651657,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Kiara 3",
+"osm": "https://www.openstreetmap.org/way/781010970"
+},
+{
+"lon": 101.6556019,
+"lat": 3.1836889,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Segambut Dalam",
+"osm": "https://www.openstreetmap.org/way/1266694329"
+}
+],
+"Teochew House (Mont Kiara), Kuala Lumpur": [],
+"Ground Floor, Wisma Miramas, Jalan 2/109E, Taman Desa, Kuala Lumpur": [],
+"Jalan 2/109E, Kuala Lumpur": [
+{
+"lon": 101.677798,
+"lat": 3.0977013,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan 2/109E",
+"osm": "https://www.openstreetmap.org/way/171175043"
+}
+],
+"Pang's Kitchen, Kuala Lumpur": [
+{
+"lon": 101.6780241,
+"lat": 3.0977296,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Pang's Kitchen",
+"osm": "https://www.openstreetmap.org/node/4707064711"
+}
+],
+"6 Jalan Brunei, Pudu Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7133202,
+"lat": 3.1388292,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Brunei",
+"osm": "https://www.openstreetmap.org/way/1116161236"
+},
+{
+"lon": 101.7138783,
+"lat": 3.139574,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Brunei",
+"osm": "https://www.openstreetmap.org/way/170067208"
+},
+{
+"lon": 101.7116149,
+"lat": 3.1371815,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Brunei",
+"osm": "https://www.openstreetmap.org/way/160196687"
+}
+],
+"Restaurant Teochew Lao Er, Kuala Lumpur": [
+{
+"lon": 101.7130733,
+"lat": 3.1387575,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Restaurant Teochew Lao Er",
+"osm": "https://www.openstreetmap.org/node/12649851601"
+}
+],
+"446 Jalan Sayur, off Jalan Pudu Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Sayur, off Jalan Pudu Kuala Lumpur, Kuala Lumpur": [],
+"Chun Kee (Wai Sek Kai), Kuala Lumpur": [],
+"28 Jalan Hujan Emas 4, Overseas Union Garden, Kuala Lumpur": [
+{
+"lon": 101.6720529,
+"lat": 3.0742327,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Hujan Emas 4",
+"osm": "https://www.openstreetmap.org/way/1230524050"
+},
+{
+"lon": 101.6764437,
+"lat": 3.0774274,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Hujan Emas 4",
+"osm": "https://www.openstreetmap.org/way/206648475"
+},
+{
+"lon": 101.6708216,
+"lat": 3.0740431,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Hujan Emas 4",
+"osm": "https://www.openstreetmap.org/way/1154177498"
+}
+],
+"Restoran Lucky OUG, Kuala Lumpur": [
+{
+"lon": 101.6720982,
+"lat": 3.0743917,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "OUG Lucky",
+"osm": "https://www.openstreetmap.org/node/3046728845"
+}
+],
+"59 Jalan Yew, Pudu, Kuala Lumpur": [
+{
+"lon": 101.7162985,
+"lat": 3.1327391,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Restoran Heun Kee Claypot Chicken Rice",
+"osm": "https://www.openstreetmap.org/node/6099308592"
+}
+],
+"Heun Kee Claypot Chicken Rice, Kuala Lumpur": [],
+"46 Jalan Berhala, Kuala Lumpur": [
+{
+"lon": 101.6877164,
+"lat": 3.1282845,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Berhala",
+"osm": "https://www.openstreetmap.org/way/39899065"
+}
+],
+"Hyderabad Biryani House, Kuala Lumpur": [],
+"Alley off Jalan Scott, Brickfields, Kuala Lumpur": [],
+"Lawanya Food Corner, Kuala Lumpur": [
+{
+"lon": 101.6913487,
+"lat": 3.1356267,
+"class": "amenity",
+"type": "fast_food",
+"addresstype": "amenity",
+"name": "Lawanya Food Corner",
+"osm": "https://www.openstreetmap.org/node/12603874229"
+}
+],
+"Tun Sambanthan Complex, Brickfields, Kuala Lumpur": [
+{
+"lon": 101.6825874,
+"lat": 3.1269398,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "Kompleks Tun Sambanthan",
+"osm": "https://www.openstreetmap.org/way/468013882"
+}
+],
+"Seni Sattisoru, Kuala Lumpur": [],
+"Jalan San Peng, Pudu, Kuala Lumpur": [
+{
+"lon": 101.7097058,
+"lat": 3.1341208,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan San Peng",
+"osm": "https://www.openstreetmap.org/way/771709525"
+},
+{
+"lon": 101.7075147,
+"lat": 3.1342295,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan San Peng",
+"osm": "https://www.openstreetmap.org/way/771927644"
+}
+],
+"Tiger Jit Singh Capati, Kuala Lumpur": [],
+"11 Jalan Tun H.S. Lee, City Centre, Kuala Lumpur": [],
+"Jalan Tun H.S. Lee, City Centre, Kuala Lumpur": [],
+"Jalan Tun H.S. Lee, Kuala Lumpur": [
+{
+"lon": 101.6966023,
+"lat": 3.1402202,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Tun H.S. Lee",
+"osm": "https://www.openstreetmap.org/way/625745501"
+},
+{
+"lon": 101.6972131,
+"lat": 3.1479503,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Tun H.S. Lee",
+"osm": "https://www.openstreetmap.org/way/772212490"
+},
+{
+"lon": 101.6966459,
+"lat": 3.1447473,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Tun H.S. Lee",
+"osm": "https://www.openstreetmap.org/way/771782259"
+}
+],
+"Santa's Chapati House, Kuala Lumpur": [],
+"56 Jalan 1/149D, Bandar Baru Sri Petaling, Kuala Lumpur": [],
+"Jalan 1/149D, Bandar Baru Sri Petaling, Kuala Lumpur": [],
+"Jalan 1/149D, Kuala Lumpur": [
+{
+"lon": 101.6870632,
+"lat": 3.0671147,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan 1/149D",
+"osm": "https://www.openstreetmap.org/way/779709774"
+}
+],
+"Restoran Aliff, Kuala Lumpur": [],
+"2 Lorong Ara Kiri 3, Lucky Garden, Bangsar Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6688521,
+"lat": 3.1278884,
+"class": "highway",
+"type": "service",
+"addresstype": "road",
+"name": "Lorong Ara Kiri 3",
+"osm": "https://www.openstreetmap.org/way/52861930"
+}
+],
+"Anuar's Fish Head Curry, Kuala Lumpur": [],
+"Stall No. 1, Jalan Pudu Ulu, Taman Kobena, Cheras, Kuala Lumpur": [],
+"Jalan Pudu Ulu, Kuala Lumpur": [
+{
+"lon": 101.731992,
+"lat": 3.1182992,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Pudu Hulu",
+"osm": "https://www.openstreetmap.org/way/169953717"
+},
+{
+"lon": 101.7297287,
+"lat": 3.1207532,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Pudu Hulu",
+"osm": "https://www.openstreetmap.org/way/39922556"
+}
+],
+"Yin Kee Fishball Noodles, Kuala Lumpur": [],
+"47-G Jalan Development, Kepong Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6350393,
+"lat": 3.2113827,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Development",
+"osm": "https://www.openstreetmap.org/way/158401453"
+},
+{
+"lon": 101.6329832,
+"lat": 3.2110534,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Development",
+"osm": "https://www.openstreetmap.org/way/158401480"
+}
+],
+"Restoran Twin Kee Home Made Fish Ball Noodles Soup, Kuala Lumpur": [],
+"36 Jalan 6/38D, Taman Sri Sinar, Segambut Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.653202,
+"lat": 3.1891491,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan 6/38D",
+"osm": "https://www.openstreetmap.org/way/39914940"
+}
+],
+"Hor Poh Cuisine, Kuala Lumpur": [],
+"50 Jalan Padang Belia, Brickfields Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6906715,
+"lat": 3.1339617,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Yarl",
+"osm": "https://www.openstreetmap.org/node/2649069916"
+}
+],
+"Restoran Yarl, Kuala Lumpur": [
+{
+"lon": 101.6295597,
+"lat": 3.1408096,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Restoran Yarl",
+"osm": "https://www.openstreetmap.org/way/794700069"
+}
+],
+"20 Jalan Raja Muda Musa, Kampung Baru Kuala Lumpur (inside Uncle D Seafood & Grill), Kuala Lumpur": [],
+"Jalan Raja Muda Musa, Kampung Baru Kuala Lumpur (inside Uncle D Seafood & Grill), Kuala Lumpur": [],
+"Jalan Raja Muda Musa, Kuala Lumpur": [
+{
+"lon": 101.7083237,
+"lat": 3.1640788,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Raja Muda Musa",
+"osm": "https://www.openstreetmap.org/way/512608698"
+},
+{
+"lon": 101.7041461,
+"lat": 3.1622786,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Raja Muda Musa",
+"osm": "https://www.openstreetmap.org/way/24405060"
+}
+],
+"Alfiyah Lontong Jawa Asli, Kuala Lumpur": [],
+"196 Jalan Tun Sambanthan, Brickfields Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6821031,
+"lat": 3.1249932,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Tun Sambanthan",
+"osm": "https://www.openstreetmap.org/way/778382782"
+}
+],
+"Saravana Bhavan (Brickfields), Kuala Lumpur": [],
+"Lot 432-433 & OS401, Suria KLCC Kuala Lumpur, Kuala Lumpur": [],
+"Cili Kampung (Suria KLCC), Kuala Lumpur": [],
+"Gerai 13, Lorong Ara Kiri 3, Lucky Garden, Bangsar Kuala Lumpur, Kuala Lumpur": [],
+"Lorong Ara Kiri 3, Kuala Lumpur": [
+{
+"lon": 101.6688521,
+"lat": 3.1278884,
+"class": "highway",
+"type": "service",
+"addresstype": "road",
+"name": "Lorong Ara Kiri 3",
+"osm": "https://www.openstreetmap.org/way/52861930"
+}
+],
+"Yusuf Tomyam, Kuala Lumpur": [],
+"92 Jalan Peel, Maluri Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7230956,
+"lat": 3.1307051,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Peel",
+"osm": "https://www.openstreetmap.org/way/1158651633"
+}
+],
+"Nasi Lemak Peel Road, Kuala Lumpur": [
+{
+"lon": 101.7228995,
+"lat": 3.1310575,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Nasi Lemak Peel Road",
+"osm": "https://www.openstreetmap.org/node/10027552755"
+}
+],
+"Jalan Raja Chulan Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7098313,
+"lat": 3.1494034,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Waldorf Astoria Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/way/659620085"
+},
+{
+"lon": 101.7151792,
+"lat": 3.148547,
+"class": "building",
+"type": "hotel",
+"addresstype": "building",
+"name": "Pavilion Hotel Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/way/585002739"
+},
+{
+"lon": 101.6991582,
+"lat": 3.1482072,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "lyf Chinatown Kuala Lumpur",
+"osm": "https://www.openstreetmap.org/way/1273851798"
+}
+],
+"Banglo 289, Kuala Lumpur": [
+{
+"lon": 101.6942573,
+"lat": 3.1476869,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Banglo 289",
+"osm": "https://www.openstreetmap.org/node/13879118473"
+},
+{
+"lon": 101.7078008,
+"lat": 3.1502218,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Banglo 289",
+"osm": "https://www.openstreetmap.org/node/12852877781"
+}
+],
+"PPR Seri Alam, off Jalan Istana, Sungai Besi Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Istana, Kuala Lumpur": [
+{
+"lon": 101.7019799,
+"lat": 3.1303542,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "Jalan Istana",
+"osm": "https://www.openstreetmap.org/way/52322076"
+},
+{
+"lon": 101.7033571,
+"lat": 3.1243962,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "Jalan Istana",
+"osm": "https://www.openstreetmap.org/way/1435658457"
+},
+{
+"lon": 101.695293,
+"lat": 3.1351889,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "Jalan Istana",
+"osm": "https://www.openstreetmap.org/way/779954831"
+}
+],
+"Sup Tulang Janda Baik, Kuala Lumpur": [],
+"69 Jalan Thambipillay, Brickfields, Kuala Lumpur": [
+{
+"lon": 101.6872202,
+"lat": 3.1316571,
+"class": "building",
+"type": "retail",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1324143315"
+},
+{
+"lon": 101.6873731,
+"lat": 3.1316528,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Alaxis",
+"osm": "https://www.openstreetmap.org/node/5045712424"
+},
+{
+"lon": 101.6872961,
+"lat": 3.131575,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "MTR 1924",
+"osm": "https://www.openstreetmap.org/node/6150936816"
+}
+],
+"MTR 1924, Kuala Lumpur": [
+{
+"lon": 101.6872961,
+"lat": 3.131575,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "MTR 1924",
+"osm": "https://www.openstreetmap.org/node/6150936816"
+}
+],
+"259-G Jalan Tun Sambanthan, Brickfields Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6821031,
+"lat": 3.1249932,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Tun Sambanthan",
+"osm": "https://www.openstreetmap.org/way/778382782"
+}
+],
+"Restoran Chat Masala, Kuala Lumpur": [
+{
+"lon": 101.6834589,
+"lat": 3.1282035,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Restoran Chat Masala",
+"osm": "https://www.openstreetmap.org/node/1888017936"
+}
+],
+"Sentral Suites, 248 Jalan Tun Sambanthan, Brickfields, Kuala Lumpur": [
+{
+"lon": 101.6899595,
+"lat": 3.1303516,
+"class": "tourism",
+"type": "hotel",
+"addresstype": "tourism",
+"name": "Upper Hotel Suites Kl Sentral",
+"osm": "https://www.openstreetmap.org/node/13041737302"
+}
+],
+"Erode Amman Mess, Kuala Lumpur": [],
+"Gerai No. 13, Medan Selera Jalan Raja Muda Abdul Aziz, Kampung Baru, Kuala Lumpur": [],
+"Jalan Raja Muda Abdul Aziz, Kuala Lumpur": [
+{
+"lon": 101.7025537,
+"lat": 3.1679704,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Raja Muda Abdul Aziz",
+"osm": "https://www.openstreetmap.org/way/933317695"
+},
+{
+"lon": 101.7070284,
+"lat": 3.1679475,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Raja Muda Abdul Aziz",
+"osm": "https://www.openstreetmap.org/way/1245168239"
+},
+{
+"lon": 101.7107386,
+"lat": 3.1678731,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Raja Muda Abdul Aziz",
+"osm": "https://www.openstreetmap.org/way/1161244207"
+}
+],
+"Nasi Lemak Motor, Kuala Lumpur": [],
+"15 Jalan Raja Abdullah (opposite Wisma RKT), Kuala Lumpur": [],
+"Jalan Raja Abdullah (opposite Wisma RKT), Kuala Lumpur": [],
+"Jalan Raja Abdullah, Kuala Lumpur": [
+{
+"lon": 101.7025453,
+"lat": 3.1613254,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Raja Abdullah",
+"osm": "https://www.openstreetmap.org/way/777761220"
+},
+{
+"lon": 101.7019886,
+"lat": 3.1596316,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Raja Abdullah",
+"osm": "https://www.openstreetmap.org/way/900774380"
+}
+],
+"RA Nasi Lemak, Kuala Lumpur": [],
+"11 Jalan Ampang Ulu 3, Kampung Berembang, Kuala Lumpur": [],
+"Jalan Ampang Ulu 3, Kampung Berembang, Kuala Lumpur": [],
+"Jalan Ampang Ulu 3, Kuala Lumpur": [
+{
+"lon": 101.7470264,
+"lat": 3.1610405,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Ampang Ulu 3",
+"osm": "https://www.openstreetmap.org/way/706805622"
+}
+],
+"Serambi Melayu, Kuala Lumpur": [],
+"Lorong Ara Kiri 3 hawker centre, Lucky Garden, Bangsar Kuala Lumpur, Kuala Lumpur": [],
+"Lorong Ara Kiri 3 hawker centre, Kuala Lumpur": [],
+"Sup Kambing Maidin, Kuala Lumpur": [],
+"150 Jalan Petaling, City Centre Kuala Lumpur, Kuala Lumpur": [],
+"Merchant's Lane, Kuala Lumpur": [
+{
+"lon": 101.6980959,
+"lat": 3.1410448,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "Merchant's Lane",
+"osm": "https://www.openstreetmap.org/node/4437315492"
+}
+],
+"19G Jalan Tun H S Lee, City Centre Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Tun H S Lee, City Centre Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Tun H S Lee, Kuala Lumpur": [
+{
+"lon": 101.6964531,
+"lat": 3.1425477,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Tun H.S. Lee",
+"osm": "https://www.openstreetmap.org/way/771726075"
+},
+{
+"lon": 101.6966134,
+"lat": 3.1434428,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Tun H.S. Lee",
+"osm": "https://www.openstreetmap.org/way/771782258"
+}
+],
+"Jamboo, Kuala Lumpur": [
+{
+"lon": 101.6979719,
+"lat": 3.1490357,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "Jamboo",
+"osm": "https://www.openstreetmap.org/node/10216303624"
+}
+],
+"14 Jalan Telawi 5, Bangsar Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.671079,
+"lat": 3.1330581,
+"class": "building",
+"type": "commercial",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/896791684"
+},
+{
+"lon": 101.671077,
+"lat": 3.1329613,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "The Alley",
+"osm": "https://www.openstreetmap.org/node/8336043375"
+}
+],
+"Tsuka, Kuala Lumpur": [],
+"Jalan Alor, Bukit Bintang, Kuala Lumpur": [
+{
+"lon": 101.7084901,
+"lat": 3.1455473,
+"class": "amenity",
+"type": "marketplace",
+"addresstype": "amenity",
+"name": "Jalan Alor",
+"osm": "https://www.openstreetmap.org/way/471992046"
+},
+{
+"lon": 101.7086474,
+"lat": 3.1456634,
+"class": "highway",
+"type": "living_street",
+"addresstype": "living_street",
+"name": "Jalan Alor",
+"osm": "https://www.openstreetmap.org/way/182295691"
+},
+{
+"lon": 101.7078319,
+"lat": 3.1445741,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Alor",
+"osm": "https://www.openstreetmap.org/way/730058972"
+}
+],
+"Jalan Alor Yao Char Kuey, Kuala Lumpur": [],
+"21 Jalan Scott, Brickfields Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6919535,
+"lat": 3.1351687,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1358970834"
+},
+{
+"lon": 101.6920512,
+"lat": 3.1352548,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Restoran Shrinivasa Bhavan",
+"osm": "https://www.openstreetmap.org/node/12603874228"
+}
+],
+"Srinivasa Sweets, Kuala Lumpur": [],
+"Jalan Medan Setia 1, Damansara Heights, Kuala Lumpur": [
+{
+"lon": 101.65286,
+"lat": 3.1503061,
+"class": "highway",
+"type": "unclassified",
+"addresstype": "unclassified",
+"name": "Jalan Medan Setia 1",
+"osm": "https://www.openstreetmap.org/way/764321275"
+},
+{
+"lon": 101.6522999,
+"lat": 3.1486801,
+"class": "highway",
+"type": "service",
+"addresstype": "road",
+"name": "Jalan Medan Setia 1",
+"osm": "https://www.openstreetmap.org/way/1001613258"
+}
+],
+"Kuih Lovers (Damansara Heights), Kuala Lumpur": [],
+"Suria KLCC Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7123797,
+"lat": 3.1573751,
+"class": "shop",
+"type": "mall",
+"addresstype": "shop",
+"name": "Suria KLCC",
+"osm": "https://www.openstreetmap.org/way/23034336"
+},
+{
+"lon": 101.7121307,
+"lat": 3.1567898,
+"class": "shop",
+"type": "supermarket",
+"addresstype": "shop",
+"name": "Cold Storage KLCC",
+"osm": "https://www.openstreetmap.org/node/6180009244"
+},
+{
+"lon": 101.7121906,
+"lat": 3.1579083,
+"class": "amenity",
+"type": "ice_cream",
+"addresstype": "amenity",
+"name": "Inside Scoop",
+"osm": "https://www.openstreetmap.org/node/10224771982"
+}
+],
+"Bangsar Village II, Kuala Lumpur": []
 }

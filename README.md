@@ -56,6 +56,7 @@ Unzip, run `node serve.mjs` inside the folder, open http://localhost:4173 (Node 
 | `npm run data:what-to-eat` | Hôm nay ăn gì? attribute completeness → `docs/WHAT_TO_EAT_REPORT.md` |
 | `npm run data:food-coverage` | Food coverage (0 / 1–4 / 5+ venues per dish, reconciled) → `docs/food-coverage.json`, `docs/FOOD_COVERAGE.md` |
 | `npm run data:pilot-brief` | S6-02 research brief + fill-in sheet for the pilot gate, from the current data → `research-exchange/briefs/S6-02-PILOT.md` + `.csv` (run `npm run data:pilot` first) |
+| `npm run data:countries` | Thailand / Malaysia: researched catalogue (`data/source/countries/<cc>-catalogue.json`) → venues + links from every `bkk-/kl-venues*.research.json` batch → publishes only dishes with a sourced venue (D192); writes `research-exchange/briefs/<CC>-DISHES-AWAITING-PLACES.md` |
 | `npm run data:pilot-sheet -- <filled.csv>` | Filled pilot sheet → enrichment batch in `research-exchange/inbox/` (pins, Maps links, hours, prices; nothing guessed), then `npm run intake` |
 | `npm run hub:snapshot` | Public project status for FIRSTLAB Agent Hub → `public/hub/snapshot.json` (also runs before every build; served at `/hub/snapshot.json`; schema `/2`: each module's `status` is its release state — live / pilot / planned / coming-soon, the same as the app, D116) |
 | `npm run data:maps-share-list` | Venues whose Google Maps search link may open a list or another branch → `research-exchange/briefs/MAPS-SHARE-LINKS.md` / `.csv` (paste exact Share links) |

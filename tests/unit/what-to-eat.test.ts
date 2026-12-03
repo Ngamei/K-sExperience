@@ -90,7 +90,8 @@ describe("Hôm nay ăn gì? — PO scenarios on the real dataset", () => {
   });
 
   it("zero results are explained: which filters restrict, and how many dishes each would give", () => {
-    const filters = f({ meal: "lunch", strictMeal: true, diet: ["vegan", "no-pork"], service: "dine-in" });
+    // D192: xôi ngũ sắc (vegan, lunch) now has an HCMC place, so exclude it to keep this a zero-result case
+    const filters = f({ meal: "lunch", strictMeal: true, diet: ["vegan", "no-pork"], service: "dine-in", excludeIngredients: "xôi" });
     expect(recommend(data.dishes, filters, mk()).eligible).toBe(0);
     const why = explainEmpty(data.dishes, filters, mk());
     expect(why.map((b) => b.id)).toEqual(expect.arrayContaining(["meal", "diet:vegan", "diet:no-pork", "place"]));

@@ -1,0 +1,587 @@
+{
+  "batchId": "CC-BKK-006",
+  "city": "Bangkok",
+  "researchedOn": "2026-12-03",
+  "method": "Web research round 2 (CC-BKK-006, CC-BKK-007, CC-BKK-008, CC-BKK-009): search-result excerpts from Michelin, Time Out, press and listings naming the dish at the venue (food sites could not be opened from the research environment; evidence marked 'Per search excerpt'). Reviewed by Claude Code: duplicates merged; rotating tasting-menu, seasonal, pre-2019 unconfirmed and mismatched links removed.",
+  "venues": [
+    {
+      "name": "Si Morakot",
+      "nameLocal": "ข้าวหมูแดงสีมรกต",
+      "address": "80-82 Soi Sukon 1, Talat Noi, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.eatingthaifood.com/restaurants/khao-moo-daeng-si-morakot/",
+        "https://www.timeout.com/bangkok/restaurants/si-morakot",
+        "https://coconuts.co/bangkok/food-drink/master-moo-dang-moo-grob-hidden-hua-lamphong",
+        "https://guide.michelin.com/en/article/features/where-to-eat-the-best-moo-krob-crispy-pork-in-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "khao-moo-daeng",
+          "evidence": "Per search excerpt: EatingThaiFood page titled 'Khao Moo Daeng Si Morakot (ข้าวหมูแดงสีมรกต)' gives the address 80-82 Soi Sukon 1 near Hua Lamphong MRT; Coconuts says the khao moo daeng (bbq pork, pork belly, Chinese sausage and sauce) is made in-house and the restaurant opened on Soi Sukon 1 in 1977. Opening hours differ between sources, so omitted.",
+          "url": "https://www.eatingthaifood.com/restaurants/khao-moo-daeng-si-morakot/"
+        },
+        {
+          "item": "khao-mu-krop",
+          "evidence": "Per search excerpt: MICHELIN Guide moo krob (crispy pork) feature (25 Sep 2018) lists Si Morakot at 80-82 Soi Sukorn 1, Mitrapab Thai-Cheen Rd, Talad Noi, Sampantawong; Coconuts says its signature plate Khao Moo Daeng Moo Grob is rice with BBQ pork, crispy pork and Chinese sausage in gravy, on Soi Sukon 1 since 1977. Current operating status not confirmed by a 2025-26 source.",
+          "url": "https://guide.michelin.com/en/article/features/where-to-eat-the-best-moo-krob-crispy-pork-in-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Kub Kao' Kub Pla (Central World)",
+      "address": "999/9 Level 3, A303, CentralWorld, Rama I Rd, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.timeout.com/bangkok/things-to-do/kub-kao-kub-pla-central-world"
+      ],
+      "offerings": [
+        {
+          "item": "khai-luk-khoei",
+          "evidence": "Per search excerpt: Time Out Bangkok says Thailand's inventive take on familiar flavours shines in its kai look koey (son-in-law eggs), and gives the address 999/9 Level 3, A303, Rama I Rd, Pathum Wan, Bangkok 10330.",
+          "url": "https://www.timeout.com/bangkok/things-to-do/kub-kao-kub-pla-central-world"
+        }
+      ]
+    },
+    {
+      "name": "55 Pochana",
+      "nameLocal": "ห้าสิบห้าโภชนา",
+      "address": "1093 Sukhumvit Rd (mouth of Soi Thong Lo), Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "eatery",
+      "sources": [
+        "https://timeout.com/bangkok/restaurants/55-phochana",
+        "https://www.timeout.com/bangkok/restaurants/55-pochana",
+        "https://www.eatingthaifood.com/55-pochana-dangerously-tasty-thai-chinese-food",
+        "https://www.timeout.com/bangkok/restaurants/55-phochana"
+      ],
+      "offerings": [
+        {
+          "item": "khao-tom-kui",
+          "evidence": "Per search excerpt: Time Out Bangkok describes 55 Phochana as a pocket-friendly khao tom parlour in Thonglor serving Thai-Chinese khao tom with side dishes such as raw shrimp in fish sauce and fried cowslip with eggs; a late-night operation. Street number varies by source (1087-1093 Sukhumvit Rd), all at the mouth of Soi Thong Lo.",
+          "url": "https://timeout.com/bangkok/restaurants/55-phochana"
+        },
+        {
+          "item": "kung-chae-nam-pla",
+          "evidence": "Per search excerpt: Time Out lists its signature dish as khung chae num pla, raw shrimp served with fish sauce and spicy condiments (Thonglor, late-night Thai-Chinese spot).",
+          "url": "https://www.timeout.com/bangkok/restaurants/55-phochana"
+        }
+      ]
+    },
+    {
+      "name": "Mae Udom",
+      "address": "66 Dinso Rd, Bowon Niwet, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/mae-udom"
+      ],
+      "offerings": [
+        {
+          "item": "thong-yip",
+          "evidence": "Per search excerpt: Time Out Bangkok lists Mae Udom at 66 Dinso Rd, Phra Nakhon, and names its classic golden treats thong yip, thong yod, foi thong, med kanoon and tong ek.",
+          "url": "https://www.timeout.com/bangkok/restaurants/mae-udom"
+        }
+      ]
+    },
+    {
+      "name": "Sweettime (Chinatown)",
+      "address": "436 Yaowarat Rd, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://timeout.com/bangkok/restaurants/sweettime-chinatown"
+      ],
+      "offerings": [
+        {
+          "item": "chaokuai",
+          "evidence": "Per search excerpt: Time Out Bangkok lists Sweettime at 436 Yaowarat Road, Samphanthawong (evening hours), serving glutinous rice balls, grass jelly and sago cantaloupe with coconut and milk.",
+          "url": "https://timeout.com/bangkok/restaurants/sweettime-chinatown"
+        }
+      ]
+    },
+    {
+      "name": "Ba Hao Tian Mi",
+      "address": "8 Phadung Dao Rd, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.phuket101.net/bangkok/ba-hao-tian-mi/"
+      ],
+      "offerings": [
+        {
+          "item": "chaokuai",
+          "evidence": "Per search excerpt: Phuket101 describes Ba Hao Tian Mi as a Chinese dessert shop in Chinatown offering Chinese-inspired desserts such as taro balls and grass jelly, at 8 Phadung Dao Rd, Samphanthawong.",
+          "url": "https://www.phuket101.net/bangkok/ba-hao-tian-mi/"
+        }
+      ]
+    },
+    {
+      "name": "Jeng Noodle",
+      "address": "30 Soi Samsen 4, Ban Phan Thom, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "eatery",
+      "sources": [
+        "https://thethaiger.com/guides/best-of/food/best-bites/must-visit-cashew-chicken-restaurants-in-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "kai-pad-med-mamuang",
+          "evidence": "Per search excerpt: The Thaiger's 'Must-visit cashew chicken restaurants in Bangkok (2024)' lists Jeng Noodle at 30 Samsen 4 Alley, Ban Phan Thom, Phra Nakhon, Bangkok 10200, and says cashew chicken is one of the dishes it is known for.",
+          "url": "https://thethaiger.com/guides/best-of/food/best-bites/must-visit-cashew-chicken-restaurants-in-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Mit Ko Yuan",
+      "address": "Dinso Rd, opposite Bangkok City Hall (near the Giant Swing), Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "restaurant",
+      "sources": [
+        "https://thethaiger.com/guides/best-of/food/best-bites/must-visit-cashew-chicken-restaurants-in-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "kai-pad-med-mamuang",
+          "evidence": "Per search excerpt: The Thaiger's 'Must-visit cashew chicken restaurants in Bangkok (2024)' includes Mit Ko Yuan (186 Dinso Rd, Sao Chingcha, Phra Nakhon, Bangkok 10200). Existing venue reused with its file address.",
+          "url": "https://thethaiger.com/guides/best-of/food/best-bites/must-visit-cashew-chicken-restaurants-in-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Methavalai Sorndaeng",
+      "address": "78/2 Ratchadamnoen Klang Rd, Bowon Niwet, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.chope.co/bangkok-restaurants/restaurant/methavalai-sorndaeng-bkk"
+      ],
+      "offerings": [
+        {
+          "item": "yam-thua-phu",
+          "evidence": "Per search excerpt: Chope restaurant listing for Methavalai Sorndaeng lists a 'Spicy Winged Bean Salad' among its dishes.",
+          "url": "https://www.chope.co/bangkok-restaurants/restaurant/methavalai-sorndaeng-bkk"
+        }
+      ]
+    },
+    {
+      "name": "Lucky's Hungry American Fried Rice",
+      "address": "9/1 Soi Ari 3, Phaya Thai, Bangkok",
+      "district": "Phaya Thai",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/luckys-hungry-american-fried-rice"
+      ],
+      "offerings": [
+        {
+          "item": "khao-pad-american",
+          "evidence": "Per search excerpt: Time Out listing for Lucky's Hungry American Fried Rice (named after the dish), which serves American fried rice, at 9/1 Soi Ari 3, Phaya Thai.",
+          "url": "https://www.timeout.com/bangkok/restaurants/luckys-hungry-american-fried-rice"
+        }
+      ]
+    },
+    {
+      "name": "Rongros",
+      "address": "392/16 Maha Rat Rd, Phra Borom Maha Ratchawang, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "restaurant",
+      "sources": [
+        "https://thethaiger.com/guides/best-of/food/best-bites/must-visit-thai-fish-cake-restaurants-in-bangkok",
+        "https://www.willflyforfood.net/bangkok-food-guide/"
+      ],
+      "offerings": [
+        {
+          "item": "tod-man-pla",
+          "evidence": "Per search excerpt: The Thaiger's 'Must-visit Thai fish cake restaurants in Bangkok (2024)' says Rongros serves tod mun pla (Thai spiced fishcakes); address given as 392 16 Maha Rat Rd, Phra Borom Maha Ratchawang, Phra Nakhon.",
+          "url": "https://thethaiger.com/guides/best-of/food/best-bites/must-visit-thai-fish-cake-restaurants-in-bangkok"
+        },
+        {
+          "item": "thot-man-pla",
+          "evidence": "Per search excerpt: food guide describes Rongros's tod mun pla made with clown featherback fish, topped with crispy fried basil and served with a peanut dipping sauce; address given as 392 16 Maha Rat Rd, Phra Nakhon.",
+          "url": "https://www.willflyforfood.net/bangkok-food-guide/"
+        }
+      ]
+    },
+    {
+      "name": "Jae Wan",
+      "address": "1700 Banthat Thong Rd, Wang Mai, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.phuket101.net/bangkok/jae-wan/"
+      ],
+      "offerings": [
+        {
+          "item": "bua-loy",
+          "evidence": "Per search excerpt: 'Soy Milk and Bua Loy Desserts on Banthat Thong Road' — traditional Thai-Chinese dessert shop at 1700 Banthat Thong Road serving soy milk, tao huay, tao tueng and bua loy in ginger syrup; its bua loy Ovaltine volcano is the standout.",
+          "url": "https://www.phuket101.net/bangkok/jae-wan/"
+        }
+      ]
+    },
+    {
+      "name": "Kao Pee Nong (Or Tor Kor Market)",
+      "nameLocal": "ขนมไทยเก้าพี่น้อง",
+      "address": "Or Tor Kor Market, Kamphaeng Phet Rd, Lat Yao, Chatuchak, Bangkok",
+      "district": "Chatuchak",
+      "venueType": "market-stall",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/Khao-Pee-Nong"
+      ],
+      "offerings": [
+        {
+          "item": "khanom-tako",
+          "evidence": "Per search excerpt: Time Out says Kao Pee Nong's tako (Thai pudding with coconut cream topping) is a bestseller; main branch at Or Tor Kor market, Kamphaeng Phet Road, Lat Yao, Chatuchak (seven Bangkok branches).",
+          "url": "https://www.timeout.com/bangkok/restaurants/Khao-Pee-Nong"
+        }
+      ]
+    },
+    {
+      "name": "Lookshin Anamai",
+      "nameLocal": "ร้านลูกชิ้นอนามัย",
+      "address": "3 Soi Soonwichai 7, Phetchaburi Tat Mai Rd (Phetchaburi 47 Yaek 9), Bang Kapi, Huai Khwang, Bangkok 10320",
+      "district": "Huai Khwang",
+      "venueType": "eatery",
+      "sources": [
+        "https://eatingthaifood.com/thai-tendon-meatballs",
+        "https://www.misstamchiak.com/beef-balls-bangkok-hospital/"
+      ],
+      "offerings": [
+        {
+          "item": "luk-chin-ping",
+          "evidence": "Per search excerpt: 'Next Level Thai Tendon Meatballs at Bangkok Hospital (ร้านลูกชิ้นอนามัย)' praises its grilled tendon meatballs, roasted over high fire; address 3 Soi Soonwichai 7, Petchaburi 47 Yaek 9, Bang Kapi, Huai Kwang, Bangkok 10320.",
+          "url": "https://eatingthaifood.com/thai-tendon-meatballs"
+        }
+      ]
+    },
+    {
+      "name": "Jay Fai",
+      "address": "327 Maha Chai Rd, Samran Rat, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.frommers.com/destinations/bangkok/restaurants/jay-fai"
+      ],
+      "offerings": [
+        {
+          "item": "pad-kee-mao",
+          "evidence": "Per search excerpt: Frommers' Jay Fai entry describes the pat kee mow (drunkard's noodles) as one of her signature dishes.",
+          "url": "https://www.frommers.com/destinations/bangkok/restaurants/jay-fai"
+        }
+      ]
+    },
+    {
+      "name": "Hia Wan Khao Tom Pla",
+      "address": "816 Chan Rd, Thung Wat Don, Sathon, Bangkok 10120",
+      "district": "Sathon",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.viamichelin.fr/cartes-plans/restaurants/poi/bangkok-10120-12r3e55c5",
+        "https://joinpearl.co/restaurants/bangkok/hia-wan-khao-tom-pla"
+      ],
+      "offerings": [
+        {
+          "item": "khao-tom",
+          "evidence": "Per search excerpt: ViaMichelin lists Hia Wan Khao Tom Pla (khao tom pla = fish rice soup) at 816 Chan Road, Thung Wat Don, Sathon with a Bib Gourmand tag; Klook notes the Bib Gourmand for its fresh seafood.",
+          "url": "https://www.viamichelin.fr/cartes-plans/restaurants/poi/bangkok-10120-12r3e55c5"
+        }
+      ]
+    },
+    {
+      "name": "Prachak Roasted Duck",
+      "nameLocal": "ประจักษ์เป็ดย่าง",
+      "address": "1415 Charoen Krung Rd, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "eatery",
+      "sources": [
+        "https://timeout.com/bangkok/restaurants/prachak-roasted-duck",
+        "https://www.eatingthaifood.com/restaurants/prachak-pet-yang-duck-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "khao-na-ped",
+          "evidence": "Per search excerpt: Prachak (ร้านประจักษ์เป็ดย่าง), 1415 Charoen Krung Road, has served Cantonese-style roast duck since 1909; known for roast duck over rice (khao naa ped).",
+          "url": "https://www.eatingthaifood.com/restaurants/prachak-pet-yang-duck-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Guay Jub Mr. Joe",
+      "address": "86 Soi Chan 44, Wat Phraya Krai, Bang Kho Laem, Bangkok 10120",
+      "district": "Bang Kho Laem",
+      "venueType": "eatery",
+      "sources": [
+        "https://guide.michelin.com/th/en/bangkok/guay-jub-mr-joe/restaurant",
+        "https://guide.michelin.com/en/article/features/where-to-eat-the-best-moo-krob-crispy-pork-in-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "mu-krop",
+          "evidence": "Per search excerpt: Michelin's moo krob (crispy pork) article describes Bib Gourmand recipient Guay Jab Mr Joe as part of the old guard of moo krob; Michelin page gives 86 Soi Chan 44, Wat Phraya Krai, Bang Kho Laem.",
+          "url": "https://guide.michelin.com/en/article/features/where-to-eat-the-best-moo-krob-crispy-pork-in-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Kluay Kluay (Banana x2)",
+      "address": "Lido Connect, 2nd Floor, Siam Square Soi 2, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/kluay-kluay-banana-x2",
+        "https://news.livedoor.com/article/detail/14774382/"
+      ],
+      "offerings": [
+        {
+          "item": "kluay-khaek",
+          "evidence": "Per search excerpt: Livedoor article headline: fried banana is a must-eat at Bangkok banana specialist 'Kluay Kluay'; Time Out lists Kluay Kluay (Banana x2) at Lido Connect, 2nd floor, Siam Square Soi 2.",
+          "url": "https://news.livedoor.com/article/detail/14774382/"
+        }
+      ]
+    },
+    {
+      "name": "Tub Tim Krob Siam",
+      "address": "188 Soi Kraisi, Phra Nakhon, Bangkok",
+      "district": "Phra Nakhon",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.seasonedtraveller.com/eat-drink/dessert-tour-bangkok/",
+        "https://wanderlog.com/place/details/6458074/tub-tim-krob-siam"
+      ],
+      "offerings": [
+        {
+          "item": "thapthim-krop",
+          "evidence": "Per search excerpt: dessert walking-tour guide lists Tub Tim Krob Siam, a small pink-walled shop in Banglamphu at 188 Soi Kraisi, Phra Nakhon; Wanderlog says its tub tim krob made CNN's 50 best desserts list.",
+          "url": "https://www.seasonedtraveller.com/eat-drink/dessert-tour-bangkok/"
+        }
+      ]
+    },
+    {
+      "name": "Baan Phadthai",
+      "address": "21-23 Charoen Krung Soi 44, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "restaurant",
+      "sources": [
+        "https://sethlui.com/?p=185402"
+      ],
+      "offerings": [
+        {
+          "item": "thapthim-krop",
+          "evidence": "Per search excerpt: Seth Lui says Bib Gourmand Baan Phadthai's signature tubtim krob is also recommended by the Michelin guide.",
+          "url": "https://sethlui.com/?p=185402"
+        }
+      ]
+    },
+    {
+      "name": "Baan Dok Pud",
+      "address": "Soi Lat Phrao 48, Samsen Nok, Huai Khwang, Bangkok",
+      "district": "Huai Khwang",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/baan-dok-pud"
+      ],
+      "offerings": [
+        {
+          "item": "khanom-piak-pun",
+          "evidence": "Per search excerpt: Time Out says the cafe serves dessert plates on khantok with sweets like luk chup, jala mas and khanom piak pun (sweet pandan pudding); listed at Ladprao 48, Samsen Nok, Huai Khwang.",
+          "url": "https://www.timeout.com/bangkok/restaurants/baan-dok-pud"
+        }
+      ]
+    }
+  ],
+  "notFound": [
+    {
+      "item": "moo-ping",
+      "note": "Searched English + Thai (หมูปิ้ง) Michelin/Time Out. Lead: Time Out street-food list praises the moo ping at 'Hea Owen's' (Sathorn) but gives no street address."
+    },
+    {
+      "item": "pad-woon-sen",
+      "note": "Searched Time Out/Michelin + dish name; no excerpt tied a Bangkok venue to pad woon sen with an address."
+    },
+    {
+      "item": "yam-thale",
+      "note": "Searched 'yum talay' Bangkok Time Out/Michelin; no excerpt naming venue + dish + address."
+    },
+    {
+      "item": "tom-jued",
+      "note": "Not searched separately (search budget); no lead."
+    },
+    {
+      "item": "cha-manao",
+      "note": "Searched with grass jelly/Chinatown dessert query; no shop excerpt named cha manao."
+    },
+    {
+      "item": "khanom-chan",
+      "note": "Leads only: Time Out Thai-dessert roundup praises khanom chan at a shop at 95 Chan Rd, Thung Wat Don, Sathon 10120, but the excerpt did not show the shop name (likely 'Wanlamun' per a separate Time Out URL — unconfirmed). 'Kanom Chan Thai Dessert Bar' (5/F Na Banglampoo Hotel, Phra Sumen Rd) — excerpt does not confirm the dish or that it is still open."
+    },
+    {
+      "item": "lot-chong-nam-kathi",
+      "note": "Lead: Lod Chong Singapore / Singapore Pochana (Chinatown, ~70 years per Wongnai). Address unresolved: SCMP (old article) gives 680-682 Charoen Krung Rd; Wanderlog says it moved nearby; an Airbnb listing gives 563/2 Soi Charoen Krung 25, Pom Prap. Needs a current-address check."
+    },
+    {
+      "item": "sakhu-sai-mu",
+      "note": "Searched 'saku sai moo' Bangkok Time Out; no venue excerpt found."
+    },
+    {
+      "item": "thot-man-kung",
+      "note": "Searched tod mun goong Bangkok Michelin; only found Rongros serving tod mun pla (fish, not prawn) — not a match."
+    },
+    {
+      "item": "khao-tom-mat",
+      "note": "Searched with saku sai moo query; no venue excerpt found."
+    },
+    {
+      "item": "mamuang-nam-pla-wan",
+      "note": "Not searched separately (search budget); no lead."
+    },
+    {
+      "item": "thua-khiao-tom-namtan",
+      "note": "Not searched separately (search budget); no lead."
+    },
+    {
+      "item": "kai-pad-khing",
+      "note": "Searched English menu terms (kai pad khing / pad khing) with Bangkok; only lead was Kram (113 Sukhumvit Soi 39) with pla rak gluay pad prik khing (a different dish, old Bangkok Post review). No excerpt tying chicken-ginger stir-fry to a venue."
+    },
+    {
+      "item": "pla-kapong-pad-khuen-chai",
+      "note": "Searched pla kapong / khuen chai / Chinese celery sea bass + Bangkok Michelin; no excerpt naming the dish at a venue. Kaithong Original lead is in Pak Kret (Nonthaburi), outside the city."
+    },
+    {
+      "item": "leng-saep",
+      "note": "Searched 'leng saep'/'leng zaab' and Thai 'ร้าน เล้งแซ่บ กรุงเทพ'; no excerpt named a venue with the dish and address."
+    },
+    {
+      "item": "khao-pad-sapparot",
+      "note": "Searched pineapple fried rice Bangkok Michelin/Time Out; Time Out fried-rice roundup excerpts did not mention pineapple fried rice. Try Thai 'ข้าวผัดสับปะรด' next round."
+    },
+    {
+      "item": "khai-palo",
+      "note": "Searched khai palo / moo palo Bangkok Michelin/Time Out; no venue excerpt named the dish (Khao Ekkamai and Moo Pai Kai Ma came up but without the dish)."
+    },
+    {
+      "item": "singha",
+      "note": "Not searched (budget); a beer sold almost everywhere, needs a venue-specific source rather than a guess."
+    },
+    {
+      "item": "archa",
+      "note": "Not searched (budget); same as singha."
+    },
+    {
+      "item": "khanom-thuai",
+      "note": "Searched Bangkok Thai dessert shops + khanom thuai/thong yot; Time Out dessert shop pages (Wanlamun, Mae Duan, Mae Thong Kham, Boonsap) came up but excerpts did not name khanom thuai."
+    },
+    {
+      "item": "thong-yot",
+      "note": "Same search as khanom-thuai; no excerpt naming thong yot at a Bangkok venue. Lead: Boonsap Thai Desserts (existing) and Time Out 'best Thai dessert shops' list, unconfirmed."
+    },
+    {
+      "item": "kluai-buat-chi",
+      "note": "Searched kluay buat chee / banana in coconut milk Bangkok; only lead is a Nation Thailand PR that SOURI (Banthat Thong Rd night cafe) sells a kluai buat chee flavour at all Bangkok branches from 30 Dec 2025 — an ice-cream/dessert flavour, no branch address in excerpt."
+    },
+    {
+      "item": "miang-kham",
+      "note": "Searched miang kham Bangkok Michelin; only a Bangkok Post excerpt mentioning 'miang' on an unnamed restaurant's menu. No venue confirmed."
+    },
+    {
+      "item": "pla-muek-yang",
+      "note": "Searched grilled squid Yaowarat/Chinatown; The Thaiger guide names 'Nong Guy & Nong Kao Grilled Squid' in Yaowarat (5:30pm-1:30am, closed Mon) but gives no street address."
+    },
+    {
+      "item": "nam-takhrai",
+      "note": "Searched nam takrai / lemongrass juice Bangkok; only lead was Takrai Hom (380/2 Rama 9 Soi 13) for lemongrass salad, not the drink."
+    },
+    {
+      "item": "krayasat",
+      "note": "Searched krayasart Bangkok shop; nothing found."
+    },
+    {
+      "item": "khanom-sot-sai",
+      "note": "Lead: a Time Out dessert-shop excerpt names a shop at 95 Chan Rd, Thung Wat Don, Sathon 10120 known for khanom sai sai, but search summaries mixed the shop name (Yok Sod vs Wanlamun), so not listed. Verify the Time Out 'Wanlamun' page next round."
+    },
+    {
+      "item": "pad-khana-mu-krop",
+      "note": "Searched 'pad kana moo krob' Bangkok Michelin/restaurant. Only lead: a BK Magazine (bk.asia-city.com) shophouse round-up praising crispy pork at an unnamed five-table shophouse at 88 Soi Charasvieng, North Sathorn Rd — venue name not in excerpt and page unreachable."
+    },
+    {
+      "item": "tom-mara",
+      "note": "Searched 'tom mara' / bitter melon soup Bangkok khao tom/Michelin — no excerpt naming a venue with the dish."
+    },
+    {
+      "item": "yam-nua",
+      "note": "Not searched (search budget exhausted); no source found."
+    },
+    {
+      "item": "chang",
+      "note": "Not searched individually (search budget); no source tying Chang beer to a specific venue was found. Widely sold — needs a venue menu source."
+    },
+    {
+      "item": "federbrau",
+      "note": "Not searched (search budget); no venue source found."
+    },
+    {
+      "item": "sangkhaya-fak-thong",
+      "note": "Leads without full address: Time Out 'Khanom Wan Talad Plu (Mae Jeng)' (Talad Phlu, Thon Buri) recommends Thai-style pumpkin custard with coconut; Time Out 'Malee Wan' (Ari) pumpkin custard pudding B35. Neither excerpt gave a street address."
+    },
+    {
+      "item": "khao-lam",
+      "note": "Not searched (search budget); no source found."
+    },
+    {
+      "item": "khanom-chip",
+      "note": "Searched khanom/kanom jeeb Bangkok Yaowarat. Leads only (unnamed vendors, no address): a lady in front of the 7-Eleven on the corner of Song Wat Rd, and a push cart on Plaeng Nam Rd in front of Wat Yuan (travel guides via grantourismotravels.com / Time Out HK)."
+    },
+    {
+      "item": "nam-dok-anchan",
+      "note": "Not searched (search budget); no source found."
+    },
+    {
+      "item": "ruam-mit",
+      "note": "Searched bua loy / ruam mit Bangkok dessert shops; no excerpt named ruam mit at a specific venue."
+    },
+    {
+      "item": "khanom-phing",
+      "note": "Not searched (search budget); no source found."
+    },
+    {
+      "item": "pad-prik-khing",
+      "note": "Searched Michelin/Time Out for pad prik khing in Bangkok; no excerpt named a venue serving it (Prik-Yuak, Thanying came up but without the dish)."
+    },
+    {
+      "item": "yam-pla-duk-fu",
+      "note": "Searched English spellings + Krua Apsorn; only a closed venue (The Foodie, closed 2015) and an unnamed Qunar review. Platu Shack's 'yam salid foo' is a different fish."
+    },
+    {
+      "item": "mu-manao",
+      "note": "Searched 'moo manao' and หมูมะนาว Bangkok; no excerpt tied the dish to a named venue."
+    },
+    {
+      "item": "leo",
+      "note": "Not searched (search budget); a mass-market beer sold in most Bangkok bars, no source-backed venue recorded."
+    },
+    {
+      "item": "khanom-mo-kaeng",
+      "note": "Searched English and ขนมหม้อแกง + Michelin; only Michelin-listed shop found is Khanom Mho Kaeng Mae Yai (Phai Ling) in Ayutthaya, outside Bangkok."
+    },
+    {
+      "item": "mu-daet-diao",
+      "note": "Searched 'moo dad deaw' / sun-dried pork Bangkok Michelin; no venue named with the dish."
+    },
+    {
+      "item": "khanom-wun",
+      "note": "Searched khanom wun / Thai jelly dessert shops (Time Out); dessert shops found (Wanlamun, Mae Duan, Khanom Wan Talad Plu) but no excerpt named khanom wun at them."
+    },
+    {
+      "item": "sakhu-thua-dam",
+      "note": "Searched sago + black beans Bangkok; Mae Duan / Khanom Wan Talat Phlu serve sago toppings, but no excerpt mentions black beans."
+    },
+    {
+      "item": "mamuang-dong",
+      "note": "Searched มะม่วงดอง Bangkok; lead: Wongnai 'เจ๊รัตน์ผลไม้ดอง มะม่วงเบา' at Suvarnabhumi flea market Soi 7, Lat Krabang (no house number, dish not explicitly named); SourSour listing shows closed, no address."
+    },
+    {
+      "item": "khanom-jeen-nam-ya",
+      "note": "Searched khanom jeen nam ya Bangkok Michelin; only lead is Chote Chitr (Sam Sen Soi 1 area) offering kanom jeen sao nam, a different dish."
+    }
+  ]
+}
