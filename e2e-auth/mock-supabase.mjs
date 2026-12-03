@@ -29,10 +29,13 @@ const SPORT_TAG = { establishment_id: PILATES_ID, experience_id: "sport" };
 // D187 (0031): one of K's labelled test businesses — a sample the PO / QA can take over to try the Pilates editor.
 const SAMPLE_PILATES_ID = "sample-pilates-studio";
 RESTAURANTS.push({ id: SAMPLE_PILATES_ID, name: "[SAMPLE] Studio Pilates thử nghiệm · K's test", address: "Địa chỉ mẫu, không có thật · Quận 1, TP. Hồ Chí Minh", neighbourhood: "Phường Bến Thành", venue_type: "pilates studio", is_sample: true, opening_hours: null, contact: null });
+// D190: coordinates for the sponsored card (the bundled data; the mock's restaurants rows above omit them).
+const COORDS = Object.fromEntries(JSON.parse(readFileSync(new URL("../data/hcmc-restaurants.json", import.meta.url), "utf8")).restaurants.map((r) => [r.id, r.coordinates ?? [106.7, 10.77]]));
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
-const reset = () => { db = { partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
+const PROMO_DEFAULTS = () => ({ enabled: false, price_per_booking: null, price_per_tap: null, weekly_slot_price: null, max_weekly_slots_per_area: 2, topup_amounts: [], bank_bin: null, bank_account_no: null, bank_account_name: null, updated_at: new Date().toISOString() });
+const reset = () => { db = { promo: { settings: PROMO_DEFAULTS(), ledger: [], topups: [], campaigns: [], slots: [], events: [] }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
 reset();
 
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
@@ -406,6 +409,135 @@ createServer(async (req, res) => {
         P.invitations.push({ id: randomUUID(), establishment_id: t.establishment_id, email: t.new_owner_email, role: "owner", token_hash: hash(token), request_id: null, transfer_id: t.id, created_at: new Date().toISOString(), expires_at: new Date(Date.now() + 7 * 86400e3).toISOString(), accepted_at: null, revoked_at: null });
         t.status = "invited"; return send(res, 200, token);
       }
+    }
+    // ---- 0033 Promotion (D190). Emulates the RPC rules; the real ones (RLS, balance ≥ 0, idempotency) are tested in PostgreSQL.
+    {
+      const Q = db.promo, S = Q.settings, adminP = db.roles[sub] === "admin";
+      const prefuse = (code) => send(res, 400, { code: "P0001", message: `promotion_refused:${code}`, details: null, hint: null });
+      const bal = (est) => Q.ledger.filter((l) => l.establishment_id === est).reduce((x, l) => x + l.amount, 0);
+      const price = (m) => (m === "per_booking" ? S.price_per_booking : m === "per_tap" ? S.price_per_tap : null);
+      const today = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10); // Vietnam date
+      const spentToday = (cid) => -Q.ledger.filter((l) => l.campaign_id === cid && ["booking", "tap", "refund"].includes(l.kind) && l.created_at.slice(0, 10) === new Date().toISOString().slice(0, 10)).reduce((x, l) => x + l.amount, 0);
+      const expOf = (est) => (est === "test-nail-salon" ? "beauty" : est === PILATES_ID || est === SAMPLE_PILATES_ID ? "sport" : "food");
+      const listingOk = (est) => S.enabled && listing(est) && !listing(est).is_sample && active(est).some((x) => x.role === "owner") && P.pubs[est] && !P.pubs[est].hidden;
+      const campOk = (c) => c.status === "active" && listingOk(c.establishment_id) && price(c.pay_model) && bal(c.establishment_id) >= price(c.pay_model) && spentToday(c.id) + price(c.pay_model) <= c.daily_cap;
+      const add = (row) => { if (bal(row.establishment_id) + row.amount < 0) return false; Q.ledger.push({ id: Q.ledger.length + 1, campaign_id: null, ref: null, note: null, created_by: sub, created_at: new Date().toISOString(), ...row }); return true; };
+      const nextMonday = () => { const d = new Date(`${today()}T00:00:00Z`); const dow = d.getUTCDay() || 7; d.setUTCDate(d.getUTCDate() + 8 - dow); return d.toISOString().slice(0, 10); };
+      const plusDays = (iso, n) => { const d = new Date(`${iso}T00:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+      if (p === "/__promo") return send(res, 200, Q);
+      // Test hook (stands in for the PO saving settings in Admin): test values only, never real prices.
+      if (p === "/__promo-settings") { Object.assign(S, await readBody(req)); return send(res, 200, S); }
+      // Test hook: make a listing promotable (owner, published page, balance, campaign) — what a real owner would do.
+      if (p === "/__promo-seed") {
+        const est = url.searchParams.get("est"), uid = "00000000-0000-0000-0000-0000000000aa";
+        if (!active(est).some((x) => x.role === "owner")) P.access.push({ id: randomUUID(), establishment_id: est, user_id: uid, role: "owner", source: "invitation", created_at: new Date().toISOString(), revoked_at: null });
+        P.pubs[est] ??= { establishment_id: est, content: {}, published_at: new Date().toISOString(), hidden: false };
+        Q.ledger.push({ id: Q.ledger.length + 1, establishment_id: est, amount: 1000000, kind: "adjustment", campaign_id: null, ref: null, note: "test", created_by: uid, created_at: new Date().toISOString() });
+        Q.campaigns = Q.campaigns.filter((c) => c.establishment_id !== est);
+        Q.campaigns.push({ id: randomUUID(), establishment_id: est, pay_model: "per_booking", placements: (url.searchParams.get("placements") ?? "nearby,category_list").split(","), neighbourhood: listing(est)?.neighbourhood ?? "", radius_km: 3, daily_cap: 1000000, offer_key: url.searchParams.get("offer"), status: "active", stop_reason: null, stop_note: null, updated_at: new Date().toISOString() });
+        return send(res, 200, { ok: true });
+      }
+      const PROMO_FNS = ["promotion_my_balance", "promotion_stats", "create_topup", "cancel_topup", "staff_credit_topup", "staff_adjust_balance", "staff_save_promotion_settings", "save_campaign", "pause_campaign", "promotion_weekly_grid", "buy_weekly_slot", "get_sponsored", "record_ad_tap"];
+      if (p.startsWith("/rest/v1/rpc/") && PROMO_FNS.includes(p.slice(13))) {
+        const fn = p.slice(13), a = await readBody(req);
+        if (fn === "get_sponsored") {
+          if (!S.enabled || !["nearby", "category_list"].includes(a.placement)) return send(res, 200, null);
+          const c = Q.campaigns.find((x) => x.placements.includes(a.placement) && expOf(x.establishment_id) === a.exp && campOk(x));
+          if (!c) return send(res, 200, null);
+          const r = listing(c.establishment_id), [lon, lat] = COORDS[c.establishment_id] ?? [106.7, 10.77];
+          if (a.viewer && !Q.events.some((e) => e.campaign_id === c.id && e.viewer === a.viewer && e.day === today() && e.kind === "view")) Q.events.push({ campaign_id: c.id, establishment_id: c.establishment_id, kind: "view", viewer: a.viewer, day: today() });
+          return send(res, 200, { campaign_id: c.id, slot_id: null, kind: "campaign", establishment_id: r.id, name: P.pubs[r.id]?.content?.name ?? r.name, neighbourhood: r.neighbourhood, venue_type: r.venue_type, lat, lon, offer: c.offer_key ?? null, experience: a.exp, radius_km: c.radius_km });
+        }
+        if (fn === "record_ad_tap") {
+          const c = Q.campaigns.find((x) => x.id === a.target);
+          if (!c || !Q.events.some((e) => e.campaign_id === c.id && e.viewer === a.viewer && e.kind === "view" && e.day === today()) || Q.events.some((e) => e.campaign_id === c.id && e.viewer === a.viewer && e.kind === "tap" && e.day === today())) return send(res, 200, { counted: false, charged: false });
+          Q.events.push({ campaign_id: c.id, establishment_id: c.establishment_id, kind: "tap", viewer: a.viewer, day: today() });
+          const charged = c.pay_model === "per_tap" && campOk(c) && add({ establishment_id: c.establishment_id, amount: -price("per_tap"), kind: "tap", campaign_id: c.id, ref: randomUUID() });
+          return send(res, 200, { counted: true, charged: Boolean(charged) });
+        }
+        if (!sub) return send(res, 401, { message: "not_authenticated" });
+        if (fn === "staff_save_promotion_settings") {
+          if (!adminP) return denied("not_admin");
+          const v = a.v ?? {}, n = (x) => (x === null || x === undefined || x === "" ? null : Number(x));
+          const next = { enabled: Boolean(v.enabled), price_per_booking: n(v.price_per_booking), price_per_tap: n(v.price_per_tap), weekly_slot_price: n(v.weekly_slot_price), max_weekly_slots_per_area: n(v.max_weekly_slots_per_area) ?? 2,
+            topup_amounts: [...(v.topup_amounts ?? [])].map(Number).sort((x, y) => x - y), bank_bin: v.bank_bin?.trim() || null, bank_account_no: v.bank_account_no?.trim() || null, bank_account_name: v.bank_account_name?.trim().toUpperCase() || null, updated_at: new Date().toISOString() };
+          if ((next.bank_bin && !/^\d{6}$/.test(next.bank_bin)) || (next.bank_account_no && !/^[0-9A-Za-z]{4,19}$/.test(next.bank_account_no)) || (next.bank_account_name && !/^[A-Z0-9 .,&()-]{2,70}$/.test(next.bank_account_name))) return prefuse("bad_settings");
+          Object.assign(S, next); return send(res, 204);
+        }
+        if (fn === "staff_credit_topup") {
+          if (!adminP) return denied("not_admin");
+          const tp = Q.topups.find((x) => x.id === a.tid && x.status === "pending"); if (!tp) return prefuse("topup_not_pending");
+          if (isPartner(tp.establishment_id)) return prefuse("own_business");
+          Object.assign(tp, { status: "credited", decided_at: new Date().toISOString() });
+          add({ establishment_id: tp.establishment_id, amount: tp.amount, kind: "topup", ref: tp.reference, note: "VietQR" });
+          notifyAll(tp.establishment_id, "promotion-topup-credited", { amount: tp.amount, reference: tp.reference });
+          return send(res, 200, bal(tp.establishment_id));
+        }
+        if (fn === "staff_adjust_balance") {
+          if (!adminP) return denied("not_admin");
+          if (String(a.reason ?? "").trim().length < 5) return prefuse("reason_required");
+          return add({ establishment_id: a.est, amount: Number(a.amt), kind: "adjustment", note: a.reason }) ? send(res, 200, bal(a.est)) : prefuse("insufficient_balance");
+        }
+        if (fn === "pause_campaign") {
+          if (!isPartner(a.est) && !staffP) return denied("not_partner");
+          const c = Q.campaigns.find((x) => x.establishment_id === a.est); if (!c) return prefuse("no_campaign");
+          if (a.pause) { if (c.status !== "active") return send(res, 200, c.status); Object.assign(c, { status: "paused", stop_reason: isPartner(a.est) ? "owner" : "staff", stop_note: a.note || null }); return send(res, 200, "paused"); }
+          if (!staffP && c.stop_reason !== "owner" && c.status !== "active") return prefuse("staff_must_resume");
+          Object.assign(c, { status: "active", stop_reason: null, stop_note: null, updated_at: new Date().toISOString() }); return send(res, 200, "active");
+        }
+        if (!isPartner(a.est) && !(staffP && ["promotion_my_balance", "promotion_stats", "promotion_weekly_grid"].includes(fn)) && fn !== "cancel_topup") return denied("not_partner");
+        if (fn === "promotion_my_balance") return send(res, 200, bal(a.est));
+        if (fn === "promotion_stats") {
+          const ev = Q.events.filter((e) => e.establishment_id === a.est);
+          return send(res, 200, { views: ev.filter((e) => e.kind === "view").length, taps: ev.filter((e) => e.kind === "tap").length, bookings: Q.ledger.filter((l) => l.establishment_id === a.est && l.kind === "booking").length,
+            spent: -Q.ledger.filter((l) => l.establishment_id === a.est && ["booking", "tap", "weekly_slot", "refund"].includes(l.kind)).reduce((x, l) => x + l.amount, 0), balance: bal(a.est) });
+        }
+        if (fn === "create_topup") {
+          if (!S.enabled || !S.bank_bin || !S.bank_account_no || !S.bank_account_name) return prefuse("topup_not_open");
+          if (!Number.isInteger(a.amt) || a.amt < 10000 || a.amt > 100000000) return prefuse("bad_amount");
+          if (Q.topups.filter((x) => x.establishment_id === a.est && x.status === "pending").length >= 3) return prefuse("too_many_topups");
+          const AL = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", ref = "KSAD " + [...randomBytes(5)].map((b) => AL[b % 32]).join("");
+          const tp = { id: randomUUID(), establishment_id: a.est, amount: a.amt, reference: ref, status: "pending", created_at: new Date().toISOString(), decided_at: null, note: null };
+          Q.topups.push(tp); return send(res, 200, { id: tp.id, reference: ref, amount: a.amt });
+        }
+        if (fn === "cancel_topup") {
+          const tp = Q.topups.find((x) => x.id === a.tid); if (!tp || !(isPartner(tp.establishment_id) || adminP)) return denied("not_partner");
+          if (tp.status !== "pending") return prefuse("topup_not_pending");
+          tp.status = "cancelled"; return send(res, 204);
+        }
+        if (fn === "save_campaign") {
+          const d = a.details ?? {}, m = d.pay_model ?? "per_booking", pl = [...new Set(d.placements ?? [])];
+          if (!S.enabled) return prefuse("promotion_off");
+          if (!price(m)) return prefuse("price_not_set");
+          if (!pl.length || !pl.every((x) => ["nearby", "category_list"].includes(x)) || !(d.daily_cap >= price(m)) || !(d.radius_km >= 0.5 && d.radius_km <= 20)) return prefuse("bad_campaign");
+          let c = Q.campaigns.find((x) => x.establishment_id === a.est);
+          if (!c) { c = { id: randomUUID(), establishment_id: a.est, status: "active", stop_reason: null, stop_note: null }; Q.campaigns.push(c); }
+          Object.assign(c, { pay_model: m, placements: pl, neighbourhood: listing(a.est)?.neighbourhood ?? "", radius_km: d.radius_km, daily_cap: d.daily_cap, offer_key: d.offer_key ?? null, updated_at: new Date().toISOString() });
+          return send(res, 200, c.id);
+        }
+        if (fn === "promotion_weekly_grid") {
+          const area = listing(a.est)?.neighbourhood;
+          return send(res, 200, [0, 7, 14, 21].map((k) => { const w = plusDays(nextMonday(), k), here = Q.slots.filter((x) => x.area === area && x.experience_id === a.exp && x.week_start === w);
+            return { week_start: w, capacity: S.max_weekly_slots_per_area, price: S.weekly_slot_price, taken: here.length, mine: here.some((x) => x.establishment_id === a.est) }; }));
+        }
+        if (fn === "buy_weekly_slot") {
+          if (!S.enabled) return prefuse("promotion_off");
+          if (!S.weekly_slot_price) return prefuse("price_not_set");
+          if (listing(a.est)?.is_sample) return prefuse("sample_never_promoted");
+          const area = listing(a.est)?.neighbourhood, here = Q.slots.filter((x) => x.area === area && x.experience_id === a.exp && x.week_start === a.week);
+          if (here.some((x) => x.establishment_id === a.est)) return prefuse("already_bought");
+          if (here.length >= S.max_weekly_slots_per_area) return prefuse("week_full");
+          if (bal(a.est) < S.weekly_slot_price) return prefuse("insufficient_balance");
+          const sid = randomUUID(); Q.slots.push({ id: sid, establishment_id: a.est, area, experience_id: a.exp, week_start: a.week });
+          add({ establishment_id: a.est, amount: -S.weekly_slot_price, kind: "weekly_slot", ref: sid }); return send(res, 200, bal(a.est));
+        }
+      }
+      const tq = p.replace("/rest/v1/", "");
+      if (tq === "promotion_settings" && req.method === "GET") return sub ? one([S]) : one([]);
+      if (tq === "promotion_ledger" && req.method === "GET") return rows([...Q.ledger].filter((l) => isPartner(l.establishment_id) || staffP).reverse());
+      if (tq === "promotion_topups" && req.method === "GET") return rows([...Q.topups].filter((x) => isPartner(x.establishment_id) || staffP).reverse());
+      if (tq === "promotion_campaigns" && req.method === "GET") return rows(Q.campaigns.filter((x) => isPartner(x.establishment_id) || staffP));
+      if (tq.startsWith("promotion_") && req.method !== "GET") return denied(`new row violates row-level security policy for table "${tq}"`);
     }
     const t = p.replace("/rest/v1/", "");
     if (t === "restaurants" && req.method === "GET") {

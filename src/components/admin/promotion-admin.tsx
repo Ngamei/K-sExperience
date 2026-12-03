@@ -39,7 +39,7 @@ function Settings() {
   const sb = getSupabase()!;
   const q = useQuery({ queryKey: ["promo-settings"], queryFn: () => getSettings(sb) });
   if (q.isLoading) return <p className="text-sm text-muted">…</p>;
-  return <SettingsForm key={q.data?.updated_at ?? "x"} s={q.data ?? null} />;
+  return <SettingsForm s={q.data ?? null} />; // starts from the loaded row; not remounted after a save, so the message stays
 }
 
 function SettingsForm({ s }: { s: PromotionSettings | null }) {
@@ -81,7 +81,7 @@ function SettingsForm({ s }: { s: PromotionSettings | null }) {
         {input("topup_amounts", A.amounts)}{input("bank_bin", A.bin)}{input("bank_account_no", A.account)}{input("bank_account_name", A.accountName)}
       </div>
       <Button onClick={save} data-testid="ps-save">{A.saveSettings}</Button>
-      {msg && <p className={`text-sm ${msg.ok ? "text-forest" : "text-[#8a3f26]"}`} role={msg.ok ? "status" : "alert"}>{msg.text}</p>}
+      {msg && <p className={`text-sm ${msg.ok ? "text-forest" : "text-[#8a3f26]"}`} role={msg.ok ? "status" : "alert"} data-testid="ps-msg" data-ok={msg.ok}>{msg.text}</p>}
     </section>
   );
 }
