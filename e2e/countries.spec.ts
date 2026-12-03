@@ -108,6 +108,9 @@ test("signature drinks carry a Signature badge (Thai iced tea, teh tarik); other
 
 test("a nationwide dish links to the whole country; the dish-type filter lists only the country's types", async ({ page }) => {
   await page.goto("/dishes/nasi-lemak/");
+  // D186: Malaysia's wide origin map must not widen the page on phones.
+  await expect(page.getByTestId("origin-locator")).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
   await expect(page.getByTestId("more-from-origin")).toContainText("More from Malaysia");
   await page.getByTestId("more-from-origin").click();
   await expect(page).toHaveURL(/\/catalogue\/$/);

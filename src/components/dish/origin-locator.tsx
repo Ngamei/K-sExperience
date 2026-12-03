@@ -14,7 +14,7 @@ export function OriginLocator({ dish, provinces, regions, cc = "vn" }: { dish: D
   const pins = provinces.filter((p) => primary.has(p.id) || assoc.has(p.id));
   void regions;
   return (
-    <svg viewBox={`0 0 ${width} ${height}`} className="h-full w-auto" role="img" aria-label={`Origin of ${dish.nameVi}`} data-testid="origin-locator">
+    <svg viewBox={`0 0 ${width} ${height}`} className="h-full w-auto max-w-full" role="img" aria-label={`Origin of ${dish.nameVi}`} data-testid="origin-locator">
       <path d={base} fill="#C9D4C1" stroke="#FFFDF8" strokeWidth={0.4} />
       <path d={islands} fill="#C4923A" stroke="#C4923A" strokeWidth={1.5} />
       {paths.filter((p) => fill(p)).map((p) => <path key={p.id} d={p.d} fill={fill(p)!} stroke="#FFFDF8" strokeWidth={0.4} />)}
