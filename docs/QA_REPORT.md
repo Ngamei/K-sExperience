@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 1 | `e2e-auth/access-control.spec.ts` "KEX-SEC-01 (D194)" on the **old** code (role lookups held 3 s, sign-out while pending) | ❌ as expected: after the stale "admin" answer the Admin Portal opened for the signed-out visitor (`admin-locked` gone) — desktop + mobile |
 | 2 | Same test with the fix | ✅ desktop + mobile; whole `access-control.spec.ts` 20/20 |
-| 3 | `npm run qa` | ✅ typecheck · lint · **408** unit/integration · build · e2e **231** + 3 skipped · auth e2e **92** · modules build; the run was cut by the 10-min sandbox limit during the last step, `npm run test:e2e-modules` re-run on the same build: **74** passed |
+| 3 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **414** unit/integration · build · e2e **231** + 3 skipped · auth e2e **94** · modules e2e **74** |
 
 ## Partner Q&A — D191 (2026-12-03, branch `claude/partner-qa`, up to date with `main` @ `8bf6ac7`)
 
