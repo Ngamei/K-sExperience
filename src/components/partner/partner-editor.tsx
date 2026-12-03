@@ -23,7 +23,7 @@ import { DEFAULT_OFFER, editorBusinessType } from "@/lib/partner/business-type";
 import { card, errorText, field, label, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
 import { PilatesOffers, PilatesStudioSection } from "./pilates-editor";
 import { QaSection } from "./qa-editor";
-import { PartnerPhoto } from "./partner-photo";
+import { HeroPhotoEditor, PhotoGallery } from "./photo-gallery";
 
 const DAY_LABEL: Record<Day, string> = { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" };
 type HoursText = Record<Day, string>;
@@ -119,6 +119,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
   const ok = !busy && valid.success && parsedHours !== "invalid";
 
   const set = <K extends keyof PartnerContent>(k: K, v: PartnerContent[K]) => { setDirty(true); setC((x) => ({ ...x, [k]: v })); };
+  const setPhotos = (p: string[]) => set("photos", p.length ? p : undefined);
   const setOffer = (i: number, patch: Partial<PartnerOffer>) => set("offers", (c.offers ?? []).map((o, j) => (j === i ? { ...o, ...patch } : o)));
   /** One draft per branch: if another manager saved after we loaded, ask before overwriting (unless forced). */
   const store = async (force = false): Promise<boolean> => {
@@ -168,11 +169,8 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
       )}
 
       <section className="space-y-4 rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="partner-editor">
-        {c.photos?.[0] ? <PartnerPhoto path={c.photos[0]} alt={base.name} className="h-28 w-full md:h-36" fallbackLabel={s.pilates.photos} testid="partner-banner" /> : (
-          <div className="flex h-28 items-end justify-end rounded-2xl bg-gradient-to-br from-[#6d5236] via-[#c99a5b] to-forest-soft p-2 md:h-36" aria-hidden>
-            <span className="rounded-full bg-paper/90 px-2 py-0.5 text-[11px] text-muted">{pilates ? `${s.pilates.photos} ↓` : s.photosLater}</span>
-          </div>
-        )}
+        {/* D195: every business type — tap the banner to change the cover; the gallery below (Pilates: in Studio). */}
+        <HeroPhotoEditor id={id} photos={c.photos ?? []} onChange={setPhotos} name={c.name || base.name} />
         <div>
           <label className={small} htmlFor="pe-name">{s.name}</label>
           <input id="pe-name" className={field + " mt-1 h-auto py-1.5 font-display text-2xl text-forest md:text-3xl"} value={c.name ?? ""} placeholder={base.name} onChange={(e) => set("name", e.target.value)} data-testid="pe-name" />
@@ -192,6 +190,12 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
           </div>
           <p className="mt-1 text-xs text-muted">{s.pinHint}</p>
         </details>
+        {!pilates && (
+          <div className="border-t border-line/70 pt-4" data-testid="partner-photos-section">
+            <PhotoGallery id={id} photos={c.photos ?? []} onChange={setPhotos}
+              labels={{ title: s.photos.title, hint: s.photos.hint, add: s.photos.add, remove: s.photos.remove, uploading: s.photos.uploading }} />
+          </div>
+        )}
       </section>
 
       {pilates && <PilatesStudioSection id={id} c={c} set={set} />}
@@ -255,7 +259,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
         <div className="mx-auto flex max-w-4xl flex-wrap items-center gap-2">
           <div className="min-w-0 flex-1 text-xs">
             <p className={dirty ? "text-[#8a6420]" : "text-forest"} data-testid="partner-draft-status">{dirty ? s.unsavedChanges : savedAt ? "✓ " + fill(s.draftSavedAt, { time: hhmm(savedAt) }) : s.noDraftYet}</p>
-            {changed.length ? <p className="truncate text-muted">{s.changed}: <span data-testid="partner-changed">{changed.map((k) => s[k as keyof typeof s] && typeof s[k as keyof typeof s] === "string" ? (s[k as keyof typeof s] as string) : k).join(", ")}</span></p>
+            {changed.length ? <p className="truncate text-muted">{s.changed}: <span data-testid="partner-changed">{changed.map((k) => k === "photos" ? s.photos.title : s[k as keyof typeof s] && typeof s[k as keyof typeof s] === "string" ? (s[k as keyof typeof s] as string) : k).join(", ")}</span></p>
               : <p className="text-muted">{s.nothingChanged}</p>}
             {published && nameOrAddressChanged(published.content, candidate) && <p className="text-[#8a6420]" data-testid="partner-name-change-note">{s.nameChangedNote}</p>}
             {!valid.success && <p className="text-[#8a3f26]" role="alert" data-testid="partner-invalid">{s.errors.invalid_content}</p>}
