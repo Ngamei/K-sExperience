@@ -1036,10 +1036,10 @@
       "name": "JM 120 Quang Trung",
       "isSample": false,
       "address": "120 Quang Trung",
-      "neighbourhood": "Phường Thông Tây Hội",
+      "neighbourhood": "Gò Vấp",
       "coordinates": [
-        106.642801,
-        10.842541
+        106.6731759,
+        10.8288432
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JM%20120%20Quang%20Trung%2C%20120%20Quang%20Trung%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
@@ -1365,10 +1365,10 @@
       "name": "Levents Lê Văn Sỹ",
       "isSample": false,
       "address": "386/10 Lê Văn Sỹ",
-      "neighbourhood": "Phường Phú Nhuận",
+      "neighbourhood": "Quận 3",
       "coordinates": [
-        106.672978,
-        10.790798
+        106.676097,
+        10.7888398
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Levents%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%20386%2F10%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",

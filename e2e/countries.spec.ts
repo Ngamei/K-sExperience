@@ -99,7 +99,7 @@ test("the choice is remembered and the Passport counts the chosen country", asyn
 test("signature drinks carry a Signature badge (Thai iced tea, teh tarik); other drinks do not", async ({ page }) => {
   await page.goto("/dishes/cha-yen/");
   await expect(page.getByTestId("signature-badge")).toContainText("Signature");
-  await page.goto("/dishes/cha-ron/");
+  await page.goto("/dishes/oliang/"); // D192: a published (has a Bangkok venue) drink that is not a signature drink
   await expect(page.getByTestId("dish-title")).toBeVisible();
   await expect(page.getByTestId("signature-badge")).toHaveCount(0);
   await page.goto("/dishes/teh-tarik/");

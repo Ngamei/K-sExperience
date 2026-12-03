@@ -5,7 +5,8 @@
 Inputs : data/source/countries/<cc>-dishes.research.json (research agents, every item sourced)
          data/source/countries/<cc>-dishes-more-*.json (further batches; an id already present is skipped)
          data/countries/<cc>/{regions,provinces}.json (npm run data:geo-countries)
-Output : data/countries/<cc>/dishes.json (DishCatalogueSchema)
+Output : data/source/countries/<cc>-catalogue.json (DishCatalogueSchema, the full researched catalogue). D189: the app's
+         data/countries/<cc>/dishes.json is written by build-venues.py — only dishes with at least one sourced venue.
 
 A dish the research calls "nationwide" is eaten across the country: it gets `nationwide: true`, every region in
 `regionIds`, and sits by the capital on the map. When the research names a province/state, that is the primary origin.
@@ -120,10 +121,12 @@ def build(cc):
     out = {"metadata": {"dataset": "seed", "label": f"SEED — {cc.upper()} dish research (D183), sourced, not yet reviewed", "generatedAt": "2026-12-02",
                         "sourceFile": f"data/source/countries/{cc}-dishes.research.json", "recordCount": len(dishes), "seedCount": len(dishes)},
            "dishes": dishes}
-    with open(f"{ROOT}/data/countries/{cc}/dishes.json", "w") as f:
+    # D189: the FULL researched catalogue goes to the source folder; scripts/countries/build-venues.py publishes to
+    # data/countries/<cc>/dishes.json only the dishes that have at least one sourced venue (dish + venue + link together).
+    with open(f"{ROOT}/data/source/countries/{cc}-catalogue.json", "w") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print(f"✓ {cc}: {len(dishes)} dishes ({sum(1 for d in dishes if d.get('nationwide'))} nationwide)")
+    print(f"✓ {cc}: {len(dishes)} dishes researched ({sum(1 for d in dishes if d.get('nationwide'))} nationwide) → data/source/countries/{cc}-catalogue.json; run build-venues.py {cc} to publish")
 
 for cc in ("th", "my"):
     build(cc)
