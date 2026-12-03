@@ -1,6 +1,6 @@
 # Neighbourhood coverage audit
 
-Generated 2026-12-02 by `npm run data:neighbourhoods` from the canonical data. Do not edit by hand.
+Generated 2026-12-03 by `npm run data:neighbourhoods` from the canonical data. Do not edit by hand.
 
 **Method.** An establishment belongs to a neighbourhood only if its coordinates fall inside the neighbourhood's **provisional** search polygon (`data/neighbourhoods/neighbourhoods.json`), never because of a district name. *Exact* = mapped POI/house number; *approx* = street-level pin (house number not located — may sit elsewhere on the street, so membership near an edge is uncertain). Real records only (no samples, no candidates). Targets are the PO's Phase 1 proposals; gaps compare against **all** in-area records, the exact count is the conservative figure.
 

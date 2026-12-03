@@ -27,7 +27,9 @@
       "confection",
       "coffee",
       "tea",
-      "beer"
+      "beer",
+      "curry",
+      "skewer"
     ],
     "tastes": [
       "savory",
@@ -1109,7 +1111,10 @@
         "tranh-dong-ho",
         "ca-phe-viet",
         "tra-sen-lam-qua",
-        "nuoc-mam"
+        "nuoc-mam",
+        "thoi-trang-nha-thiet-ke-viet",
+        "lua-va-vai-ao-dai-viet-nam",
+        "so-co-la-viet-nam"
       ],
       "itemAttributes": [
         {

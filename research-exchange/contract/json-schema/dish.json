@@ -52,7 +52,9 @@
         "confection",
         "coffee",
         "tea",
-        "beer"
+        "beer",
+        "curry",
+        "skewer"
       ]
     },
     "family": {
@@ -69,14 +71,7 @@
           },
           "regionId": {
             "type": "string",
-            "enum": [
-              "mien-bac",
-              "bac-trung-bo",
-              "nam-trung-bo",
-              "tay-nguyen",
-              "dong-nam-bo",
-              "tay-nam-bo"
-            ]
+            "pattern": "^[a-z0-9-]+$"
           },
           "role": {
             "type": "string",
@@ -97,15 +92,25 @@
       "type": "array",
       "items": {
         "type": "string",
-        "enum": [
-          "mien-bac",
-          "bac-trung-bo",
-          "nam-trung-bo",
-          "tay-nguyen",
-          "dong-nam-bo",
-          "tay-nam-bo"
-        ]
+        "pattern": "^[a-z0-9-]+$"
       }
+    },
+    "country": {
+      "type": "string",
+      "enum": [
+        "vn",
+        "th",
+        "my"
+      ]
+    },
+    "nameScript": {
+      "type": "string"
+    },
+    "nationwide": {
+      "type": "boolean"
+    },
+    "halalCommon": {
+      "type": "boolean"
     },
     "ingredients": {
       "type": "array",

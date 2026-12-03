@@ -1,5 +1,5 @@
 {
-  "note": "Shopping pilot catalogue (D110) — well-documented Vietnamese-made things to buy, each with a published reference; seed-unverified until reviewed. No researched stores yet.",
+  "note": "Shopping pilot catalogue (D110) — well-documented Vietnamese-made things to buy, each with a published reference; seed-unverified until reviewed. D187 (PO 2026-12-03 \"add all three items\"): + Vietnamese designer fashion, Vietnamese silk & áo dài fabric, Vietnamese chocolate.",
   "items": [
     {
       "id": "ao-dai",
@@ -166,6 +166,86 @@
         {
           "title": "Wikipedia — Fish sauce",
           "url": "https://en.wikipedia.org/wiki/Fish_sauce"
+        }
+      ]
+    },
+    {
+      "id": "thoi-trang-nha-thiet-ke-viet",
+      "nameVi": "Thời trang nhà thiết kế Việt",
+      "nameEn": "Vietnamese designer fashion",
+      "altNames": [
+        "Local brand Việt",
+        "Vietnamese labels"
+      ],
+      "category": "fashion",
+      "attributes": {
+        "productType": "Clothing from Vietnamese designer labels (not international chains)",
+        "madeIn": "Vietnam (labels founded in Vietnam)"
+      },
+      "description": {
+        "en": "Clothes from Vietnamese designers and independent labels, many with boutiques in Ho Chi Minh City — Vietnamese labels only, never international chains.",
+        "vi": "Quần áo của nhà thiết kế và thương hiệu độc lập Việt Nam, nhiều thương hiệu có cửa hàng tại TP.HCM — chỉ thương hiệu Việt, không gồm chuỗi quốc tế."
+      },
+      "sources": [
+        {
+          "title": "VnExpress International — Local fashion is turning Ho Chi Minh City into tourists' shopping 'paradise' (spot-check: read via search excerpt)",
+          "url": "https://e.vnexpress.net/news/travel/local-fashion-is-turning-ho-chi-minh-city-into-tourists-shopping-paradise-vnepre-5129953.html"
+        },
+        {
+          "title": "Vietcetera — Vietnamese fashion for women: 7 of the best designers (spot-check: read via search excerpt)",
+          "url": "https://vietcetera.com/en/vietnamese-fashion-for-women-7-of-the-best-designers"
+        }
+      ]
+    },
+    {
+      "id": "lua-va-vai-ao-dai-viet-nam",
+      "nameVi": "Lụa và vải áo dài Việt Nam",
+      "nameEn": "Vietnamese silk & áo dài fabric",
+      "altNames": [
+        "Lụa tơ tằm",
+        "Vải áo dài"
+      ],
+      "category": "fashion",
+      "attributes": {
+        "productType": "Silk and fabric sold by the metre or as scarves, including áo dài fabric",
+        "madeIn": "Vietnam (e.g. Vạn Phúc, Hà Nội)"
+      },
+      "description": {
+        "en": "Vietnamese silk and áo dài fabric, from long-standing weaving villages such as Vạn Phúc — bought by the metre to have an áo dài tailored, or as scarves.",
+        "vi": "Lụa và vải áo dài Việt Nam, từ các làng dệt lâu đời như Vạn Phúc — mua theo mét để may áo dài, hoặc dạng khăn."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Vạn Phúc (silk weaving village)",
+          "url": "https://en.wikipedia.org/wiki/Van_Phuc_silk_village"
+        },
+        {
+          "title": "Wikipedia (vi) — Làng lụa Vạn Phúc",
+          "url": "https://vi.wikipedia.org/wiki/L%C3%A0ng_l%E1%BB%A5a_V%E1%BA%A1n_Ph%C3%BAc"
+        }
+      ]
+    },
+    {
+      "id": "so-co-la-viet-nam",
+      "nameVi": "Sô-cô-la Việt Nam",
+      "nameEn": "Vietnamese chocolate",
+      "altNames": [
+        "Socola Việt",
+        "Vietnamese craft chocolate"
+      ],
+      "category": "food-gifts",
+      "attributes": {
+        "productType": "Chocolate bars made from Vietnamese cacao",
+        "madeIn": "Vietnam (cacao from southern provinces, e.g. Mekong Delta)"
+      },
+      "description": {
+        "en": "Bean-to-bar chocolate made from cacao grown in southern Vietnam, such as Maison Marou in Ho Chi Minh City.",
+        "vi": "Sô-cô-la làm từ hạt cacao trồng ở miền Nam Việt Nam, ví dụ Maison Marou tại TP.HCM."
+      },
+      "sources": [
+        {
+          "title": "Wikipedia — Maison Marou (Vietnamese chocolate company, cacao from 6 southern provinces)",
+          "url": "https://en.wikipedia.org/wiki/Maison_Marou"
         }
       ]
     }
