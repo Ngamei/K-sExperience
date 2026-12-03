@@ -125,6 +125,17 @@ describe("D184 Pilates studio content (mirrors migration 0030)", () => {
     expect(hasSchedule({ kind: "class", title: "Old", schedule: "T3, T5 18:00" })).toBe(true);
   });
 
+  it("D198: customers booking on K's counts as the booking method for a trial/class with weekly times", () => {
+    const mat = { kind: "class" as const, title: "Mat", format: "Nhóm", slots: ["sat-08:00"] };
+    expect(offerMissing({ ...mat, ks_booking: true }, {}, pilates)).toEqual([]);
+    expect(offerMissing(mat, {}, pilates)).toEqual(["offer_booking"]);
+    expect(offerMissing({ kind: "trial", title: "Thử", format: "Nhóm", ks_booking: true }, {}, pilates)).toContain("offer_booking");
+    expect(offerMissing({ kind: "class", title: "1 kèm 1", format: "1 kèm 1", by_appointment: true, ks_booking: true }, {}, pilates)).toEqual(["offer_booking"]);
+    expect(offerMissing({ kind: "package", title: "Gói 10", ks_booking: true }, {}, pilates)).toEqual(["offer_booking"]);
+    expect(PartnerContentSchema.safeParse({ offers: [{ ...mat, ks_booking: "yes" }] }).success).toBe(false);
+    expect(pageMissing({ offers: [{ ...mat, ks_booking: true }] }, pilates)).toEqual([]);
+  });
+
   it("cleanContent drops empty studio facts and empty slot lists", () => {
     expect(cleanContent({ studio: { languages: [], bring: " " }, offers: [{ kind: "class", title: "Mat", slots: [] }] })).toEqual({ offers: [{ kind: "class", title: "Mat" }] });
   });

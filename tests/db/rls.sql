@@ -1586,6 +1586,35 @@ do $$ begin
   exception when others then insert into results values ('Q: a non-partner cannot write Q&A', true); end;
 end $$;
 reset role;
+-- 0037 D198: "customers book on K's" counts as the booking method --------------------------------------------
+insert into results select 'K: content accepts ks_booking (boolean only)',
+  partner_content_valid('{"offers":[{"kind":"class","title":"Mat","ks_booking":true}]}'::jsonb)
+  and not partner_content_valid('{"offers":[{"kind":"class","title":"Mat","ks_booking":"yes"}]}'::jsonb);
+insert into results select 'K: ks_booking + weekly times needs no outside link; without either, or by appointment, or with no times it does',
+  not ('offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"Mat","format":"Nhóm","slots":["sat-08:00"],"ks_booking":true}]}'::jsonb)))
+  and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"Mat","format":"Nhóm","slots":["sat-08:00"]}]}'::jsonb))
+  and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"1 kèm 1","format":"1 kèm 1","by_appointment":true,"ks_booking":true}]}'::jsonb))
+  and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"trial","title":"Thử","format":"Nhóm","ks_booking":true}]}'::jsonb))
+  and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"package","title":"Gói 10","sessions":10,"ks_booking":true}]}'::jsonb));
+insert into bk values ('kskey', booking_offer_key('Lớp đặt trên K''s'));
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+update partner_drafts set content = '{"hours":{"mon":[["07:00","20:00"]]},"offers":[{"kind":"class","title":"Lớp đặt trên K''s","format":"Nhóm nhỏ","max_people":4,"slots":["mon-18:00","thu-18:00"]}]}'
+  where establishment_id = 'sample-pilates-studio';
+do $$ begin
+  begin perform publish_partner_page('sample-pilates-studio'); insert into results values ('K: without a link or K''s booking, publish is refused', false);
+  exception when others then insert into results values ('K: without a link or K''s booking, publish is refused', sqlerrm like '%page_incomplete%offer_booking%'); end;
+end $$;
+update partner_drafts set content = jsonb_set(content, '{offers,0,ks_booking}', 'true') where establishment_id = 'sample-pilates-studio';
+insert into results select 'K: with K''s booking + weekly times, publish succeeds without a link', publish_partner_page('sample-pilates-studio') ? 'published_at';
+insert into results select 'K: publishing turns booking requests on (spots = max people)', count(*) = 1 and bool_and(mode = 'request' and spots = 4 and updated_by = '00000000-0000-0000-0000-000000000104')
+  from booking_settings where establishment_id = 'sample-pilates-studio' and offer_key = (select v from bk where k = 'kskey');
+select set_booking_settings('sample-pilates-studio', (select v from bk where k = 'kskey'), '{"mode":"off"}');
+select publish_partner_page('sample-pilates-studio');
+reset role;
+insert into results select 'K: republishing keeps the owner''s choice (booking stays off)', count(*) = 1 and bool_and(mode = 'off')
+  from booking_settings where establishment_id = 'sample-pilates-studio' and offer_key = (select v from bk where k = 'kskey');
+-- end 0037 ------------------------------------------------------------------------------------------------
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;
