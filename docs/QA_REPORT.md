@@ -1,5 +1,16 @@
 # QA report
 
+## Prepaid bookings + first-visit offer — D196, migration 0038 (2026-12-03, branch `claude/booking-prepay`, merged with `main` @ `1cf087d`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS) | ✅ ALL DB TESTS PASSED (410); 58 new `P2:` checks — payout account: bad BIN / account / name refused, managers cannot write, owners write, managers read without the staff flag, customers / guests / partners cannot read the table, no direct writes, only staff verify, changed account loses the check, removal refused while in use; prepayment needs a published price + payout account; % deposit 10–100; deposit snapshotted (30 % of 450.000₫ = 135.000₫); nothing to pay before the studio says yes; confirm → `awaiting_payment` with the 30-min deadline; only the booking's customer (and the studio) read what to pay; "I've paid" changes nothing but notifies; Received once → confirmed with who/when; waiting bookings hold their place; unpaid → expired releases it; a late payment cannot overfill, is accepted with room; first-visit: price below published (function + check), bookable class only, staff cap (admin only), −92 % shown to guests, 1 person, always full prepay, once per customer (function + unique index), places per week, attended customers refused; helpers internal; SQL amount rule = app rule |
+| 2 | `tests/unit/booking-payment.test.ts` | ✅ 10 tests — amounts (full, fixed + % deposit rounding / floor / cap), discount + price checks, VietQR payload with the booking code, account names, NAPAS list, countdown, HCMC weeks |
+| 3 | `e2e-auth/booking-prepay.spec.ts` | ✅ 3 tests × desktop + mobile on `sample-pilates-studio`: payout account → 30 % deposit → request (prepay note 135.000₫) → Confirm → QR payload (BIN, account, amount, code) + copy rows + countdown → I've paid → studio sees it → Received → confirmed; expiry → late Received; first-visit editor (not-below-price blocked, −92 %) → card on top → 1-person prepaid booking → "already used" |
+| 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **439** unit/integration · build · e2e **231** + 3 skipped · auth e2e **108** · modules e2e **74** |
+
+Not verified: the live Supabase project (migration not applied — merge to `main` applies it, D65); a real bank app scanning the QR (payload format is unit-tested against the EMVCo/NAPAS layout); auto-confirm (needs PO).
+
 ## Photos for every business type — D195 (2026-12-03, branch `claude/partner-photos-all`, up to date with `main` @ `9efca1c`)
 
 No SQL changed (0030/0034 already allow `photos` for every type), so `test:db` was not needed.
