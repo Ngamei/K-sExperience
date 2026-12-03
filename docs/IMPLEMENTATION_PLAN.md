@@ -110,7 +110,8 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D198 Customers book on K's counts as the booking method (migration 0037): publish without an outside link, booking auto-on in request mode — `test:db` (`K:`), unit, auth e2e
 - [x] D199 Prepaid bookings (migration 0038, WS2): payout account, deposit / full per class, awaiting payment + VietQR to the studio + I've paid + Received, expiry + late payment, first-visit offer (BOOK-03)
 - [ ] D199 follow-ups blocked on PO: automatic confirmation via payOS / SePay / Casso (BOOK-04); payment window + first-visit discount cap defaults; phone verification for one-offer-per-customer
-- [ ] WS3 Book now (instant + holds, migration 0039, D197) — after WS2 merges
+- [x] D197 Book now (migration 0039, WS3): instant mode, confirmed at once at the studio, 15-min hold while paying by VietQR, places left on the page (BOOK-05)
+- [ ] D197 follow-up blocked on PO: confirm the 15-min hold default (and auto-confirm, BOOK-04)
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
 - [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview

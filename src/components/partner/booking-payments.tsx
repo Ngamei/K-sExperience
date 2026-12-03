@@ -54,7 +54,7 @@ export function PaymentsDue({ rows, b }: { rows: Booking[]; b: BookingStrings })
   const p = payDict(locale);
   const { busy, err, run } = useAct(b);
   const [now] = useState(() => Date.now());
-  const due = rows.filter((r) => r.status === "awaiting_payment");
+  const due = rows.filter((r) => r.status === "awaiting_payment" || r.status === "held");  // D197: Book now holds too
   const late = rows.filter((r) => r.status === "expired" && r.pay_deadline && !r.paid_at && new Date(r.slot_start).getTime() > now);
   const at = (iso: string) => `${timeLabel(new Date(iso))}, ${dateLabel(new Date(iso), locale)}`;
   const item = (r: Booking, isLate: boolean) => (

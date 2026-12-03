@@ -224,11 +224,11 @@ createServer(async (req, res) => {
     const settingsOf = (est, k) => B.settings[`${est}|${k}`];
     const t = (iso) => new Date(iso).getTime();
     const taken = (est, k, ms, except) => B.rows.filter((b) => b.establishment_id === est && b.offer_key === k && b.id !== except
-      && ((["requested", "awaiting_payment", "confirmed"].includes(b.status) && t(b.slot_start) === ms) || (b.status === "suggested" && t(b.suggested_start) === ms))).reduce((n, b) => n + b.party_size, 0);
+      && ((["requested", "held", "awaiting_payment", "confirmed"].includes(b.status) && t(b.slot_start) === ms) || (b.status === "suggested" && t(b.suggested_start) === ms))).reduce((n, b) => n + b.party_size, 0);
     const expire = () => B.rows.forEach((b) => {
       const cut = (settingsOf(b.establishment_id, b.offer_key)?.cutoff_hours ?? 0) * HOUR;
       if ((b.status === "requested" && (t(b.reply_deadline) <= now || t(b.slot_start) <= now)) || (b.status === "suggested" && t(b.suggested_start) <= now + cut)
-        || (b.status === "awaiting_payment" && (t(b.pay_deadline) <= now || t(b.slot_start) <= now))) b.status = "expired";
+        || (["held", "awaiting_payment"].includes(b.status) && (t(b.pay_deadline) <= now || t(b.slot_start) <= now))) b.status = "expired";
     });
     const isOwner = (est) => P.access.some((x) => x.establishment_id === est && x.user_id === sub && !x.revoked_at && x.role === "owner");
     const hcmcDate = (ms) => new Date(ms + OFF).toISOString().slice(0, 10);
@@ -251,9 +251,9 @@ createServer(async (req, res) => {
       if (!canSee(a.est)) return send(res, 200, { offers: [], taken: [], first_visit: null });
       const list = offers(a.est).map((o) => { const k = key(o.title), st = settingsOf(a.est, k) ?? {}; return { offer_key: k, title: o.title, kind: o.kind, max_people: o.max_people ?? null, has_times: (o.slots ?? []).length > 0,
         mode: st.mode ?? "off", spots: st.spots ?? o.max_people ?? 1, free_cancel_hours: st.free_cancel_hours ?? 12, reply_hours: st.reply_hours ?? 12, cutoff_hours: st.cutoff_hours ?? 2, payment_mode: st.payment_mode ?? "at_studio",
-        price_vnd: o.price_vnd ?? null, deposit_type: st.deposit_type ?? null, deposit_value: st.deposit_value ?? null, pay_window_min: st.pay_window_min ?? 30 }; });
+        price_vnd: o.price_vnd ?? null, deposit_type: st.deposit_type ?? null, deposit_value: st.deposit_value ?? null, pay_window_min: st.pay_window_min ?? 30, hold_min: st.hold_min ?? 15 }; });
       const m = new Map();
-      for (const b of B.rows.filter((x) => x.establishment_id === a.est && ["requested", "awaiting_payment", "confirmed", "suggested"].includes(x.status))) { const at = b.suggested_start ?? b.slot_start, k2 = `${b.offer_key}|${t(at)}`; m.set(k2, { offer_key: b.offer_key, slot_start: new Date(t(at)).toISOString(), taken: (m.get(k2)?.taken ?? 0) + b.party_size }); }
+      for (const b of B.rows.filter((x) => x.establishment_id === a.est && ["requested", "held", "awaiting_payment", "confirmed", "suggested"].includes(x.status))) { const at = b.suggested_start ?? b.slot_start, k2 = `${b.offer_key}|${t(at)}`; m.set(k2, { offer_key: b.offer_key, slot_start: new Date(t(at)).toISOString(), taken: (m.get(k2)?.taken ?? 0) + b.party_size }); }
       let fv = firstVisit(a.est);
       if (fv) fv = { ...fv, used: [...new Set(Array.from({ length: 16 }, (_, d) => weekOf(now + d * 24 * HOUR)))].map((w) => ({ week: w, n: fvUsed(a.est, w) })),
         mine_used: Boolean(sub && B.rows.some((b) => b.customer_id === sub && b.establishment_id === a.est && ((b.first_visit_offer && counts(b)) || b.status === "attended"))) };
@@ -261,7 +261,7 @@ createServer(async (req, res) => {
     }
     if (!sub) return send(res, 401, { message: "not_authenticated" });
     if (fn === "partner_booking_badges") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id,
-      new_requests: B.rows.filter((b) => b.establishment_id === x.establishment_id && b.status === "requested").length, payments_due: B.rows.filter((b) => b.establishment_id === x.establishment_id && b.status === "awaiting_payment").length })));
+      new_requests: B.rows.filter((b) => b.establishment_id === x.establishment_id && b.status === "requested").length, payments_due: B.rows.filter((b) => b.establishment_id === x.establishment_id && ["held", "awaiting_payment"].includes(b.status)).length })));
     if (fn === "payout_account") { if (!isPartner(a.est) && !staff) return send(res, 403, { code: "42501", message: "not_partner" }); const x = B.payout[a.est]; return send(res, 200, x ? { bank_bin: x.bank_bin, account_no: x.account_no, account_name: x.account_name, updated_at: x.updated_at, ...(staff ? { verified_by_ks: false } : {}) } : null); }
     if (fn === "set_payout_account") {
       if (!isOwner(a.est)) return send(res, 403, { code: "42501", message: "not_owner" });
@@ -303,7 +303,7 @@ createServer(async (req, res) => {
     if (fn === "request_booking") {
       if (!canSee(a.est)) return refuse("unknown_listing");
       const o = offer(a.est, a.okey), st = settingsOf(a.est, a.okey), ms = t(a.slot);
-      if (!o || !st || st.mode !== "request") return refuse("booking_off");
+      if (!o || !st || !["request", "instant"].includes(st.mode)) return refuse("booking_off");
       if (!(o.slots ?? []).includes(slotOf(ms))) return refuse("not_a_class_time");
       if (ms <= now + st.cutoff_hours * HOUR) return refuse("too_late");
       if (ms > now + 15 * 24 * HOUR) return refuse("too_far");
@@ -330,8 +330,14 @@ createServer(async (req, res) => {
         price_vnd: price, published_price_vnd: o.price_vnd ?? null, amount_due_vnd: due(pm, st.deposit_type, st.deposit_value, price, a.party), first_visit_offer: Boolean(a.first_visit),
         pay_deadline: null, customer_paid_at: null, paid_at: null, price_unit: o.unit ?? null, free_cancel_hours: st.free_cancel_hours, reply_deadline: new Date(Math.min(now + st.reply_hours * HOUR, ms - st.cutoff_hours * HOUR)).toISOString(),
         late_cancel: false, created_at: new Date().toISOString(), updated_at: new Date().toISOString(), decided_at: null };
+      // 0039 (D197) Book now: confirmed at once at the studio, otherwise held while paying
+      if (st.mode === "instant") {
+        b.instant = true; b.decided_at = new Date().toISOString();
+        if (b.amount_due_vnd == null) b.status = "confirmed";
+        else { if (!B.payout[a.est]) return refuse("no_payout_account"); b.status = "held"; b.pay_deadline = new Date(Math.min(now + (st.hold_min ?? 15) * 60e3, ms)).toISOString(); }
+      }
       B.rows.push(b);
-      return send(res, 200, { id: b.id, code, reply_deadline: b.reply_deadline, amount_due_vnd: b.amount_due_vnd, pay_window_min: st.pay_window_min ?? 30 });
+      return send(res, 200, { id: b.id, code, status: b.status, reply_deadline: b.reply_deadline, pay_deadline: b.pay_deadline, amount_due_vnd: b.amount_due_vnd, pay_window_min: st.pay_window_min ?? 30 });
     }
     const b = B.rows.find((x) => x.id === a.bid);
     if (fn === "respond_booking") {
@@ -362,30 +368,30 @@ createServer(async (req, res) => {
       if (!b || !(b.customer_id === sub || isPartner(b.establishment_id))) return refuse("not_found");
       if (t(b.slot_start) <= now) return refuse("bad_transition");
       if (b.customer_id === sub) {
-        if (!["requested", "suggested", "awaiting_payment", "confirmed"].includes(b.status)) return refuse("bad_transition");
+        if (!["requested", "suggested", "held", "awaiting_payment", "confirmed"].includes(b.status)) return refuse("bad_transition");
         Object.assign(b, { late_cancel: b.status === "confirmed" && now > t(b.slot_start) - b.free_cancel_hours * HOUR, status: "cancelled_by_customer" });
         return send(res, 200, b.status);
       }
-      if (!["confirmed", "suggested", "awaiting_payment"].includes(b.status)) return refuse("bad_transition");
+      if (!["confirmed", "suggested", "held", "awaiting_payment"].includes(b.status)) return refuse("bad_transition");
       Object.assign(b, { status: "cancelled_by_studio", studio_message: a.message?.trim() || b.studio_message });
       return send(res, 200, b.status);
     }
     if (fn === "booking_payment") {
       if (!b || !(b.customer_id === sub || isPartner(b.establishment_id))) return refuse("not_found");
-      if (b.status !== "awaiting_payment") return refuse("bad_transition");
+      if (!["held", "awaiting_payment"].includes(b.status)) return refuse("bad_transition");
       const x = B.payout[b.establishment_id]; if (!x) return refuse("no_payout_account");
       return send(res, 200, { bank_bin: x.bank_bin, account_no: x.account_no, account_name: x.account_name, amount_vnd: b.amount_due_vnd, message: b.code.replace("-", ""), pay_deadline: b.pay_deadline });
     }
     if (fn === "booking_customer_paid") {
       if (!b || b.customer_id !== sub) return refuse("not_found");
-      if (b.status !== "awaiting_payment") return refuse("bad_transition");
+      if (!["held", "awaiting_payment"].includes(b.status)) return refuse("bad_transition");
       b.customer_paid_at ??= new Date().toISOString();
       return send(res, 204);
     }
     if (fn === "mark_booking_paid") {
       if (!b || !isPartner(b.establishment_id)) return refuse("not_found");
       if (b.amount_due_vnd == null) return refuse("nothing_to_pay");
-      if (!(b.status === "awaiting_payment" || (b.status === "expired" && b.pay_deadline && !b.paid_at))) return refuse("bad_transition");
+      if (!(["held", "awaiting_payment"].includes(b.status) || (b.status === "expired" && b.pay_deadline && !b.paid_at))) return refuse("bad_transition");
       if (b.status === "expired") {
         if (t(b.slot_start) <= now) return refuse("too_late");
         if (taken(b.establishment_id, b.offer_key, t(b.slot_start), b.id) + b.party_size > (settingsOf(b.establishment_id, b.offer_key)?.spots ?? 1)) return refuse("full");

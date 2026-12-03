@@ -11,17 +11,20 @@ export type { DepositType, PaymentMode } from "./payment";
 export class BookingError extends Error {}
 const fail = (e: { message: string } | null) => { if (e) throw new BookingError(e.message); };
 
-export type BookingMode = "off" | "request";
+export type BookingMode = "off" | "request" | "instant";
 export interface OfferBooking {
   offer_key: string; title: string; kind: "trial" | "class"; max_people: number | null; has_times: boolean;
   mode: BookingMode; spots: number; free_cancel_hours: number; reply_hours: 2 | 12 | 24; cutoff_hours: number; payment_mode: PaymentMode;
   /** D199 */ price_vnd: number | null; deposit_type: DepositType | null; deposit_value: number | null; pay_window_min: number;
+  /** D197 Book now: minutes a place is held while the customer pays */ hold_min: number;
 }
 /** D199 · the business's first-visit offer when it can be booked now (always prepaid, one per customer). */
 export interface FirstVisitOffer {
   offer_key: string; title: string; price_vnd: number; published_price_vnd: number; unit: string | null; discount_pct: number;
   spots_per_week: number; starts_on: string; ends_on: string; used: { week: string; n: number }[]; mine_used: boolean;
 }
+/** request_booking result: a request ("requested"), or Book now — "confirmed" at once (at the studio) or "held" while paying (D197). */
+export interface BookingResult { id: string; code: string; status: "requested" | "confirmed" | "held"; reply_deadline: string; pay_deadline: string | null; amount_due_vnd: number | null; pay_window_min: number }
 export interface BookingFacts { offers: OfferBooking[]; taken: Taken[]; first_visit: FirstVisitOffer | null }
 export interface Booking {
   id: string; code: string; establishment_id: string; establishment_name: string; establishment_address: string | null; lat: number | null; lon: number | null; is_sample: boolean;
@@ -30,10 +33,10 @@ export interface Booking {
   status: BookingStatus; suggested_start: string | null; suggested_end: string | null; studio_message: string | null;
   payment_mode: PaymentMode; price_vnd: number | null; price_unit: string | null; free_cancel_hours: number; reply_deadline: string; late_cancel: boolean;
   /** D199 */ amount_due_vnd: number | null; published_price_vnd: number | null; first_visit_offer: boolean; pay_deadline: string | null;
-  customer_paid_at: string | null; paid_at: string | null;
+  customer_paid_at: string | null; paid_at: string | null; instant?: boolean;
   created_at: string; updated_at: string; decided_at: string | null;
 }
-export type BookingSettingsInput = Pick<OfferBooking, "mode" | "spots" | "free_cancel_hours" | "reply_hours" | "cutoff_hours" | "payment_mode" | "deposit_type" | "deposit_value" | "pay_window_min">;
+export type BookingSettingsInput = Pick<OfferBooking, "mode" | "spots" | "free_cancel_hours" | "reply_hours" | "cutoff_hours" | "payment_mode" | "deposit_type" | "deposit_value" | "pay_window_min" | "hold_min">;
 
 /** Error code from a refused call: booking_refused:<code>, or the generic access codes. */
 export function bookingErrorCode(message: string | undefined): string {
@@ -49,12 +52,12 @@ export async function bookingFacts(sb: SupabaseClient, est: string): Promise<Boo
   const d = (data ?? {}) as Partial<BookingFacts>;
   return { offers: d.offers ?? [], taken: d.taken ?? [], first_visit: d.first_visit ?? null };
 }
-export async function requestBooking(sb: SupabaseClient, a: { est: string; offerKey: string; slot: Date; party: number; firstTime: boolean; note?: string; sharePhone: boolean; phone?: string; firstVisit?: boolean }): Promise<{ id: string; code: string; reply_deadline: string; amount_due_vnd: number | null; pay_window_min: number }> {
+export async function requestBooking(sb: SupabaseClient, a: { est: string; offerKey: string; slot: Date; party: number; firstTime: boolean; note?: string; sharePhone: boolean; phone?: string; firstVisit?: boolean }): Promise<BookingResult> {
   const { data, error } = await sb.rpc("request_booking", {
     est: a.est, okey: a.offerKey, slot: a.slot.toISOString(), party: a.party, first: a.firstTime,
     customer_note: a.note?.trim() || null, share: a.sharePhone, phone: a.sharePhone ? a.phone?.trim() || null : null, first_visit: Boolean(a.firstVisit),
   }); fail(error);
-  return data as { id: string; code: string; reply_deadline: string; amount_due_vnd: number | null; pay_window_min: number };
+  return data as BookingResult;
 }
 export async function myBookings(sb: SupabaseClient): Promise<Booking[]> {
   const { data, error } = await sb.rpc("my_bookings"); fail(error);

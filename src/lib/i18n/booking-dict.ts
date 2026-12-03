@@ -5,6 +5,13 @@ import { payDict } from "./pay-dict";
 const vi = {
   // customer sheet (B1)
   sheetTitle: "Gửi yêu cầu đặt chỗ",
+  // D197 Book now
+  sheetTitleInstant: "Đặt ngay", tapToBookInstant: "Chọn giờ để đặt ngay · xác nhận ngay", sendInstant: "Đặt ngay", sendHold: "Giữ chỗ & thanh toán",
+  instantAtStudio: "Trả tại studio · chỗ của bạn tùy tình trạng thực tế khi bạn đến.", instantAtStudioBody: "Đặt ngay được xác nhận ngay, không cần chờ studio. Chỉ lượt đã trả trước mới là chỗ được đảm bảo.",
+  holdNote: "Chỗ được giữ {min} phút trong lúc bạn chuyển {amount} qua VietQR.", holdBody: "Studio xác nhận khi nhận được tiền. Chưa trả kịp → hết hạn, chỗ được nhả cho người khác.",
+  bookedTitle: "Đã đặt {code}", bookedBody: "Đặt ngay đã xác nhận. Thanh toán tại studio.", heldTitle: "Đang giữ chỗ {code}", heldBody: "Chuyển khoản trong {min} phút để giữ chỗ.", payNowBtn: "Thanh toán ngay",
+  leftShort: "còn {n}", fullShort: "đầy", instantBadge: "Đặt ngay",
+  holdLabel: "Giữ chỗ khi khách thanh toán (phút)", holdHint: "Đặt ngay + trả trước: chỗ được giữ chừng này phút; quá hạn → hết hạn, nhả chỗ. Mặc định 15 (chờ PO chốt).",
   tapToBook: "Chọn giờ để gửi yêu cầu đặt chỗ",
   klass: "Lớp", date: "Ngày", when: "Ngày giờ", party: "Số người", price: "Giá", fewer: "Bớt", more: "Thêm",
   priceUnpublished: "Studio chưa công bố giá",
@@ -41,7 +48,7 @@ const vi = {
   studioMessage: "Lời nhắn của studio",
   noticeEmail: "Bạn xem trạng thái tại đây. Email / Zalo khi studio trả lời: sắp có (cần PO duyệt).",
   status: {
-    requested: "Chờ studio xác nhận", suggested: "Studio đề xuất giờ khác", awaiting_payment: "Đã nhận · chờ thanh toán", confirmed: "Đã xác nhận", declined: "Studio từ chối", expired: "Hết hạn",
+    requested: "Chờ studio xác nhận", suggested: "Studio đề xuất giờ khác", held: "Đang giữ chỗ · chờ thanh toán", awaiting_payment: "Đã nhận · chờ thanh toán", confirmed: "Đã xác nhận", declined: "Studio từ chối", expired: "Hết hạn",
     cancelled_by_customer: "Bạn đã hủy", cancelled_by_studio: "Studio đã hủy", attended: "Đã đến", no_show: "Không đến",
   } as Record<string, string>,
   // studio (B2)
@@ -60,7 +67,7 @@ const vi = {
   waitingCustomer: "Chờ khách trả lời đề xuất",
   recent: "Gần đây",
   settingsTitle: "Cài đặt đặt chỗ", settingsFor: "Cài đặt đặt chỗ · {title}",
-  mode: "Cách đặt chỗ", modeOff: "Tắt", modeRequest: "Yêu cầu · tôi xác nhận", modeInstant: "Đặt ngay · sắp có",
+  mode: "Cách đặt chỗ", modeOff: "Tắt", modeRequest: "Yêu cầu · tôi xác nhận", modeInstant: "Đặt ngay",
   spots: "Số chỗ mỗi buổi",
   paymentLabel: "Thanh toán", payAtStudio: "Tại studio", payDeposit: "Cọc qua VietQR", payFull: "Trả đủ qua VietQR",
   freeCancelLabel: "Hủy miễn phí trước", replyLabel: "Trả lời yêu cầu trong", replyHint: "Quá hạn → yêu cầu tự hết hạn, khách thấy trạng thái “Hết hạn”.",
@@ -85,6 +92,12 @@ const vi = {
 
 const en: typeof vi = {
   sheetTitle: "Send a booking request",
+  sheetTitleInstant: "Book now", tapToBookInstant: "Pick a time to book now · confirmed at once", sendInstant: "Book now", sendHold: "Hold my place & pay",
+  instantAtStudio: "Pay at the studio · your place depends on availability when you arrive.", instantAtStudioBody: "Book now is confirmed at once, no waiting for the studio. Only a prepaid booking is a secured place.",
+  holdNote: "Your place is held for {min} minutes while you transfer {amount} by VietQR.", holdBody: "The studio confirms when the money arrives. Not paid in time → it expires and the place goes to someone else.",
+  bookedTitle: "Booked {code}", bookedBody: "Book now is confirmed. Pay at the studio.", heldTitle: "Place held {code}", heldBody: "Transfer within {min} minutes to keep your place.", payNowBtn: "Pay now",
+  leftShort: "{n} left", fullShort: "full", instantBadge: "Book now",
+  holdLabel: "Hold while the customer pays (minutes)", holdHint: "Book now + prepayment: the place is held this long; after that it expires and is released. Default 15 (PO to confirm).",
   tapToBook: "Pick a time to send a booking request",
   klass: "Class", date: "Date", when: "Date & time", party: "People", price: "Price", fewer: "Fewer", more: "More",
   priceUnpublished: "The studio has not published a price",
@@ -120,7 +133,7 @@ const en: typeof vi = {
   studioMessage: "Message from the studio",
   noticeEmail: "Follow the status here. Email / Zalo when the studio answers: coming (needs PO approval).",
   status: {
-    requested: "Waiting for the studio", suggested: "Studio suggests another time", awaiting_payment: "Accepted · waiting for payment", confirmed: "Confirmed", declined: "Declined by the studio", expired: "Expired",
+    requested: "Waiting for the studio", suggested: "Studio suggests another time", held: "Place held · waiting for payment", awaiting_payment: "Accepted · waiting for payment", confirmed: "Confirmed", declined: "Declined by the studio", expired: "Expired",
     cancelled_by_customer: "You cancelled", cancelled_by_studio: "Cancelled by the studio", attended: "Attended", no_show: "No-show",
   },
   tabPage: "Public page", tabBookings: "Bookings", newCount: "{n} new",
@@ -138,7 +151,7 @@ const en: typeof vi = {
   waitingCustomer: "Waiting for the customer to answer",
   recent: "Recent",
   settingsTitle: "Booking settings", settingsFor: "Booking settings · {title}",
-  mode: "How to book", modeOff: "Off", modeRequest: "Request · I confirm", modeInstant: "Book now · coming",
+  mode: "How to book", modeOff: "Off", modeRequest: "Request · I confirm", modeInstant: "Book now",
   spots: "Places per class",
   paymentLabel: "Payment", payAtStudio: "At the studio", payDeposit: "Deposit by VietQR", payFull: "Pay in full by VietQR",
   freeCancelLabel: "Free cancellation up to", replyLabel: "Answer requests within", replyHint: "After that the request expires and the customer sees “Expired”.",

@@ -76,3 +76,17 @@ describe("helpers", () => {
     expect(hcmcDate(new Date("2026-12-06T17:30:00Z"))).toBe("2026-12-07");
   });
 });
+
+describe("Book now places left (D197)", () => {
+  it("the owner's places minus open bookings, at the slot's next bookable date", async () => {
+    const { nextLeft, isWaitingForPayment, isOpenBooking } = await import("@/lib/booking/slots");
+    const now = new Date("2026-12-03T05:00:00Z"); // Thu 3 Dec, 12:00 HCMC
+    const next = new Date("2026-12-08T11:00:00Z"); // Tue 8 Dec, 18:00 HCMC
+    expect(nextLeft("tue-18:00", 2, "k", [], now)).toEqual({ at: next, left: 2 });
+    expect(nextLeft("tue-18:00", 2, "k", [{ offer_key: "k", slot_start: next.toISOString(), taken: 1 }, { offer_key: "x", slot_start: next.toISOString(), taken: 5 }], now)?.left).toBe(1);
+    expect(nextLeft("tue-18:00", 1, "k", [{ offer_key: "k", slot_start: next.toISOString(), taken: 3 }], now)?.left).toBe(0); // never negative
+    expect(nextLeft("bad", 2, "k", [], now)).toBeNull();
+    expect(isWaitingForPayment("held") && isWaitingForPayment("awaiting_payment") && !isWaitingForPayment("confirmed")).toBe(true);
+    expect(isOpenBooking("held")).toBe(true);
+  });
+});
