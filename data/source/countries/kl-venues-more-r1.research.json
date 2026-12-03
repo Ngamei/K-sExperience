@@ -1,0 +1,1155 @@
+{
+  "batchId": "CC-KL-002",
+  "city": "Kuala Lumpur",
+  "researchedOn": "2026-12-03",
+  "method": "Web research round 1 (CC-KL-002, CC-KL-003, CC-KL-004, CC-KL-005): guides, Michelin, Time Out, press and listings naming the dish at the venue; evidence mostly from search-result excerpts (most food sites could not be opened from the research environment). Reviewed by Claude Code: weak or mismatched links removed.",
+  "venues": [
+    {
+      "name": "Nasi Kerabu Mek (UTC Sentul)",
+      "address": "B-3-10, UTC Sentul, Jalan 7/48A, Sentul Perdana, Bandar Baru Sentul, Sentul, Kuala Lumpur",
+      "district": "Sentul",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.malaymail.com/news/eat/drink/2022/01/28/phase-four-takeaway-grab-some-ayam-percik-gulai-kawah-and-solok-lada-at-utc/2038152"
+      ],
+      "offerings": [
+        {
+          "item": "solok-lada",
+          "evidence": "Malay Mail (28 Jan 2022) review of this Kelantanese stall names its solok lada among the highlights (headline: 'Grab some ayam percik, gulai kawah and solok lada at UTC Sentul's Nasi Kerabu Mek').",
+          "url": "https://www.malaymail.com/news/eat/drink/2022/01/28/phase-four-takeaway-grab-some-ayam-percik-gulai-kawah-and-solok-lada-at-utc/2038152"
+        },
+        {
+          "item": "pajeri-nanas",
+          "evidence": "Same Malay Mail review lists the stall's pajeri nenas (pineapple pajeri) among the highlights alongside ayam percik, gulai kawah and solok lada.",
+          "url": "https://www.malaymail.com/news/eat/drink/2022/01/28/phase-four-takeaway-grab-some-ayam-percik-gulai-kawah-and-solok-lada-at-utc/2038152"
+        },
+        {
+          "item": "laksam",
+          "evidence": "Reviewer sampled the laksam sold at the stall; the article notes the stall does not make the laksam itself but sources it elsewhere.",
+          "url": "https://www.malaymail.com/news/eat/drink/2022/01/28/phase-four-takeaway-grab-some-ayam-percik-gulai-kawah-and-solok-lada-at-utc/2038152"
+        }
+      ]
+    },
+    {
+      "name": "Restoran Nasi Kerabu Keramat",
+      "address": "No. 9, Jalan 46B/26, Taman Sri Rampai, Kuala Lumpur",
+      "district": "Setapak (Taman Sri Rampai)",
+      "venueType": "eatery",
+      "sources": [
+        "https://says.com/my/lifestyle/restoran-masakan-kelantan-wajib-cuba-di-kl-pj"
+      ],
+      "offerings": [
+        {
+          "item": "nasi-tumpang",
+          "evidence": "SAYS list of Kelantanese restaurants in KL & PJ: besides nasi kerabu, 'Nasi Tumpang' is also served here (hours given 7.30am-6pm Sat-Thu, closed Fri).",
+          "url": "https://says.com/my/lifestyle/restoran-masakan-kelantan-wajib-cuba-di-kl-pj"
+        }
+      ]
+    },
+    {
+      "name": "Kak La Nasi Berlauk (Sentul)",
+      "address": "No. 653, Jalan Changkat, Sentul, Kuala Lumpur",
+      "district": "Sentul",
+      "venueType": "eatery",
+      "sources": [
+        "https://says.com/my/seismik/nasi-berlauk-kak-la-menghidangkan-makanan-kelantan-yang-paling-authentic-di-kuala-lumpur",
+        "https://says.com/my/lifestyle/restoran-masakan-kelantan-wajib-cuba-di-kl-pj"
+      ],
+      "offerings": [
+        {
+          "item": "nasi-berlauk",
+          "evidence": "SAYS feature on Kak La Nasi Berlauk @ Sentul, a stall serving Kelantanese nasi berlauk with ~10 types of Kelantan gulai; also listed in SAYS' Kelantan restaurants in KL list at the same address.",
+          "url": "https://says.com/my/seismik/nasi-berlauk-kak-la-menghidangkan-makanan-kelantan-yang-paling-authentic-di-kuala-lumpur"
+        }
+      ]
+    },
+    {
+      "name": "Restoran Bok's Kito",
+      "address": "38G, Jalan Tun Mohd Fuad 2, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+      "district": "Taman Tun Dr Ismail",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.malaymail.com/news/eat-drink/2023/12/03/ayam-percik-daging-kerutup-and-gulai-ikan-shine-brightly-at-ttdis-restoran-boks-kito/105509"
+      ],
+      "offerings": [
+        {
+          "item": "kerutuk-daging",
+          "evidence": "Malay Mail (3 Dec 2023): reviewer's favourite was Nasi Dagang Daging Kerutup — beef in a dark, caramelised gravy ('daging kerutup' spelling of kerutuk daging).",
+          "url": "https://www.malaymail.com/news/eat-drink/2023/12/03/ayam-percik-daging-kerutup-and-gulai-ikan-shine-brightly-at-ttdis-restoran-boks-kito/105509"
+        }
+      ]
+    },
+    {
+      "name": "Segambut Yong Tau Foo (Ateng Stall)",
+      "address": "No. 67, Jalan Segambut, Taman Segambut, 51200 Kuala Lumpur",
+      "district": "Segambut",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.malaymail.com/news/eat-drink/2024/03/20/yong-tau-foo-and-penang-rojak-headline-segambut-yong-tau-foo/124424"
+      ],
+      "offerings": [
+        {
+          "item": "penang-rojak",
+          "evidence": "Malay Mail (20 Mar 2024): 'Yong tau foo and Penang rojak headline Segambut Yong Tau Foo' — the Penang rojak from Ateng Stall is described as a must-try.",
+          "url": "https://www.malaymail.com/news/eat-drink/2024/03/20/yong-tau-foo-and-penang-rojak-headline-segambut-yong-tau-foo/124424"
+        }
+      ]
+    },
+    {
+      "name": "Jaipur Curry House (TTDI)",
+      "address": "32, Jalan Tun Mohd Fuad 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+      "district": "Taman Tun Dr Ismail",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.malaymail.com/news/eat-drink/2026/03/19/breakfast-at-jaipur-curry-house-in-ttdi-a-special-uttapam-and-truly-satisfying-curry-puffs/213150"
+      ],
+      "offerings": [
+        {
+          "item": "curry-puff",
+          "evidence": "Malay Mail (19 Mar 2026) breakfast review praises its 'truly satisfying curry puffs', lightly spicy and packed with potatoes and onions.",
+          "url": "https://www.malaymail.com/news/eat-drink/2026/03/19/breakfast-at-jaipur-curry-house-in-ttdi-a-special-uttapam-and-truly-satisfying-curry-puffs/213150"
+        }
+      ]
+    },
+    {
+      "name": "Restoran Rebung Chef Ismail",
+      "address": "5-2, Aras 5, Parkir Bertingkat Bukit Aman, Jalan Tanglin, Tasik Perdana, 50480 Kuala Lumpur",
+      "district": "Tasik Perdana",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.tatlerasia.com/dining/restoran-rebung-chef-ismail",
+        "https://www.timeout.com/kuala-lumpur/restaurants/restoran-rebung-chef-ismail"
+      ],
+      "offerings": [
+        {
+          "item": "ulam",
+          "evidence": "Guide/review coverage of the Malay buffet describes 'ulam-ulaman' (local herbs and vegetables eaten raw as sides) and 'various types of ulam and kerabu' on the buffet.",
+          "url": "https://www.tatlerasia.com/dining/restoran-rebung-chef-ismail"
+        },
+        {
+          "item": "kerabu",
+          "evidence": "Same coverage lists 'various types of ulam and kerabu' on the buffet; a visitor notes kerabu can be added to rice with toasted coconut and fish flakes.",
+          "url": "https://www.tatlerasia.com/dining/restoran-rebung-chef-ismail"
+        }
+      ]
+    },
+    {
+      "name": "Wong Mei Kee",
+      "nameLocal": "黃美記",
+      "address": "30 Jalan Nyonya, off Jalan Pudu, Pudu, 55100 Kuala Lumpur",
+      "district": "Pudu",
+      "venueType": "eatery",
+      "sources": [
+        "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/wong-mei-kee",
+        "https://www.burpple.com/wong-mei-kee-restaurant"
+      ],
+      "offerings": [
+        {
+          "item": "siu-yuk",
+          "evidence": "Michelin Bib Gourmand listing: stall draws crowds for char siew, roast chicken and the coveted siew yoke (crackling skin, succulent meat) with homemade chilli sauce.",
+          "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/wong-mei-kee"
+        },
+        {
+          "item": "char-siu-rice",
+          "evidence": "Michelin/Burpple: known for char siew; reviewers order char siew (with roast chicken and siew yoke) with a portion of oil rice.",
+          "url": "https://www.burpple.com/wong-mei-kee-restaurant"
+        }
+      ]
+    },
+    {
+      "name": "Sek Yuen",
+      "nameLocal": "適苑",
+      "address": "313 Jalan Pudu, Pudu, 55100 Kuala Lumpur",
+      "district": "Pudu",
+      "venueType": "restaurant",
+      "sources": [
+        "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/sek-yuen",
+        "https://burpple.com/sek-yuen-restaurant"
+      ],
+      "offerings": [
+        {
+          "item": "cantonese-fried-noodles",
+          "evidence": "Burpple diners recommend the Char Siew and Fish Paste Sang Mee at this Cantonese restaurant (open since 1948). Note: Burpple lists 315 Jalan Pudu, Michelin 313 Jalan Pudu.",
+          "url": "https://burpple.com/sek-yuen-restaurant"
+        }
+      ]
+    },
+    {
+      "name": "Fatt Kee Roast Duck & Chicken Restaurant",
+      "nameLocal": "发记烧腊饭档",
+      "address": "42 Jalan Landak, off Jalan Pudu, 55100 Kuala Lumpur",
+      "district": "Pudu",
+      "venueType": "eatery",
+      "sources": [
+        "https://elinchow.blogspot.com/2022/12/pudu-kuala-lumpur-fatt-kee-roast-duck.html",
+        "https://thesmartlocal.my/pudu-food-guide/amp/"
+      ],
+      "offerings": [
+        {
+          "item": "roast-duck-rice",
+          "evidence": "Roadside roast-meat stall known for roasted meat over rice; roast duck is served alongside roast chicken, roast pork and char siew (Elin Chow blog Dec 2022; TheSmartLocal Pudu guide).",
+          "url": "https://elinchow.blogspot.com/2022/12/pudu-kuala-lumpur-fatt-kee-roast-duck.html"
+        },
+        {
+          "item": "char-siu-rice",
+          "evidence": "Reviewers highlight its char siew, served as roasted meat over rice.",
+          "url": "https://thesmartlocal.my/pudu-food-guide/amp/"
+        }
+      ]
+    },
+    {
+      "name": "Yu Xiang BM Yam Rice",
+      "address": "39A Jalan 6/38D, Taman Sri Sinar, Segambut, Kuala Lumpur",
+      "district": "Segambut",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.malaymail.com/news/eat-drink/2025/05/26/taman-sri-sinars-yu-xiang-bm-yam-rice-dim-sum-is-a-reliable-standby-when-cravings-for-yam-rice-and-pickled-vegetable-soup-strikes/178173"
+      ],
+      "offerings": [
+        {
+          "item": "yam-rice",
+          "evidence": "Malay Mail (May 2025): yam rice takes centre stage, with braised meat, beancurd, egg and soups built around it; dim sum has since been dropped from the menu.",
+          "url": "https://www.malaymail.com/news/eat-drink/2025/05/26/taman-sri-sinars-yu-xiang-bm-yam-rice-dim-sum-is-a-reliable-standby-when-cravings-for-yam-rice-and-pickled-vegetable-soup-strikes/178173"
+        }
+      ]
+    },
+    {
+      "name": "Oriental Treasure",
+      "nameLocal": "宋城酒家",
+      "address": "Unit 1-2 & 1-3, 1st Floor, The Sphere, No. 1 Avenue 1, Bangsar South City, 8 Jalan Kerinchi, 59200 Kuala Lumpur",
+      "district": "Bangsar South",
+      "venueType": "restaurant",
+      "sources": [
+        "https://live2makan.com/2023/07/27/oriental-treasure-%e5%ae%8b%e5%9f%8e%e9%85%92%e5%ae%b6-kl/",
+        "https://www.tatlerasia.com/maps/best-dim-sum-spots-malaysia",
+        "https://newswav.com/article/where-to-find-the-best-wat-tan-hor-in-kl-and-pj-with-plenty-of-wok-hei-A2507_yCiHZy"
+      ],
+      "offerings": [
+        {
+          "item": "dim-sum",
+          "evidence": "Tatler Asia best dim sum list: a showcase of contemporary dim sum (salted egg yolk buns, meat and tangerine peel dumplings, chicken feet); reviewers praise har gaw, siu mai, yam puff; dim sum served at lunch.",
+          "url": "https://www.tatlerasia.com/maps/best-dim-sum-spots-malaysia"
+        },
+        {
+          "item": "wat-tan-hor",
+          "evidence": "Newswav 'best wat tan hor in KL and PJ': its wat tan hor is one of the highlights of its noodle dishes.",
+          "url": "https://newswav.com/article/where-to-find-the-best-wat-tan-hor-in-kl-and-pj-with-plenty-of-wok-hei-A2507_yCiHZy"
+        }
+      ]
+    },
+    {
+      "name": "Samudra Exotic River Fish Restaurant",
+      "address": "61 Jalan Raja Abdullah, Kampung Baru, 50300 Kuala Lumpur",
+      "district": "Kampung Baru",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.trip.com/travel-guide/kuala-lumpur-45-restaurant/samudra-exotic-river-fish-restaurant-17772347/"
+      ],
+      "offerings": [
+        {
+          "item": "gulai-tempoyak-ikan-patin",
+          "evidence": "Trip.com diner review: the Patin Sangkar set includes patin cooked masak lemak tempoyak (very spicy).",
+          "url": "https://www.trip.com/travel-guide/kuala-lumpur-45-restaurant/samudra-exotic-river-fish-restaurant-17772347/"
+        }
+      ]
+    },
+    {
+      "name": "Yut Kee",
+      "address": "1 Jalan Kamunting, off Jalan Dang Wangi, 50300 Kuala Lumpur",
+      "district": "Chow Kit",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.freemalaysiatoday.com/category/leisure/2020/09/16/yut-kee-serving-traditional-hainanese-food-since-1928",
+        "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/yut-kee",
+        "https://2bearbear.com/?p=35928"
+      ],
+      "offerings": [
+        {
+          "item": "chicken-chop",
+          "evidence": "Hainanese kopitiam since 1928; reviewers call the Hainanese chicken chop the signature: breaded chicken thigh deep-fried golden, served with fried potatoes, carrots, peas and onions in a savoury gravy.",
+          "url": "https://www.freemalaysiatoday.com/category/leisure/2020/09/16/yut-kee-serving-traditional-hainanese-food-since-1928"
+        },
+        {
+          "item": "roti-babi",
+          "evidence": "Roti babi, fried bread filled with minced pork and onion, eaten with Worcestershire sauce; named as one of Yut Kee's best-known dishes.",
+          "url": "https://www.freemalaysiatoday.com/category/leisure/2020/09/16/yut-kee-serving-traditional-hainanese-food-since-1928"
+        },
+        {
+          "item": "mee-hailam",
+          "evidence": "Hailam mee (Hainanese noodles) with pork, squid, fishcake and vegetables, named among Yut Kee's signature dishes in a review titled '...Hainan Coffeeshop with Pork Chop and Hailam Mee'.",
+          "url": "https://2bearbear.com/?p=35928"
+        }
+      ]
+    },
+    {
+      "name": "Limapulo: Baba Can Cook",
+      "address": "50 Jalan Doraisamy, 50300 Kuala Lumpur",
+      "district": "Chow Kit",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.burpple.com/limapulo-baba-can-cook/reviews",
+        "https://www.weekendnotes.com/limapulo-baba-can-cook/"
+      ],
+      "offerings": [
+        {
+          "item": "kuih-pie-tee",
+          "evidence": "Burpple/review: the pai tee here is 'super crispy and one of the best pai tee's I've had in a long time', topped with a fresh de-shelled prawn (one other reviewer said it could be skipped).",
+          "url": "https://www.burpple.com/limapulo-baba-can-cook/reviews"
+        }
+      ]
+    },
+    {
+      "name": "Bunga Kantan by Little Penang Kafe",
+      "address": "Lot 1F-28, Bangsar Village II, Bangsar Baru, 59100 Kuala Lumpur",
+      "district": "Bangsar",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.malaymail.com/news/eat-drink/2026/02/09/bangsars-bunga-kantan-by-little-penang-kafe-brings-treasured-nonya-family-dishes-to-the-table/208531"
+      ],
+      "offerings": [
+        {
+          "item": "kari-kapitan",
+          "evidence": "Malay Mail (9 Feb 2026): Kari Kapitan (RM38) with its rich spice paste, cooked from a family-archive recipe; Penang Nyonya restaurant opened end-2025 by the Little Penang Kafe family.",
+          "url": "https://www.malaymail.com/news/eat-drink/2026/02/09/bangsars-bunga-kantan-by-little-penang-kafe-brings-treasured-nonya-family-dishes-to-the-table/208531"
+        },
+        {
+          "item": "kuih-pie-tee",
+          "evidence": "Malay Mail (9 Feb 2026): The Platter (RM38) includes Prawn & Chicken Toast, Sambal Hae Bee Pulut, Pai Tee and Lorbak.",
+          "url": "https://www.malaymail.com/news/eat-drink/2026/02/09/bangsars-bunga-kantan-by-little-penang-kafe-brings-treasured-nonya-family-dishes-to-the-table/208531"
+        }
+      ]
+    },
+    {
+      "name": "Restoran Dapur Sarawak",
+      "address": "19 Jalan Sarikei, off Jalan Pahang, 53000 Kuala Lumpur",
+      "district": "Pekeliling",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.malaymail.com/news/eat/drink/2018/06/25/the-authentic-flavours-of-sarawak/1645158",
+        "https://utusantv.com/2020/12/27/aneka-juadah-asli-dari-bumi-kenyalang-di-restoran-dapur-sarawak/"
+      ],
+      "offerings": [
+        {
+          "item": "tomato-mee",
+          "evidence": "Malay Mail (2018) describes the crispy tomato noodles at Dapur Sarawak, a dish much-loved in Kuching, with a gravy that is slightly acidic rather than one-dimensionally sweet.",
+          "url": "https://www.malaymail.com/news/eat/drink/2018/06/25/the-authentic-flavours-of-sarawak/1645158"
+        },
+        {
+          "item": "nasi-aruk",
+          "evidence": "Customer favourites listed for the restaurant include Nasi Aruk Dabai and Nasi Aruk Cornbeef (UtusanTV feature, Dec 2020; read via search excerpt).",
+          "url": "https://utusantv.com/2020/12/27/aneka-juadah-asli-dari-bumi-kenyalang-di-restoran-dapur-sarawak/"
+        },
+        {
+          "item": "belacan-bihun",
+          "evidence": "Mihun Belacan is listed among dishes customers often request, alongside Mee Jawa and Mi Kolok Goreng (UtusanTV feature, Dec 2020; read via search excerpt).",
+          "url": "https://utusantv.com/2020/12/27/aneka-juadah-asli-dari-bumi-kenyalang-di-restoran-dapur-sarawak/"
+        }
+      ]
+    },
+    {
+      "name": "Kedey Kamek (Sunway Putra Mall)",
+      "address": "Sunway Putra Mall, 100 Jalan Putra, Chow Kit, 50350 Kuala Lumpur",
+      "district": "Chow Kit",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.mstar.com.my/travel/selera/2023/07/23/ada-mi-kolok-linut-kini-di-kl-pun-boleh-makan-makanan-asli-sarawak-sedap-pengunjung-dilayan-macam-keluarga"
+      ],
+      "offerings": [
+        {
+          "item": "linut",
+          "evidence": "mStar (Jul 2023) on Kedey Kamek (branches TTDI, Sunway Putra Mall, LaLaport): family heritage recipes include laksa Sarawak, mi kolok, mi Jawa, sambal penyet and linut; linut served with terubuk fish or sambal. Evidence is at chain level, not specific to this branch.",
+          "url": "https://www.mstar.com.my/travel/selera/2023/07/23/ada-mi-kolok-linut-kini-di-kl-pun-boleh-makan-makanan-asli-sarawak-sedap-pengunjung-dilayan-macam-keluarga"
+        }
+      ]
+    },
+    {
+      "name": "The Ruai Room",
+      "address": "Lot 734, Anjung Melayu, Jalan Bukit Petaling, Bukit Petaling, 50460 Kuala Lumpur",
+      "district": "Bukit Petaling",
+      "venueType": "restaurant",
+      "sources": [
+        "https://malaysia.news.yahoo.com/ruai-room-bukit-petaling-brings-005429749.html",
+        "https://www.eatdrinkkl.com/posts/spotlight/the-ruai-room-bukit-petaling"
+      ],
+      "offerings": [
+        {
+          "item": "umai",
+          "evidence": "Menu includes a Melanau-style Umai featuring the day's freshest catch (also listed as a seasonal Grouper Umai, 'Bornean-style ceviche').",
+          "url": "https://malaysia.news.yahoo.com/ruai-room-bukit-petaling-brings-005429749.html"
+        }
+      ]
+    },
+    {
+      "name": "Mira Cake House (Kuala Lumpur)",
+      "address": "No. 9, Jalan Enggang, Taman Keramat, 54200 Kuala Lumpur",
+      "district": "Taman Keramat",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://miracakehouse.com/contact/",
+        "https://www.timeout.com/kuala-lumpur/restaurants/mira-cake-house"
+      ],
+      "offerings": [
+        {
+          "item": "kek-lapis-sarawak",
+          "evidence": "Kuching kek lapis Sarawak bakery; its KL outlet at No. 9 Jalan Enggang is listed on the official contact page, and Time Out names it among the best kek lapis Sarawak sellers in KL (flavours such as Batik Jawa Cheese, Blueberry Oreo).",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/mira-cake-house"
+        }
+      ]
+    },
+    {
+      "name": "Savor Restaurant",
+      "address": "38G, Jalan 28/70A, Desa Sri Hartamas, 50480 Kuala Lumpur",
+      "district": "Desa Sri Hartamas",
+      "venueType": "restaurant",
+      "sources": [
+        "https://gempak.com/en/rojakdaily/lifestyle/think-vegan-food-boring-these-7-spots-kl-selangor-will-change-your-mind",
+        "https://www.tatlerasia.com/dining/savor-kl"
+      ],
+      "offerings": [
+        {
+          "item": "tuhau",
+          "evidence": "Plant-based restaurant; its Linopot d'Odu, a traditional Sabahan dish, comes with tuhau sambal (wild ginger) — served as a condiment within the linopot set, not as a stand-alone dish.",
+          "url": "https://gempak.com/en/rojakdaily/lifestyle/think-vegan-food-boring-these-7-spots-kl-selangor-will-change-your-mind"
+        }
+      ]
+    },
+    {
+      "name": "Putu Piring Klasik",
+      "address": "27-1, Jalan Raja Muda Musa, Kampung Baru, 50300 Kuala Lumpur",
+      "district": "Kampung Baru",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.tiktok.com/@abucarimakan/video/7303879914074197250"
+      ],
+      "offerings": [
+        {
+          "item": "putu-piring",
+          "evidence": "Food-creator TikTok post (Nov 2023) on Putu Piring Klasik at this address, saying the original recipe has been kept for three generations. Social-media source only.",
+          "url": "https://www.tiktok.com/@abucarimakan/video/7303879914074197250"
+        }
+      ]
+    }
+  ],
+  "notFound": [
+    {
+      "item": "hinava",
+      "note": "Searched Sabahan restaurants in KL: City TRX article names Pinggan Borneo serving hinava but gives no address/status; D'Tungkus Takanon is in Shah Alam. No confirmed KL venue."
+    },
+    {
+      "item": "tuaran-mee",
+      "note": "Pinggan Borneo (City TRX article) lists mee Tuaran but no address/current status found; Ah Soon Kor is in Petaling Jaya. No confirmed KL venue."
+    },
+    {
+      "item": "manok-pansoh",
+      "note": "Restoran Dapur Sarawak sources do not mention ayam pansuh. SAYS lists ayam pansuh at 'Kedek Kamek' (branch not confirmed — existing Kedey Kamek Sunway Putra Mall is a lead) and at Mama Ting Sarawak Noodle in Ampang (likely Selangor); pages unreadable from this session, so not confirmed."
+    },
+    {
+      "item": "chicken-rice-balls",
+      "note": "Searched Melaka-style chicken rice balls in KL; results only Melaka shops (Chung Wah, Hoe Kee, Famosa). No KL venue found."
+    },
+    {
+      "item": "satay-celup",
+      "note": "Searched satay celup in KL; only Royal Satay Celup (Damansara Utama, PJ) and Melaka Capitol. No KL venue found."
+    },
+    {
+      "item": "lemang",
+      "note": "Leads only: Lemang Station Oven Tok Mat Cemara (Block B Sri Cemara Flat, Bandar Sri Damansara, KL; WhatsApp orders) and Pak Ali Lemang (Ulu Klang, likely Selangor) — source text not read directly, so not added."
+    },
+    {
+      "item": "kuih-lapis",
+      "note": "Leads (Kueh Cafe, Baba Beng, Nyonya Lab, Nyonya Colors KLCC) lacked either an address or confirmation of kuih lapis; Tasty Kuih Nyonya (Klang) and Madam Yong (PJ) are outside KL."
+    },
+    {
+      "item": "ipoh-white-coffee",
+      "note": "Searched KL kopitiams serving Ipoh white coffee; results all in Ipoh (Sin Yoon Loong, Nam Heong). 'Ipoh Old Town' at 8 Lorong Ara Kiri 2 Bangsar (Time Out) is a lead but no source ties white coffee to it."
+    },
+    {
+      "item": "laksa-kelantan",
+      "note": "Malay Mail 2016 'favourite laksam stalls' and Kelantan Delights (Sooka Sentral; laksam attribution to this branch ambiguous between sources) are leads; no KL source naming laksa Kelantan specifically was read."
+    },
+    {
+      "item": "laksa-terengganu-kuah-putih",
+      "note": "Searched laksa Terengganu in KL; results only Kuala Terengganu stalls. Makang Sedak (Malay Mail 2026) is in Puchong, Selangor."
+    },
+    {
+      "item": "laksa-terengganu-kuah-merah",
+      "note": "Same search as kuah putih; no KL venue found."
+    },
+    {
+      "item": "laksa-kedah",
+      "note": "Not found in searches run. Search budget (shared WebSearch limit) ran out before a dedicated search; not researched further."
+    },
+    {
+      "item": "laksa-perlis",
+      "note": "Not found in searches run. Search budget (shared WebSearch limit) ran out before a dedicated search; not researched further."
+    },
+    {
+      "item": "laksa-pahang",
+      "note": "Not found in searches run. Search budget (shared WebSearch limit) ran out before a dedicated search; not researched further."
+    },
+    {
+      "item": "kuzi-ayam",
+      "note": "Not found. Search budget (shared WebSearch limit) ran out before a dedicated search; not researched further."
+    },
+    {
+      "item": "budu",
+      "note": "Kelantan Delights' 'nasi budu' is attributed by Time Out to its Subang Jaya branch, not the KL Sooka Sentral outlet. No KL venue confirmed. Search budget (shared WebSearch limit) ran out before a dedicated search; not researched further."
+    },
+    {
+      "item": "kerabu-sare",
+      "note": "Not found. Search budget (shared WebSearch limit) ran out before a dedicated search; not researched further."
+    },
+    {
+      "item": "sata",
+      "note": "Not found. Search budget (shared WebSearch limit) ran out before a dedicated search; not researched further."
+    },
+    {
+      "item": "ikan-celup-tepung",
+      "note": "Not found. Search budget (shared WebSearch limit) ran out before a dedicated search; not researched further."
+    },
+    {
+      "item": "nasi-minyak",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "nasi-beriani-gam",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "nasi-tomato",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "ayam-masak-merah",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "daging-masak-hitam",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "ayam-goreng-berempah",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "nasi-ulam",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "nasi-lemuni",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "nasi-goreng-kampung",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "nasi-goreng-pattaya",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "bubur-lambuk",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "soto-ayam",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "mee-soto",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "sup-tulang",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "sup-kambing",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "sup-ekor",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "mee-bandung-muar",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "kacang-pool",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "nasi-ambeng",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "telur-pindang",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "lontong",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "ketupat",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "roti-jala",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "rendang-tok",
+      "note": "Not researched: shared WebSearch budget exhausted (and WebFetch blocked for news/guide hosts) before this dish was reached. Needs a follow-up batch."
+    },
+    {
+      "item": "rendang-itik",
+      "note": "Searched Lado Podeh (Bukit Jalil, Negeri Sembilan cuisine) — no source names rendang itik there; only hit was a home business in Damansara Perdana (Petaling Jaya, outside KL)."
+    },
+    {
+      "item": "rendang-cili-api",
+      "note": "Searched Lado Podeh menu coverage — Malay Mail mentions masak lemak cili api and daging salai but no rendang cili api."
+    },
+    {
+      "item": "gulai-patin-asam-rebus",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "asam-rong",
+      "note": "Searched 'asam rong Kuala Lumpur restoran' — results only returned asam laksa; no KL venue found."
+    },
+    {
+      "item": "sambal-hitam-pahang",
+      "note": "Rumoh Mekda (Bangsar) lists Pahang sambal hitam (Malay Mail, Jun 2026) but no street address was obtainable (malaymail.com not reachable from session); House of Patin source does not name sambal hitam. Lead worth re-checking."
+    },
+    {
+      "item": "tempoyak",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "air-asam-picit",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "pekasam",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "kangkung-belacan",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "sambal-petai",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "sambal-sotong",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "cucur-udang",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "pulut-panggang",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "serunding",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "begedil",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "ku-lo-yuk",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "kam-heong-seafood",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "marmite-chicken",
+      "note": "Lead: Restoran Wai Kei (Burpple 2013 review) — no address or current status found. Not added."
+    },
+    {
+      "item": "cheong-cheng-steamed-fish",
+      "note": "Lead: Big Tree Lin Kee, Cheras (OpenRice review names Cheong Cheng steamed fish head) — no street address obtained. Not added."
+    },
+    {
+      "item": "steamboat",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "ipoh-salt-baked-chicken",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "seremban-siew-pau",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "seremban-beef-noodles",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "yee-sang",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "fish-head-bee-hoon",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "fish-ball-noodles",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "chai-tow-kway",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "lor-bak",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "oyster-omelette",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "penang-lor-mee",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "kway-chap",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "teochew-porridge",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "pig-organ-soup",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "penang-bee-tai-bak",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "penang-duck-mee-sua",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "bakkwa",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "bak-chang",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "tau-sar-pneah",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "ham-chim-peng",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "yau-char-kway",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "heong-peng",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "curry-chicken-bread",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "lei-cha",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "hakka-mee",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "abacus-seeds",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "kampua-mee",
+      "note": "Not researched in this batch: the shared web-search budget for the turn was exhausted before this dish was reached (and most source sites were unreachable for direct fetch). Re-queue."
+    },
+    {
+      "item": "kompia",
+      "note": "Searched KL kompia/Foochow venues: only Sibu/Sitiawan sellers; Slurrp (SS2, Petaling Jaya — outside KL) only plans to add kompia (Tatler). No KL source found."
+    },
+    {
+      "item": "dian-mian-hu",
+      "note": "Only found at Restoran Paik Siong, Puchong (Selangor, outside KL; Malay Mail Apr 2025). No KL venue found."
+    },
+    {
+      "item": "bian-nyuk",
+      "note": "Searched Foochow food in KL (Hup Yick, Jalan Yew — 2007 source, not confirmed open, bian nyuk not named). No KL source found."
+    },
+    {
+      "item": "ngiu-chap",
+      "note": "Lead only: Ngiu Chap Wong KK Beef Noodles, P-1-3 Plaza Damas, Sri Hartamas (eatdrinkkl.com, 2015) — could not confirm it is still open, so not added. Kah Hiong Ngiu Chap branch is in Puchong (outside KL)."
+    },
+    {
+      "item": "sang-nyuk-mee",
+      "note": "Village Sang Nyuk Noodle (Kuchai Lama) is marked CLOSED by Time Out; other sellers in Sabah. No current KL venue found."
+    },
+    {
+      "item": "beaufort-mee",
+      "note": "Only found at Ah Soon Kor, SS3 Petaling Jaya (outside KL, 2014 source). No KL venue found."
+    },
+    {
+      "item": "manok-kacangma",
+      "note": "Kacangma found at SALTed (Mutiara Damansara, Petaling Jaya — outside KL) and Auntie Lan Sarawak Delicacies (moved from Ara Damansara; new address unconfirmed). No KL venue confirmed."
+    },
+    {
+      "item": "ayam-buah-keluak",
+      "note": "Leads without a confirmed address: Ginger Roots (Taman Overseas Union, KL) per a Nyonya roundup; The Tranquerah (location given as Petaling Jaya). Search budget ran out before addresses could be verified."
+    },
+    {
+      "item": "babi-pongteh",
+      "note": "Limapulo serves ayam (chicken) pongteh, not babi pongteh, and is described as pork-free. No KL babi pongteh source found."
+    },
+    {
+      "item": "nyonya-chap-chye",
+      "note": "Not found in sources read; search budget exhausted before a dedicated search."
+    },
+    {
+      "item": "itik-tim",
+      "note": "Leads without verified address: Peranakan Place (Taman Desa) and Ginger Roots (Taman OUG) named in a KL Nyonya roundup. Search budget ran out before verification."
+    },
+    {
+      "item": "perut-ikan",
+      "note": "Lead: Precious Old China, Central Market (Culture Trip names its perut ikan) but a current listing says it runs a limited one-dish menu during the Central Market revamp. Other sources (Sri Nyonya, Restoran Tanjung Bungah) are in Petaling Jaya, outside KL."
+    },
+    {
+      "item": "jiu-hu-char",
+      "note": "Sri Nyonya (Petaling Jaya, outside KL) only. Not found at Anak Baba. No KL venue found."
+    },
+    {
+      "item": "kerabu-bee-hoon",
+      "note": "Not found in sources read; search budget exhausted."
+    },
+    {
+      "item": "udang-masak-lemak-nenas",
+      "note": "Bunga Kantan (Bangsar) lists 'Nyonya Masak Lemak Nenas' but the source does not say it is prawn, so not linked. Search budget exhausted."
+    },
+    {
+      "item": "nyonya-acar",
+      "note": "Not found in sources read; search budget exhausted."
+    },
+    {
+      "item": "masak-titik",
+      "note": "Not found in sources read; search budget exhausted."
+    },
+    {
+      "item": "ter-thor-thng",
+      "note": "Not found in sources read; search budget exhausted."
+    },
+    {
+      "item": "seh-bak",
+      "note": "Not found in sources read; search budget exhausted."
+    },
+    {
+      "item": "nyonya-chang",
+      "note": "Not found in sources read; search budget exhausted."
+    },
+    {
+      "item": "roti-tisu",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "thosai",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "idli",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "vadai",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "putu-mayam",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "nasi-briyani",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "kari-kepala-ikan",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "maggi-goreng",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "appam",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "murukku",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "varuval",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "puttu",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "satti-sorru",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "fish-molee",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "chapati",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "pongal",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "tandoori-chicken",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "kacang-putih",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "ladoo",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "payasam",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "teh-halia",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "teh-o",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "kopi-o",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "kopi-tarik",
+      "note": "Not researched: the shared web-search budget ran out (and page fetching is blocked in this session) before this dish was reached. Likely available in KL — re-run."
+    },
+    {
+      "item": "mee-tauhu",
+      "note": "Not found; Sabah noodle searches returned only Sabah/PJ venues."
+    },
+    {
+      "item": "bosou",
+      "note": "Searched Kadazan-Dusun food in KL: only festival/home-cook mentions; no KL venue."
+    },
+    {
+      "item": "pinasakan",
+      "note": "Only as a reinterpretation on Beta KL's seasonal tasting menu and a past Le Meridien KL Sabah buffet promotion — not a standing offering; not added."
+    },
+    {
+      "item": "linopot",
+      "note": "Only at the Borneo Native Festival in KL and a home-based cook (Camy Linopot); no KL venue."
+    },
+    {
+      "item": "sinalau-bakas",
+      "note": "Searched Kadazan-Dusun food in KL: no KL venue found."
+    },
+    {
+      "item": "hinompuka",
+      "note": "Searched Sabahan restaurants in KL; no source naming hinompuka at a KL venue (search budget then exhausted)."
+    },
+    {
+      "item": "amplang",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kopi-tenom",
+      "note": "Searched 'Tenom coffee Kuala Lumpur'; results only named Tenom, Sabah venues (Yit Foh, Fatt Choi, Tenom Coffee Valley). No KL venue confirmed."
+    },
+    {
+      "item": "teh-madras",
+      "note": "Not found. Ruai – House of Sarawak has a three-layer tea dessert, but that is a Sarawak teh C special-style item, not confirmed as teh madras."
+    },
+    {
+      "item": "ufo-tart",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "nanggiu",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kuih-cincin",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kuih-jala",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kuih-pinjaram",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "tebaloi",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "bubur-pedas",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kasam-ensabi",
+      "note": "Only a TikTok hashtag (#ensabi) on a Desa Setapak stall video; no source tying the dish to a KL venue."
+    },
+    {
+      "item": "mee-sapi",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "asam-siok",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "sup-terung-dayak",
+      "note": "Ruai – House of Sarawak serves prawns with a terung Dayak purée (not the soup); no KL source for the sour soup."
+    },
+    {
+      "item": "daun-ubi-tumbuk",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "white-lady",
+      "note": "Searched Kedey Kamek and KL Sarawak eateries; no source names a White Lady drink in KL."
+    },
+    {
+      "item": "kuih-seri-muka",
+      "note": "Lead only: Serimooka, 46 Jalan Telawi, Bangsar (Eat Drink KL 2017 names seri muka, talam, koci, ketayap) — could not confirm it still operates before search budget ran out. Kampung Baru Ramadan bazaar stalls are seasonal."
+    },
+    {
+      "item": "kuih-talam",
+      "note": "Lead only: Serimooka, 46 Jalan Telawi, Bangsar (2017 review) — current operation unconfirmed. A'Han Nyonya Kuih sells it but is in Sea Park, Petaling Jaya (outside KL)."
+    },
+    {
+      "item": "kuih-koci",
+      "note": "Lead only: Serimooka, Jalan Telawi, Bangsar (2017 review) — current operation unconfirmed."
+    },
+    {
+      "item": "kuih-bahulu",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kuih-ketayap",
+      "note": "Lead only: Serimooka, Jalan Telawi, Bangsar (2017 review) — current operation unconfirmed; Pasar Malam Kampung Baru (weekend, Jalan Raja Alang) listed generically with no named stall."
+    },
+    {
+      "item": "kuih-kapit",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "dodol",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "wajik",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "bubur-cha-cha",
+      "note": "Beta KL serves a deconstructed bubur cha cha (Time Out) but no street address was obtained; Hong Kee Tongsui is in Seksyen 17, Petaling Jaya (outside KL)."
+    },
+    {
+      "item": "pengat-pisang",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "sago-gula-melaka",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "tau-fu-fa",
+      "note": "Leads: Seputeh pasar malam stall (unnamed) and Kim's Soya Bean (address not obtained). Not added."
+    },
+    {
+      "item": "pulut-inti",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kuih-bingka-ubi",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kuih-kosui",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kuih-keria",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kek-batik",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "bubur-kacang-hijau",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "bubur-pulut-hitam",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kuih-akok",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "cek-mek-molek",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "puding-diraja",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "leng-chee-kang",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "rempeyek",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    },
+    {
+      "item": "kerepek-ubi",
+      "note": "Not researched to a confirmed KL venue: page fetching was blocked in this session (only search excerpts available) and the shared web-search budget ran out before this dish was searched. Needs a follow-up pass."
+    }
+  ]
+}

@@ -6,20 +6,20 @@ Pilot gate (plan D91): **20–25 featured branches in District 1 and 10–15 in 
 
 | Catchment | Venues | Featured-ready (pin + hours + price) | Target | Gap |
 | --- | ---: | ---: | ---: | ---: |
-| District 1 – CBD | 68 | **3** | 20–25 | 17 |
+| District 1 – CBD | 69 | **3** | 20–25 | 17 |
 | Thảo Điền | 115 | **0** | 10–15 | 10 |
 
 ## Field coverage
 
 | Field | District 1 – CBD | Thảo Điền |
 | --- | ---: | ---: |
-| Validated pin (exact/building) *(gate)* | 25/68 (37 %) | 33/115 (29 %) |
-| Opening hours *(gate)* | 18/68 (26 %) | 0/115 (0 %) |
-| ≥ 1 confirmed dish price *(gate)* | 7/68 (10 %) | 12/115 (10 %) |
-| Google Maps share link | 14/68 (21 %) | 5/115 (4 %) |
-| Price unit | 0/68 (0 %) | 0/115 (0 %) |
-| Phone / contact | 3/68 (4 %) | 0/115 (0 %) |
-| Source date (lastVerified) | 68/68 (100 %) | 115/115 (100 %) |
+| Validated pin (exact/building) *(gate)* | 25/69 (36 %) | 33/115 (29 %) |
+| Opening hours *(gate)* | 18/69 (26 %) | 0/115 (0 %) |
+| ≥ 1 confirmed dish price *(gate)* | 7/69 (10 %) | 12/115 (10 %) |
+| Google Maps share link | 14/69 (20 %) | 5/115 (4 %) |
+| Price unit | 0/69 (0 %) | 0/115 (0 %) |
+| Phone / contact | 3/69 (4 %) | 0/115 (0 %) |
+| Source date (lastVerified) | 69/69 (100 %) | 115/115 (100 %) |
 
 ## Worklist — District 1 – CBD
 
@@ -45,6 +45,7 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Quán Ngon `quan-ngon-209-de-tham` | 1 | · | ✓ | ✓ | · | · | · | ✓ | pin, shareLink, priceUnit, contact |
 | Tiệm Bia Gà – Bùi Viện `tiem-bia-ga-bui-vien-40-bui-vien` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
 | Vua Chả Cá - Số 42-44-46 Trần Hưng Đạo, Q.1, TP. HCM `vua-cha-ca-so-42-44-46-tran-hung-dao-q-1-tp-hcm-42-tran-hung-dao` | 1 | ✓ | · | · | ✓ | · | · | ✓ | hours, price, priceUnit, contact |
+| Cộng Cà Phê (Lý Tự Trọng) `cong-caphe-ly-tu-trong` | 2 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Góc Huế – Nguyễn Thái Bình `goc-hue-nguyen-thai-binh-155-nguyen-thai-binh` | 2 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
 | Okkio Caffe (Lê Lợi) `okkio-caffe-le-loi` | 2 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | 7 Bridges – Đông Du `7-bridges-dong-du-38-dong-du` | 1 | · | · | · | ✓ | · | · | ✓ | pin, hours, price, priceUnit, contact |
@@ -55,7 +56,6 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Bún chả `bun-cha-121-ly-tu-trong` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bún đậu mắm tôm `bun-dau-mam-tom-01-nguyen-van-trang` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
 | Bún Riêu Gánh Chợ Bến Thành `bun-rieu-ganh-cho-ben-thanh-163-le-thanh-ton` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
-| Cộng Cà Phê (Lý Tự Trọng) `cong-caphe-ly-tu-trong` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | East West Brewing Co. `east-west-brewing-ly-tu-trong` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Heart of Darkness `heart-of-darkness-31d-ly-tu-trong` | 1 | ✓ | · | · | · | · | · | ✓ | hours, price, shareLink, priceUnit, contact |
 | Hủ Tiếu Mì Bò Viên, Bò Kho 158 Nguyễn Công Trứ `hu-tieu-mi-bo-vien-bo-kho-158-nguyen-cong-tru-158-nguyen-cong-tru` | 1 | · | ✓ | · | · | · | · | ✓ | pin, price, shareLink, priceUnit, contact |
@@ -84,6 +84,7 @@ Closest to ready first. ✓ = recorded · · = missing.
 | Bún Đậu Homemade quận 1 `bun-dau-homemade-quan-1-1-nguyen-van-trang` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún Riêu Cua Ốc Phan Rang `bun-rieu-cua-oc-phan-rang-66-nguyen-thai-binh` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Bún thang Thanh Thảo `bun-thang-thanh-thao-176-13-ly-tu-trong` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
+| Cà Phê Muối Chú Long – Nguyễn Huệ `ca-phe-muoi-chu-long-nguyen-hue-66-nguyen-hue` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Chị Nga - Xôi Mặn `chi-nga-xoi-man-109-ky-con` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Điểm Tâm 134 `diem-tam-134-144-ky-con` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |
 | Gỏi Cuốn Liên `goi-cuon-lien-78-nguyen-cong-tru` | 1 | · | · | · | · | · | · | ✓ | pin, hours, price, shareLink, priceUnit, contact |

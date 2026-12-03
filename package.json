@@ -20,7 +20,7 @@
     "test:e2e": "playwright test",
     "data:geo": "node scripts/ts.mjs scripts/build-geo.ts",
     "data:geo-countries": "node scripts/ts.mjs scripts/build-geo-countries.ts",
-    "data:countries": "python3 -I scripts/countries/build-dishes.py",
+    "data:countries": "python3 -I scripts/countries/build-dishes.py && python3 -I scripts/countries/build-venues.py th && python3 -I scripts/countries/build-venues.py my",
     "data:seed": "node scripts/seed-rows.mjs && node scripts/ts.mjs scripts/import-catalogue.ts data/source/seed-catalogue.json",
     "data:import": "node scripts/ts.mjs scripts/import-catalogue.ts",
     "data:import-module": "node scripts/ts.mjs scripts/import-experience.ts",

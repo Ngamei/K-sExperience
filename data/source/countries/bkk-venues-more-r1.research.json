@@ -1,0 +1,1124 @@
+{
+  "batchId": "CC-BKK-002",
+  "city": "Bangkok",
+  "researchedOn": "2026-12-03",
+  "method": "Web research round 1 (CC-BKK-002, CC-BKK-003, CC-BKK-004, CC-BKK-005): guides, Michelin, Time Out, press and listings naming the dish at the venue; evidence mostly from search-result excerpts (most food sites could not be opened from the research environment). Reviewed by Claude Code: weak or mismatched links removed.",
+  "venues": [
+    {
+      "name": "Kruajiangmai",
+      "nameLocal": "ครัวเจียงใหม่",
+      "address": "125/24 Sukhumvit Soi 55 (Thong Lo, Soi Thonglor 7), Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/kruajiangmai",
+        "https://bk.asia-city.com/node/113128"
+      ],
+      "offerings": [
+        {
+          "item": "khanom-jeen-nam-ngiao",
+          "evidence": "Time Out Bangkok review: 'The kha nom jeen nam yeow (B95) features fresh rice noodles doused in a spicy and tangy clear broth filled with ground pork and chopped tomatoes.' Northern Thai menu. Price is from an undated review, so it is not recorded.",
+          "url": "https://www.timeout.com/bangkok/restaurants/kruajiangmai"
+        }
+      ]
+    },
+    {
+      "name": "Khua Kling + Pak Sod (Thonglor)",
+      "nameLocal": "คั่วกลิ้ง ผักสด",
+      "address": "98/1 Thonglor Soi 5, Sukhumvit 55, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/khua-kling-pak-sod",
+        "https://tablejourney.com/thailand/bangkok/restaurants/khua-kling-pak-sod/",
+        "https://www.chope.co/bangkok-restaurants/restaurant/Khua-Kling-Pak-Sod-Thonglor?lang=en_US",
+        "https://www.phuket101.net/bangkok/khua-kling-pak-sod/"
+      ],
+      "offerings": [
+        {
+          "item": "khua-kling",
+          "evidence": "Southern Thai restaurant named after the dish; Time Out Bangkok reviews it (5/5) and guides describe its signature khua kling, dry spicy stir-fried minced meat (usually pork).",
+          "url": "https://www.timeout.com/bangkok/restaurants/khua-kling-pak-sod"
+        },
+        {
+          "item": "kaeng-lueang",
+          "evidence": "Chope listing for the Thonglor branch lists 'Gaeng Luang Yod Madprao Pla' (southern yellow sour curry with fish and coconut shoots) among menu highlights.",
+          "url": "https://www.chope.co/bangkok-restaurants/restaurant/Khua-Kling-Pak-Sod-Thonglor?lang=en_US"
+        },
+        {
+          "item": "bai-liang-pad-kai",
+          "evidence": "Same Chope Thonglor highlights list includes 'Bai Leang Pad Kai'.",
+          "url": "https://www.chope.co/bangkok-restaurants/restaurant/Khua-Kling-Pak-Sod-Thonglor?lang=en_US"
+        }
+      ]
+    },
+    {
+      "name": "71 Moo Krata",
+      "address": "89 Suan Luang Soi 4, Wang Mai, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "restaurant",
+      "sources": [
+        "https://timeout.com/bangkok/restaurants/71-moo-krata"
+      ],
+      "offerings": [
+        {
+          "item": "moo-kata",
+          "evidence": "Time Out Bangkok lists it as a moo krata restaurant: a communal do-it-yourself grill-and-broth feast.",
+          "url": "https://timeout.com/bangkok/restaurants/71-moo-krata"
+        }
+      ]
+    },
+    {
+      "name": "Tui Mu Kratha",
+      "address": "854/8 Soi Thoet Thai 25, Thon Buri, Bangkok",
+      "district": "Thon Buri",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/tui-mu-krata"
+      ],
+      "offerings": [
+        {
+          "item": "moo-kata",
+          "evidence": "Time Out Bangkok: mu kratha with meat seared over hot coals and vegetables boiled in the moat that collects the juices.",
+          "url": "https://www.timeout.com/bangkok/restaurants/tui-mu-krata"
+        }
+      ]
+    },
+    {
+      "name": "Krua Apsorn (Sam Sen)",
+      "address": "503-505 Sam Sen Rd, Wachira Phayaban, Dusit, Bangkok 10300",
+      "district": "Dusit",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.burpple.com/krua-apsorn",
+        "https://menufans.com/place/krua-apsorn-dinso-branch-019b67041d78753098d10d99b3930669"
+      ],
+      "offerings": [
+        {
+          "item": "pu-pad-pong-kari",
+          "evidence": "Krua Apsorn's signature crab stir-fried with curry powder and egg (with onion and spring onion per a Burpple review). The menu listing that describes it is for the Dinso branch of the same restaurant; the Burpple review does not name a branch.",
+          "url": "https://www.burpple.com/krua-apsorn"
+        }
+      ]
+    },
+    {
+      "name": "Methavalai Sorndaeng",
+      "address": "78/2 Ratchadamnoen Klang Rd, Bowon Niwet, Phra Nakhon, Bangkok 10200",
+      "district": "Phra Nakhon",
+      "venueType": "restaurant",
+      "sources": [
+        "https://guide.michelin.com/th/en/article/dining-out/michelin-inspectors-5-best-thai-dishes-in-michelin-guide-thailand-2020"
+      ],
+      "offerings": [
+        {
+          "item": "kaeng-phet-pet-yang",
+          "evidence": "MICHELIN Guide (Nov 2019): 'Methavalai Sorndaeng, Bangkok (One MICHELIN Star) – Roasted Duck Red Curry'. Inspectors praise the finely sliced, tender duck with pineapple.",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/michelin-inspectors-5-best-thai-dishes-in-michelin-guide-thailand-2020"
+        }
+      ]
+    },
+    {
+      "name": "Hai Somtam Convent",
+      "address": "2, 4-5 Convent Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "eatery",
+      "sources": [
+        "https://bk.asia-city.com/node/79766"
+      ],
+      "offerings": [
+        {
+          "item": "sai-krok-isan",
+          "evidence": "Asia City (BK Magazine) review names the 'Isaan pork sausage (saigrok, B75)'. Price is from an undated review, so it is not recorded.",
+          "url": "https://bk.asia-city.com/node/79766"
+        }
+      ]
+    },
+    {
+      "name": "Jay Jia Yentafo",
+      "address": "564 Rama 4 Rd, Maha Phruettharam, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "eatery",
+      "sources": [
+        "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/jay-jia-yentafo"
+      ],
+      "offerings": [
+        {
+          "item": "yen-ta-fo",
+          "evidence": "MICHELIN Guide Thailand (noodles, ฿): 'For 30+ years, office workers have been making a beeline to Jay Jia Yentafo for their eponymous pink-noodle soup and legendary homemade shrimp balls.' Cash only.",
+          "url": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/jay-jia-yentafo"
+        }
+      ]
+    },
+    {
+      "name": "Rung Rueang Pork Noodle",
+      "nameLocal": "ก๋วยเตี๋ยวหมูรุ่งเรือง",
+      "address": "10/3 Soi Sukhumvit 26, Khlong Tan, Khlong Toei, Bangkok 10110",
+      "district": "Khlong Toei",
+      "venueType": "eatery",
+      "sources": [
+        "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/guay-tiew-mu-rung-rueang",
+        "https://www.timeout.com/bangkok/restaurants/rung-rueang-pork-noodles"
+      ],
+      "offerings": [
+        {
+          "item": "kuay-teow-tom-yum",
+          "evidence": "MICHELIN Guide (Bib Gourmand listing): pork noodles in clear minced-pork soup or a tom yum broth ('Kuay Tiew Mu Tom Yum', hot and sour noodle soup with pork, ground pork and roasted peanuts). Time Out Bangkok says the tom yum version (lime juice, fish sauce, sugar, roasted crushed chillies) is the dish that earns its reputation.",
+          "url": "https://guide.michelin.com/us/en/bangkok-region/bangkok/restaurant/guay-tiew-mu-rung-rueang"
+        }
+      ]
+    },
+    {
+      "name": "Ann Guay Tiew Kua Gai",
+      "address": "419 Luang Rd (Wat Thep Sirin), Pom Prap Sattru Phai, Bangkok 10100",
+      "district": "Pom Prap Sattru Phai",
+      "venueType": "eatery",
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/ann-guay-tiew-kua-gai",
+        "https://gurulist.net/en/bangkok/food/ann-guay-tiew-kua-gai-19349.htm"
+      ],
+      "offerings": [
+        {
+          "item": "kuay-teow-kua-gai",
+          "evidence": "MICHELIN Guide Thailand Bib Gourmand (2020, again on the 2022 Bib list): shop dedicated to kua gai, wide rice noodles wok-fried with chicken and egg; inspectors note the noodles stay soft inside and crisp outside without being oily.",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/ann-guay-tiew-kua-gai"
+        }
+      ]
+    },
+    {
+      "name": "Guay Tiew Khua Gai Suanmali",
+      "address": "266/1 Soi Thewi Worayat, Luang Rd (Khlang Hospital intersection), Bangkok",
+      "district": "Pom Prap Sattru Phai",
+      "venueType": "eatery",
+      "sources": [
+        "https://guide.michelin.com/br/pt_BR/bangkok-region/bangkok/restaurant/guay-tiew-kua-gai-suanmali-khlang-hospital-intersection",
+        "https://www.timeout.com/bangkok/restaurants/guay-tiew-kua-gai-suanmali"
+      ],
+      "offerings": [
+        {
+          "item": "kuay-teow-kua-gai",
+          "evidence": "MICHELIN Guide Bangkok Bib Gourmand in the inaugural 2018 guide and on the 2022 Bib list, described as a long-standing stir-fried chicken noodle (kua gai) shop.",
+          "url": "https://guide.michelin.com/br/pt_BR/bangkok-region/bangkok/restaurant/guay-tiew-kua-gai-suanmali-khlang-hospital-intersection"
+        }
+      ]
+    },
+    {
+      "name": "Jay Ngor Beef Noodle",
+      "address": "679 Nakhon Chaisi Rd, Thanon Nakhon Chai Si, Dusit, Bangkok 10300",
+      "district": "Dusit",
+      "venueType": "eatery",
+      "sources": [
+        "https://guide.michelin.com/sg/en/bangkok-region/bangkok/restaurant/jay-ngor-beef-noodle"
+      ],
+      "offerings": [
+        {
+          "item": "kuay-teow-nuea-pueay",
+          "evidence": "MICHELIN Guide (2026 Michelin Plate per listing mirrors): 70-year-old fourth-generation eatery known for braised beef and beef tongue served with a choice of noodles.",
+          "url": "https://guide.michelin.com/sg/en/bangkok-region/bangkok/restaurant/jay-ngor-beef-noodle"
+        }
+      ]
+    },
+    {
+      "name": "Tang Sui Heng (Stadium One)",
+      "nameLocal": "Tung Sui Heng Pochana",
+      "address": "649 Banthat Thong Rd (Stadium One), Wang Mai, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "eatery",
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/tung-sui-heng-pochana-stadium-one",
+        "https://timeout.com/bangkok/restaurants/tang-sui-heng-restaurant",
+        "https://www.phuket101.net/bangkok/tang-sui-heng/"
+      ],
+      "offerings": [
+        {
+          "item": "bamee-haeng-ped",
+          "evidence": "Michelin-listed braised duck shop; Time Out suggests braised duck in a claypot with egg noodles; a Phuket101 review ordered wide flat egg noodles served dry with the braised duck.",
+          "url": "https://www.phuket101.net/bangkok/tang-sui-heng/"
+        }
+      ]
+    },
+    {
+      "name": "Tim's Noodle House",
+      "address": "53 Soi Soonvijai Lane 3-2, Bangkok",
+      "district": "",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/tims-noodle-house"
+      ],
+      "offerings": [
+        {
+          "item": "bamee-moo-daeng",
+          "evidence": "Time Out Bangkok: 'springy Cantonese-style egg noodles that's served with sensationally tender homemade BBQ pork and shrimp wontons'.",
+          "url": "https://www.timeout.com/bangkok/restaurants/tims-noodle-house"
+        }
+      ]
+    },
+    {
+      "name": "Ongtong Khaosoi (Ari)",
+      "nameLocal": "อองตองข้าวซอย สาขา อารีย์",
+      "address": "31 Phahonyothin Soi 7, Phaya Thai, Bangkok 10400",
+      "district": "Phaya Thai",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/ongtong",
+        "https://www.timeout.com/bangkok/restaurants/chiang-mai-restaurant-in-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "pu-ong",
+          "evidence": "Time Out Bangkok on Ongtong Khaosoi: 'Be sure to order their puu ong, too; a local northern delicacy made of the little crabs found in rice paddies. Inside the shell is a creamy, luxurious mixture of egg yolk and brown crab.' (read via search-result excerpt)",
+          "url": "https://www.timeout.com/bangkok/restaurants/chiang-mai-restaurant-in-bangkok"
+        }
+      ]
+    },
+    {
+      "name": "Hom Duan",
+      "address": "70/2 Soi Ekkamai 2, Sukhumvit 63, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "district": "Watthana",
+      "venueType": "eatery",
+      "sources": [
+        "https://menufans.com/place/hom-duan-019b53f408cc7646bcac04053d5bf876"
+      ],
+      "offerings": [
+        {
+          "item": "pu-ong",
+          "evidence": "Menu listing for Hom Duan names 'Pu Ong (Northern Thai Crab Paste)' (read via search-result excerpt; page itself not reachable from this session).",
+          "url": "https://menufans.com/place/hom-duan-019b53f408cc7646bcac04053d5bf876"
+        }
+      ]
+    },
+    {
+      "name": "Somtum Der (Sala Daeng)",
+      "address": "5/5 Sala Daeng Rd, Si Lom, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "restaurant",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/somtum-der",
+        "https://www.chope.co/bangkok-restaurants/restaurant/somtum-der-saladaeng?lang=en_US"
+      ],
+      "offerings": [
+        {
+          "item": "tom-saep",
+          "evidence": "Time Out Bangkok: the restaurant 'packs out daily with crowds seeking out their 20 varieties of papaya salad and well-executed laab and tom saep.'",
+          "url": "https://www.timeout.com/bangkok/restaurants/somtum-der"
+        }
+      ]
+    },
+    {
+      "name": "Juitee (Bangkok)",
+      "address": "951/35 Charoen Krung Rd (The Corner House, 1st floor), Bangkok",
+      "district": "Bang Rak",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/juitee",
+        "https://www.timeout.com/bangkok/th/restaurants/juitee-bangkok"
+      ],
+      "offerings": [
+        {
+          "item": "o-aew",
+          "evidence": "Time Out: Phuket-born sibling-run cafe with a Bangkok branch in the Corner House on Charoenkrung; its shaved-ice standout is the o-eaw (creeping-fig seed jelly, shaved ice, red syrup, tropical fruit), plus a tropical version and an 'o-eaw Charoen Krung'.",
+          "url": "https://www.timeout.com/bangkok/restaurants/juitee"
+        }
+      ]
+    },
+    {
+      "name": "Thanusingha Bakery House",
+      "address": "237 Soi Kudeejeen 7, Thon Buri, Bangkok 10600",
+      "district": "Thon Buri",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.aol.com/where-eat-portuguese-food-bangkok-182306049.html",
+        "https://www.afar.com/places/thanusingha-bakery-house"
+      ],
+      "offerings": [
+        {
+          "item": "khanom-farang-kudi-chin",
+          "evidence": "Home-based family bakery in the Kudi Chin (Kudeejeen) community making khanom farang Kudi Chin to a generations-old recipe; tends to sell out before noon.",
+          "url": "https://www.aol.com/where-eat-portuguese-food-bangkok-182306049.html"
+        }
+      ]
+    },
+    {
+      "name": "Ek Teng Phu Ki",
+      "address": "163 Phat Sai Rd, Samphanthawong, Bangkok 10100",
+      "district": "Samphanthawong",
+      "venueType": "cafe-dessert",
+      "sources": [
+        "https://www.hungryonion.org/t/bangkok-traditional-coffee-at-ek-teng-phu-ki/10988",
+        "https://coconuts.co/bangkok/food-drink/after-a-century-of-coffee-chinatown-family-remakes-cafe-for-the-selfie-generation"
+      ],
+      "offerings": [
+        {
+          "item": "kafae-boran",
+          "evidence": "Century-old Hainanese coffeeshop serving traditional coffee roasted with sugar and butter (sometimes cocoa) and served pre-sweetened - the old-style Thai-Chinese coffee.",
+          "url": "https://www.hungryonion.org/t/bangkok-traditional-coffee-at-ek-teng-phu-ki/10988"
+        }
+      ]
+    },
+    {
+      "name": "Tokyo Hot",
+      "address": "328/10 Soi Charoen Krung 43, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/tokyo-hot",
+        "https://www.wongnai.com/restaurants/399536rt-tokyo-hot"
+      ],
+      "offerings": [
+        {
+          "item": "khanom-tokyo",
+          "evidence": "Khanom Tokyo shop (Khaosod English: 'giant kanom Tokyo tacos'); Time Out notes it moved from Soi Charoenkrung 24 to Soi Charoenkrung 43.",
+          "url": "https://www.khaosodenglish.com/life/food/2019/05/11/giant-kanom-tokyo-tacos-at-tokyo-hot/"
+        }
+      ]
+    },
+    {
+      "name": "Khanom Tang Taek Pa Tim",
+      "nameLocal": "ขนมถังแตกป้าติ๋ม",
+      "address": "51/1 Phran Nok Rd, Siriraj, Bangkok Noi, Bangkok 10700",
+      "district": "Bangkok Noi",
+      "venueType": "street-stall",
+      "sources": [
+        "https://thesmartlocal.com/thailand/khanom-tang-taek-pa-tim"
+      ],
+      "offerings": [
+        {
+          "item": "khanom-thang-taek",
+          "evidence": "Long-queue khanom tang taek stall near Siriraj (in front of Kasikorn Bank), about 10 toppings incl. pandan threads, dried shrimp and foi thong.",
+          "url": "https://thesmartlocal.com/thailand/khanom-tang-taek-pa-tim"
+        }
+      ]
+    },
+    {
+      "name": "Moo Satay Nai Song",
+      "nameLocal": "หมูสะเต๊ะนายซ้ง",
+      "address": "Soi Chula 6 (corner of Banthat Thong Rd), Wang Mai, Pathum Wan, Bangkok 10330",
+      "district": "Pathum Wan",
+      "venueType": "street-stall",
+      "sources": [
+        "https://www.timeout.com/bangkok/restaurants/pork-satay-nai-song",
+        "https://www.theworldofstreetfood.com/2024/07/mr-songs-pork-satay-in-bangkok-thailand.html"
+      ],
+      "offerings": [
+        {
+          "item": "sate",
+          "evidence": "Time Out: pork satay stall on Soi Chula 6 serving grilled pork satay with peanut sauce and cucumber relish; blog says it has sold moo satay since 1980 and sells only pork satay.",
+          "url": "https://www.timeout.com/bangkok/restaurants/pork-satay-nai-song"
+        }
+      ]
+    },
+    {
+      "name": "Sor Boonprakob Panich",
+      "address": "1474 Soi Charoen Krung 44, Bang Rak, Bangkok 10500",
+      "district": "Bang Rak",
+      "venueType": "eatery",
+      "sources": [
+        "https://www.hungryonion.org/t/bangkok-khao-niew-moon-steamed-sticky-rice-from-sor-boonprakob/7705"
+      ],
+      "offerings": [
+        {
+          "item": "khao-niao-sangkhaya",
+          "evidence": "Sticky-rice shop where customers buy lunch boxes of sticky rice with mango or sticky rice with custard; sells out before noon.",
+          "url": "https://www.hungryonion.org/t/bangkok-khao-niew-moon-steamed-sticky-rice-from-sor-boonprakob/7705"
+        }
+      ]
+    }
+  ],
+  "notFound": [
+    {
+      "item": "moo-ping",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "pad-see-ew",
+      "note": "Tung Chae Tao Tan (1416 Banthat Thong Rd) pad see ew was seen only in a search snippet (Asia Tatler page unreachable). Not confirmed."
+    },
+    {
+      "item": "yam-woon-sen",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-jeen-nam-ya",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "suea-rong-hai",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-krok",
+      "note": "No Michelin or Time Out listing found for a Bangkok khanom krok vendor."
+    },
+    {
+      "item": "roti-sai-mai",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "foi-thong",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "bua-loy",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "luk-chup",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kluay-khaek",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "cha-manao",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "singha",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "chang",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "leo",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kaeng-som",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kaeng-pa",
+      "note": "Kaeng Pa (Loong Sa-nga) is a Bib Gourmand jungle-curry specialist, but Michelin places it in Nonthaburi (outside the BMA). The 80/20 kaeng pa pla hima yang was seen only in a search snippet without an address. Charmgang's rotating menu was not confirmed to include it."
+    },
+    {
+      "item": "kaeng-kari",
+      "note": "Krua Apsorn's Michelin listing names a 'yellow curry with large prawns and crispy lotus root'. That is likely the southern sour kaeng lueang, not kaeng kari, so it is not mapped."
+    },
+    {
+      "item": "chu-chee-pla",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "hor-mok-pla",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kaeng-khua",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kaeng-khua-mu-bai-chamuang",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kaeng-thepho",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kaeng-khilek",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kaeng-ranchuan",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "pad-pak-bung",
+      "note": "Krua Apsorn lists stir-fried morning glory, but the sources found are for its One Bangkok and Dinso branches, whose addresses were not confirmed (the existing venue is Sam Sen). Not recorded."
+    },
+    {
+      "item": "pad-prik-khing",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kai-pad-med-mamuang",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kai-pad-khing",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "pad-khana-mu-krop",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "pad-kee-mao",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "pad-woon-sen",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "pla-kapong-pad-khuen-chai",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "yam-nua",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "yam-pla-duk-fu",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "yam-som-o",
+      "note": "A diner's blog calls the spicy pomelo salad with shrimp a signature at Methavalai Sorndaeng, but the source URL could not be pinned down, so it is not recorded."
+    },
+    {
+      "item": "yam-thale",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "yam-thua-phu",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "phla-kung",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "kung-chae-nam-pla",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "mu-manao",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "tom-jued",
+      "note": "Not researched: the shared web-search budget (200 calls) ran out, and page fetches are blocked for most food sites in this session (Time Out, eatingthaifood, menufans, asiatatler). Needs a follow-up pass."
+    },
+    {
+      "item": "leng-saep",
+      "note": "Searches of Michelin and Time Out found no Bangkok venue. Thai-language Wongnai search not run (search budget exhausted)."
+    },
+    {
+      "item": "tom-khlong",
+      "note": "Fai Klom Thana (behind PTT HQ) is reviewed for its tom klong by eatingthaifood.com, but that site could not be fetched and the address was not confirmed. Chakrabongse Dining was not checked because the search budget ran out."
+    },
+    {
+      "item": "tom-mara",
+      "note": "One English search (Michelin/Time Out) found no Bangkok venue naming stuffed bitter melon soup; Thai-language search not completed before the search budget ran out."
+    },
+    {
+      "item": "kaolao",
+      "note": "Search surfaced only a 'Kao Lao Siang Ji' entry on a Michelin Thailand list page with no location or details confirmed; no Bangkok venue tied to the dish."
+    },
+    {
+      "item": "tom-phak-kat-dong",
+      "note": "Thai search (ต้มผักกาดดองซี่โครงหมู) found recipes and khao tom shops but no source naming this soup at a specific Bangkok venue."
+    },
+    {
+      "item": "kai-tun-ya-chin",
+      "note": "Searched English and Thai (ไก่ตุ๋นยาจีน เยาวราช): found herbal goose/bak kut teh shops and Potong's tasting-menu chicken with herbs, but no source naming kai tun ya chin at a Bangkok venue."
+    },
+    {
+      "item": "kuay-teow-sukhothai",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khanom-jeen-sao-nam",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-tom",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-tom-kui",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-pad-sapparot",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-pad-american",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-na-ped",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-moo-daeng",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-mu-krop",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "mee-krob",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "tod-man-pla",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "mu-krop",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "pla-sam-rot",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "pla-nueng-manao",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "kai-ho-bai-toei",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khai-luk-khoei",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khai-palo",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "nam-prik-kapi",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "nam-prik-long-ruea",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "thai-suki",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-kan-jin",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-soi-mae-sai",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khao-soi-nam-na",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "kaeng-khae",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "kaeng-ho",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "kaeng-om",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "kaeng-khanun",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "kaeng-kradang",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "chin-hum",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "kaeng-dok-salae",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "kaeng-phak-wan-pa",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "larb-lanna",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "sa-nuea",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "nam-prik-ong",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khaep-mu",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "aep-mu",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "chin-som-mok",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "khua-chin-som-sai-khai",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "tam-khanun",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "tam-som-o-nam-pu",
+      "note": "Not researched: the shared web-search budget for this run was exhausted before this dish was reached, and direct fetches of Wongnai/Time Out/BK/ViaMichelin are blocked by the session network. Needs a follow-up batch."
+    },
+    {
+      "item": "nam-prik-kha",
+      "note": "Searched EN/TH (น้ำพริกข่า). Only lead: Dara Dalay (Ekkamai Soi 2) occasionally posts a special 'hed nueng namprik kha' (BK Magazine) — not a regular menu item, so not recorded."
+    },
+    {
+      "item": "nam-prik-pla-chi",
+      "note": "Searched EN/TH (น้ำพริกปลาจี่) across Time Out, BK Magazine, Wongnai, Grab lists of Bangkok northern restaurants — no venue named with this dish."
+    },
+    {
+      "item": "tam-makhuea",
+      "note": "Searched EN/TH (ตำมะเขือ) across Bangkok northern-restaurant guides — no venue named with this dish."
+    },
+    {
+      "item": "yam-chin-kai",
+      "note": "Searched TH (ยำจิ๊นไก่) with Bangkok northern restaurants — no venue named with this dish."
+    },
+    {
+      "item": "khao-phan-phak",
+      "note": "Searched EN/TH (ข้าวพันผัก) — no Bangkok venue named with this dish."
+    },
+    {
+      "item": "no-yat-sai-thot",
+      "note": "Searched TH (หน่อยัดไส้ทอด) — no Bangkok venue found."
+    },
+    {
+      "item": "pam-khai-mot",
+      "note": "Searched TH (ป่ามไข่มด) — no Bangkok venue found."
+    },
+    {
+      "item": "sup-no-mai",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "koi",
+      "note": "Searched Bangkok Isan/Michelin. Lead only: 100 Mahaseth (100 Mahaseth Rd, Bang Rak) serves raw sliced beef flank with beef liver (Michelin 2020 article) but the source does not call it koi; Kin Kub Koi (Michelin Bib) not verified as serving koi before search budget ran out."
+    },
+    {
+      "item": "kung-ten",
+      "note": "Searched Bangkok — Migrationology says dancing shrimp are sold mostly from mobile carrying-basket carts in Bangkok; no fixed named venue found."
+    },
+    {
+      "item": "pla-ra",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "phat-mi-khorat",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "yam-tao",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "nam-prik-maeng-da",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "yam-naem-khao-thot",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "pla-ping-top",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "tam-sua",
+      "note": "Lead only: a menufans listing 'Baan Som Tum Bang Rak' shows 'Tum Sua (Papaya Salad with Vermicelli)', but it is unclear which Baan Somtum branch (Si Wiang Rd vs Charoen Krung) the listing is for, so not attached to the existing Baan Somtum (Sathorn) record. Needs branch confirmation."
+    },
+    {
+      "item": "tam-taeng",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "pad-sator",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khua-kraduk",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "pla-thot-khamin",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "chuchi-pla-thu-sot",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "mu-wan",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "moo-hong",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "o-tao",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "lo-ba",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-jeen-phuket",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "mu-yang-trang",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-chan",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-thuai",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-tako",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-mo-kaeng",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "thong-yip",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "thong-yot",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "thong-ek",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "sangkhaya-fak-thong",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "thapthim-krop",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "lot-chong-nam-kathi",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "kluai-buat-chi",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khao-lam",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-tan",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-piak-pun",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "sakhu-sai-mu",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "miang-kham",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "khanom-chip",
+      "note": "Not researched: the session's shared web-search budget was exhausted before this dish was searched (WebFetch was also blocked for most hosts). Needs a follow-up pass."
+    },
+    {
+      "item": "thot-man-pla",
+      "note": "Leads not confirmed: a blog (willflyforfood) mentions tod mun pla at Rongros (392/16 Maha Rat Rd) but a second search found no source tying the dish to the venue; search budget ran out before checking further."
+    },
+    {
+      "item": "thot-man-kung",
+      "note": "Lead: DestinAsian names tod mun goong at Khua Kling Pak Sod (southern Thai, Bangkok) but no address was read; search budget ran out before confirming the branch address."
+    },
+    {
+      "item": "pla-muek-yang",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "luk-chin-ping",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "mu-daet-diao",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "chaokuai",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "nom-yen",
+      "note": "Mont Nomsod (existing venue) checked: sources list fresh milk, milk tea, iced tea/coffee, toast - no source naming nom yen/pink milk at the Dinso branch."
+    },
+    {
+      "item": "cha-dam-yen",
+      "note": "ChaTraMue (existing venue) checked: only non-Bangkok branch menus found; no Yaowarat-branch source naming black iced tea."
+    },
+    {
+      "item": "cha-ron",
+      "note": "ChaTraMue (existing venue) checked: hot tea only confirmed on overseas branch menus; nothing for the Bangkok Yaowarat branch."
+    },
+    {
+      "item": "nam-takhrai",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "nam-dok-anchan",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "khanom-tom",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "khanom-kho",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "khanom-wun",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "khao-tom-mat",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "krayasat",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "ruam-mit",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "sakhu-thua-dam",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "karipap",
+      "note": "Lead: Khun Pu curry puffs in Talad Noi (Time Out Thai, BK Magazine) - no street address found."
+    },
+    {
+      "item": "thung-thong",
+      "note": "Searched Michelin/Time Out Bangkok for thung thong / money bags: no venue menu naming it found."
+    },
+    {
+      "item": "mamuang-nam-pla-wan",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "kung-sarong",
+      "note": "Only a Centara Grand menu PDF (property not identified) listing 'Goong and Hoi Sarong'; no confirmed Bangkok venue."
+    },
+    {
+      "item": "chingrit-thot",
+      "note": "Only found mobile pushcarts on Khao San Rd / Yaowarat / night markets (hotels.com, Culture Trip) - no fixed venue with an address."
+    },
+    {
+      "item": "khanom-kuichai",
+      "note": "Lead: Jae Noi fried kui chai stall on Charoen Krung, Yaowarat - no house number/current status confirmed."
+    },
+    {
+      "item": "khanom-babin",
+      "note": "Lead: Bangkok Post describes an unnamed shophouse on Nakhon Chaisi Rd (between Sri Yan and Si Ratchawat markets, Dusit) selling khanom babin; no name or house number found."
+    },
+    {
+      "item": "khanom-sot-sai",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "khanom-thian",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "khanom-phing",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "cha-mongkut",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "khanom-sane-chan",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "thuai-fu",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "khanom-khai-pla",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "la-tiang",
+      "note": "Searched English + Thai (ล่าเตียง): no Bangkok venue source naming the dish found."
+    },
+    {
+      "item": "tua-mai-thot",
+      "note": "Only found mobile pushcarts on Khao San Rd selling silk larvae among other insects - no fixed venue with an address."
+    },
+    {
+      "item": "mamuang-dong",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "that-khai",
+      "note": "Lead: Kanom egg-tart chain (BK Magazine, Wongnai) - only dated branch info (Sukhumvit Soi 49) without full address; YOLK on Banthat Thong is a croissant-style tart, not counted."
+    },
+    {
+      "item": "thua-khiao-tom-namtan",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "archa",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "cheers-beer",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "phuket-beer",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    },
+    {
+      "item": "federbrau",
+      "note": "Not researched to a confirmed venue: web fetch was blocked in this session and the shared web-search budget ran out before this dish was searched."
+    }
+  ]
+}
