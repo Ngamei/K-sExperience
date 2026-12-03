@@ -22,6 +22,7 @@ import { BUSINESS_TYPE_DEFS } from "@/lib/business/profile";
 import { DEFAULT_OFFER, editorBusinessType } from "@/lib/partner/business-type";
 import { card, errorText, field, label, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
 import { PilatesOffers, PilatesStudioSection } from "./pilates-editor";
+import { QaSection } from "./qa-editor";
 import { PartnerPhoto } from "./partner-photo";
 
 const DAY_LABEL: Record<Day, string> = { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" };
@@ -239,6 +240,9 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
           )}
         </aside>
       </div>
+
+      {/* D191: Q&A — suggested questions for this business type + the owner's own; only answered ones go public. */}
+      <QaSection btype={btype} c={c} set={set} />
 
       <section className={card} data-testid="partner-ownership">
         <h2 className="font-display text-xl text-forest">{s.ownership}</h2>

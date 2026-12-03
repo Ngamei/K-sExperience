@@ -39,7 +39,7 @@ export function applyPartnerOverlay(m: BusinessProfileModel, o: PartnerOverlay |
     phone: c.phone ?? m.phone,
     website: c.website ?? m.website,
     hours: c.hours ?? m.hours,
-    partner: { publishedAt: o.publishedAt.slice(0, 10), description: c.description, bookingUrl: c.booking_url, offers: c.offers ?? [], walkIn: c.walk_in, zalo: c.zalo, studio: c.studio, photos: c.photos, videos: c.videos },
+    partner: { publishedAt: o.publishedAt.slice(0, 10), description: c.description, bookingUrl: c.booking_url, offers: c.offers ?? [], walkIn: c.walk_in, zalo: c.zalo, studio: c.studio, photos: c.photos, videos: c.videos, qa: c.qa },
   };
 }
 

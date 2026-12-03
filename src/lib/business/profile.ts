@@ -115,6 +115,8 @@ export interface BusinessProfileModel {
     studio?: import("@/lib/partner/content").PartnerContent["studio"];
     photos?: string[];
     videos?: { url: string; title?: string }[];
+    /** D191: Q&A written by the business (only answered items are shown). */
+    qa?: import("@/lib/partner/content").PartnerContent["qa"];
   };
 }
 
