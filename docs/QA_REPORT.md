@@ -18,6 +18,7 @@
 | `npm run db:pull` | 0 differences |
 | `npm run qa` (before merging `main`) | exit 0 — 415 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 92 ✓ · e2e-modules 74 ✓ |
 | `npm run qa` (after merging `main` @ `9efca1c`) | exit 0 — 425 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 98 ✓ · e2e-modules 74 ✓ |
+| `npm run qa` (after merging `main` @ `85b1c6b`) | exit 0 — 425 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 100 ✓ · e2e-modules 74 ✓ |
 
 ## Booking requests + pay at the studio — D189, migration 0035 (2026-12-03, branch `claude/booking-request` from `main` @ `8bf6ac7`)
 
