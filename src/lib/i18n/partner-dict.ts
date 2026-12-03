@@ -93,7 +93,14 @@ const en = {
   draftSavedAt: "Draft saved {time} · private, not public yet", unsavedChanges: "Unsaved changes",
   previewCustomer: "Preview as customer", previewBar: "Preview of your draft · not public", backToEditing: "Back to editing",
   conflict: "Another manager saved this branch at {time}.", loadTheirs: "Load theirs", overwrite: "Overwrite",
-  ownership: "Ownership", youAre: "You · {role}", adjustPin: "Adjust map pin", photosLater: "Photos: coming later", fromBusiness: "From the business", settings: "Settings",
+  ownership: "Ownership", youAre: "You · {role}", adjustPin: "Adjust map pin", fromBusiness: "From the business", settings: "Settings",
+  // D195 photos for every business type (Pilates keeps its own labels under `pilates`)
+  photos: {
+    title: "Photos", hint: "Your own photos only (or ones you have the right to use). JPG / PNG / WebP, up to 5 MB, up to 6. The first one is the cover; customers see them after you Publish.",
+    add: "Add photo", addCover: "Add cover photo", changeCover: "Change photo", remove: "Remove photo", uploading: "Uploading…",
+    cover: "Cover", makeCover: "Use as cover", moveLeft: "Move left", moveRight: "Move right",
+    noPhoto: "No photo yet: the page shows K's labelled default image.",
+  },
   // D102 team
   team: "Team", teamBody: "People who can edit and publish this branch. Managers cannot transfer ownership or change the team.",
   you: "you", pendingInvite: "Invited · expires {date}", cancelInvite: "Cancel invite", removeMember: "Remove",
@@ -261,7 +268,14 @@ const vi: typeof en = {
   draftSavedAt: "Đã lưu nháp {time} · riêng tư, chưa công khai", unsavedChanges: "Có thay đổi chưa lưu",
   previewCustomer: "Xem như khách hàng", previewBar: "Xem trước bản nháp · chưa công khai", backToEditing: "Quay lại chỉnh sửa",
   conflict: "Người quản lý khác đã lưu chi nhánh này lúc {time}.", loadTheirs: "Mở bản của họ", overwrite: "Ghi đè",
-  ownership: "Quyền sở hữu", youAre: "Bạn · {role}", adjustPin: "Chỉnh ghim bản đồ", photosLater: "Ảnh: sẽ có sau", fromBusiness: "Từ cơ sở", settings: "Cài đặt",
+  ownership: "Quyền sở hữu", youAre: "Bạn · {role}", adjustPin: "Chỉnh ghim bản đồ", fromBusiness: "Từ cơ sở", settings: "Cài đặt",
+  // D195 ảnh cho mọi loại hình (Pilates giữ nhãn riêng trong `pilates`)
+  photos: {
+    title: "Hình ảnh", hint: "Chỉ ảnh tự chụp hoặc có quyền dùng. JPG / PNG / WebP, tối đa 5 MB, tối đa 6 ảnh. Ảnh đầu tiên làm ảnh bìa; khách thấy ảnh sau khi bạn Đăng.",
+    add: "Thêm ảnh", addCover: "Thêm ảnh bìa", changeCover: "Đổi ảnh", remove: "Xóa ảnh", uploading: "Đang tải lên…",
+    cover: "Ảnh bìa", makeCover: "Đặt làm ảnh bìa", moveLeft: "Chuyển sang trái", moveRight: "Chuyển sang phải",
+    noPhoto: "Chưa có ảnh: trang dùng ảnh mặc định của K’s, có ghi chú rõ.",
+  },
   // D102
   team: "Nhóm quản lý", teamBody: "Những người có thể sửa và đăng trang chi nhánh này. Quản lý không thể chuyển quyền sở hữu hay thay đổi nhóm.",
   you: "bạn", pendingInvite: "Đã mời · hết hạn {date}", cancelInvite: "Huỷ lời mời", removeMember: "Gỡ",

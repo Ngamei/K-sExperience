@@ -120,4 +120,5 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] **Needs PO:** prices, K's company bank account, VAT invoicing for top-ups, unused-balance refund terms, per-booking attribution rule, auto-credit provider (rule 8)
 - [x] Seam wired to D189 (in 0036): confirm / accepted suggestion → charge if the customer tapped the ad ≤ 7 days before requesting; no-show → refund; never blocks the booking (`SEAM:` DB tests)
 - [ ] Later: map pins for ads; "Gợi ý tuần này" block outside the list top slot
+- [ ] D195 Photos for every business type (PARTNER-19, no migration): clickable editor banner "Change photo", shared gallery, public gallery — PR open; unit + auth e2e (desktop + mobile)
 - [ ] D191 Q&A (migration 0034, PARTNER-17): suggested questions per business type + own questions in the editor, public "Hỏi đáp" accordion (answered only) — PR open; next: customer questions / chat (PARTNER-18, later)
