@@ -104,10 +104,18 @@ export function bookingIcs(b: { code: string; offer_title: string; establishment
 }
 
 // ------------------------------------------------------------ statuses
-export const BOOKING_STATUSES = ["requested", "suggested", "awaiting_payment", "confirmed", "declined", "expired", "cancelled_by_customer", "cancelled_by_studio", "attended", "no_show"] as const;
+export const BOOKING_STATUSES = ["requested", "suggested", "held", "awaiting_payment", "confirmed", "declined", "expired", "cancelled_by_customer", "cancelled_by_studio", "attended", "no_show"] as const;
 export type BookingStatus = (typeof BOOKING_STATUSES)[number];
 /** Still holding a place (or waiting for an answer). */
-export const isOpenBooking = (s: BookingStatus) => s === "requested" || s === "suggested" || s === "awaiting_payment" || s === "confirmed";
+export const isOpenBooking = (s: BookingStatus) => s === "requested" || s === "suggested" || s === "held" || s === "awaiting_payment" || s === "confirmed";
+/** D197 · waiting for the customer's transfer: a Book now hold, or an accepted request. */
+export const isWaitingForPayment = (s: BookingStatus) => s === "held" || s === "awaiting_payment";
+
+/** D197 · places left at the next bookable date of a weekly slot (owner's places minus open bookings), or null. */
+export function nextLeft(slot: string, spots: number, offerKey: string, taken: Taken[], now: Date = new Date(), cutoffHours = 0): { at: Date; left: number } | null {
+  const at = upcomingOccurrences(slot, now, BOOKING_HORIZON_DAYS, cutoffHours)[0];
+  return at ? { at, left: Math.max(0, spots - takenAt(taken, offerKey, at)) } : null;
+}
 
 /** D199 · Monday (HCMC date, "2026-12-07") of the week a class falls in: first-visit spots are counted per week. */
 export function weekOf(at: Date): string {

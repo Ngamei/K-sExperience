@@ -209,7 +209,7 @@ function Schedule({ rows, facts, b, est, locale }: { rows: Booking[]; facts: Off
     const canMark = now.getTime() >= start.getTime() - HOUR;
     return (
       <li key={r.id} className="flex flex-wrap items-center justify-between gap-2 border-b border-line/60 py-2 text-sm last:border-0" data-testid="booking-scheduled" data-code={r.code} data-status={r.status}>
-        <span className="min-w-0"><strong className="font-medium">{r.customer_name}</strong> · {r.code} · {!attend && <>{r.offer_title} · {whenLabel(start, new Date(r.slot_end), locale)} · </>}
+        <span className="min-w-0"><strong className="font-medium">{r.customer_name}</strong> · {r.code} · {r.instant && <><Badge tone="outline">⚡ {b.instantBadge}</Badge> </>}{!attend && <>{r.offer_title} · {whenLabel(start, new Date(r.slot_end), locale)} · </>}
           {r.status === "suggested" ? <Badge tone="outline">{b.waitingCustomer}</Badge> : r.status === "confirmed" ? (r.paid_at && r.amount_due_vnd != null ? <Badge tone="forest">{fill(payDict(locale).paidBadge, { amount: `${r.amount_due_vnd.toLocaleString("vi-VN")}₫` })}</Badge> : <Badge tone="outline">{b.atStudioNoPrice}</Badge>) : <Badge tone={r.status === "attended" ? "forest" : "warn"}>{b.status[r.status]}</Badge>}
           {r.customer_phone && <span className="block text-xs">{fill(b.phoneShared, { phone: r.customer_phone })}</span>}</span>
         {attend && (r.status === "confirmed" || r.status === "no_show") && (
@@ -295,7 +295,7 @@ function SettingsForm({ est, o, b }: { est: string; o: OfferBooking; b: BookingS
   const p = payDict(locale);
   const payout = usePayout(est);
   const [v, setV] = useState<BookingSettingsInput>({ mode: o.mode, spots: o.spots, free_cancel_hours: o.free_cancel_hours, reply_hours: o.reply_hours, cutoff_hours: o.cutoff_hours, payment_mode: o.payment_mode,
-    deposit_type: o.deposit_type, deposit_value: o.deposit_value, pay_window_min: o.pay_window_min ?? 30 });
+    deposit_type: o.deposit_type, deposit_value: o.deposit_value, pay_window_min: o.pay_window_min ?? 30, hold_min: o.hold_min ?? 15 });
   const [customCancel, setCustomCancel] = useState(![2, 12, 24].includes(o.free_cancel_hours));
   const [ok, setOk] = useState(false);
   const set = <K extends keyof BookingSettingsInput>(k: K, x: BookingSettingsInput[K]) => { setOk(false); setV((s) => ({ ...s, [k]: x })); };
@@ -304,7 +304,7 @@ function SettingsForm({ est, o, b }: { est: string; o: OfferBooking; b: BookingS
   const canPrepay = (o.price_vnd ?? 0) > 0 && Boolean(payout.data);
   const depositOk = v.payment_mode !== "deposit" || (v.deposit_type === "percent" ? (v.deposit_value ?? 0) >= 10 && (v.deposit_value ?? 0) <= 100 : (v.deposit_value ?? 0) >= 1000);
   const valid = v.spots >= 1 && v.spots <= 100 && v.free_cancel_hours >= 0 && v.free_cancel_hours <= 168 && v.cutoff_hours >= 0 && v.cutoff_hours <= 72
-    && depositOk && v.pay_window_min >= 10 && v.pay_window_min <= 1440;
+    && depositOk && v.pay_window_min >= 10 && v.pay_window_min <= 1440 && v.hold_min >= 5 && v.hold_min <= 60;
   const example = o.price_vnd ? amountDue(v.payment_mode, o.price_vnd, 1, { type: v.deposit_type, value: v.deposit_value }) : null;
   const toSave: BookingSettingsInput = v.payment_mode === "deposit" ? v : { ...v, deposit_type: null, deposit_value: null };
   return (
@@ -313,7 +313,7 @@ function SettingsForm({ est, o, b }: { est: string; o: OfferBooking; b: BookingS
       {!o.has_times && <p className="rounded-xl bg-[#fff1c2] px-3 py-2 text-xs text-[#5f4a0f]">{b.noTimes}</p>}
       <div className="space-y-1.5"><span className={lbl}>{b.mode}</span>
         <Seg value={v.mode} label={b.mode} testid="booking-mode" onChange={(x) => set("mode", x)}
-          options={[{ v: "off", label: b.modeOff }, { v: "request", label: b.modeRequest, disabled: !o.has_times }, { v: "instant" as "off", label: b.modeInstant, disabled: true }]} />
+          options={[{ v: "off", label: b.modeOff }, { v: "request", label: b.modeRequest, disabled: !o.has_times }, { v: "instant", label: b.modeInstant, disabled: !o.has_times }]} />
       </div>
       <label className="block space-y-1.5"><span className={lbl}>{b.spots}</span>
         <input type="number" min={1} max={100} className={field + " w-28"} value={v.spots} onChange={(e) => set("spots", Number(e.target.value))} data-testid="booking-spots" /></label>
@@ -332,9 +332,15 @@ function SettingsForm({ est, o, b }: { est: string; o: OfferBooking; b: BookingS
         )}
         {v.payment_mode !== "at_studio" && <>
           {example != null && <p className="text-xs font-medium text-forest" data-testid="booking-deposit-example">{fill(p.exampleDue, { amount: `${example.toLocaleString("vi-VN")}₫` })}</p>}
-          <label className="block space-y-1"><span className="text-xs font-semibold text-muted">{p.payWindow}</span>
-            <input type="number" min={10} max={1440} className={field + " w-28"} value={v.pay_window_min} onChange={(e) => set("pay_window_min", Number(e.target.value))} data-testid="booking-pay-window" /></label>
-          <p className="text-xs text-muted">{p.payWindowHint}</p>
+          {v.mode === "instant" ? <>
+            <label className="block space-y-1"><span className="text-xs font-semibold text-muted">{b.holdLabel}</span>
+              <input type="number" min={5} max={60} className={field + " w-28"} value={v.hold_min} onChange={(e) => set("hold_min", Number(e.target.value))} data-testid="booking-hold" /></label>
+            <p className="text-xs text-muted">{b.holdHint}</p>
+          </> : <>
+            <label className="block space-y-1"><span className="text-xs font-semibold text-muted">{p.payWindow}</span>
+              <input type="number" min={10} max={1440} className={field + " w-28"} value={v.pay_window_min} onChange={(e) => set("pay_window_min", Number(e.target.value))} data-testid="booking-pay-window" /></label>
+            <p className="text-xs text-muted">{p.payWindowHint}</p>
+          </>}
         </>}
       </div>
       <div className="space-y-1.5"><span className={lbl}>{b.freeCancelLabel}</span>

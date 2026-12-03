@@ -35,7 +35,7 @@ async function setup(browser: Browser) {
   await expect(owner.getByTestId("partner-bookings")).toBeVisible();
   const form = owner.getByTestId("booking-settings-form");
   await expect(form).toHaveAttribute("data-offer", "Reformer nhóm nhỏ");
-  await expect(form.locator('[data-testid="booking-mode"] [data-value="instant"]')).toBeDisabled(); // Book now: step 3
+  await expect(form.locator('[data-testid="booking-mode"] [data-value="instant"]')).toBeEnabled(); // Book now (D197)
   await expect(form.locator('[data-testid="booking-payment"] [data-value="deposit"]')).toBeDisabled(); // VietQR: step 2
   await form.locator('[data-testid="booking-mode"] [data-value="request"]').click();
   await form.getByTestId("booking-spots").fill("6");

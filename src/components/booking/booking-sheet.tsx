@@ -18,7 +18,7 @@ import { useT } from "@/lib/i18n/use-t";
 import { bookingDict } from "@/lib/i18n/booking-dict";
 import { fill } from "@/lib/i18n/partner-dict";
 import type { PartnerOffer } from "@/lib/partner/content";
-import { bookingErrorCode, requestBooking, type FirstVisitOffer, type OfferBooking } from "@/lib/booking/api";
+import { bookingErrorCode, requestBooking, type BookingResult, type FirstVisitOffer, type OfferBooking } from "@/lib/booking/api";
 import { dateLabel, hcmcDate, takenAt, timeLabel, upcomingOccurrences, weekOf, whenLabel, type Taken } from "@/lib/booking/slots";
 import { amountDue, discountPct } from "@/lib/booking/payment";
 import { payDict } from "@/lib/i18n/pay-dict";
@@ -35,7 +35,7 @@ export function BookingSheet({ est, pick, taken, isSample, onClose }: { est: str
   const { locale } = useT();
   const b = bookingDict(locale);
   return (
-    <Sheet open={Boolean(pick)} onOpenChange={(o) => { if (!o) onClose(); }} title={pick?.firstVisit ? payDict(locale).fvSheetTitle : b.sheetTitle}>
+    <Sheet open={Boolean(pick)} onOpenChange={(o) => { if (!o) onClose(); }} title={pick?.firstVisit ? payDict(locale).fvSheetTitle : pick?.booking.mode === "instant" ? b.sheetTitleInstant : b.sheetTitle}>
       {pick && <SheetBody key={`${pick.booking.offer_key}:${pick.slot}:${pick.firstVisit ? "fv" : ""}`} est={est} pick={pick} taken={taken} isSample={isSample} />}
     </Sheet>
   );
@@ -61,7 +61,7 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
   const [phone, setPhone] = useState(user?.phone ? `+${user.phone.replace(/^\+/, "")}` : "");
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
-  const [done, setDone] = useState<{ code: string } | null>(null);
+  const [done, setDone] = useState<{ code: string; status: BookingResult["status"] } | null>(null);
   const [now] = useState(() => Date.now());
 
   if (status === "loading") return <p className="text-sm text-muted">…</p>;
@@ -72,13 +72,14 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
     </div>
   );
   if (done) return (
-    <div className="space-y-3 text-center" data-testid="booking-sent">
+    <div className="space-y-3 text-center" data-testid="booking-sent" data-status={done.status}>
       <CheckCircle2 className="mx-auto size-10 text-forest" aria-hidden />
-      <h3 className="font-display text-2xl text-forest">{fill(b.sent, { code: done.code })}</h3>
-      <p className="text-sm text-muted">{b.sentBody}</p>
-      <Button asChild className="w-full"><Link href="/bookings/" data-testid="booking-to-mine">{b.toMyBookings}</Link></Button>
+      <h3 className="font-display text-2xl text-forest">{fill(done.status === "confirmed" ? b.bookedTitle : done.status === "held" ? b.heldTitle : b.sent, { code: done.code })}</h3>
+      <p className="text-sm text-muted">{done.status === "confirmed" ? b.bookedBody : done.status === "held" ? fill(b.heldBody, { min: String(ob.hold_min ?? 15) }) : b.sentBody}</p>
+      <Button asChild className="w-full"><Link href="/bookings/" data-testid="booking-to-mine">{done.status === "held" ? b.payNowBtn : b.toMyBookings}</Link></Button>
     </div>
   );
+  const instant = ob.mode === "instant";
 
   const end = at ? new Date(at.getTime() + (offer.duration_min ?? 60) * MIN) : null;
   const room = at ? left(at) : 0;
@@ -93,7 +94,7 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
     setBusy(true); setErr("");
     try {
       const r = await requestBooking(getSupabase()!, { est, offerKey: ob.offer_key, slot: at, party, firstTime: first, note, sharePhone: share, phone, firstVisit: Boolean(fv) });
-      setDone({ code: r.code });
+      setDone({ code: r.code, status: r.status ?? "requested" });
       await qc.invalidateQueries({ queryKey: ["booking-facts", est] });
       await qc.invalidateQueries({ queryKey: ["my-bookings"] });
     } catch (e) { setErr(b.errors[bookingErrorCode((e as Error).message)] ?? b.errors.unknown); } finally { setBusy(false); }
@@ -137,7 +138,19 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
       <label className="flex min-h-11 items-center gap-2 text-sm"><input type="checkbox" className="size-5 accent-forest" checked={share} onChange={(e) => setShare(e.target.checked)} data-testid="booking-share-phone" /> {b.sharePhone}</label>
       {share && <input className={field} value={phone} inputMode="tel" onChange={(e) => setPhone(e.target.value)} placeholder={b.phone} aria-label={b.phone} data-testid="booking-phone" />}
       <p className="text-xs text-muted">{b.privacy}</p>
-      {due != null && (fv || ob.payment_mode !== "at_studio") ? (
+      {instant && due != null && (fv || ob.payment_mode !== "at_studio") ? (
+        <div className="rounded-2xl bg-sage-soft px-3 py-2.5 text-[13px] leading-snug text-[#1d5a4f]" data-testid="booking-hold-note" data-amount={due}>
+          <strong>{fill(b.holdNote, { min: String(ob.hold_min ?? 15), amount: dueText })}</strong>
+          <span className="block">{b.holdBody}</span>
+          {!fv && ob.payment_mode === "deposit" && <span className="block">{p.restAtStudio}</span>}
+          {fv && <span className="block">{p.fvRules}</span>}
+        </div>
+      ) : instant ? (
+        <div className="rounded-2xl bg-[#fff1c2] px-3 py-2.5 text-[13px] leading-snug text-[#5f4a0f]" data-testid="booking-instant-note">
+          <strong>{b.instantAtStudio}</strong>
+          <span className="block">{b.instantAtStudioBody}</span>
+        </div>
+      ) : due != null && (fv || ob.payment_mode !== "at_studio") ? (
         <div className="rounded-2xl bg-sage-soft px-3 py-2.5 text-[13px] leading-snug text-[#1d5a4f]" data-testid="booking-prepay-note" data-amount={due}>
           <strong>{fill(p.prepayNote, { amount: dueText, min: String(ob.pay_window_min ?? 30) })}</strong>
           <span className="block">{p.prepayBody}</span>
@@ -150,7 +163,7 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
         {deadline && <span className="block">{fill(b.payNoteBody, { hours: String(ob.reply_hours), deadline: `${timeLabel(deadline)}, ${dateLabel(deadline, locale)}` })}</span>}
       </div>)}
       {err && <p className="text-sm text-[#8a3f26]" role="alert" data-testid="booking-error">{err}</p>}
-      <Button className="h-12 w-full" disabled={!at || busy || !phoneOk || room < party} onClick={send} data-testid="booking-send">{b.send}</Button>
+      <Button className="h-12 w-full" disabled={!at || busy || !phoneOk || room < party} onClick={send} data-testid="booking-send" data-mode={ob.mode}>{!instant ? b.send : due != null && (fv || ob.payment_mode !== "at_studio") ? b.sendHold : b.sendInstant}</Button>
       <p className="text-center text-xs text-muted">{fill(b.cancelRule, { hours: String(ob.free_cancel_hours) })}</p>
     </div>
   );
