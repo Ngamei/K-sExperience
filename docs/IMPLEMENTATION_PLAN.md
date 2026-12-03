@@ -113,4 +113,5 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
 - [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview
+- [ ] D195 Photos for every business type (PARTNER-19, no migration): clickable editor banner "Change photo", shared gallery, public gallery — PR open; unit + auth e2e (desktop + mobile)
 - [ ] D191 Q&A (migration 0034, PARTNER-17): suggested questions per business type + own questions in the editor, public "Hỏi đáp" accordion (answered only) — PR open; next: customer questions / chat (PARTNER-18, later)
