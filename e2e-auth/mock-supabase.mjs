@@ -205,11 +205,11 @@ createServer(async (req, res) => {
     return send(res, 200, { ok: true });
   }
   if (p === "/__bookings") return send(res, 200, db.booking);
-  // D196 test hook: the money "arrived" late — push a waiting booking's payment deadline into the past.
+  // D199 test hook: the money "arrived" late — push a waiting booking's payment deadline into the past.
   if (p === "/__expire-payment") { const b = db.booking.rows.find((x) => x.code === url.searchParams.get("code")); if (b) b.pay_deadline = new Date(Date.now() - 60e3).toISOString(); return send(res, 200, { ok: Boolean(b) }); }
   if (p.startsWith("/rest/v1/rpc/") && ["booking_offer_settings", "set_booking_settings", "request_booking", "my_bookings", "partner_bookings", "partner_booking_badges",
     "respond_booking", "accept_suggestion", "cancel_booking", "mark_attendance",
-    // 0038 D196: prepaid bookings
+    // 0038 D199: prepaid bookings
     "payout_account", "set_payout_account", "set_first_visit_offer", "my_first_visit_offer", "booking_payment", "booking_customer_paid", "mark_booking_paid"].includes(p.slice(13))) {
     const fn = p.slice(13), a = await readBody(req), sub = subOf(req), B = db.booking, P = db.partner;
     const staff = Boolean(sub && ["admin", "editor", "researcher", "reviewer"].includes(db.roles[sub]));

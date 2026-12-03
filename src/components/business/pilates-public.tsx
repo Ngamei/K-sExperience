@@ -94,7 +94,7 @@ function OfferRow({ o, p, s, trial, booking, onPick }: { o: PartnerOffer; p: Par
 }
 
 /**
- * D196 · the first-visit offer on top of "Classes & packages", like the trial card: offer price against the class's
+ * D199 · the first-visit offer on top of "Classes & packages", like the trial card: offer price against the class's
  * own published price (never an invented "before" price), places left this week, dates, always prepaid. Tapping a
  * class time opens the booking sheet in offer mode.
  */

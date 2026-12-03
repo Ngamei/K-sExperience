@@ -1,6 +1,6 @@
 import type { Locale } from "./dict";
 
-/** D196 · prepaid bookings copy: VietQR to the studio, "Received", payout account, first-visit offer. Vietnamese first. */
+/** D199 · prepaid bookings copy: VietQR to the studio, "Received", payout account, first-visit offer. Vietnamese first. */
 const vi = {
   // customer · booking sheet
   prepayNote: "Studio xác nhận trước, sau đó bạn chuyển {amount} qua VietQR trong {min} phút.",

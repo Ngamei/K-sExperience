@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "note": "D183 — real Kuala Lumpur venues from research batches CC-KL-001, CC-KL-002, CC-KL-006 (sourced; pins from OpenStreetMap).",
+    "note": "D183 — real Kuala Lumpur venues from research batches CC-KL-001, CC-KL-002, CC-KL-006, CC-KL-010 (sourced; pins from OpenStreetMap).",
     "coverage": "Kuala Lumpur (administrative area). Real, sourced venues only."
   },
   "restaurants": [
@@ -3978,6 +3978,11 @@
           "accessed": "2026-12-03"
         },
         {
+          "title": "eatdrinkkl.com",
+          "url": "https://www.eatdrinkkl.com/posts/featured/banglo-289-classic-malay-cooking-for-lunch-ramadan-buka-puasa-in-the-city-centre",
+          "accessed": "2026-12-03"
+        },
+        {
           "title": "OpenStreetMap / Nominatim (coordinates)",
           "url": "https://www.openstreetmap.org/node/12852877781",
           "accessed": "2026-12-03"
@@ -4394,6 +4399,359 @@
       ],
       "lastVerified": "2026-12-03",
       "venueType": "street-stall"
+    },
+    {
+      "id": "kl-shin-ong-lai-restaurant",
+      "name": "Shin Ong Lai Restaurant",
+      "isSample": false,
+      "address": "No 6, Lorong Tiong Nam 3, Chow Kit, 50350 Kuala Lumpur",
+      "neighbourhood": "Chow Kit",
+      "coordinates": [
+        101.6950326,
+        3.1638085
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shin%20Ong%20Lai%20Restaurant%2C%20No%206%2C%20Lorong%20Tiong%20Nam%203%2C%20Chow%20Kit%2C%2050350%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "malaymail.com",
+          "url": "https://www.malaymail.com/news/eat-drink/2023/12/10/sublime-or-chien-and-other-excellent-chinese-comfort-food-at-shin-ong-lai-restaurant-in-chow-kit/106794",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "malaysia.news.yahoo.com",
+          "url": "https://malaysia.news.yahoo.com/sublime-chien-other-excellent-chinese-023810207.html",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/10102535085",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "kl-restoran-ah-hui-prawn-noodles",
+      "name": "Restoran Ah Hui Prawn Noodles",
+      "isSample": false,
+      "address": "27 Jalan Kuchai Maju, Kuchai Entrepreneurs Park, Kuala Lumpur",
+      "neighbourhood": "Kuchai Lama",
+      "coordinates": [
+        101.6893105,
+        3.0895715
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Restoran%20Ah%20Hui%20Prawn%20Noodles%2C%2027%20Jalan%20Kuchai%20Maju%2C%20Kuchai%20Entrepreneurs%20Park%2C%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "malaymail.com",
+          "url": "https://www.malaymail.com/news/eat-drink/2023/01/16/slurp-up-a-satisfying-bowl-of-prawn-noodles-at-kuchais-restoran-ah-hui-prawn-noodles/50444",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1396479408",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-simply-mel-s",
+      "name": "Simply Mel's",
+      "isSample": false,
+      "address": "First Floor, The Sphere, 8 Jalan Kerinchi, Bangsar South, 59200 Kuala Lumpur",
+      "neighbourhood": "Bangsar South",
+      "coordinates": [
+        101.6680277,
+        3.1094276
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Simply%20Mel%27s%2C%20First%20Floor%2C%20The%20Sphere%2C%208%20Jalan%20Kerinchi%2C%20Bangsar%20South%2C%2059200%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/simply-mels",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/771666252",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "kl-nasi-briyani-gam-an-nur",
+      "name": "Nasi Briyani Gam An-Nur",
+      "isSample": false,
+      "address": "15 Jalan Raja Muda Musa, Kampung Baru, 50300 Kuala Lumpur",
+      "neighbourhood": "Kampung Baru",
+      "coordinates": [
+        101.7051113,
+        3.1620513
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nasi%20Briyani%20Gam%20An-Nur%2C%2015%20Jalan%20Raja%20Muda%20Musa%2C%20Kampung%20Baru%2C%2050300%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/nasi-briyani-gam-an-nur",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/11530035396",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-bijan-bar-restaurant",
+      "name": "Bijan Bar & Restaurant",
+      "isSample": false,
+      "address": "3 Jalan Ceylon, Bukit Ceylon, 50200 Kuala Lumpur",
+      "neighbourhood": "Bukit Ceylon",
+      "coordinates": [
+        101.7059707,
+        3.1483924
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bijan%20Bar%20%26%20Restaurant%2C%203%20Jalan%20Ceylon%2C%20Bukit%20Ceylon%2C%2050200%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "pressreader.com",
+          "url": "https://www.pressreader.com/malaysia/tatler-dining-malaysia/20200101/283523682718522",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/4787665922",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "kl-congkak",
+      "name": "Congkak",
+      "isSample": false,
+      "address": "24 Jalan Beremi, off Jalan Sultan Ismail, Bukit Bintang, 50200 Kuala Lumpur",
+      "neighbourhood": "Bukit Bintang",
+      "coordinates": [
+        101.710282,
+        3.147991
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Congkak%2C%2024%20Jalan%20Beremi%2C%20off%20Jalan%20Sultan%20Ismail%2C%20Bukit%20Bintang%2C%2050200%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/sg/en/article/dining-out/heritage-malay-dishes-kuala-lumpur-malaysia",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "trustedmalaysia.com",
+          "url": "https://www.trustedmalaysia.com/best-malay-restaurants-in-kuala-lumpur",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/7522927712",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "kl-big-baba-taman-desa",
+      "name": "Big Baba (Taman Desa)",
+      "isSample": false,
+      "address": "34, Jalan 2/109E, Desa Business Park, Taman Desa, 58100 Kuala Lumpur",
+      "neighbourhood": "Taman Desa",
+      "coordinates": [
+        101.677798,
+        3.0977013
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Big%20Baba%20%28Taman%20Desa%29%2C%2034%2C%20Jalan%202/109E%2C%20Desa%20Business%20Park%2C%20Taman%20Desa%2C%2058100%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "lokataste.com",
+          "url": "https://www.lokataste.com/?p=11378",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "themalaysianinsight.com",
+          "url": "https://www.themalaysianinsight.com/s/435897",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/big-baba",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/171175043",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "kl-the-tranquerah",
+      "name": "The Tranquerah",
+      "isSample": false,
+      "address": "LG.09, Lower Ground Floor, GLO Damansara Mall, 699 Jalan Damansara, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+      "neighbourhood": "Taman Tun Dr Ismail",
+      "coordinates": [
+        101.6786267,
+        3.1435589
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Tranquerah%2C%20LG.09%2C%20Lower%20Ground%20Floor%2C%20GLO%20Damansara%20Mall%2C%20699%20Jalan%20Damansara%2C%20Taman%20Tun%20Dr%20Ismail%2C%2060000%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "burpple.com",
+          "url": "https://burpple.com/the-tranquerah",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/52289629",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "kl-old-china-cafe",
+      "name": "Old China Cafe",
+      "isSample": false,
+      "address": "11 Jalan Balai Polis, City Centre, 50000 Kuala Lumpur",
+      "neighbourhood": "City Centre",
+      "coordinates": [
+        101.6973506,
+        3.1413844
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Old%20China%20Cafe%2C%2011%20Jalan%20Balai%20Polis%2C%20City%20Centre%2C%2050000%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "burpple.com",
+          "url": "https://www.burpple.com/old-china-cafe",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "fmtv5.freemalaysiatoday.com",
+          "url": "https://fmtv5.freemalaysiatoday.com/category/leisure/2020/10/03/old-china-cafe-a-peranakan-time-capsule-of-old-malaya",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "theyumlist.net",
+          "url": "https://www.theyumlist.net/?p=42496",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/old-china-cafe",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/4539401590",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "kl-dayang-sarawak-corner-sungai-besi",
+      "name": "Dayang Sarawak Corner (Sungai Besi)",
+      "isSample": false,
+      "address": "No. 4, Park N' Ride Sungai Besi, Jalan Suasa, Pekan Sungai Besi, Kuala Lumpur",
+      "neighbourhood": "Sungai Besi",
+      "coordinates": [
+        101.7087408,
+        3.0626103
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dayang%20Sarawak%20Corner%20%28Sungai%20Besi%29%2C%20No.%204%2C%20Park%20N%27%20Ride%20Sungai%20Besi%2C%20Jalan%20Suasa%2C%20Pekan%20Sungai%20Besi%2C%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "pre.says.com",
+          "url": "https://pre.says.com/my/lifestyle/best-sarawakian-food",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "wanderlog.com",
+          "url": "https://wanderlog.com/place/details/8148726",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/507430099",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "eatery"
+    },
+    {
+      "id": "kl-sin-hwa-bee",
+      "name": "Sin Hwa Bee",
+      "isSample": false,
+      "address": "72 Lengkok Raja Laut, Chow Kit, 50350 Kuala Lumpur",
+      "neighbourhood": "Chow Kit",
+      "coordinates": [
+        101.6975875,
+        3.1670808
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sin%20Hwa%20Bee%2C%2072%20Lengkok%20Raja%20Laut%2C%20Chow%20Kit%2C%2050350%20Kuala%20Lumpur",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/kuala-lumpur/restaurants/sin-hua-bee-bakery",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "says.com",
+          "url": "https://says.com/my/seismik/makan/sin-hwa-bee-traditional-bakery-kl",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1112314344",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "cafe-dessert"
     }
   ]
 }

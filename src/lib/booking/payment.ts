@@ -1,5 +1,5 @@
 /**
- * D196 · prepaid bookings: what the customer pays the studio up front, the transfer message, the first-visit
+ * D199 · prepaid bookings: what the customer pays the studio up front, the transfer message, the first-visit
  * discount. Same rules as booking_amount_due() / set_first_visit_offer() in migration 0038; the database re-checks.
  * The money goes straight to the studio's own account (VietQR); K's never holds it.
  */

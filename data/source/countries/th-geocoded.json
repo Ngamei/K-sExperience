@@ -3025,5 +3025,290 @@
 "osm": "https://www.openstreetmap.org/way/481978379"
 }
 ],
-"Baan Dok Pud, Bangkok": []
+"Baan Dok Pud, Bangkok": [],
+"112/1 Soi Vibhavadi 44, Vibhavadi Rangsit Rd, Lat Yao, Chatuchak, Bangkok": [],
+"Soi Vibhavadi 44, Vibhavadi Rangsit Rd, Lat Yao, Chatuchak, Bangkok": [],
+"Soi Vibhavadi 44, Bangkok": [
+{
+"lon": 100.5592874,
+"lat": 13.7768094,
+"class": "building",
+"type": "house",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1363400965"
+},
+{
+"lon": 100.5593386,
+"lat": 13.828768,
+"class": "tourism",
+"type": "hostel",
+"addresstype": "tourism",
+"name": "หอพักกรีนสเปซ อพาร์ทเมนท์",
+"osm": "https://www.openstreetmap.org/node/4317753490"
+},
+{
+"lon": 100.5790044,
+"lat": 13.8745796,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยวิภาวดีรังสิต 64",
+"osm": "https://www.openstreetmap.org/way/184708434"
+}
+],
+"Krua Sa Ros Jad, Bangkok": [],
+"6th Floor, CentralWorld, 999/9 Rama I Rd, Pathum Wan, Bangkok": [],
+"Floor, CentralWorld, 999/9 Rama I Rd, Pathum Wan, Bangkok": [],
+"COCA Restaurant (CentralWorld), Bangkok": [],
+"165/7 Soi Ramkhamhaeng 112, Ramkhamhaeng Rd, Saphan Sung, Bangkok": [],
+"Soi Ramkhamhaeng 112, Ramkhamhaeng Rd, Saphan Sung, Bangkok": [],
+"Soi Ramkhamhaeng 112, Bangkok": [
+{
+"lon": 100.6762733,
+"lat": 13.7756667,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยรามคำแหง 112",
+"osm": "https://www.openstreetmap.org/way/162350418"
+}
+],
+"Maan Muang, Bangkok": [
+{
+"lon": 100.6773371,
+"lat": 13.7691323,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Maan Muang",
+"osm": "https://www.openstreetmap.org/node/5976025285"
+}
+],
+"ม่านเมือง, Bangkok": [
+{
+"lon": 100.5166499,
+"lat": 13.7393113,
+"class": "railway",
+"type": "station",
+"addresstype": "railway",
+"name": "กรุงเทพ",
+"osm": "https://www.openstreetmap.org/node/7769630266"
+},
+{
+"lon": 100.5163104,
+"lat": 13.7397921,
+"class": "railway",
+"type": "stop",
+"addresstype": "railway",
+"name": "กรุงเทพ",
+"osm": "https://www.openstreetmap.org/node/13256049158"
+},
+{
+"lon": 100.517266,
+"lat": 13.7407576,
+"class": "railway",
+"type": "stop",
+"addresstype": "railway",
+"name": "กรุงเทพ",
+"osm": "https://www.openstreetmap.org/node/13256049160"
+}
+],
+"326-330 Soi Thoet Thai 18, Talat Phlu, Thon Buri, Bangkok": [],
+"Soi Thoet Thai 18, Talat Phlu, Thon Buri, Bangkok": [
+{
+"lon": 100.4762496,
+"lat": 13.7209272,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเทอดไท 20/1",
+"osm": "https://www.openstreetmap.org/way/629375670"
+},
+{
+"lon": 100.4706545,
+"lat": 13.7187396,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเทอดไท 32",
+"osm": "https://www.openstreetmap.org/way/878069588"
+},
+{
+"lon": 100.4709029,
+"lat": 13.7191499,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยเทอดไท 30",
+"osm": "https://www.openstreetmap.org/way/878072165"
+}
+],
+"Tek Heng Mee Krob Jeen Lee, Bangkok": [],
+"2F, VIVRE Building, 34/3 Lang Suan Rd, Lumphini, Pathum Wan, Bangkok": [],
+"VIVRE Building, 34/3 Lang Suan Rd, Lumphini, Pathum Wan, Bangkok": [],
+"Lang Suan Rd, Bangkok": [
+{
+"lon": 100.5429758,
+"lat": 13.7390968,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ถนนหลังสวน",
+"osm": "https://www.openstreetmap.org/way/25655919"
+},
+{
+"lon": 100.5438522,
+"lat": 13.7439569,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ถนนหลังสวน",
+"osm": "https://www.openstreetmap.org/way/629374801"
+}
+],
+"Baannok Bangkok, Bangkok": [],
+"173 Samsen Rd (between Samsen Soi 3 and Soi 5), Phra Nakhon, Bangkok": [],
+"Samsen Rd (between Samsen Soi 3 and Soi 5), Phra Nakhon, Bangkok": [],
+"Samsen Rd, Bangkok": [
+{
+"lon": 100.5125577,
+"lat": 13.7862751,
+"class": "amenity",
+"type": "bank",
+"addresstype": "amenity",
+"name": "Bangkok",
+"osm": "https://www.openstreetmap.org/node/6391901692"
+},
+{
+"lon": 100.503832,
+"lat": 13.7697864,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนสามเสน",
+"osm": "https://www.openstreetmap.org/way/832948810"
+},
+{
+"lon": 100.5128765,
+"lat": 13.7868846,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนสามเสน",
+"osm": "https://www.openstreetmap.org/way/1058834755"
+}
+],
+"Somsong Pochana, Bangkok": [],
+"สมทรงโภชนา, Bangkok": [],
+"160/11 Sukhumvit Soi 55, Khlong Tan Nuea, Watthana, Bangkok": [
+{
+"lon": 100.5814961,
+"lat": 13.7304519,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Supanigga Eating Room",
+"osm": "https://www.openstreetmap.org/node/4192741189"
+}
+],
+"Supanniga Eating Room (Thonglor), Bangkok": [],
+"95 Chan Rd, Thung Wat Don, Sathon, Bangkok": [
+{
+"lon": 100.5218911,
+"lat": 13.7072547,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนจันทน์",
+"osm": "https://www.openstreetmap.org/way/154773950"
+},
+{
+"lon": 100.5277034,
+"lat": 13.7061002,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนจันทน์",
+"osm": "https://www.openstreetmap.org/way/1243105412"
+},
+{
+"lon": 100.5187136,
+"lat": 13.7078458,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนจันทน์",
+"osm": "https://www.openstreetmap.org/way/688830463"
+}
+],
+"Wanlamun, Bangkok": [],
+"64/233 Mu 5, Suan Phak Rd, Taling Chan, Bangkok": [],
+"Mu 5, Suan Phak Rd, Taling Chan, Bangkok": [],
+"Suan Phak Rd, Bangkok": [
+{
+"lon": 100.4545549,
+"lat": 13.7959239,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ถนนสวนผัก",
+"osm": "https://www.openstreetmap.org/way/708422266"
+},
+{
+"lon": 100.4291378,
+"lat": 13.7938813,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ถนนสวนผัก",
+"osm": "https://www.openstreetmap.org/way/829213524"
+},
+{
+"lon": 100.4232165,
+"lat": 13.7933277,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "ถนนสวนผัก",
+"osm": "https://www.openstreetmap.org/way/297242274"
+}
+],
+"Huen Lamphun (Suan Phak), Bangkok": [],
+"83/3 Phuttha Monthon Sai 2 Rd, Sala Thammasop, Thawi Watthana, Bangkok": [
+{
+"lon": 100.3944768,
+"lat": 13.7987735,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "ถนนพุทธมณฑลสาย 2",
+"osm": "https://www.openstreetmap.org/way/624963875"
+}
+],
+"Kin Kub Koi, Bangkok": [],
+"88/2 Soi Ari Samphan 7, Samsen Nai, Phaya Thai, Bangkok": [],
+"Soi Ari Samphan 7, Samsen Nai, Phaya Thai, Bangkok": [],
+"Soi Ari Samphan 7, Bangkok": [
+{
+"lon": 100.5354673,
+"lat": 13.7775771,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "ซอยอารีย์สัมพันธ์ 7",
+"osm": "https://www.openstreetmap.org/way/156251557"
+}
+],
+"Thongyoy Cafe, Bangkok": [
+{
+"lon": 100.5366985,
+"lat": 13.7796634,
+"class": "amenity",
+"type": "cafe",
+"addresstype": "amenity",
+"name": "Thongyoy Cafe",
+"osm": "https://www.openstreetmap.org/node/7016459686"
+}
+]
 }

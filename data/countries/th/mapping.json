@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "note": "D183 — dish ↔ venue links for Bangkok (batches CC-BKK-001, CC-BKK-002, CC-BKK-006)."
+    "note": "D183 — dish ↔ venue links for Bangkok (batches CC-BKK-001, CC-BKK-002, CC-BKK-006, CC-BKK-010)."
   },
   "links": [
     {
@@ -88,6 +88,18 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "pla-ra",
+      "restaurantId": "bkk-somtum-der-sala-daeng",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: som tam can be served 'Isan style' (with fermented fish) or 'Thai style'; reviewer notes the kitchen's only compromise is to pasteurize the pla ra (fermented fish sauce).",
+        "url": "https://www.bkmagazine.com/restaurant/somtam-der/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "som-tam",
       "restaurantId": "bkk-hai-somtam-convent",
       "status": "source-listed",
@@ -131,6 +143,18 @@
       "menuEvidence": {
         "type": "published-source",
         "note": "Famous som tam stall on Soi Phiphat 2 (Time Out, Afar)",
+        "url": "https://www.timeout.com/bangkok/restaurants/som-tam-jay-so"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pla-ra",
+      "restaurantId": "bkk-som-tam-jay-so",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out says the som tam sua arrive fiercely spicy, sour and fragrant with pla ra (fermented fish sauce).",
         "url": "https://www.timeout.com/bangkok/restaurants/som-tam-jay-so"
       },
       "lastVerified": "2026-12-02"
@@ -215,6 +239,18 @@
       "menuEvidence": {
         "type": "published-source",
         "note": "Menu listing for Hom Duan names 'Pu Ong (Northern Thai Crab Paste)' (read via search-result excerpt; page itself not reachable from this session).",
+        "url": "https://menufans.com/place/hom-duan-019b53f408cc7646bcac04053d5bf876"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "nam-prik-ong",
+      "restaurantId": "bkk-hom-duan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: menu listing shows a 'Nam Prik Ong Set' (stir-fried minced pork with tomatoes, sweet and sour) served with fresh vegetables and side dishes. Listing price may be out of date, so no price given.",
         "url": "https://menufans.com/place/hom-duan-019b53f408cc7646bcac04053d5bf876"
       },
       "lastVerified": "2026-12-02"
@@ -568,6 +604,30 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "pla-thot-khamin",
+      "restaurantId": "bkk-khua-kling-pak-sod-thonglor",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: \"Another must-try is the Pla Tod Kamin, a deep-fried fish dish with turmeric ... Pla Tod Kamin from Khua Kling Pak Sod at Sukhumvit 53 Alley, Thonglor, Watthana, Bangkok\"; menu listing shows a deep-fried turmeric fish.",
+        "url": "https://www.phuket101.net/bangkok/khua-kling-pak-sod/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "moo-hong",
+      "restaurantId": "bkk-khua-kling-pak-sod-thonglor",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: the Chope listing for the Thonglor branch shows moo hong on the menu.",
+        "url": "https://www.chope.co/bangkok-restaurants/restaurant/Khua-Kling-Pak-Sod-Thonglor?lang=en_US"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "kaeng-tai-pla",
       "restaurantId": "bkk-janhom",
       "status": "source-listed",
@@ -576,6 +636,30 @@
         "type": "published-source",
         "note": "Southern Thai restaurant; kaeng tai pla is a signature dish, chef makes her own curry paste",
         "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/janhom"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pad-sator",
+      "restaurantId": "bkk-janhom",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Michelin Guide (Bib Gourmand, Southern Thai) names Janhom's signature spicy stir-fried stink beans with shrimp, 'sato phad kapi kung' (stir-fried sataw beans with shrimp and aromatic shrimp paste). Note: shrimp, not pork, version.",
+        "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/janhom"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "pla-thot-khamin",
+      "restaurantId": "bkk-janhom",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Janhom (ร้านจันทร์หอม), a southern Thai restaurant, serves pla krabok tod kamin (ปลากระบอกทอดขมิ้น) – fried mullet fish with turmeric.",
+        "url": "https://eatingthaifood.com/best-southern-thai-food-bangkok"
       },
       "lastVerified": "2026-12-02"
     },
@@ -1252,6 +1336,18 @@
       "lastVerified": "2026-12-03"
     },
     {
+      "dishId": "nam-prik-ong",
+      "restaurantId": "bkk-kruajiangmai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out says the Lanna restaurant's menu includes nam prik noom and nam prik ong.",
+        "url": "https://www.timeout.com/bangkok/restaurants/kruajiangmai"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
       "dishId": "moo-kata",
       "restaurantId": "bkk-tui-mu-kratha",
       "status": "source-listed",
@@ -1468,6 +1564,18 @@
       "lastVerified": "2026-12-03"
     },
     {
+      "dishId": "thong-ek",
+      "restaurantId": "bkk-mae-udom",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out says Mae Udom (66 Dinso Rd, Wat Bowon Niwet, Phra Nakhon) sells tong ek among its classic golden egg-yolk treats.",
+        "url": "https://www.timeout.com/bangkok/restaurants/mae-udom"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
       "dishId": "chaokuai",
       "restaurantId": "bkk-sweettime-chinatown",
       "status": "source-listed",
@@ -1564,6 +1672,18 @@
       "lastVerified": "2026-12-03"
     },
     {
+      "dishId": "luk-chup",
+      "restaurantId": "bkk-kao-pee-nong-or-tor-kor-market",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out listing describes Kao Pee Nong as known for its fruit-shaped mung bean treats (luk chup).",
+        "url": "https://www.timeout.com/bangkok/restaurants/Khao-Pee-Nong"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
       "dishId": "khao-tom",
       "restaurantId": "bkk-hia-wan-khao-tom-pla",
       "status": "source-listed",
@@ -1632,6 +1752,174 @@
         "type": "published-source",
         "note": "Per search excerpt: Time Out says the cafe serves dessert plates on khantok with sweets like luk chup, jala mas and khanom piak pun (sweet pandan pudding); listed at Ladprao 48, Samsen Nok, Huai Khwang.",
         "url": "https://www.timeout.com/bangkok/restaurants/baan-dok-pud"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "luk-chup",
+      "restaurantId": "bkk-baan-dok-pud",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out listing (Ladprao 48 Yak 28-16, Samsen Nok, Huai Khwang) — serves luk chup alongside other Thai sweets.",
+        "url": "https://www.timeout.com/bangkok/restaurants/the-best-thai-dessert-shops-in-bangkok"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "chu-chee-pla",
+      "restaurantId": "bkk-krua-sa-ros-jad",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: MICHELIN Guide Thailand entry (address 112/1 Soi Vibhavadi 44, Vibhavadi Rangsit Road, Lat Yao, Chatuchak, Bangkok 10900) recommends a deep-fried fish in Choo Chee style with spiced curry-paste sauce, suggested with tom yum chicken soup.",
+        "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/krua-sa-ros-jad"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "thai-suki",
+      "restaurantId": "bkk-coca-restaurant-centralworld",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out lists COCA Restaurant at '999/9 centralwOrld (6/F) Rama I Road Pathum Wan Bangkok 10330' and includes Coca in its 'best suki hotpot restaurants in Bangkok' list; Coca is described (CNN Travel via Coca press page) as Bangkok's oldest hotpot (suki) restaurant; Nation Thailand reports the revamped Coca CentralWorld branch under third-generation management.",
+        "url": "https://www.timeout.com/bangkok/restaurants/coca-restaurant-centralworld"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "kaeng-khanun",
+      "restaurantId": "bkk-maan-muang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: BK Magazine's Marn Mueng listing names 'gaeng kanoon kradook moo on' (curry with jackfruit and pork ribs, B80, undated) among its staples. Michelin Guide (Bib Gourmand, Northern Thai) gives the address as 165/7 Soi Ramkhamhaeng 112; the same phone/Facebook as the BK listing ties Marn Mueng = Maan Muang. Kaeng khanun can be seasonal.",
+        "url": "https://www.bkmagazine.com/restaurant/marn-mueng/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "khao-kan-jin",
+      "restaurantId": "bkk-maan-muang",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Mark Wiens' review of Man Muang (ม่านเมือง) describes khao kan jeen (ข้าวกั้นจิ้น), rice and usually pig's blood steamed in a banana-leaf packet, served with toppings on the side; called a hard-to-find dish in Bangkok.",
+        "url": "https://www.eatingthaifood.com/northern-thai-food-in-bangkok"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "mee-krob",
+      "restaurantId": "bkk-tek-heng-mee-krob-jeen-lee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Michelin Guide article (10 March 2023) on 'Bangkok's 130-year-old crispy noodle delicacy' describes Tek Heng (Mee Krob Jeen Lee) in Talat Phlu, a 2023 Bib Gourmand, whose mee krob (crispy vermicelli) follows family recipes; business moved onshore from Klong Bangkok Yai in 1907. Michelin listing gives the address 326-330 Soi Thoet Thai 18, Talat Phlu, Thon Buri, Bangkok 10600.",
+        "url": "https://guide.michelin.com/th/en/article/dining-out/get-to-know-the-secret-behind-bangkok-s-130-year-old-crispy-noodle-delicacy"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "phat-mi-khorat",
+      "restaurantId": "bkk-baannok-bangkok",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Michelin Guide listing for Baannok Bangkok (Korat-style Thai food, regional sweetness toned down) names a signature Pad Mhee Korat with a giant river prawn, wok-fried with duck egg and served with a sweet sauce; address 2F, VIVRE Building, 34/3 Lang Suan Road.",
+        "url": "https://guide.michelin.com/hk/en/bangkok-region/bangkok/restaurant/baannok-bangkok"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "khanom-jeen-sao-nam",
+      "restaurantId": "bkk-somsong-pochana",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out lists Somsong Pochana (173 Samsen Road, between soi Samsen 3 and soi 5) as serving khanom jeen sao nam - fermented rice noodles with dried shrimp, pineapple, ginger, garlic, chilli and coconut milk - following the recipe of the first outlet to make the dish; Eating Thai Food (Mark Wiens) also reviews the sao nam dish here.",
+        "url": "https://www.timeout.com/bangkok/restaurants/somsong-pochana"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "kuay-teow-sukhothai",
+      "restaurantId": "bkk-somsong-pochana",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: long-standing Bangkok shop known for Sukhothai-style noodles; Time Out gives '173 Samsen Road (between soi Samsen 3 and soi 5)'. Eating Thai Food notes it moved (about a 5-minute walk) to Samsen Road between Soi 3 and Soi 5, and that the Google Maps pin on Samsen Soi 1 is wrong.",
+        "url": "https://www.timeout.com/bangkok/restaurants/somsong-pochana"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "kaeng-khua-mu-bai-chamuang",
+      "restaurantId": "bkk-supanniga-eating-room-thonglor",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: the signature dish is a pork stew from an old family recipe using cha muang leaves (THB240), at the Thonglor address; SilverKris describes \"mu cha muang (a mild pork curry stewed with Garcinia leaves)\".",
+        "url": "https://citynomads.com/restaurant-review-bangkoks-supanniga-eating-room-offers-a-taste-of-grandmothers-cooking-in-thonglor/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "khanom-tom",
+      "restaurantId": "bkk-wanlamun",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out lists Wanlamun at 95 Chan Rd and names its khanom tom (coconut ball), khanom sai sai and khanom chan as standouts.",
+        "url": "https://www.timeout.com/bangkok/restaurants/wanlamun"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "nam-prik-ong",
+      "restaurantId": "bkk-huen-lamphun-suan-phak",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: third-party listing says the Northern Thai restaurant's cooking includes dishes like nam prik ong or sai ua. Michelin Guide (Recommended, Thailand 2025) gives the address 64/233 Mu 5, Suan Phak Road, Taling Chan.",
+        "url": "https://www.enprimeurclub.com/restaurants/huen-lamphun-taling-chan-bangkok-restaurant"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "pla-nueng-manao",
+      "restaurantId": "bkk-kin-kub-koi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Michelin Guide (Bib Gourmand) seafood restaurant listing recommends the steamed sea bass with lime.",
+        "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/kin-kub-koi"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "luk-chup",
+      "restaurantId": "bkk-thongyoy-cafe",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: The Smart Local says the Thai dessert cafe's menu includes luk chup; main address 88/2 Soi Ari Samphan 7, Samsen Nai, Phaya Thai, Bangkok 10400 (also outlets at Siam Paragon and Central Ladprao).",
+        "url": "https://thesmartlocal.com/thailand/thongyoy-cafe"
       },
       "lastVerified": "2026-12-03"
     }

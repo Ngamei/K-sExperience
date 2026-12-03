@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "note": "D183 — dish ↔ venue links for Kuala Lumpur (batches CC-KL-001, CC-KL-002, CC-KL-006)."
+    "note": "D183 — dish ↔ venue links for Kuala Lumpur (batches CC-KL-001, CC-KL-002, CC-KL-006, CC-KL-010)."
   },
   "links": [
     {
@@ -856,6 +856,18 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "budu",
+      "restaurantId": "kl-kelantan-delights-sooka-sentral",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out's listing names nasi kerabu and nasi budu among Kelantan Delights' specialities at Level 1, Sooka Sentral (budu served as part of nasi budu).",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/kelantan-delights-sooka-sentral"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "asam-pedas",
       "restaurantId": "kl-restoran-rebung-chef-ismail",
       "status": "source-listed",
@@ -1348,6 +1360,18 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "begedil",
+      "restaurantId": "kl-kecur",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Kecur's Soto Ayam comes with pressed rice cakes, shredded chicken and begedil; address 64 Jalan Setiakasih, Bukit Damansara, KL; closed Mondays. (Begedil served as part of soto ayam.)",
+        "url": "https://thesmartlocal.com/malaysia/kecur-kl"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "laksa-johor",
       "restaurantId": "kl-katie-s-stove",
       "status": "source-listed",
@@ -1523,6 +1547,18 @@
       "menuEvidence": {
         "type": "published-source",
         "note": "SAYS feature on Kak La Nasi Berlauk @ Sentul, a stall serving Kelantanese nasi berlauk with ~10 types of Kelantan gulai; also listed in SAYS' Kelantan restaurants in KL list at the same address.",
+        "url": "https://says.com/my/seismik/nasi-berlauk-kak-la-menghidangkan-makanan-kelantan-yang-paling-authentic-di-kuala-lumpur"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "ikan-celup-tepung",
+      "restaurantId": "kl-kak-la-nasi-berlauk-sentul",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: SAYS says Kak La's Kelantan-style nasi kerabu can be eaten with ikan celup tepung, alongside daging bakar, solok lada, tumis budu, telur masin and keropok goreng.",
         "url": "https://says.com/my/seismik/nasi-berlauk-kak-la-menghidangkan-makanan-kelantan-yang-paling-authentic-di-kuala-lumpur"
       },
       "lastVerified": "2026-12-03"
@@ -2104,6 +2140,30 @@
       "lastVerified": "2026-12-03"
     },
     {
+      "dishId": "bubur-pulut-hitam",
+      "restaurantId": "kl-banglo-289",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: EatDrinkKL says desserts at Banglo 289 'comprise a mouthwatering medley of Malay favourites, including Seri Muka, Bubur Pulut Hitam, Bubur Jagung, Pulut Mangga'.",
+        "url": "https://www.eatdrinkkl.com/posts/featured/banglo-289-classic-malay-cooking-for-lunch-ramadan-buka-puasa-in-the-city-centre"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "tempoyak",
+      "restaurantId": "kl-banglo-289",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: FMT (July 2023) lists Ikan Patin Tempoyak at RM18; address 289 Jalan Raja Chulan, Bukit Ceylon, 50200 Kuala Lumpur.",
+        "url": "https://www.freemalaysiatoday.com/category/2023/07/19/banglo-289-tasty-traditional-food-in-the-heart-of-kl"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
       "dishId": "sup-tulang",
       "restaurantId": "kl-sup-tulang-janda-baik",
       "status": "source-listed",
@@ -2280,6 +2340,138 @@
         "type": "published-source",
         "note": "Per search excerpt: Malay Mail (Dec 2023) — Kuih Lovers stalls in Damansara Heights (Jalan Medan Setia 1), Sri Hartamas (Jalan Sri Hartamas 1) and TTDI (Jalan Datuk Sulaiman) sell Malay kuih including seri muka; morning hours Tue–Fri, operator posts changes on Instagram.",
         "url": "https://www.malaymail.com/news/eat-drink/2023/12/04/get-your-malay-kuih-fix-at-kuih-lovers-in-damansara-heights-sri-hartamas-and-taman-tun-dr-ismail/105661"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "oyster-omelette",
+      "restaurantId": "kl-shin-ong-lai-restaurant",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail review (Dec 2023) of Shin Ong Lai, No 6 Lorong Tiong Nam 3, Chow Kit 50350 — its 'or chien' is light and omelette-like rather than starchy; signature Oyster Omelette remains a firm favourite. Successor of Restaurant Ong Lai (Goh Kee) tai-chow stall nearby.",
+        "url": "https://www.malaymail.com/news/eat-drink/2023/12/10/sublime-or-chien-and-other-excellent-chinese-comfort-food-at-shin-ong-lai-restaurant-in-chow-kit/106794"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "penang-lor-mee",
+      "restaurantId": "kl-restoran-ah-hui-prawn-noodles",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail review (Jan 2023) of Restoran Ah Hui Prawn Noodles, 27 Jalan Kuchai Maju, Kuchai Entrepreneurs Park — 'Lor mee' here is done Penang style with a thick dark brown sauce.",
+        "url": "https://www.malaymail.com/news/eat-drink/2023/01/16/slurp-up-a-satisfying-bowl-of-prawn-noodles-at-kuchais-restoran-ah-hui-prawn-noodles/50444"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "bubur-pulut-hitam",
+      "restaurantId": "kl-simply-mel-s",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out recommends Simply Mel's bubur pulut hitam, 'a decadently sweet Malay dessert'; address given as First Floor, The Sphere, 8 Jalan Kerinchi.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/simply-mels"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "nasi-beriani-gam",
+      "restaurantId": "kl-nasi-briyani-gam-an-nur",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out describes a confident version of nasi briyani gam at this Kampung Baru shop, 15 Jalan Raja Muda Musa.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/nasi-briyani-gam-an-nur"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "rendang-tok",
+      "restaurantId": "kl-bijan-bar-restaurant",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Tatler Dining (2020) says Bijan, 3 Jalan Ceylon, offers dishes 'that stick closely to the cookbooks, like the rendang tok'.",
+        "url": "https://www.pressreader.com/malaysia/tatler-dining-malaysia/20200101/283523682718522"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "rendang-tok",
+      "restaurantId": "kl-congkak",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: a KL dining guide says of Congkak (Michelin Bib Gourmand, Michelin heritage-Malay-dishes article 2023): 'What to order: Definitely the Rendang Tok, Ayam Panggang Berlado, and their creamy Lontong. Address: 24, Jalan Beremi.' The search tool did not pin the quote to one of the two URLs — reviewer should confirm.",
+        "url": "https://guide.michelin.com/sg/en/article/dining-out/heritage-malay-dishes-kuala-lumpur-malaysia"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "ayam-buah-keluak",
+      "restaurantId": "kl-big-baba-taman-desa",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Big Baba is a Malaccan-style Peranakan restaurant (Wee family recipes) serving 'the rare ayam buah keluak' - chicken braised with the mangrove nuts in a spicy tamarind gravy. Address 34, Jalan 2/109E, Desa Business Park, Taman Desa, 58100 KL per the Lokataste listing (other listings say Taman Bukit Desa / off Jalan Klang Lama). A separate Section 17 Petaling Jaya branch exists - not this one.",
+        "url": "https://www.themalaysianinsight.com/s/435897"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "ayam-buah-keluak",
+      "restaurantId": "kl-the-tranquerah",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Burpple listing (LG.09, Lower Ground Floor, GLO Damansara Mall, 699 Jalan Damansara, 60000 KL) says its signature buah keluak dish is Ayam Buah Keluak and that it is one of the only places in town offering the delicacy.",
+        "url": "https://burpple.com/the-tranquerah"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "sago-gula-melaka",
+      "restaurantId": "kl-old-china-cafe",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: several reviews of this Nyonya cafe at 11 Jalan Balai Polis name its sago gula Melaka (sago, coconut milk, gula Melaka) as a dessert; Burpple lists 'Sago Gula Melaka' on the menu (undated price, omitted); FMT (2020) recommends pairing durian santan with the sago gula melaka.",
+        "url": "https://www.burpple.com/old-china-cafe"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "mee-sapi",
+      "restaurantId": "kl-dayang-sarawak-corner-sungai-besi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Dayang Sarawak Corner in Sungai Besi serves 'a comforting bowlful of Mee Kolo Sapi, with springy noodles, served with slices of beef'; listed at No 4, Park N' Ride Sungai Besi, Jalan Suasa, Pekan Sungai Besi, KL.",
+        "url": "https://pre.says.com/my/lifestyle/best-sarawakian-food"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "tau-sar-pneah",
+      "restaurantId": "kl-sin-hwa-bee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out describes Sin Hua Bee's tau sar piah as tender pastry filled with mung bean paste, often bought fresh by regulars; SAYS gives the address 72 Lengkok Raja Laut, Chow Kit, 50350 KL.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/sin-hua-bee-bakery"
       },
       "lastVerified": "2026-12-03"
     }

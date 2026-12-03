@@ -1,6 +1,6 @@
 # QA report
 
-## Prepaid bookings + first-visit offer — D196, migration 0038 (2026-12-03, branch `claude/booking-prepay`, merged with `main` @ `1cf087d`)
+## Prepaid bookings + first-visit offer — D199, migration 0038 (2026-12-03, branch `claude/booking-prepay`, merged with `main` @ `1cf087d`)
 
 | # | Check | Result |
 | --- | --- | --- |
@@ -8,8 +8,21 @@
 | 2 | `tests/unit/booking-payment.test.ts` | ✅ 10 tests — amounts (full, fixed + % deposit rounding / floor / cap), discount + price checks, VietQR payload with the booking code, account names, NAPAS list, countdown, HCMC weeks |
 | 3 | `e2e-auth/booking-prepay.spec.ts` | ✅ 3 tests × desktop + mobile on `sample-pilates-studio`: payout account → 30 % deposit → request (prepay note 135.000₫) → Confirm → QR payload (BIN, account, amount, code) + copy rows + countdown → I've paid → studio sees it → Received → confirmed; expiry → late Received; first-visit editor (not-below-price blocked, −92 %) → card on top → 1-person prepaid booking → "already used" |
 | 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **439** unit/integration · build · e2e **231** + 3 skipped · auth e2e **108** · modules e2e **74** |
+| 5 | `npm run test:db` + `npm run qa` after renumbering to **0038 / D199** and merging `main` @ `f0add9b` (0036 promotion, 0037 book-on-K's) | ✅ ALL DB TESTS PASSED (**471**; + `P2×SEAM:` an ad-attributed paid booking is charged at Received, never while waiting for payment; + notification kinds keep every earlier kind) · qa exit 0 — **456** unit/integration · e2e **231** + 3 skipped · auth e2e **114** · modules e2e **74** |
 
 Not verified: the live Supabase project (migration not applied — merge to `main` applies it, D65); a real bank app scanning the QR (payload format is unit-tested against the EMVCo/NAPAS layout); auto-confirm (needs PO).
+
+## D192 venue research round 3 (2026-12-03, branch `claude/laughing-babbage-ohmvtv`, `main` @ `1cf087d` merged in)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run data:countries` with `bkk-venues-more-r3` (CC-BKK-010) + `kl-venues-more-r3` (CC-KL-010) | ✅ Bangkok 96 → 107 venues, **98/236** dishes published; KL 135 → 146 venues, **134/264**; no existing venue lost, no pin moved (diffed against the previous build); 12 leads rejected (no pinnable address: corner / alley / junction / not geocoded) |
+| 2 | `npm run intake -- research-exchange/inbox/CC-FOOD-020.json --apply` | ✅ 1 accepted (Heo quay Tây Bắc Mr Nhoi → khâu nhục), warning: street-level pin (house number not mapped). HCMC **145/204** dishes with a place |
+| 3 | `npm run data:validate` | ✅ 50 tests |
+| 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **431** unit/integration · build · e2e **231** + 3 skipped · auth e2e **102** · modules e2e **74** |
+| 5 | `npm run qa` after merging `main` @ `0ea7fe9` (ward check → renumbered D196) and `8c95a60` (0036 promotion) | ✅ exit 0 — **445** unit/integration · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74**; CI green on `1681e94` |
+
+Not run: `npm run db:pull -- --check` (no Supabase public settings in this session).
 
 ## Ward labels for two Pasteur Street taprooms (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
 
@@ -73,7 +86,7 @@ Known: a Pilates **package** still needs a booking link (it cannot be booked on 
 | 2 | Same test with the fix | ✅ desktop + mobile; whole `access-control.spec.ts` 20/20 |
 | 3 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **414** unit/integration · build · e2e **231** + 3 skipped · auth e2e **94** · modules e2e **74** |
 
-## D192 / KEX-QA-04 ward check + two pin fixes (2026-12-03, branch `claude/shop-ward-check`, `main` @ `9efca1c` merged in)
+## D196 / KEX-QA-04 ward check + two pin fixes (2026-12-03, branch `claude/shop-ward-check`, `main` @ `9efca1c` merged in)
 
 | Check | Result |
 | --- | --- |

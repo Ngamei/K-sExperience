@@ -1,6 +1,6 @@
 "use client";
 /**
- * D196 · studio side of prepaid bookings in the "Đặt chỗ / Bookings" tab:
+ * D199 · studio side of prepaid bookings in the "Đặt chỗ / Bookings" tab:
  *   • Payment due — bookings the studio accepted that wait for the customer's transfer, with "Đã nhận tiền / Received"
  *     (also for a late transfer while the class has room). Auto-confirm from a payment webhook needs PO approval (seam).
  *   • Payout account — the studio's own bank (NAPAS BIN list), account number and name. Owners write; owners and

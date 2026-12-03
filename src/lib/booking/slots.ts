@@ -109,7 +109,7 @@ export type BookingStatus = (typeof BOOKING_STATUSES)[number];
 /** Still holding a place (or waiting for an answer). */
 export const isOpenBooking = (s: BookingStatus) => s === "requested" || s === "suggested" || s === "awaiting_payment" || s === "confirmed";
 
-/** D196 · Monday (HCMC date, "2026-12-07") of the week a class falls in: first-visit spots are counted per week. */
+/** D199 · Monday (HCMC date, "2026-12-07") of the week a class falls in: first-visit spots are counted per week. */
 export function weekOf(at: Date): string {
   const t = hcmc(at);
   const back = (t.dow + 6) % 7;

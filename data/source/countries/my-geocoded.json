@@ -3303,5 +3303,212 @@
 "osm": "https://www.openstreetmap.org/node/10224771982"
 }
 ],
-"Bangsar Village II, Kuala Lumpur": []
+"Bangsar Village II, Kuala Lumpur": [],
+"No 6, Lorong Tiong Nam 3, Chow Kit Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6947751,
+"lat": 3.163929,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Lorong Tiong Nam 3",
+"osm": "https://www.openstreetmap.org/way/504426276"
+}
+],
+"Shin Ong Lai Restaurant, Kuala Lumpur": [
+{
+"lon": 101.6950326,
+"lat": 3.1638085,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Shin Ong Lai",
+"osm": "https://www.openstreetmap.org/node/10102535085"
+}
+],
+"27 Jalan Kuchai Maju, Kuchai Entrepreneurs Park, Kuala Lumpur": [
+{
+"lon": 101.6893105,
+"lat": 3.0895715,
+"class": "building",
+"type": "retail",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1396479408"
+}
+],
+"Restoran Ah Hui Prawn Noodles, Kuala Lumpur": [],
+"First Floor, The Sphere, 8 Jalan Kerinchi, Bangsar South Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Kerinchi, Kuala Lumpur": [
+{
+"lon": 101.6680277,
+"lat": 3.1094276,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Kerinchi",
+"osm": "https://www.openstreetmap.org/way/771666252"
+},
+{
+"lon": 101.6622655,
+"lat": 3.1120951,
+"class": "highway",
+"type": "secondary",
+"addresstype": "secondary",
+"name": "Jalan Kerinchi",
+"osm": "https://www.openstreetmap.org/way/1113501319"
+},
+{
+"lon": 101.6627232,
+"lat": 3.1113374,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Kerinchi",
+"osm": "https://www.openstreetmap.org/way/1168878567"
+}
+],
+"Simply Mel's, Kuala Lumpur": [],
+"15 Jalan Raja Muda Musa, Kampung Baru Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.7048861,
+"lat": 3.1618214,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/846324755"
+}
+],
+"Nasi Briyani Gam An-Nur, Kuala Lumpur": [
+{
+"lon": 101.7051113,
+"lat": 3.1620513,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Nasi Briyani Gam An Nur",
+"osm": "https://www.openstreetmap.org/node/11530035396"
+}
+],
+"3 Jalan Ceylon, Bukit Ceylon Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Ceylon, Bukit Ceylon Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Ceylon, Kuala Lumpur": [
+{
+"lon": 101.7034393,
+"lat": 3.1477666,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Ceylon",
+"osm": "https://www.openstreetmap.org/way/4579534"
+}
+],
+"Bijan Bar & Restaurant, Kuala Lumpur": [
+{
+"lon": 101.7059707,
+"lat": 3.1483924,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Bijan Bar and Restaurant",
+"osm": "https://www.openstreetmap.org/node/4787665922"
+}
+],
+"24 Jalan Beremi, off Jalan Sultan Ismail, Bukit Bintang Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Beremi, off Jalan Sultan Ismail, Bukit Bintang Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Beremi, Kuala Lumpur": [
+{
+"lon": 101.7101955,
+"lat": 3.1477497,
+"class": "highway",
+"type": "residential",
+"addresstype": "residential",
+"name": "Jalan Beremi",
+"osm": "https://www.openstreetmap.org/way/4585480"
+}
+],
+"Congkak, Kuala Lumpur": [
+{
+"lon": 101.710282,
+"lat": 3.147991,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Congkak",
+"osm": "https://www.openstreetmap.org/node/7522927712"
+}
+],
+"34, Jalan 2/109E, Desa Business Park, Taman Desa Kuala Lumpur, Kuala Lumpur": [],
+"Jalan 2/109E, Desa Business Park, Taman Desa Kuala Lumpur, Kuala Lumpur": [],
+"Big Baba (Taman Desa), Kuala Lumpur": [],
+"LG.09, Lower Ground Floor, GLO Damansara Mall, 699 Jalan Damansara, Taman Tun Dr Ismail Kuala Lumpur, Kuala Lumpur": [],
+"Jalan Damansara, Kuala Lumpur": [
+{
+"lon": 101.6786267,
+"lat": 3.1435589,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "Jalan Damansara",
+"osm": "https://www.openstreetmap.org/way/52289629"
+},
+{
+"lon": 101.617382,
+"lat": 3.1690565,
+"class": "highway",
+"type": "tertiary",
+"addresstype": "tertiary",
+"name": "Jalan Damansara",
+"osm": "https://www.openstreetmap.org/way/769896265"
+},
+{
+"lon": 101.6920611,
+"lat": 3.1359236,
+"class": "highway",
+"type": "primary",
+"addresstype": "primary",
+"name": "Jalan Damansara",
+"osm": "https://www.openstreetmap.org/way/776875347"
+}
+],
+"The Tranquerah, Kuala Lumpur": [],
+"11 Jalan Balai Polis, City Centre Kuala Lumpur, Kuala Lumpur": [],
+"Old China Cafe, Kuala Lumpur": [
+{
+"lon": 101.6973506,
+"lat": 3.1413844,
+"class": "amenity",
+"type": "restaurant",
+"addresstype": "amenity",
+"name": "Old China Café",
+"osm": "https://www.openstreetmap.org/node/4539401590"
+}
+],
+"No. 4, Park N' Ride Sungai Besi, Jalan Suasa, Pekan Sungai Besi, Kuala Lumpur": [],
+"Park N' Ride Sungai Besi, Jalan Suasa, Pekan Sungai Besi, Kuala Lumpur": [
+{
+"lon": 101.7087408,
+"lat": 3.0626103,
+"class": "amenity",
+"type": "parking",
+"addresstype": "amenity",
+"name": "Park N Ride Sungai Besi",
+"osm": "https://www.openstreetmap.org/way/507430099"
+}
+],
+"Dayang Sarawak Corner (Sungai Besi), Kuala Lumpur": [],
+"72 Lengkok Raja Laut, Chow Kit Kuala Lumpur, Kuala Lumpur": [
+{
+"lon": 101.6975875,
+"lat": 3.1670808,
+"class": "building",
+"type": "yes",
+"addresstype": "building",
+"name": "",
+"osm": "https://www.openstreetmap.org/way/1112314344"
+}
+],
+"Sin Hwa Bee, Kuala Lumpur": [],
+"Sin Hua Bee, Kuala Lumpur": []
 }

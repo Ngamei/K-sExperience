@@ -1548,7 +1548,7 @@ insert into results select 'SEAM: the no-show booking is refunded to the balance
 insert into results select 'SEAM: seam helpers are not callable over the API', not has_function_privilege('authenticated', 'promotion_booking_confirmed(bookings)', 'execute')
   and not has_function_privilege('authenticated', 'promotion_booking_no_show(bookings)', 'execute') and not has_function_privilege('anon', 'promotion_booking_attributed(bookings)', 'execute');
 update promotion_settings set enabled = false, price_per_booking = null;
--- 0038 D196: prepaid bookings (VietQR to the studio, Received), payout account, first-visit offer -------------
+-- 0038 D199: prepaid bookings (VietQR to the studio, Received), payout account, first-visit offer -------------
 reset role;
 insert into auth.users (id, email, email_confirmed_at) values
   ('00000000-0000-0000-0000-000000000205', 'studiomgr@example.com', now()), ('00000000-0000-0000-0000-000000000206', 'custd@example.com', now()),

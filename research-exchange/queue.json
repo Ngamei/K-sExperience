@@ -2278,6 +2278,31 @@
         "report": "research-exchange/reports/CC-FOOD-017.md"
       },
       "updatedAt": "2026-12-03"
+    },
+    {
+      "batchId": "CC-FOOD-020",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "D192 round 3: HCMC venues for catalogue dishes that had no place.",
+      "claims": {
+        "districts": [
+          "TP. Hồ Chí Minh"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/nha-hang-tay-bac-sai-gon-19772"
+      ],
+      "importStatus": "imported 2026-12-03 (1 venues)",
+      "validation": {
+        "at": "2026-12-03",
+        "accepted": 1,
+        "rejected": 0,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-FOOD-020.md"
+      },
+      "updatedAt": "2026-12-03"
     }
   ]
 }
