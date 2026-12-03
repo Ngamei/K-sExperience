@@ -2184,6 +2184,55 @@
         "report": "research-exchange/reports/CC-SHOP-003.md"
       },
       "updatedAt": "2026-12-02"
+    },
+    {
+      "batchId": "CC-SHOP-004",
+      "experience": "shopping",
+      "kind": "venues",
+      "scope": "SHOP-03 · D187 items: Vietnamese designer fashion (JM, LIBÉ, Dottie, Nosbyn, Levents, Nina Saigon, Ki.atelier — official store pages), Vietnamese silk & áo dài fabric, Vietnamese chocolate (Maison Marou)",
+      "claims": {
+        "items": [
+          "thoi-trang-nha-thiet-ke-viet",
+          "lua-va-vai-ao-dai-viet-nam",
+          "so-co-la-viet-nam"
+        ],
+        "districts": [
+          "Gò Vấp",
+          "Phú Nhuận",
+          "Quận 1",
+          "Quận 10",
+          "Quận 3",
+          "Quận 5",
+          "Thảo Điền",
+          "Thủ Đức",
+          "Tân Bình"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://jm.com.vn/he-thong-cua-hang",
+        "https://libeworkshop.com/pages/stores",
+        "https://www.eva-darling.com/where-to-shop-in-saigon-vietnam/",
+        "https://dottie.vn/pages/cua-hang/",
+        "https://nosbyn.com/",
+        "https://www.levents.asia/",
+        "https://ninasaigon.com/en/",
+        "https://kiatelier.webflow.io/",
+        "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html",
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-10-cua-hang-hang-dau-cung-cap-vai-ao-dai-dep-va-chat-luong-tai-tp-hcm.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-10-cua-hang-ban-socola-den-chat-luong-tai-tp-ho-chi-minh-mytourvn.html",
+        "https://en.wikipedia.org/wiki/Maison_Marou"
+      ],
+      "importStatus": "imported 2026-12-03 (23 venues)",
+      "validation": {
+        "at": "2026-12-03",
+        "accepted": 23,
+        "rejected": 0,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-SHOP-004.md"
+      },
+      "updatedAt": "2026-12-03"
     }
   ]
 }

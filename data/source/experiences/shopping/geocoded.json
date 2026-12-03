@@ -117,5 +117,166 @@
     "precision": "street",
     "ward": "Phường Bình Trưng",
     "displayName": "Bùi Tá Hán, Khu phố 1, Phường Bình Trưng, Thành phố Hồ Chí Minh, 71322, Việt Nam"
+  },
+  "JM 178 Võ Văn Ngân|178 Võ Văn Ngân|Thủ Đức": {
+    "lon": 106.766433,
+    "lat": 10.850514,
+    "precision": "street",
+    "ward": "Phường Thủ Đức",
+    "displayName": "Võ Văn Ngân, Khu phố 12, Phường Thủ Đức, Thành phố Hồ Chí Minh, 71319, Việt Nam"
+  },
+  "JM 680 Sư Vạn Hạnh|680 Sư Vạn Hạnh|Quận 10": {
+    "lon": 106.670098,
+    "lat": 10.77089,
+    "precision": "street",
+    "ward": "Phường Hòa Hưng",
+    "displayName": "Sư Vạn Hạnh, Khu phố 23, Phường Hòa Hưng, Thành phố Hồ Chí Minh, 72523, Việt Nam"
+  },
+  "JM 283 Nguyễn Trãi|283 Nguyễn Trãi|Quận 5": {
+    "lon": 106.676172,
+    "lat": 10.75622,
+    "precision": "exact",
+    "ward": "Phường An Đông",
+    "displayName": "Cháo lòng 283, 283, Nguyễn Trãi, Khu phố 14, Phường An Đông, Thành phố Hồ Chí Minh, 72721, Việt Nam"
+  },
+  "JM 22 Nguyễn Trãi|22T1 Nguyễn Trãi|Quận 1": {
+    "lon": 106.691696,
+    "lat": 10.7702241,
+    "precision": "street",
+    "ward": null,
+    "displayName": "supplied (street): https://www.openstreetmap.org/way/35115101"
+  },
+  "JM 120 Quang Trung|120 Quang Trung|Gò Vấp": {
+    "lon": 106.642801,
+    "lat": 10.842541,
+    "precision": "street",
+    "ward": "Phường Thông Tây Hội",
+    "displayName": "Quang Trung, Khu phố 21, Phường Thông Tây Hội, Thành phố Hồ Chí Minh, 71426, Việt Nam"
+  },
+  "JM 649 Quang Trung|649 Quang Trung|Gò Vấp": {
+    "lon": 106.66401,
+    "lat": 10.834817,
+    "precision": "street",
+    "ward": "Phường Thông Tây Hội",
+    "displayName": "Quang Trung, Khu phố 4, Phường Thông Tây Hội, Thành phố Hồ Chí Minh, 71426, Việt Nam"
+  },
+  "LIBÉ Nguyễn Trãi|52 Nguyễn Trãi|Quận 1": {
+    "lon": 106.691696,
+    "lat": 10.7702241,
+    "precision": "street",
+    "ward": null,
+    "displayName": "supplied (street): https://www.openstreetmap.org/way/35115101"
+  },
+  "LIBÉ Lý Tự Trọng|Tầng 1, 26 Lý Tự Trọng|Quận 1": {
+    "lon": 106.701136,
+    "lat": 10.7781958,
+    "precision": "building",
+    "ward": null,
+    "displayName": "supplied (building): https://www.openstreetmap.org/node/7110722696"
+  },
+  "Dottie Nguyễn Trãi|170 Nguyễn Trãi|Quận 1": {
+    "lon": 106.691696,
+    "lat": 10.7702241,
+    "precision": "street",
+    "ward": null,
+    "displayName": "supplied (street): https://www.openstreetmap.org/way/35115101"
+  },
+  "Dottie Lý Tự Trọng|26 Lý Tự Trọng|Quận 1": {
+    "lon": 106.701136,
+    "lat": 10.778196,
+    "precision": "exact",
+    "ward": "Phường Sài Gòn",
+    "displayName": "Cửa Hàng Thời Trang The New Playground, 26, Lý Tự Trọng, Khu phố 3, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam"
+  },
+  "Dottie Lê Văn Sỹ|26 Lê Văn Sỹ|Phú Nhuận": {
+    "lon": 106.670316,
+    "lat": 10.792785,
+    "precision": "street",
+    "ward": "Phường Phú Nhuận",
+    "displayName": "Lê Văn Sỹ, Khu phố 6, Phường Phú Nhuận, Thành phố Hồ Chí Minh, 72221, Việt Nam"
+  },
+  "Nosbyn|9 Phan Chu Trinh|Quận 1": {
+    "lon": 106.6973621,
+    "lat": 10.7725218,
+    "precision": "street",
+    "ward": null,
+    "displayName": "supplied (street): https://www.openstreetmap.org/way/691380029"
+  },
+  "Levents Nguyễn Trãi|139E Nguyễn Trãi|Quận 1": {
+    "lon": 106.691696,
+    "lat": 10.7702241,
+    "precision": "street",
+    "ward": null,
+    "displayName": "supplied (street): https://www.openstreetmap.org/way/35115101"
+  },
+  "Levents Lê Văn Sỹ|386/10 Lê Văn Sỹ|Quận 3": {
+    "lon": 106.672978,
+    "lat": 10.790798,
+    "precision": "street",
+    "ward": "Phường Phú Nhuận",
+    "displayName": "Lê Văn Sỹ, Khu phố 18, Phường Phú Nhuận, Thành phố Hồ Chí Minh, 72221, Việt Nam"
+  },
+  "Levents Sư Vạn Hạnh|842 Sư Vạn Hạnh|Quận 10": {
+    "lon": 106.670098,
+    "lat": 10.77089,
+    "precision": "street",
+    "ward": "Phường Hòa Hưng",
+    "displayName": "Sư Vạn Hạnh, Khu phố 23, Phường Hòa Hưng, Thành phố Hồ Chí Minh, 72523, Việt Nam"
+  },
+  "Nina Saigon (Saigon Concept)|14 Trần Ngọc Diện|Thảo Điền": {
+    "lon": 106.73997,
+    "lat": 10.804815,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Trần Ngọc Diện, Khu phố 3, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Ki.atelier|34/3 Trần Ngọc Diện|Thảo Điền": {
+    "lon": 106.73997,
+    "lat": 10.804815,
+    "precision": "street",
+    "ward": "Phường An Khánh",
+    "displayName": "Trần Ngọc Diện, Khu phố 3, Phường An Khánh, Thành phố Hồ Chí Minh, 71108, Việt Nam"
+  },
+  "Bảo Lộc Silk|12 Mạc Đĩnh Chi|Quận 1": {
+    "lon": 106.699565,
+    "lat": 10.784953,
+    "precision": "exact",
+    "ward": "Phường Sài Gòn",
+    "displayName": "Toà Nhà Cityview, 12, Mạc Đĩnh Chi, Khu phố 10, Phường Sài Gòn, Thành phố Hồ Chí Minh, 71016, Việt Nam"
+  },
+  "Vietnam Silk House|149B Hai Bà Trưng|Quận 3": {
+    "lon": 106.692797,
+    "lat": 10.787168,
+    "precision": "street",
+    "ward": "Phường Xuân Hòa",
+    "displayName": "Hai Bà Trưng, Khu phố 5, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam"
+  },
+  "Nha Silk|82 Hoa Lan|Phú Nhuận": {
+    "lon": 106.688468,
+    "lat": 10.797684,
+    "precision": "street",
+    "ward": "Phường Cầu Kiệu",
+    "displayName": "Hoa Lan, Khu phố 14, Phường Cầu Kiệu, Thành phố Hồ Chí Minh, 72222, Việt Nam"
+  },
+  "Lụa Tơ Tằm Toàn Thịnh|12-14 Phạm Phú Thứ|Tân Bình": {
+    "lon": 106.644945,
+    "lat": 10.790679,
+    "precision": "street",
+    "ward": "Phường Bảy Hiền",
+    "displayName": "Phạm Phú Thứ, Phường Bảy Hiền, Thành phố Hồ Chí Minh, 72124, Việt Nam"
+  },
+  "Thái Tuấn Fashion (Phan Chu Trinh)|27-29 Phan Chu Trinh|Quận 1": {
+    "lon": 106.6973621,
+    "lat": 10.7725218,
+    "precision": "street",
+    "ward": null,
+    "displayName": "supplied (street): https://www.openstreetmap.org/way/691380029"
+  },
+  "Maison Marou Calmette|167-169 Calmette|Quận 1": {
+    "lon": 106.697867,
+    "lat": 10.769593,
+    "precision": "exact",
+    "ward": "Phường Bến Thành",
+    "displayName": "Cà Phê Maison Marou French, 167-169, Calmette, Khu phố 15, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam"
   }
 }

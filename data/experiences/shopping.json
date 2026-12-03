@@ -886,6 +886,854 @@
           "craft-shop"
         ]
       }
+    },
+    {
+      "id": "jm-178-vo-van-ngan-178-vo-van-ngan",
+      "name": "JM 178 Võ Văn Ngân",
+      "isSample": false,
+      "address": "178 Võ Văn Ngân",
+      "neighbourhood": "Phường Thủ Đức",
+      "coordinates": [
+        106.766433,
+        10.850514
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JM%20178%20V%C3%B5%20V%C4%83n%20Ng%C3%A2n%2C%20178%20V%C3%B5%20V%C4%83n%20Ng%C3%A2n%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "jm.com.vn",
+          "url": "https://jm.com.vn/he-thong-cua-hang",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "jm-680-su-van-hanh-680-su-van-hanh",
+      "name": "JM 680 Sư Vạn Hạnh",
+      "isSample": false,
+      "address": "680 Sư Vạn Hạnh",
+      "neighbourhood": "Phường Hòa Hưng",
+      "coordinates": [
+        106.670098,
+        10.77089
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JM%20680%20S%C6%B0%20V%E1%BA%A1n%20H%E1%BA%A1nh%2C%20680%20S%C6%B0%20V%E1%BA%A1n%20H%E1%BA%A1nh%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "jm.com.vn",
+          "url": "https://jm.com.vn/he-thong-cua-hang",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "jm-283-nguyen-trai-283-nguyen-trai",
+      "name": "JM 283 Nguyễn Trãi",
+      "isSample": false,
+      "address": "283 Nguyễn Trãi",
+      "neighbourhood": "Phường An Đông",
+      "coordinates": [
+        106.676172,
+        10.75622
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JM%20283%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20283%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%205%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "jm.com.vn",
+          "url": "https://jm.com.vn/he-thong-cua-hang",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "jm-22-nguyen-trai-22t1-nguyen-trai",
+      "name": "JM 22 Nguyễn Trãi",
+      "isSample": false,
+      "address": "22T1 Nguyễn Trãi",
+      "neighbourhood": "Quận 1",
+      "coordinates": [
+        106.691696,
+        10.7702241
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JM%2022%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%2022T1%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "jm.com.vn",
+          "url": "https://jm.com.vn/he-thong-cua-hang",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "jm-120-quang-trung-120-quang-trung",
+      "name": "JM 120 Quang Trung",
+      "isSample": false,
+      "address": "120 Quang Trung",
+      "neighbourhood": "Phường Thông Tây Hội",
+      "coordinates": [
+        106.642801,
+        10.842541
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JM%20120%20Quang%20Trung%2C%20120%20Quang%20Trung%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "jm.com.vn",
+          "url": "https://jm.com.vn/he-thong-cua-hang",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "jm-649-quang-trung-649-quang-trung",
+      "name": "JM 649 Quang Trung",
+      "isSample": false,
+      "address": "649 Quang Trung",
+      "neighbourhood": "Phường Thông Tây Hội",
+      "coordinates": [
+        106.66401,
+        10.834817
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JM%20649%20Quang%20Trung%2C%20649%20Quang%20Trung%2C%20G%C3%B2%20V%E1%BA%A5p%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "jm.com.vn",
+          "url": "https://jm.com.vn/he-thong-cua-hang",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "libe-nguyen-trai-52-nguyen-trai",
+      "name": "LIBÉ Nguyễn Trãi",
+      "isSample": false,
+      "address": "52 Nguyễn Trãi",
+      "neighbourhood": "Quận 1",
+      "coordinates": [
+        106.691696,
+        10.7702241
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=LIB%C3%89%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%2052%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "libeworkshop.com",
+          "url": "https://libeworkshop.com/pages/stores",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "eva-darling.com",
+          "url": "https://www.eva-darling.com/where-to-shop-in-saigon-vietnam/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "libe-ly-tu-trong-tang-1",
+      "name": "LIBÉ Lý Tự Trọng",
+      "isSample": false,
+      "address": "Tầng 1, 26 Lý Tự Trọng",
+      "neighbourhood": "Quận 1",
+      "coordinates": [
+        106.701136,
+        10.7781958
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=LIB%C3%89%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20T%E1%BA%A7ng%201%2C%2026%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "libeworkshop.com",
+          "url": "https://libeworkshop.com/pages/stores",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "dottie-nguyen-trai-170-nguyen-trai",
+      "name": "Dottie Nguyễn Trãi",
+      "isSample": false,
+      "address": "170 Nguyễn Trãi",
+      "neighbourhood": "Quận 1",
+      "coordinates": [
+        106.691696,
+        10.7702241
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dottie%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20170%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "dottie.vn",
+          "url": "https://dottie.vn/pages/cua-hang/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "dottie-ly-tu-trong-26-ly-tu-trong",
+      "name": "Dottie Lý Tự Trọng",
+      "isSample": false,
+      "address": "26 Lý Tự Trọng",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.701136,
+        10.778196
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dottie%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%2026%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "dottie.vn",
+          "url": "https://dottie.vn/pages/cua-hang/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "dottie-le-van-sy-26-le-van-sy",
+      "name": "Dottie Lê Văn Sỹ",
+      "isSample": false,
+      "address": "26 Lê Văn Sỹ",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.670316,
+        10.792785
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dottie%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%2026%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "dottie.vn",
+          "url": "https://dottie.vn/pages/cua-hang/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "nosbyn-9-phan-chu-trinh",
+      "name": "Nosbyn",
+      "isSample": false,
+      "address": "9 Phan Chu Trinh",
+      "neighbourhood": "Quận 1",
+      "coordinates": [
+        106.6973621,
+        10.7725218
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nosbyn%2C%209%20Phan%20Chu%20Trinh%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "nosbyn.com",
+          "url": "https://nosbyn.com/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "levents-nguyen-trai-139e-nguyen-trai",
+      "name": "Levents Nguyễn Trãi",
+      "isSample": false,
+      "address": "139E Nguyễn Trãi",
+      "neighbourhood": "Quận 1",
+      "coordinates": [
+        106.691696,
+        10.7702241
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Levents%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20139E%20Nguy%E1%BB%85n%20Tr%C3%A3i%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "levents.asia",
+          "url": "https://www.levents.asia/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "levents-le-van-sy-386-10-le-van-sy",
+      "name": "Levents Lê Văn Sỹ",
+      "isSample": false,
+      "address": "386/10 Lê Văn Sỹ",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.672978,
+        10.790798
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Levents%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%20386%2F10%20L%C3%AA%20V%C4%83n%20S%E1%BB%B9%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "levents.asia",
+          "url": "https://www.levents.asia/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "levents-su-van-hanh-842-su-van-hanh",
+      "name": "Levents Sư Vạn Hạnh",
+      "isSample": false,
+      "address": "842 Sư Vạn Hạnh",
+      "neighbourhood": "Phường Hòa Hưng",
+      "coordinates": [
+        106.670098,
+        10.77089
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Levents%20S%C6%B0%20V%E1%BA%A1n%20H%E1%BA%A1nh%2C%20842%20S%C6%B0%20V%E1%BA%A1n%20H%E1%BA%A1nh%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "levents.asia",
+          "url": "https://www.levents.asia/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "nina-saigon-saigon-concept-14-tran-ngoc-dien",
+      "name": "Nina Saigon (Saigon Concept)",
+      "isSample": false,
+      "address": "14 Trần Ngọc Diện",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.73997,
+        10.804815
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nina%20Saigon%2C%2014%20Tr%E1%BA%A7n%20Ng%E1%BB%8Dc%20Di%E1%BB%87n%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "ninasaigon.com",
+          "url": "https://ninasaigon.com/en/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "ki-atelier-34-3-tran-ngoc-dien",
+      "name": "Ki.atelier",
+      "isSample": false,
+      "address": "34/3 Trần Ngọc Diện",
+      "neighbourhood": "Phường An Khánh",
+      "coordinates": [
+        106.73997,
+        10.804815
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ki.atelier%2C%2034%2F3%20Tr%E1%BA%A7n%20Ng%E1%BB%8Dc%20Di%E1%BB%87n%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "kiatelier.webflow.io",
+          "url": "https://kiatelier.webflow.io/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "bao-loc-silk-12-mac-dinh-chi",
+      "name": "Bảo Lộc Silk",
+      "isSample": false,
+      "address": "12 Mạc Đĩnh Chi",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.699565,
+        10.784953
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%E1%BA%A3o%20L%E1%BB%99c%20Silk%2C%2012%20M%E1%BA%A1c%20%C4%90%C4%A9nh%20Chi%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "vietnam-silk-house-149b-hai-ba-trung",
+      "name": "Vietnam Silk House",
+      "isSample": false,
+      "address": "149B Hai Bà Trưng",
+      "neighbourhood": "Phường Xuân Hòa",
+      "coordinates": [
+        106.692797,
+        10.787168
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Vietnam%20Silk%20House%2C%20149B%20Hai%20B%C3%A0%20Tr%C6%B0ng%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "nha-silk-82-hoa-lan",
+      "name": "Nha Silk",
+      "isSample": false,
+      "address": "82 Hoa Lan",
+      "neighbourhood": "Phường Cầu Kiệu",
+      "coordinates": [
+        106.688468,
+        10.797684
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nha%20Silk%2C%2082%20Hoa%20Lan%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "lua-to-tam-toan-thinh-12-14-pham-phu-thu",
+      "name": "Lụa Tơ Tằm Toàn Thịnh",
+      "isSample": false,
+      "address": "12-14 Phạm Phú Thứ",
+      "neighbourhood": "Phường Bảy Hiền",
+      "coordinates": [
+        106.644945,
+        10.790679
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=L%E1%BB%A5a%20T%C6%A1%20T%E1%BA%B1m%20To%C3%A0n%20Th%E1%BB%8Bnh%2C%2012-14%20Ph%E1%BA%A1m%20Ph%C3%BA%20Th%E1%BB%A9%2C%20T%C3%A2n%20B%C3%ACnh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-10-cua-hang-hang-dau-cung-cap-vai-ao-dai-dep-va-chat-luong-tai-tp-hcm.html",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "thai-tuan-fashion-phan-chu-trinh-27-29-phan-chu-trinh",
+      "name": "Thái Tuấn Fashion (Phan Chu Trinh)",
+      "isSample": false,
+      "address": "27-29 Phan Chu Trinh",
+      "neighbourhood": "Quận 1",
+      "coordinates": [
+        106.6973621,
+        10.7725218
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Th%C3%A1i%20Tu%E1%BA%A5n%20Fashion%2C%2027-29%20Phan%20Chu%20Trinh%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "boutique",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-10-cua-hang-hang-dau-cung-cap-vai-ao-dai-dep-va-chat-luong-tai-tp-hcm.html",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      }
+    },
+    {
+      "id": "maison-marou-calmette-167-169-calmette",
+      "name": "Maison Marou Calmette",
+      "isSample": false,
+      "address": "167-169 Calmette",
+      "neighbourhood": "Phường Bến Thành",
+      "coordinates": [
+        106.697867,
+        10.769593
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Maison%20Marou%20Calmette%2C%20167-169%20Calmette%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "speciality food",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-cua-hang-ban-socola-den-chat-luong-tai-tp-ho-chi-minh-mytourvn.html",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "en.wikipedia.org",
+          "url": "https://en.wikipedia.org/wiki/Maison_Marou",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "eva-darling.com",
+          "url": "https://www.eva-darling.com/where-to-shop-in-saigon-vietnam/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "speciality-food"
+        ]
+      }
     }
   ],
   "offerings": [
@@ -1116,6 +1964,282 @@
         "url": "https://mytour.vn/vi/blog/bai-viet/top-10-nha-cung-cap-do-son-mai-tai-tp-ho-chi-minh-mytour.html"
       },
       "lastVerified": "2026-12-02"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "jm-178-vo-van-ngan-178-vo-van-ngan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 178 Võ Văn Ngân” at 178 Võ Văn Ngân, TP. Hồ Chí Minh.",
+        "url": "https://jm.com.vn/he-thong-cua-hang"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "jm-680-su-van-hanh-680-su-van-hanh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 680 Sư Vạn Hạnh” at 680 Sư Vạn Hạnh, TP. Hồ Chí Minh.",
+        "url": "https://jm.com.vn/he-thong-cua-hang"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "jm-283-nguyen-trai-283-nguyen-trai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 283 Nguyễn Trãi” at 283 Nguyễn Trãi, TP. Hồ Chí Minh.",
+        "url": "https://jm.com.vn/he-thong-cua-hang"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "jm-22-nguyen-trai-22t1-nguyen-trai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 22 Nguyễn Trãi” at 22T1 Nguyễn Trãi, TP. Hồ Chí Minh.",
+        "url": "https://jm.com.vn/he-thong-cua-hang"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "jm-120-quang-trung-120-quang-trung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 120 Quang Trung” at 120 Quang Trung, TP. Hồ Chí Minh.",
+        "url": "https://jm.com.vn/he-thong-cua-hang"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "jm-649-quang-trung-649-quang-trung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 649 Quang Trung” at 649 Quang Trung, TP. Hồ Chí Minh.",
+        "url": "https://jm.com.vn/he-thong-cua-hang"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "libe-nguyen-trai-52-nguyen-trai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "LIBÉ's official store page (libeworkshop.com; Công ty TNHH CORÉ COLLECTIVE, ĐKKD 0319338322 — a Vietnamese clothing label) lists “LIBÉ NGUYỄN TRÃI” at 52 Nguyễn Trãi, Phường Bến Thành, TP. HCM.",
+        "url": "https://libeworkshop.com/pages/stores"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "libe-ly-tu-trong-tang-1",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "LIBÉ's official store page (libeworkshop.com; Công ty TNHH CORÉ COLLECTIVE, ĐKKD 0319338322 — a Vietnamese clothing label) lists “LIBÉ LÝ TỰ TRỌNG” at Tầng 1, 26 Lý Tự Trọng, Phường Sài Gòn, TP. HCM.",
+        "url": "https://libeworkshop.com/pages/stores"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "dottie-nguyen-trai-170-nguyen-trai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Dottie's official store page (dottie.vn; registered Hộ Kinh Doanh MNG, Vietnam — a Vietnamese womenswear label) lists Store 1: 170 Nguyễn Trãi, Phường Bến Thành, Hồ Chí Minh.",
+        "url": "https://dottie.vn/pages/cua-hang/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "dottie-ly-tu-trong-26-ly-tu-trong",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Dottie's official store page (dottie.vn; registered Hộ Kinh Doanh MNG, Vietnam — a Vietnamese womenswear label) lists Store 2: 26 Lý Tự Trọng, Phường Sài Gòn, Hồ Chí Minh.",
+        "url": "https://dottie.vn/pages/cua-hang/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "dottie-le-van-sy-26-le-van-sy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Dottie's official store page (dottie.vn; registered Hộ Kinh Doanh MNG, Vietnam — a Vietnamese womenswear label) lists Store 3: 26 Lê Văn Sỹ, Phường Phú Nhuận, Hồ Chí Minh.",
+        "url": "https://dottie.vn/pages/cua-hang/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "nosbyn-9-phan-chu-trinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Nosbyn's official site (NOSBYN COMPANY LIMITED, tax code 0319318742, Vietnam): “Store address 9 Phan Chu Trinh, Ben Thanh Ward, Ho Chi Minh City”; own designs “made in limited numbers from natural materials”.",
+        "url": "https://nosbyn.com/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "levents-nguyen-trai-139e-nguyen-trai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Levents' official store list (levents.asia; company registered in TP. Hồ Chí Minh, MSDN 0316737985 — a Vietnamese streetwear label): “Levents Nguyễn Trãi — 139E Nguyễn Trãi, Bến Thành”.",
+        "url": "https://www.levents.asia/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "levents-le-van-sy-386-10-le-van-sy",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Levents' official store list (levents.asia; company registered in TP. Hồ Chí Minh, MSDN 0316737985 — a Vietnamese streetwear label): “Cửa hàng - Lê Văn Sỹ — 386/10 Lê Văn Sỹ, Nhiêu Lộc”.",
+        "url": "https://www.levents.asia/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "levents-su-van-hanh-842-su-van-hanh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Levents' official store list (levents.asia; company registered in TP. Hồ Chí Minh, MSDN 0316737985 — a Vietnamese streetwear label): “Cửa hàng - Sư Vạn Hạnh — 842 Sư Vạn Hạnh, Hòa Hưng”.",
+        "url": "https://www.levents.asia/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "nina-saigon-saigon-concept-14-tran-ngoc-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Nina Saigon's official site: own linen and silk designs, “minimalism meets Vietnam sun-drenched days | Responsibly made” — Address: Saigon Concept, 14 Tran Ngoc Dien street, An Khanh ward (Thao Dien), Ho Chi Minh City.",
+        "url": "https://ninasaigon.com/en/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "thoi-trang-nha-thiet-ke-viet",
+      "establishmentId": "ki-atelier-34-3-tran-ngoc-dien",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Ki.atelier's own page: “bộ sưu tập độc quyền các trang phục linen được thiết kế dành riêng cho phụ nữ hiện đại” — 34/3 đường Trần Ngọc Diện, phường Thảo Điền, quận 2.",
+        "url": "https://kiatelier.webflow.io/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "lua-va-vai-ao-dai-viet-nam",
+      "establishmentId": "bao-loc-silk-12-mac-dinh-chi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: Bảo Lộc Silk (silk from Bảo Lộc, Lâm Đồng), “lụa tơ tằm… Số 12 Mạc Đĩnh Chi, Phường Đa Kao, Quận 1”.",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "lua-va-vai-ao-dai-viet-nam",
+      "establishmentId": "vietnam-silk-house-149b-hai-ba-trung",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: Vietnam Silk House — “sử dụng tơ tằm 100% từ Bảo Lộc - Lâm Đồng” — 149B Hai Bà Trưng, Phường Võ Thị Sáu, Quận 3.",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "lua-va-vai-ao-dai-viet-nam",
+      "establishmentId": "nha-silk-82-hoa-lan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: Nha Silk — lụa tơ tằm “dệt tại những làng nghề lụa”, “Sản phẩm có xuất xứ hoàn toàn từ Việt Nam” — 82 Hoa Lan, Phường 2, Quận Phú Nhuận.",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "lua-va-vai-ao-dai-viet-nam",
+      "establishmentId": "lua-to-tam-toan-thinh-12-14-pham-phu-thu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour (silk and áo dài fabric guides): Lụa Tơ Tằm Toàn Thịnh (Công ty TNHH Dệt Lụa Tơ Tằm Toàn Thịnh, a Vietnamese silk weaver) — 12-14 Phạm Phú Thứ, Phường 11, Quận Tân Bình.",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "lua-va-vai-ao-dai-viet-nam",
+      "establishmentId": "thai-tuan-fashion-phan-chu-trinh-27-29-phan-chu-trinh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour (áo dài fabric shops): Thái Tuấn — “một trong những tên tuổi hàng đầu trong ngành dệt may tại Việt Nam”, vải áo dài / vải dệt Jacquard — 27-29 Phan Chu Trinh, Quận 1.",
+        "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-10-cua-hang-hang-dau-cung-cap-vai-ao-dai-dep-va-chat-luong-tai-tp-hcm.html"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "so-co-la-viet-nam",
+      "establishmentId": "maison-marou-calmette-167-169-calmette",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: Maison Marou sô-cô-la — 167-169 Calmette, Quận 1; Wikipedia: Maison Marou is a Vietnamese chocolate company sourcing cacao from 6 southern provinces, first store on Calmette Street (2016).",
+        "url": "https://mytour.vn/vi/blog/bai-viet/top-10-cua-hang-ban-socola-den-chat-luong-tai-tp-ho-chi-minh-mytourvn.html"
+      },
+      "lastVerified": "2026-12-03"
     }
   ]
 }

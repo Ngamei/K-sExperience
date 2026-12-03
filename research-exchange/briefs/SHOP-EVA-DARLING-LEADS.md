@@ -27,3 +27,5 @@ Also from another session (official sites not yet reachable): JM, LIBÉ, Dottie,
 
 Also named without addresses: Bosgaurus Coffee Roasters, Saigon Coffee Roasters, The Workshop Coffee (high-quality Vietnamese coffee) — would fit `ca-phe-viet` once an address source is found.
 Note: the page advises against shopping at Bến Thành Market (overpriced, low quality); K's lists it from Mytour (CC-SHOP-003) as a place to find the items, not as a recommendation.
+
+**2026-12-03 — CC-SHOP-004 imported 23 stores** from official store pages and Mytour (see `research-exchange/reports/CC-SHOP-004.md`). From this list: Nosbyn (new address 9 Phan Chu Trinh), Thai Tuan (Phan Chu Trinh branch), Maison Marou (Calmette) are live. Still leads only (need a second source): DAPHALE, Dear José, Cong Tri, Devons Studio, DATT, CICI, Môi Điên, The New Playground (as a venue), Thoăn Thinh Silk, Chợ Tân Định, Annam Gourmet, Vietnam Chocolate House, Metiseko (site behind a bot check).
