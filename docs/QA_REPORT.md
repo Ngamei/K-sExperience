@@ -15,7 +15,7 @@ Changed in `data/source/venue-research/geocoded.json` only; `npm run data:restau
 
 **Known issue (not fixed here):** ~130 other Food venues also show "TP. Hồ Chí Minh" as their neighbourhood, mostly from Google Maps place-link batches (PO-GMAPS-*) whose geocodes carry no ward. They need a ward lookup pass from their stored coordinates.
 
-`npm run qa` (after merging `main` @ `29c2c51`): exit 0 — 414 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 92 ✓ · e2e-modules 74 ✓.
+`npm run qa` (after merging `main` @ `1cf087d`): typecheck · lint · 429 unit/integration · build ✅ · e2e 230 ✓ (3 skipped) + **1 failed**: `[mobile] business-profile.spec.ts:56` (venue photo header; not touched by this PR) timed out under full-suite load — re-run alone `--repeat-each=5`: 5/5 ✓. Auth and modules e2e did not run after the failure; CI runs the full suite.
 
 ## Photos for every business type — D195 (2026-12-03, branch `claude/partner-photos-all`, up to date with `main` @ `9efca1c`)
 
