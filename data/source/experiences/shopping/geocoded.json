@@ -147,11 +147,11 @@
     "displayName": "supplied (street): https://www.openstreetmap.org/way/35115101"
   },
   "JM 120 Quang Trung|120 Quang Trung|Gò Vấp": {
-    "lon": 106.642801,
-    "lat": 10.842541,
+    "lon": 106.6731759,
+    "lat": 10.8288432,
     "precision": "street",
-    "ward": "Phường Thông Tây Hội",
-    "displayName": "Quang Trung, Khu phố 21, Phường Thông Tây Hội, Thành phố Hồ Chí Minh, 71426, Việt Nam"
+    "ward": null,
+    "displayName": "supplied (street): https://www.openstreetmap.org/way/32584390"
   },
   "JM 649 Quang Trung|649 Quang Trung|Gò Vấp": {
     "lon": 106.66401,
@@ -210,11 +210,11 @@
     "displayName": "supplied (street): https://www.openstreetmap.org/way/35115101"
   },
   "Levents Lê Văn Sỹ|386/10 Lê Văn Sỹ|Quận 3": {
-    "lon": 106.672978,
-    "lat": 10.790798,
+    "lon": 106.676097,
+    "lat": 10.7888398,
     "precision": "street",
-    "ward": "Phường Phú Nhuận",
-    "displayName": "Lê Văn Sỹ, Khu phố 18, Phường Phú Nhuận, Thành phố Hồ Chí Minh, 72221, Việt Nam"
+    "ward": null,
+    "displayName": "supplied (street): https://www.openstreetmap.org/way/154823449"
   },
   "Levents Sư Vạn Hạnh|842 Sư Vạn Hạnh|Quận 10": {
     "lon": 106.670098,
