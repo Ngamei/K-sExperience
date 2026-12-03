@@ -23,6 +23,7 @@ import { DEFAULT_OFFER, editorBusinessType } from "@/lib/partner/business-type";
 import { card, errorText, field, label, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
 import { PilatesOffers, PilatesStudioSection } from "./pilates-editor";
 import { PartnerPhoto } from "./partner-photo";
+import { PartnerTabs } from "./promotion-tab";
 
 const DAY_LABEL: Record<Day, string> = { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" };
 type HoursText = Record<Day, string>;
@@ -150,6 +151,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
 
   return (
     <div className="space-y-5 pb-48 lg:pb-28" data-testid="partner-editor-page">
+      <PartnerTabs id={id} active="page" />
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-forest px-4 py-2.5 text-sm text-paper" data-testid="partner-edit-bar">
         <span>{fill(s.editing, { name: base.name })} · <span className="rounded-full bg-paper/20 px-2 py-0.5 text-xs" data-testid="partner-business-type" data-type={btype}>{bdef.label[locale]}</span> · {savedAt ? fill(s.draftLoaded, { time: hhmm(savedAt) }) : s.noDraftYet}</span>
         <span className="flex items-center gap-2">
