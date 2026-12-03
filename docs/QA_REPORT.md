@@ -12,6 +12,8 @@
 | 5 | After merging `main` @ `9efca1c` (D189 bookings, 0035) + seam wiring, at `998e7a6` | ✅ `npm run test:db` ALL DB TESTS PASSED (404; 9 new `SEAM:` — attributed booking charged once, unattributed not, empty balance never blocks the confirm, no-show refunded, seam helpers not API-callable) · `npm run qa` exit 0 — **437** unit/integration · e2e **231** + 3 skipped · auth e2e **102** · modules e2e **74** |
 | 6 | CI `e2e (main)` on `998e7a6`: mobile `map.spec.ts:20` (Lai Châu chip) failed once | Not in this diff (static build: no Supabase → no sponsored query; the map is untouched); passed in every local `npm run qa`; `playwright test e2e/map.spec.ts --project=mobile --repeat-each 8` → **24 passed** at `8f2ae6a` |
 
+| 7 | After merging `main` @ `8b89153` (#71 D192 venues), at `2abd018` | ✅ `npm run test:db` ALL DB TESTS PASSED (404) · `npm run qa` exit 0 — **444** unit/integration · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74** |
+
 Known: the QR encoder is in-tree (`src/lib/payments/qr.ts`; an npm package install was not permitted in this session) — verified by unit tests, not yet by scanning with a phone banking app (PO/QA: scan once after real bank details are set). Prices / bank / VAT / refund terms / attribution / auto-credit: needs PO (D190).
 ## Photos for every business type — D195 (2026-12-03, branch `claude/partner-photos-all`, up to date with `main` @ `9efca1c`)
 
