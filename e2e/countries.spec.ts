@@ -105,3 +105,14 @@ test("signature drinks carry a Signature badge (Thai iced tea, teh tarik); other
   await page.goto("/dishes/teh-tarik/");
   await expect(page.getByTestId("signature-badge")).toContainText("Signature");
 });
+
+test("a nationwide dish links to the whole country; the dish-type filter lists only the country's types", async ({ page }) => {
+  await page.goto("/dishes/nasi-lemak/");
+  await expect(page.getByTestId("more-from-origin")).toContainText("More from Malaysia");
+  await page.getByTestId("more-from-origin").click();
+  await expect(page).toHaveURL(/\/catalogue\/$/);
+  await expect(visible(page, "result-count")).toHaveText(`${MY.length} dishes`);
+  const types = new Set(MY.map((d) => (d as unknown as { dishType: string }).dishType));
+  for (const vnOnly of ["banh", "che"]) expect(types.has(vnOnly)).toBe(false);
+  await expect(page.getByText("Bánh (cakes & dumplings)")).toHaveCount(0);
+});

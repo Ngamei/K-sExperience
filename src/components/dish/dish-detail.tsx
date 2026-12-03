@@ -177,12 +177,13 @@ function DishDetailInner({ id, locator }: { id: string; locator: React.ReactNode
             {/* D127: quick actions sit with Save / Mark as tried / Share. */}
             {(() => {
               const o = d.origins.find((x) => x.role === "primary" && x.provinceId) ?? d.origins.find((x) => x.provinceId);
-              const place = o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
+              // D186: a dish eaten across the country links to the whole country's catalogue ("More from Malaysia").
+              const place = d.nationwide ? here(locale === "vi" ? "Việt Nam" : "Vietnam") : o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
               return (
                 <Button
                   variant="outline"
                   onClick={() => {
-                    replaceFilters(o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
+                    replaceFilters(d.nationwide ? EMPTY_FILTERS : o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
                     router.push("/catalogue/");
                   }}
                   data-testid="more-from-origin"

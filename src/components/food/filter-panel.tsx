@@ -127,7 +127,9 @@ export function ActiveChips({ count, total, className }: { count: number; total?
 /** Food's filter definitions (a configurable extension), rendered by the shared FilterDrawer. */
 export function FilterPanel() {
   const { t, locale } = useT();
-  const { regions, provinces } = useFoodData();
+  const { regions, provinces, dishes } = useFoodData();
+  // D186: only the dish types this country's catalogue uses (no "Bánh" or "Chè" in Thailand / Malaysia).
+  const usedTypes = useMemo(() => new Set(dishes.map((d) => d.dishType)), [dishes]);
   const f = useFilters((s) => s.filters);
   const set = useFilters((s) => s.set);
   const availability = useBrowseAvailability();
@@ -159,7 +161,7 @@ export function FilterPanel() {
         </select>
       ),
     },
-    chips("dish-type", t("filters.dishType"), "dishTypes", DISH_TYPES.map((d) => ({ value: d, label: lbl(DISH_TYPE_LABELS, d, locale) }))),
+    chips("dish-type", t("filters.dishType"), "dishTypes", DISH_TYPES.filter((d) => usedTypes.has(d)).map((d) => ({ value: d, label: lbl(DISH_TYPE_LABELS, d, locale) }))),
     {
       kind: "custom", id: "ingredient", title: t("filters.ingredient"),
       render: (
