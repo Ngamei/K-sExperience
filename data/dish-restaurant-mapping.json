@@ -8332,6 +8332,18 @@
       "lastVerified": "2026-12-03"
     },
     {
+      "dishId": "khau-nhuc",
+      "restaurantId": "heo-quay-tay-bac-mr-nhoi-110b-ngo-thi-thu-minh",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "mia.vn guide to Tây Bắc restaurants in Saigon (read in full) lists 'Heo quay Tây Bắc Mr Nhoi', 110b Ngô Thị Thu Minh, Phường 2, Tân Bình, with a menu of heo quay Tây Bắc, dồi sụn nướng, thịt xiên nướng, bắp giò nạc khoanh, khâu nhục and cơm lam.",
+        "url": "https://mia.vn/cam-nang-du-lich/nha-hang-tay-bac-sai-gon-19772"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
       "dishId": "pho-bo-nam-dinh",
       "restaurantId": "pho-nam-dinh-xua-28-duong-so-1",
       "status": "source-listed",

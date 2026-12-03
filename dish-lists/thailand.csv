@@ -3,79 +3,97 @@
 2,bai-liang-pad-kai,Bai liang pad kai,,Bai liang pad kai (stir-fried Gnetum leaves with egg),Savory,fried,Southern Thailand,,1,https://en.wikipedia.org/wiki/Thai_cuisine#Southern_shared_dishes
 3,boat-noodles,Boat noodles,ก๋วยเตี๋ยวเรือ,Boat noodles,Savory,noodle-soup,Bangkok · Central Thailand,,4,https://en.wikipedia.org/wiki/Boat_noodles | https://www.sbs.com.au/food/article/2017/05/28/sinking-history-thai-boat-noodles
 4,kai-pad-med-mamuang,Chicken with cashew nuts,ไก่ผัดเม็ดมะม่วงหิมพานต์,Chicken with cashew nuts,Savory,fried,Nationwide,,2,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Cashew_chicken
-5,pu-pad-pong-kari,Crab stir-fried with curry powder,ปูผัดผงกะหรี่,Crab stir-fried with curry powder,Savory,seafood,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-6,mu-krop,Crispy pork belly,หมูกรอบ,Crispy pork belly,Savory,fried,Nationwide,,1,https://en.wikipedia.org/wiki/Mu_krop
-7,khao-mu-krop,Crispy pork on rice,ข้าวหมูกรอบ,Crispy pork on rice,Savory,rice,Nationwide,,1,https://en.wikipedia.org/wiki/Khao_mu_daeng | https://en.wikipedia.org/wiki/List_of_Thai_dishes
-8,pad-kee-mao,Drunken noodles,ผัดขี้เมา,Drunken noodles,Savory,noodles,Nationwide,,1,https://en.wikipedia.org/wiki/Drunken_noodles | https://en.wikipedia.org/wiki/List_of_Thai_dishes
-9,bamee-haeng-ped,Dry egg noodles with braised duck,บะหมี่แห้งเป็ด,Dry egg noodles with braised duck,Savory,noodles,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-10,gai-yang,Gai yang,ไก่ย่าง,Gai yang (grilled chicken),Savory,grilled,Northeast (Isan),,3,https://en.wikipedia.org/wiki/Kai_yang
-11,green-curry,Green curry,แกงเขียวหวาน,Green curry,Savory,curry,Central Thailand,,3,https://en.wikipedia.org/wiki/Green_curry
-12,gai-tod-hat-yai,Hat Yai fried chicken,ไก่ทอดหาดใหญ่,Hat Yai fried chicken,Savory,fried,Songkhla · Southern Thailand,,1,https://www.tatnews.org/2026/02/why-songkhla-should-be-on-your-foodie-radar/ | https://www.timeout.com/bangkok/restaurants/hat-yai-fried-chicken-spots-in-bangkok
-13,hoy-tod,Hoy tod,หอยทอด,Hoy tod (crispy oyster or mussel omelette),Savory,fried,Nationwide,,2,https://timeout.com/bangkok/restaurants/nai-mong-hoi-tod
-14,jok,Jok,โจ๊ก,Jok (rice porridge),Savory,porridge,Nationwide,,2,https://www.bangkokpost.com/life/social-and-lifestyle/387951/a-porridge-that-no-joke
-15,kaeng-hang-le,Kaeng hang le,แกงฮังเล,Kaeng hang le (northern pork curry),Savory,curry,Northern Thailand,,3,https://en.wikipedia.org/wiki/Kaeng_hang_le
-16,kaeng-lueang,Kaeng lueang,แกงเหลือง,Kaeng lueang (southern turmeric sour curry),Savory,curry,Southern Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Kaeng_som
-17,kaeng-tai-pla,Kaeng tai pla,แกงไตปลา,Kaeng tai pla (fermented fish entrails curry),Savory,curry,Phatthalung · Southern Thailand,,1,https://en.wikipedia.org/wiki/Kaeng_tai_pla
-18,khai-jiao,Khai jiao,ไข่เจียว,Khai jiao (Thai fluffy omelette),Savory,fried,Nationwide,,2,https://guide.michelin.com/sg/en/article/dining-in/recipe-khai-jiao-fluffy-thai-style-omelette
-19,khanom-jeen-nam-ngiao,Khanom jeen nam ngiao,ขนมจีนน้ำเงี้ยว,Khanom jeen nam ngiao (rice noodles in pork-tomato broth),Savory,noodle-soup,Northern Thailand,,1,https://en.wikipedia.org/wiki/Nam_ngiao | https://en.wikipedia.org/wiki/Khanom_chin
-20,khao-kha-moo,Khao kha moo,ข้าวขาหมู,Khao kha moo (stewed pork leg on rice),Savory,rice,Nationwide,,1,https://en.wikipedia.org/wiki/Khao_kha_mu
-21,khao-kluk-kapi,Khao kluk kapi,ข้าวคลุกกะปิ,Khao kluk kapi (shrimp paste rice),Savory,rice,Central Thailand,,1,https://en.wikipedia.org/wiki/Khao_khluk_kapi | https://www.saveur.com/recipes/khao-khluk-kapi-bangkok-rice-with-shrimp-paste-and-sweet-pork-recipe/
-22,khao-man-gai,Khao man gai,ข้าวมันไก่,Khao man gai (Thai chicken rice),Savory,rice,Nationwide,,3,https://en.wikipedia.org/wiki/Hainanese_chicken_rice | https://guide.michelin.com/kr/en/article/features/iconic-dishes-khao-man-gai-thai-chicken-rice
-23,khao-mok-gai,Khao mok gai,ข้าวหมกไก่,Khao mok gai (Thai chicken biryani),Savory,rice,Nationwide,,1,https://www.nationthailand.com/in-focus/30369252
-24,khao-niao,Khao niao,ข้าวเหนียว,Khao niao (sticky rice),Savory,rice,Northeast (Isan),,4,https://guide.michelin.com/th/en/article/features/why-sticky-rice-reigns-in-the-north-of-thailand
-25,khao-pad,Khao pad,ข้าวผัด,Khao pad (Thai fried rice),Savory,rice,Central Thailand,,3,https://en.wikipedia.org/wiki/Thai_fried_rice
-26,khao-soi,Khao soi,ข้าวซอย,Khao soi (northern curry noodle soup),Savory,noodle-soup,Chiang Mai · Northern Thailand,,6,https://en.wikipedia.org/wiki/Khao_soi | https://www.lonelyplanet.com/articles/where-to-taste-the-best-kow-soy-noodle-soup-in-chiang-mai
-27,khao-yam,Khao yam,ข้าวยำ,Khao yam (southern rice salad),Savory,salad,Southern Thailand,,1,https://guide.michelin.com/th/en/article/features/iconic-dishes-what-is-khao-yam
-28,khua-kling,Khua kling,คั่วกลิ้ง,Khua kling (southern dry curry),Savory,curry,Southern Thailand,,1,https://guide.michelin.com/en/article/travel/5-must-know-dishes-in-southern-thai-cuisine
-29,kuay-jap,Kuay jap,ก๋วยจั๊บ,Kuay jap (rolled rice noodle soup),Savory,noodle-soup,Nationwide,,2,https://en.wikipedia.org/wiki/Kway_chap
-30,larb,Larb,ลาบ,Larb (minced meat salad),Savory,salad,Northeast (Isan),,2,https://en.wikipedia.org/wiki/Larb
-31,massaman-curry,Massaman curry,แกงมัสมั่น,Massaman curry,Savory,curry,Central Thailand,,4,https://en.wikipedia.org/wiki/Massaman_curry | https://www.nationalgeographic.com/travel/article/deconstructing-massaman-curry-thailand-mellow-classic
-32,moo-kata,Moo kata,หมูกระทะ,Moo kata (Thai barbecue hot pot),Savory,hotpot,Nationwide,,2,https://en.wikipedia.org/wiki/Mu_kratha
-33,moo-ping,Moo ping,หมูปิ้ง,Moo ping (grilled pork skewers),Savory,skewer,Nationwide,,1,https://en.wikipedia.org/wiki/Mu_ping | https://nationthailand.com/life/food/40045559
-34,nam-prik-noom,Nam prik noom,น้ำพริกหนุ่ม,Nam prik noom (grilled green chili dip),Savory,salad,Northern Thailand,,1,https://en.wikipedia.org/wiki/Nam_phrik_num | https://guide.michelin.com/th/en/article/features/iconic-dishes-what-is-nam-phrik-num
-35,nam-tok-moo,Nam tok moo,น้ำตกหมู,Nam tok moo (grilled pork 'waterfall' salad),Savory,salad,Northeast (Isan),,1,https://en.wikipedia.org/wiki/Nam_tok_mu
-36,pad-kra-pao,Pad kra pao,ผัดกะเพรา,Pad kra pao (holy basil stir-fry),Savory,rice,Nationwide,,2,https://en.wikipedia.org/wiki/Phat_kaphrao
-37,pad-thai,Pad thai,ผัดไทย,Pad thai (stir-fried rice noodles),Savory,noodles,Nationwide,,2,https://en.wikipedia.org/wiki/Pad_thai | https://www.smithsonianmag.com/arts-culture/the-surprising-history-of-pad-thai-180984625/
-38,panang-curry,Panang curry,พะแนง,Panang curry,Savory,curry,Nationwide,,2,https://en.wikipedia.org/wiki/Phanaeng
-39,khao-tom-kui,Plain rice congee with side dishes,ข้าวต้มกุ๊ย,Plain rice congee with side dishes,Savory,porridge,Nationwide (esp. Bangkok),,1,https://en.wikipedia.org/wiki/Congee | https://en.wikipedia.org/wiki/List_of_Thai_dishes
-40,pu-ong,Pu ong,ปูอ่อง,Pu ong (grilled crab fat in the shell),Savory,grilled,Northern Thailand,,2,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-41,rad-na,Rad na,ราดหน้า,Rad na (noodles in gravy),Savory,noodles,Nationwide,,1,https://en.wikipedia.org/wiki/Rat_na
-42,kung-chae-nam-pla,Raw prawns in fish sauce,กุ้งแช่น้ำปลา,Raw prawns in fish sauce,Savory,seafood,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-43,red-curry,Red curry,แกงเผ็ด,Red curry,Savory,curry,Nationwide,,2,https://en.wikipedia.org/wiki/Red_curry
-44,kaeng-phet-pet-yang,Red curry with roast duck,แกงเผ็ดเป็ดย่าง,Red curry with roast duck,Savory,curry,Central Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine
-45,khao-moo-daeng,Red pork rice,ข้าวหมูแดง,Red pork rice,Savory,rice,Nationwide,,1,https://en.wikipedia.org/wiki/Khao_mu_daeng | https://en.wikipedia.org/wiki/List_of_Thai_dishes
-46,khao-na-ped,Roast duck on rice,ข้าวหน้าเป็ด,Roast duck on rice,Savory,rice,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine
-47,sai-ua,Sai ua,ไส้อั่ว,Sai ua (northern Thai herb sausage),Savory,grilled,Chiang Mai · Northern Thailand,,2,https://en.wikipedia.org/wiki/Sai_oua | https://guide.michelin.com/th/en/article/features/a-guide-to-thai-sausages-and-where-to-find-them
-48,som-tam,Som tam,ส้มตำ,Som tam (green papaya salad),Savory,salad,Northeast (Isan),,5,https://en.wikipedia.org/wiki/Green_papaya_salad | https://guide.michelin.com/en/article/features/decoding-the-delicious-som-tam
-49,khai-luk-khoei,Son-in-law eggs,ไข่ลูกเขย,Son-in-law eggs,Savory,fried,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-50,tod-man-pla,Thai fish cakes,ทอดมันปลา,Thai fish cakes,Savory,fried,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine
-51,khao-tom,Thai rice soup,ข้าวต้ม,Thai rice soup,Savory,porridge,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine
-52,tom-kha-gai,Tom kha gai,ต้มข่าไก่,Tom kha gai (chicken galangal coconut soup),Savory,soup,Nationwide,,1,https://en.wikipedia.org/wiki/Tom_kha_kai
-53,tom-saep,Tom saep,ต้มแซ่บ,Tom saep (Isan hot and sour soup),Savory,soup,Northeast (Isan),,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine#Northeastern_shared_dishes
-54,tom-yum-goong,Tom yum goong,ต้มยำกุ้ง,Tom yum goong (hot and sour shrimp soup),Savory,soup,Central Thailand,,3,https://en.wikipedia.org/wiki/Tom_yum_kung | https://ich.unesco.org/en/RL/tom-yum-kung-01879
-55,kuay-teow-tom-yum,Tom yum noodles,ก๋วยเตี๋ยวต้มยำ,Tom yum noodles,Savory,noodle-soup,Central Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-56,yam-thua-phu,Winged bean salad,ยำถั่วพู,Winged bean salad,Savory,salad,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-57,kuay-teow-kua-gai,Wok-fried noodles with chicken,ก๋วยเตี๋ยวคั่วไก่,Wok-fried noodles with chicken,Savory,noodles,Bangkok · Central Thailand,,2,https://en.wikipedia.org/wiki/Kuaitiao_khua_kai
-58,yen-ta-fo,Yen ta fo,เย็นตาโฟ,Yen ta fo (pink noodle soup),Savory,noodle-soup,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Yong_tau_foo
-59,bua-loy,Bua loy,บัวลอย,Bua loy (rice balls in coconut milk),Sweet,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/Bua_loi
-60,chaokuai,Chao kuai,เฉาก๊วย,Chao kuai (grass jelly),Sweet,dessert,Nationwide,,2,https://en.wikipedia.org/wiki/Grass_jelly | https://en.wikipedia.org/wiki/List_of_Thai_dishes
-61,khanom-piak-pun,Khanom piak pun,ขนมเปียกปูน,Khanom piak pun (coconut-ash pudding),Sweet,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/Kanom_piakpoon | https://en.wikipedia.org/wiki/List_of_Thai_dishes
-62,khanom-tako,Khanom tako,ขนมตะโก้,Khanom tako (coconut pudding in pandan cups),Sweet,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-63,mango-sticky-rice,Mango sticky rice,ข้าวเหนียวมะม่วง,Mango sticky rice,Sweet,dessert,Nationwide,,4,https://en.wikipedia.org/wiki/Mango_sticky_rice
-64,o-aew,O-aew,โอ๋เอ๋ว,O-aew (Phuket shaved-ice jelly),Sweet,dessert,Phuket · Southern Thailand,,1,https://en.wikipedia.org/wiki/O-aew
-65,khao-niao-sangkhaya,Sticky rice with coconut custard,ข้าวเหนียวสังขยา,Sticky rice with coconut custard,Sweet,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Coconut_jam
-66,i-tim-kathi,Thai coconut ice cream,ไอติมกะทิ,Thai coconut ice cream,Sweet,dessert,Nationwide,,1,https://guide.michelin.com/th/en/article/dining-in/recipe-how-to-make-coconut-milk-ice-cream
-67,roti,Thai roti,โรตี,Thai roti (sweet pan-fried flatbread),Sweet,bread,Nationwide,,2,https://www.globaltravelerusa.com/a-street-food-staple-roti-is-bangkoks-remedy-for-a-sweet-tooth/
-68,thong-yip,Thong yip,ทองหยิบ,Thong yip (pinched golden egg-yolk flowers),Sweet,confection,Nationwide,,1,https://en.wikipedia.org/wiki/Thong_yip | https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts
-69,thapthim-krop,Tub tim krob,ทับทิมกรอบ,Tub tim krob (crispy rubies in coconut milk),Sweet,dessert,Nationwide,,2,https://en.wikipedia.org/wiki/Thapthim_krop | https://en.wikipedia.org/wiki/List_of_Thai_dishes
-70,khanom-buang,Khanom buang,ขนมเบื้อง,Khanom buang (Thai crispy crepes),Snack,dessert,Nationwide,,2,https://en.wikipedia.org/wiki/Khanom_bueang | https://www.khaosodenglish.com/life/2026/10/22/khanom-buang-the-history-of-thailands-traditional-thai-crepe/
-71,khanom-thang-taek,Khanom thang taek,ขนมถังแตก,Khanom thang taek (poor man's pancake),Snack,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/Khanom_thang_taek
-72,khanom-tokyo,Khanom Tokyo,ขนมโตเกียว,Khanom Tokyo (Thai rolled pancake),Snack,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/Khanom_Tokyo
-73,kluay-khaek,Kluay khaek,กล้วยแขก,Kluay khaek (Thai fried bananas),Snack,fried,Nationwide (esp. Bangkok),,1,https://en.wikipedia.org/wiki/Banana_fritter
-74,pa-thong-ko,Pa thong ko,ปาท่องโก๋,Pa thong ko (Thai fried dough sticks),Snack,fried,Nationwide,,1,https://en.wikipedia.org/wiki/Youtiao | https://www.timeout.com/bangkok/patongko-craze
-75,sai-krok-isan,Sai krok Isan,ไส้กรอกอีสาน,Sai krok Isan (fermented Isan sausage),Snack,grilled,Northeast (Isan),,1,https://en.wikipedia.org/wiki/Sai_krok_Isan | https://guide.michelin.com/th/en/article/features/10-must-try-isaan-dishes-and-where-to-find-them-in-bangkok
-76,sate,Thai satay,สะเต๊ะ,Thai satay,Snack,skewer,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Satay
-77,thot-man-pla,Tod mun pla,ทอดมันปลา,Tod mun pla (Thai fish cakes),Snack,fried,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-78,kafae-boran,Kafae boran,กาแฟโบราณ,Kafae boran (traditional Thai coffee),Drinks,coffee,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
-79,oliang,Oliang,โอเลี้ยง,Oliang (Thai iced coffee),Drinks,coffee,Nationwide,,2,https://en.wikipedia.org/wiki/Oliang
-80,cha-yen,Thai iced tea,ชาเย็น,Thai iced tea,Drinks,tea,Nationwide,,5,https://en.wikipedia.org/wiki/Thai_tea | https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained
+5,chu-chee-pla,Chu chee fish,ฉู่ฉี่ปลากะพง,Chu chee fish (snapper in thick red curry),Savory,curry,Central Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine
+6,khanom-jeen-sao-nam,Cold rice noodles with coconut and pineapple,ขนมจีนซาวน้ำ,Cold rice noodles with coconut and pineapple,Savory,noodles,Central Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_salads
+7,pu-pad-pong-kari,Crab stir-fried with curry powder,ปูผัดผงกะหรี่,Crab stir-fried with curry powder,Savory,seafood,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+8,mu-krop,Crispy pork belly,หมูกรอบ,Crispy pork belly,Savory,fried,Nationwide,,1,https://en.wikipedia.org/wiki/Mu_krop
+9,khao-mu-krop,Crispy pork on rice,ข้าวหมูกรอบ,Crispy pork on rice,Savory,rice,Nationwide,,1,https://en.wikipedia.org/wiki/Khao_mu_daeng | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+10,pad-kee-mao,Drunken noodles,ผัดขี้เมา,Drunken noodles,Savory,noodles,Nationwide,,1,https://en.wikipedia.org/wiki/Drunken_noodles | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+11,bamee-haeng-ped,Dry egg noodles with braised duck,บะหมี่แห้งเป็ด,Dry egg noodles with braised duck,Savory,noodles,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+12,gai-yang,Gai yang,ไก่ย่าง,Gai yang (grilled chicken),Savory,grilled,Northeast (Isan),,3,https://en.wikipedia.org/wiki/Kai_yang
+13,green-curry,Green curry,แกงเขียวหวาน,Green curry,Savory,curry,Central Thailand,,3,https://en.wikipedia.org/wiki/Green_curry
+14,gai-tod-hat-yai,Hat Yai fried chicken,ไก่ทอดหาดใหญ่,Hat Yai fried chicken,Savory,fried,Songkhla · Southern Thailand,,1,https://www.tatnews.org/2026/02/why-songkhla-should-be-on-your-foodie-radar/ | https://www.timeout.com/bangkok/restaurants/hat-yai-fried-chicken-spots-in-bangkok
+15,hoy-tod,Hoy tod,หอยทอด,Hoy tod (crispy oyster or mussel omelette),Savory,fried,Nationwide,,2,https://timeout.com/bangkok/restaurants/nai-mong-hoi-tod
+16,jok,Jok,โจ๊ก,Jok (rice porridge),Savory,porridge,Nationwide,,2,https://www.bangkokpost.com/life/social-and-lifestyle/387951/a-porridge-that-no-joke
+17,kaeng-hang-le,Kaeng hang le,แกงฮังเล,Kaeng hang le (northern pork curry),Savory,curry,Northern Thailand,,3,https://en.wikipedia.org/wiki/Kaeng_hang_le
+18,kaeng-khanun,Kaeng khanun,แกงขนุน,Kaeng khanun (young jackfruit curry),Savory,curry,Northern Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine#Northern_shared_dishes
+19,kaeng-lueang,Kaeng lueang,แกงเหลือง,Kaeng lueang (southern turmeric sour curry),Savory,curry,Southern Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Kaeng_som
+20,kaeng-tai-pla,Kaeng tai pla,แกงไตปลา,Kaeng tai pla (fermented fish entrails curry),Savory,curry,Phatthalung · Southern Thailand,,1,https://en.wikipedia.org/wiki/Kaeng_tai_pla
+21,khai-jiao,Khai jiao,ไข่เจียว,Khai jiao (Thai fluffy omelette),Savory,fried,Nationwide,,2,https://guide.michelin.com/sg/en/article/dining-in/recipe-khai-jiao-fluffy-thai-style-omelette
+22,khanom-jeen-nam-ngiao,Khanom jeen nam ngiao,ขนมจีนน้ำเงี้ยว,Khanom jeen nam ngiao (rice noodles in pork-tomato broth),Savory,noodle-soup,Northern Thailand,,1,https://en.wikipedia.org/wiki/Nam_ngiao | https://en.wikipedia.org/wiki/Khanom_chin
+23,khao-kan-jin,Khao kan jin,ข้าวกั๊นจิ๊น,Khao kan jin (steamed rice with pork and blood),Savory,rice,Northern Thailand,,1,https://en.wikipedia.org/wiki/Khao_kan_chin | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+24,khao-kha-moo,Khao kha moo,ข้าวขาหมู,Khao kha moo (stewed pork leg on rice),Savory,rice,Nationwide,,1,https://en.wikipedia.org/wiki/Khao_kha_mu
+25,khao-kluk-kapi,Khao kluk kapi,ข้าวคลุกกะปิ,Khao kluk kapi (shrimp paste rice),Savory,rice,Central Thailand,,1,https://en.wikipedia.org/wiki/Khao_khluk_kapi | https://www.saveur.com/recipes/khao-khluk-kapi-bangkok-rice-with-shrimp-paste-and-sweet-pork-recipe/
+26,khao-man-gai,Khao man gai,ข้าวมันไก่,Khao man gai (Thai chicken rice),Savory,rice,Nationwide,,3,https://en.wikipedia.org/wiki/Hainanese_chicken_rice | https://guide.michelin.com/kr/en/article/features/iconic-dishes-khao-man-gai-thai-chicken-rice
+27,khao-mok-gai,Khao mok gai,ข้าวหมกไก่,Khao mok gai (Thai chicken biryani),Savory,rice,Nationwide,,1,https://www.nationthailand.com/in-focus/30369252
+28,khao-niao,Khao niao,ข้าวเหนียว,Khao niao (sticky rice),Savory,rice,Northeast (Isan),,4,https://guide.michelin.com/th/en/article/features/why-sticky-rice-reigns-in-the-north-of-thailand
+29,khao-pad,Khao pad,ข้าวผัด,Khao pad (Thai fried rice),Savory,rice,Central Thailand,,3,https://en.wikipedia.org/wiki/Thai_fried_rice
+30,khao-soi,Khao soi,ข้าวซอย,Khao soi (northern curry noodle soup),Savory,noodle-soup,Chiang Mai · Northern Thailand,,6,https://en.wikipedia.org/wiki/Khao_soi | https://www.lonelyplanet.com/articles/where-to-taste-the-best-kow-soy-noodle-soup-in-chiang-mai
+31,khao-yam,Khao yam,ข้าวยำ,Khao yam (southern rice salad),Savory,salad,Southern Thailand,,1,https://guide.michelin.com/th/en/article/features/iconic-dishes-what-is-khao-yam
+32,khua-kling,Khua kling,คั่วกลิ้ง,Khua kling (southern dry curry),Savory,curry,Southern Thailand,,1,https://guide.michelin.com/en/article/travel/5-must-know-dishes-in-southern-thai-cuisine
+33,kuay-jap,Kuay jap,ก๋วยจั๊บ,Kuay jap (rolled rice noodle soup),Savory,noodle-soup,Nationwide,,2,https://en.wikipedia.org/wiki/Kway_chap
+34,larb,Larb,ลาบ,Larb (minced meat salad),Savory,salad,Northeast (Isan),,2,https://en.wikipedia.org/wiki/Larb
+35,massaman-curry,Massaman curry,แกงมัสมั่น,Massaman curry,Savory,curry,Central Thailand,,4,https://en.wikipedia.org/wiki/Massaman_curry | https://www.nationalgeographic.com/travel/article/deconstructing-massaman-curry-thailand-mellow-classic
+36,mee-krob,Mee krob,หมี่กรอบ,Mee krob (crispy sweet-sour noodles),Savory,noodles,Bangkok · Central Thailand,,1,https://en.wikipedia.org/wiki/Mi_krop | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+37,moo-hong,Moo hong,หมูฮ้อง,Moo hong (Phuket braised pork belly),Savory,stew,Phuket · Southern Thailand,,1,https://en.wikipedia.org/wiki/Phuket_cuisine
+38,moo-kata,Moo kata,หมูกระทะ,Moo kata (Thai barbecue hot pot),Savory,hotpot,Nationwide,,2,https://en.wikipedia.org/wiki/Mu_kratha
+39,moo-ping,Moo ping,หมูปิ้ง,Moo ping (grilled pork skewers),Savory,skewer,Nationwide,,1,https://en.wikipedia.org/wiki/Mu_ping | https://nationthailand.com/life/food/40045559
+40,nam-prik-noom,Nam prik noom,น้ำพริกหนุ่ม,Nam prik noom (grilled green chili dip),Savory,salad,Northern Thailand,,1,https://en.wikipedia.org/wiki/Nam_phrik_num | https://guide.michelin.com/th/en/article/features/iconic-dishes-what-is-nam-phrik-num
+41,nam-prik-ong,Nam prik ong,น้ำพริกอ่อง,Nam prik ong (pork and tomato chili relish),Savory,salad,Northern Thailand,,3,https://en.wikipedia.org/wiki/Nam_phrik_ong | https://en.wikipedia.org/wiki/Thai_cuisine#Northern_shared_dishes
+42,nam-tok-moo,Nam tok moo,น้ำตกหมู,Nam tok moo (grilled pork 'waterfall' salad),Savory,salad,Northeast (Isan),,1,https://en.wikipedia.org/wiki/Nam_tok_mu
+43,pad-kra-pao,Pad kra pao,ผัดกะเพรา,Pad kra pao (holy basil stir-fry),Savory,rice,Nationwide,,2,https://en.wikipedia.org/wiki/Phat_kaphrao
+44,pad-sator,Pad sator,หมูผัดสะตอ,Pad sator (stir-fried stink beans with pork),Savory,fried,Southern Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Parkia_speciosa
+45,pad-thai,Pad thai,ผัดไทย,Pad thai (stir-fried rice noodles),Savory,noodles,Nationwide,,2,https://en.wikipedia.org/wiki/Pad_thai | https://www.smithsonianmag.com/arts-culture/the-surprising-history-of-pad-thai-180984625/
+46,panang-curry,Panang curry,พะแนง,Panang curry,Savory,curry,Nationwide,,2,https://en.wikipedia.org/wiki/Phanaeng
+47,phat-mi-khorat,Phat mi Khorat,ผัดหมี่โคราช,Phat mi Khorat (Korat stir-fried rice noodles),Savory,noodles,Nakhon Ratchasima · Northeast (Isan),,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine#Northeastern_shared_dishes
+48,pla-ra,Pla ra,ปลาร้า,Pla ra (fermented fish),Savory,cured,Northeast (Isan),,2,https://en.wikipedia.org/wiki/Pla_ra
+49,pla-thot-khamin,Pla thot khamin,ปลาทอดขมิ้น,Pla thot khamin (turmeric fried fish),Savory,fried,Southern Thailand,,2,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+50,khao-tom-kui,Plain rice congee with side dishes,ข้าวต้มกุ๊ย,Plain rice congee with side dishes,Savory,porridge,Nationwide (esp. Bangkok),,1,https://en.wikipedia.org/wiki/Congee | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+51,kaeng-khua-mu-bai-chamuang,Pork curry with chamuang leaves,แกงคั่วหมูใบชะมวง,Pork curry with chamuang leaves,Savory,curry,Central Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+52,pu-ong,Pu ong,ปูอ่อง,Pu ong (grilled crab fat in the shell),Savory,grilled,Northern Thailand,,2,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+53,rad-na,Rad na,ราดหน้า,Rad na (noodles in gravy),Savory,noodles,Nationwide,,1,https://en.wikipedia.org/wiki/Rat_na
+54,kung-chae-nam-pla,Raw prawns in fish sauce,กุ้งแช่น้ำปลา,Raw prawns in fish sauce,Savory,seafood,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+55,red-curry,Red curry,แกงเผ็ด,Red curry,Savory,curry,Nationwide,,2,https://en.wikipedia.org/wiki/Red_curry
+56,kaeng-phet-pet-yang,Red curry with roast duck,แกงเผ็ดเป็ดย่าง,Red curry with roast duck,Savory,curry,Central Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine
+57,khao-moo-daeng,Red pork rice,ข้าวหมูแดง,Red pork rice,Savory,rice,Nationwide,,1,https://en.wikipedia.org/wiki/Khao_mu_daeng | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+58,khao-na-ped,Roast duck on rice,ข้าวหน้าเป็ด,Roast duck on rice,Savory,rice,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine
+59,sai-ua,Sai ua,ไส้อั่ว,Sai ua (northern Thai herb sausage),Savory,grilled,Chiang Mai · Northern Thailand,,2,https://en.wikipedia.org/wiki/Sai_oua | https://guide.michelin.com/th/en/article/features/a-guide-to-thai-sausages-and-where-to-find-them
+60,som-tam,Som tam,ส้มตำ,Som tam (green papaya salad),Savory,salad,Northeast (Isan),,5,https://en.wikipedia.org/wiki/Green_papaya_salad | https://guide.michelin.com/en/article/features/decoding-the-delicious-som-tam
+61,khai-luk-khoei,Son-in-law eggs,ไข่ลูกเขย,Son-in-law eggs,Savory,fried,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+62,pla-nueng-manao,Steamed fish with lime and chilli,ปลานึ่งมะนาว,Steamed fish with lime and chilli,Savory,seafood,Central Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+63,kuay-teow-sukhothai,Sukhothai noodles,ก๋วยเตี๋ยวสุโขทัย,Sukhothai noodles,Savory,noodle-soup,Sukhothai · Northern Thailand,,1,https://en.wikipedia.org/wiki/Sukhothai_rice_noodles | https://en.wikipedia.org/wiki/Kuai_tiao
+64,tod-man-pla,Thai fish cakes,ทอดมันปลา,Thai fish cakes,Savory,fried,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine
+65,khao-tom,Thai rice soup,ข้าวต้ม,Thai rice soup,Savory,porridge,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine
+66,thai-suki,Thai suki,สุกี้,Thai suki (hot pot),Savory,hotpot,Bangkok · Central Thailand,,1,https://en.wikipedia.org/wiki/Thai_suki | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+67,tom-kha-gai,Tom kha gai,ต้มข่าไก่,Tom kha gai (chicken galangal coconut soup),Savory,soup,Nationwide,,1,https://en.wikipedia.org/wiki/Tom_kha_kai
+68,tom-saep,Tom saep,ต้มแซ่บ,Tom saep (Isan hot and sour soup),Savory,soup,Northeast (Isan),,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Thai_cuisine#Northeastern_shared_dishes
+69,tom-yum-goong,Tom yum goong,ต้มยำกุ้ง,Tom yum goong (hot and sour shrimp soup),Savory,soup,Central Thailand,,3,https://en.wikipedia.org/wiki/Tom_yum_kung | https://ich.unesco.org/en/RL/tom-yum-kung-01879
+70,kuay-teow-tom-yum,Tom yum noodles,ก๋วยเตี๋ยวต้มยำ,Tom yum noodles,Savory,noodle-soup,Central Thailand,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+71,yam-thua-phu,Winged bean salad,ยำถั่วพู,Winged bean salad,Savory,salad,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+72,kuay-teow-kua-gai,Wok-fried noodles with chicken,ก๋วยเตี๋ยวคั่วไก่,Wok-fried noodles with chicken,Savory,noodles,Bangkok · Central Thailand,,2,https://en.wikipedia.org/wiki/Kuaitiao_khua_kai
+73,yen-ta-fo,Yen ta fo,เย็นตาโฟ,Yen ta fo (pink noodle soup),Savory,noodle-soup,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Yong_tau_foo
+74,bua-loy,Bua loy,บัวลอย,Bua loy (rice balls in coconut milk),Sweet,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/Bua_loi
+75,chaokuai,Chao kuai,เฉาก๊วย,Chao kuai (grass jelly),Sweet,dessert,Nationwide,,2,https://en.wikipedia.org/wiki/Grass_jelly | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+76,khanom-piak-pun,Khanom piak pun,ขนมเปียกปูน,Khanom piak pun (coconut-ash pudding),Sweet,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/Kanom_piakpoon | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+77,khanom-tako,Khanom tako,ขนมตะโก้,Khanom tako (coconut pudding in pandan cups),Sweet,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+78,khanom-tom,Khanom tom,ขนมต้ม,Khanom tom (coconut-filled rice balls),Sweet,dessert,Central Thailand,,1,https://en.wikipedia.org/wiki/Khanom_kho | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+79,luk-chup,Luk chup,ลูกชุบ,Luk chup (fruit-shaped mung bean sweets),Sweet,confection,Central Thailand,,3,https://en.wikipedia.org/wiki/Luk_chup
+80,mango-sticky-rice,Mango sticky rice,ข้าวเหนียวมะม่วง,Mango sticky rice,Sweet,dessert,Nationwide,,4,https://en.wikipedia.org/wiki/Mango_sticky_rice
+81,o-aew,O-aew,โอ๋เอ๋ว,O-aew (Phuket shaved-ice jelly),Sweet,dessert,Phuket · Southern Thailand,,1,https://en.wikipedia.org/wiki/O-aew
+82,khao-niao-sangkhaya,Sticky rice with coconut custard,ข้าวเหนียวสังขยา,Sticky rice with coconut custard,Sweet,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Coconut_jam
+83,i-tim-kathi,Thai coconut ice cream,ไอติมกะทิ,Thai coconut ice cream,Sweet,dessert,Nationwide,,1,https://guide.michelin.com/th/en/article/dining-in/recipe-how-to-make-coconut-milk-ice-cream
+84,roti,Thai roti,โรตี,Thai roti (sweet pan-fried flatbread),Sweet,bread,Nationwide,,2,https://www.globaltravelerusa.com/a-street-food-staple-roti-is-bangkoks-remedy-for-a-sweet-tooth/
+85,thong-ek,Thong ek,ทองเอก,Thong ek (gold-leaf egg-yolk sweet),Sweet,confection,Central Thailand,,1,https://en.wikipedia.org/wiki/Thong_ek | https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts
+86,thong-yip,Thong yip,ทองหยิบ,Thong yip (pinched golden egg-yolk flowers),Sweet,confection,Nationwide,,1,https://en.wikipedia.org/wiki/Thong_yip | https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts
+87,thapthim-krop,Tub tim krob,ทับทิมกรอบ,Tub tim krob (crispy rubies in coconut milk),Sweet,dessert,Nationwide,,2,https://en.wikipedia.org/wiki/Thapthim_krop | https://en.wikipedia.org/wiki/List_of_Thai_dishes
+88,khanom-buang,Khanom buang,ขนมเบื้อง,Khanom buang (Thai crispy crepes),Snack,dessert,Nationwide,,2,https://en.wikipedia.org/wiki/Khanom_bueang | https://www.khaosodenglish.com/life/2026/10/22/khanom-buang-the-history-of-thailands-traditional-thai-crepe/
+89,khanom-thang-taek,Khanom thang taek,ขนมถังแตก,Khanom thang taek (poor man's pancake),Snack,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/Khanom_thang_taek
+90,khanom-tokyo,Khanom Tokyo,ขนมโตเกียว,Khanom Tokyo (Thai rolled pancake),Snack,dessert,Nationwide,,1,https://en.wikipedia.org/wiki/Khanom_Tokyo
+91,kluay-khaek,Kluay khaek,กล้วยแขก,Kluay khaek (Thai fried bananas),Snack,fried,Nationwide (esp. Bangkok),,1,https://en.wikipedia.org/wiki/Banana_fritter
+92,pa-thong-ko,Pa thong ko,ปาท่องโก๋,Pa thong ko (Thai fried dough sticks),Snack,fried,Nationwide,,1,https://en.wikipedia.org/wiki/Youtiao | https://www.timeout.com/bangkok/patongko-craze
+93,sai-krok-isan,Sai krok Isan,ไส้กรอกอีสาน,Sai krok Isan (fermented Isan sausage),Snack,grilled,Northeast (Isan),,1,https://en.wikipedia.org/wiki/Sai_krok_Isan | https://guide.michelin.com/th/en/article/features/10-must-try-isaan-dishes-and-where-to-find-them-in-bangkok
+94,sate,Thai satay,สะเต๊ะ,Thai satay,Snack,skewer,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes | https://en.wikipedia.org/wiki/Satay
+95,thot-man-pla,Tod mun pla,ทอดมันปลา,Tod mun pla (Thai fish cakes),Snack,fried,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+96,kafae-boran,Kafae boran,กาแฟโบราณ,Kafae boran (traditional Thai coffee),Drinks,coffee,Nationwide,,1,https://en.wikipedia.org/wiki/List_of_Thai_dishes
+97,oliang,Oliang,โอเลี้ยง,Oliang (Thai iced coffee),Drinks,coffee,Nationwide,,2,https://en.wikipedia.org/wiki/Oliang
+98,cha-yen,Thai iced tea,ชาเย็น,Thai iced tea,Drinks,tea,Nationwide,,5,https://en.wikipedia.org/wiki/Thai_tea | https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained

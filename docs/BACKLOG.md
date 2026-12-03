@@ -55,7 +55,7 @@ Status: ✅ done · 🔄 in progress · ⬜ todo · ⛔ blocked (reason).
 | KEX-IMPORT-01 | P0 | CC | Unknown spice preserved through intake/merge/bundled/Supabase (0009); strict spice limits exclude unknown | unit 10 + DB 4 + GPT-CAT-001 rows checked | ✅ on review branch — Codex review; GPT-CAT-001 apply still held by owner |
 | KEX-QA-02 | P1 | CC | Xuân Thủy pair kept street precision (no exact pin available) + approximate label in all modes + shared-pin intake warning; Bùi Viện & Phú Mỹ Hưng staged (CC-BARS-003, OSM-mapped, apply held); Hoàng Sa withheld | e2e + intake smoke test | ✅ on review branch — Codex review |
 | KEX-QA-03 | P0 | CC | Source-derived pin precision (exact / building / street), supplied pins take precedence, dry-run/apply parity via selected-pin snapshot, migration 0010, building label in UI | unit 6 + DB 2 + intake smoke tests | ✅ on review branch — Codex review; CC-BARS-003 still held |
-| KEX-QA-04 | P1 | CC | **Ward check in intake (D192):** batch `ward` = the ward the source names; a geocoded pin in another ward is rejected (exact pins too). Fixed JM 120 Quang Trung and Levents 386/10 Lê Văn Sỹ | `tests/unit/exchange.test.ts`, CC-SHOP-004 dry run flags exactly the two | ✅ 2026-12-03 |
+| KEX-QA-04 | P1 | CC | **Ward check in intake (D196):** batch `ward` = the ward the source names; a geocoded pin in another ward is rejected (exact pins too). Fixed JM 120 Quang Trung and Levents 386/10 Lê Văn Sỹ | `tests/unit/exchange.test.ts`, CC-SHOP-004 dry run flags exactly the two | ✅ 2026-12-03 |
 | NB-01 | P0 | CC | Neighbourhood coverage audit + matrix + Tier 1 gaps (`npm run data:neighbourhoods` → docs/NEIGHBOURHOOD_COVERAGE.md) | report | ✅ (provisional polygons) |
 | NB-02 | P0 | PO/Business/Product + CX | Review polygons, wards, publish thresholds, analytics/consent (docs/NEIGHBOURHOODS.md §6) | decisions | ⬜ |
 | NB-03 | P1 | CC | Research CC-TD*/CC-SALA*/CC-CBD* batches (queue.json) after NB-02 | intake reports | ⬜ planned |
@@ -270,7 +270,7 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | ID | Owner | Item | Status |
 | --- | --- | --- | --- |
 | DP-01 | CC | Thailand / Malaysia publish a dish only with a sourced venue; full catalogue kept in source | ✅ build + test |
-| DP-02 | CC + R | Research rounds for dishes without a place (Bangkok, KL, HCMC) | 🟡 rounds 1–2 imported: Bangkok 80/236, KL 121/264, HCMC 144/204; ~140 Thai/Malay dishes not searched yet (search budget per turn) → round 3 |
+| DP-02 | CC + R | Research rounds for dishes without a place (Bangkok, KL, HCMC) | 🟡 rounds 1–3 imported: Bangkok 98/236, KL 134/264, HCMC 145/204 (round 3: CC-BKK-010, CC-KL-010, CC-FOOD-020; 12 leads rejected for no pinnable address) → next rounds |
 | DP-03 | CC | Vietnam: hide dishes without an HCMC place (needs a `published` flag in the database for Supabase mode) | ⬜ follow-up |
 | DP-04 | CC | Thai catalogue duplicate `tod-man-pla` / `thot-man-pla` → one dish | ⬜ |
 | DP-05 | PO | Allow food sites (Time Out, Wongnai, Burpple, Malay Mail, Michelin, SAYS) in the environment network so researchers read pages, not excerpts | ⬜ PO setting |

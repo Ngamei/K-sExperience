@@ -4,9 +4,9 @@
     "label": "SEED — MY dish research (D183), sourced, not yet reviewed",
     "generatedAt": "2026-12-02",
     "sourceFile": "data/source/countries/my-dishes.research.json",
-    "recordCount": 121,
-    "seedCount": 121,
-    "published": "D189: 121 of 264 researched dishes — only dishes with at least one sourced Kuala Lumpur venue; the rest wait in data/source/countries/my-catalogue.json"
+    "recordCount": 134,
+    "seedCount": 134,
+    "published": "D189: 134 of 264 researched dishes — only dishes with at least one sourced Kuala Lumpur venue; the rest wait in data/source/countries/my-catalogue.json"
   },
   "dishes": [
     {
@@ -4260,6 +4260,136 @@
       "halalCommon": true
     },
     {
+      "id": "budu",
+      "nameVi": "Budu",
+      "nameEn": "Fermented anchovy sauce",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "cured",
+      "origins": [
+        {
+          "provinceId": "my-kelantan",
+          "regionId": "my-east-coast",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-east-coast"
+      ],
+      "ingredients": [
+        "anchovies",
+        "salt",
+        "palm sugar",
+        "tamarind"
+      ],
+      "taste": [
+        "salty",
+        "umami",
+        "fermented"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Pungent fermented anchovy sauce, mixed with lime, chilli and shallots and eaten with rice, grilled fish and ulam.",
+        "vi": "Pungent fermented anchovy sauce, mixed with lime, chilli and shallots and eaten with rice, grilled fish and ulam."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/budu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Budu (sauce) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Budu_(sauce)"
+        },
+        {
+          "title": "Kelantan (Cuisine) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kelantan#Cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Malay condiment of Kelantan and Terengganu (and southern Thailand); Bachok and Kg Penambang are famous makers. Halal."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": true
+    },
+    {
+      "id": "ikan-celup-tepung",
+      "nameVi": "Ikan celup tepung",
+      "nameEn": "Battered fried seafood",
+      "altNames": [
+        "sotong celup tepung"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "provinceId": "my-terengganu",
+          "regionId": "my-east-coast",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-east-coast"
+      ],
+      "ingredients": [
+        "fresh fish, squid or prawns",
+        "flour batter",
+        "chilli sauce"
+      ],
+      "taste": [
+        "crunchy",
+        "savory"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Fresh seafood dipped in flour batter and deep-fried, served at Terengganu's beachfront eateries.",
+        "vi": "Fresh seafood dipped in flour batter and deep-fried, served at Terengganu's beachfront eateries."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/ikan-celup-tepung.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Terengganu (Cuisine) – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Terengganu#Cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Terengganu is known for beachside restaurants serving fresh battered seafood; 'celup tepung' means flour-dipped. Halal."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": true
+    },
+    {
       "id": "nasi-minyak",
       "nameVi": "Nasi minyak",
       "nameEn": "Ghee spiced rice",
@@ -4329,6 +4459,76 @@
       "country": "my",
       "spiceLevel": 0,
       "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "nasi-beriani-gam",
+      "nameVi": "Nasi beriani gam",
+      "nameEn": "Johor dum biryani",
+      "altNames": [
+        "beriani gam"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "provinceId": "my-johor",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "rice",
+        "chicken or mutton",
+        "ghee",
+        "spices"
+      ],
+      "taste": [
+        "rich",
+        "fragrant",
+        "savory",
+        "spicy"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Johor's spiced biryani, with rice and chicken or mutton sealed and cooked together, a wedding favourite.",
+        "vi": "Johor's spiced biryani, with rice and chicken or mutton sealed and cooked together, a wedding favourite."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/nasi-beriani-gam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Malay cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+        },
+        {
+          "title": "Nasi minyak – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nasi_minyak"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Johor specialty linked to Tamil Muslim communities from southern India; a feast and wedding dish. Halal."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
       "halalCommon": true
     },
     {
@@ -5195,6 +5395,74 @@
       "halalCommon": true
     },
     {
+      "id": "rendang-tok",
+      "nameVi": "Rendang tok",
+      "nameEn": "Perak royal dry beef rendang",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "curry",
+      "origins": [
+        {
+          "provinceId": "my-perak",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "beef",
+        "coconut milk",
+        "cloves",
+        "star anise",
+        "cumin",
+        "cinnamon",
+        "chilli",
+        "turmeric",
+        "toasted coconut"
+      ],
+      "taste": [
+        "rich",
+        "spicy",
+        "fragrant",
+        "savory"
+      ],
+      "dietary": [
+        "contains-beef"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Perak's very dry, dark beef rendang from Bukit Chandan, rich with toasted coconut and whole spices.",
+        "vi": "Perak's very dry, dark beef rendang from Bukit Chandan, rich with toasted coconut and whole spices."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/rendang-tok.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Rendang – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rendang"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Malay specialty of Bukit Chandan, Kuala Kangsar (Perak), rooted in royal tradition. Halal."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2,
+      "halalCommon": true
+    },
+    {
       "id": "gulai-tempoyak-ikan-patin",
       "nameVi": "Gulai tempoyak ikan patin",
       "nameEn": "Catfish in fermented-durian curry",
@@ -5263,6 +5531,70 @@
       "prominence": 2,
       "country": "my",
       "spiceLevel": 2,
+      "halalCommon": true
+    },
+    {
+      "id": "tempoyak",
+      "nameVi": "Tempoyak",
+      "nameEn": "Fermented durian",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "cured",
+      "origins": [
+        {
+          "provinceId": "my-pahang",
+          "regionId": "my-east-coast",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-east-coast"
+      ],
+      "ingredients": [
+        "durian flesh",
+        "salt"
+      ],
+      "taste": [
+        "fermented",
+        "sour",
+        "creamy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Fermented durian kept in a jar, eaten as a relish or cooked into gulai and sambal tempoyak.",
+        "vi": "Fermented durian kept in a jar, eaten as a relish or cooked into gulai and sambal tempoyak."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/tempoyak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tempoyak – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tempoyak"
+        },
+        {
+          "title": "Malay cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Malay condiment, a specialty of the Peninsula's east coast; also used to make sambal tempoyak. Halal."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
       "halalCommon": true
     },
     {
@@ -5534,6 +5866,71 @@
       "country": "my",
       "spiceLevel": 0,
       "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "begedil",
+      "nameVi": "Begedil",
+      "nameEn": "Potato patties",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "mashed potato",
+        "minced meat (optional)",
+        "shallots",
+        "egg"
+      ],
+      "taste": [
+        "savory",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-egg",
+        "vegetarian-version-common"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Fried patties of mashed potato, sometimes with minced meat, served alongside soto and rice dishes.",
+        "vi": "Fried patties of mashed potato, sometimes with minced meat, served alongside soto and rice dishes."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/begedil.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Malay cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+        },
+        {
+          "title": "List of Malaysian dishes – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Malaysian_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Malay adaptation of Javanese perkedel, popular in the southern Peninsula; served with soto and nasi ambeng. Halal."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
       "halalCommon": true
     },
     {
@@ -6207,6 +6604,149 @@
       "nationwide": true
     },
     {
+      "id": "oyster-omelette",
+      "nameVi": "Oh chien",
+      "nameEn": "Oyster omelette",
+      "altNames": [
+        "蚵煎",
+        "o-chien",
+        "orh jian"
+      ],
+      "category": "savory",
+      "dishType": "seafood",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "small oysters",
+        "eggs",
+        "sweet potato starch",
+        "chilli sauce",
+        "coriander"
+      ],
+      "taste": [
+        "savory",
+        "chewy",
+        "rich"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Plump oysters in a crisp, chewy starch-and-egg omelette, served with chilli-garlic dip instead of gravy.",
+        "vi": "Plump oysters in a crisp, chewy starch-and-egg omelette, served with chilli-garlic dip instead of gravy."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/oyster-omelette.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        },
+        {
+          "title": "Penang cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Penang_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Hokkien/Teochew hawker dish; Malaysian versions skip the gravy and serve chilli sauce on the side. Often fried in pork lard."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1
+    },
+    {
+      "id": "penang-lor-mee",
+      "nameVi": "Loh mee",
+      "nameEn": "Penang braised gravy noodles",
+      "altNames": [
+        "滷麵",
+        "lor mee"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "yellow noodles",
+        "rice vermicelli",
+        "five-spice gravy",
+        "egg",
+        "pork slices",
+        "bean sprouts"
+      ],
+      "taste": [
+        "savory",
+        "umami",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Noodles in a thick, five-spice gravy streaked with egg, topped with pork slices, egg and bean sprouts.",
+        "vi": "Noodles in a thick, five-spice gravy streaked with egg, topped with pork slices, egg and bean sprouts."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/penang-lor-mee.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lor mee – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lor_mee"
+        },
+        {
+          "title": "Penang cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Penang_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Hokkien noodle dish from Zhangzhou; Penang's version is lighter than Singapore's. Typically topped with pork."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 1,
+      "halalCommon": false
+    },
+    {
       "id": "teochew-porridge",
       "nameVi": "Teochew muay",
       "nameEn": "Teochew rice porridge with sides",
@@ -6282,6 +6822,77 @@
       "country": "my",
       "spiceLevel": 0,
       "nationwide": true,
+      "halalCommon": false
+    },
+    {
+      "id": "tau-sar-pneah",
+      "nameVi": "Tau sar pneah",
+      "nameEn": "Tambun mung bean biscuit",
+      "altNames": [
+        "豆沙餅",
+        "Tambun biscuit",
+        "淡汶餅"
+      ],
+      "category": "snack",
+      "dishType": "confection",
+      "origins": [
+        {
+          "provinceId": "my-penang",
+          "regionId": "my-northern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-northern"
+      ],
+      "ingredients": [
+        "wheat flour",
+        "mung bean paste",
+        "sugar",
+        "fried shallots",
+        "lard",
+        "salt"
+      ],
+      "taste": [
+        "sweet",
+        "savory",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Flaky Penang pastry filled with sweet-salty mung bean paste and fried shallots; a classic souvenir.",
+        "vi": "Flaky Penang pastry filled with sweet-salty mung bean paste and fried shallots; a classic souvenir."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/tau-sar-pneah.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tambun biscuit – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tambun_biscuit"
+        },
+        {
+          "title": "Malaysian Chinese cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_Chinese_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Penang Hokkien pastry believed to originate in Bukit Tambun; the traditional recipe contains lard."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
       "halalCommon": false
     },
     {
@@ -6710,6 +7321,81 @@
       "country": "my",
       "spiceLevel": 0,
       "nationwide": true
+    },
+    {
+      "id": "ayam-buah-keluak",
+      "nameVi": "Ayam buah keluak",
+      "nameEn": "Chicken with black keluak nuts",
+      "altNames": [
+        "buah keluak"
+      ],
+      "category": "savory",
+      "dishType": "stew",
+      "origins": [
+        {
+          "provinceId": "my-melaka",
+          "regionId": "my-southern",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-southern"
+      ],
+      "ingredients": [
+        "chicken",
+        "buah keluak nuts",
+        "tamarind",
+        "candlenuts",
+        "turmeric",
+        "chilli",
+        "galangal",
+        "belacan",
+        "lemongrass"
+      ],
+      "taste": [
+        "savory",
+        "sour",
+        "spicy",
+        "rich",
+        "bitter"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Chicken braised in tangy tamarind-spice gravy with earthy black keluak nuts, their flesh scooped and restuffed.",
+        "vi": "Chicken braised in tangy tamarind-spice gravy with earthy black keluak nuts, their flesh scooped and restuffed."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/ayam-buah-keluak.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ayam buah keluak – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ayam_buah_keluak"
+        },
+        {
+          "title": "Peranakan cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peranakan_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Peranakan dish; keluak came to Malacca from Java and Sumatra. Chicken version is pork-free but pork ribs are sometimes used."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 2
     },
     {
       "id": "kuih-pie-tee",
@@ -8530,6 +9216,67 @@
       "spiceLevel": 2
     },
     {
+      "id": "mee-sapi",
+      "nameVi": "Mee sapi",
+      "nameEn": "Sarawak beef noodles",
+      "altNames": [],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "provinceId": "my-sarawak",
+          "regionId": "my-borneo",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "my-borneo"
+      ],
+      "ingredients": [
+        "kolo-style noodles",
+        "beef broth",
+        "beef slices",
+        "bean sprouts"
+      ],
+      "taste": [
+        "savory",
+        "umami"
+      ],
+      "dietary": [
+        "contains-beef"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Springy kolo-style noodles served with beef broth, sliced beef and plenty of bean sprouts.",
+        "vi": "Springy kolo-style noodles served with beef broth, sliced beef and plenty of bean sprouts."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/mee-sapi.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sarawakian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sarawakian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Halal beef take on kolo-style noodles."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "halalCommon": true
+    },
+    {
       "id": "tomato-mee",
       "nameVi": "Tomato mee",
       "nameEn": "Sarawak tomato noodles",
@@ -8721,6 +9468,141 @@
       "verification": {
         "status": "seed-unverified",
         "notes": "D183 research: Malay kuih, also popular in Singapore."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "sago-gula-melaka",
+      "nameVi": "Sago gula melaka",
+      "nameEn": "Sago pudding with palm sugar",
+      "altNames": [],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "sago pearls",
+        "gula melaka syrup",
+        "coconut milk"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "chewy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Set pudding of translucent sago pearls drenched in gula melaka syrup and thick coconut milk.",
+        "vi": "Set pudding of translucent sago pearls drenched in gula melaka syrup and thick coconut milk."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/sago-gula-melaka.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sago pudding – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sago_pudding"
+        },
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Malay/Nyonya dessert."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "my",
+      "spiceLevel": 0,
+      "nationwide": true,
+      "halalCommon": true
+    },
+    {
+      "id": "bubur-pulut-hitam",
+      "nameVi": "Bubur pulut hitam",
+      "nameEn": "Black glutinous rice porridge",
+      "altNames": [],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "my-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "my-northern",
+        "my-central",
+        "my-southern",
+        "my-east-coast",
+        "my-borneo"
+      ],
+      "ingredients": [
+        "black glutinous rice",
+        "palm sugar",
+        "pandan",
+        "coconut milk"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "nutty"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Black glutinous rice cooked with palm sugar and pandan, served hot with coconut milk.",
+        "vi": "Black glutinous rice cooked with palm sugar and pandan, served hot with coconut milk."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/bubur-pulut-hitam.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Malaysian cuisine – Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Malay/Nyonya dessert."
       },
       "dataset": "seed",
       "prominence": 3,

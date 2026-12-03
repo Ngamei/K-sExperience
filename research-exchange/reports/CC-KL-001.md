@@ -1,10 +1,10 @@
 # CC-KL-001 — Kuala Lumpur venues (D183)
 
-- Researched: 2026-12-02 · venues in batch: 142
-- Accepted: **135** venues, **190** dish links; pins: exact 32, building 24, street 79
-- Batches: CC-KL-001, CC-KL-002, CC-KL-006
-- Dishes with at least one venue (published, D189): 121/264
-- Waiting for a venue: 143 (research-exchange/briefs/MY-DISHES-AWAITING-PLACES.md)
+- Researched: 2026-12-02 · venues in batch: 153
+- Accepted: **146** venues, **206** dish links; pins: exact 37, building 26, street 83
+- Batches: CC-KL-001, CC-KL-002, CC-KL-006, CC-KL-010
+- Dishes with at least one venue (published, D189): 134/264
+- Waiting for a venue: 130 (research-exchange/briefs/MY-DISHES-AWAITING-PLACES.md)
 
 ## Rejected
 

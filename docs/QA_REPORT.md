@@ -1,5 +1,17 @@
 # QA report
 
+## D192 venue research round 3 (2026-12-03, branch `claude/laughing-babbage-ohmvtv`, `main` @ `1cf087d` merged in)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run data:countries` with `bkk-venues-more-r3` (CC-BKK-010) + `kl-venues-more-r3` (CC-KL-010) | ✅ Bangkok 96 → 107 venues, **98/236** dishes published; KL 135 → 146 venues, **134/264**; no existing venue lost, no pin moved (diffed against the previous build); 12 leads rejected (no pinnable address: corner / alley / junction / not geocoded) |
+| 2 | `npm run intake -- research-exchange/inbox/CC-FOOD-020.json --apply` | ✅ 1 accepted (Heo quay Tây Bắc Mr Nhoi → khâu nhục), warning: street-level pin (house number not mapped). HCMC **145/204** dishes with a place |
+| 3 | `npm run data:validate` | ✅ 50 tests |
+| 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **431** unit/integration · build · e2e **231** + 3 skipped · auth e2e **102** · modules e2e **74** |
+| 5 | `npm run qa` after merging `main` @ `0ea7fe9` (ward check → renumbered D196) and `8c95a60` (0036 promotion) | ✅ exit 0 — **445** unit/integration · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74**; CI green on `1681e94` |
+
+Not run: `npm run db:pull -- --check` (no Supabase public settings in this session).
+
 ## Ward labels for two Pasteur Street taprooms (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
 
 PO asked to check the Bùi Viện taproom location (flagged in the D181 handover). **The pin is right.** Bars CC-BARS-003 (KEX-QA-02, 2026-11-28) replaced the street-segment point rejected in GPT-BARS-001 with OSM node 13541335701. That node is `amenity=bar`, "Pasteur Street Craft Beer", on Đường Đề Thám, Phường Bến Thành (Nominatim reverse, 2026-12-03), about 40 m from Bùi Viện. That matches the official directory entry recorded in CC-BARS-003: "212 Đề Thám, Bến Thành Ward". The node has no house number, and pasteurstreet.com is not reachable from this session, so "212" rests on the directory as recorded.
@@ -62,7 +74,7 @@ Known: a Pilates **package** still needs a booking link (it cannot be booked on 
 | 2 | Same test with the fix | ✅ desktop + mobile; whole `access-control.spec.ts` 20/20 |
 | 3 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **414** unit/integration · build · e2e **231** + 3 skipped · auth e2e **94** · modules e2e **74** |
 
-## D192 / KEX-QA-04 ward check + two pin fixes (2026-12-03, branch `claude/shop-ward-check`, `main` @ `9efca1c` merged in)
+## D196 / KEX-QA-04 ward check + two pin fixes (2026-12-03, branch `claude/shop-ward-check`, `main` @ `9efca1c` merged in)
 
 | Check | Result |
 | --- | --- |

@@ -12,19 +12,19 @@
   "reconciliation": {
     "dishes": 204,
     "bucketSum": 204,
-    "dishesWithVenue": 143,
-    "realVenues": 1049,
+    "dishesWithVenue": 144,
+    "realVenues": 1050,
     "realVenuesOutsideHcmc": 0,
-    "venuesWithAtLeastOneDish": 1049,
-    "publicRealLinks": 1101,
+    "venuesWithAtLeastOneDish": 1050,
+    "publicRealLinks": 1102,
     "candidateLinksExcluded": 0,
     "sampleLinksExcluded": 0,
     "temporarilyUnavailableLinksExcluded": 0,
     "ok": true
   },
   "buckets": {
-    "0": 61,
-    "1-4": 87,
+    "0": 60,
+    "1-4": 88,
     "5+": 56
   },
   "scouting": [
@@ -1199,9 +1199,9 @@
       "dishType": "stew",
       "prominence": 3,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
