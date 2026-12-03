@@ -102,6 +102,15 @@ unknown provinces/categories/types and duplicate ids, warns on unknown vocabular
 link, `status` + `menuEvidence {type, note, url?}` + `lastVerified` for `verified-available`. Enforced by
 `tests/integration/data-integrity.test.ts` and by DB constraints/trigger in `supabase/migrations/0001_init.sql`.
 
+## NAPAS bank list for VietQR (D199)
+`src/lib/payments/banks.ts` — the banks a studio can pick for its payout account (6-digit NAPAS BIN, short name, full
+name). **Source:** the VietQR bank list bundled in the open-source vietqr-node library,
+https://github.com/vietqr/vietqr-node/blob/main/lib/banks.json (read 03/12/2026; licence: the repository's own; only
+entries with `transferSupported = 1`, e-wallets left out — 44 banks). The live list https://api.vietqr.io/v2/banks was
+not reachable from the build environment; re-check against it when allowed. **Status:** reference data, not venue data;
+a wrong BIN only makes a QR unscannable (the database checks the 6-digit format). Owners type their own account
+number and name; K's verifies nothing yet (`verified_by_ks`, a later staff check).
+
 ## 28 Nov 2026 · Research handoff reconciliation
 
 | Batch | Evidence and disposition |

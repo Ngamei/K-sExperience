@@ -37,6 +37,7 @@ Legend: ✅ Implemented & verified · 🟡 Implemented but unverified · 🟠 Pa
 | Photos for every business type (D195): editor banner "Change photo", shared gallery (≤6, cover, reorder, remove), public cover + gallery after Publish, Admin remove-update covers photos | ✅ | `tests/unit/partner-photos.test.ts`; `e2e-auth/partner-portal.spec.ts` "Photos for every business type (D195)" desktop + mobile |
 | Booking requests + pay at the studio (D189): customer sheet on the Pilates week grid, My bookings, studio Bookings tab, settings, attendance → Passport | 🟡 | `test:db` 54 `B:` checks (RLS, every transition, capacity, cutoff/horizon, sample rule, expiry, stamp); unit `booking-slots`; auth e2e `bookings.spec.ts` confirm + suggest paths (desktop + mobile) against the mock. Not yet verified on the live Supabase project; email/Zalo alerts need PO |
 | Customers book on K's counts as the booking method (D198): publish without an outside link, booking auto-on | 🟡 | `test:db` 6 `K:` checks; unit `offerMissing` D198 case; auth e2e "D198" (publish → Bookings tab request mode → booking sheet), desktop + mobile; awaiting PO check on staging |
+| Prepaid bookings + first-visit offer (D199): payout account, deposit / full, VietQR to the studio, I've paid, Received, expiry + late payment, first-visit card + editor | ✅ | test:db `P2:` (58) + unit `booking-payment.test.ts` + e2e-auth `booking-prepay.spec.ts` (desktop + mobile) |
 
 ## Data
 | Item | Status | Detail |
