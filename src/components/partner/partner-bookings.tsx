@@ -1,6 +1,6 @@
 "use client";
 /**
- * D189 · B2 "Đặt chỗ / Bookings" tab of a branch in the Partner Portal (owners + managers; RLS + 0032 functions are
+ * D189 · B2 "Đặt chỗ / Bookings" tab of a branch in the Partner Portal (owners + managers; RLS + 0035 functions are
  * the boundary). New requests → Confirm / Suggest another time (the next free class times, or any other time) /
  * Decline, each with an optional message; today + upcoming → Attended / No-show; per-class booking settings.
  * Notifications are in-app only (the count badge on the tab); email / Zalo needs a provider and PO approval.

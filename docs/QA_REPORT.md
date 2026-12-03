@@ -1,6 +1,6 @@
 # QA report
 
-## Booking requests + pay at the studio — D189, migration 0032 (2026-12-03, branch `claude/booking-request` from `main` @ `8bf6ac7`)
+## Booking requests + pay at the studio — D189, migration 0035 (2026-12-03, branch `claude/booking-request` from `main` @ `8bf6ac7`)
 
 | # | Check | Result |
 | --- | --- | --- |

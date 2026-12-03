@@ -1,5 +1,5 @@
 /**
- * D189 — booking requests + pay at the studio, end to end against the mock (mock-supabase.mjs emulates the 0032 rules;
+ * D189 — booking requests + pay at the studio, end to end against the mock (mock-supabase.mjs emulates the 0035 rules;
  * the real RLS + transition functions are tested in PostgreSQL by `npm run test:db`). Uses K's test business
  * sample-pilates-studio (D187): its test owner turns booking on; K's staff (who may book a sample) is the customer.
  */

@@ -1,4 +1,4 @@
--- 0032 · Booking requests + pay at the studio (D189, build-order step 1; mockups B1 customer / B2 owner).
+-- 0035 · Booking requests + pay at the studio (D189, build-order step 1; mockups B1 customer / B2 owner).
 --
 -- Generic model: an establishment + one of its *published* offers (partner_publications.content->offers). Only the
 -- Pilates page is wired in the app for now; any business type with weekly slots can reuse it.

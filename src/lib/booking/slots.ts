@@ -1,7 +1,7 @@
 /**
  * D189 · booking date helpers. Studios publish weekly class times ("tue-18:00", D184); a customer books one dated
  * occurrence in the coming 2 weeks. Times are HCMC local (UTC+7, no daylight saving), whatever the device's zone.
- * The database re-checks everything (migration 0032: class time, cutoff, 15-day horizon, capacity).
+ * The database re-checks everything (migration 0035: class time, cutoff, 15-day horizon, capacity).
  */
 import { DAYS, SLOT_RE, type Day } from "@/lib/partner/content";
 

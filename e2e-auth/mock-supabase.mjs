@@ -186,7 +186,7 @@ createServer(async (req, res) => {
     }
     return send(res, 403, { code: "42501", message: "permission denied" }); // no delete
   }
-  // ---- 0032 D189: booking requests. Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -----
+  // ---- 0035 D189: booking requests. Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -----
   // Test hook: make a signed-up user the test owner of sample-pilates-studio with a published class (every day 07:00 + 18:00).
   if (p === "/__seed-booking-studio") {
     const u = db.users.find((x) => x.email === url.searchParams.get("email"));

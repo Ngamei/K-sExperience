@@ -1,6 +1,6 @@
 "use client";
 /**
- * D189 · booking requests (migration 0032). Every change is a SECURITY DEFINER RPC with an explicit transition check;
+ * D189 · booking requests (migration 0035). Every change is a SECURITY DEFINER RPC with an explicit transition check;
  * the database decides (class time, cutoff, capacity, sample rule). The client only explains.
  */
 import type { SupabaseClient } from "@supabase/supabase-js";

@@ -1140,7 +1140,7 @@ insert into results select 'X: the test owner reads their sample and nothing els
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
 insert into results select 'X: another signed-in user cannot read it', count(*) = 0 from restaurants where id like 'sample-%';
 reset role;
--- 0032 D189: booking requests + pay at the studio -----------------------------------------------------------
+-- 0035 D189: booking requests + pay at the studio -----------------------------------------------------------
 reset role;
 insert into auth.users (id, email, email_confirmed_at) values
   ('00000000-0000-0000-0000-000000000201', 'studio@example.com', now()), ('00000000-0000-0000-0000-000000000202', 'custa@example.com', now()),
@@ -1343,7 +1343,7 @@ reset role;
 insert into results select 'B: API functions never take a uuid; internal helpers are not callable',
   not has_function_privilege('authenticated', 'booking_expire()', 'execute') and not has_function_privilege('authenticated', 'booking_published_offer(text, text)', 'execute')
   and not has_function_privilege('anon', 'my_bookings()', 'execute');
--- end 0032 ------------------------------------------------------------------------------------------------
+-- end 0035 ------------------------------------------------------------------------------------------------
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;
