@@ -7,7 +7,7 @@
 | 1 | `npm run test:db` | ✅ ALL DB TESTS PASSED; 6 new `X:` checks (8 labelled samples; anon reads none; request route refuses samples; staff invite; the tester reads only their own sample after accepting; another user reads none) + parity (real establishments only; 8 test businesses) |
 | 2 | `e2e-auth/partner-portal.spec.ts` "K's test business (D187)" | ✅ desktop + mobile: Admin invites to `sample-pilates-studio` → Accept lands on `/partner/sample/` with the [SAMPLE] warning → Pilates editor → publish → the private page shows the trial |
 | 3 | `npm run qa` (branch up to date with `main` @ `56a8d72`) | ✅ exit 0 — typecheck · lint · **408** unit/integration · build · e2e **229** + 3 skipped · auth e2e **90** · modules e2e **74** |
-| 4 | `npm run qa` after merging `main` @ `2e56d07` (passport hold fix) | pending |
+| 4 | `npm run qa` after merging `main` @ `2e56d07` (passport hold fix) | ✅ exit 0 — **408** unit/integration · e2e **231** + 3 skipped · auth e2e **90** · modules e2e **74**; CI green on `a1fecb3` |
 
 ## Passport stamp: a full hold is honoured when the page is busy (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
 
