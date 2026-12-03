@@ -376,7 +376,7 @@ banh-xeo-gion-gion-438-8-le-hong-phong,food,Bánh xèo Giòn Giòn,"438/8 Lê H�
 pho-xuan-mai-63-nguyen-thi-nho,food,Phở Xuân Mai,"63 Nguyễn Thị Nhỏ, Quận 6, TP. Hồ Chí Minh",Phường Bình Tây,106.650551,10.75255,exact,eatery,1,2026-11-28
 com-tam-mai-129-doan-van-bo,food,Cơm tấm Mai,"129 Đoàn Văn Bơ, Quận 4, TP. Hồ Chí Minh",Phường Khánh Hội,106.709392,10.759966,street,eatery,1,2026-11-28
 quan-an-hue-3-met-21-4-le-hoang-phai,food,Quán Ăn Huế 3 Mẹt,"21/4 Lê Hoàng Phái, Gò Vấp, TP. Hồ Chí Minh",Phường Gò Vấp,106.675354,10.841008,street,eatery,2,2026-11-28
-bun-oc-thanh-hai-14-12-ky-dong,food,Bún ốc Thanh Hải,"14/12 Kỳ Đồng, Quận 3, TP. Hồ Chí Minh",Phường Nhiêu Lộc,106.682823,10.783991,street,eatery,1,2026-11-28
+bun-oc-thanh-hai-14-12-ky-dong,food,Bún ốc Thanh Hải,"14/12 Kỳ Đồng, Quận 3, TP. Hồ Chí Minh",Phường Nhiêu Lộc,106.682823,10.783991,street,eatery,2,2026-11-28
 bun-oc-suon-co-sau-457-hai-ba-trung,food,Bún ốc sườn cô Sáu,"457 Hai Bà Trưng, Quận 3, TP. Hồ Chí Minh",Phường Xuân Hòa,106.695405,10.785137,street,eatery,1,2026-11-28
 bun-oc-song-anh-100-nguyen-van-dau,food,Bún Ốc Song Anh,"100 Nguyễn Văn Đậu, Bình Thạnh, TP. Hồ Chí Minh",Phường Bình Lợi Trung,106.693094,10.812343,street,eatery,1,2026-11-28
 bun-rieu-nha-63b-tran-quoc-thao,food,Bún Riêu Nhà,"63B Trần Quốc Thảo, Quận 3, TP. Hồ Chí Minh",Phường Xuân Hòa,106.691247,10.778662,street,eatery,1,2026-11-28
@@ -648,6 +648,17 @@ quan-com-chay-khai-tam-98-thich-quang-duc,food,Quán Cơm Chay Khai Tâm,"98 Th�
 com-chay-tay-tang-151-thich-quang-duc,food,Cơm chay Tây Tạng,"151 Thích Quảng Đức, TP. Hồ Chí Minh",Phường Đức Nhuận,106.682952,10.804816,street,eatery,1,2026-12-01
 quan-chay-bo-de-200-thich-quang-duc,food,Quán Chay Bồ Đề,"200 Thích Quảng Đức, TP. Hồ Chí Minh",Phường Đức Nhuận,106.682952,10.804816,street,eatery,1,2026-12-01
 so-nguyen-chay-bun-rieu-chay-com-tam-chay-1024-1c-tinh-lo-10,food,Sở Nguyện Chay - Bún Riêu Chay & Cơm Tấm Chay,"1024/1C Tỉnh Lộ 10, Bình Tân, TP. Hồ Chí Minh",Phường An Lạc,106.608086,10.758037,street,eatery,2,2026-12-01
+xoi-ngu-sac-co-ba-27-138-dien-bien-phu,food,Xôi Ngũ Sắc Cô Ba,"27/138 Điện Biên Phủ, Bình Thạnh, TP. Hồ Chí Minh",Phường Gia Định,106.703013,10.796012,street,street-stall,1,2026-12-03
+dota-food-ram-banh-muot-ha-tinh-128-30-huynh-tan-phat,food,DoTa Food - Ram & Bánh Mướt Hà Tĩnh,"128/30 Huỳnh Tấn Phát, Quận 7, TP. Hồ Chí Minh",Phường Tân Thuận,106.73004,10.740434,street,eatery,1,2026-12-03
+ca-phe-vot-phan-dinh-phung-330-2-phan-dinh-phung,food,Cà phê Vợt (Phan Đình Phùng),"330/2 Phan Đình Phùng, Phú Nhuận, TP. Hồ Chí Minh",Phường Phú Nhuận,106.68297,10.795009,street,cafe-dessert,1,2026-12-03
+cong-caphe-ly-tu-trong,food,Cộng Cà Phê (Lý Tự Trọng),"26 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh",Phường Sài Gòn,106.701136,10.778196,exact,cafe-dessert,2,2026-12-03
+cong-ca-phe-hai-ba-trung-274-hai-ba-trung,food,Cộng Cà Phê (Hai Bà Trưng),"274 Hai Bà Trưng, Quận 1, TP. Hồ Chí Minh",Phường Xuân Hòa,106.690777,10.788868,exact,cafe-dessert,2,2026-12-03
+ca-phe-muoi-chu-long-nguyen-hue-66-nguyen-hue,food,Cà Phê Muối Chú Long – Nguyễn Huệ,"66 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh",Phường Sài Gòn,106.704078,10.773461,street,cafe-dessert,1,2026-12-03
+bo-to-quan-moc-cu-xa-bac-hai-o-1-truong-son,food,Bò Tơ Quán Mộc (Cư xá Bắc Hải),"O/1 Trường Sơn, Quận 10, TP. Hồ Chí Minh",Phường Hòa Hưng,106.662709,10.781404,exact,restaurant,1,2026-12-03
+quan-nhau-63-93-tran-khac-chan,food,Quán nhậu 63,"93 Trần Khắc Chân, Phú Nhuận, TP. Hồ Chí Minh",Phường Cầu Kiệu,106.679664,10.797908,street,eatery,1,2026-12-03
+luon-xu-nghe-37-282-ly-thuong-kiet,food,Lươn Xứ Nghệ 37,"282 Lý Thường Kiệt, Quận 10, TP. Hồ Chí Minh",Phường Diên Hồng,106.659124,10.767116,street,eatery,1,2026-12-03
+com-bac-lang-cua-dong-18a-hem-18a-nguyen-thi-minh-khai,food,Cơm Bắc Làng Cua Đồng,"18A Hẻm 18A Nguyễn Thị Minh Khai, Quận 1, TP. Hồ Chí Minh",Phường Sài Gòn,106.700253,10.786415,street,eatery,1,2026-12-03
+khe-viet-restaurant-15-nguyen-thi-dieu,food,Khế Việt Restaurant,"15 Nguyễn Thị Diệu, Quận 3, TP. Hồ Chí Minh",Phường Xuân Hòa,106.689483,10.776731,exact,restaurant,1,2026-12-03
 pho-nam-dinh-xua-28-duong-so-1,food,Phở Nam Định Xưa,"28 Đường Số 1, Quận 7, TP. Hồ Chí Minh",Phường Tân Thuận,106.725819,10.741421,exact,eatery,1,2026-11-30
 pho-bo-nam-dinh-banh-mi-262a-man-thien,food,Phở Bò Nam Định & Bánh Mì,"262A Man Thiện, Thủ Đức, TP. Hồ Chí Minh",Phường Tăng Nhơn Phú,106.78829,10.852837,street,eatery,1,2026-11-30
 pho-bo-nam-dinh-nguyen-kiem-371-10-nguyen-kiem,food,Phở Bò Nam Định - Nguyễn Kiệm,"371/10 Nguyễn Kiệm, Gò Vấp, TP. Hồ Chí Minh",Phường Hạnh Thông,106.678803,10.820244,street,eatery,1,2026-11-30
@@ -1006,7 +1017,6 @@ bun-ca-cay-hai-phong-h38-d-so-1,food,Bún Cá Cay Hải Phòng,"H38 Đ. Số 1, 
 canh-ca-quynh-coi-quan-an-co-diu-82-duong-so-79,food,Canh cá Quỳnh Côi - Quán ăn Cô Dịu,"82 Đường số 79, TP. Hồ Chí Minh",TP. Hồ Chí Minh,106.7093063,10.7402492,exact,eatery,1,2026-11-28
 dac-san-de-nui-35a-ninh-binh-39-d-dang-thuy-tram,food,Đặc Sản Dê Núi 35A Ninh Bình,"39 Đ. Đặng Thuỳ Trâm, TP. Hồ Chí Minh",TP. Hồ Chí Minh,106.7030268,10.8269237,exact,restaurant,1,2026-11-28
 de-nui-ninh-binh-1115-huynh-van-luy,food,Dê Núi Ninh Bình,"1115 Huỳnh Văn Lũy, TP. Hồ Chí Minh",TP. Hồ Chí Minh,106.6812189,11.0327624,exact,restaurant,1,2026-11-28
-cong-caphe-ly-tu-trong,food,Cộng Cà Phê (Lý Tự Trọng),"26 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh",Phường Sài Gòn,106.701026,10.778168,exact,cafe-dessert,1,2026-11-27
 okkio-caffe-le-loi,food,Okkio Caffe (Lê Lợi),"122 Lê Lợi, Quận 1, TP. Hồ Chí Minh",Phường Bến Thành,106.698948,10.772524,exact,cafe-dessert,2,2026-11-27
 goc-ha-noi-nguyen-van-thu,food,Góc Hà Nội,"102 Nguyễn Văn Thủ, Quận 1, TP. Hồ Chí Minh",Phường Tân Định,106.701032,10.792089,street,cafe-dessert,1,2026-11-27
 tra-viet-hai-trieu,food,Trà Việt — Tea Experience & Boutique,"19 Hải Triều, Quận 1, TP. Hồ Chí Minh",Phường Sài Gòn,106.704876,10.771668,street,cafe-dessert,1,2026-11-27

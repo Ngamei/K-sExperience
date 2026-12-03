@@ -151,6 +151,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | BOOK-01 | P1 | CC | **Booking requests + pay at the studio** (D189, migration 0035, WS1): per-class settings, customer sheet on the Pilates week grid, My bookings (`/bookings/`), studio Bookings tab with badge, attendance → Passport stamp | `test:db` (54 B: checks) + unit (`booking-slots`) + auth e2e `bookings.spec.ts` (3 × desktop + mobile) | 🟡 PR open |
 | BOOK-02 | P2 | PO→CC | Booking notifications by email / Zalo (provider = paid/outside service, rule 8); "prepay after 2 no-shows" reminder | PO decision | ⛔ needs PO |
 | PARTNER-17 | P1 | CC | **Q&A with pre-answered questions** (D191, migration 0034): suggested questions per business type + up to 8 own, answer / reorder / remove in the editor, public "Hỏi đáp" accordion (answered only) | `test:db` (6 Q: checks) + unit (6) + auth e2e (desktop + mobile) | 🟡 PR open |
+| PARTNER-19 | P1 | CC | **Photos for every business type** (D195, PO 03/12/2026 "how can I change this pic"): clickable banner "Change photo / Đổi ảnh", shared gallery (≤6, cover, reorder, remove), public cover + gallery after Publish. Follow-up: clean-up of unused files in `partner-media` | PR open |
 | PARTNER-18 | P3 | PO→CC | Q&A later: customers ask new questions / chat (moderated `partner_questions`); translation of owner answers (needs PO: external service) | PO decision | ⬜ |
 | PARTNER-13 | P3 | PO→CC | Nail extras not in D107: first-visit offer, owner-stated salon facts, K's nail services catalogue (gel, extensions, nail art) | PO decision | ⬜ |
 | S4-MEM-03 | P0 | CC → PO | Plus is the default plan during development (D88); switch to Free at end of development (`DEFAULT_MEMBER_TIER` + `membership_settings.default_tier`) | unit + DB tests | ✅ default Plus · ⬜ PO switches to Free before launch |
@@ -252,3 +253,14 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | S6-05 | CC + GPT | Photos: reviewed replacement import for Thịt kho trứng and Bánh flan; Ốc Sài Gòn photo; lunch-shortlist dishes first | ⬜ needs the reviewed photo package in `research-exchange/inbox/` |
 | S6-06 | CC | Shopping status: hub feed (`coming-soon`) and app (open) derived from one release state | ✅ `releaseState()` in the registry feeds Settings badges and `/hub/snapshot.json` (schema /2): Shopping, Coffee, Spa, Bars, Nail & beauty, Sport → `pilot`, Food → `live` (D116) |
 | S6-07 | CX | Hosted account + Partner checks (S5-B3/B4) before widening access | ⬜ needs QA environment (S5-B1) |
+
+## Dishes with places (D192, PO 2026-12-03)
+
+| ID | Owner | Item | Status |
+| --- | --- | --- | --- |
+| DP-01 | CC | Thailand / Malaysia publish a dish only with a sourced venue; full catalogue kept in source | ✅ build + test |
+| DP-02 | CC + R | Research rounds for dishes without a place (Bangkok, KL, HCMC) | 🟡 rounds 1–2 imported: Bangkok 80/236, KL 121/264, HCMC 144/204; ~140 Thai/Malay dishes not searched yet (search budget per turn) → round 3 |
+| DP-03 | CC | Vietnam: hide dishes without an HCMC place (needs a `published` flag in the database for Supabase mode) | ⬜ follow-up |
+| DP-04 | CC | Thai catalogue duplicate `tod-man-pla` / `thot-man-pla` → one dish | ⬜ |
+| DP-05 | PO | Allow food sites (Time Out, Wongnai, Burpple, Malay Mail, Michelin, SAYS) in the environment network so researchers read pages, not excerpts | ⬜ PO setting |
+

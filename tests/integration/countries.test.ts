@@ -40,8 +40,20 @@ for (const c of COUNTRIES) {
       expect(provinceIds.has(c.capital)).toBe(true);
     });
 
+    it("D189: a dish is in the app only together with a sourced venue + link; the rest wait in the researched catalogue", () => {
+      const full = DishCatalogueSchema.parse(read(`data/source/countries/${c.cc}-catalogue.json`));
+      expect(full.dishes.length).toBeGreaterThanOrEqual(50);
+      const linked = new Set(links.filter((l: { isSample?: boolean }) => !l.isSample).map((l: { dishId: string }) => l.dishId));
+      for (const d of cat.dishes) expect(linked.has(d.id), `${d.id} is published without a venue`).toBe(true);
+      for (const id of linked) expect(cat.dishes.some((d: { id: string }) => d.id === id), `${id} has a venue but is not published`).toBe(true);
+      // nothing is lost: published + waiting = the researched catalogue
+      const fullIds = new Set(full.dishes.map((d: { id: string }) => d.id));
+      for (const d of cat.dishes) expect(fullIds.has(d.id)).toBe(true);
+      expect(full.dishes.filter((d: { id: string }) => !linked.has(d.id)).length + cat.dishes.length).toBe(full.dishes.length);
+    });
+
     it("dishes: valid, sourced, origins point at real provinces of the right region; nationwide = every region", () => {
-      expect(cat.dishes.length).toBeGreaterThanOrEqual(50);
+      expect(cat.dishes.length).toBeGreaterThan(0);
       expect(cat.metadata.recordCount).toBe(cat.dishes.length);
       for (const d of cat.dishes) {
         expect(d.country, d.id).toBe(c.cc);

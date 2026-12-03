@@ -8,15 +8,14 @@
  * The per-row checks are offerMissing(), the same rule the database applies at publish (partner_page_missing, 0030).
  */
 import { useRef, useState } from "react";
-import { ChevronDown, ChevronUp, ImagePlus, Plus, Trash2, X } from "lucide-react";
-import { getSupabase } from "@/lib/supabase/client";
+import { ChevronDown, ChevronUp, ImagePlus, Plus, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { uploadPartnerPhoto } from "@/lib/partner/api";
 import { DAYS, offerMissing, PILATES_EQUIPMENT, PILATES_FORMATS, STUDIO_FACT_OPTIONS, VIDEO_URL_RE, type BaseListing, type Day, type PartnerContent, type PartnerOffer, type StudioFactList } from "@/lib/partner/content";
 import { fill } from "@/lib/i18n/partner-dict";
 import { cn } from "@/lib/utils";
-import { errorText, field, usePartnerStrings } from "./partner-common";
+import { field, usePartnerStrings } from "./partner-common";
 import { PartnerPhoto } from "./partner-photo";
+import { PhotoGallery, usePhotoUpload } from "./photo-gallery";
 
 const small = "text-[11px] uppercase tracking-[0.08em] text-muted";
 const DAY_SHORT: Record<Day, string> = { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" };
@@ -98,50 +97,11 @@ export function PilatesStudioSection({ id, c, set }: { id: string; c: PartnerCon
       </div>
       <div><label className={small} htmlFor="pe-bring">{s.bring}</label>
         <input id="pe-bring" className={field + " mt-1"} value={st.bring ?? ""} maxLength={200} onChange={(e) => setStudio({ bring: e.target.value || undefined })} data-testid="pe-bring" /></div>
-      <PhotoGallery id={id} photos={c.photos ?? []} onChange={(p) => set("photos", p.length ? p : undefined)} />
+      <PhotoGallery id={id} photos={c.photos ?? []} onChange={(p) => set("photos", p.length ? p : undefined)} prefix="pilates"
+        labels={{ title: s.photos, hint: s.photosHint, add: s.addPhoto, remove: s.removePhoto, uploading: s.uploading }} />
       <VideoLinks videos={c.videos ?? []} onChange={(v) => set("videos", v.length ? v : undefined)} />
       <p className="sr-only">{ps.fromBusiness}</p>
     </section>
-  );
-}
-
-function useUpload(id: string) {
-  const ps = usePartnerStrings();
-  const [busy, setBusy] = useState(false);
-  const [err, setErr] = useState("");
-  const upload = async (file: File | undefined): Promise<string | null> => {
-    if (!file) return null;
-    setBusy(true); setErr("");
-    try { return await uploadPartnerPhoto(getSupabase()!, id, file); } catch (e) { setErr(errorText(ps, e)); return null; } finally { setBusy(false); }
-  };
-  return { busy, err, upload };
-}
-
-function PhotoGallery({ id, photos, onChange }: { id: string; photos: string[]; onChange: (p: string[]) => void }) {
-  const s = usePartnerStrings().pilates;
-  const input = useRef<HTMLInputElement>(null);
-  const { busy, err, upload } = useUpload(id);
-  return (
-    <div data-testid="pilates-photos">
-      <p className={small}>{s.photos} · {photos.length} / 6</p>
-      <div className="mt-1 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4">
-        {photos.map((p, i) => (
-          <div key={p} className="relative" data-testid="pilates-photo">
-            <PartnerPhoto path={p} alt={`${s.photos} ${i + 1}`} className="h-24 w-full" fallbackLabel={`${s.photos} ${i + 1}`} />
-            <button type="button" className="absolute right-1.5 top-1.5 inline-flex size-7 items-center justify-center rounded-full bg-paper/95 shadow" aria-label={`${s.removePhoto} ${i + 1}`} onClick={() => onChange(photos.filter((x) => x !== p))} data-testid="pilates-photo-remove"><X className="size-4" /></button>
-          </div>
-        ))}
-        {photos.length < 6 && (
-          <button type="button" className="flex h-24 flex-col items-center justify-center gap-1 rounded-2xl border-2 border-dashed border-forest/30 text-sm text-forest disabled:opacity-60" onClick={() => input.current?.click()} disabled={busy} data-testid="pilates-photo-add">
-            <ImagePlus className="size-5" aria-hidden />{busy ? s.uploading : s.addPhoto}
-          </button>
-        )}
-      </div>
-      <input ref={input} type="file" accept="image/jpeg,image/png,image/webp" className="sr-only" tabIndex={-1} aria-hidden data-testid="pilates-photo-input"
-        onChange={async (e) => { const f = e.target.files?.[0]; e.target.value = ""; const p = await upload(f); if (p) onChange([...photos, p].slice(0, 6)); }} />
-      <p className="mt-1 text-xs text-muted">{s.photosHint}</p>
-      {err && <p className="mt-1 text-xs text-[#8a3f26]" role="alert" data-testid="pilates-photo-error">{err}</p>}
-    </div>
   );
 }
 
@@ -264,7 +224,7 @@ function ClassFields({ id, o, i, offers, studioEquipment, update }: { id: string
   const equipmentOpts = [...new Set([...(studioEquipment?.length ? studioEquipment : PILATES_EQUIPMENT), ...(o.equipment ? [o.equipment] : [])])];
   const lengths = [...new Set([45, 50, 55, 60, 75, 90, ...(o.duration_min ? [o.duration_min] : [])])].sort((a, b) => a - b);
   const photo = useRef<HTMLInputElement>(null);
-  const { busy, err, upload } = useUpload(id);
+  const { busy, err, upload } = usePhotoUpload(id);
   return (
     <div className="space-y-4">
       <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-6">
