@@ -111,6 +111,19 @@ def address_pin(addr):
             if not re.fullmatch(r"(Soi|Lorong|Jalan)\s*\d+[A-Z]?", street, re.I):
                 variants.append(f"{street}, {CITY[1]}")
             break
+    # Bangkok spellings: sources write "Sukhumvit Soi 55" / "Nakhon Chaisi Rd" where OpenStreetMap has "Soi Sukhumvit 55" /
+    # "Nakhon Chai Si Road". Try those forms too (still street-level unless OSM has the house; never a district centre).
+    extra = []
+    for q in list(variants):
+        q2 = re.sub(r"\b([A-Z][\w]+) Soi (\d+\w*)", r"Soi \1 \2", q)
+        q2 = re.sub(r"\bRd\b", "Road", q2)
+        q2 = re.sub(r"\bSt\b", "Street", q2)
+        if q2 != q:
+            extra.append(q2)
+        m = re.search(r"\b(Soi [A-Z][\w]+ \d+\w*|[A-Z][\w]+ (?:Road|Rd))\b", q2)
+        if m:
+            extra.append(f"{re.sub(r'Rd$', 'Road', m.group(1))}, {CITY[1]}")
+    variants += extra
     for q in dict.fromkeys(variants):
         for r in nominatim(q):
             pt = [r["lon"], r["lat"]]
@@ -118,6 +131,16 @@ def address_pin(addr):
                 continue
             exactish = r["addresstype"] in ("building", "house", "amenity", "shop") or r["class"] in ("building", "amenity", "shop") or r["type"] == "house"
             return pt, ("building" if exactish and q == variants[0] else "street"), r["osm"]
+    # A unit inside a named mall / market / complex ("Lot 420, Level 4, Suria KLCC"): the building itself, labelled
+    # "building" (the building that contains the venue, not the venue). Only a named place OSM knows as a building,
+    # shop/mall, market or amenity counts.
+    for part in re.split(r",|\(|\)", short):
+        part = part.strip()
+        if re.search(r"\b(KLCC|Village|Mall|Plaza|Complex|Market|Sentral|Square|Centre|Center|Place|Kompleks|Medan|Pasar)\b", part, re.I) and not re.match(r"^(Lot|Level|Unit|No\.?|G-|\d)", part, re.I):
+            for r in nominatim(f"{part}, {CITY[1]}"):
+                pt = [r["lon"], r["lat"]]
+                if in_city(pt) and (r["class"] in ("building", "shop", "amenity", "tourism", "leisure") or r["addresstype"] in ("building", "amenity", "shop")):
+                    return pt, "building", r["osm"]
     return None, None, None
 
 

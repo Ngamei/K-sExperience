@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "note": "D183 — dish ↔ venue links for Kuala Lumpur (batches CC-KL-001)."
+    "note": "D183 — dish ↔ venue links for Kuala Lumpur (batches CC-KL-001, CC-KL-002, CC-KL-006)."
   },
   "links": [
     {
@@ -52,6 +52,18 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "sambal-sotong",
+      "restaurantId": "kl-nasi-lemak-tanglin",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: 'One of my breakfast companions chose the Sambal Sotong (spicy cuttlefish) to go with her nasi lemak' (HungryOnion thread on Nasi Lemak Tanglin). Existing venue reused.",
+        "url": "https://www.hungryonion.org/t/kuala-lumpur-malaysia-nasi-lemak-tanglin/14980"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "nasi-lemak",
       "restaurantId": "kl-nasi-lemak-wanjo",
       "status": "source-listed",
@@ -76,6 +88,18 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "nasi-lemak",
+      "restaurantId": "kl-madam-kwan-s-suria-klcc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Time Out: its nasi lemak and nasi bojari are its best-known dishes",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/madam-kwans-klcc"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "roti-canai",
       "restaurantId": "kl-valentine-roti",
       "status": "source-listed",
@@ -84,6 +108,18 @@
         "type": "published-source",
         "note": "Featured in roti canai round-ups ('8 Places To Get The Fluffiest... Roti Canai In KL'); Time Out lists it at 1 Jalan Semarak",
         "url": "https://shopee.com.my/blog/best-roti-canai-kl/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "roti-tisu",
+      "restaurantId": "kl-valentine-roti",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Newswav '7 best roti tisu in KL that locals love' lists Valentine Roti (1 Jalan Sultan Yahya Petra, formerly Jalan Semarak, Kampung Datuk Keramat).",
+        "url": "https://newswav.com/article/7-best-roti-tisu-in-kl-that-locals-love-A2304_Z9fCdr"
       },
       "lastVerified": "2026-12-02"
     },
@@ -196,6 +232,18 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "teh-o",
+      "restaurantId": "kl-restoran-kudu-bin-abdul-nasi-kandar-kudu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: TRX 'A Journey with Tea in Kuala Lumpur': 'Kudu also does an excellent Teh O Ais Limau (ice lime tea) using the same Ceylonese tea paired with halved calamansi'. Excerpt gives no address; matched to existing Kudu venue by name.",
+        "url": "https://city.trx.my/journey-tea-kuala-lumpur"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "nasi-kandar",
       "restaurantId": "kl-nasi-kandar-ibramsha",
       "status": "source-listed",
@@ -232,6 +280,42 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "chicken-chop",
+      "restaurantId": "kl-yut-kee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Hainanese kopitiam since 1928; reviewers call the Hainanese chicken chop the signature: breaded chicken thigh deep-fried golden, served with fried potatoes, carrots, peas and onions in a savoury gravy.",
+        "url": "https://www.freemalaysiatoday.com/category/leisure/2020/09/16/yut-kee-serving-traditional-hainanese-food-since-1928"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "roti-babi",
+      "restaurantId": "kl-yut-kee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Roti babi, fried bread filled with minced pork and onion, eaten with Worcestershire sauce; named as one of Yut Kee's best-known dishes.",
+        "url": "https://www.freemalaysiatoday.com/category/leisure/2020/09/16/yut-kee-serving-traditional-hainanese-food-since-1928"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "mee-hailam",
+      "restaurantId": "kl-yut-kee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Hailam mee (Hainanese noodles) with pork, squid, fishcake and vegetables, named among Yut Kee's signature dishes in a review titled '...Hainan Coffeeshop with Pork Chop and Hailam Mee'.",
+        "url": "https://2bearbear.com/?p=35928"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "kopi",
       "restaurantId": "kl-ho-kow-hainam-kopitiam",
       "status": "source-listed",
@@ -264,6 +348,18 @@
         "type": "published-source",
         "note": "Seth Lui: 'Must-try nasi lemak, kaya toast & dim sum in Chinatown'",
         "url": "https://sethlui.com/ho-kow-hainan-kopitiam-malaysia/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kopi-o",
+      "restaurantId": "kl-ho-kow-hainam-kopitiam",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Tony Johor Kaki (April 2022) — 'Both of us had kopi O to taste what Ho Kow's Nanyang coffee is like. It was full bodied, robust, quite bitter, a little acidic'. Existing venue reused.",
+        "url": "https://johorkaki.blogspot.com/2022/04/ho-kow-nostalgic-hainam-kopitiam-kl.html"
       },
       "lastVerified": "2026-12-02"
     },
@@ -376,6 +472,42 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "tomato-mee",
+      "restaurantId": "kl-restoran-dapur-sarawak",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (2018) describes the crispy tomato noodles at Dapur Sarawak, a dish much-loved in Kuching, with a gravy that is slightly acidic rather than one-dimensionally sweet.",
+        "url": "https://www.malaymail.com/news/eat/drink/2018/06/25/the-authentic-flavours-of-sarawak/1645158"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "nasi-aruk",
+      "restaurantId": "kl-restoran-dapur-sarawak",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Customer favourites listed for the restaurant include Nasi Aruk Dabai and Nasi Aruk Cornbeef (UtusanTV feature, Dec 2020; read via search excerpt).",
+        "url": "https://utusantv.com/2020/12/27/aneka-juadah-asli-dari-bumi-kenyalang-di-restoran-dapur-sarawak/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "belacan-bihun",
+      "restaurantId": "kl-restoran-dapur-sarawak",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mihun Belacan is listed among dishes customers often request, alongside Mee Jawa and Mi Kolok Goreng (UtusanTV feature, Dec 2020; read via search excerpt).",
+        "url": "https://utusantv.com/2020/12/27/aneka-juadah-asli-dari-bumi-kenyalang-di-restoran-dapur-sarawak/"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "sarawak-laksa",
       "restaurantId": "kl-kedey-kamek-sunway-putra-mall",
       "status": "source-listed",
@@ -384,6 +516,18 @@
         "type": "published-source",
         "note": "KL Foodie Sarawak laksa guide lists Kedey Kamek at Sunway Putra Mall",
         "url": "https://klfoodie.com/10-best-sarawak-laksa-spots-in-kl-pj"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "linut",
+      "restaurantId": "kl-kedey-kamek-sunway-putra-mall",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "mStar (Jul 2023) on Kedey Kamek (branches TTDI, Sunway Putra Mall, LaLaport): family heritage recipes include laksa Sarawak, mi kolok, mi Jawa, sambal penyet and linut; linut served with terubuk fish or sambal. Evidence is at chain level, not specific to this branch.",
+        "url": "https://www.mstar.com.my/travel/selera/2023/07/23/ada-mi-kolok-linut-kini-di-kl-pun-boleh-makan-makanan-asli-sarawak-sedap-pengunjung-dilayan-macam-keluarga"
       },
       "lastVerified": "2026-12-02"
     },
@@ -748,6 +892,30 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "ulam",
+      "restaurantId": "kl-restoran-rebung-chef-ismail",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Guide/review coverage of the Malay buffet describes 'ulam-ulaman' (local herbs and vegetables eaten raw as sides) and 'various types of ulam and kerabu' on the buffet.",
+        "url": "https://www.tatlerasia.com/dining/restoran-rebung-chef-ismail"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kerabu",
+      "restaurantId": "kl-restoran-rebung-chef-ismail",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same coverage lists 'various types of ulam and kerabu' on the buffet; a visitor notes kerabu can be added to rice with toasted coconut and fish flakes.",
+        "url": "https://www.tatlerasia.com/dining/restoran-rebung-chef-ismail"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "banana-leaf-rice",
       "restaurantId": "kl-restoran-devi-s-corner",
       "status": "source-listed",
@@ -808,6 +976,30 @@
       "lastVerified": "2026-12-02"
     },
     {
+      "dishId": "teh-halia",
+      "restaurantId": "kl-mansion-tea-stall-al-amna",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: a Burpple reviewer ordered iced teh halia at Mansion Tea Stall ('I insisted on icing my teh halia and it's quite a nice drink'); an Airbnb place listing also says the stall serves teh halia (ginger tea).",
+        "url": "https://burpple.com/f/kszEpBKQ"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "roti-jala",
+      "restaurantId": "kl-mansion-tea-stall-al-amna",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: a FunEmpire list includes Mansion Tea Stall (Selangor Mansion, Jalan Masjid India) as a roti jala spot.",
+        "url": "https://old.funempire.com/?p=136822"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
       "dishId": "mee-goreng-mamak",
       "restaurantId": "kl-restoran-mahbub",
       "status": "source-listed",
@@ -828,6 +1020,30 @@
         "type": "published-source",
         "note": "Diner review praises its chicken, lamb, nan & murtabak",
         "url": "https://wanderlog.com/place/details/2385649/mahbub-restaurant--bangsar"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "nasi-briyani",
+      "restaurantId": "kl-restoran-mahbub",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out KL: best-known dish is nasi biryani ayam madu, its prominence (since the '70s) on the signage; 15-17 Lorong Ara Kiri 1, open 24 hours.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/restoran-mahbub"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "tandoori-chicken",
+      "restaurantId": "kl-restoran-mahbub",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out lists butter-garlic naan (RM4) and tandoori chicken (RM6.50); address 15-17 Lorong Ara Kiri 1, 59100. Price is from an undated listing.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/restoran-mahbub"
       },
       "lastVerified": "2026-12-02"
     },
@@ -936,6 +1152,30 @@
         "type": "published-source",
         "note": "Known for otak-otak with large chunks of fish",
         "url": "https://says.com/my/seismik/makan/where-to-find-good-nyonya-food-in-kl-pj"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "kuih-pie-tee",
+      "restaurantId": "kl-limapulo-baba-can-cook",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Burpple/review: the pai tee here is 'super crispy and one of the best pai tee's I've had in a long time', topped with a fresh de-shelled prawn (one other reviewer said it could be skipped).",
+        "url": "https://www.burpple.com/limapulo-baba-can-cook/reviews"
+      },
+      "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "cucur-udang",
+      "restaurantId": "kl-limapulo-baba-can-cook",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: FoodAdvisor's best cucur udang in KL list includes Baba Can Cook, 50 Jalan Doraisamy — fritters 'done to crispy perfection' served with chili sauce.",
+        "url": "https://www.foodadvisor.my/best-cucur-udang-in-kl"
       },
       "lastVerified": "2026-12-02"
     },
@@ -1226,6 +1466,822 @@
         "url": "https://sitecore-cd.shangri-la.com/-/media/Shangri-La/kualalumpur_shangrila/dining/bars-lounges/lobby-lounge/20250707_SLKLHERITAGEMENULL.pdf"
       },
       "lastVerified": "2026-12-02"
+    },
+    {
+      "dishId": "solok-lada",
+      "restaurantId": "kl-nasi-kerabu-mek-utc-sentul",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (28 Jan 2022) review of this Kelantanese stall names its solok lada among the highlights (headline: 'Grab some ayam percik, gulai kawah and solok lada at UTC Sentul's Nasi Kerabu Mek').",
+        "url": "https://www.malaymail.com/news/eat/drink/2022/01/28/phase-four-takeaway-grab-some-ayam-percik-gulai-kawah-and-solok-lada-at-utc/2038152"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "pajeri-nanas",
+      "restaurantId": "kl-nasi-kerabu-mek-utc-sentul",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Same Malay Mail review lists the stall's pajeri nenas (pineapple pajeri) among the highlights alongside ayam percik, gulai kawah and solok lada.",
+        "url": "https://www.malaymail.com/news/eat/drink/2022/01/28/phase-four-takeaway-grab-some-ayam-percik-gulai-kawah-and-solok-lada-at-utc/2038152"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "laksam",
+      "restaurantId": "kl-nasi-kerabu-mek-utc-sentul",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Reviewer sampled the laksam sold at the stall; the article notes the stall does not make the laksam itself but sources it elsewhere.",
+        "url": "https://www.malaymail.com/news/eat/drink/2022/01/28/phase-four-takeaway-grab-some-ayam-percik-gulai-kawah-and-solok-lada-at-utc/2038152"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "nasi-tumpang",
+      "restaurantId": "kl-restoran-nasi-kerabu-keramat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "SAYS list of Kelantanese restaurants in KL & PJ: besides nasi kerabu, 'Nasi Tumpang' is also served here (hours given 7.30am-6pm Sat-Thu, closed Fri).",
+        "url": "https://says.com/my/lifestyle/restoran-masakan-kelantan-wajib-cuba-di-kl-pj"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "nasi-berlauk",
+      "restaurantId": "kl-kak-la-nasi-berlauk-sentul",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "SAYS feature on Kak La Nasi Berlauk @ Sentul, a stall serving Kelantanese nasi berlauk with ~10 types of Kelantan gulai; also listed in SAYS' Kelantan restaurants in KL list at the same address.",
+        "url": "https://says.com/my/seismik/nasi-berlauk-kak-la-menghidangkan-makanan-kelantan-yang-paling-authentic-di-kuala-lumpur"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "kerutuk-daging",
+      "restaurantId": "kl-restoran-bok-s-kito",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (3 Dec 2023): reviewer's favourite was Nasi Dagang Daging Kerutup — beef in a dark, caramelised gravy ('daging kerutup' spelling of kerutuk daging).",
+        "url": "https://www.malaymail.com/news/eat-drink/2023/12/03/ayam-percik-daging-kerutup-and-gulai-ikan-shine-brightly-at-ttdis-restoran-boks-kito/105509"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "penang-rojak",
+      "restaurantId": "kl-segambut-yong-tau-foo-ateng-stall",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (20 Mar 2024): 'Yong tau foo and Penang rojak headline Segambut Yong Tau Foo' — the Penang rojak from Ateng Stall is described as a must-try.",
+        "url": "https://www.malaymail.com/news/eat-drink/2024/03/20/yong-tau-foo-and-penang-rojak-headline-segambut-yong-tau-foo/124424"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "curry-puff",
+      "restaurantId": "kl-jaipur-curry-house-ttdi",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (19 Mar 2026) breakfast review praises its 'truly satisfying curry puffs', lightly spicy and packed with potatoes and onions.",
+        "url": "https://www.malaymail.com/news/eat-drink/2026/03/19/breakfast-at-jaipur-curry-house-in-ttdi-a-special-uttapam-and-truly-satisfying-curry-puffs/213150"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "siu-yuk",
+      "restaurantId": "kl-wong-mei-kee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin Bib Gourmand listing: stall draws crowds for char siew, roast chicken and the coveted siew yoke (crackling skin, succulent meat) with homemade chilli sauce.",
+        "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/wong-mei-kee"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "char-siu-rice",
+      "restaurantId": "kl-wong-mei-kee",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Michelin/Burpple: known for char siew; reviewers order char siew (with roast chicken and siew yoke) with a portion of oil rice.",
+        "url": "https://www.burpple.com/wong-mei-kee-restaurant"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "cantonese-fried-noodles",
+      "restaurantId": "kl-sek-yuen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Burpple diners recommend the Char Siew and Fish Paste Sang Mee at this Cantonese restaurant (open since 1948). Note: Burpple lists 315 Jalan Pudu, Michelin 313 Jalan Pudu.",
+        "url": "https://burpple.com/sek-yuen-restaurant"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "roast-duck-rice",
+      "restaurantId": "kl-fatt-kee-roast-duck-chicken-restaurant",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Roadside roast-meat stall known for roasted meat over rice; roast duck is served alongside roast chicken, roast pork and char siew (Elin Chow blog Dec 2022; TheSmartLocal Pudu guide).",
+        "url": "https://elinchow.blogspot.com/2022/12/pudu-kuala-lumpur-fatt-kee-roast-duck.html"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "char-siu-rice",
+      "restaurantId": "kl-fatt-kee-roast-duck-chicken-restaurant",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Reviewers highlight its char siew, served as roasted meat over rice.",
+        "url": "https://thesmartlocal.my/pudu-food-guide/amp/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "yam-rice",
+      "restaurantId": "kl-yu-xiang-bm-yam-rice",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Malay Mail (May 2025): yam rice takes centre stage, with braised meat, beancurd, egg and soups built around it; dim sum has since been dropped from the menu.",
+        "url": "https://www.malaymail.com/news/eat-drink/2025/05/26/taman-sri-sinars-yu-xiang-bm-yam-rice-dim-sum-is-a-reliable-standby-when-cravings-for-yam-rice-and-pickled-vegetable-soup-strikes/178173"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "dim-sum",
+      "restaurantId": "kl-oriental-treasure",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Tatler Asia best dim sum list: a showcase of contemporary dim sum (salted egg yolk buns, meat and tangerine peel dumplings, chicken feet); reviewers praise har gaw, siu mai, yam puff; dim sum served at lunch.",
+        "url": "https://www.tatlerasia.com/maps/best-dim-sum-spots-malaysia"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "wat-tan-hor",
+      "restaurantId": "kl-oriental-treasure",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Newswav 'best wat tan hor in KL and PJ': its wat tan hor is one of the highlights of its noodle dishes.",
+        "url": "https://newswav.com/article/where-to-find-the-best-wat-tan-hor-in-kl-and-pj-with-plenty-of-wok-hei-A2507_yCiHZy"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "gulai-tempoyak-ikan-patin",
+      "restaurantId": "kl-samudra-exotic-river-fish-restaurant",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Trip.com diner review: the Patin Sangkar set includes patin cooked masak lemak tempoyak (very spicy).",
+        "url": "https://www.trip.com/travel-guide/kuala-lumpur-45-restaurant/samudra-exotic-river-fish-restaurant-17772347/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "umai",
+      "restaurantId": "kl-the-ruai-room",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Menu includes a Melanau-style Umai featuring the day's freshest catch (also listed as a seasonal Grouper Umai, 'Bornean-style ceviche').",
+        "url": "https://malaysia.news.yahoo.com/ruai-room-bukit-petaling-brings-005429749.html"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "kek-lapis-sarawak",
+      "restaurantId": "kl-mira-cake-house-kuala-lumpur",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Kuching kek lapis Sarawak bakery; its KL outlet at No. 9 Jalan Enggang is listed on the official contact page, and Time Out names it among the best kek lapis Sarawak sellers in KL (flavours such as Batik Jawa Cheese, Blueberry Oreo).",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/mira-cake-house"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "tuhau",
+      "restaurantId": "kl-savor-restaurant",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Plant-based restaurant; its Linopot d'Odu, a traditional Sabahan dish, comes with tuhau sambal (wild ginger) — served as a condiment within the linopot set, not as a stand-alone dish.",
+        "url": "https://gempak.com/en/rojakdaily/lifestyle/think-vegan-food-boring-these-7-spots-kl-selangor-will-change-your-mind"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "putu-piring",
+      "restaurantId": "kl-putu-piring-klasik",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Food-creator TikTok post (Nov 2023) on Putu Piring Klasik at this address, saying the original recipe has been kept for three generations. Social-media source only.",
+        "url": "https://www.tiktok.com/@abucarimakan/video/7303879914074197250"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "nasi-minyak",
+      "restaurantId": "kl-heritage-food",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out KL listing for Heritage Food names 'Nasi Minyak Hujan Panas' on its menu; address 51 Jalan Telawi 3, 59100 Kuala Lumpur.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/heritage-food"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "ayam-goreng-berempah",
+      "restaurantId": "kl-nasi-lemak-saleha",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out KL says the nasi lemak here pairs perfectly with ayam goreng berempah; address 8 Jalan Seri Rejang 5, Taman Sri Rampai, Kuala Lumpur 53300.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/nasi-lemak-saleha"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "sup-ekor",
+      "restaurantId": "kl-kak-eita-sup-ekor-steamboat",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Foodadvisor 'Best sup ekor in KL' list includes Kak Eita Sup Ekor Steamboat on Jalan Metro Wangsa, Wangsa Maju (popiah and sup ekor). No house number in excerpt.",
+        "url": "https://www.foodadvisor.my/best-sup-ekor-in-kl"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "sup-ekor",
+      "restaurantId": "kl-pak-abu-sup-ekor",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Foodadvisor 'Best sup ekor in KL' list includes Pak Abu Sup Ekor on Jalan 2/83A, Bangsar, serving generous portions of meat. No house number in excerpt.",
+        "url": "https://www.foodadvisor.my/best-sup-ekor-in-kl"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "kangkung-belacan",
+      "restaurantId": "kl-kedai-kopi-hock-seng-hin",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Burpple listing (231 Jalan Pudu, Kuala Lumpur 55100): reviewer praises 'Kangkung Belacan the way it should be done. With lots and lots of chillis and lard.'",
+        "url": "https://www.burpple.com/kedai-kopi-hock-seng-hin"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "ku-lo-yuk",
+      "restaurantId": "kl-teochew-house-mont-kiara",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail (30 Oct 2026) headline: 'Teochew House in Mont Kiara's Steppes offers finer Teochew dishes and a superb sweet and sour pork'; address G-05-01, Steppes, No. 32 Jalan Kiara 3, Mont Kiara.",
+        "url": "https://www.malaymail.com/news/eat-drink/2026/10/30/teochew-house-in-mont-kiaras-steppes-offers-finer-teochew-dishes-and-a-superb-sweet-and-sour-pork/241183"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "ku-lo-yuk",
+      "restaurantId": "kl-pang-s-kitchen",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out KL: KL outpost of a Hong Kong one-Michelin-star restaurant; standout dishes include sweet and sour pork with strawberries. Address ground floor, Wisma Miramas, Jalan 2/109E, Taman Desa.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/pangs-kitchen"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "teochew-porridge",
+      "restaurantId": "kl-restaurant-teochew-lao-er",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Excerpts describe Lao Er at 6 Jalan Brunei, Pudu 55100 as an established Teochew porridge restaurant operating 30+ years; signature seafood porridge; Malay Mail/Yahoo piece also names red stewed duck.",
+        "url": "https://malaysia.news.yahoo.com/savour-red-stewed-duck-sticky-000044179.html"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "hakka-mee",
+      "restaurantId": "kl-chun-kee-wai-sek-kai",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out KL 'tai bu mee, da bu mien, Pudu': Chun Kee stall at 446 Jalan Sayur, off Jalan Pudu; Dabu is a Hakka centre so its signature noodles are Hakka mee; closed 1st and 15th of lunar month.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/chun-kee-at-wai-sek-kai"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "hakka-mee",
+      "restaurantId": "kl-restoran-lucky-oug",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail (27 Jul 2026): Wantan Mee and Hakka Mee stall at Restoran Lucky OUG, 28 Jalan Hujan Emas 4, Overseas Union Garden, Kuala Lumpur.",
+        "url": "https://www.malaymail.com/news/eat-drink/2026/07/27/hit-up-restoran-lucky-oug-for-bowls-of-wantan-mee-and-hakka-mee-with-a-melt-in-the-mouth-char-siu/229080"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "ter-thor-thng",
+      "restaurantId": "kl-heun-kee-claypot-chicken-rice",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Burpple listing (59, Ground Floor, Jalan Yew, Pudu) names 'Pig Stomach Pepper Soup'. Note: Chinese claypot chicken rice shop, not a Nyonya restaurant.",
+        "url": "https://burpple.com/heun-kee-claypot-chicken-rice-2"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "nasi-briyani",
+      "restaurantId": "kl-hyderabad-biryani-house",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out KL: 'biryani, the stately leader of all rice dishes, steals the show at this shadowy alley restaurant'; 46 Jalan Berhala, Kuala Lumpur.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/hyderabad-biryani-house"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "varuval",
+      "restaurantId": "kl-lawanya-food-corner",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: FMT (23 Oct 2022) on Lawanya, in an alley off Jalan Scott, Brickfields: reviewers heap praise on its mutton curry and chicken varuval. No house number in excerpt.",
+        "url": "https://fmtv5.freemalaysiatoday.com/category/leisure/food/2022/10/23/brickfields-lawanya-serves-up-cheap-n-tasty-indian-fare"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "varuval",
+      "restaurantId": "kl-seni-sattisoru",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: FMT Brickfields claypot curry rice article: Seni Sattisoru at Tun Sambanthan Complex, mutton varuval priced RM17 by the reviewer; closed Mondays. Exact unit not in excerpt.",
+        "url": "https://www.freemalaysiatoday.com/category/leisure/food/2022/11/25/hot-n-delicious-claypot-curry-rice-in-the-heart-of-brickfields"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "satti-sorru",
+      "restaurantId": "kl-seni-sattisoru",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out lists Seni SattiSorru (named for the dish) at Tun Sambanthan Complex, Jalan Tun Sambanthan, Brickfields 50470; other excerpts (Wanderlog) describe outdoor dining with claypot dishes cooked in front of guests.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/seni-sattisorru"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "chapati",
+      "restaurantId": "kl-tiger-jit-singh-capati",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out KL 'Tiger Jit's Capati': on Jalan San Peng, Pudu; chapatis at RM1.50 each with two curries; Mon–Sat 7am–5pm (undated). No house number in excerpt.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/tiger-jits-capati"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "chapati",
+      "restaurantId": "kl-santa-s-chapati-house",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: HungryOnion '[Kuala Lumpur] Punjabi chapathi at Santa's Chapati House', 11 Jalan Tun H.S. Lee.",
+        "url": "https://www.hungryonion.org/t/kuala-lumpur-punjabi-chapathi-at-santas-chapati-house/16856"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "roti-tisu",
+      "restaurantId": "kl-restoran-aliff",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Newswav '7 best roti tisu in KL': Restoran Aliff, 56 Jln 1/149D, Bandar Baru Sri Petaling; roti tisu shaped like the KLCC towers, popular on social media.",
+        "url": "https://newswav.com/article/7-best-roti-tisu-in-kl-that-locals-love-A2304_Z9fCdr"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "kari-kepala-ikan",
+      "restaurantId": "kl-anuar-s-fish-head-curry",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out Kuala Lumpur lists Anuar's Fish Head Curry at 2 Lorong Ara Kiri 3, Lucky Garden, Kuala Lumpur 59100; Migrationology reviews its fish head curry and notes it was formerly known as 'Bangsar Fish Head Corner'.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/anuars-fish-head-curry"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "fish-ball-noodles",
+      "restaurantId": "kl-yin-kee-fishball-noodles",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail (Sept 2024) reviews Yin Kee Fishball Noodles' fishball noodles; address given as No. 1 stall, Jalan Pudu Ulu, Taman Kobena, Kuala Lumpur.",
+        "url": "https://www.malaymail.com/news/eat-drink/2024/09/11/yin-kee-fishball-noodles-serves-up-an-impressive-bowl-of-fishball-noodles-and-curry-mee-worthy-of-a-trip-to-pudu-ulu/150011"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "fish-ball-noodles",
+      "restaurantId": "kl-restoran-twin-kee-home-made-fish-ball-noodles-soup",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail (July 2024) says fish balls are made fresh in-house for its fish ball noodles; address No. 47-G, Jalan Development, Kepong, Kuala Lumpur.",
+        "url": "https://www.malaymail.com/news/eat-drink/2024/07/15/discover-the-joy-of-freshly-made-fish-balls-at-kepongs-restoran-twin-kee-home-made-fish-ball-noodles-soup/143726"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "abacus-seeds",
+      "restaurantId": "kl-hor-poh-cuisine",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Michelin Guide (Bib Gourmand 2025) lists Hor Poh Cuisine at 36 Jalan 6/38D, Taman Sri Sinar, Segambut; a Burpple reviewer at the same address posted and described its abacus seeds. Postcode as given in the excerpt (52100) — verify.",
+        "url": "https://guide.michelin.com/sg/en/kuala-lumpur-region/kuala-lumpur/restaurant/hor-poh-cuisine"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "lei-cha",
+      "restaurantId": "kl-hor-poh-cuisine",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: listed among KL lei cha spots (Hakka Hor Poh/Hepo cuisine) at 36 Jalan 6/38D, Taman Sri Sinar; one listing says closed Tuesdays.",
+        "url": "https://www.burpple.com/restaurant-hor-poh-cuisine"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "puttu",
+      "restaurantId": "kl-restoran-yarl",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: food blog (undated) on Sri Lankan Restoran Yarl, 50 Jalan Padang Belia, Brickfields, lists puttu on the menu; Free Malaysia Today (Feb 2023) names Yarl as the Brickfields place for Sri Lankan cuisine.",
+        "url": "https://www.rebeccasaw.com/?p=37355"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "appam",
+      "restaurantId": "kl-restoran-yarl",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: FMT (2020) — Yarl, a Sri Lankan restaurant at 50 Jalan Padang Belia, Brickfields, serves appam at teatime.",
+        "url": "https://www.freemalaysiatoday.com/category/leisure/2020/07/26/yarl-a-taste-of-sri-lanka-in-the-heart-of-brickfields"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "lontong",
+      "restaurantId": "kl-alfiyah-lontong-jawa-asli",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail (July 2026) — Kampung Baru's Alfiyah Lontong Jawa Asli serves lontong with crispy paru goreng; operates inside Uncle D Seafood & Grill, 20 Jalan Raja Muda Musa. Newswav describes its lontong as rice cakes in turmeric-spiced coconut gravy.",
+        "url": "https://www.malaymail.com/news/eat-drink/2026/07/20/kampung-barus-alfiyah-lontong-jawa-asli-serves-up-exceptionally-crispy-paru-goreng-with-their-lontong/228243"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "vadai",
+      "restaurantId": "kl-saravana-bhavan-brickfields",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out Kuala Lumpur lists Saravana Bhavan at 196 Jalan Tun Sambanthan, Brickfields, noting Indian breakfast options like sambar vadai and paper roast dosa.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/saravana-bhavan-brickfields"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "sambal-petai",
+      "restaurantId": "kl-cili-kampung-suria-klcc",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: restaurant listing for Cili Kampung, Lot 432-433 & OS401, KLCC, names 'Sambal Petai Prawns' among its highlights.",
+        "url": "https://restaurants.umai.io/restaurants/cili-kampung-suria-klcc/llms.txt"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "nasi-goreng-kampung",
+      "restaurantId": "kl-yusuf-tomyam",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out Kuala Lumpur (Gerai 13, Lorong Ara Kiri 3, Lucky Garden) says among its nasi goreng options 'the reliable plain nasi goreng or the kampung version' is a safe pick.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/yusuf-tomyam"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "nasi-goreng-pattaya",
+      "restaurantId": "kl-yusuf-tomyam",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out says to pick from nasi goreng cili padi, nasi goreng belacan or nasi goreng pattaya; address Gerai 13, Lorong Ara Kiri 3, Lucky Garden, 59100 KL.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/yusuf-tomyam"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "ayam-masak-merah",
+      "restaurantId": "kl-nasi-lemak-peel-road",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out lists ayam masak merah among its best-known dishes alongside wild boar curry, pork rendang, mutton curry and sambal kerang; address 92 Jalan Peel, Maluri, 55100.",
+        "url": "https://timeout.com/kuala-lumpur/restaurants/peel-road-nasi-lemak"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "ayam-masak-merah",
+      "restaurantId": "kl-banglo-289",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: FMT (July 2023) says the restaurant, in a renovated bungalow on Jalan Raja Chulan, serves a classic Ayam Masak Merah with large chunks of chicken cooked in a spicy sambal. House number not given in the excerpt.",
+        "url": "https://www.freemalaysiatoday.com/category/2023/07/19/banglo-289-tasty-traditional-food-in-the-heart-of-kl"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "sup-tulang",
+      "restaurantId": "kl-sup-tulang-janda-baik",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: FoodAdvisor describes this roadside stall near the TUDM camp off Jalan Istana as recognised by locals for one of the best sup tulang in Kuala Lumpur; listed at PPR Seri Alam, Sungai Besi, off Jalan Istana, 57100 (Magicpin: PPR Sri Alam, Jln Istana, 57100). No lot number given.",
+        "url": "https://www.foodadvisor.my/best-sup-tulang-kl"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "thosai",
+      "restaurantId": "kl-mtr-1924",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: The Malaysian Insight headline 'From Bangalore to Brickfields, MTR 1924 serves up the best dosa'; dosa described as neatly folded in a triangle and served with a tub of hot ghee. Burpple gives 69, Jalan Thambi Pillai, Brickfields.",
+        "url": "https://www.themalaysianinsight.com/s/131606"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "idli",
+      "restaurantId": "kl-mtr-1924",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: MTR 1924's idli is a soft, fluffy steamed cake of fermented rice batter served with green chutney and lentil sambar; Michelin Guide and FMT give 69 Jalan Thambipillay.",
+        "url": "https://guide.michelin.com/my/en/kuala-lumpur-region/kuala-lumpur/restaurant/mtr-1924"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "thosai",
+      "restaurantId": "kl-restoran-chat-masala",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: reviewer found its dosai warm, a tad tart from fermentation and crisp on the edges. Address conflict: Time Out 259-G vs Burpple 269G Jalan Tun Sambanthan.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/restoran-chat-masala"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "idli",
+      "restaurantId": "kl-restoran-chat-masala",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out says Chat Masala's uttapam and idli are fluffy and not over-fermented.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/restoran-chat-masala"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "payasam",
+      "restaurantId": "kl-erode-amman-mess",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail (10 Mar 2025) recommends the Elaneer Payasam, a coconut-based payasam (RM10), noting it is not the usual vermicelli-and-sago payasam; at corner of Jalan Tun Sambanthan and Jalan Rozario, Sentral Suites, 248 Jalan Tun Sambanthan.",
+        "url": "https://www.malaymail.com/news/eat-drink/2025/03/10/check-out-the-kongunadu-cuisine-at-brickfields-erode-amman-mess-that-has-already-won-over-a-huge-following/169104"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "sambal-sotong",
+      "restaurantId": "kl-nasi-lemak-motor",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail (Jan 2023): 'The crowd favourite is their sambal sotong.' Gerai No. 13, Medan Selera Jalan Raja Muda Abdul Aziz; Tue-Sat 6.30am-11am, closed Sun and Mon (2023).",
+        "url": "https://malaymail.com/news/eat-drink/2023/01/25/kick-off-your-day-with-satisfying-nasi-lemak-motor-at-kls-kampung-baru/51817"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "sambal-sotong",
+      "restaurantId": "kl-ra-nasi-lemak",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail (June 2022) review lists sambal sotong as one of the sides; RA Nasi Lemak, 15 Jalan Raja Abdullah (opposite Wisma RKT).",
+        "url": "https://www.malaymail.com/news/eat-drink/2022/06/27/revisiting-an-old-favourite-kls-ra-nasi-lemak/14428"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "daging-masak-hitam",
+      "restaurantId": "kl-serambi-melayu",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Newswav lists Serambi Melayu at 11 Jalan Ampang Ulu 3, Kampung Berembang, Kuala Lumpur, a village-style Malay restaurant in a bungalow whose menu includes Daging Masak Hitam, Asam Pedas and Masak Lemak Cili Api.",
+        "url": "https://newswav.com/article/9-authentic-malay-food-restaurants-in-klang-valley-A2309_Uw4VnQ"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "roti-jala",
+      "restaurantId": "kl-merchant-s-lane",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: TasteAtlas has a roti jala listing for Merchant's Lane, 150 Jalan Petaling, City Centre, 50000 Kuala Lumpur; a reviewer describes a pandan version folded like a French crepe.",
+        "url": "https://tasteatlas.com/merchants-lane/roti-jala"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "lei-cha",
+      "restaurantId": "kl-jamboo",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: TheSmartLocal ('You Can Customise Lei Cha Bowls & Try Bandung Matcha At This Cafe In KL') — Jamboo cafe at 19G Jalan Tun H S Lee lets you build your own lei cha bowl.",
+        "url": "https://thesmartlocal.my/jamboo-kl/"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "cucur-udang",
+      "restaurantId": "kl-tsuka",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: FoodAdvisor's best cucur udang in KL list includes Tsuka, 14 Jalan Telawi 5, Bangsar; a review calls its cucur udang the best in Bangsar.",
+        "url": "https://www.foodadvisor.my/best-cucur-udang-in-kl"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "yau-char-kway",
+      "restaurantId": "kl-jalan-alor-yao-char-kuey",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Time Out describes a husband-and-wife stall on Jalan Alor that has been churning out yao char kuey since 1984.",
+        "url": "https://www.timeout.com/kuala-lumpur/restaurants/jalan-alor-yao-char-kuey"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "murukku",
+      "restaurantId": "kl-srinivasa-sweets",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Deepavali snack guides list Srinivasa Sweets at 21 Jalan Scott (another listing gives a Jalan Tun Sambanthan address), whose menu includes jars of crunchy murukku alongside traditional sweets.",
+        "url": "https://thesmartlocal.com/malaysia/deepavali-snacks"
+      },
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "dishId": "kuih-seri-muka",
+      "restaurantId": "kl-kuih-lovers-damansara-heights",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Per search excerpt: Malay Mail (Dec 2023) — Kuih Lovers stalls in Damansara Heights (Jalan Medan Setia 1), Sri Hartamas (Jalan Sri Hartamas 1) and TTDI (Jalan Datuk Sulaiman) sell Malay kuih including seri muka; morning hours Tue–Fri, operator posts changes on Instagram.",
+        "url": "https://www.malaymail.com/news/eat-drink/2023/12/04/get-your-malay-kuih-fix-at-kuih-lovers-in-damansara-heights-sri-hartamas-and-taman-tun-dr-ismail/105661"
+      },
+      "lastVerified": "2026-12-03"
     }
   ]
 }

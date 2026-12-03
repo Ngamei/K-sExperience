@@ -4,9 +4,9 @@
     "label": "SEED — TH dish research (D183), sourced, not yet reviewed",
     "generatedAt": "2026-12-02",
     "sourceFile": "data/source/countries/th-dishes.research.json",
-    "recordCount": 38,
-    "seedCount": 38,
-    "published": "D189: 38 of 236 researched dishes — only dishes with at least one sourced Bangkok venue; the rest wait in data/source/countries/th-catalogue.json"
+    "recordCount": 80,
+    "seedCount": 80,
+    "published": "D189: 80 of 236 researched dishes — only dishes with at least one sourced Bangkok venue; the rest wait in data/source/countries/th-catalogue.json"
   },
   "dishes": [
     {
@@ -981,6 +981,79 @@
       "nameScript": "ลาบ"
     },
     {
+      "id": "moo-ping",
+      "nameVi": "Moo ping",
+      "nameEn": "Moo ping (grilled pork skewers)",
+      "altNames": [
+        "Mu ping",
+        "หมูปิ้ง"
+      ],
+      "category": "savory",
+      "dishType": "skewer",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "pork",
+        "garlic",
+        "coriander root",
+        "palm sugar",
+        "coconut milk",
+        "soy sauce",
+        "sticky rice"
+      ],
+      "taste": [
+        "sweet",
+        "savory",
+        "smoky"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "breakfast"
+      ],
+      "description": {
+        "en": "Sweet-savoury marinated pork grilled on skewers, a classic grab-and-go breakfast with sticky rice.",
+        "vi": "Sweet-savoury marinated pork grilled on skewers, a classic grab-and-go breakfast with sticky rice."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/moo-ping.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mu ping - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mu_ping"
+        },
+        {
+          "title": "Sweet twist on Thailand's beloved breakfast - The Nation",
+          "url": "https://nationthailand.com/life/food/40045559"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A Thai street-food skewer that gained popularity from 1952 when food carts were redesigned as street-vendor carts."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "th",
+      "nameScript": "หมูปิ้ง",
+      "nationwide": true
+    },
+    {
       "id": "gai-yang",
       "nameVi": "Gai yang",
       "nameEn": "Gai yang (grilled chicken)",
@@ -1116,6 +1189,78 @@
       "prominence": 2,
       "country": "th",
       "nameScript": "ไส้อั่ว"
+    },
+    {
+      "id": "khanom-jeen-nam-ngiao",
+      "nameVi": "Khanom jeen nam ngiao",
+      "nameEn": "Khanom jeen nam ngiao (rice noodles in pork-tomato broth)",
+      "altNames": [
+        "Nam ngiao",
+        "Khanom chin nam ngiao",
+        "ขนมจีนน้ำเงี้ยว"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "regionId": "th-north",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-north"
+      ],
+      "ingredients": [
+        "fresh rice noodles",
+        "pork",
+        "pork blood",
+        "tomatoes",
+        "dried cotton-tree flowers",
+        "chili"
+      ],
+      "taste": [
+        "sour",
+        "spicy",
+        "savory",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-offal"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "lunch"
+      ],
+      "description": {
+        "en": "Fresh rice noodles in a tangy tomato and pork broth with blood cubes and dried cotton-tree flowers.",
+        "vi": "Fresh rice noodles in a tangy tomato and pork broth with blood cubes and dried cotton-tree flowers."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khanom-jeen-nam-ngiao.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nam ngiao - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nam_ngiao"
+        },
+        {
+          "title": "Khanom chin - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khanom_chin"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Originally a Shan (Tai Yai) dish, now very popular in northern Thailand."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "nameScript": "ขนมจีนน้ำเงี้ยว"
     },
     {
       "id": "boat-noodles",
@@ -1617,6 +1762,72 @@
       "nameScript": "แกงไตปลา"
     },
     {
+      "id": "khua-kling",
+      "nameVi": "Khua kling",
+      "nameEn": "Khua kling (southern dry curry)",
+      "altNames": [
+        "Kua kling",
+        "คั่วกลิ้ง"
+      ],
+      "category": "savory",
+      "dishType": "curry",
+      "origins": [
+        {
+          "regionId": "th-south",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-south"
+      ],
+      "ingredients": [
+        "minced pork or beef",
+        "southern curry paste",
+        "makrut lime leaves",
+        "turmeric",
+        "chili"
+      ],
+      "taste": [
+        "spicy",
+        "herbal",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-beef"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Fiery dry-fried minced meat in a turmeric-rich curry paste with makrut lime leaves.",
+        "vi": "Fiery dry-fried minced meat in a turmeric-rich curry paste with makrut lime leaves."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khua-kling.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "5 must-know dishes in southern Thai cuisine - MICHELIN Guide",
+          "url": "https://guide.michelin.com/en/article/travel/5-must-know-dishes-in-southern-thai-cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: MICHELIN describes dry curries (khua kling) as a signature of southern Thai cooking."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 3,
+      "nameScript": "คั่วกลิ้ง"
+    },
+    {
       "id": "kaeng-hang-le",
       "nameVi": "Kaeng hang le",
       "nameEn": "Kaeng hang le (northern pork curry)",
@@ -1828,6 +2039,79 @@
       "nationwide": true
     },
     {
+      "id": "moo-kata",
+      "nameVi": "Moo kata",
+      "nameEn": "Moo kata (Thai barbecue hot pot)",
+      "altNames": [
+        "Mu kratha",
+        "Mookata",
+        "หมูกระทะ"
+      ],
+      "category": "savory",
+      "dishType": "hotpot",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "pork",
+        "seafood",
+        "vegetables",
+        "glass noodles",
+        "broth",
+        "egg",
+        "suki dipping sauce"
+      ],
+      "taste": [
+        "savory",
+        "smoky",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-seafood",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Grill-and-soup feast: meat sears on a central dome while broth simmers in the moat around it.",
+        "vi": "Grill-and-soup feast: meat sears on a central dome while broth simmers in the moat around it."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/moo-kata.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mu kratha - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mu_kratha"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A table-cooking method originating in Thailand, resembling Korean barbecue combined with a hot pot."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "nameScript": "หมูกระทะ",
+      "nationwide": true
+    },
+    {
       "id": "nam-tok-moo",
       "nameVi": "Nam tok moo",
       "nameEn": "Nam tok moo (grilled pork 'waterfall' salad)",
@@ -1895,6 +2179,75 @@
       "prominence": 2,
       "country": "th",
       "nameScript": "น้ำตกหมู"
+    },
+    {
+      "id": "sai-krok-isan",
+      "nameVi": "Sai krok Isan",
+      "nameEn": "Sai krok Isan (fermented Isan sausage)",
+      "altNames": [
+        "Isan sausage",
+        "ไส้กรอกอีสาน"
+      ],
+      "category": "snack",
+      "dishType": "grilled",
+      "origins": [
+        {
+          "regionId": "th-northeast",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-northeast"
+      ],
+      "ingredients": [
+        "pork",
+        "rice",
+        "garlic",
+        "ginger",
+        "cabbage",
+        "chili"
+      ],
+      "taste": [
+        "sour",
+        "fermented",
+        "savory"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Tangy fermented pork-and-rice sausage, grilled and eaten with fresh ginger, chili and cabbage.",
+        "vi": "Tangy fermented pork-and-rice sausage, grilled and eaten with fresh ginger, chili and cabbage."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/sai-krok-isan.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sai krok Isan - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sai_krok_Isan"
+        },
+        {
+          "title": "10 must-try Isaan dishes - MICHELIN Guide",
+          "url": "https://guide.michelin.com/th/en/article/features/10-must-try-isaan-dishes-and-where-to-find-them-in-bangkok"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A fermented sausage originating from the Lao of Thailand's northeastern provinces."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "nameScript": "ไส้กรอกอีสาน"
     },
     {
       "id": "khao-niao",
@@ -2463,6 +2816,145 @@
       "nationwide": true
     },
     {
+      "id": "bua-loy",
+      "nameVi": "Bua loy",
+      "nameEn": "Bua loy (rice balls in coconut milk)",
+      "altNames": [
+        "Bua loi",
+        "บัวลอย"
+      ],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "glutinous rice flour",
+        "coconut milk",
+        "sugar",
+        "pandan",
+        "taro or pumpkin"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "chewy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Chewy little rice-flour balls served warm in sweet salted coconut milk.",
+        "vi": "Chewy little rice-flour balls served warm in sweet salted coconut milk."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/bua-loy.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bua loi - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bua_loi"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A Thai dessert inspired by Chinese tangyuan."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "บัวลอย",
+      "nationwide": true
+    },
+    {
+      "id": "kluay-khaek",
+      "nameVi": "Kluay khaek",
+      "nameEn": "Kluay khaek (Thai fried bananas)",
+      "altNames": [
+        "Kluai thot",
+        "Kluay tod",
+        "Kluai khaek",
+        "กล้วยแขก"
+      ],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "provinceId": "th-bangkok",
+          "regionId": "th-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "bananas",
+        "rice flour",
+        "shredded coconut",
+        "sesame seeds",
+        "sugar"
+      ],
+      "taste": [
+        "sweet",
+        "crunchy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Banana slices in a coconut-sesame batter, deep-fried until crisp; a common street snack.",
+        "vi": "Banana slices in a coconut-sesame batter, deep-fried until crisp; a common street snack."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/kluay-khaek.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Banana fritter - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Banana_fritter"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Name suggests adaptation from Indian or Muslim communities; Bangkok's Nang Loeng area is famous for it."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "กล้วยแขก",
+      "nationwide": true
+    },
+    {
       "id": "i-tim-kathi",
       "nameVi": "Thai coconut ice cream",
       "nameEn": "Thai coconut ice cream",
@@ -2746,6 +3238,2517 @@
       "country": "th",
       "spiceLevel": 0,
       "nameScript": "โอเลี้ยง",
+      "nationwide": true
+    },
+    {
+      "id": "kaeng-phet-pet-yang",
+      "nameVi": "Red curry with roast duck",
+      "nameEn": "Red curry with roast duck",
+      "altNames": [
+        "Gaeng phed ped yang",
+        "Kaeng phet pet yang",
+        "แกงเผ็ดเป็ดย่าง"
+      ],
+      "category": "savory",
+      "dishType": "curry",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-central"
+      ],
+      "ingredients": [
+        "roast duck",
+        "red curry paste",
+        "coconut milk",
+        "pineapple",
+        "grapes",
+        "Thai basil"
+      ],
+      "taste": [
+        "rich",
+        "spicy",
+        "sweet",
+        "creamy"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Red coconut curry with Chinese-style roast duck, often with pineapple and grapes for sweetness.",
+        "vi": "Red coconut curry with Chinese-style roast duck, often with pineapple and grapes for sweetness."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/kaeng-phet-pet-yang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Thai cuisine - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thai_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Described as the quintessential mix of Thai red curry and Chinese red roast duck."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 2,
+      "nameScript": "แกงเผ็ดเป็ดย่าง"
+    },
+    {
+      "id": "pu-pad-pong-kari",
+      "nameVi": "Crab stir-fried with curry powder",
+      "nameEn": "Crab stir-fried with curry powder",
+      "altNames": [
+        "Poo pad pong karee",
+        "Puu nim phat phong kari",
+        "Pu phat phong kari",
+        "ปูผัดผงกะหรี่"
+      ],
+      "category": "savory",
+      "dishType": "seafood",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "crab or soft-shell crab",
+        "egg",
+        "curry powder"
+      ],
+      "taste": [
+        "rich",
+        "creamy",
+        "savory"
+      ],
+      "dietary": [
+        "contains-seafood",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Crab stir-fried with egg and curry powder into a soft, golden, mildly spiced sauce.",
+        "vi": "Crab stir-fried with egg and curry powder into a soft, golden, mildly spiced sauce."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/pu-pad-pong-kari.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Listed among Thai stir-fries, often made with deep-fried soft-shell crab tossed with egg and curry powder."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 1,
+      "nameScript": "ปูผัดผงกะหรี่",
+      "nationwide": true
+    },
+    {
+      "id": "kai-pad-med-mamuang",
+      "nameVi": "Chicken with cashew nuts",
+      "nameEn": "Chicken with cashew nuts",
+      "altNames": [
+        "Gai pad met mamuang",
+        "Kai phat met mamuang himmaphan",
+        "ไก่ผัดเม็ดมะม่วงหิมพานต์"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "chicken",
+        "cashew nuts",
+        "dried chillies",
+        "onion",
+        "spring onion"
+      ],
+      "taste": [
+        "sweet",
+        "savory",
+        "nutty",
+        "crunchy"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Thai-Chinese stir-fry of chicken, roasted cashews and whole dried chillies in a sweet-savoury sauce.",
+        "vi": "Thai-Chinese stir-fry of chicken, roasted cashews and whole dried chillies in a sweet-savoury sauce."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/kai-pad-med-mamuang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Cashew chicken - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cashew_chicken"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: The Thai-Chinese version of Sichuan-style chicken with cashews, fried with whole dried chillies."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 1,
+      "nameScript": "ไก่ผัดเม็ดมะม่วงหิมพานต์",
+      "nationwide": true
+    },
+    {
+      "id": "pad-kee-mao",
+      "nameVi": "Drunken noodles",
+      "nameEn": "Drunken noodles",
+      "altNames": [
+        "Pad kee mao",
+        "Kuaitiao phat khi mao",
+        "Phat khi mao",
+        "ผัดขี้เมา"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "wide rice noodles",
+        "holy basil",
+        "chillies",
+        "garlic",
+        "meat or seafood",
+        "soy sauce"
+      ],
+      "taste": [
+        "spicy",
+        "savory",
+        "herbal"
+      ],
+      "dietary": [
+        "vegetarian-version-common"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Wide rice noodles fried hot with chillies, garlic and holy basil; a spicier cousin of pad see ew.",
+        "vi": "Wide rice noodles fried hot with chillies, garlic and holy basil; a spicier cousin of pad see ew."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/pad-kee-mao.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Drunken noodles - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Drunken_noodles"
+        },
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Name means 'drunkard'; one story says it is eaten after drinking — there is no alcohol in the dish."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 3,
+      "nameScript": "ผัดขี้เมา",
+      "nationwide": true
+    },
+    {
+      "id": "yam-thua-phu",
+      "nameVi": "Winged bean salad",
+      "nameEn": "Winged bean salad",
+      "altNames": [
+        "Yum tua plu",
+        "Yam thua phu",
+        "ยำถั่วพู"
+      ],
+      "category": "savory",
+      "dishType": "salad",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "winged beans",
+        "salted egg",
+        "toasted coconut",
+        "shallots",
+        "lime juice",
+        "fish sauce",
+        "chillies"
+      ],
+      "taste": [
+        "crunchy",
+        "sour",
+        "spicy",
+        "creamy"
+      ],
+      "dietary": [
+        "contains-egg",
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Crisp winged beans with salted egg, toasted coconut, shallots and a lime-chilli dressing.",
+        "vi": "Crisp winged beans with salted egg, toasted coconut, shallots and a lime-chilli dressing."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/yam-thua-phu.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A Thai salad of winged beans with salted egg and toasted coconut."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 2,
+      "nameScript": "ยำถั่วพู",
+      "nationwide": true
+    },
+    {
+      "id": "kung-chae-nam-pla",
+      "nameVi": "Raw prawns in fish sauce",
+      "nameEn": "Raw prawns in fish sauce",
+      "altNames": [
+        "Goong chae nam pla",
+        "Kung chae nam pla",
+        "กุ้งแช่น้ำปลา"
+      ],
+      "category": "savory",
+      "dishType": "seafood",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "raw prawns",
+        "fish sauce",
+        "bitter gourd",
+        "mint",
+        "garlic",
+        "chillies",
+        "lime juice"
+      ],
+      "taste": [
+        "spicy",
+        "sour",
+        "fresh",
+        "salty"
+      ],
+      "dietary": [
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Raw prawns cured in fish sauce, with bitter gourd, garlic and a fierce lime-chilli sauce.",
+        "vi": "Raw prawns cured in fish sauce, with bitter gourd, garlic and a fierce lime-chilli sauce."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/kung-chae-nam-pla.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A salad of fresh raw shrimp soaked in fish sauce, listed among Thai salads."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 3,
+      "nameScript": "กุ้งแช่น้ำปลา",
+      "nationwide": true
+    },
+    {
+      "id": "bamee-haeng-ped",
+      "nameVi": "Dry egg noodles with braised duck",
+      "nameEn": "Dry egg noodles with braised duck",
+      "altNames": [
+        "Ba mee haeng ped",
+        "Bami haeng pet",
+        "บะหมี่แห้งเป็ด"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "egg noodles",
+        "braised duck",
+        "blood tofu",
+        "broth"
+      ],
+      "taste": [
+        "savory",
+        "rich",
+        "umami"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Egg noodles served dry with braised duck slices and often blood tofu, broth on the side.",
+        "vi": "Egg noodles served dry with braised duck slices and often blood tofu, broth on the side."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/bamee-haeng-ped.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A dish of Chinese origin, served 'dry' with broth on the side."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "บะหมี่แห้งเป็ด",
+      "nationwide": true
+    },
+    {
+      "id": "yen-ta-fo",
+      "nameVi": "Yen ta fo",
+      "nameEn": "Yen ta fo (pink noodle soup)",
+      "altNames": [
+        "Yong tau foo",
+        "Yentafo",
+        "เย็นตาโฟ"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "rice noodles",
+        "fish balls",
+        "tofu",
+        "squid",
+        "morning glory",
+        "red fermented bean curd sauce"
+      ],
+      "taste": [
+        "sweet",
+        "sour",
+        "salty",
+        "spicy"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Noodle soup tinted pink with fermented bean-curd sauce, with fish balls, tofu and squid.",
+        "vi": "Noodle soup tinted pink with fermented bean-curd sauce, with fish balls, tofu and squid."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/yen-ta-fo.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Yong tau foo - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Yong_tau_foo"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: The Thai version of the Hakka Chinese dish yong tau foo, its broth coloured pink with fermented bean curd sauce."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 1,
+      "nameScript": "เย็นตาโฟ",
+      "nationwide": true
+    },
+    {
+      "id": "kuay-teow-tom-yum",
+      "nameVi": "Tom yum noodles",
+      "nameEn": "Tom yum noodles",
+      "altNames": [
+        "Tom yam boran",
+        "Kuay teow tom yum",
+        "Kuaitiao tom yam",
+        "ก๋วยเตี๋ยวต้มยำ"
+      ],
+      "category": "savory",
+      "dishType": "noodle-soup",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-central"
+      ],
+      "ingredients": [
+        "rice or egg noodles",
+        "pork",
+        "dried chilli",
+        "peanuts",
+        "lime",
+        "bean sprouts"
+      ],
+      "taste": [
+        "spicy",
+        "sour",
+        "sweet",
+        "nutty"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Noodles in a spicy, sour, slightly sweet tom yum broth with pork, crushed chilli and peanuts.",
+        "vi": "Noodles in a spicy, sour, slightly sweet tom yum broth with pork, crushed chilli and peanuts."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/kuay-teow-tom-yum.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Tom yam boran is a Central Thai noodle dish in a thick spicy-sour broth with chilli and peanuts."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 3,
+      "nameScript": "ก๋วยเตี๋ยวต้มยำ"
+    },
+    {
+      "id": "kuay-teow-kua-gai",
+      "nameVi": "Wok-fried noodles with chicken",
+      "nameEn": "Wok-fried noodles with chicken",
+      "altNames": [
+        "Guay tiew kua gai",
+        "Kuaitiao khua kai",
+        "ก๋วยเตี๋ยวคั่วไก่"
+      ],
+      "category": "savory",
+      "dishType": "noodles",
+      "origins": [
+        {
+          "provinceId": "th-bangkok",
+          "regionId": "th-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-central"
+      ],
+      "ingredients": [
+        "wide rice noodles",
+        "chicken",
+        "squid",
+        "egg",
+        "lettuce",
+        "oyster sauce"
+      ],
+      "taste": [
+        "smoky",
+        "savory",
+        "umami"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-seafood",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Wide noodles seared in the wok with chicken, squid and egg, served on lettuce; a Bangkok Chinatown classic.",
+        "vi": "Wide noodles seared in the wok with chicken, squid and egg, served on lettuce; a Bangkok Chinatown classic."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/kuay-teow-kua-gai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kuaitiao khua kai - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kuaitiao_khua_kai"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Said to derive from a stockless chicken congee of Talat Noi's Chinese community before WWII; famous stalls near Hua Lamphong."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ก๋วยเตี๋ยวคั่วไก่"
+    },
+    {
+      "id": "khao-tom",
+      "nameVi": "Thai rice soup",
+      "nameEn": "Thai rice soup",
+      "altNames": [
+        "Khao tom mu",
+        "Khao tom pla",
+        "Khao tom",
+        "ข้าวต้ม"
+      ],
+      "category": "savory",
+      "dishType": "porridge",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "rice",
+        "broth",
+        "minced pork",
+        "fish or shrimp",
+        "garlic oil",
+        "coriander"
+      ],
+      "taste": [
+        "light",
+        "savory"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "late-night"
+      ],
+      "description": {
+        "en": "Thin rice soup with minced pork, fish or shrimp; a breakfast and late-night comfort bowl.",
+        "vi": "Thin rice soup with minced pork, fish or shrimp; a breakfast and late-night comfort bowl."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khao-tom.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Thai cuisine - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thai_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: One of three main Thai rice soups: a thin soup, often eaten for breakfast."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ข้าวต้ม",
+      "nationwide": true
+    },
+    {
+      "id": "khao-tom-kui",
+      "nameVi": "Plain rice congee with side dishes",
+      "nameEn": "Plain rice congee with side dishes",
+      "altNames": [
+        "Khao tom gui",
+        "Khao tom kui",
+        "ข้าวต้มกุ๊ย"
+      ],
+      "category": "savory",
+      "dishType": "porridge",
+      "origins": [
+        {
+          "provinceId": "th-bangkok",
+          "regionId": "th-central",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "rice",
+        "salted egg",
+        "Chinese sausage salad",
+        "braised pork",
+        "pickled greens"
+      ],
+      "taste": [
+        "light",
+        "salty",
+        "savory"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "dinner",
+        "late-night"
+      ],
+      "description": {
+        "en": "Plain rice porridge eaten with a spread of salty, Chinese-style side dishes.",
+        "vi": "Plain rice porridge eaten with a spread of salty, Chinese-style side dishes."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khao-tom-kui.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Congee - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Congee"
+        },
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Specialty khao tom kui shops serve many side dishes; found in areas like Yaowarat and July 22 Circle."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 1,
+      "nameScript": "ข้าวต้มกุ๊ย",
+      "nationwide": true
+    },
+    {
+      "id": "khao-pad-american",
+      "nameVi": "American fried rice",
+      "nameEn": "American fried rice",
+      "altNames": [
+        "Khao phat amerikan",
+        "ข้าวผัดอเมริกัน"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "rice",
+        "ketchup",
+        "fried chicken",
+        "ham",
+        "sausages",
+        "fried egg",
+        "raisins"
+      ],
+      "taste": [
+        "sweet",
+        "savory"
+      ],
+      "dietary": [
+        "contains-poultry",
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Ketchup-fried rice with fried chicken, ham, hot dogs and a fried egg; a retro Thai invention.",
+        "vi": "Ketchup-fried rice with fried chicken, ham, hot dogs and a fried egg; a retro Thai invention."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khao-pad-american.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "American fried rice - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/American_fried_rice"
+        },
+        {
+          "title": "Thai fried rice - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thai_fried_rice"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Origin disputed; one claim credits Sureepan Maneewat at Don Mueang Airport's restaurant around 1950."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ข้าวผัดอเมริกัน",
+      "nationwide": true
+    },
+    {
+      "id": "khao-na-ped",
+      "nameVi": "Roast duck on rice",
+      "nameEn": "Roast duck on rice",
+      "altNames": [
+        "Khao na ped",
+        "Khao na pet",
+        "ข้าวหน้าเป็ด"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "roast duck",
+        "rice",
+        "cucumber",
+        "thick gravy",
+        "soy sauce with chillies",
+        "duck broth"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "rich"
+      ],
+      "dietary": [
+        "contains-poultry"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Sliced red-roast duck over rice with sweet gravy, cucumber and a bowl of duck broth.",
+        "vi": "Sliced red-roast duck over rice with sweet gravy, cucumber and a bowl of duck broth."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khao-na-ped.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Thai cuisine - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thai_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A Chinese-Thai one-plate dish served with the same spicy soy condiment as khao mu daeng."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ข้าวหน้าเป็ด",
+      "nationwide": true
+    },
+    {
+      "id": "khao-moo-daeng",
+      "nameVi": "Red pork rice",
+      "nameEn": "Red pork rice",
+      "altNames": [
+        "Khao moo daeng",
+        "Khao mu daeng",
+        "ข้าวหมูแดง"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "red roast pork",
+        "crispy pork",
+        "Chinese sausage",
+        "egg",
+        "rice",
+        "sweet gravy",
+        "cucumber"
+      ],
+      "taste": [
+        "sweet",
+        "savory",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Rice with red char siu, crispy pork, Chinese sausage and egg under a sweet, thick gravy.",
+        "vi": "Rice with red char siu, crispy pork, Chinese sausage and egg under a sweet, thick gravy."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khao-moo-daeng.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Khao mu daeng - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khao_mu_daeng"
+        },
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: The Thai variant of Chinese char siu rice; Bangkok has famous shops in Si Lom, Talat Phlu and Sam Phraeng."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ข้าวหมูแดง",
+      "nationwide": true
+    },
+    {
+      "id": "khao-mu-krop",
+      "nameVi": "Crispy pork on rice",
+      "nameEn": "Crispy pork on rice",
+      "altNames": [
+        "Khao moo krob",
+        "Khao mu krop",
+        "ข้าวหมูกรอบ"
+      ],
+      "category": "savory",
+      "dishType": "rice",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "crispy pork belly",
+        "rice",
+        "sweet gravy",
+        "boiled egg",
+        "cucumber"
+      ],
+      "taste": [
+        "crunchy",
+        "savory",
+        "rich"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Crackling pork belly on rice with sweet dark gravy and a boiled egg.",
+        "vi": "Crackling pork belly on rice with sweet dark gravy and a boiled egg."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khao-mu-krop.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Khao mu daeng - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khao_mu_daeng"
+        },
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A variation of khao mu daeng made without the red pork."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ข้าวหมูกรอบ",
+      "nationwide": true
+    },
+    {
+      "id": "tod-man-pla",
+      "nameVi": "Thai fish cakes",
+      "nameEn": "Thai fish cakes",
+      "altNames": [
+        "Tod mun pla",
+        "Thot man pla",
+        "ทอดมันปลา"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "knifefish",
+        "red curry paste",
+        "yardlong beans",
+        "kaffir lime leaves",
+        "cucumber relish",
+        "peanuts"
+      ],
+      "taste": [
+        "spicy",
+        "chewy",
+        "fragrant"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Springy fried fish cakes with red curry paste, long beans and lime leaves, with sweet cucumber relish.",
+        "vi": "Springy fried fish cakes with red curry paste, long beans and lime leaves, with sweet cucumber relish."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/tod-man-pla.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Thai cuisine - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thai_cuisine"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Thot man is commonly made with knifefish (pla krai) or shrimp (thot man kung)."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 2,
+      "nameScript": "ทอดมันปลา",
+      "nationwide": true
+    },
+    {
+      "id": "mu-krop",
+      "nameVi": "Crispy pork belly",
+      "nameEn": "Crispy pork belly",
+      "altNames": [
+        "Moo krob",
+        "Mu krop",
+        "หมูกรอบ"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "pork belly",
+        "salt",
+        "soy sauce",
+        "garlic",
+        "pepper"
+      ],
+      "taste": [
+        "crunchy",
+        "rich",
+        "salty"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Pork belly fried until the rind blisters crisp; eaten on rice or in stir-fries like kale or kaphrao.",
+        "vi": "Pork belly fried until the rind blisters crisp; eaten on rice or in stir-fries like kale or kaphrao."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/mu-krop.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mu krop - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mu_krop"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A Thai version of Cantonese siu yuk, brought by migrants from Guangdong; entered Thailand in the Ayutthaya period."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "หมูกรอบ",
+      "nationwide": true
+    },
+    {
+      "id": "khai-luk-khoei",
+      "nameVi": "Son-in-law eggs",
+      "nameEn": "Son-in-law eggs",
+      "altNames": [
+        "Kai look keuy",
+        "Khai luk khoei",
+        "ไข่ลูกเขย"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "boiled eggs",
+        "tamarind",
+        "palm sugar",
+        "fish sauce",
+        "fried shallots",
+        "chillies"
+      ],
+      "taste": [
+        "sweet",
+        "sour",
+        "rich"
+      ],
+      "dietary": [
+        "contains-egg",
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Boiled eggs fried crisp outside and sauced with sweet-sour tamarind and fried shallots.",
+        "vi": "Boiled eggs fried crisp outside and sauced with sweet-sour tamarind and fried shallots."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khai-luk-khoei.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: The Thai name literally translates as 'son-in-law eggs'."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 1,
+      "nameScript": "ไข่ลูกเขย",
+      "nationwide": true
+    },
+    {
+      "id": "pu-ong",
+      "nameVi": "Pu ong",
+      "nameEn": "Pu ong (grilled crab fat in the shell)",
+      "altNames": [
+        "Ong pu",
+        "ปูอ่อง"
+      ],
+      "category": "savory",
+      "dishType": "grilled",
+      "origins": [
+        {
+          "regionId": "th-north",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-north"
+      ],
+      "ingredients": [
+        "rice-field crab fat",
+        "crab shell"
+      ],
+      "taste": [
+        "rich",
+        "umami",
+        "smoky"
+      ],
+      "dietary": [
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Rice-field crab fat grilled in its shell and eaten as a pungent dip for sticky rice.",
+        "vi": "Rice-field crab fat grilled in its shell and eaten as a pungent dip for sticky rice."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/pu-ong.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A northern Thai speciality made by grilling the fat of rice-field crabs inside the crab shell."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "nameScript": "ปูอ่อง"
+    },
+    {
+      "id": "tom-saep",
+      "nameVi": "Tom saep",
+      "nameEn": "Tom saep (Isan hot and sour soup)",
+      "altNames": [
+        "Tom zaap",
+        "Tom saep kraduk mu",
+        "ต้มแซ่บ"
+      ],
+      "category": "savory",
+      "dishType": "soup",
+      "origins": [
+        {
+          "regionId": "th-northeast",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-northeast"
+      ],
+      "ingredients": [
+        "pork, chicken or beef",
+        "roasted herbs",
+        "ground roasted rice",
+        "lime juice",
+        "fresh herbs",
+        "chili"
+      ],
+      "taste": [
+        "sour",
+        "spicy",
+        "herbal"
+      ],
+      "dietary": [
+        "contains-pork"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Fiercely hot and sour Isan meat soup with roasted herbs, toasted rice and lots of lime.",
+        "vi": "Fiercely hot and sour Isan meat soup with roasted herbs, toasted rice and lots of lime."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/tom-saep.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Thai cuisine: Northeastern shared dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thai_cuisine#Northeastern_shared_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: A northeastern-style hot and sour soup listed among Isan shared dishes."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 3,
+      "nameScript": "ต้มแซ่บ"
+    },
+    {
+      "id": "kaeng-lueang",
+      "nameVi": "Kaeng lueang",
+      "nameEn": "Kaeng lueang (southern turmeric sour curry)",
+      "altNames": [
+        "Kaeng som (southern)",
+        "Gaeng som pla",
+        "แกงเหลือง"
+      ],
+      "category": "savory",
+      "dishType": "curry",
+      "origins": [
+        {
+          "regionId": "th-south",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-south"
+      ],
+      "ingredients": [
+        "fish",
+        "bamboo shoots",
+        "turmeric",
+        "tamarind",
+        "shrimp paste",
+        "chilies"
+      ],
+      "taste": [
+        "sour",
+        "spicy",
+        "savory"
+      ],
+      "dietary": [
+        "contains-fish",
+        "contains-seafood"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Fiery yellow sour curry of fish and vegetables coloured with turmeric, made without coconut milk.",
+        "vi": "Fiery yellow sour curry of fish and vegetables coloured with turmeric, made without coconut milk."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/kaeng-lueang.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Kaeng som - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kaeng_som"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Called kaeng som in the south; central Thais call it kaeng lueang to distinguish it from central kaeng som."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 3,
+      "nameScript": "แกงเหลือง"
+    },
+    {
+      "id": "bai-liang-pad-kai",
+      "nameVi": "Bai liang pad kai",
+      "nameEn": "Bai liang pad kai (stir-fried Gnetum leaves with egg)",
+      "altNames": [
+        "Phak liang phat khai",
+        "Bai liang phat khai"
+      ],
+      "category": "savory",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "th-south",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-south"
+      ],
+      "ingredients": [
+        "bai liang (Gnetum gnemon) leaves",
+        "egg",
+        "garlic",
+        "oyster or fish sauce"
+      ],
+      "taste": [
+        "savory",
+        "fresh",
+        "light"
+      ],
+      "dietary": [
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "lunch",
+        "dinner"
+      ],
+      "description": {
+        "en": "Tender southern bai liang greens stir-fried with egg; mild, nutty and home-style.",
+        "vi": "Tender southern bai liang greens stir-fried with egg; mild, nutty and home-style."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/bai-liang-pad-kai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Thai cuisine: Southern shared dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thai_cuisine#Southern_shared_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Bai liang (Gnetum gnemon) is a sweet southern leafy green; stir-fried with egg is a popular dish."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0
+    },
+    {
+      "id": "khanom-tako",
+      "nameVi": "Khanom tako",
+      "nameEn": "Khanom tako (coconut pudding in pandan cups)",
+      "altNames": [
+        "ขนมตะโก้"
+      ],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "coconut milk",
+        "rice flour",
+        "sugar",
+        "pandan leaf",
+        "jasmine water"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "fragrant"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Jasmine-scented coconut pudding set in little cups of fragrant pandan leaf.",
+        "vi": "Jasmine-scented coconut pudding set in little cups of fragrant pandan leaf."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khanom-tako.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Traditional Thai sweet set in folded pandan-leaf cups."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ขนมตะโก้",
+      "nationwide": true
+    },
+    {
+      "id": "thong-yip",
+      "nameVi": "Thong yip",
+      "nameEn": "Thong yip (pinched golden egg-yolk flowers)",
+      "altNames": [
+        "Pinched gold egg yolks",
+        "ทองหยิบ"
+      ],
+      "category": "sweet",
+      "dishType": "confection",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "egg yolks",
+        "sugar syrup",
+        "flour",
+        "jasmine water"
+      ],
+      "taste": [
+        "sweet",
+        "rich"
+      ],
+      "dietary": [
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Egg yolk cooked in jasmine syrup and pinched into golden flower shapes; an auspicious sweet for weddings.",
+        "vi": "Egg yolk cooked in jasmine syrup and pinched into golden flower shapes; an auspicious sweet for weddings."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/thong-yip.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Thong yip - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thong_yip"
+        },
+        {
+          "title": "Nine auspicious Thai desserts - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nine_auspicious_Thai_desserts"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Introduced at Ayutthaya by Maria Guyomar de Pinha; derived from the Portuguese trouxas das caldas."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ทองหยิบ",
+      "nationwide": true
+    },
+    {
+      "id": "thapthim-krop",
+      "nameVi": "Tub tim krob",
+      "nameEn": "Tub tim krob (crispy rubies in coconut milk)",
+      "altNames": [
+        "Crispy rubies",
+        "Thapthim krop",
+        "ทับทิมกรอบ"
+      ],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "water chestnut",
+        "tapioca flour",
+        "grenadine or red colouring",
+        "coconut milk",
+        "ice"
+      ],
+      "taste": [
+        "sweet",
+        "crunchy",
+        "creamy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Water chestnut cubes coated in red-tinted tapioca, served in sweet coconut milk over ice.",
+        "vi": "Water chestnut cubes coated in red-tinted tapioca, served in sweet coconut milk over ice."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/thapthim-krop.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Thapthim krop - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thapthim_krop"
+        },
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Named 'crispy rubies' for its look; listed by CNN Travel among the world's 50 best desserts."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ทับทิมกรอบ",
+      "nationwide": true
+    },
+    {
+      "id": "khanom-piak-pun",
+      "nameVi": "Khanom piak pun",
+      "nameEn": "Khanom piak pun (coconut-ash pudding)",
+      "altNames": [
+        "Kanom piakpoon",
+        "ขนมเปียกปูน"
+      ],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "rice flour",
+        "tapioca flour",
+        "coconut milk",
+        "sugar",
+        "coconut ash"
+      ],
+      "taste": [
+        "sweet",
+        "smoky",
+        "chewy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Jet-black, smoky stirred pudding of rice and tapioca flour coloured with coconut-husk ash.",
+        "vi": "Jet-black, smoky stirred pudding of rice and tapioca flour coloured with coconut-husk ash."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khanom-piak-pun.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Khanom piak pun - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kanom_piakpoon"
+        },
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Thought to be adapted from stirred sweets like kalamae; often made for merit-making on holy days."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ขนมเปียกปูน",
+      "nationwide": true
+    },
+    {
+      "id": "thot-man-pla",
+      "nameVi": "Tod mun pla",
+      "nameEn": "Tod mun pla (Thai fish cakes)",
+      "altNames": [
+        "Tod mun",
+        "Pla het",
+        "Thot man pla",
+        "ทอดมันปลา"
+      ],
+      "category": "snack",
+      "dishType": "fried",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "minced fish",
+        "red curry paste",
+        "yardlong beans",
+        "kaffir lime leaves",
+        "cucumber relish"
+      ],
+      "taste": [
+        "savory",
+        "spicy",
+        "herbal",
+        "chewy"
+      ],
+      "dietary": [
+        "contains-fish"
+      ],
+      "mealTimes": [
+        "lunch",
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Springy fried patties of minced fish, red curry paste, long beans and lime leaves with cucumber relish.",
+        "vi": "Springy fried patties of minced fish, red curry paste, long beans and lime leaves with cucumber relish."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/thot-man-pla.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Classic Thai fried starter; knife fish (pla krai) is popular."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "th",
+      "spiceLevel": 1,
+      "nameScript": "ทอดมันปลา",
+      "nationwide": true
+    },
+    {
+      "id": "o-aew",
+      "nameVi": "O-aew",
+      "nameEn": "O-aew (Phuket shaved-ice jelly)",
+      "altNames": [
+        "O-eo",
+        "Oh-aew",
+        "โอ๋เอ๋ว"
+      ],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "provinceId": "th-phuket",
+          "regionId": "th-south",
+          "role": "primary"
+        }
+      ],
+      "regionIds": [
+        "th-south"
+      ],
+      "ingredients": [
+        "o-aew (creeping fig seed) jelly",
+        "red kidney beans",
+        "shaved ice",
+        "syrup"
+      ],
+      "taste": [
+        "sweet",
+        "light",
+        "fresh"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Phuket shaved ice with jelly from creeping-fig seeds, red beans and syrup; a Hokkien legacy.",
+        "vi": "Phuket shaved ice with jelly from creeping-fig seeds, red beans and syrup; a Hokkien legacy."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/o-aew.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "O-aew - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/O-aew"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Brought to Phuket by Hokkien tin-mining immigrants; related to Taiwanese aiyu jelly, via Penang."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "โอ๋เอ๋ว"
+    },
+    {
+      "id": "chaokuai",
+      "nameVi": "Chao kuai",
+      "nameEn": "Chao kuai (grass jelly)",
+      "altNames": [
+        "Chao guay",
+        "Grass jelly",
+        "Chaokuai",
+        "เฉาก๊วย"
+      ],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "grass jelly",
+        "brown sugar",
+        "shaved ice"
+      ],
+      "taste": [
+        "sweet",
+        "herbal",
+        "bitter",
+        "light"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Dark herbal grass jelly served on shaved ice with brown sugar, sometimes with milk or fruit.",
+        "vi": "Dark herbal grass jelly served on shaved ice with brown sugar, sometimes with milk or fruit."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/chaokuai.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Grass jelly - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Grass_jelly"
+        },
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Name from Teochew tsháu-kué."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "เฉาก๊วย",
+      "nationwide": true
+    },
+    {
+      "id": "kafae-boran",
+      "nameVi": "Kafae boran",
+      "nameEn": "Kafae boran (traditional Thai coffee)",
+      "altNames": [
+        "Ancient coffee",
+        "กาแฟโบราณ"
+      ],
+      "category": "drink",
+      "dishType": "coffee",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "strong coffee",
+        "sweetened condensed milk"
+      ],
+      "taste": [
+        "sweet",
+        "bitter",
+        "rich"
+      ],
+      "dietary": [
+        "contains-dairy",
+        "vegetarian"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Old-style strong coffee served with sweetened condensed milk, hot or iced.",
+        "vi": "Old-style strong coffee served with sweetened condensed milk, hot or iced."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/kafae-boran.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: 'Ancient/traditional coffee', similar to the kopi of Malaysian and Singaporean kopi tiam."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "nameScript": "กาแฟโบราณ",
+      "nationwide": true
+    },
+    {
+      "id": "khao-niao-sangkhaya",
+      "nameVi": "Sticky rice with coconut custard",
+      "nameEn": "Sticky rice with coconut custard",
+      "altNames": [
+        "Khao niao sangkhaya",
+        "ข้าวเหนียวสังขยา"
+      ],
+      "category": "sweet",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "sticky rice",
+        "coconut milk",
+        "eggs",
+        "palm sugar"
+      ],
+      "taste": [
+        "sweet",
+        "creamy",
+        "rich"
+      ],
+      "dietary": [
+        "contains-egg"
+      ],
+      "mealTimes": [
+        "breakfast",
+        "afternoon"
+      ],
+      "description": {
+        "en": "Sweet coconut sticky rice topped with egg-and-coconut custard (sangkhaya).",
+        "vi": "Sweet coconut sticky rice topped with egg-and-coconut custard (sangkhaya)."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khao-niao-sangkhaya.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Coconut jam - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coconut_jam"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Pairs sticky rice with sangkhaya, the egg-coconut custard of Ayutthaya-era egg sweets."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ข้าวเหนียวสังขยา",
+      "nationwide": true
+    },
+    {
+      "id": "khanom-tokyo",
+      "nameVi": "Khanom Tokyo",
+      "nameEn": "Khanom Tokyo (Thai rolled pancake)",
+      "altNames": [
+        "Khanom Tokiao",
+        "ขนมโตเกียว"
+      ],
+      "category": "snack",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "wheat batter",
+        "custard cream",
+        "or sausage and sweet chili sauce"
+      ],
+      "taste": [
+        "sweet",
+        "savory"
+      ],
+      "dietary": [
+        "contains-egg",
+        "contains-dairy"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Thin pancake rolled around sweet custard or a savoury sausage filling; a school-gate street snack.",
+        "vi": "Thin pancake rolled around sweet custard or a savoury sausage filling; a school-gate street snack."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khanom-tokyo.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Khanom Tokyo - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khanom_Tokyo"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Believed first sold in 1967 at Bangkok's Thai-Daimaru store; inspired by Japanese dorayaki."
+      },
+      "dataset": "seed",
+      "prominence": 2,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ขนมโตเกียว",
+      "nationwide": true
+    },
+    {
+      "id": "khanom-thang-taek",
+      "nameVi": "Khanom thang taek",
+      "nameEn": "Khanom thang taek (poor man's pancake)",
+      "altNames": [
+        "Poor man's pancake",
+        "ขนมถังแตก"
+      ],
+      "category": "snack",
+      "dishType": "dessert",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "rice flour",
+        "coconut milk",
+        "shredded coconut",
+        "sugar",
+        "sesame"
+      ],
+      "taste": [
+        "sweet",
+        "crunchy"
+      ],
+      "dietary": [
+        "vegan"
+      ],
+      "mealTimes": [
+        "afternoon"
+      ],
+      "description": {
+        "en": "Bubbly folded pancake topped with shredded coconut, sugar and sesame; a temple-fair favourite.",
+        "vi": "Bubbly folded pancake topped with shredded coconut, sugar and sesame; a temple-fair favourite."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/khanom-thang-taek.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Khanom thang taek - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Khanom_thang_taek"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Name means 'broken bucket', an idiom for being broke; once sold only at temple fairs."
+      },
+      "dataset": "seed",
+      "prominence": 3,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "ขนมถังแตก",
+      "nationwide": true
+    },
+    {
+      "id": "sate",
+      "nameVi": "Thai satay",
+      "nameEn": "Thai satay",
+      "altNames": [
+        "Satay",
+        "Moo satay",
+        "Sate",
+        "สะเต๊ะ"
+      ],
+      "category": "snack",
+      "dishType": "skewer",
+      "origins": [
+        {
+          "regionId": "th-central",
+          "role": "associated"
+        }
+      ],
+      "regionIds": [
+        "th-north",
+        "th-northeast",
+        "th-central",
+        "th-south"
+      ],
+      "ingredients": [
+        "pork, chicken or beef",
+        "peanut sauce",
+        "pickled cucumber (achat)"
+      ],
+      "taste": [
+        "savory",
+        "sweet",
+        "smoky",
+        "nutty"
+      ],
+      "dietary": [
+        "contains-pork",
+        "contains-poultry",
+        "contains-peanut"
+      ],
+      "mealTimes": [
+        "afternoon",
+        "dinner"
+      ],
+      "description": {
+        "en": "Marinated meat grilled on bamboo skewers with peanut sauce and pickled cucumber.",
+        "vi": "Marinated meat grilled on bamboo skewers with peanut sauce and pickled cucumber."
+      },
+      "photos": [
+        {
+          "url": "/images/dishes/sate.webp",
+          "credit": "AI-generated illustration (OpenAI image generation) — not a real photo of this dish",
+          "license": "Provided by K's Experience (AI-generated)"
+        }
+      ],
+      "sources": [
+        {
+          "title": "List of Thai dishes - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/List_of_Thai_dishes"
+        },
+        {
+          "title": "Satay - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Satay"
+        }
+      ],
+      "verification": {
+        "status": "seed-unverified",
+        "notes": "D183 research: Southeast Asian skewered grilled meat, served Thai-style with peanut sauce and achat."
+      },
+      "dataset": "seed",
+      "prominence": 1,
+      "country": "th",
+      "spiceLevel": 0,
+      "nameScript": "สะเต๊ะ",
       "nationwide": true
     }
   ]
