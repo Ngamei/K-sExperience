@@ -16,6 +16,19 @@ Changed in `data/source/venue-research/geocoded.json` only; `npm run data:restau
 **Known issue (not fixed here):** ~130 other Food venues also show "TP. Hồ Chí Minh" as their neighbourhood, mostly from Google Maps place-link batches (PO-GMAPS-*) whose geocodes carry no ward. They need a ward lookup pass from their stored coordinates.
 
 `npm run qa` (after merging `main` @ `29c2c51`): exit 0 — 414 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 92 ✓ · e2e-modules 74 ✓.
+
+## Photos for every business type — D195 (2026-12-03, branch `claude/partner-photos-all`, up to date with `main` @ `9efca1c`)
+
+No SQL changed (0030/0034 already allow `photos` for every type), so `test:db` was not needed.
+
+| # | Command / test | Result |
+| --- | --- | --- |
+| 1 | `npm run qa` (typecheck, lint, unit+integration, build, e2e, e2e-auth, e2e-modules) | ✅ exit 0 · vitest 55 files / 429 tests · e2e 231 passed, 3 skipped · e2e-auth 100 passed · e2e-modules 74 passed |
+| 2 | `tests/unit/partner-photos.test.ts` | ✅ 5: new cover keeps the old as photo 2; full gallery → replaces the cover; add ≤ 6 / no duplicates; move / use as cover; schema refuses a 7th photo or a foreign URL |
+| 3 | `e2e-auth/partner-portal.spec.ts` "Photos for every business type (D195)" | ✅ desktop + mobile: Admin invites to `sample-boutique` → editor (Boutique) has no "Photos: coming later"; tap banner → file chooser → cover; gallery add, use as cover, change banner again (old cover becomes photo 2), remove, .txt refused; saved draft not public (default hero); Publish → `pubs.photos` = [cover, second], hero src = cover, public gallery 2 photos; Admin "remove update" → default hero, no gallery |
+| 4 | Existing Pilates photo test (D184) and test business (D187) | ✅ unchanged behaviour (shared gallery, `pilates-*` test ids kept) |
+
+Evidence: screenshots of the editor and the published sample page (desktop + mobile) taken during test 3. Known issue: removed / unpublished photo files stay in the public bucket (unlinked) — PARTNER-19 follow-up.
 ## KEX-SEC-01 Admin role race — D194 (2026-12-03, branch `claude/admin-role-race`, `main` @ `9efca1c` merged in)
 
 | # | Check | Result |
