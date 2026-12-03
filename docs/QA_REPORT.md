@@ -9,6 +9,7 @@
 | 3 | `e2e-auth/booking-prepay.spec.ts` | ✅ 3 tests × desktop + mobile on `sample-pilates-studio`: payout account → 30 % deposit → request (prepay note 135.000₫) → Confirm → QR payload (BIN, account, amount, code) + copy rows + countdown → I've paid → studio sees it → Received → confirmed; expiry → late Received; first-visit editor (not-below-price blocked, −92 %) → card on top → 1-person prepaid booking → "already used" |
 | 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **439** unit/integration · build · e2e **231** + 3 skipped · auth e2e **108** · modules e2e **74** |
 | 5 | `npm run test:db` + `npm run qa` after renumbering to **0038 / D199** and merging `main` @ `f0add9b` (0036 promotion, 0037 book-on-K's) | ✅ ALL DB TESTS PASSED (**471**; + `P2×SEAM:` an ad-attributed paid booking is charged at Received, never while waiting for payment; + notification kinds keep every earlier kind) · qa exit 0 — **456** unit/integration · e2e **231** + 3 skipped · auth e2e **114** · modules e2e **74** |
+| 6 | `npm run test:db` + `npm run qa` after merging `main` @ `c569dee` (#74) | ✅ ALL DB TESTS PASSED (**471**) · qa exit 0 — **456** unit/integration · e2e **231** + 3 skipped · auth e2e **114** · modules e2e **74** |
 
 Not verified: the live Supabase project (migration not applied — merge to `main` applies it, D65); a real bank app scanning the QR (payload format is unit-tested against the EMVCo/NAPAS layout); auto-confirm (needs PO).
 
