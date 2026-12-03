@@ -4,7 +4,7 @@
  * credited by K's staff), history, one campaign per business (pay per booking ★ default / per tap, placements, area,
  * daily cap, what to promote), 7-day stats, the weekly-slot grid, and the trust rules. Everything is closed until the
  * PO sets prices / K's bank account in Admin; a sample (test) business can try it all but is never shown as an ad.
- * The 0033 functions are the security boundary; this screen only explains and asks.
+ * The 0036 functions are the security boundary; this screen only explains and asks.
  */
 import Link from "next/link";
 import { useMemo, useState, type ReactNode } from "react";

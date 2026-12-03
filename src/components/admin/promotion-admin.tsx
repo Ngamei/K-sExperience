@@ -2,7 +2,7 @@
 /**
  * Admin → Promotion (D190). Settings (the PO's prices + K's bank account; empty = promotion hidden), top-ups waiting
  * for the money to arrive (credit = after checking K's bank statement), balance adjustments with a reason, and the
- * campaign list with pause / resume. Money-moving actions are admin-only in the database (0033); other staff read.
+ * campaign list with pause / resume. Money-moving actions are admin-only in the database (0036); other staff read.
  */
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
@@ -23,7 +23,7 @@ const err = (e: unknown) => P.errors[promotionErrorCode(e instanceof Error ? e.m
 
 export function PromotionAdmin({ enabled, tab }: { enabled: boolean; tab: PromotionTab }) {
   if (!enabled) return (
-    <p className={box + " text-sm text-muted"} data-testid="admin-promotion-local">Promotion (balance, top-ups, campaigns, weekly slots) lives in Supabase (migration 0033) and is shown here to signed-in staff.</p>
+    <p className={box + " text-sm text-muted"} data-testid="admin-promotion-local">Promotion (balance, top-ups, campaigns, weekly slots) lives in Supabase (migration 0036) and is shown here to signed-in staff.</p>
   );
   return (
     <div className="space-y-4" data-testid={`admin-promotion-${tab}`}>

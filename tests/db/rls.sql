@@ -1140,7 +1140,7 @@ insert into results select 'X: the test owner reads their sample and nothing els
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
 insert into results select 'X: another signed-in user cannot read it', count(*) = 0 from restaurants where id like 'sample-%';
 reset role;
--- 0033 D190: promotion — prepaid balance, campaigns, weekly slots, sponsored slot, booking-charge seam ------------
+-- 0036 D190: promotion — prepaid balance, campaigns, weekly slots, sponsored slot, booking-charge seam ------------
 reset role;
 insert into auth.users (id, email, email_confirmed_at) values
   ('00000000-0000-0000-0000-000000000201', 'promo-a@example.com', now()),

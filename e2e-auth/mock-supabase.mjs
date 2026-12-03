@@ -410,7 +410,7 @@ createServer(async (req, res) => {
         t.status = "invited"; return send(res, 200, token);
       }
     }
-    // ---- 0033 Promotion (D190). Emulates the RPC rules; the real ones (RLS, balance ≥ 0, idempotency) are tested in PostgreSQL.
+    // ---- 0036 Promotion (D190). Emulates the RPC rules; the real ones (RLS, balance ≥ 0, idempotency) are tested in PostgreSQL.
     {
       const Q = db.promo, S = Q.settings, adminP = db.roles[sub] === "admin";
       const prefuse = (code) => send(res, 400, { code: "P0001", message: `promotion_refused:${code}`, details: null, hint: null });

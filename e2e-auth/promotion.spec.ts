@@ -1,5 +1,5 @@
 /**
- * D190 — Promotion end to end, in Supabase mode against the mock (mock-supabase.mjs emulates the 0033 rules; balance
+ * D190 — Promotion end to end, in Supabase mode against the mock (mock-supabase.mjs emulates the 0036 rules; balance
  * never below 0, idempotent charges, tap dedupe, weekly capacity and "samples never sponsored" are tested in
  * PostgreSQL by `npm run test:db`). Prices / bank details below are TEST VALUES only — the PO sets the real ones.
  * Owner (B3): the K's test business sample-pilates-studio — coming soon while off; Admin fills settings; VietQR top-up

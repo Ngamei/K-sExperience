@@ -1,4 +1,4 @@
--- 0033 · Promotion: self-serve prepaid balance (D190, build-order step 4; mockups B3 owner tab + B4 sponsored slot).
+-- 0036 · Promotion: self-serve prepaid balance (D190, build-order step 4; mockups B3 owner tab + B4 sponsored slot).
 --
 -- PO rules (03/12/2026): listing is always free; K's earns only from promotion. A business tops up a prepaid balance
 -- (VietQR transfer to K's own account, staff confirm the money arrived), then spends it per booking (default) or per

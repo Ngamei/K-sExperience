@@ -1,6 +1,6 @@
 "use client";
 /**
- * Promotion data access (D190, migration 0033). Every write is an RPC; the database checks partner access, admin role,
+ * Promotion data access (D190, migration 0036). Every write is an RPC; the database checks partner access, admin role,
  * balance (never below 0), eligibility and idempotency. Reads go through RLS (owners: own business; staff: all).
  */
 import type { SupabaseClient } from "@supabase/supabase-js";

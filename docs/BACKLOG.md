@@ -251,7 +251,7 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 
 | ID | Owner | Item | Status |
 | --- | --- | --- | --- |
-| PROMO-01 | CC | Prepaid balance, VietQR top-up (admin credits), campaigns, weekly slots, sponsored slot, owner tab + Admin section (migration 0033) | ✅ built on `claude/promotion-balance`; tests in `docs/QA_REPORT.md` |
+| PROMO-01 | CC | Prepaid balance, VietQR top-up (admin credits), campaigns, weekly slots, sponsored slot, owner tab + Admin section (migration 0036) | ✅ built on `claude/promotion-balance`; tests in `docs/QA_REPORT.md` |
 | PROMO-02 | PO | Real prices (per booking, per tap, weekly slot), top-up chips, K's company bank account → Admin → Promotion → Settings, then switch on | ⬜ needs PO |
 | PROMO-03 | PO | VAT invoices for top-ups; terms for unused balance; whether a per-booking charge needs the booking to come from the ad | ⬜ needs PO |
 | PROMO-04 | Orchestrator | Wire `promotion_charge_booking` / `promotion_refund_booking` into the D189 booking confirm / no-show functions | ⬜ after D189 merges |
