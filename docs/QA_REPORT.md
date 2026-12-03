@@ -31,6 +31,7 @@ CI `e2e (main)` [desktop] failed intermittently on `passport.spec.ts:58` (press 
 | README step 6 generators | seed.sql shopping 11 items / 38 establishments / 42 offerings; export 1146 establishments, 1221 offerings |
 | `npm run qa` | exit 0 — 408 unit/integration · e2e 229 ✓ (3 skipped) · e2e-auth 88 ✓ · e2e-modules 74 ✓ |
 | `npm run qa` after merging `main` @ `2e56d07` | exit 0 — 408 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 88 ✓ · e2e-modules 74 ✓ |
+| `npm run qa` after merging `main` @ `19db867` (Shopping decision renumbered D187 → D188; D187 = K's test businesses) | exit 0 — 408 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 90 ✓ · e2e-modules 74 ✓ |
 
 Known issue: intake accepts a geocoder `exact` pin without comparing its ward to the ward the source names (caught manually here) — proposed check in AGENT_HANDOVER.
 
