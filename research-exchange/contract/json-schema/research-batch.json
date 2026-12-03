@@ -64,6 +64,9 @@
           "district": {
             "type": "string"
           },
+          "ward": {
+            "type": "string"
+          },
           "venueType": {
             "type": "string"
           },

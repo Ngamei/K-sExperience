@@ -2,7 +2,7 @@
 
 File: `data/source/experiences/shopping/` · kind: bundle · rows: 91 · written · 2026-12-03
 
-Result: valid; 0 added, 0 updated, 91 unchanged; nothing deleted.
+Result: valid; 0 added, 2 updated, 89 unchanged; nothing deleted.
 
 ### Errors (0)
 - none
@@ -14,6 +14,7 @@ Result: valid; 0 added, 0 updated, 91 unchanged; nothing deleted.
 ### Added (0)
 - none
 
-### Updated (0)
-- none
+### Updated (2)
+- establishment jm-120-quang-trung-120-quang-trung
+- establishment levents-le-van-sy-386-10-le-van-sy
 

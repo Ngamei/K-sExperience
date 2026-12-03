@@ -29,6 +29,12 @@ export const BatchOfferingSchema = z.object({
 export const BatchVenueSchema = z.object({
   id: z.string().optional(),
   name: z.string().min(2), address: z.string().min(4), district: z.string().optional(),
+  /**
+   * The ward the source names, as printed (current 2025 names, e.g. "Phường Bến Thành"). Optional; when given, a
+   * geocoded pin (exact or street) whose ward differs is rejected — e.g. "52 Nguyễn Trãi, Phường Bến Thành" that the
+   * geocoder places on Nguyễn Trãi in former Quận 5. Numbered pre-2025 wards ("Phường 6") are not compared.
+   */
+  ward: z.string().optional(),
   venueType: z.string().optional(), sources: z.array(Https).min(1),
   dishes: z.array(BatchDishSchema).optional(), offerings: z.array(BatchOfferingSchema).optional(),
   lon: z.number().nullable().optional(), lat: z.number().nullable().optional(),
@@ -194,12 +200,27 @@ export function validateVenues(batch: Batch, ctx: ValidationCtx): VenueVerdict[]
 }
 
 /** Geocode sanity: the matched place must be on the stated street and near the stated former district. */
-export function geocodeProblem(v: Pick<BatchVenue, "address" | "district">, g: { lon?: number; lat?: number; failed?: boolean; reason?: string; displayName?: string; precision?: string } | undefined, districtCentres: Record<string, LngLat>): string | null {
+/** Ward name reduced for comparison ("Phường Bến Thành" → "ben thanh"); null for numbered pre-2025 wards ("Phường 6", "P.11"). */
+export function wardKey(ward: string | null | undefined): string | null {
+  if (!ward) return null;
+  const k = normalizeVi(ward).replace(/^(phuong|xa|dac khu|ward|p)\.?\s+/, "").replace(/\s+(ward|commune)$/, "").trim();
+  return !k || /^\d+$/.test(k) ? null : k;
+}
+
+/** KEX-QA-04: the geocoder's ward must match the ward the source names (when both are known and comparable). */
+export function wardProblem(sourceWard: string | undefined, pinWard: string | null | undefined): string | null {
+  const a = wardKey(sourceWard), b = wardKey(pinWard);
+  return a && b && a !== b ? `pin is in ${pinWard}, but the source names ${sourceWard} — exact location unconfirmed` : null;
+}
+
+export function geocodeProblem(v: Pick<BatchVenue, "address" | "district" | "ward">, g: { lon?: number; lat?: number; failed?: boolean; reason?: string; displayName?: string; precision?: string; ward?: string | null } | undefined, districtCentres: Record<string, LngLat>): string | null {
   if (!g || g.failed || g.lon === undefined || g.lat === undefined) return `not geocoded: ${g?.reason ?? "no result"}`;
   const street = streetOf(v.address);
   if (street && g.displayName && !normalizeVi(g.displayName).includes(street)) return `geocoder matched "${g.displayName}", which is not on ${v.address.split(",")[0]}`;
   const c = v.district ? districtCentres[v.district] : undefined;
   if (c && haversineKm(c, [g.lon, g.lat]) > 6) return `geocoded ${haversineKm(c, [g.lon, g.lat]).toFixed(1)} km from ${v.district}`;
+  const ward = wardProblem(v.ward, g.ward);
+  if (ward) return ward;
   // A street-level pin (house number not found) on a long street can land in another district: reject when the pin
   // is clearly nearer another district's centre than the stated one (Thủ Đức-area names are one group).
   if (c && g.precision === "street") {

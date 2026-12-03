@@ -4,12 +4,13 @@
   "kind": "venues",
   "agent": "claude-code",
   "researchedOn": "2026-12-03",
-  "method": "SHOP-03 (D188 items). Designer fashion: each brand's OFFICIAL store page read in full (jm.com.vn, libeworkshop.com, dottie.vn, nosbyn.com, levents.asia, ninasaigon.com, kiatelier.webflow.io — allowlisted 2026-12-03); 'Vietnamese label' = business registered in Vietnam per the site footer, or a local shop selling its own designs. Mall units without a street number (Levents Vincom Đồng Khởi / AEON Tân Phú / Vạn Hạnh Mall) and JM's Bình Dương / Vũng Tàu branches left out. Silk & áo dài fabric and chocolate: Mytour.vn guides read in full (last updated 15/11/2026) naming shop + address + product with Vietnamese origin stated; Maison Marou also Wikipedia. Not used: Metiseko and Marou official sites (bot-verification page), Eva Darling-only boutiques (DAPHALE, Dear José, Cong Tri, DATT, CICI, Môi Điên, Devons Studio — single, undated blog source; Nosbyn's address there is outdated), La Belvie (Belgian-style, Vietnamese cacao not stated), silk shops with origin unstated or alley addresses (Thượng Uyển, Phương Mai, Cường Hoàn), áo dài fabric workshops, Tân Định Market (fabric origin unstated). No prices, hours or photos imported. Withheld after the dry run: Maison Marou 90 Xuân Thủy (same address already listed for BiaCraft – Thảo Điền), Dottie The Box Icon (geocoder matched an unrelated building; no OSM object), JM 382 Cách Mạng Tháng 8 / 288 & 468 Lê Văn Sỹ (street pins nearer a neighbouring district). Nguyễn Trãi and Phan Chu Trinh shops in former Quận 1 are pinned to the OSM street way in Phường Bến Thành (street precision), because the geocoder matched the same numbers in Quận 5 / Bình Thạnh.",
+  "method": "SHOP-03 (D188 items). Designer fashion: each brand's OFFICIAL store page read in full (jm.com.vn, libeworkshop.com, dottie.vn, nosbyn.com, levents.asia, ninasaigon.com, kiatelier.webflow.io — allowlisted 2026-12-03); 'Vietnamese label' = business registered in Vietnam per the site footer, or a local shop selling its own designs. Mall units without a street number (Levents Vincom Đồng Khởi / AEON Tân Phú / Vạn Hạnh Mall) and JM's Bình Dương / Vũng Tàu branches left out. Silk & áo dài fabric and chocolate: Mytour.vn guides read in full (last updated 15/11/2026) naming shop + address + product with Vietnamese origin stated; Maison Marou also Wikipedia. Not used: Metiseko and Marou official sites (bot-verification page), Eva Darling-only boutiques (DAPHALE, Dear José, Cong Tri, DATT, CICI, Môi Điên, Devons Studio — single, undated blog source; Nosbyn's address there is outdated), La Belvie (Belgian-style, Vietnamese cacao not stated), silk shops with origin unstated or alley addresses (Thượng Uyển, Phương Mai, Cường Hoàn), áo dài fabric workshops, Tân Định Market (fabric origin unstated). No prices, hours or photos imported. Withheld after the dry run: Maison Marou 90 Xuân Thủy (same address already listed for BiaCraft – Thảo Điền), Dottie The Box Icon (geocoder matched an unrelated building; no OSM object), JM 382 Cách Mạng Tháng 8 / 288 & 468 Lê Văn Sỹ (street pins nearer a neighbouring district). Nguyễn Trãi and Phan Chu Trinh shops in former Quận 1 are pinned to the OSM street way in Phường Bến Thành (street precision), because the geocoder matched the same numbers in Quận 5 / Bình Thạnh. 2026-12-03 correction: source wards added (`ward`); JM 120 Quang Trung and Levents 386/10 Lê Văn Sỹ re-pinned to the OSM street segment in the ward their store pages name (the geocoder had placed them in Thông Tây Hội / Phú Nhuận).",
   "venues": [
     {
       "name": "JM 178 Võ Văn Ngân",
       "address": "178 Võ Văn Ngân",
       "district": "Thủ Đức",
+      "ward": "Phường Thủ Đức",
       "venueType": "boutique",
       "sources": [
         "https://jm.com.vn/he-thong-cua-hang"
@@ -32,6 +33,7 @@
       "name": "JM 680 Sư Vạn Hạnh",
       "address": "680 Sư Vạn Hạnh",
       "district": "Quận 10",
+      "ward": "Phường Hoà Hưng",
       "venueType": "boutique",
       "sources": [
         "https://jm.com.vn/he-thong-cua-hang"
@@ -54,6 +56,7 @@
       "name": "JM 283 Nguyễn Trãi",
       "address": "283 Nguyễn Trãi",
       "district": "Quận 5",
+      "ward": "Phường An Đông",
       "venueType": "boutique",
       "sources": [
         "https://jm.com.vn/he-thong-cua-hang"
@@ -76,6 +79,7 @@
       "name": "JM 22 Nguyễn Trãi",
       "address": "22T1 Nguyễn Trãi",
       "district": "Quận 1",
+      "ward": "Phường Bến Thành",
       "venueType": "boutique",
       "sources": [
         "https://jm.com.vn/he-thong-cua-hang"
@@ -103,6 +107,7 @@
       "name": "JM 120 Quang Trung",
       "address": "120 Quang Trung",
       "district": "Gò Vấp",
+      "ward": "Phường Gò Vấp",
       "venueType": "boutique",
       "sources": [
         "https://jm.com.vn/he-thong-cua-hang"
@@ -114,17 +119,23 @@
           "url": "https://jm.com.vn/he-thong-cua-hang"
         }
       ],
+      "lon": 106.6731759,
+      "lat": 10.8288432,
       "attributes": {
         "storeTypes": [
           "boutique"
         ]
       },
+      "note": "Pin: OpenStreetMap way 32584390 (Quang Trung, Phường Gò Vấp — the ward JM's store page names); house number not mapped, street-level only. Corrected 2026-12-03: the geocoder's street point was in Phường Thông Tây Hội (KEX-QA-04).",
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/32584390",
       "id": "jm-120-quang-trung-120-quang-trung"
     },
     {
       "name": "JM 649 Quang Trung",
       "address": "649 Quang Trung",
       "district": "Gò Vấp",
+      "ward": "Phường Thông Tây Hội",
       "venueType": "boutique",
       "sources": [
         "https://jm.com.vn/he-thong-cua-hang"
@@ -147,6 +158,7 @@
       "name": "LIBÉ Nguyễn Trãi",
       "address": "52 Nguyễn Trãi",
       "district": "Quận 1",
+      "ward": "Phường Bến Thành",
       "venueType": "boutique",
       "sources": [
         "https://libeworkshop.com/pages/stores",
@@ -175,6 +187,7 @@
       "name": "LIBÉ Lý Tự Trọng",
       "address": "Tầng 1, 26 Lý Tự Trọng",
       "district": "Quận 1",
+      "ward": "Phường Sài Gòn",
       "venueType": "boutique",
       "sources": [
         "https://libeworkshop.com/pages/stores"
@@ -203,6 +216,7 @@
       "name": "Dottie Nguyễn Trãi",
       "address": "170 Nguyễn Trãi",
       "district": "Quận 1",
+      "ward": "Phường Bến Thành",
       "venueType": "boutique",
       "sources": [
         "https://dottie.vn/pages/cua-hang/"
@@ -230,6 +244,7 @@
       "name": "Dottie Lý Tự Trọng",
       "address": "26 Lý Tự Trọng",
       "district": "Quận 1",
+      "ward": "Phường Sài Gòn",
       "venueType": "boutique",
       "sources": [
         "https://dottie.vn/pages/cua-hang/"
@@ -254,6 +269,7 @@
       "name": "Dottie Lê Văn Sỹ",
       "address": "26 Lê Văn Sỹ",
       "district": "Phú Nhuận",
+      "ward": "Phường Phú Nhuận",
       "venueType": "boutique",
       "sources": [
         "https://dottie.vn/pages/cua-hang/"
@@ -276,6 +292,7 @@
       "name": "Nosbyn",
       "address": "9 Phan Chu Trinh",
       "district": "Quận 1",
+      "ward": "Phường Bến Thành",
       "venueType": "boutique",
       "sources": [
         "https://nosbyn.com/"
@@ -303,6 +320,7 @@
       "name": "Levents Nguyễn Trãi",
       "address": "139E Nguyễn Trãi",
       "district": "Quận 1",
+      "ward": "Phường Bến Thành",
       "venueType": "boutique",
       "sources": [
         "https://www.levents.asia/"
@@ -331,6 +349,7 @@
       "name": "Levents Lê Văn Sỹ",
       "address": "386/10 Lê Văn Sỹ",
       "district": "Quận 3",
+      "ward": "Phường Nhiêu Lộc",
       "venueType": "boutique",
       "sources": [
         "https://www.levents.asia/"
@@ -342,17 +361,23 @@
           "url": "https://www.levents.asia/"
         }
       ],
+      "lon": 106.676097,
+      "lat": 10.7888398,
       "attributes": {
         "storeTypes": [
           "boutique"
         ]
       },
+      "note": "Pin: OpenStreetMap way 154823449 (Lê Văn Sỹ, Phường Nhiêu Lộc — the ward Levents' store list names; the shop is in alley 386/10); street-level only. Corrected 2026-12-03: the geocoder's street point was in Phường Phú Nhuận (KEX-QA-04).",
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/154823449",
       "id": "levents-le-van-sy-386-10-le-van-sy"
     },
     {
       "name": "Levents Sư Vạn Hạnh",
       "address": "842 Sư Vạn Hạnh",
       "district": "Quận 10",
+      "ward": "Phường Hòa Hưng",
       "venueType": "boutique",
       "sources": [
         "https://www.levents.asia/"
@@ -375,6 +400,7 @@
       "name": "Nina Saigon (Saigon Concept)",
       "address": "14 Trần Ngọc Diện",
       "district": "Thảo Điền",
+      "ward": "Phường An Khánh",
       "venueType": "boutique",
       "sources": [
         "https://ninasaigon.com/en/"

@@ -10,6 +10,7 @@
       "name": "Exact venue name as signed",
       "address": "House number + street (no ward/district)",
       "district": "Quận 1 (former district, used only to disambiguate geocoding)",
+      "ward": "Phường Bến Thành (the ward the source names, 2025 name — a geocoded pin in another ward is rejected; omit if unknown or a numbered pre-2025 ward)",
       "venueType": "eatery",
       "sources": [
         "https://source-naming-the-venue-and-its-address"
