@@ -6,7 +6,14 @@
  * "Not published yet" and a row without a photo gets K's labelled default illustration (rule 1: nothing invented).
  * K's researched offerings stay listed separately underneath.
  */
+import { useState } from "react";
+import { useQuery } from "@tanstack/react-query";
 import { BadgeCheck, MessageCircle, Play } from "lucide-react";
+import { getSupabase, supabaseEnabled } from "@/lib/supabase/client";
+import { bookingFacts, type OfferBooking } from "@/lib/booking/api";
+import { BookingSheet, type BookingPick } from "@/components/booking/booking-sheet";
+import { useT } from "@/lib/i18n/use-t";
+import { bookingDict } from "@/lib/i18n/booking-dict";
 import type { BusinessProfileModel } from "@/lib/business/profile";
 import { DAYS, type Day, type PartnerOffer } from "@/lib/partner/content";
 import type { BusinessStrings } from "@/lib/i18n/business-dict";
@@ -26,20 +33,27 @@ function price(o: PartnerOffer, s: BusinessStrings["pilates"]) {
   return <span className="whitespace-nowrap font-semibold text-forest" data-testid="pilates-public-price">{vnd(o.price_vnd)}₫{o.unit && <span className="ml-1 text-xs font-normal text-muted">/ {o.unit}</span>}</span>;
 }
 
-/** Days of the week with this class's start times (the studio's fixed timetable). */
-function WeekGrid({ o, s }: { o: PartnerOffer; s: BusinessStrings }) {
+/**
+ * Days of the week with this class's start times (the studio's fixed timetable). D189: when the studio takes
+ * booking requests for this class, every time is a button that opens the booking sheet.
+ */
+function WeekGrid({ o, s, onPick }: { o: PartnerOffer; s: BusinessStrings; onPick?: (slot: string) => void }) {
   const at = (d: Day) => (o.slots ?? []).filter((x) => x.startsWith(d + "-")).map((x) => x.slice(4)).sort();
+  const chip = "rounded-lg bg-sage-soft py-1.5 text-center text-[11.5px] font-semibold text-forest";
   return (
-    <div className="grid grid-cols-7 gap-1" role="table" aria-label={s.pilates.timetable} data-testid="pilates-public-week">
+    <div className="grid grid-cols-7 gap-1" role="table" aria-label={s.pilates.timetable} data-testid="pilates-public-week" data-bookable={Boolean(onPick)}>
       <div role="row" className="contents">{DAYS.map((d) => <span key={d} role="columnheader" className="border-b border-line pb-1 text-center text-[11px] font-semibold text-muted">{s.days[d]}</span>)}</div>
       <div role="row" className="contents">{DAYS.map((d) => { const t = at(d); return (
-        <span key={d} role="cell" className="flex flex-col gap-1">{t.length ? t.map((x) => <span key={x} className="rounded-lg bg-sage-soft py-1.5 text-center text-[11.5px] font-semibold text-forest">{x}</span>) : <span className="py-1.5 text-center text-[11px] text-muted/70">—</span>}</span>); })}</div>
+        <span key={d} role="cell" className="flex flex-col gap-1">{t.length ? t.map((x) => onPick
+          ? <button key={x} type="button" className={chip + " min-h-11 border border-forest/30 hover:bg-forest hover:text-paper focus-visible:outline-2 focus-visible:outline-forest"} aria-label={`${s.days[d]} ${x}`} onClick={() => onPick(`${d}-${x}`)} data-testid="pilates-slot-book" data-slot={`${d}-${x}`}>{x}</button>
+          : <span key={x} className={chip}>{x}</span>) : <span className="py-1.5 text-center text-[11px] text-muted/70">—</span>}</span>); })}</div>
     </div>
   );
 }
 
-function OfferRow({ o, p, s, trial }: { o: PartnerOffer; p: Partner; s: BusinessStrings; trial?: boolean }) {
+function OfferRow({ o, p, s, trial, booking, onPick }: { o: PartnerOffer; p: Partner; s: BusinessStrings; trial?: boolean; booking?: OfferBooking; onPick?: (pick: BookingPick) => void }) {
   const sp = s.pilates;
+  const { locale } = useT();
   const isPack = o.kind === "package";
   const book = o.booking_url ?? p.bookingUrl;
   const chips = isPack ? [] : [o.format && (o.max_people && o.format !== "1 kèm 1" ? `${o.format} · ${fill(sp.max, { n: String(o.max_people) })}` : o.format), o.equipment, o.duration_min ? fill(sp.minutes, { n: String(o.duration_min) }) : null, o.by_appointment ? sp.byAppointment : null].filter(Boolean) as string[];
@@ -61,7 +75,8 @@ function OfferRow({ o, p, s, trial }: { o: PartnerOffer; p: Partner; s: Business
         {chips.length > 0 && <ul className="flex flex-wrap gap-1.5">{chips.map((c) => <li key={c} className="rounded-full border border-line bg-ivory px-2.5 py-0.5 text-xs text-[#3A5A52]">{c}</li>)}</ul>}
         {packLine && <p className="text-[13px] text-muted">{packLine}</p>}
         {o.note && <p className="text-[13px] text-muted">{o.note}</p>}
-        {!isPack && !o.by_appointment && (o.slots?.length ? <WeekGrid o={o} s={s} /> : o.schedule ? <p className="text-[13px] text-muted">{o.schedule}</p> : <p className="text-[13px] text-muted">{sp.noTimes}</p>)}
+        {booking && <p className="text-xs font-medium text-forest" data-testid="pilates-bookable-hint">{bookingDict(locale).tapToBook}</p>}
+        {!isPack && !o.by_appointment && (o.slots?.length ? <WeekGrid o={o} s={s} onPick={booking && onPick ? (slot) => onPick({ offer: o, booking, slot }) : undefined} /> : o.schedule ? <p className="text-[13px] text-muted">{o.schedule}</p> : <p className="text-[13px] text-muted">{sp.noTimes}</p>)}
         {trial ? (
           <div className="flex flex-wrap items-center gap-2">
             {book && <Button asChild size="sm"><a href={book} target="_blank" rel="noreferrer" data-testid="pilates-public-book-trial">{sp.bookTrial} ↗</a></Button>}
@@ -74,8 +89,16 @@ function OfferRow({ o, p, s, trial }: { o: PartnerOffer; p: Partner; s: Business
   );
 }
 
-export function PilatesClasses({ p, s, researched }: { p: Partner; s: BusinessStrings; researched?: React.ReactNode }) {
+/** D189: the studio's booking settings + places taken (public RPC). Off when the live service is not configured. */
+function useBookingFacts(est?: string) {
+  return useQuery({ queryKey: ["booking-facts", est], queryFn: () => bookingFacts(getSupabase()!, est!), enabled: Boolean(est && supabaseEnabled), retry: false, staleTime: 30_000 });
+}
+
+export function PilatesClasses({ p, s, researched, est, isSample }: { p: Partner; s: BusinessStrings; researched?: React.ReactNode; est?: string; isSample?: boolean }) {
   const sp = s.pilates;
+  const facts = useBookingFacts(est);
+  const [pick, setPick] = useState<BookingPick | null>(null);
+  const bookable = (o: PartnerOffer) => facts.data?.offers.find((b) => b.title === o.title && b.mode === "request" && b.has_times && (o.slots?.length ?? 0) > 0 && !o.by_appointment);
   const trials = p.offers.filter((o) => o.kind === "trial");
   const classes = p.offers.filter((o) => o.kind === "class");
   const packs = p.offers.filter((o) => o.kind === "package");
@@ -85,15 +108,16 @@ export function PilatesClasses({ p, s, researched }: { p: Partner; s: BusinessSt
       <h2 className="font-display text-2xl text-forest">{sp.classes}</h2>
       <p className="mb-3 text-xs text-muted">{fill(sp.updated, { date: p.publishedAt })}</p>
       {p.description && <p className="mb-3 max-w-prose text-sm">{p.description}</p>}
-      {trials.length > 0 && <ul className="space-y-3">{trials.map((o, i) => <OfferRow key={`t${i}`} o={o} p={p} s={s} trial />)}</ul>}
+      {trials.length > 0 && <ul className="space-y-3">{trials.map((o, i) => <OfferRow key={`t${i}`} o={o} p={p} s={s} trial booking={bookable(o)} onPick={setPick} />)}</ul>}
       {[...classes, ...others].length > 0 && <>
         <p className="mt-5 text-xs font-semibold uppercase tracking-[0.1em] text-muted">{sp.classGroup}</p>
-        <ul>{[...classes, ...others].map((o, i) => <OfferRow key={`c${i}`} o={o} p={p} s={s} />)}</ul>
+        <ul>{[...classes, ...others].map((o, i) => <OfferRow key={`c${i}`} o={o} p={p} s={s} booking={o.kind === "class" ? bookable(o) : undefined} onPick={setPick} />)}</ul>
       </>}
       {packs.length > 0 && <>
         <p className="mt-4 text-xs font-semibold uppercase tracking-[0.1em] text-muted">{sp.packageGroup}</p>
         <ul data-testid="pilates-public-packages">{packs.map((o, i) => <OfferRow key={`p${i}`} o={o} p={p} s={s} />)}</ul>
       </>}
+      {est && <BookingSheet est={est} pick={pick} taken={facts.data?.taken ?? []} isSample={isSample} onClose={() => setPick(null)} />}
       {researched && <div className="mt-4 border-t border-line/70 pt-3"><p className="text-xs font-semibold uppercase tracking-[0.1em] text-muted">{sp.researched}</p>{researched}</div>}
     </section>
   );
