@@ -104,10 +104,20 @@ export function bookingIcs(b: { code: string; offer_title: string; establishment
 }
 
 // ------------------------------------------------------------ statuses
-export const BOOKING_STATUSES = ["requested", "suggested", "confirmed", "declined", "expired", "cancelled_by_customer", "cancelled_by_studio", "attended", "no_show"] as const;
+export const BOOKING_STATUSES = ["requested", "suggested", "awaiting_payment", "confirmed", "declined", "expired", "cancelled_by_customer", "cancelled_by_studio", "attended", "no_show"] as const;
 export type BookingStatus = (typeof BOOKING_STATUSES)[number];
 /** Still holding a place (or waiting for an answer). */
-export const isOpenBooking = (s: BookingStatus) => s === "requested" || s === "suggested" || s === "confirmed";
+export const isOpenBooking = (s: BookingStatus) => s === "requested" || s === "suggested" || s === "awaiting_payment" || s === "confirmed";
+
+/** D199 · Monday (HCMC date, "2026-12-07") of the week a class falls in: first-visit spots are counted per week. */
+export function weekOf(at: Date): string {
+  const t = hcmc(at);
+  const back = (t.dow + 6) % 7;
+  const d = new Date(Date.UTC(t.y, t.m - 1, t.d - back));
+  return d.toISOString().slice(0, 10);
+}
+/** HCMC calendar date of an instant ("2026-12-09"). */
+export const hcmcDate = (at: Date) => { const t = hcmc(at); return `${t.y}-${String(t.m).padStart(2, "0")}-${String(t.d).padStart(2, "0")}`; };
 
 /** A `<input type="datetime-local">` value ("2026-12-09T18:00") read as HCMC wall-clock time. */
 export function fromHcmcLocal(value: string): Date | null {

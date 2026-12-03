@@ -1,4 +1,5 @@
 import type { Locale } from "./dict";
+import { payDict } from "./pay-dict";
 
 /** D189 · booking requests copy (customer sheet B1, My bookings, studio tab B2). Vietnamese first; same keys in English. */
 const vi = {
@@ -40,7 +41,7 @@ const vi = {
   studioMessage: "Lời nhắn của studio",
   noticeEmail: "Bạn xem trạng thái tại đây. Email / Zalo khi studio trả lời: sắp có (cần PO duyệt).",
   status: {
-    requested: "Chờ studio xác nhận", suggested: "Studio đề xuất giờ khác", confirmed: "Đã xác nhận", declined: "Studio từ chối", expired: "Hết hạn",
+    requested: "Chờ studio xác nhận", suggested: "Studio đề xuất giờ khác", awaiting_payment: "Đã nhận · chờ thanh toán", confirmed: "Đã xác nhận", declined: "Studio từ chối", expired: "Hết hạn",
     cancelled_by_customer: "Bạn đã hủy", cancelled_by_studio: "Studio đã hủy", attended: "Đã đến", no_show: "Không đến",
   } as Record<string, string>,
   // studio (B2)
@@ -61,11 +62,11 @@ const vi = {
   settingsTitle: "Cài đặt đặt chỗ", settingsFor: "Cài đặt đặt chỗ · {title}",
   mode: "Cách đặt chỗ", modeOff: "Tắt", modeRequest: "Yêu cầu · tôi xác nhận", modeInstant: "Đặt ngay · sắp có",
   spots: "Số chỗ mỗi buổi",
-  paymentLabel: "Thanh toán", payAtStudio: "Tại studio", payDeposit: "Cọc qua VietQR · sắp có", payFull: "Trả đủ · sắp có",
+  paymentLabel: "Thanh toán", payAtStudio: "Tại studio", payDeposit: "Cọc qua VietQR", payFull: "Trả đủ qua VietQR",
   freeCancelLabel: "Hủy miễn phí trước", replyLabel: "Trả lời yêu cầu trong", replyHint: "Quá hạn → yêu cầu tự hết hạn, khách thấy trạng thái “Hết hạn”.",
   cutoffLabel: "Không nhận đặt trong vòng (giờ trước giờ học)",
   hours: "{n} giờ", custom: "Khác",
-  stepNote: "Chưa có thanh toán trực tuyến. K’s không thu tiền đặt chỗ — khách trả trực tiếp cho studio.",
+  stepNote: "K’s không thu tiền đặt chỗ — khách chuyển khoản thẳng vào tài khoản của studio (VietQR) hoặc trả tại studio.",
   save: "Lưu cài đặt", saved: "Đã lưu.",
   noOffers: "Chưa có lớp nào có lịch tuần để nhận đặt chỗ. Thêm giờ học cho lớp trong trang của bạn rồi xuất bản.",
   noTimes: "Lớp này chưa có giờ học hằng tuần (hoặc “Theo lịch hẹn”) — chưa nhận đặt chỗ.",
@@ -78,6 +79,7 @@ const vi = {
     not_found: "Không tìm thấy lượt đặt.", not_yet: "Chỉ điểm danh khi buổi học sắp bắt đầu.", offer_not_published: "Lớp này chưa được xuất bản.",
     offer_has_no_times: "Lớp này chưa có giờ học hằng tuần.", not_partner: "Bạn không quản lý cơ sở này.", not_authenticated: "Hãy đăng nhập.",
     unknown: "Có lỗi xảy ra. Thử lại sau.",
+    ...payDict("vi").errors,
   } as Record<string, string>,
 };
 
@@ -118,7 +120,7 @@ const en: typeof vi = {
   studioMessage: "Message from the studio",
   noticeEmail: "Follow the status here. Email / Zalo when the studio answers: coming (needs PO approval).",
   status: {
-    requested: "Waiting for the studio", suggested: "Studio suggests another time", confirmed: "Confirmed", declined: "Declined by the studio", expired: "Expired",
+    requested: "Waiting for the studio", suggested: "Studio suggests another time", awaiting_payment: "Accepted · waiting for payment", confirmed: "Confirmed", declined: "Declined by the studio", expired: "Expired",
     cancelled_by_customer: "You cancelled", cancelled_by_studio: "Cancelled by the studio", attended: "Attended", no_show: "No-show",
   },
   tabPage: "Public page", tabBookings: "Bookings", newCount: "{n} new",
@@ -138,11 +140,11 @@ const en: typeof vi = {
   settingsTitle: "Booking settings", settingsFor: "Booking settings · {title}",
   mode: "How to book", modeOff: "Off", modeRequest: "Request · I confirm", modeInstant: "Book now · coming",
   spots: "Places per class",
-  paymentLabel: "Payment", payAtStudio: "At the studio", payDeposit: "Deposit by VietQR · coming", payFull: "Pay in full · coming",
+  paymentLabel: "Payment", payAtStudio: "At the studio", payDeposit: "Deposit by VietQR", payFull: "Pay in full by VietQR",
   freeCancelLabel: "Free cancellation up to", replyLabel: "Answer requests within", replyHint: "After that the request expires and the customer sees “Expired”.",
   cutoffLabel: "Stop taking bookings (hours before class)",
   hours: "{n} h", custom: "Other",
-  stepNote: "No online payment yet. K's takes no booking money — customers pay the studio directly.",
+  stepNote: "K's takes no booking money — customers transfer straight to the studio's own account (VietQR) or pay at the studio.",
   save: "Save settings", saved: "Saved.",
   noOffers: "No class has a weekly timetable to book yet. Add class times on your page and publish it.",
   noTimes: "This class has no weekly times (or is by appointment) — it cannot take bookings yet.",
@@ -155,6 +157,7 @@ const en: typeof vi = {
     not_found: "Booking not found.", not_yet: "Attendance opens when the class is about to start.", offer_not_published: "This class is not published.",
     offer_has_no_times: "This class has no weekly times.", not_partner: "You do not manage this place.", not_authenticated: "Please sign in.",
     unknown: "Something went wrong. Try again later.",
+    ...payDict("en").errors,
   },
 };
 

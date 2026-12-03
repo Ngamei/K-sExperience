@@ -5,47 +5,56 @@
  */
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { BookingStatus, Taken } from "./slots";
+import type { DepositType, PaymentMode } from "./payment";
+export type { DepositType, PaymentMode } from "./payment";
 
 export class BookingError extends Error {}
 const fail = (e: { message: string } | null) => { if (e) throw new BookingError(e.message); };
 
 export type BookingMode = "off" | "request";
-export type PaymentMode = "at_studio";
 export interface OfferBooking {
   offer_key: string; title: string; kind: "trial" | "class"; max_people: number | null; has_times: boolean;
   mode: BookingMode; spots: number; free_cancel_hours: number; reply_hours: 2 | 12 | 24; cutoff_hours: number; payment_mode: PaymentMode;
+  /** D199 */ price_vnd: number | null; deposit_type: DepositType | null; deposit_value: number | null; pay_window_min: number;
 }
-export interface BookingFacts { offers: OfferBooking[]; taken: Taken[] }
+/** D199 · the business's first-visit offer when it can be booked now (always prepaid, one per customer). */
+export interface FirstVisitOffer {
+  offer_key: string; title: string; price_vnd: number; published_price_vnd: number; unit: string | null; discount_pct: number;
+  spots_per_week: number; starts_on: string; ends_on: string; used: { week: string; n: number }[]; mine_used: boolean;
+}
+export interface BookingFacts { offers: OfferBooking[]; taken: Taken[]; first_visit: FirstVisitOffer | null }
 export interface Booking {
   id: string; code: string; establishment_id: string; establishment_name: string; establishment_address: string | null; lat: number | null; lon: number | null; is_sample: boolean;
   customer_name: string; offer_key: string; offer_title: string; offer_kind: "trial" | "class";
   slot_start: string; slot_end: string; party_size: number; first_time: boolean; note: string | null; share_phone: boolean; customer_phone: string | null;
   status: BookingStatus; suggested_start: string | null; suggested_end: string | null; studio_message: string | null;
   payment_mode: PaymentMode; price_vnd: number | null; price_unit: string | null; free_cancel_hours: number; reply_deadline: string; late_cancel: boolean;
+  /** D199 */ amount_due_vnd: number | null; published_price_vnd: number | null; first_visit_offer: boolean; pay_deadline: string | null;
+  customer_paid_at: string | null; paid_at: string | null;
   created_at: string; updated_at: string; decided_at: string | null;
 }
-export type BookingSettingsInput = Pick<OfferBooking, "mode" | "spots" | "free_cancel_hours" | "reply_hours" | "cutoff_hours" | "payment_mode">;
+export type BookingSettingsInput = Pick<OfferBooking, "mode" | "spots" | "free_cancel_hours" | "reply_hours" | "cutoff_hours" | "payment_mode" | "deposit_type" | "deposit_value" | "pay_window_min">;
 
 /** Error code from a refused call: booking_refused:<code>, or the generic access codes. */
 export function bookingErrorCode(message: string | undefined): string {
   const m = message ?? "";
   const r = m.match(/booking_refused:([a-z_]+)/);
   if (r) return r[1];
-  for (const c of ["not_partner", "not_authenticated"]) if (m.includes(c)) return c;
+  for (const c of ["not_partner", "not_owner", "not_authenticated"]) if (m.includes(c)) return c;
   return "unknown";
 }
 
 export async function bookingFacts(sb: SupabaseClient, est: string): Promise<BookingFacts> {
   const { data, error } = await sb.rpc("booking_offer_settings", { est }); fail(error);
   const d = (data ?? {}) as Partial<BookingFacts>;
-  return { offers: d.offers ?? [], taken: d.taken ?? [] };
+  return { offers: d.offers ?? [], taken: d.taken ?? [], first_visit: d.first_visit ?? null };
 }
-export async function requestBooking(sb: SupabaseClient, a: { est: string; offerKey: string; slot: Date; party: number; firstTime: boolean; note?: string; sharePhone: boolean; phone?: string }): Promise<{ id: string; code: string; reply_deadline: string }> {
+export async function requestBooking(sb: SupabaseClient, a: { est: string; offerKey: string; slot: Date; party: number; firstTime: boolean; note?: string; sharePhone: boolean; phone?: string; firstVisit?: boolean }): Promise<{ id: string; code: string; reply_deadline: string; amount_due_vnd: number | null; pay_window_min: number }> {
   const { data, error } = await sb.rpc("request_booking", {
     est: a.est, okey: a.offerKey, slot: a.slot.toISOString(), party: a.party, first: a.firstTime,
-    customer_note: a.note?.trim() || null, share: a.sharePhone, phone: a.sharePhone ? a.phone?.trim() || null : null,
+    customer_note: a.note?.trim() || null, share: a.sharePhone, phone: a.sharePhone ? a.phone?.trim() || null : null, first_visit: Boolean(a.firstVisit),
   }); fail(error);
-  return data as { id: string; code: string; reply_deadline: string };
+  return data as { id: string; code: string; reply_deadline: string; amount_due_vnd: number | null; pay_window_min: number };
 }
 export async function myBookings(sb: SupabaseClient): Promise<Booking[]> {
   const { data, error } = await sb.rpc("my_bookings"); fail(error);
@@ -58,7 +67,7 @@ export async function partnerBookings(sb: SupabaseClient, est: string): Promise<
 /** New requests waiting for an answer, per branch the caller manages (the in-app badge). */
 export async function bookingBadges(sb: SupabaseClient): Promise<Map<string, number>> {
   const { data, error } = await sb.rpc("partner_booking_badges"); fail(error);
-  return new Map(((data ?? []) as { establishment_id: string; new_requests: number }[]).map((r) => [r.establishment_id, r.new_requests]));
+  return new Map(((data ?? []) as { establishment_id: string; new_requests: number; payments_due?: number }[]).map((r) => [r.establishment_id, r.new_requests + (r.payments_due ?? 0)]));
 }
 export async function setBookingSettings(sb: SupabaseClient, est: string, offerKey: string, settings: BookingSettingsInput) {
   const { error } = await sb.rpc("set_booking_settings", { est, okey: offerKey, settings }); fail(error);
@@ -74,4 +83,39 @@ export async function cancelBooking(sb: SupabaseClient, id: string, message?: st
 }
 export async function markAttendance(sb: SupabaseClient, id: string, attended: boolean) {
   const { error } = await sb.rpc("mark_attendance", { bid: id, attended }); fail(error);
+}
+
+// ------------------------------------------------------------ D199 · prepaid bookings (migration 0038)
+export interface PayoutAccount { bank_bin: string; account_no: string; account_name: string; updated_at: string; verified_by_ks?: boolean }
+export interface BookingPayment { bank_bin: string; account_no: string; account_name: string; amount_vnd: number; message: string; pay_deadline: string }
+export interface SavedFirstVisit { offer_key: string; price_vnd: number; spots_per_week: number; starts_on: string; ends_on: string; active: boolean; live: boolean }
+
+/** The branch's own payout account (owners + managers; K's staff also see the "verified" flag). */
+export async function payoutAccount(sb: SupabaseClient, est: string): Promise<PayoutAccount | null> {
+  const { data, error } = await sb.rpc("payout_account", { est }); fail(error);
+  return (data ?? null) as PayoutAccount | null;
+}
+/** Owners only. All null removes the account (refused while a class takes prepayment). */
+export async function setPayoutAccount(sb: SupabaseClient, est: string, v: { bin: string; account: string; holder: string } | null) {
+  const { error } = await sb.rpc("set_payout_account", { est, bin: v?.bin ?? null, account: v?.account.trim() ?? null, holder: v?.holder ?? null }); fail(error);
+}
+export async function myFirstVisitOffer(sb: SupabaseClient, est: string): Promise<SavedFirstVisit | null> {
+  const { data, error } = await sb.rpc("my_first_visit_offer", { est }); fail(error);
+  return (data ?? null) as SavedFirstVisit | null;
+}
+export async function setFirstVisitOffer(sb: SupabaseClient, est: string, v: { offer_key: string; price_vnd: number; spots_per_week: number; starts_on: string; ends_on: string } | null) {
+  const { error } = await sb.rpc("set_first_visit_offer", { est, details: v }); fail(error);
+}
+/** What to pay and to whom — only for the customer of a booking waiting for payment (and the studio). */
+export async function bookingPayment(sb: SupabaseClient, id: string): Promise<BookingPayment> {
+  const { data, error } = await sb.rpc("booking_payment", { bid: id }); fail(error);
+  return data as BookingPayment;
+}
+/** "I've paid": tells the studio to look in its bank app; the studio still confirms. */
+export async function customerPaid(sb: SupabaseClient, id: string) {
+  const { error } = await sb.rpc("booking_customer_paid", { bid: id }); fail(error);
+}
+/** "Đã nhận tiền / Received" (studio). */
+export async function markPaid(sb: SupabaseClient, id: string) {
+  const { error } = await sb.rpc("mark_booking_paid", { bid: id }); fail(error);
 }
