@@ -55,6 +55,7 @@ Status: ✅ done · 🔄 in progress · ⬜ todo · ⛔ blocked (reason).
 | KEX-IMPORT-01 | P0 | CC | Unknown spice preserved through intake/merge/bundled/Supabase (0009); strict spice limits exclude unknown | unit 10 + DB 4 + GPT-CAT-001 rows checked | ✅ on review branch — Codex review; GPT-CAT-001 apply still held by owner |
 | KEX-QA-02 | P1 | CC | Xuân Thủy pair kept street precision (no exact pin available) + approximate label in all modes + shared-pin intake warning; Bùi Viện & Phú Mỹ Hưng staged (CC-BARS-003, OSM-mapped, apply held); Hoàng Sa withheld | e2e + intake smoke test | ✅ on review branch — Codex review |
 | KEX-QA-03 | P0 | CC | Source-derived pin precision (exact / building / street), supplied pins take precedence, dry-run/apply parity via selected-pin snapshot, migration 0010, building label in UI | unit 6 + DB 2 + intake smoke tests | ✅ on review branch — Codex review; CC-BARS-003 still held |
+| KEX-QA-04 | P1 | CC | **Ward check in intake (D192):** batch `ward` = the ward the source names; a geocoded pin in another ward is rejected (exact pins too). Fixed JM 120 Quang Trung and Levents 386/10 Lê Văn Sỹ | `tests/unit/exchange.test.ts`, CC-SHOP-004 dry run flags exactly the two | ✅ 2026-12-03 |
 | NB-01 | P0 | CC | Neighbourhood coverage audit + matrix + Tier 1 gaps (`npm run data:neighbourhoods` → docs/NEIGHBOURHOOD_COVERAGE.md) | report | ✅ (provisional polygons) |
 | NB-02 | P0 | PO/Business/Product + CX | Review polygons, wards, publish thresholds, analytics/consent (docs/NEIGHBOURHOODS.md §6) | decisions | ⬜ |
 | NB-03 | P1 | CC | Research CC-TD*/CC-SALA*/CC-CBD* batches (queue.json) after NB-02 | intake reports | ⬜ planned |
@@ -148,6 +149,7 @@ Owners: **CC** Claude Code · **CX** Codex · **GPT** ChatGPT · **PO** Product 
 | PARTNER-15 | P2 | PO→CC | Pilates follow-ups: PO answers to canvas questions A–D (package schedule, trial format, fixed equipment list, photos); Admin removal of a single partner photo (today: remove the update / hide the page, A6); Vietnamese labels for stored preset values in the English UI | PO decision | ⬜ |
 | PARTNER-16 | P1 | CC | **K's test businesses** (D187, migration 0031): 8 labelled sample businesses, one per page type, invitable by staff, private preview page `/partner/sample/` | `test:db` (6 X: checks) + auth e2e (desktop + mobile) | 🟡 PR open |
 | BOOK-01 | P1 | CC | **Booking requests + pay at the studio** (D189, migration 0035, WS1): per-class settings, customer sheet on the Pilates week grid, My bookings (`/bookings/`), studio Bookings tab with badge, attendance → Passport stamp | `test:db` (54 B: checks) + unit (`booking-slots`) + auth e2e `bookings.spec.ts` (3 × desktop + mobile) | 🟡 PR open |
+| BOOK-01b | P0 | CC | **Book on K's unblocks publishing** (D198, migration 0037): per-class "Customers book on K's" toggle satisfies `offer_booking` with weekly times; publish turns booking on (request mode) the first time | `test:db` `K:` checks, unit `offerMissing`, auth e2e "D198" | ✅ on review
 | BOOK-02 | P2 | PO→CC | Booking notifications by email / Zalo (provider = paid/outside service, rule 8); "prepay after 2 no-shows" reminder | PO decision | ⛔ needs PO |
 | BOOK-03 | P1 | CC | **Prepaid bookings + first-visit offer** (D196, migration 0038, WS2): payout account (owners; private), deposit / full by VietQR to the studio, awaiting payment → Received, expiry + late payment, first-visit offer card + editor | ✅ PR (branch `claude/booking-prepay`) |
 | BOOK-04 | P2 | PO→CC | Auto-confirm when money arrives (payOS / SePay / Casso webhook → `booking_confirm_paid`); confirm 30-min payment window; decide the first-visit discount cap; phone verification for one offer per customer; K's check of payout accounts (`staff_verify_payout_account`, no Admin UI yet) | needs PO |
@@ -254,3 +256,24 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | S6-05 | CC + GPT | Photos: reviewed replacement import for Thịt kho trứng and Bánh flan; Ốc Sài Gòn photo; lunch-shortlist dishes first | ⬜ needs the reviewed photo package in `research-exchange/inbox/` |
 | S6-06 | CC | Shopping status: hub feed (`coming-soon`) and app (open) derived from one release state | ✅ `releaseState()` in the registry feeds Settings badges and `/hub/snapshot.json` (schema /2): Shopping, Coffee, Spa, Bars, Nail & beauty, Sport → `pilot`, Food → `live` (D116) |
 | S6-07 | CX | Hosted account + Partner checks (S5-B3/B4) before widening access | ⬜ needs QA environment (S5-B1) |
+
+## Booking & promotion — Promotion (D190, build-order step 4)
+
+| ID | Owner | Item | Status |
+| --- | --- | --- | --- |
+| PROMO-01 | CC | Prepaid balance, VietQR top-up (admin credits), campaigns, weekly slots, sponsored slot, owner tab + Admin section (migration 0036) | ✅ built on `claude/promotion-balance`; tests in `docs/QA_REPORT.md` |
+| PROMO-02 | PO | Real prices (per booking, per tap, weekly slot), top-up chips, K's company bank account → Admin → Promotion → Settings, then switch on | ⬜ needs PO |
+| PROMO-03 | PO | VAT invoices for top-ups; terms for unused balance; whether a per-booking charge needs the booking to come from the ad | ⬜ needs PO |
+| PROMO-04 | CC | Wire `promotion_charge_booking` / `promotion_refund_booking` into the D189 booking confirm / no-show functions (attribution: signed-in ad tap ≤ 7 days before the request) | ✅ in 0036; final attribution rule needs PO |
+| PROMO-05 | PO | Automatic top-up credit from a bank-notification service (payOS / SePay / Casso) — paid/external service (rule 8) | ⬜ needs PO |
+| PROMO-06 | CC | Map pins for ads ("later" on the B4 board); a "Gợi ý tuần này" block beyond the list's top slot | ⬜ later |
+## Dishes with places (D192, PO 2026-12-03)
+
+| ID | Owner | Item | Status |
+| --- | --- | --- | --- |
+| DP-01 | CC | Thailand / Malaysia publish a dish only with a sourced venue; full catalogue kept in source | ✅ build + test |
+| DP-02 | CC + R | Research rounds for dishes without a place (Bangkok, KL, HCMC) | 🟡 rounds 1–2 imported: Bangkok 80/236, KL 121/264, HCMC 144/204; ~140 Thai/Malay dishes not searched yet (search budget per turn) → round 3 |
+| DP-03 | CC | Vietnam: hide dishes without an HCMC place (needs a `published` flag in the database for Supabase mode) | ⬜ follow-up |
+| DP-04 | CC | Thai catalogue duplicate `tod-man-pla` / `thot-man-pla` → one dish | ⬜ |
+| DP-05 | PO | Allow food sites (Time Out, Wongnai, Burpple, Malay Mail, Michelin, SAYS) in the environment network so researchers read pages, not excerpts | ⬜ PO setting |
+

@@ -1,17 +1,17 @@
 # CC-BKK-001 — Bangkok venues (D183)
 
-- Researched: 2026-12-02 · venues in batch: 69
-- Accepted: **61** venues, **85** dish links; pins: exact 17, building 9, street 35
-- Dishes with at least one venue: 38/236
-- Without a venue: aep-mu, archa, bai-liang-pad-kai, bamee-haeng-ped, bamee-moo-daeng, bua-loy, cha-dam-yen, cha-manao, cha-mongkut, cha-ron, chang, chaokuai, cheers-beer, chin-hum, chin-som-mok, chingrit-thot, chu-chee-pla, chuchi-pla-thu-sot, federbrau, foi-thong, hor-mok-pla, kaeng-dok-salae, kaeng-ho, kaeng-kari, kaeng-khae, kaeng-khanun, kaeng-khilek, kaeng-khua, kaeng-khua-mu-bai-chamuang, kaeng-kradang, kaeng-lueang, kaeng-om, kaeng-pa, kaeng-phak-wan-pa, kaeng-phet-pet-yang, kaeng-ranchuan, kaeng-som, kaeng-thepho, kafae-boran, kai-ho-bai-toei, kai-pad-khing, kai-pad-med-mamuang, kai-tun-ya-chin, kaolao, karipap, khaep-mu, khai-luk-khoei, khai-palo, khanom-babin, khanom-chan, khanom-chip, khanom-farang-kudi-chin, khanom-jeen-nam-ngiao, khanom-jeen-nam-ya, khanom-jeen-phuket, khanom-jeen-sao-nam, khanom-khai-pla, khanom-kho, khanom-krok, khanom-kuichai, khanom-mo-kaeng, khanom-phing, khanom-piak-pun, khanom-sane-chan, khanom-sot-sai, khanom-tako, khanom-tan, khanom-thang-taek, khanom-thian, khanom-thuai, khanom-tokyo, khanom-tom, khanom-wun, khao-kan-jin, khao-lam, khao-moo-daeng, khao-mu-krop, khao-na-ped, khao-niao-sangkhaya, khao-pad-american, khao-pad-sapparot, khao-phan-phak, khao-soi-mae-sai, khao-soi-nam-na, khao-tom, khao-tom-kui, khao-tom-mat, khua-chin-som-sai-khai, khua-kling, khua-kraduk, kluai-buat-chi, kluay-khaek, koi, krayasat, kuay-teow-kua-gai, kuay-teow-nuea-pueay, kuay-teow-sukhothai, kuay-teow-tom-yum, kung-chae-nam-pla, kung-sarong, kung-ten, la-tiang, larb-lanna, leng-saep, leo, lo-ba, lot-chong-nam-kathi, luk-chin-ping, luk-chup, mamuang-dong, mamuang-nam-pla-wan, mee-krob, miang-kham, moo-hong, moo-kata, moo-ping, mu-daet-diao, mu-krop, mu-manao, mu-wan, mu-yang, mu-yang-trang, nam-dok-anchan, nam-prik-kapi, nam-prik-kha, nam-prik-long-ruea, nam-prik-maeng-da, nam-prik-ong, nam-prik-pla-chi, nam-takhrai, no-yat-sai-thot, nom-yen, o-aew, o-tao, pad-kee-mao, pad-khana-mu-krop, pad-pak-bung, pad-prik-khing, pad-sator, pad-see-ew, pad-woon-sen, pam-khai-mot, phat-mi-khorat, phla-kung, phuket-beer, pla-kapong-pad-khuen-chai, pla-muek-yang, pla-nueng-manao, pla-ping-top, pla-ra, pla-sam-rot, pla-thot-khamin, pu-ong, pu-pad-pong-kari, roti-sai-mai, ruam-mit, sa-nuea, sai-krok-isan, sakhu-sai-mu, sakhu-thua-dam, sangkhaya-fak-thong, sate, singha, suea-rong-hai, sup-no-mai, tam-khanun, tam-makhuea, tam-som-o-nam-pu, tam-sua, tam-taeng, thai-suki, thapthim-krop, that-khai, thong-ek, thong-yip, thong-yot, thot-man-kung, thot-man-pla, thua-khiao-tom-namtan, thuai-fu, thung-thong, tod-man-pla, tom-jued, tom-khlong, tom-mara, tom-phak-kat-dong, tom-saep, tua-mai-thot, yam-chin-kai, yam-naem-khao-thot, yam-nua, yam-pla-duk-fu, yam-som-o, yam-tao, yam-thale, yam-thua-phu, yam-woon-sen, yen-ta-fo
+- Researched: 2026-12-02 · venues in batch: 103
+- Accepted: **96** venues, **136** dish links; pins: exact 20, building 10, street 66
+- Batches: CC-BKK-001, CC-BKK-002, CC-BKK-006
+- Dishes with at least one venue (published, D189): 80/236
+- Waiting for a venue: 156 (research-exchange/briefs/TH-DISHES-AWAITING-PLACES.md)
 
 ## Rejected
 
 - Jeh O Chula: no pin inside Bangkok for “113 Soi Charat Mueang, Rong Mueang, Pathum Wan, Bangkok 10330”
-- Ongtong Khaosoi (Ari): no pin inside Bangkok for “31 Phahonyothin Soi 7, Samsen Nai, Phaya Thai, Bangkok 10400”
-- Nai Mong Hoi Thod: no pin inside Bangkok for “539 Phlap Phla Chai Rd, Pom Prap, Pom Prap Sattru Phai, Bangkok 10100”
-- Khua Kling Pak Sod (Thonglor): no pin inside Bangkok for “98/1 Thonglor Soi 5, Sukhumvit 55, Khlong Tan Nuea, Watthana, Bangkok 10110”
 - Polo Fried Chicken (Soi Polo): no pin inside Bangkok for “137/1-3 Soi Sanam Khli (Soi Polo), Lumphini, Pathum Wan, Bangkok 10330”
-- 71 Moo Krata: no pin inside Bangkok for “89 Suan Luang Soi 4, Wang Mai, Pathum Wan, Bangkok 10330”
-- Moo Ping Hea Owen: no pin inside Bangkok for “Mouth of Convent Rd (off Silom Rd), Si Lom, Bang Rak, Bangkok 10500”
 - Pad Thai Goong Sod Nai Sa Nga: no pin inside Bangkok for “Trok Lung Wat Hua Lamphong (next to Ruamkatanyu Foundation), Bangkok”
+- Jay Ngor Beef Noodle: no pin inside Bangkok for “679 Nakhon Chaisi Rd, Thanon Nakhon Chai Si, Dusit, Bangkok 10300”
+- Tim's Noodle House: no pin inside Bangkok for “53 Soi Soonvijai Lane 3-2, Bangkok”
+- Thanusingha Bakery House: no pin inside Bangkok for “237 Soi Kudeejeen 7, Thon Buri, Bangkok 10600”
+- Lookshin Anamai: no pin inside Bangkok for “3 Soi Soonwichai 7, Phetchaburi Tat Mai Rd (Phetchaburi 47 Yaek 9), Bang Kapi, Huai Khwang, Bangkok 10320”

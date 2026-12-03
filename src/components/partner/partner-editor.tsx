@@ -161,7 +161,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
         </span>
       </div>
 
-      {pilates && <BranchTabs id={id} active="page" />}
+      <BranchTabs id={id} active="page" bookings={pilates} />
 
       {conflict && (
         <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-[#fff1c2] p-3 text-sm text-[#5f4a0f]" role="alert" data-testid="partner-conflict">

@@ -11,6 +11,38 @@
 
 Not verified: the live Supabase project (migration not applied — merge to `main` applies it, D65); a real bank app scanning the QR (payload format is unit-tested against the EMVCo/NAPAS layout); auto-confirm (needs PO).
 
+## Ward labels for two Pasteur Street taprooms (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
+
+PO asked to check the Bùi Viện taproom location (flagged in the D181 handover). **The pin is right.** Bars CC-BARS-003 (KEX-QA-02, 2026-11-28) replaced the street-segment point rejected in GPT-BARS-001 with OSM node 13541335701. That node is `amenity=bar`, "Pasteur Street Craft Beer", on Đường Đề Thám, Phường Bến Thành (Nominatim reverse, 2026-12-03), about 40 m from Bùi Viện. That matches the official directory entry recorded in CC-BARS-003: "212 Đề Thám, Bến Thành Ward". The node has no house number, and pasteurstreet.com is not reachable from this session, so "212" rests on the directory as recorded.
+
+Only the ward label was wrong: two taprooms showed the city ("TP. Hồ Chí Minh"), carried over unchanged into `batch-drinks-04` (D181).
+
+| Venue | Ward (Nominatim reverse of the stored point) | Before → after |
+| --- | --- | --- |
+| `pasteur-street-craft-beer-bui-vien-212-de-tham` | node 13541335701 → Phường Bến Thành | TP. Hồ Chí Minh → Phường Bến Thành |
+| `pasteur-street-craft-beer-phu-my-hung-cr5-01` | way 1510577907 (Crescent Residence 5, 8 Trần Văn Trà) → Phường Tân Mỹ | TP. Hồ Chí Minh → Phường Tân Mỹ |
+
+Changed in `data/source/venue-research/geocoded.json` only; `npm run data:restaurants` changes exactly these two `neighbourhood` values (ids, coordinates, links unchanged). Seed and exports regenerated.
+
+**Known issue (not fixed here):** ~130 other Food venues also show "TP. Hồ Chí Minh" as their neighbourhood, mostly from Google Maps place-link batches (PO-GMAPS-*) whose geocodes carry no ward. They need a ward lookup pass from their stored coordinates.
+
+`npm run qa` (after merging `main` @ `1cf087d`): typecheck · lint · 429 unit/integration · build ✅ · e2e 230 ✓ (3 skipped) + **1 failed**: `[mobile] business-profile.spec.ts:56` (venue photo header; not touched by this PR) timed out under full-suite load — re-run alone `--repeat-each=5`: 5/5 ✓. Auth and modules e2e did not run after the failure; CI runs the full suite.
+
+## Promotion: self-serve prepaid balance — D190 (2026-12-03, branch `claude/promotion-balance`, migration 0036)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (after merging `main` @ `29c2c51`, with 0034) | ✅ ALL DB TESTS PASSED — 341 checks, **43 new `AD:`**: off by default (no prices / bank); top-up closed until K's bank is set; owners cannot change settings, credit their own top-up, write the ledger or call the booking-charge seam; `KSAD XXXXX` reference; credit once; balance never below 0; ledger append-only (no update / delete); placements only Nearby / category list; eligible ad shown near its area, not elsewhere / other placement; anon reads no promotion table; booking charge idempotent; daily cap stops the ad; no-show refund once; tap counted + charged once per viewer/day, none without a view; pause / resume; 3 open reports → stopped automatically, only staff resume; weekly grid 4 Mondays; slot needs balance (rolled back); weekly capacity; Monday-only weeks; another owner cannot touch my campaign; others' slots anonymous; a sample can't buy a slot and is never sponsored even with a campaign + balance; off → nothing; internal functions not executable by API roles |
+| 2 | `tests/unit/vietqr.test.ts`, `tests/unit/sponsored.test.ts` | ✅ 13 — CRC16 check value 29B1; NAPAS payload fields + CRC; static vs dynamic; bad BIN/account/amount/CRC refused; Reed–Solomon matches the published 1-M example; level-M format bits match the standard table; capacities v1–10 + alignment positions; finder / timing patterns; full decode round trip (incl. mixed short/long blocks, v7 version info 0x07C94); 1 ad per 5, organic order kept |
+| 3 | `e2e-auth/promotion.spec.ts` | ✅ desktop + mobile (also ×2 repeat): owner tab on `sample-pilates-studio` (coming soon while off → Admin saves test settings → VietQR payload carries K's BIN/account, amount and `KSAD` note → Admin credits → balance + history → campaign per booking ★ default, pause/resume → weekly slot refused for a sample → no ad on `/sport/nearby/`); public: one "Quảng cáo/Sponsored" card first in Nearby, organic ids unchanged, why-sheet + report dialog, off → none |
+| 4 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **427** unit/integration · build · e2e **231** + 3 skipped · auth e2e **96** · modules e2e **74** |
+
+| 5 | After merging `main` @ `9efca1c` (D189 bookings, 0035) + seam wiring, at `998e7a6` | ✅ `npm run test:db` ALL DB TESTS PASSED (404; 9 new `SEAM:` — attributed booking charged once, unattributed not, empty balance never blocks the confirm, no-show refunded, seam helpers not API-callable) · `npm run qa` exit 0 — **437** unit/integration · e2e **231** + 3 skipped · auth e2e **102** · modules e2e **74** |
+| 6 | CI `e2e (main)` on `998e7a6`: mobile `map.spec.ts:20` (Lai Châu chip) failed once | Not in this diff (static build: no Supabase → no sponsored query; the map is untouched); passed in every local `npm run qa`; `playwright test e2e/map.spec.ts --project=mobile --repeat-each 8` → **24 passed** at `8f2ae6a` |
+
+| 7 | After merging `main` @ `8b89153` (#71 D192 venues), at `2abd018` | ✅ `npm run test:db` ALL DB TESTS PASSED (404) · `npm run qa` exit 0 — **444** unit/integration · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74** |
+
+Known: the QR encoder is in-tree (`src/lib/payments/qr.ts`; an npm package install was not permitted in this session) — verified by unit tests, not yet by scanning with a phone banking app (PO/QA: scan once after real bank details are set). Prices / bank / VAT / refund terms / attribution / auto-credit: needs PO (D190).
 ## Photos for every business type — D195 (2026-12-03, branch `claude/partner-photos-all`, up to date with `main` @ `9efca1c`)
 
 No SQL changed (0030/0034 already allow `photos` for every type), so `test:db` was not needed.
@@ -23,6 +55,16 @@ No SQL changed (0030/0034 already allow `photos` for every type), so `test:db` w
 | 4 | Existing Pilates photo test (D184) and test business (D187) | ✅ unchanged behaviour (shared gallery, `pilates-*` test ids kept) |
 
 Evidence: screenshots of the editor and the published sample page (desktop + mobile) taken during test 3. Known issue: removed / unpublished photo files stay in the public bucket (unlinked) — PARTNER-19 follow-up.
+## Book on K's counts as the booking method — D198, migration 0037 (2026-12-03, branch `claude/book-on-ks-publish`, `main` @ `1cf087d` merged in)
+
+| # | Command / check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS 3) | ✅ ALL DB TESTS PASSED (358 checks), incl. 6 new `K:` — `ks_booking` boolean only; ks_booking + weekly times needs no link; refused without a link and without ks_booking, for by-appointment, with no times, for packages; publish refused without either; publish succeeds with ks_booking + slots and no link; publish creates `booking_settings` (request, spots = max people); republish keeps the owner's "off" |
+| 2 | `npm run qa` | ✅ exit 0 — typecheck, lint, unit 430 passed (55 files), build, e2e 231 passed (3 skipped), auth e2e 104 passed, modules e2e 74 passed |
+| 3 | auth e2e `bookings.spec.ts` "D198" (desktop + mobile) | ✅ seeded class without link blocks publish → toggle on → package without link still blocks (removed) → new class has the toggle on, needs times → Publish without any link → Bookings tab shows the new class in Request mode with 4 places → customer sees K's time buttons and no outside link, opens the booking sheet |
+
+Known: a Pilates **package** still needs a booking link (it cannot be booked on K's) — open point for the PO.
+
 ## KEX-SEC-01 Admin role race — D194 (2026-12-03, branch `claude/admin-role-race`, `main` @ `9efca1c` merged in)
 
 | # | Check | Result |
@@ -30,6 +72,18 @@ Evidence: screenshots of the editor and the published sample page (desktop + mob
 | 1 | `e2e-auth/access-control.spec.ts` "KEX-SEC-01 (D194)" on the **old** code (role lookups held 3 s, sign-out while pending) | ❌ as expected: after the stale "admin" answer the Admin Portal opened for the signed-out visitor (`admin-locked` gone) — desktop + mobile |
 | 2 | Same test with the fix | ✅ desktop + mobile; whole `access-control.spec.ts` 20/20 |
 | 3 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **414** unit/integration · build · e2e **231** + 3 skipped · auth e2e **94** · modules e2e **74** |
+
+## D192 / KEX-QA-04 ward check + two pin fixes (2026-12-03, branch `claude/shop-ward-check`, `main` @ `9efca1c` merged in)
+
+| Check | Result |
+| --- | --- |
+| `npx vitest run tests/unit/exchange.test.ts` | 14 passed (new: ward check, exact pins included; numbered / missing wards not compared) |
+| `npm run intake -- research-exchange/inbox/CC-SHOP-004.json` with source wards | rejected exactly JM 120 Quang Trung (pin in Thông Tây Hội, source Gò Vấp) and Levents 386/10 Lê Văn Sỹ (pin in Phú Nhuận, source Nhiêu Lộc) |
+| After re-pinning to OSM ways 32584390 / 154823449 (street) | 23/23 accepted; `--apply`: 0 added, 2 updated |
+| `npm run db:pull` | 0 differences |
+| `npm run qa` (before merging `main`) | exit 0 — 415 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 92 ✓ · e2e-modules 74 ✓ |
+| `npm run qa` (after merging `main` @ `9efca1c`) | exit 0 — 425 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 98 ✓ · e2e-modules 74 ✓ |
+| `npm run qa` (after merging `main` @ `85b1c6b`) | exit 0 — 425 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 100 ✓ · e2e-modules 74 ✓ |
 
 ## Booking requests + pay at the studio — D189, migration 0035 (2026-12-03, branch `claude/booking-request` from `main` @ `8bf6ac7`)
 

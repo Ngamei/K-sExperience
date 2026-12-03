@@ -31612,6 +31612,324 @@
       "lastVerified": "2026-12-01"
     },
     {
+      "id": "xoi-ngu-sac-co-ba-27-138-dien-bien-phu",
+      "name": "Xôi Ngũ Sắc Cô Ba",
+      "isSample": false,
+      "address": "27/138 Điện Biên Phủ, Bình Thạnh, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Gia Định",
+      "coordinates": [
+        106.703013,
+        10.796012
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=X%C3%B4i%20Ng%C5%A9%20S%E1%BA%AFc%20C%C3%B4%20Ba%2C%2027%2F138%20%C4%90i%E1%BB%87n%20Bi%C3%AAn%20Ph%E1%BB%A7%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "street-stall",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/xoi-ngu-sac-co-ba-xoi-ngu-sac-dien-bien-phu",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "dota-food-ram-banh-muot-ha-tinh-128-30-huynh-tan-phat",
+      "name": "DoTa Food - Ram & Bánh Mướt Hà Tĩnh",
+      "isSample": false,
+      "address": "128/30 Huỳnh Tấn Phát, Quận 7, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Thuận",
+      "coordinates": [
+        106.73004,
+        10.740434
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=DoTa%20Food%20-%20Ram%20%26%20B%C3%A1nh%20M%C6%B0%E1%BB%9Bt%20H%C3%A0%20T%C4%A9nh%2C%20128%2F30%20Hu%E1%BB%B3nh%20T%E1%BA%A5n%20Ph%C3%A1t%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/dota-food-ram-banh-muot-ha-tinh",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "ca-phe-vot-phan-dinh-phung-330-2-phan-dinh-phung",
+      "name": "Cà phê Vợt (Phan Đình Phùng)",
+      "isSample": false,
+      "address": "330/2 Phan Đình Phùng, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Phú Nhuận",
+      "coordinates": [
+        106.68297,
+        10.795009
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%A0%20ph%C3%AA%20V%E1%BB%A3t%2C%20330%2F2%20Phan%20%C4%90%C3%ACnh%20Ph%C3%B9ng%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/ca-phe-vot-12377",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "cong-caphe-ly-tu-trong",
+      "name": "Cộng Cà Phê (Lý Tự Trọng)",
+      "isSample": false,
+      "address": "26 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.701136,
+        10.778196
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%E1%BB%99ng%20C%C3%A0%20Ph%C3%AA%2C%2026%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/cong-ca-phe-saigon-ly-tu-trong/binh-luan",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "cong-ca-phe-hai-ba-trung-274-hai-ba-trung",
+      "name": "Cộng Cà Phê (Hai Bà Trưng)",
+      "isSample": false,
+      "address": "274 Hai Bà Trưng, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Xuân Hòa",
+      "coordinates": [
+        106.690777,
+        10.788868
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%E1%BB%99ng%20C%C3%A0%20Ph%C3%AA%2C%20274%20Hai%20B%C3%A0%20Tr%C6%B0ng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/cong-caphe-hai-ba-trung/binh-luan",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/cong-ca-phe-sai-gon-12594",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "ca-phe-muoi-chu-long-nguyen-hue-66-nguyen-hue",
+      "name": "Cà Phê Muối Chú Long – Nguyễn Huệ",
+      "isSample": false,
+      "address": "66 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.704078,
+        10.773461
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C3%A0%20Ph%C3%AA%20Mu%E1%BB%91i%20Ch%C3%BA%20Long%20%E2%80%93%20Nguy%E1%BB%85n%20Hu%E1%BB%87%2C%2066%20Nguy%E1%BB%85n%20Hu%E1%BB%87%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "foody.vn",
+          "url": "https://www.foody.vn/ho-chi-minh/ca-phe-muoi-chu-long-nguyen-hue",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/ca-phe-muoi-chu-long-vi-man-ngot-hai-hoa-day-an-tuong-12085",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "bo-to-quan-moc-cu-xa-bac-hai-o-1-truong-son",
+      "name": "Bò Tơ Quán Mộc (Cư xá Bắc Hải)",
+      "isSample": false,
+      "address": "O/1 Trường Sơn, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Hòa Hưng",
+      "coordinates": [
+        106.662709,
+        10.781404
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%C3%B2%20T%C6%A1%20Qu%C3%A1n%20M%E1%BB%99c%2C%20O%2F1%20Tr%C6%B0%E1%BB%9Dng%20S%C6%A1n%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/top-quan-an-ngon-quan-10-15221",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "quan-nhau-63-93-tran-khac-chan",
+      "name": "Quán nhậu 63",
+      "isSample": false,
+      "address": "93 Trần Khắc Chân, Phú Nhuận, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Cầu Kiệu",
+      "coordinates": [
+        106.679664,
+        10.797908
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Qu%C3%A1n%20nh%E1%BA%ADu%2063%2C%2093%20Tr%E1%BA%A7n%20Kh%E1%BA%AFc%20Ch%C3%A2n%2C%20Ph%C3%BA%20Nhu%E1%BA%ADn%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/quan-nhau-phu-nhuan-ngon-re-19222",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "luon-xu-nghe-37-282-ly-thuong-kiet",
+      "name": "Lươn Xứ Nghệ 37",
+      "isSample": false,
+      "address": "282 Lý Thường Kiệt, Quận 10, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Diên Hồng",
+      "coordinates": [
+        106.659124,
+        10.767116
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=L%C6%B0%C6%A1n%20X%E1%BB%A9%20Ngh%E1%BB%87%2037%2C%20282%20L%C3%BD%20Th%C6%B0%E1%BB%9Dng%20Ki%E1%BB%87t%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-quan-mien-luon-ngon-nhat-tp-hcm.html",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "com-bac-lang-cua-dong-18a-hem-18a-nguyen-thi-minh-khai",
+      "name": "Cơm Bắc Làng Cua Đồng",
+      "isSample": false,
+      "address": "18A Hẻm 18A Nguyễn Thị Minh Khai, Quận 1, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Sài Gòn",
+      "coordinates": [
+        106.700253,
+        10.786415
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%C6%A1m%20B%E1%BA%AFc%20L%C3%A0ng%20Cua%20%C4%90%E1%BB%93ng%2C%2018A%20H%E1%BA%BBm%2018A%20Nguy%E1%BB%85n%20Th%E1%BB%8B%20Minh%20Khai%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "eatery",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/com-nieu-quan-1-ngon-19368",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
+      "id": "khe-viet-restaurant-15-nguyen-thi-dieu",
+      "name": "Khế Việt Restaurant",
+      "isSample": false,
+      "address": "15 Nguyễn Thị Diệu, Quận 3, TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Xuân Hòa",
+      "coordinates": [
+        106.689483,
+        10.776731
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kh%E1%BA%BF%20Vi%E1%BB%87t%20Restaurant%2C%2015%20Nguy%E1%BB%85n%20Th%E1%BB%8B%20Di%E1%BB%87u%2C%20Qu%E1%BA%ADn%203%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "restaurant",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/can-quet-quan-an-ngon-quan-3-15242",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03"
+    },
+    {
       "id": "pho-nam-dinh-xua-28-duong-so-1",
       "name": "Phở Nam Định Xưa",
       "isSample": false,
@@ -41821,39 +42139,6 @@
       "lastVerified": "2026-11-28"
     },
     {
-      "id": "cong-caphe-ly-tu-trong",
-      "name": "Cộng Cà Phê (Lý Tự Trọng)",
-      "isSample": false,
-      "address": "26 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh",
-      "neighbourhood": "Phường Sài Gòn",
-      "coordinates": [
-        106.701026,
-        10.778168
-      ],
-      "coordinatePrecision": "exact",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%E1%BB%99ng%20C%C3%A0%20Ph%C3%AA%2C%2026%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
-      "venueType": "cafe-dessert",
-      "deliveryLinks": [],
-      "sources": [
-        {
-          "title": "trvlogue.com",
-          "url": "https://www.trvlogue.com/en/cong-caphe-ho-chi-minh-review",
-          "accessed": "2026-11-27"
-        },
-        {
-          "title": "foody.vn",
-          "url": "https://www.foody.vn/ho-chi-minh/cong-ca-phe-saigon-ly-tu-trong/binh-luan",
-          "accessed": "2026-11-27"
-        },
-        {
-          "title": "OpenStreetMap / Nominatim (coordinates)",
-          "url": "https://www.openstreetmap.org/",
-          "accessed": "2026-11-27"
-        }
-      ],
-      "lastVerified": "2026-11-27"
-    },
-    {
       "id": "okkio-caffe-le-loi",
       "name": "Okkio Caffe (Lê Lợi)",
       "isSample": false,
@@ -42854,7 +43139,7 @@
       "name": "Pasteur Street Craft Beer – Bùi Viện",
       "isSample": false,
       "address": "212 Đề Thám, Quận 1, TP. Hồ Chí Minh",
-      "neighbourhood": "TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Bến Thành",
       "coordinates": [
         106.6940607,
         10.7673944
@@ -42887,7 +43172,7 @@
       "name": "Pasteur Street Craft Beer – Phú Mỹ Hưng",
       "isSample": false,
       "address": "CR5-01, Crescent Residence 5, 8 Trần Văn Trà, Quận 7, TP. Hồ Chí Minh",
-      "neighbourhood": "TP. Hồ Chí Minh",
+      "neighbourhood": "Phường Tân Mỹ",
       "coordinates": [
         106.7208204,
         10.7248058

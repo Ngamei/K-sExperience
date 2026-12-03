@@ -70,23 +70,23 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 1146,
+    "total": 1156,
     "fields": {
       "nameCategory": {
-        "count": 1146,
+        "count": 1156,
         "pct": 100
       },
       "address": {
-        "count": 1142,
+        "count": 1152,
         "pct": 99.7
       },
       "location": {
-        "count": 320,
+        "count": 323,
         "pct": 27.9
       },
       "status": {
         "count": 301,
-        "pct": 26.3
+        "pct": 26
       },
       "contact": {
         "count": 18,
@@ -94,7 +94,7 @@
       },
       "hours": {
         "count": 292,
-        "pct": 25.5
+        "pct": 25.3
       },
       "menu": {
         "count": 0,
@@ -113,7 +113,7 @@
         "pct": 1.6
       },
       "fresh90": {
-        "count": 1146,
+        "count": 1156,
         "pct": 100
       }
     },
@@ -236,23 +236,23 @@
       "label": "Q7 & Phú Mỹ Hưng",
       "owner": "ChatGPT",
       "rule": "inside the Phú Mỹ Hưng polygon or address in former Quận 7",
-      "total": 61,
+      "total": 62,
       "fields": {
         "nameCategory": {
-          "count": 61,
+          "count": 62,
           "pct": 100
         },
         "address": {
-          "count": 61,
+          "count": 62,
           "pct": 100
         },
         "location": {
           "count": 17,
-          "pct": 27.9
+          "pct": 27.4
         },
         "status": {
           "count": 13,
-          "pct": 21.3
+          "pct": 21
         },
         "contact": {
           "count": 0,
@@ -260,7 +260,7 @@
         },
         "hours": {
           "count": 13,
-          "pct": 21.3
+          "pct": 21
         },
         "menu": {
           "count": 0,
@@ -279,7 +279,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 61,
+          "count": 62,
           "pct": 100
         }
       },
@@ -291,31 +291,31 @@
       "label": "Q1 & Q3",
       "owner": "Claude Code",
       "rule": "address in former Quận 1 or Quận 3",
-      "total": 232,
+      "total": 236,
       "fields": {
         "nameCategory": {
-          "count": 232,
+          "count": 236,
           "pct": 100
         },
         "address": {
-          "count": 232,
+          "count": 236,
           "pct": 100
         },
         "location": {
-          "count": 60,
-          "pct": 25.9
+          "count": 62,
+          "pct": 26.3
         },
         "status": {
           "count": 92,
-          "pct": 39.7
+          "pct": 39
         },
         "contact": {
           "count": 15,
-          "pct": 6.5
+          "pct": 6.4
         },
         "hours": {
           "count": 86,
-          "pct": 37.1
+          "pct": 36.4
         },
         "menu": {
           "count": 0,
@@ -323,7 +323,7 @@
         },
         "prices": {
           "count": 23,
-          "pct": 9.9
+          "pct": 9.7
         },
         "photo": {
           "count": 1,
@@ -331,10 +331,10 @@
         },
         "phone": {
           "count": 15,
-          "pct": 6.5
+          "pct": 6.4
         },
         "fresh90": {
-          "count": 232,
+          "count": 236,
           "pct": 100
         }
       },
@@ -346,31 +346,31 @@
       "label": "Phú Nhuận & Bình Thạnh",
       "owner": "Claude Code",
       "rule": "address in former Phú Nhuận or Bình Thạnh",
-      "total": 83,
+      "total": 86,
       "fields": {
         "nameCategory": {
-          "count": 83,
+          "count": 86,
           "pct": 100
         },
         "address": {
-          "count": 83,
+          "count": 86,
           "pct": 100
         },
         "location": {
           "count": 7,
-          "pct": 8.4
+          "pct": 8.1
         },
         "status": {
           "count": 29,
-          "pct": 34.9
+          "pct": 33.7
         },
         "contact": {
           "count": 3,
-          "pct": 3.6
+          "pct": 3.5
         },
         "hours": {
           "count": 27,
-          "pct": 32.5
+          "pct": 31.4
         },
         "menu": {
           "count": 0,
@@ -378,7 +378,7 @@
         },
         "prices": {
           "count": 4,
-          "pct": 4.8
+          "pct": 4.7
         },
         "photo": {
           "count": 0,
@@ -386,10 +386,10 @@
         },
         "phone": {
           "count": 3,
-          "pct": 3.6
+          "pct": 3.5
         },
         "fresh90": {
-          "count": 83,
+          "count": 86,
           "pct": 100
         }
       },
@@ -401,23 +401,23 @@
       "label": "Other districts",
       "owner": "unassigned",
       "rule": "address names another former district",
-      "total": 437,
+      "total": 439,
       "fields": {
         "nameCategory": {
-          "count": 437,
+          "count": 439,
           "pct": 100
         },
         "address": {
-          "count": 437,
+          "count": 439,
           "pct": 100
         },
         "location": {
-          "count": 55,
-          "pct": 12.6
+          "count": 56,
+          "pct": 12.8
         },
         "status": {
           "count": 164,
-          "pct": 37.5
+          "pct": 37.4
         },
         "contact": {
           "count": 0,
@@ -425,7 +425,7 @@
         },
         "hours": {
           "count": 164,
-          "pct": 37.5
+          "pct": 37.4
         },
         "menu": {
           "count": 0,
@@ -444,7 +444,7 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 437,
+          "count": 439,
           "pct": 100
         }
       },
@@ -510,23 +510,23 @@
   "byExperience": [
     {
       "experience": "food",
-      "total": 1042,
+      "total": 1052,
       "fields": {
         "nameCategory": {
-          "count": 1042,
+          "count": 1052,
           "pct": 100
         },
         "address": {
-          "count": 1039,
+          "count": 1049,
           "pct": 99.7
         },
         "location": {
-          "count": 288,
-          "pct": 27.6
+          "count": 291,
+          "pct": 27.7
         },
         "status": {
           "count": 299,
-          "pct": 28.7
+          "pct": 28.4
         },
         "contact": {
           "count": 18,
@@ -534,7 +534,7 @@
         },
         "hours": {
           "count": 292,
-          "pct": 28
+          "pct": 27.8
         },
         "menu": {
           "count": 0,
@@ -553,7 +553,7 @@
           "pct": 1.7
         },
         "fresh90": {
-          "count": 1042,
+          "count": 1052,
           "pct": 100
         }
       },
@@ -2883,6 +2883,20 @@
           ]
         },
         {
+          "id": "dota-food-ram-banh-muot-ha-tinh-128-30-huynh-tan-phat",
+          "experience": "food",
+          "name": "DoTa Food - Ram & Bánh Mướt Hà Tĩnh",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "fumee-nail-beauty-143a-duong-79",
           "experience": "beauty",
           "name": "Fumee Nail Beauty",
@@ -3591,6 +3605,20 @@
           ]
         },
         {
+          "id": "bun-oc-thanh-hai-14-12-ky-dong",
+          "experience": "food",
+          "name": "Bún ốc Thanh Hải",
+          "links": 2,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "bun-rieu-cua-oc-co-thuy-287-66-nguyen-dinh-chieu",
           "experience": "food",
           "name": "Bún riêu cua ốc Cô Thủy",
@@ -3611,6 +3639,32 @@
           "links": 2,
           "missing": [
             "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "cong-ca-phe-hai-ba-trung-274-hai-ba-trung",
+          "experience": "food",
+          "name": "Cộng Cà Phê (Hai Bà Trưng)",
+          "links": 2,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "cong-caphe-ly-tu-trong",
+          "experience": "food",
+          "name": "Cộng Cà Phê (Lý Tự Trọng)",
+          "links": 2,
+          "missing": [
             "status",
             "contact",
             "hours",
@@ -4215,20 +4269,6 @@
           ]
         },
         {
-          "id": "bun-oc-thanh-hai-14-12-ky-dong",
-          "experience": "food",
-          "name": "Bún ốc Thanh Hải",
-          "links": 1,
-          "missing": [
-            "location",
-            "status",
-            "contact",
-            "hours",
-            "menu",
-            "prices"
-          ]
-        },
-        {
           "id": "bun-rieu-cua-oc-phan-rang-66-nguyen-thai-binh",
           "experience": "food",
           "name": "Bún Riêu Cua Ốc Phan Rang",
@@ -4260,6 +4300,20 @@
           "id": "bun-thang-thanh-thao-176-13-ly-tu-trong",
           "experience": "food",
           "name": "Bún thang Thanh Thảo",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "ca-phe-muoi-chu-long-nguyen-hue-66-nguyen-hue",
+          "experience": "food",
+          "name": "Cà Phê Muối Chú Long – Nguyễn Huệ",
           "links": 1,
           "missing": [
             "location",
@@ -4344,6 +4398,20 @@
           "id": "co-7-bac-lieu-139l-nguyen-trai",
           "experience": "food",
           "name": "Cô 7 Bạc Liêu",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "com-bac-lang-cua-dong-18a-hem-18a-nguyen-thi-minh-khai",
+          "experience": "food",
+          "name": "Cơm Bắc Làng Cua Đồng",
           "links": 1,
           "missing": [
             "location",
@@ -5166,19 +5234,6 @@
         },
         {
           "id": "cong-caphe-ly-tu-trong",
-          "experience": "food",
-          "name": "Cộng Cà Phê (Lý Tự Trọng)",
-          "links": 1,
-          "missing": [
-            "status",
-            "contact",
-            "hours",
-            "menu",
-            "prices"
-          ]
-        },
-        {
-          "id": "cong-caphe-ly-tu-trong",
           "experience": "coffee",
           "name": "Cộng Cà Phê (Lý Tự Trọng)",
           "links": 1,
@@ -5292,6 +5347,19 @@
             "contact",
             "hours",
             "menu"
+          ]
+        },
+        {
+          "id": "khe-viet-restaurant-15-nguyen-thi-dieu",
+          "experience": "food",
+          "name": "Khế Việt Restaurant",
+          "links": 1,
+          "missing": [
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
           ]
         },
         {
@@ -6723,6 +6791,20 @@
           ]
         },
         {
+          "id": "ca-phe-vot-phan-dinh-phung-330-2-phan-dinh-phung",
+          "experience": "food",
+          "name": "Cà phê Vợt (Phan Đình Phùng)",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "ca-tai-tuong-chien-xu-bo-beo-cn1-xo-viet-nghe-tinh-549-14-21-xo-viet-nghe-tinh",
           "experience": "food",
           "name": "Cá Tai Tượng Chiên Xù Bo Béo (CN1) - Xô Viết Nghệ Tĩnh",
@@ -7157,6 +7239,20 @@
           ]
         },
         {
+          "id": "quan-nhau-63-93-tran-khac-chan",
+          "experience": "food",
+          "name": "Quán nhậu 63",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
           "id": "steersman-brewery-84-pham-viet-chanh",
           "experience": "food",
           "name": "Steersman Brewery",
@@ -7174,6 +7270,20 @@
           "id": "vit-quay-lang-son-phu-ha-thanh-81-tran-huu-trang",
           "experience": "food",
           "name": "Vịt Quay Lạng Sơn Phú Hà Thành",
+          "links": 1,
+          "missing": [
+            "location",
+            "status",
+            "contact",
+            "hours",
+            "menu",
+            "prices"
+          ]
+        },
+        {
+          "id": "xoi-ngu-sac-co-ba-27-138-dien-bien-phu",
+          "experience": "food",
+          "name": "Xôi Ngũ Sắc Cô Ba",
           "links": 1,
           "missing": [
             "location",

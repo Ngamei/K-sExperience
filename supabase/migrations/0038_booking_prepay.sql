@@ -18,15 +18,20 @@
 --     price — rule 1, no fake "before" prices), spots per week and dates. Always prepaid (full), one person, one per
 --     customer per business (unique index), never for someone who already attended there. Optional staff cap on the
 --     discount (booking_admin_settings, none by default — needs PO decision).
+--   * Promotion (0036, D190): promotion_booking_confirmed() is called exactly when a booking becomes 'confirmed' — the
+--     studio's confirm for a class paid at the studio, "Received" (booking_confirm_paid) for a paid one; never at
+--     'awaiting_payment'. respond_booking / accept_suggestion below start from 0036's definitions; mark_attendance
+--     (0036's no-show refund) is not redefined. 0037's ks_booking rules are untouched.
 -- Every rule is re-checked here; the client only explains. Same security model as 0035.
 set search_path = public, extensions;
 
--- New in-app notification kind, added to whatever kinds earlier migrations allow (pattern from 0036).
+-- New in-app notification kind, added to whatever kinds earlier migrations allow (as in 0036). Every kind is
+-- hyphenated, so this reads them from either form of the constraint: IN ('a', …) or = ANY ('{a,…}'::text[]).
 do $$
 declare kinds text[];
 begin
   select array_agg(distinct k order by k) into kinds from (
-    select (regexp_matches(pg_get_constraintdef(c.oid), '''([a-z0-9-]+)''', 'g'))[1] k from pg_constraint c
+    select (regexp_matches(pg_get_constraintdef(c.oid), '([a-z0-9]+(?:-[a-z0-9]+)+)', 'g'))[1] k from pg_constraint c
     where c.conrelid = 'public.partner_notifications'::regclass and c.conname = 'partner_notifications_kind_check'
     union all select unnest(array['booking-paid'])) x;
   alter table partner_notifications drop constraint if exists partner_notifications_kind_check;
@@ -481,6 +486,7 @@ begin
   nxt := booking_after_yes(b);
   update bookings set status = nxt, slot_start = b.suggested_start, slot_end = b.suggested_end, suggested_start = null, suggested_end = null, updated_at = now()
   where id = b.id;
+  if nxt = 'confirmed' then perform promotion_booking_confirmed(b); end if;  -- D190 seam: charged only once confirmed
   perform partner_notify_all(b.establishment_id, 'booking-accepted', jsonb_build_object('booking', b.id, 'code', b.code));
   return nxt;
 end $$;
@@ -525,6 +531,7 @@ begin
   if action = 'confirm' then
     nxt := booking_after_yes(b);
     update bookings set status = nxt, studio_message = msg, updated_at = now(), decided_at = now() where id = b.id;
+    if nxt = 'confirmed' then perform promotion_booking_confirmed(b); end if;  -- D190 seam: a paid class is charged at Received
     return nxt;
   elsif action = 'decline' then
     update bookings set status = 'declined', studio_message = msg, updated_at = now(), decided_at = now() where id = b.id;
@@ -574,6 +581,7 @@ begin
     end if;
   end if;
   update bookings set status = 'confirmed', paid_at = now(), paid_marked_by = by_user, updated_at = now() where id = b.id;
+  perform promotion_booking_confirmed(b);  -- D190 seam: never before the money arrived (an unpaid booking can still expire)
   return 'confirmed';
 end $$;
 revoke execute on function booking_confirm_paid(bookings, uuid) from public, anon, authenticated;

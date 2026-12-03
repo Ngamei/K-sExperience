@@ -26,6 +26,8 @@ import { venuePinPhoto, autoRadiusKm } from "@/lib/food/nearby";
 import { isApproximatePin } from "@/lib/geo/pin-groups";
 import { dishSvg } from "@/components/food/illustrations";
 import type { Restaurant } from "@/lib/data/schema";
+import { SponsoredCard, useSponsored } from "@/components/business/sponsored-card";
+import { insertSponsored } from "@/lib/promotion/sponsored";
 
 const HcmcMap = dynamic(() => import("./hcmc-map").then((m) => m.HcmcMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
@@ -63,6 +65,9 @@ export function NearbyView() {
     const i = venues.findIndex((v) => v.r.id === selected);
     return i > 0 ? [venues[i], ...venues.slice(0, i), ...venues.slice(i + 1)] : venues;
   }, [venues, selected]);
+  // D190: at most one labelled ad, inserted first (never while a place is selected); the organic order is unchanged.
+  const sponsored = useSponsored("nearby", "food", { lat: origin[1], lon: origin[0] }, !selected);
+  const rows = useMemo(() => insertSponsored(listed, selected || !sponsored.data ? [] : [sponsored.data]), [listed, selected, sponsored.data]);
   const photoFor = useMemo(() => (id: string) => venuePinPhoto(availability.linksByRestaurant.get(id) ?? [], dishById), [availability, dishById]);
   // No photo → our own illustration of the venue's first dish (never a third-party map icon).
   const artFor = useMemo(() => (id: string, px = 32) => {
@@ -117,7 +122,13 @@ export function NearbyView() {
           </div>
         ) : (
           <ul className="mt-2.5 grid gap-2.5 lg:mt-5" data-testid="venue-list">
-            {listed.map(({ r, km }) => {
+            {rows.map((row) => {
+              if (row.kind === "ad") return (
+                <li key={`ad-${row.ad.establishment_id}`} data-sponsored="1">
+                  <SponsoredCard ad={row.ad} placement="nearby" href={`/places/${row.ad.establishment_id}/`} km={haversineKm(origin, [row.ad.lon, row.ad.lat])} />
+                </li>
+              );
+              const { r, km } = row.item;
               const ls = availability.linksByRestaurant.get(r.id) ?? [];
               const open = isOpenAt(r.openingHours, now);
               return (

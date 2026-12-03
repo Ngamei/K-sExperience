@@ -2229,8 +2229,53 @@
         "at": "2026-12-03",
         "accepted": 23,
         "rejected": 0,
-        "warnings": 1,
+        "warnings": 2,
         "report": "research-exchange/reports/CC-SHOP-004.md"
+      },
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "batchId": "CC-FOOD-017",
+      "experience": "food",
+      "kind": "venues",
+      "scope": "D189: HCMC venues for catalogue dishes that had no place (rounds 1–2: Foody/MIA/Mytour listings + search excerpts).",
+      "claims": {
+        "districts": [
+          "TP. Hồ Chí Minh"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://www.foody.vn/ho-chi-minh/vit-quay-khau-nhuc-dac-san-lang-son",
+        "https://www.foody.vn/ho-chi-minh/xoi-ngu-sac-co-ba-xoi-ngu-sac-dien-bien-phu",
+        "https://www.foody.vn/ho-chi-minh/dota-food-ram-banh-muot-ha-tinh",
+        "https://www.foody.vn/ho-chi-minh/goi-ca-trich-nam-o-1-ap-dong-lan-2c",
+        "https://www.foody.vn/ho-chi-minh/cheo-leo-cafe",
+        "https://www.foody.vn/ho-chi-minh/cheo-leo-cafe/binh-luan",
+        "https://mia.vn/cam-nang-du-lich/ca-phe-vot-12377",
+        "https://www.foody.vn/ho-chi-minh/cong-ca-phe-saigon-ly-tu-trong/binh-luan",
+        "https://www.foody.vn/ho-chi-minh/cong-caphe-hai-ba-trung/binh-luan",
+        "https://mia.vn/cam-nang-du-lich/cong-ca-phe-sai-gon-12594",
+        "https://mia.vn/cam-nang-du-lich/ton-cu-ca-phe-go-vap-21247",
+        "https://mia.vn/cam-nang-du-lich/alien-coffee-cafe-sai-gon-19675",
+        "https://www.foody.vn/ho-chi-minh/ca-phe-muoi-chu-long-nguyen-hue",
+        "https://mia.vn/cam-nang-du-lich/ca-phe-muoi-chu-long-vi-man-ngot-hai-hoa-day-an-tuong-12085",
+        "https://mia.vn/cam-nang-du-lich/giang-cafe-sai-gon-19633",
+        "https://mia.vn/cam-nang-du-lich/top-quan-an-ngon-quan-10-15221",
+        "https://mia.vn/cam-nang-du-lich/quan-nhau-phu-nhuan-ngon-re-19222",
+        "https://mytour.vn/vi/blog/bai-viet/top-7-quan-mien-luon-ngon-nhat-tp-hcm.html",
+        "https://mia.vn/cam-nang-du-lich/com-nieu-quan-1-ngon-19368",
+        "https://mia.vn/cam-nang-du-lich/can-quet-quan-an-ngon-quan-3-15242",
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-tuyet-voi-top-14-nha-hang-quan-an-ngon-va-chat-luong-nhat-tai-duong-ky-dong-tp-hcm.html"
+      ],
+      "importStatus": "imported 2026-12-03 (12 venues)",
+      "validation": {
+        "at": "2026-12-03",
+        "accepted": 12,
+        "rejected": 6,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-FOOD-017.md"
       },
       "updatedAt": "2026-12-03"
     }
