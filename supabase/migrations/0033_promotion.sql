@@ -125,6 +125,7 @@ begin
 end $$;
 drop trigger if exists promotion_ledger_guard on promotion_ledger;
 create trigger promotion_ledger_guard before insert or update or delete on promotion_ledger for each row execute function promotion_ledger_guard();
+revoke execute on function promotion_ledger_guard() from public, anon, authenticated;
 
 -- Owners see their balance; staff any.
 create or replace function promotion_my_balance(est text) returns bigint
@@ -322,6 +323,7 @@ begin
 end $$;
 drop trigger if exists promotion_report_check on info_reports;
 create trigger promotion_report_check after insert on info_reports for each row execute function promotion_report_check();
+revoke execute on function promotion_report_check() from public, anon, authenticated;
 
 -- ---------------------------------------------------------------- eligibility (shared by get_sponsored and charges)
 -- A business may be promoted only if: real (never a sample), it has a verified owner (an active partner owner), its

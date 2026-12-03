@@ -1296,6 +1296,9 @@ set role authenticated;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
 select staff_save_promotion_settings('{"enabled":false}');
 reset role;
+insert into results select 'AD: internal promotion functions are not executable by API roles', not exists (select 1 from pg_proc p join pg_namespace n on n.oid = p.pronamespace
+  where n.nspname = 'public' and p.proname in ('promotion_ledger_guard', 'promotion_report_check', 'promotion_balance', 'promotion_unit_price', 'promotion_auto_stop', 'promotion_listing_ok', 'promotion_campaign_ok', 'promotion_spent_today', 'promotion_charge_booking', 'promotion_refund_booking')
+    and (has_function_privilege('anon', p.oid, 'execute') or has_function_privilege('authenticated', p.oid, 'execute')));
 insert into results select 'AD: switched off → nothing is shown', get_sponsored('category_list', 'food') is null;
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
