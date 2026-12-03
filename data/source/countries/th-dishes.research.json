@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "pad-thai",
+    "nameLocal": "ผัดไทย",
+    "nameRomanized": "Phat thai",
+    "nameEn": "Pad thai (stir-fried rice noodles)",
+    "altNames": [
+      "Phad thai",
+      "Phat Thai"
+    ],
+    "category": "savory",
+    "dishType": "noodles",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Popularised as a national dish in the mid-20th century under PM Phibun's nation-building campaign; its exact inventor is disputed.",
+    "ingredients": [
+      "rice noodles",
+      "egg",
+      "tofu",
+      "shrimp",
+      "bean sprouts",
+      "tamarind",
+      "fish sauce",
+      "palm sugar",
+      "peanuts",
+      "lime"
+    ],
+    "taste": [
+      "sweet",
+      "sour",
+      "savory",
+      "umami"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-egg",
+      "contains-seafood",
+      "contains-peanut"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Stir-fried rice noodles with egg, tofu, shrimp and tamarind; Thailand's best-known noodle dish."
+    },
+    "sources": [
+      {
+        "title": "Pad thai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pad_thai"
+      },
+      {
+        "title": "The Surprising History of Pad Thai - Smithsonian",
+        "url": "https://www.smithsonianmag.com/arts-culture/the-surprising-history-of-pad-thai-180984625/"
+      }
+    ]
+  },
+  {
+    "id": "tom-yum-goong",
+    "nameLocal": "ต้มยำกุ้ง",
+    "nameRomanized": "Tom yam kung",
+    "nameEn": "Tom yum goong (hot and sour shrimp soup)",
+    "altNames": [
+      "Tom yum kung",
+      "Tom yam goong"
+    ],
+    "category": "savory",
+    "dishType": "soup",
+    "region": "central",
+    "province": null,
+    "originNote": "Associated with riverside communities of the Central Plains; inscribed on UNESCO's Intangible Cultural Heritage list in 2024.",
+    "ingredients": [
+      "prawns",
+      "lemongrass",
+      "galangal",
+      "makrut lime leaves",
+      "chili",
+      "lime juice",
+      "fish sauce",
+      "mushrooms"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "herbal",
+      "fragrant"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Hot and sour prawn soup scented with lemongrass, galangal and lime leaves; UNESCO-listed in 2024."
+    },
+    "sources": [
+      {
+        "title": "Tom yum kung - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tom_yum_kung"
+      },
+      {
+        "title": "Tom yum kung - UNESCO Intangible Cultural Heritage",
+        "url": "https://ich.unesco.org/en/RL/tom-yum-kung-01879"
+      }
+    ]
+  },
+  {
+    "id": "som-tam",
+    "nameLocal": "ส้มตำ",
+    "nameRomanized": "Som tam",
+    "nameEn": "Som tam (green papaya salad)",
+    "altNames": [
+      "Som tum",
+      "Tam mak hung",
+      "Tam bak hung"
+    ],
+    "category": "savory",
+    "dishType": "salad",
+    "region": "northeast",
+    "province": null,
+    "originNote": "Generally believed to have been created by the Lao; spread from Isan throughout Thailand.",
+    "ingredients": [
+      "green papaya",
+      "chili",
+      "garlic",
+      "lime",
+      "fish sauce",
+      "palm sugar",
+      "tomato",
+      "long beans",
+      "dried shrimp",
+      "peanuts"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "salty",
+      "sweet",
+      "crunchy",
+      "fresh"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-seafood",
+      "contains-peanut"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Pounded green papaya salad with chili, lime and fish sauce; the signature dish of Isan."
+    },
+    "sources": [
+      {
+        "title": "Green papaya salad - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Green_papaya_salad"
+      },
+      {
+        "title": "Decoding the delicious som tam - MICHELIN Guide",
+        "url": "https://guide.michelin.com/en/article/features/decoding-the-delicious-som-tam"
+      }
+    ]
+  },
+  {
+    "id": "khao-man-gai",
+    "nameLocal": "ข้าวมันไก่",
+    "nameRomanized": "Khao man kai",
+    "nameEn": "Khao man gai (Thai chicken rice)",
+    "altNames": [
+      "Khao mun gai",
+      "Hainanese chicken rice"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Thai adaptation of Hainanese chicken rice, brought by immigrants from Hainan in southern China.",
+    "ingredients": [
+      "chicken",
+      "rice cooked in chicken fat and broth",
+      "garlic",
+      "fermented soybean sauce",
+      "ginger",
+      "chili",
+      "chicken broth"
+    ],
+    "taste": [
+      "savory",
+      "light",
+      "rich"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Poached chicken on garlicky rice cooked in chicken fat, with a ginger-soybean chili sauce and broth."
+    },
+    "sources": [
+      {
+        "title": "Hainanese chicken rice - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hainanese_chicken_rice"
+      },
+      {
+        "title": "Iconic Dishes: Khao Man Gai - MICHELIN Guide",
+        "url": "https://guide.michelin.com/kr/en/article/features/iconic-dishes-khao-man-gai-thai-chicken-rice"
+      }
+    ]
+  },
+  {
+    "id": "khao-pad",
+    "nameLocal": "ข้าวผัด",
+    "nameRomanized": "Khao phat",
+    "nameEn": "Khao pad (Thai fried rice)",
+    "altNames": [
+      "Khao phat",
+      "Thai fried rice"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "region": "central",
+    "province": null,
+    "originNote": "Wikipedia describes khao phat as a fried rice typical of central Thai cuisine, with many variants named after their main ingredient.",
+    "ingredients": [
+      "jasmine rice",
+      "egg",
+      "garlic",
+      "onion",
+      "fish sauce",
+      "meat or seafood",
+      "lime",
+      "cucumber"
+    ],
+    "taste": [
+      "savory",
+      "umami"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Wok-fried jasmine rice with egg and a choice of meat or seafood, served with lime and cucumber."
+    },
+    "sources": [
+      {
+        "title": "Thai fried rice - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thai_fried_rice"
+      }
+    ]
+  },
+  {
+    "id": "pad-kra-pao",
+    "nameLocal": "ผัดกะเพรา",
+    "nameRomanized": "Phat kaphrao",
+    "nameEn": "Pad kra pao (holy basil stir-fry)",
+    "altNames": [
+      "Pad krapow",
+      "Pad gaprao",
+      "Phat kaphrao"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Thai street-food staple and one of the most popular everyday dishes in Thailand.",
+    "ingredients": [
+      "holy basil",
+      "minced pork or chicken",
+      "garlic",
+      "chili",
+      "fish sauce",
+      "rice",
+      "fried egg"
+    ],
+    "taste": [
+      "spicy",
+      "savory",
+      "herbal",
+      "fragrant"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-poultry",
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Minced meat stir-fried with holy basil, garlic and chili over rice, often topped with a crispy fried egg."
+    },
+    "sources": [
+      {
+        "title": "Phat kaphrao - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Phat_kaphrao"
+      }
+    ]
+  },
+  {
+    "id": "massaman-curry",
+    "nameLocal": "แกงมัสมั่น",
+    "nameRomanized": "Kaeng matsaman",
+    "nameEn": "Massaman curry",
+    "altNames": [
+      "Matsaman curry",
+      "Mussulman curry"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "region": "central",
+    "province": null,
+    "originNote": "Name derives from Persian for 'Muslim'; often traced to 17th-century Ayutthaya and Persian traders, though its exact origin is unclear.",
+    "ingredients": [
+      "beef or chicken",
+      "coconut milk",
+      "potato",
+      "peanuts",
+      "onion",
+      "cardamom",
+      "cinnamon",
+      "tamarind",
+      "palm sugar"
+    ],
+    "taste": [
+      "rich",
+      "sweet",
+      "savory",
+      "nutty",
+      "fragrant",
+      "creamy"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-beef",
+      "contains-poultry",
+      "contains-peanut"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Mild, rich coconut curry with dry spices, potatoes and peanuts, reflecting Persian-Muslim influence."
+    },
+    "sources": [
+      {
+        "title": "Massaman curry - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Massaman_curry"
+      },
+      {
+        "title": "Deconstructing massaman curry - National Geographic",
+        "url": "https://www.nationalgeographic.com/travel/article/deconstructing-massaman-curry-thailand-mellow-classic"
+      }
+    ]
+  },
+  {
+    "id": "green-curry",
+    "nameLocal": "แกงเขียวหวาน",
+    "nameRomanized": "Kaeng khiao wan",
+    "nameEn": "Green curry",
+    "altNames": [
+      "Gaeng keow wan",
+      "Kaeng khiao wan"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "region": "central",
+    "province": null,
+    "originNote": "Originates from central Thailand; believed to have evolved during the reign of King Rama VI or VII (c. 1910-1935).",
+    "ingredients": [
+      "green curry paste",
+      "coconut milk",
+      "chicken or beef or fish balls",
+      "Thai eggplant",
+      "Thai basil",
+      "makrut lime leaves",
+      "fish sauce"
+    ],
+    "taste": [
+      "spicy",
+      "creamy",
+      "herbal",
+      "fragrant",
+      "sweet"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Coconut curry made with green chili paste, Thai eggplant and basil; the name means 'sweet green curry'."
+    },
+    "sources": [
+      {
+        "title": "Green curry - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Green_curry"
+      }
+    ]
+  },
+  {
+    "id": "red-curry",
+    "nameLocal": "แกงเผ็ด",
+    "nameRomanized": "Kaeng phet",
+    "nameEn": "Red curry",
+    "altNames": [
+      "Gaeng daeng",
+      "Kaeng phet"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Thai dish made from red curry paste cooked in coconut milk; the Thai name means 'spicy curry'.",
+    "ingredients": [
+      "red curry paste",
+      "coconut milk",
+      "chicken or pork or duck or shrimp",
+      "makrut lime leaves",
+      "Thai basil",
+      "fish sauce"
+    ],
+    "taste": [
+      "spicy",
+      "creamy",
+      "rich",
+      "fragrant"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-poultry",
+      "contains-pork",
+      "vegetarian-version-common"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Red chili paste simmered in coconut milk with meat or shrimp; spicier than green curry."
+    },
+    "sources": [
+      {
+        "title": "Red curry - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_curry"
+      }
+    ]
+  },
+  {
+    "id": "panang-curry",
+    "nameLocal": "พะแนง",
+    "nameRomanized": "Phanaeng",
+    "nameEn": "Panang curry",
+    "altNames": [
+      "Phanaeng",
+      "Penang curry"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Earliest known mention is in the Thai recipe book Tamra Kap Khao, published in 1890.",
+    "ingredients": [
+      "red curry paste",
+      "coconut milk",
+      "beef or pork or chicken",
+      "makrut lime leaves",
+      "ground peanuts"
+    ],
+    "taste": [
+      "rich",
+      "sweet",
+      "salty",
+      "creamy",
+      "fragrant"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-beef",
+      "contains-pork",
+      "contains-poultry",
+      "contains-peanut"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Thick, salty-sweet red curry with lots of coconut milk and makrut lime; milder than kaeng phet."
+    },
+    "sources": [
+      {
+        "title": "Phanaeng - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Phanaeng"
+      }
+    ]
+  },
+  {
+    "id": "tom-kha-gai",
+    "nameLocal": "ต้มข่าไก่",
+    "nameRomanized": "Tom kha kai",
+    "nameEn": "Tom kha gai (chicken galangal coconut soup)",
+    "altNames": [
+      "Tom kha kai"
+    ],
+    "category": "savory",
+    "dishType": "soup",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Thai (and Lao) soup; Wikipedia notes it was first recorded in a Thai recipe book around 1890.",
+    "ingredients": [
+      "chicken",
+      "coconut milk",
+      "galangal",
+      "lemongrass",
+      "makrut lime leaves",
+      "mushrooms",
+      "fish sauce",
+      "lime"
+    ],
+    "taste": [
+      "sour",
+      "creamy",
+      "herbal",
+      "fragrant",
+      "spicy"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Creamy coconut soup with chicken, galangal and lemongrass, sharpened with lime."
+    },
+    "sources": [
+      {
+        "title": "Tom kha kai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tom_kha_kai"
+      }
+    ]
+  },
+  {
+    "id": "khao-soi",
+    "nameLocal": "ข้าวซอย",
+    "nameRomanized": "Khao soi",
+    "nameEn": "Khao soi (northern curry noodle soup)",
+    "altNames": [
+      "Khao soy",
+      "Kow soy"
+    ],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "region": "north",
+    "province": "Chiang Mai",
+    "originNote": "Linked to Chinese Muslim (Chin Haw) traders who settled in Chiang Mai; some sources see a Burmese influence.",
+    "ingredients": [
+      "egg noodles",
+      "coconut curry broth",
+      "chicken or beef",
+      "crispy fried noodles",
+      "pickled mustard greens",
+      "shallots",
+      "lime"
+    ],
+    "taste": [
+      "rich",
+      "creamy",
+      "spicy",
+      "crunchy",
+      "fragrant"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-poultry",
+      "contains-beef",
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Egg noodles in coconut curry broth topped with crispy noodles; Chiang Mai's signature dish."
+    },
+    "sources": [
+      {
+        "title": "Khao soi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khao_soi"
+      },
+      {
+        "title": "Where to taste the best khao soi in Chiang Mai - Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/where-to-taste-the-best-kow-soy-noodle-soup-in-chiang-mai"
+      }
+    ]
+  },
+  {
+    "id": "larb",
+    "nameLocal": "ลาบ",
+    "nameRomanized": "Lap",
+    "nameEn": "Larb (minced meat salad)",
+    "altNames": [
+      "Laab",
+      "Larb moo",
+      "Larb gai"
+    ],
+    "category": "savory",
+    "dishType": "salad",
+    "region": "northeast",
+    "province": null,
+    "originNote": "A Lao meat salad considered Laos' national dish, popular in Isan.",
+    "ingredients": [
+      "minced pork or chicken or beef",
+      "toasted ground rice",
+      "chili",
+      "mint",
+      "shallots",
+      "lime",
+      "fish sauce"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "herbal",
+      "savory",
+      "fresh"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-poultry",
+      "contains-beef"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Minced meat tossed with lime, chili, mint and toasted rice powder, eaten with sticky rice."
+    },
+    "sources": [
+      {
+        "title": "Larb - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Larb"
+      }
+    ]
+  },
+  {
+    "id": "moo-ping",
+    "nameLocal": "หมูปิ้ง",
+    "nameRomanized": "Mu ping",
+    "nameEn": "Moo ping (grilled pork skewers)",
+    "altNames": [
+      "Mu ping"
+    ],
+    "category": "savory",
+    "dishType": "skewer",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Thai street-food skewer that gained popularity from 1952 when food carts were redesigned as street-vendor carts.",
+    "ingredients": [
+      "pork",
+      "garlic",
+      "coriander root",
+      "palm sugar",
+      "coconut milk",
+      "soy sauce",
+      "sticky rice"
+    ],
+    "taste": [
+      "sweet",
+      "savory",
+      "smoky"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Sweet-savoury marinated pork grilled on skewers, a classic grab-and-go breakfast with sticky rice."
+    },
+    "sources": [
+      {
+        "title": "Mu ping - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mu_ping"
+      },
+      {
+        "title": "Sweet twist on Thailand's beloved breakfast - The Nation",
+        "url": "https://nationthailand.com/life/food/40045559"
+      }
+    ]
+  },
+  {
+    "id": "gai-yang",
+    "nameLocal": "ไก่ย่าง",
+    "nameRomanized": "Kai yang",
+    "nameEn": "Gai yang (grilled chicken)",
+    "altNames": [
+      "Kai yang",
+      "Kai ping",
+      "Ping kai"
+    ],
+    "category": "savory",
+    "dishType": "grilled",
+    "region": "northeast",
+    "province": null,
+    "originNote": "A Lao dish now widely eaten in Thailand, especially in Isan.",
+    "ingredients": [
+      "chicken",
+      "garlic",
+      "coriander root",
+      "black pepper",
+      "fish sauce",
+      "lemongrass"
+    ],
+    "taste": [
+      "smoky",
+      "savory"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Marinated chicken grilled over charcoal, classically eaten with som tam and sticky rice."
+    },
+    "sources": [
+      {
+        "title": "Kai yang - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kai_yang"
+      }
+    ]
+  },
+  {
+    "id": "sai-ua",
+    "nameLocal": "ไส้อั่ว",
+    "nameRomanized": "Sai ua",
+    "nameEn": "Sai ua (northern Thai herb sausage)",
+    "altNames": [
+      "Sai oua",
+      "Chiang Mai sausage"
+    ],
+    "category": "savory",
+    "dishType": "grilled",
+    "region": "north",
+    "province": "Chiang Mai",
+    "originNote": "Wikipedia lists Laos and Thailand as its origin; known in Thailand as northern Thai or Chiang Mai sausage.",
+    "ingredients": [
+      "minced pork",
+      "red curry paste",
+      "lemongrass",
+      "makrut lime leaves",
+      "herbs"
+    ],
+    "taste": [
+      "spicy",
+      "herbal",
+      "smoky",
+      "fragrant"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Grilled pork sausage packed with curry paste and herbs, a Chiang Mai market favourite."
+    },
+    "sources": [
+      {
+        "title": "Sai oua - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sai_oua"
+      },
+      {
+        "title": "A guide to Thai sausages - MICHELIN Guide",
+        "url": "https://guide.michelin.com/th/en/article/features/a-guide-to-thai-sausages-and-where-to-find-them"
+      }
+    ]
+  },
+  {
+    "id": "khanom-jeen-nam-ngiao",
+    "nameLocal": "ขนมจีนน้ำเงี้ยว",
+    "nameRomanized": "Khanom chin nam ngiao",
+    "nameEn": "Khanom jeen nam ngiao (rice noodles in pork-tomato broth)",
+    "altNames": [
+      "Nam ngiao",
+      "Khanom chin nam ngiao"
+    ],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "region": "north",
+    "province": null,
+    "originNote": "Originally a Shan (Tai Yai) dish, now very popular in northern Thailand.",
+    "ingredients": [
+      "fresh rice noodles",
+      "pork",
+      "pork blood",
+      "tomatoes",
+      "dried cotton-tree flowers",
+      "chili"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "savory",
+      "rich"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-offal"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Fresh rice noodles in a tangy tomato and pork broth with blood cubes and dried cotton-tree flowers."
+    },
+    "sources": [
+      {
+        "title": "Nam ngiao - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nam_ngiao"
+      },
+      {
+        "title": "Khanom chin - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_chin"
+      }
+    ]
+  },
+  {
+    "id": "boat-noodles",
+    "nameLocal": "ก๋วยเตี๋ยวเรือ",
+    "nameRomanized": "Kuai tiao ruea",
+    "nameEn": "Boat noodles",
+    "altNames": [
+      "Kuay teow ruea",
+      "Kuaitiao ruea"
+    ],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "region": "central",
+    "province": "Bangkok",
+    "originNote": "Originally served from boats on Bangkok's canals; Ayutthaya and Rangsit are noted centres, today Victory Monument is best known.",
+    "ingredients": [
+      "rice noodles",
+      "pork or beef",
+      "dark broth",
+      "blood",
+      "meatballs",
+      "morning glory",
+      "pork cracklings"
+    ],
+    "taste": [
+      "rich",
+      "savory",
+      "umami",
+      "spicy"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-beef",
+      "contains-offal"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "afternoon"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Small bowls of intense, dark pork or beef noodle soup, once sold from canal boats."
+    },
+    "sources": [
+      {
+        "title": "Boat noodles - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Boat_noodles"
+      },
+      {
+        "title": "The sinking history of Thai boat noodles - SBS Food",
+        "url": "https://www.sbs.com.au/food/article/2017/05/28/sinking-history-thai-boat-noodles"
+      }
+    ]
+  },
+  {
+    "id": "kuay-jap",
+    "nameLocal": "ก๋วยจั๊บ",
+    "nameRomanized": "Kuai chap",
+    "nameEn": "Kuay jap (rolled rice noodle soup)",
+    "altNames": [
+      "Kway chap",
+      "Kuai chap"
+    ],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Thai-Chinese adaptation of a Teochew noodle soup.",
+    "ingredients": [
+      "rolled rice noodles",
+      "peppery broth",
+      "pork",
+      "pork offal",
+      "crispy pork belly",
+      "egg"
+    ],
+    "taste": [
+      "savory",
+      "light"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-offal",
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Rolled rice noodles in a peppery clear broth with pork, offal and crispy pork belly."
+    },
+    "sources": [
+      {
+        "title": "Kway chap - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kway_chap"
+      }
+    ]
+  },
+  {
+    "id": "jok",
+    "nameLocal": "โจ๊ก",
+    "nameRomanized": "Chok",
+    "nameEn": "Jok (rice porridge)",
+    "altNames": [
+      "Joke",
+      "Thai congee"
+    ],
+    "category": "savory",
+    "dishType": "porridge",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Thailand's version of congee, a rice porridge that originated in China.",
+    "ingredients": [
+      "broken rice",
+      "broth",
+      "minced pork",
+      "egg",
+      "ginger",
+      "scallions"
+    ],
+    "taste": [
+      "savory",
+      "light"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Silky rice porridge with pork meatballs, ginger and a soft egg; a classic Thai breakfast."
+    },
+    "sources": [
+      {
+        "title": "A porridge that's no joke - Bangkok Post",
+        "url": "https://www.bangkokpost.com/life/social-and-lifestyle/387951/a-porridge-that-no-joke"
+      }
+    ]
+  },
+  {
+    "id": "pad-see-ew",
+    "nameLocal": "ผัดซีอิ๊ว",
+    "nameRomanized": "Phat si-io",
+    "nameEn": "Pad see ew (soy sauce stir-fried noodles)",
+    "altNames": [
+      "Phat si-io",
+      "Pad siew"
+    ],
+    "category": "savory",
+    "dishType": "noodles",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Chinese-influenced stir-fried noodle dish adapted to Thai tastes.",
+    "ingredients": [
+      "wide rice noodles",
+      "light soy sauce",
+      "dark soy sauce",
+      "garlic",
+      "egg",
+      "Chinese broccoli",
+      "pork or chicken"
+    ],
+    "taste": [
+      "savory",
+      "smoky",
+      "sweet"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-egg",
+      "contains-pork",
+      "contains-poultry"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Wide rice noodles wok-charred with soy sauce, egg and Chinese broccoli."
+    },
+    "sources": [
+      {
+        "title": "Pad see ew - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pad_see_ew"
+      }
+    ]
+  },
+  {
+    "id": "rad-na",
+    "nameLocal": "ราดหน้า",
+    "nameRomanized": "Rat na",
+    "nameEn": "Rad na (noodles in gravy)",
+    "altNames": [
+      "Rat na",
+      "Lad na"
+    ],
+    "category": "savory",
+    "dishType": "noodles",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Thai-Chinese noodle dish; Wikipedia states it originates in China.",
+    "ingredients": [
+      "wide rice noodles",
+      "thickened gravy",
+      "pork or chicken or seafood",
+      "Chinese broccoli",
+      "soy sauce"
+    ],
+    "taste": [
+      "savory",
+      "umami"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-poultry",
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Seared wide rice noodles smothered in a glossy thickened gravy with meat and greens."
+    },
+    "sources": [
+      {
+        "title": "Rat na - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rat_na"
+      }
+    ]
+  },
+  {
+    "id": "khao-kha-moo",
+    "nameLocal": "ข้าวขาหมู",
+    "nameRomanized": "Khao kha mu",
+    "nameEn": "Khao kha moo (stewed pork leg on rice)",
+    "altNames": [
+      "Khao kha mu",
+      "Kha mu"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Influenced by Chinese cuisine, specifically Teochew cuisine.",
+    "ingredients": [
+      "pork leg",
+      "soy sauce",
+      "five-spice",
+      "rice",
+      "boiled egg",
+      "pickled mustard greens",
+      "chili-vinegar sauce"
+    ],
+    "taste": [
+      "rich",
+      "savory",
+      "sweet"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Pork leg braised until tender in a soy-spice stock, sliced over rice with egg and greens."
+    },
+    "sources": [
+      {
+        "title": "Khao kha mu - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khao_kha_mu"
+      }
+    ]
+  },
+  {
+    "id": "khao-mok-gai",
+    "nameLocal": "ข้าวหมกไก่",
+    "nameRomanized": "Khao mok kai",
+    "nameEn": "Khao mok gai (Thai chicken biryani)",
+    "altNames": [
+      "Khao mok kai",
+      "Thai biryani"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Thai Muslim speciality often described as a Thai biryani, probably brought to Thailand by Indian Muslims.",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "turmeric",
+      "spices",
+      "fried shallots",
+      "mint-chili sauce"
+    ],
+    "taste": [
+      "fragrant",
+      "savory",
+      "rich"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Spiced yellow rice baked with chicken, served with fried shallots and a sweet-sour mint sauce."
+    },
+    "sources": [
+      {
+        "title": "Thai biryani flavour tweaked to appeal to Chinese taste buds - The Nation",
+        "url": "https://www.nationthailand.com/in-focus/30369252"
+      }
+    ]
+  },
+  {
+    "id": "kaeng-tai-pla",
+    "nameLocal": "แกงไตปลา",
+    "nameRomanized": "Kaeng tai pla",
+    "nameEn": "Kaeng tai pla (fermented fish entrails curry)",
+    "altNames": [
+      "Kaeng phung pla",
+      "Gaeng tai pla"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "region": "south",
+    "province": "Phatthalung",
+    "originNote": "A southern Thai curry; Wikipedia cites Phatthalung Province as a famous home of the dish.",
+    "ingredients": [
+      "tai pla (fermented fish entrails sauce)",
+      "curry paste",
+      "fish",
+      "vegetables",
+      "bamboo shoots"
+    ],
+    "taste": [
+      "spicy",
+      "umami",
+      "fermented",
+      "salty"
+    ],
+    "spiceLevel": 3,
+    "dietary": [
+      "contains-fish",
+      "contains-offal"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Fiery southern curry flavoured with pungent fermented fish entrails; intensely umami."
+    },
+    "sources": [
+      {
+        "title": "Kaeng tai pla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kaeng_tai_pla"
+      }
+    ]
+  },
+  {
+    "id": "khua-kling",
+    "nameLocal": "คั่วกลิ้ง",
+    "nameRomanized": "Khua kling",
+    "nameEn": "Khua kling (southern dry curry)",
+    "altNames": [
+      "Kua kling"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "region": "south",
+    "province": null,
+    "originNote": "MICHELIN describes dry curries (khua kling) as a signature of southern Thai cooking.",
+    "ingredients": [
+      "minced pork or beef",
+      "southern curry paste",
+      "makrut lime leaves",
+      "turmeric",
+      "chili"
+    ],
+    "taste": [
+      "spicy",
+      "herbal",
+      "fragrant"
+    ],
+    "spiceLevel": 3,
+    "dietary": [
+      "contains-pork",
+      "contains-beef"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Fiery dry-fried minced meat in a turmeric-rich curry paste with makrut lime leaves."
+    },
+    "sources": [
+      {
+        "title": "5 must-know dishes in southern Thai cuisine - MICHELIN Guide",
+        "url": "https://guide.michelin.com/en/article/travel/5-must-know-dishes-in-southern-thai-cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kaeng-hang-le",
+    "nameLocal": "แกงฮังเล",
+    "nameRomanized": "Kaeng hang le",
+    "nameEn": "Kaeng hang le (northern pork curry)",
+    "altNames": [
+      "Gaeng hang lay",
+      "Burmese curry"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "region": "north",
+    "province": null,
+    "originNote": "Originates from Myanmar (Burmese 'hin lay'); a regional specialty of northern Thailand.",
+    "ingredients": [
+      "pork belly",
+      "ginger",
+      "garlic",
+      "shallots",
+      "tamarind",
+      "turmeric",
+      "curry powder",
+      "peanuts"
+    ],
+    "taste": [
+      "rich",
+      "sweet",
+      "sour",
+      "savory"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Rich, mildly spiced Burmese-style pork belly curry with ginger and tamarind; a Lanna festive dish."
+    },
+    "sources": [
+      {
+        "title": "Kaeng hang le - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kaeng_hang_le"
+      }
+    ]
+  },
+  {
+    "id": "nam-prik-noom",
+    "nameLocal": "น้ำพริกหนุ่ม",
+    "nameRomanized": "Nam phrik num",
+    "nameEn": "Nam prik noom (grilled green chili dip)",
+    "altNames": [
+      "Nam phrik num",
+      "Nam prik num"
+    ],
+    "category": "savory",
+    "dishType": "salad",
+    "region": "north",
+    "province": null,
+    "originNote": "A smoky green chili dip from northern Thailand, the most popular nam phrik in the North.",
+    "ingredients": [
+      "grilled green chilies",
+      "shallots",
+      "garlic",
+      "fish sauce",
+      "lime"
+    ],
+    "taste": [
+      "spicy",
+      "smoky",
+      "fresh"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-fish"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Smoky pounded dip of grilled green chilies, shallots and garlic, eaten with sticky rice and pork crackling."
+    },
+    "sources": [
+      {
+        "title": "Nam phrik num - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nam_phrik_num"
+      },
+      {
+        "title": "Iconic Dishes: What is nam phrik num - MICHELIN Guide",
+        "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-what-is-nam-phrik-num"
+      }
+    ]
+  },
+  {
+    "id": "hoy-tod",
+    "nameLocal": "หอยทอด",
+    "nameRomanized": "Hoi thot",
+    "nameEn": "Hoy tod (crispy oyster or mussel omelette)",
+    "altNames": [
+      "Hoi tod",
+      "Hoi thod"
+    ],
+    "category": "savory",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Sources describe it as a Thai fried oyster or mussel omelette; Bangkok Chinatown's Nai Mong stall holds a Bib Gourmand.",
+    "ingredients": [
+      "oysters or mussels",
+      "egg",
+      "rice flour batter",
+      "bean sprouts",
+      "spring onion",
+      "chili sauce"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "rich"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-seafood",
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Oysters or mussels fried in a crisp egg batter on a hot griddle, served over bean sprouts."
+    },
+    "sources": [
+      {
+        "title": "Nai Mong Hoi Tod - Time Out Bangkok",
+        "url": "https://timeout.com/bangkok/restaurants/nai-mong-hoi-tod"
+      }
+    ]
+  },
+  {
+    "id": "moo-kata",
+    "nameLocal": "หมูกระทะ",
+    "nameRomanized": "Mu kratha",
+    "nameEn": "Moo kata (Thai barbecue hot pot)",
+    "altNames": [
+      "Mu kratha",
+      "Mookata"
+    ],
+    "category": "savory",
+    "dishType": "hotpot",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A table-cooking method originating in Thailand, resembling Korean barbecue combined with a hot pot.",
+    "ingredients": [
+      "pork",
+      "seafood",
+      "vegetables",
+      "glass noodles",
+      "broth",
+      "egg",
+      "suki dipping sauce"
+    ],
+    "taste": [
+      "savory",
+      "smoky",
+      "rich"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-seafood",
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Grill-and-soup feast: meat sears on a central dome while broth simmers in the moat around it."
+    },
+    "sources": [
+      {
+        "title": "Mu kratha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mu_kratha"
+      }
+    ]
+  },
+  {
+    "id": "yam-woon-sen",
+    "nameLocal": "ยำวุ้นเส้น",
+    "nameRomanized": "Yam wun sen",
+    "nameEn": "Yam woon sen (spicy glass noodle salad)",
+    "altNames": [
+      "Yum woon sen",
+      "Yam wunsen"
+    ],
+    "category": "savory",
+    "dishType": "salad",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Thai yam-style salad built on glass noodles, listed among Thailand's yam salads.",
+    "ingredients": [
+      "glass noodles",
+      "minced pork",
+      "shrimp or squid",
+      "lime",
+      "fish sauce",
+      "chili",
+      "onion",
+      "celery"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "salty",
+      "fresh"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork",
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Glass noodles tossed with minced pork, seafood, lime and chili in a tangy dressing."
+    },
+    "sources": [
+      {
+        "title": "Thai salads - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thai_salads"
+      },
+      {
+        "title": "Cellophane noodles - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cellophane_noodles"
+      }
+    ]
+  },
+  {
+    "id": "nam-tok-moo",
+    "nameLocal": "น้ำตกหมู",
+    "nameRomanized": "Nam tok mu",
+    "nameEn": "Nam tok moo (grilled pork 'waterfall' salad)",
+    "altNames": [
+      "Nam tok",
+      "Nam tok neua"
+    ],
+    "category": "savory",
+    "dishType": "salad",
+    "region": "northeast",
+    "province": null,
+    "originNote": "An Isan and Lao salad dressed like larb but with grilled, thinly sliced meat.",
+    "ingredients": [
+      "grilled pork",
+      "toasted ground rice",
+      "lime",
+      "fish sauce",
+      "chili",
+      "mint",
+      "shallots"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "smoky",
+      "herbal"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Sliced grilled pork in a larb-style dressing of lime, chili, mint and toasted rice."
+    },
+    "sources": [
+      {
+        "title": "Nam tok mu - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nam_tok_mu"
+      }
+    ]
+  },
+  {
+    "id": "sai-krok-isan",
+    "nameLocal": "ไส้กรอกอีสาน",
+    "nameRomanized": "Sai krok Isan",
+    "nameEn": "Sai krok Isan (fermented Isan sausage)",
+    "altNames": [
+      "Isan sausage"
+    ],
+    "category": "snack",
+    "dishType": "grilled",
+    "region": "northeast",
+    "province": null,
+    "originNote": "A fermented sausage originating from the Lao of Thailand's northeastern provinces.",
+    "ingredients": [
+      "pork",
+      "rice",
+      "garlic",
+      "ginger",
+      "cabbage",
+      "chili"
+    ],
+    "taste": [
+      "sour",
+      "fermented",
+      "savory"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-pork"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Tangy fermented pork-and-rice sausage, grilled and eaten with fresh ginger, chili and cabbage."
+    },
+    "sources": [
+      {
+        "title": "Sai krok Isan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sai_krok_Isan"
+      },
+      {
+        "title": "10 must-try Isaan dishes - MICHELIN Guide",
+        "url": "https://guide.michelin.com/th/en/article/features/10-must-try-isaan-dishes-and-where-to-find-them-in-bangkok"
+      }
+    ]
+  },
+  {
+    "id": "khao-niao",
+    "nameLocal": "ข้าวเหนียว",
+    "nameRomanized": "Khao niao",
+    "nameEn": "Khao niao (sticky rice)",
+    "altNames": [
+      "Khao neow",
+      "Glutinous rice"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "region": "northeast",
+    "province": null,
+    "originNote": "Sticky rice is the staple of northern and northeastern (Isan) Thailand, and of Laos.",
+    "ingredients": [
+      "glutinous rice"
+    ],
+    "taste": [
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Steamed glutinous rice eaten by hand with Isan and northern dishes like som tam, larb and grilled meats."
+    },
+    "sources": [
+      {
+        "title": "Why sticky rice reigns in the north of Thailand - MICHELIN Guide",
+        "url": "https://guide.michelin.com/th/en/article/features/why-sticky-rice-reigns-in-the-north-of-thailand"
+      }
+    ]
+  },
+  {
+    "id": "gai-tod-hat-yai",
+    "nameLocal": "ไก่ทอดหาดใหญ่",
+    "nameRomanized": "Kai thot Hat Yai",
+    "nameEn": "Hat Yai fried chicken",
+    "altNames": [
+      "Gai tod Hat Yai"
+    ],
+    "category": "savory",
+    "dishType": "fried",
+    "region": "south",
+    "province": "Songkhla",
+    "originNote": "Named after the southern city of Hat Yai, where sources say it was first created.",
+    "ingredients": [
+      "chicken",
+      "fried shallots",
+      "garlic",
+      "coriander root",
+      "spices",
+      "sticky rice"
+    ],
+    "taste": [
+      "savory",
+      "crunchy",
+      "fragrant"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Spiced fried chicken buried in crispy fried shallots, eaten with sticky rice and chili sauce."
+    },
+    "sources": [
+      {
+        "title": "Why Songkhla should be on your foodie radar - TAT Newsroom",
+        "url": "https://www.tatnews.org/2026/02/why-songkhla-should-be-on-your-foodie-radar/"
+      },
+      {
+        "title": "Hat Yai fried chicken spots in Bangkok - Time Out",
+        "url": "https://www.timeout.com/bangkok/restaurants/hat-yai-fried-chicken-spots-in-bangkok"
+      }
+    ]
+  },
+  {
+    "id": "khao-yam",
+    "nameLocal": "ข้าวยำ",
+    "nameRomanized": "Khao yam",
+    "nameEn": "Khao yam (southern rice salad)",
+    "altNames": [
+      "Khao yam budu",
+      "Khao yum"
+    ],
+    "category": "savory",
+    "dishType": "salad",
+    "region": "south",
+    "province": null,
+    "originNote": "A southern Thai rice salad; MICHELIN notes there are various theories about its origin.",
+    "ingredients": [
+      "rice",
+      "budu (fermented fish sauce)",
+      "toasted coconut",
+      "herbs",
+      "pomelo",
+      "bean sprouts",
+      "lemongrass",
+      "dried shrimp"
+    ],
+    "taste": [
+      "sour",
+      "salty",
+      "sweet",
+      "herbal",
+      "fresh"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-fish",
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Rice tossed with shredded herbs, toasted coconut and budu fermented fish sauce, often tinted blue."
+    },
+    "sources": [
+      {
+        "title": "Iconic Dishes: What is khao yam - MICHELIN Guide",
+        "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-what-is-khao-yam"
+      }
+    ]
+  },
+  {
+    "id": "khanom-jeen-nam-ya",
+    "nameLocal": "ขนมจีนน้ำยา",
+    "nameRomanized": "Khanom chin nam ya",
+    "nameEn": "Khanom jeen nam ya (rice noodles with fish curry)",
+    "altNames": [
+      "Khanom chin nam ya"
+    ],
+    "category": "savory",
+    "dishType": "noodles",
+    "region": "central",
+    "province": null,
+    "originNote": "The nam ya fish curry comes from central Thailand; the noodles are generally traced to the Mon people.",
+    "ingredients": [
+      "fermented rice noodles",
+      "fish",
+      "coconut milk",
+      "fingerroot",
+      "lemongrass",
+      "shrimp paste",
+      "dried chilies",
+      "fresh vegetables"
+    ],
+    "taste": [
+      "spicy",
+      "fermented",
+      "rich",
+      "herbal"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-fish",
+      "contains-seafood"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Fresh fermented rice noodles under a coconut fish curry, with heaps of raw herbs and vegetables."
+    },
+    "sources": [
+      {
+        "title": "Khanom chin - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_chin"
+      },
+      {
+        "title": "How khanom chin conquered Thailand - MICHELIN Guide",
+        "url": "https://guide.michelin.com/th/en/article/features/get-to-know-how-khanom-chin-conquered-thailand"
+      }
+    ]
+  },
+  {
+    "id": "suea-rong-hai",
+    "nameLocal": "เสือร้องไห้",
+    "nameRomanized": "Suea rong hai",
+    "nameEn": "Suea rong hai ('crying tiger' grilled beef)",
+    "altNames": [
+      "Crying tiger",
+      "Seua rong hai"
+    ],
+    "category": "savory",
+    "dishType": "grilled",
+    "region": "northeast",
+    "province": null,
+    "originNote": "A Lao and northeastern Thai dish of grilled beef brisket; the name rests on a local myth.",
+    "ingredients": [
+      "beef brisket",
+      "nam chim jaew (chili-tamarind dip)",
+      "toasted rice",
+      "sticky rice"
+    ],
+    "taste": [
+      "smoky",
+      "savory",
+      "sour",
+      "spicy"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-beef"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Grilled beef sliced rare and dipped in tangy, spicy jaew sauce; an Isan grill favourite."
+    },
+    "sources": [
+      {
+        "title": "Suea rong hai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suea_rong_hai"
+      }
+    ]
+  },
+  {
+    "id": "khai-jiao",
+    "nameLocal": "ไข่เจียว",
+    "nameRomanized": "Khai chiao",
+    "nameEn": "Khai jiao (Thai fluffy omelette)",
+    "altNames": [
+      "Kai jeow",
+      "Khai jiaw"
+    ],
+    "category": "savory",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "MICHELIN calls it a Thai staple; Bangkok's Michelin-starred Jay Fai is famed for a crab version.",
+    "ingredients": [
+      "eggs",
+      "fish sauce",
+      "spring onion",
+      "minced pork (optional)",
+      "rice"
+    ],
+    "taste": [
+      "savory",
+      "rich",
+      "crunchy"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Puffy deep-fried omelette with crisp edges, served on rice with sriracha; Jay Fai makes a crab version."
+    },
+    "sources": [
+      {
+        "title": "Recipe: Khai jiao, fluffy Thai-style omelette - MICHELIN Guide",
+        "url": "https://guide.michelin.com/sg/en/article/dining-in/recipe-khai-jiao-fluffy-thai-style-omelette"
+      }
+    ]
+  },
+  {
+    "id": "khao-kluk-kapi",
+    "nameLocal": "ข้าวคลุกกะปิ",
+    "nameRomanized": "Khao khluk kapi",
+    "nameEn": "Khao kluk kapi (shrimp paste rice)",
+    "altNames": [
+      "Khao khluk kapi"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "region": "central",
+    "province": null,
+    "originNote": "A central Thai rice dish adapted from an original Mon dish during the reign of Rama II.",
+    "ingredients": [
+      "rice",
+      "shrimp paste",
+      "sweet pork",
+      "green mango",
+      "shallots",
+      "omelette strips",
+      "dried shrimp",
+      "Chinese sausage"
+    ],
+    "taste": [
+      "salty",
+      "sweet",
+      "sour",
+      "umami"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-seafood",
+      "contains-pork",
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Rice mixed with shrimp paste and topped with sweet pork, green mango, shallots and egg."
+    },
+    "sources": [
+      {
+        "title": "Khao khluk kapi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khao_khluk_kapi"
+      },
+      {
+        "title": "Khao Khluk Kapi - Saveur",
+        "url": "https://www.saveur.com/recipes/khao-khluk-kapi-bangkok-rice-with-shrimp-paste-and-sweet-pork-recipe/"
+      }
+    ]
+  },
+  {
+    "id": "mango-sticky-rice",
+    "nameLocal": "ข้าวเหนียวมะม่วง",
+    "nameRomanized": "Khao niao mamuang",
+    "nameEn": "Mango sticky rice",
+    "altNames": [
+      "Khao niao mamuang",
+      "Khao neow mamuang"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A traditional Thai dessert of coconut sticky rice with fresh mango, which has spread across Southeast Asia.",
+    "ingredients": [
+      "glutinous rice",
+      "coconut milk",
+      "ripe mango",
+      "sugar",
+      "salt",
+      "mung beans"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Sweet coconut sticky rice with ripe mango slices; Thailand's best-loved dessert, especially in mango season."
+    },
+    "sources": [
+      {
+        "title": "Mango sticky rice - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mango_sticky_rice"
+      }
+    ]
+  },
+  {
+    "id": "khanom-krok",
+    "nameLocal": "ขนมครก",
+    "nameRomanized": "Khanom khrok",
+    "nameEn": "Khanom krok (coconut-rice pancakes)",
+    "altNames": [
+      "Kanom krok"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A traditional Thai dessert; the name refers to the mortar-like pan it is cooked in.",
+    "ingredients": [
+      "rice flour",
+      "coconut milk",
+      "sugar",
+      "spring onion",
+      "sweet corn"
+    ],
+    "taste": [
+      "sweet",
+      "salty",
+      "creamy",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Little coconut-rice cups, crisp outside and creamy inside, cooked in a dimpled pan."
+    },
+    "sources": [
+      {
+        "title": "Khanom krok - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_krok"
+      },
+      {
+        "title": "Khanom Krok - Tourism Authority of Thailand",
+        "url": "https://www.tourismthailand.org/Articles/khanom-krok-en"
+      }
+    ]
+  },
+  {
+    "id": "roti",
+    "nameLocal": "โรตี",
+    "nameRomanized": "Roti",
+    "nameEn": "Thai roti (sweet pan-fried flatbread)",
+    "altNames": [
+      "Roti kluai",
+      "Banana roti"
+    ],
+    "category": "sweet",
+    "dishType": "bread",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Sold mostly by Thai Muslim vendors and said to come from the Muslim south; some trace it to South Indian parotta.",
+    "ingredients": [
+      "wheat dough",
+      "banana",
+      "egg",
+      "sweetened condensed milk",
+      "sugar",
+      "margarine"
+    ],
+    "taste": [
+      "sweet",
+      "rich",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "contains-dairy"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Crispy griddled flatbread folded around banana and egg, drizzled with condensed milk and sugar."
+    },
+    "sources": [
+      {
+        "title": "A street food staple: roti is Bangkok's remedy for a sweet tooth - Global Traveler",
+        "url": "https://www.globaltravelerusa.com/a-street-food-staple-roti-is-bangkoks-remedy-for-a-sweet-tooth/"
+      }
+    ]
+  },
+  {
+    "id": "roti-sai-mai",
+    "nameLocal": "โรตีสายไหม",
+    "nameRomanized": "Roti sai mai",
+    "nameEn": "Roti sai mai (Ayutthaya cotton-candy crepes)",
+    "altNames": [
+      "Ayutthaya cotton candy"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "central",
+    "province": "Phra Nakhon Si Ayutthaya",
+    "originNote": "A dessert of Ayutthaya, with roots in the local Muslim community.",
+    "ingredients": [
+      "thin roti crepes",
+      "spun sugar floss",
+      "pandan"
+    ],
+    "taste": [
+      "sweet",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Thin roti wrapped around colourful hand-spun sugar floss; Ayutthaya's signature sweet souvenir."
+    },
+    "sources": [
+      {
+        "title": "Roti sai mai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roti_sai_mai"
+      },
+      {
+        "title": "Roti Sai Mai: the sweet treat of Ayutthaya - Tourism Authority of Thailand",
+        "url": "https://tourismthailand.org/Articles/roti-sai-mai-sweet-treat-of-ayutthaya"
+      }
+    ]
+  },
+  {
+    "id": "foi-thong",
+    "nameLocal": "ฝอยทอง",
+    "nameRomanized": "Foi thong",
+    "nameEn": "Foi thong (golden egg threads)",
+    "altNames": [
+      "Fios de ovos"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "central",
+    "province": null,
+    "originNote": "Derived from Portuguese fios de ovos; credited to Maria Guyomar de Pinha at the Ayutthaya court.",
+    "ingredients": [
+      "egg yolks",
+      "sugar syrup",
+      "jasmine water"
+    ],
+    "taste": [
+      "sweet",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Fine golden threads of egg yolk cooked in syrup, a Portuguese-inspired auspicious Thai sweet."
+    },
+    "sources": [
+      {
+        "title": "Maria Guyomar de Pinha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maria_Guyomar_de_Pinha"
+      }
+    ]
+  },
+  {
+    "id": "khanom-buang",
+    "nameLocal": "ขนมเบื้อง",
+    "nameRomanized": "Khanom bueang",
+    "nameEn": "Khanom buang (Thai crispy crepes)",
+    "altNames": [
+      "Khanom bueang",
+      "Thai crepes"
+    ],
+    "category": "snack",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Linked to the Ayutthaya period through literature; theories of origin include Vietnamese banh xeo or ancient India.",
+    "ingredients": [
+      "rice flour batter",
+      "meringue cream",
+      "foi thong",
+      "shredded coconut",
+      "dried shrimp"
+    ],
+    "taste": [
+      "sweet",
+      "salty",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Taco-shaped crisp crepes filled with meringue cream and sweet or savoury toppings."
+    },
+    "sources": [
+      {
+        "title": "Khanom bueang - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanom_bueang"
+      },
+      {
+        "title": "Khanom buang: the history of Thailand's traditional crepe - Khaosod English",
+        "url": "https://www.khaosodenglish.com/life/2026/10/22/khanom-buang-the-history-of-thailands-traditional-thai-crepe/"
+      }
+    ]
+  },
+  {
+    "id": "bua-loy",
+    "nameLocal": "บัวลอย",
+    "nameRomanized": "Bua loi",
+    "nameEn": "Bua loy (rice balls in coconut milk)",
+    "altNames": [
+      "Bua loi"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Thai dessert inspired by Chinese tangyuan.",
+    "ingredients": [
+      "glutinous rice flour",
+      "coconut milk",
+      "sugar",
+      "pandan",
+      "taro or pumpkin"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "chewy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Chewy little rice-flour balls served warm in sweet salted coconut milk."
+    },
+    "sources": [
+      {
+        "title": "Bua loi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bua_loi"
+      }
+    ]
+  },
+  {
+    "id": "luk-chup",
+    "nameLocal": "ลูกชุบ",
+    "nameRomanized": "Luk chup",
+    "nameEn": "Luk chup (fruit-shaped mung bean sweets)",
+    "altNames": [
+      "Look choop"
+    ],
+    "category": "sweet",
+    "dishType": "confection",
+    "region": "central",
+    "province": null,
+    "originNote": "Adapted from Portuguese marzipan in the Ayutthaya period, using mung beans in place of almonds.",
+    "ingredients": [
+      "mung beans",
+      "coconut milk",
+      "sugar",
+      "agar jelly",
+      "food colouring"
+    ],
+    "taste": [
+      "sweet",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Mung bean paste moulded into miniature fruits and glazed in jelly; once a royal court sweet."
+    },
+    "sources": [
+      {
+        "title": "Luk chup - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Luk_chup"
+      }
+    ]
+  },
+  {
+    "id": "kluay-khaek",
+    "nameLocal": "กล้วยแขก",
+    "nameRomanized": "Kluai khaek",
+    "nameEn": "Kluay khaek (Thai fried bananas)",
+    "altNames": [
+      "Kluai thot",
+      "Kluay tod"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": "Bangkok",
+    "originNote": "Name suggests adaptation from Indian or Muslim communities; Bangkok's Nang Loeng area is famous for it.",
+    "ingredients": [
+      "bananas",
+      "rice flour",
+      "shredded coconut",
+      "sesame seeds",
+      "sugar"
+    ],
+    "taste": [
+      "sweet",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Banana slices in a coconut-sesame batter, deep-fried until crisp; a common street snack."
+    },
+    "sources": [
+      {
+        "title": "Banana fritter - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana_fritter"
+      }
+    ]
+  },
+  {
+    "id": "i-tim-kathi",
+    "nameLocal": "ไอติมกะทิ",
+    "nameRomanized": "Ai tim kathi",
+    "nameEn": "Thai coconut ice cream",
+    "altNames": [
+      "I-tim kati",
+      "Coconut milk ice cream"
+    ],
+    "category": "sweet",
+    "dishType": "dessert",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A Thai street-cart treat often served in a bread roll; made from coconut milk rather than dairy.",
+    "ingredients": [
+      "coconut milk",
+      "sugar",
+      "peanuts",
+      "sticky rice",
+      "sweet corn",
+      "bread roll"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "nutty"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-peanut",
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Coconut milk ice cream from street carts, served in a cup, cone or soft bread bun with toppings."
+    },
+    "sources": [
+      {
+        "title": "Recipe: how to make coconut milk ice cream - MICHELIN Guide",
+        "url": "https://guide.michelin.com/th/en/article/dining-in/recipe-how-to-make-coconut-milk-ice-cream"
+      }
+    ]
+  },
+  {
+    "id": "pa-thong-ko",
+    "nameLocal": "ปาท่องโก๋",
+    "nameRomanized": "Pathongko",
+    "nameEn": "Pa thong ko (Thai fried dough sticks)",
+    "altNames": [
+      "Patongko",
+      "Youtiao"
+    ],
+    "category": "snack",
+    "dishType": "fried",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "The Thai name for Chinese youtiao, eaten for breakfast with soy milk or porridge.",
+    "ingredients": [
+      "wheat dough",
+      "pandan custard",
+      "sweetened condensed milk",
+      "soy milk"
+    ],
+    "taste": [
+      "crunchy",
+      "light"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegetarian"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Golden fried dough sticks dipped in pandan custard or condensed milk, with hot soy milk at breakfast."
+    },
+    "sources": [
+      {
+        "title": "Youtiao - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Youtiao"
+      },
+      {
+        "title": "Patongko craze - Time Out Bangkok",
+        "url": "https://www.timeout.com/bangkok/patongko-craze"
+      }
+    ]
+  },
+  {
+    "id": "cha-yen",
+    "nameLocal": "ชาเย็น",
+    "nameRomanized": "Cha yen",
+    "nameEn": "Thai iced tea",
+    "altNames": [
+      "Cha yen",
+      "Thai milk tea"
+    ],
+    "category": "drink",
+    "dishType": "tea",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Sources agree the exact origin is unknown; it is typically brewed from Assam black tea with condensed and evaporated milk.",
+    "ingredients": [
+      "black tea",
+      "sweetened condensed milk",
+      "evaporated milk",
+      "sugar",
+      "ice"
+    ],
+    "taste": [
+      "sweet",
+      "creamy",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-dairy"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Strong orange-hued black tea sweetened with condensed milk and poured over ice."
+    },
+    "sources": [
+      {
+        "title": "Thai tea - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thai_tea"
+      },
+      {
+        "title": "Iconic Dishes: Thai milk tea explained - MICHELIN Guide",
+        "url": "https://guide.michelin.com/th/en/article/features/iconic-dishes-thai-milk-tea-explained"
+      }
+    ]
+  },
+  {
+    "id": "oliang",
+    "nameLocal": "โอเลี้ยง",
+    "nameRomanized": "Oliang",
+    "nameEn": "Oliang (Thai iced coffee)",
+    "altNames": [
+      "O-liang",
+      "Thai iced coffee"
+    ],
+    "category": "drink",
+    "dishType": "coffee",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Name is Teochew for 'black and iced'; brewed from robusta with grains and seeds through a cloth filter.",
+    "ingredients": [
+      "robusta coffee",
+      "roasted grains and seeds",
+      "sugar",
+      "ice"
+    ],
+    "taste": [
+      "bitter",
+      "sweet",
+      "smoky"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Sweet black iced coffee brewed through a cloth sock from robusta blended with roasted grains."
+    },
+    "sources": [
+      {
+        "title": "Oliang - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oliang"
+      }
+    ]
+  },
+  {
+    "id": "cha-manao",
+    "nameLocal": "ชามะนาว",
+    "nameRomanized": "Cha manao",
+    "nameEn": "Cha manao (Thai lime iced tea)",
+    "altNames": [
+      "Thai lemon tea",
+      "Thai lime tea"
+    ],
+    "category": "drink",
+    "dishType": "tea",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Made with the same tea mix as Thai iced tea but with fresh lime juice instead of milk.",
+    "ingredients": [
+      "Thai black tea",
+      "lime juice",
+      "sugar",
+      "ice"
+    ],
+    "taste": [
+      "sour",
+      "sweet",
+      "fresh"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Thai tea brewed strong, sweetened and sharpened with fresh lime over ice; milk-free."
+    },
+    "sources": [
+      {
+        "title": "Thai lime tea (cha manao) - Hot Thai Kitchen",
+        "url": "https://hot-thai-kitchen.com/thai-lime-tea"
+      }
+    ]
+  },
+  {
+    "id": "singha",
+    "nameLocal": "สิงห์",
+    "nameRomanized": "Sing",
+    "nameEn": "Singha beer",
+    "altNames": [
+      "Singh"
+    ],
+    "category": "drink",
+    "dishType": "beer",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "Brewed by Boon Rawd Brewery, Thailand's first brewery, founded in 1933; Singha was first brewed that year.",
+    "ingredients": [
+      "barley malt",
+      "hops",
+      "water",
+      "yeast"
+    ],
+    "taste": [
+      "bitter",
+      "light"
+    ],
+    "spiceLevel": 0,
+    "dietary": [],
+    "alcohol": true,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Thailand's original pale lager, brewed by Boon Rawd since 1933; the lion on the label is its emblem."
+    },
+    "sources": [
+      {
+        "title": "Singha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Singha"
+      },
+      {
+        "title": "Boon Rawd Brewery - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Boon_Rawd_Brewery"
+      }
+    ]
+  },
+  {
+    "id": "chang",
+    "nameLocal": "ช้าง",
+    "nameRomanized": "Chang",
+    "nameEn": "Chang beer",
+    "altNames": [
+      "Chang Classic"
+    ],
+    "category": "drink",
+    "dishType": "beer",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A pale lager brewed by ThaiBev, launched in the mid-1990s (sources give 1994 or 1995).",
+    "ingredients": [
+      "malt",
+      "hops",
+      "rice",
+      "water",
+      "yeast"
+    ],
+    "taste": [
+      "light",
+      "bitter"
+    ],
+    "spiceLevel": 0,
+    "dietary": [],
+    "alcohol": true,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 1,
+    "description": {
+      "en": "Popular Thai pale lager from ThaiBev, recognisable by its elephant logo; Singha's main rival."
+    },
+    "sources": [
+      {
+        "title": "ThaiBev - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ThaiBev"
+      },
+      {
+        "title": "Beer in Thailand - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beer_in_Thailand"
+      }
+    ]
+  },
+  {
+    "id": "leo",
+    "nameLocal": "ลีโอ",
+    "nameRomanized": "Lio",
+    "nameEn": "Leo beer",
+    "altNames": [],
+    "category": "drink",
+    "dishType": "beer",
+    "region": "nationwide",
+    "province": null,
+    "originNote": "A lager brand of Boon Rawd Brewery, introduced in the late 1990s.",
+    "ingredients": [
+      "malt",
+      "hops",
+      "rice",
+      "water",
+      "yeast"
+    ],
+    "taste": [
+      "light"
+    ],
+    "spiceLevel": 0,
+    "dietary": [],
+    "alcohol": true,
+    "mealTimes": [
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Budget-friendly Boon Rawd lager with a leopard logo, widely poured in Thai bars and restaurants."
+    },
+    "sources": [
+      {
+        "title": "Boon Rawd Brewery - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Boon_Rawd_Brewery"
+      },
+      {
+        "title": "Beer in Thailand - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beer_in_Thailand"
+      }
+    ]
+  }
+]

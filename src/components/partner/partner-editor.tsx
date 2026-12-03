@@ -21,6 +21,8 @@ import { useT } from "@/lib/i18n/use-t";
 import { BUSINESS_TYPE_DEFS } from "@/lib/business/profile";
 import { DEFAULT_OFFER, editorBusinessType } from "@/lib/partner/business-type";
 import { card, errorText, field, label, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
+import { PilatesOffers, PilatesStudioSection } from "./pilates-editor";
+import { PartnerPhoto } from "./partner-photo";
 
 const DAY_LABEL: Record<Day, string> = { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" };
 type HoursText = Record<Day, string>;
@@ -105,7 +107,9 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
   const btype = editorBusinessType(base.experiences, base.venue_type);
   const bdef = BUSINESS_TYPE_DEFS[btype];
   const serviceBiz = DEFAULT_OFFER[btype] === "service";
-  const missing = pageMissing(candidate, { address: base.address, hasHours: Boolean(base.opening_hours), sport: base.sport, nail: btype === "nail-salon", phone: base.contact?.phone });
+  const pilates = btype === "pilates";
+  const baseListing = { address: base.address, hasHours: Boolean(base.opening_hours), sport: base.sport, nail: btype === "nail-salon", pilates: pilates && base.sport, phone: base.contact?.phone };
+  const missing = pageMissing(candidate, baseListing);
   const changed = changedFields(published?.content ?? null, candidate);
   const valid = PartnerContentSchema.safeParse(candidate);
   const href = publicPageHref(id, base.experiences);
@@ -163,9 +167,11 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
       )}
 
       <section className="space-y-4 rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="partner-editor">
-        <div className="flex h-28 items-end justify-end rounded-2xl bg-gradient-to-br from-[#6d5236] via-[#c99a5b] to-forest-soft p-2 md:h-36" aria-hidden>
-          <span className="rounded-full bg-paper/90 px-2 py-0.5 text-[11px] text-muted">{s.photosLater}</span>
-        </div>
+        {c.photos?.[0] ? <PartnerPhoto path={c.photos[0]} alt={base.name} className="h-28 w-full md:h-36" fallbackLabel={s.pilates.photos} testid="partner-banner" /> : (
+          <div className="flex h-28 items-end justify-end rounded-2xl bg-gradient-to-br from-[#6d5236] via-[#c99a5b] to-forest-soft p-2 md:h-36" aria-hidden>
+            <span className="rounded-full bg-paper/90 px-2 py-0.5 text-[11px] text-muted">{pilates ? `${s.pilates.photos} ↓` : s.photosLater}</span>
+          </div>
+        )}
         <div>
           <label className={small} htmlFor="pe-name">{s.name}</label>
           <input id="pe-name" className={field + " mt-1 h-auto py-1.5 font-display text-2xl text-forest md:text-3xl"} value={c.name ?? ""} placeholder={base.name} onChange={(e) => set("name", e.target.value)} data-testid="pe-name" />
@@ -187,12 +193,15 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
         </details>
       </section>
 
+      {pilates && <PilatesStudioSection id={id} c={c} set={set} />}
+
       <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_300px]">
         <section className="space-y-3 rounded-3xl border border-line/80 bg-paper p-4 md:p-5" data-testid="partner-offers">
           <p className={small}>{s.fromBusiness}</p>
           <div><label className={small} htmlFor="pe-description">{s.description}</label>
             <textarea id="pe-description" className={field + " mt-1 h-24 py-2"} value={c.description ?? ""} onChange={(e) => set("description", e.target.value)} data-testid="pe-description" /></div>
           <p className={small} data-testid="partner-offers-title">{bdef.offeringsTitle[locale]}</p>
+          {pilates ? <PilatesOffers id={id} c={c} set={set} base={baseListing} /> : <>
           <ul className="space-y-3">
             {(c.offers ?? []).map((o, i) => (
               <OfferRow key={i} o={o} offers={c.offers ?? []} dishes={btype === "restaurant"} service={serviceBiz} nail={btype === "nail-salon"} sport={base.sport}
@@ -200,6 +209,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
             ))}
           </ul>
           <Button variant="outline" size="sm" onClick={() => set("offers", [...(c.offers ?? []), { kind: base.sport ? "trial" : DEFAULT_OFFER[btype], title: "" }])} data-testid="partner-add-offer"><Plus /> {s.addOffer}</Button>
+          </>}
         </section>
         <aside className="space-y-4">
           <fieldset className="rounded-3xl border border-line/80 bg-paper p-4">
@@ -211,7 +221,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
             </div>
             {parsedHours === "invalid" && <p className="mt-1 text-xs text-[#8a3f26]" role="alert">{s.errors.invalid_content}</p>}
           </fieldset>
-          {serviceBiz && (
+          {(serviceBiz || pilates) && (
             <fieldset className="rounded-3xl border border-line/80 bg-paper p-4" data-testid="partner-how-to-book">
               <legend className="px-1 font-display text-lg text-forest">{s.howToBook}</legend>
               <p className="mb-2 text-xs text-muted">{s.howToBookHint}</p>

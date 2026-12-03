@@ -4,7 +4,7 @@ import type { Map as MLMap, Marker as MLMarker, StyleSpecification } from "mapli
 import Supercluster from "supercluster";
 import type { Restaurant } from "@/lib/data/schema";
 import type { LngLat } from "@/lib/geo/geo";
-import { HCMC_CENTER } from "@/lib/food/hcmc";
+import { getDestination, type Destination } from "@/lib/places/destinations";
 import { CLUSTER_MAX_ZOOM, CLUSTER_RADIUS_PX, fanOffsets, groupSharedPins, isApproximatePin } from "@/lib/geo/pin-groups";
 import { useT } from "@/lib/i18n/use-t";
 import { dishSvg } from "@/components/food/illustrations";
@@ -34,7 +34,7 @@ async function loadStyle(): Promise<{ style: StyleSpecification | string; basema
 /** Shared HCMC establishment map (Food Nearby and every other module's map slot). */
 export interface MarkerVisual { svg: string; accent: string }
 
-export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art, radiusKm }: {
+export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art, radiusKm, destination = getDestination("vn-hcmc") }: {
   venues: Pick<Restaurant, "id" | "name" | "isSample" | "coordinates" | "coordinatePrecision">[]; origin: LngLat; selected: string | null; onSelect: (id: string) => void;
   /** Experience-specific marker art per venue (shared engine modules); Food keeps its dot markers. */
   marker?: (id: string) => MarkerVisual;
@@ -44,6 +44,8 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
   art?: (id: string) => string | null;
   /** When set, the map frames this radius around the origin (Nearby's distance filter). */
   radiusKm?: number | null;
+  /** D183 — whose city outline and centre to show (defaults to Ho Chi Minh City; other modules are HCMC-only). */
+  destination?: Destination;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
@@ -66,17 +68,18 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
       const [ml, { style, basemap }, boundary] = await Promise.all([
         import("maplibre-gl"),
         loadStyle(),
-        fetch("/geo/hcmc.json").then((r) => r.json()),
+        fetch(destination.geo.city).then((r) => r.json()),
       ]);
       if (cancelled || !ref.current) return;
       ml.setWorkerUrl("/vendor/maplibre-gl-worker.mjs");
       mlRef.current = ml;
       setBasemap(basemap);
-      const map = new ml.Map({ container: ref.current, style, center: basemap ? HCMC_CENTER : [106.75, 10.75], zoom: basemap ? 11.5 : 8.3, minZoom: 8, maxZoom: 17, attributionControl: { compact: true } });
+      const map = new ml.Map({ container: ref.current, style, center: destination.id === "vn-hcmc" && !basemap ? [106.75, 10.75] : destination.cityCenter, zoom: basemap ? 11.5 : destination.id === "vn-hcmc" ? 8.3 : 10, minZoom: 8, maxZoom: 17, attributionControl: { compact: true } });
       map.addControl(new ml.NavigationControl({ showCompass: false }), "top-right");
       map.on("load", () => {
         // CC BY 3.0 IGO credit for the district-level HCMC outline (D166).
-        map.addSource("hcmc", { type: "geojson", data: boundary, attribution: "HCMC boundary: OCHA / Government of Viet Nam via geoBoundaries (CC BY 3.0 IGO)" });
+        const credit = destination.id === "vn-hcmc" ? "HCMC boundary: OCHA / Government of Viet Nam via geoBoundaries (CC BY 3.0 IGO)" : `${destination.city.en} boundary: geoBoundaries · © OpenStreetMap contributors (ODbL)`;
+        map.addSource("hcmc", { type: "geojson", data: boundary, attribution: credit });
         map.addLayer({ id: "hcmc-fill", type: "fill", source: "hcmc", paint: { "fill-color": "#BAC8B5", "fill-opacity": basemap ? 0.12 : 0.55 } });
         map.addLayer({ id: "hcmc-line", type: "line", source: "hcmc", paint: { "line-color": "#294C3D", "line-width": 1.6, "line-dasharray": [2, 1.5] } });
         setZoomLevel(Math.floor(map.getZoom()));
@@ -86,7 +89,7 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
       mapRef.current = map;
     })();
     return () => { cancelled = true; mapRef.current?.remove(); mapRef.current = null; };
-  }, []);
+  }, [destination]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -219,7 +222,7 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
     <div className="relative h-full w-full" data-testid="hcmc-map" data-radius-km={radiusKm ?? ""} data-basemap={basemap ? "1" : "0"}>
       <div ref={ref} className="h-full w-full" />
       {ready && !basemap && (
-        <p className="pointer-events-none absolute left-3 top-3 rounded-full bg-paper/90 px-3 py-1 text-[11px] text-muted shadow-sm">Offline map: HCMC boundary only (street basemap unavailable)</p>
+        <p className="pointer-events-none absolute left-3 top-3 rounded-full bg-paper/90 px-3 py-1 text-[11px] text-muted shadow-sm">Offline map: {destination.city.en} boundary only (street basemap unavailable)</p>
       )}
     </div>
   );

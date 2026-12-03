@@ -1,0 +1,549 @@
+{
+  "batchId": "DRINKS-04",
+  "experience": "food",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-11-28",
+  "method": "Source batch for the beer places serving the Vietnamese beers added to Food (Drinks) (D178). These venues were first written straight into data/hcmc-restaurants.json and data/dish-restaurant-mapping.json; this batch moves them to the importer's sources so `npm run data:restaurants` rebuilds them (QA 2026-12-02). Ids, names, coordinates and precision, sources with their access dates, and dish links with evidence are copied from the canonical records as they stood on main at 6ab595d; nothing was re-researched. Addresses that had no district now carry the district already used in the venue's Google Maps link and Bars batch, in the same format as every other Food venue. Coordinates are in geocoded.json under each venue's name|address|district key. Status: source-listed.",
+  "venues": [
+    {
+      "id": "east-west-brewing-ly-tu-trong",
+      "name": "East West Brewing Co.",
+      "address": "181-185 Lý Tự Trọng",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "sources": [
+        "https://saigoneer.com/sponsored-listings/8759-east-west-brewing-brings-high-quality-microbrews-to-ly-tu-trong",
+        "https://rustycompass.com/vietnam-travel-guide-233/ho-chi-minh-city-4/nightlife-17/east-west-brewery-saigon-1282",
+        "https://eastwestbrewing.vn/taproom/ho-chi-minh",
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "sourceRecords": [
+        {
+          "title": "saigoneer.com",
+          "url": "https://saigoneer.com/sponsored-listings/8759-east-west-brewing-brings-high-quality-microbrews-to-ly-tu-trong",
+          "accessed": "2026-11-28"
+        },
+        {
+          "title": "rustycompass.com",
+          "url": "https://rustycompass.com/vietnam-travel-guide-233/ho-chi-minh-city-4/nightlife-17/east-west-brewery-saigon-1282",
+          "accessed": "2026-11-28"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-11-28"
+        },
+        {
+          "title": "eastwestbrewing.vn",
+          "url": "https://eastwestbrewing.vn/taproom/ho-chi-minh",
+          "accessed": "2026-11-28"
+        },
+        {
+          "title": "saigon-scene.com",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/",
+          "accessed": "2026-11-28"
+        }
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "Saigoneer: East West Brewing brews its own craft beers (e.g. Far East IPA, Pale Ale) on site at 181-185 Lý Tự Trọng, with a taproom and rooftop beer garden.",
+          "url": "https://saigoneer.com/sponsored-listings/8759-east-west-brewing-brings-high-quality-microbrews-to-ly-tu-trong"
+        }
+      ]
+    },
+    {
+      "id": "bia-saigon-73-bui-vien",
+      "name": "Bia Saigon 73",
+      "address": "73 Bùi Viện",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "sources": [
+        "https://www.tourhero.com/en/magazine/?p=3345"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-hoi",
+          "evidence": "TourHero 'Beer in Saigon' lists Bia Saigon 73 (73 Bùi Viện) as a bia hơi spot on red plastic chairs, frequented by backpackers and locals.",
+          "url": "https://www.tourhero.com/en/magazine/?p=3345"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-dong-khoi-8-ngo-duc-ke",
+      "name": "Pasteur Street Craft Beer – Đồng Khởi",
+      "address": "8 Ngô Đức Kế, Grand Hotel",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/Y7SkK2Gd6DjCrni17",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms"
+      ],
+      "fullAddress": "8 Ngô Đức Kế, Grand Hotel, Quận 1, TP. Hồ Chí Minh",
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "pasteurstreet.com lists Pasteur Street Craft Beer – Đồng Khởi (8 Ngô Đức Kế, Grand Hotel) as a taproom of Pasteur Street Craft Beer serving Bia thủ công. Official branch directory; verify exact current menu before item-level upgrade.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-ly-tu-trong-110-112-ly-tu-trong",
+      "name": "Pasteur Street Craft Beer – Lý Tự Trọng",
+      "address": "110-112 Lý Tự Trọng",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "pasteurstreet.com lists Pasteur Street Craft Beer – Lý Tự Trọng (110-112 Lý Tự Trọng) as a taproom of Pasteur Street Craft Beer serving Bia thủ công. Official branch directory; verify exact current menu before item-level upgrade.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-le-thanh-ton-26a-le-thanh-ton",
+      "name": "Pasteur Street Craft Beer – Lê Thánh Tôn",
+      "address": "26A Lê Thánh Tôn",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/BxJdieHryyBCfbsP6",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "pasteurstreet.com lists Pasteur Street Craft Beer – Lê Thánh Tôn (26A Lê Thánh Tôn) as a taproom of Pasteur Street Craft Beer serving Bia thủ công. Official branch directory; verify exact current menu before item-level upgrade.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-ngo-thoi-nhiem-23a-ngo-thoi-nhiem",
+      "name": "Pasteur Street Craft Beer – Ngô Thời Nhiệm",
+      "address": "23A Ngô Thời Nhiệm",
+      "district": "Quận 3",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/y4FDKxNXGhNdikjN9",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "pasteurstreet.com lists Pasteur Street Craft Beer – Ngô Thời Nhiệm (23A Ngô Thời Nhiệm) as a taproom of Pasteur Street Craft Beer serving Bia thủ công. Official branch directory; verify exact current menu before item-level upgrade.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-thao-dien-120-xuan-thuy",
+      "name": "Pasteur Street Craft Beer – Thảo Điền",
+      "address": "120 Xuân Thủy",
+      "district": "Thảo Điền",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/x17iheT11Z5XzsyK6",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "pasteurstreet.com lists Pasteur Street Craft Beer – Thảo Điền (120 Xuân Thủy) as a taproom of Pasteur Street Craft Beer serving Bia thủ công. Official branch directory; verify exact current menu before item-level upgrade.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-metropole-20-nguyen-thien-thanh",
+      "name": "Pasteur Street Craft Beer – Metropole",
+      "address": "20 Nguyễn Thiện Thành, C1.09, Galleria Metropole",
+      "district": "Thủ Thiêm",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/DwLQyYPu54tro12QA",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms"
+      ],
+      "fullAddress": "20 Nguyễn Thiện Thành, C1.09, Galleria Metropole, Thủ Thiêm, TP. Hồ Chí Minh",
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "pasteurstreet.com lists Pasteur Street Craft Beer – Metropole (20 Nguyễn Thiện Thành, C1.09, Galleria Metropole) as a taproom of Pasteur Street Craft Beer serving Bia thủ công. Official branch directory; verify exact current menu before item-level upgrade.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-sala-74-nguyen-co-thach",
+      "name": "Pasteur Street Craft Beer – Sala",
+      "address": "74 Nguyễn Cơ Thạch, Sarimi",
+      "district": "Thủ Thiêm",
+      "venueType": "bar",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms"
+      ],
+      "fullAddress": "74 Nguyễn Cơ Thạch, Sarimi, Thủ Thiêm, TP. Hồ Chí Minh",
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "pasteurstreet.com lists Pasteur Street Craft Beer – Sala (74 Nguyễn Cơ Thạch, Sarimi) as a taproom of Pasteur Street Craft Beer serving Bia thủ công. Official branch directory; verify exact current menu before item-level upgrade.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-nguyen-duc-canh-123-nguyen-duc-canh",
+      "name": "Pasteur Street Craft Beer – Nguyễn Đức Cảnh",
+      "address": "123 Nguyễn Đức Cảnh",
+      "district": "Quận 7",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/ySdZJiafabJgDDxf9",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "pasteurstreet.com lists Pasteur Street Craft Beer – Nguyễn Đức Cảnh (123 Nguyễn Đức Cảnh) as a taproom of Pasteur Street Craft Beer serving Bia thủ công. Official branch directory; verify exact current menu before item-level upgrade.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    },
+    {
+      "id": "heart-of-darkness-31d-ly-tu-trong",
+      "name": "Heart of Darkness",
+      "address": "31D Lý Tự Trọng",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "sources": [
+        "https://heartofdarknessbrewery.com/pages/taproom",
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "heartofdarknessbrewery.com lists Heart of Darkness (31D Lý Tự Trọng) as a taproom of Heart of Darkness serving Bia thủ công.",
+          "url": "https://heartofdarknessbrewery.com/pages/taproom"
+        }
+      ]
+    },
+    {
+      "id": "7-bridges-dong-du-38-dong-du",
+      "name": "7 Bridges – Đông Du",
+      "address": "38 Đông Du",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/wqzjtbRwawXCq8c6A",
+      "sources": [
+        "https://www.7bridges.vn/",
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "7bridges.vn lists 7 Bridges – Đông Du (38 Đông Du) as a taproom of 7 Bridges serving Bia thủ công.",
+          "url": "https://www.7bridges.vn/"
+        }
+      ]
+    },
+    {
+      "id": "7-bridges-little-japan-15b-12-le-thanh-ton",
+      "name": "7 Bridges – Little Japan",
+      "address": "15B/12 Lê Thánh Tôn",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/r2Rd9mdDCnXSVwEo7",
+      "sources": [
+        "https://www.7bridges.vn/",
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "7bridges.vn lists 7 Bridges – Little Japan (15B/12 Lê Thánh Tôn) as a taproom of 7 Bridges serving Bia thủ công.",
+          "url": "https://www.7bridges.vn/"
+        }
+      ]
+    },
+    {
+      "id": "biacraft-thao-dien-90-xuan-thuy",
+      "name": "BiaCraft – Thảo Điền",
+      "address": "90 Xuân Thủy",
+      "district": "Thảo Điền",
+      "venueType": "bar",
+      "sources": [
+        "https://biacraft.com/locations/xuan-thuy",
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "biacraft.com lists BiaCraft – Thảo Điền (90 Xuân Thủy) as a taproom of BiaCraft serving Bia thủ công.",
+          "url": "https://biacraft.com/locations/xuan-thuy"
+        }
+      ]
+    },
+    {
+      "id": "biacraft-le-ngo-cat-1-le-ngo-cat",
+      "name": "BiaCraft – Lê Ngô Cát",
+      "address": "1 Lê Ngô Cát",
+      "district": "Quận 3",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/6LnHe71pub3hdDzFA",
+      "sources": [
+        "https://biacraft.com/contact",
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "biacraft.com lists BiaCraft – Lê Ngô Cát (1 Lê Ngô Cát) as a taproom of BiaCraft serving Bia thủ công.",
+          "url": "https://biacraft.com/contact"
+        }
+      ]
+    },
+    {
+      "id": "belgo-159a-nguyen-van-thu",
+      "name": "Belgo",
+      "address": "159A Nguyễn Văn Thủ",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "sources": [
+        "https://www.belgo.com.vn/belgobelgiancraftbeerbrewery",
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "belgo.com.vn lists Belgo (159A Nguyễn Văn Thủ) as a brewpub of Belgo serving Bia thủ công.",
+          "url": "https://www.belgo.com.vn/belgobelgiancraftbeerbrewery"
+        }
+      ]
+    },
+    {
+      "id": "tiem-bia-ga-bui-vien-40-bui-vien",
+      "name": "Tiệm Bia Gà – Bùi Viện",
+      "address": "40 Bùi Viện",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/DrQM4wk8wBu16NRN9",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/",
+        "https://roosterbeverages.com/vi/tiem-bia-ga/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Tiệm Bia Gà – Bùi Viện (40 Bùi Viện) as a taproom of Tiệm Bia Gà serving Bia thủ công. Branch address from September 2026 guide; corroborate branch independently.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "tiem-bia-ga-thao-dien-26b-xuan-thuy",
+      "name": "Tiệm Bia Gà – Thảo Điền",
+      "address": "26B Xuân Thủy",
+      "district": "Thảo Điền",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/3E1MpvHKnnCEEKhr7",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/",
+        "https://roosterbeverages.com/vi/tiem-bia-ga/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Tiệm Bia Gà – Thảo Điền (26B Xuân Thủy) as a taproom of Tiệm Bia Gà serving Bia thủ công. Branch address from September 2026 guide; corroborate branch independently.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "tiem-bia-ga-khanh-hoi-92-khanh-hoi",
+      "name": "Tiệm Bia Gà – Khánh Hội",
+      "address": "92 Khánh Hội",
+      "district": "Quận 4",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/jafKQnFucwL2ZMBg7",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/",
+        "https://roosterbeverages.com/vi/tiem-bia-ga/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Tiệm Bia Gà – Khánh Hội (92 Khánh Hội) as a taproom of Tiệm Bia Gà serving Bia thủ công. Branch address from September 2026 guide; corroborate branch independently.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "tiem-bia-ga-dong-nai-29-dong-nai",
+      "name": "Tiệm Bia Gà – Đồng Nai",
+      "address": "29 Đồng Nai",
+      "district": "Quận 10",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/GKzj5JQZQz34zTzj6",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/",
+        "https://roosterbeverages.com/vi/tiem-bia-ga/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Tiệm Bia Gà – Đồng Nai (29 Đồng Nai) as a taproom of Tiệm Bia Gà serving Bia thủ công. Branch address from September 2026 guide; corroborate branch independently.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "tiem-bia-ga-pham-viet-chanh-38-pham-viet-chanh",
+      "name": "Tiệm Bia Gà – Phạm Viết Chánh",
+      "address": "38 Phạm Viết Chánh",
+      "district": "Bình Thạnh",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/JS8DgcYweAhJyuct5",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/",
+        "https://roosterbeverages.com/vi/tiem-bia-ga/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Tiệm Bia Gà – Phạm Viết Chánh (38 Phạm Viết Chánh) as a taproom of Tiệm Bia Gà serving Bia thủ công. Branch address from September 2026 guide; corroborate branch independently.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "belgica-brewpub-198a-nguyen-van-huong",
+      "name": "Belgica Brewpub",
+      "address": "198A Nguyễn Văn Hưởng",
+      "district": "Thảo Điền",
+      "venueType": "bar",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Belgica Brewpub (198A Nguyễn Văn Hưởng) as a brewpub of Belgica Brewpub serving Bia thủ công. Secondary guide; corroborate with current official listing.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "steersman-brewery-84-pham-viet-chanh",
+      "name": "Steersman Brewery",
+      "address": "84 Phạm Viết Chánh",
+      "district": "Bình Thạnh",
+      "venueType": "bar",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Steersman Brewery (84 Phạm Viết Chánh) as a taproom of Steersman Brewery serving Bia thủ công. Secondary guide; corroborate with current official listing. Steersman old address must not be used.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "malt-saigon-46-48-mac-thi-buoi",
+      "name": "Malt Saigon",
+      "address": "46-48 Mạc Thị Bưởi",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Malt Saigon (46-48 Mạc Thị Bưởi) as a craft beer bar of Malt Saigon serving Bia thủ công. Secondary guide; corroborate with current official listing.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "mighty-moon-27-ly-van-phuc",
+      "name": "Mighty Moon",
+      "address": "27 Lý Văn Phức",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Mighty Moon (27 Lý Văn Phức) as a brewpub of Mighty Moon serving Bia thủ công. Secondary guide; corroborate with current official listing.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "reham-saigon-taproom-165-37-nguyen-thai-binh",
+      "name": "Reham Saigon Taproom",
+      "address": "165/37 Nguyễn Thái Bình",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/T1DXAS32GeAqLbA9A",
+      "sources": [
+        "https://saigon-scene.com/craft-breweries-in-saigon/"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "saigon-scene.com lists Reham Saigon Taproom (165/37 Nguyễn Thái Bình) as a taproom of Reham Saigon Taproom serving Bia thủ công. Secondary guide; corroborate with current official listing.",
+          "url": "https://saigon-scene.com/craft-breweries-in-saigon/"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-bui-vien-212-de-tham",
+      "name": "Pasteur Street Craft Beer – Bùi Viện",
+      "address": "212 Đề Thám",
+      "district": "Quận 1",
+      "venueType": "bar",
+      "googleMapsUrl": "https://maps.app.goo.gl/oJASeKorKncWcP4L8",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms",
+        "https://www.openstreetmap.org/node/13541335701"
+      ],
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "The official Pasteur Street taproom directory lists the Bùi Viện Taproom & Restaurant at 212 Đề Thám, Bến Thành Ward, serving its craft beer.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    },
+    {
+      "id": "pasteur-street-craft-beer-phu-my-hung-cr5-01",
+      "name": "Pasteur Street Craft Beer – Phú Mỹ Hưng",
+      "address": "CR5-01, Crescent Residence 5, 8 Trần Văn Trà",
+      "district": "Quận 7",
+      "venueType": "bar",
+      "sources": [
+        "https://www.pasteurstreet.com/taprooms",
+        "https://www.openstreetmap.org/way/1510577907"
+      ],
+      "fullAddress": "CR5-01, Crescent Residence 5, 8 Trần Văn Trà, Quận 7, TP. Hồ Chí Minh",
+      "dishes": [
+        {
+          "dishId": "bia-thu-cong",
+          "evidence": "The official Pasteur Street taproom directory lists the Phu My Hung Taproom & Restaurant at CR5-01, Crescent Residence 5 (near Crescent Mall and SECC), serving its craft beer.",
+          "url": "https://www.pasteurstreet.com/taprooms"
+        }
+      ]
+    }
+  ]
+}

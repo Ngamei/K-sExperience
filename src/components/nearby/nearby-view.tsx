@@ -4,6 +4,7 @@ import dynamic from "next/dynamic";
 import { ArrowRight, Bookmark, MapPin, Map as MapIcon, Share2, Store } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useT } from "@/lib/i18n/use-t";
+import { useDestination } from "@/lib/places/use-destination";
 import { useShowSamples, useUser } from "@/lib/store/user";
 import { DEV_DATA } from "@/lib/env";
 import { useFilters } from "@/lib/store/filters";
@@ -30,6 +31,7 @@ const HcmcMap = dynamic(() => import("./hcmc-map").then((m) => m.HcmcMap), { ssr
 
 export function NearbyView() {
   const { t, locale } = useT();
+  const dest = useDestination();
   const { dishById } = useFoodData();
   const availability = useBrowseAvailability();
   const showSamples = useShowSamples();
@@ -77,7 +79,7 @@ export function NearbyView() {
   return (
     <div className="flex h-full flex-col lg:flex-row">
       <div className="relative h-[60%] shrink-0 lg:h-full lg:flex-1 lg:border-r lg:border-line">
-        <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} photo={photoFor} art={artFor} radiusKm={radiusKm} />
+        <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} photo={photoFor} art={artFor} radiusKm={radiusKm} destination={dest} />
       </div>
       <section ref={listRef} className="min-h-0 flex-1 overflow-y-auto px-3 py-2 lg:max-w-xl lg:px-6 lg:py-6">
         {/* D136: on phones the title is for screen readers only and the filters are one compact scrolling strip, so the map gets more room. */}

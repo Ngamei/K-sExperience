@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "source": "geoBoundaries gbOpen MYS ADM1 (OpenStreetMap, Wambacher, boundaryYear 2017, build Dec 12, 2023)",
+    "sourceUrl": "https://github.com/wmgeolab/geoBoundaries/tree/main/releaseData/gbOpen/MYS/ADM1",
+    "license": "Open Data Commons Open Database License 1.0",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "provinces": [
+    {
+      "id": "my-johor",
+      "nameVi": "Johor",
+      "nameEn": "Johor",
+      "iso": "MY-01",
+      "regionId": "my-southern",
+      "kind": "province",
+      "labelPoint": [
+        103.4745,
+        2.0098
+      ],
+      "bbox": [
+        102.4709,
+        1.2659,
+        104.541,
+        2.92
+      ]
+    },
+    {
+      "id": "my-kedah",
+      "nameVi": "Kedah",
+      "nameEn": "Kedah",
+      "iso": "MY-02",
+      "regionId": "my-northern",
+      "kind": "province",
+      "labelPoint": [
+        100.6848,
+        5.9573
+      ],
+      "bbox": [
+        99.6405,
+        5.0755,
+        101.1279,
+        6.5451
+      ]
+    },
+    {
+      "id": "my-kelantan",
+      "nameVi": "Kelantan",
+      "nameEn": "Kelantan",
+      "iso": "MY-03",
+      "regionId": "my-east-coast",
+      "kind": "province",
+      "labelPoint": [
+        102.0319,
+        5.1488
+      ],
+      "bbox": [
+        101.334,
+        4.559,
+        102.6633,
+        6.2442
+      ]
+    },
+    {
+      "id": "my-kuala-lumpur",
+      "nameVi": "Kuala Lumpur",
+      "nameEn": "Kuala Lumpur",
+      "iso": "MY-14",
+      "regionId": "my-central",
+      "kind": "city",
+      "labelPoint": [
+        101.6763,
+        3.1706
+      ],
+      "bbox": [
+        101.6151,
+        3.0336,
+        101.7592,
+        3.2443
+      ]
+    },
+    {
+      "id": "my-labuan",
+      "nameVi": "Labuan",
+      "nameEn": "Labuan",
+      "iso": "MY-15",
+      "regionId": "my-borneo",
+      "kind": "city",
+      "labelPoint": [
+        115.219,
+        5.3137
+      ],
+      "bbox": [
+        115.121,
+        5.2162,
+        115.3293,
+        5.3933
+      ]
+    },
+    {
+      "id": "my-melaka",
+      "nameVi": "Melaka",
+      "nameEn": "Melaka",
+      "iso": "MY-04",
+      "regionId": "my-southern",
+      "kind": "province",
+      "labelPoint": [
+        102.3438,
+        2.3185
+      ],
+      "bbox": [
+        101.9701,
+        2.0991,
+        102.5929,
+        2.4981
+      ]
+    },
+    {
+      "id": "my-negeri-sembilan",
+      "nameVi": "Negeri Sembilan",
+      "nameEn": "Negeri Sembilan",
+      "iso": "MY-05",
+      "regionId": "my-southern",
+      "kind": "province",
+      "labelPoint": [
+        102.2267,
+        2.8164
+      ],
+      "bbox": [
+        101.7024,
+        2.3899,
+        102.701,
+        3.2878
+      ]
+    },
+    {
+      "id": "my-pahang",
+      "nameVi": "Pahang",
+      "nameEn": "Pahang",
+      "iso": "MY-06",
+      "regionId": "my-east-coast",
+      "kind": "province",
+      "labelPoint": [
+        102.429,
+        3.7418
+      ],
+      "bbox": [
+        101.3346,
+        2.4579,
+        103.6385,
+        4.7923
+      ]
+    },
+    {
+      "id": "my-penang",
+      "nameVi": "Penang",
+      "nameEn": "Penang",
+      "iso": "MY-07",
+      "regionId": "my-northern",
+      "kind": "province",
+      "labelPoint": [
+        100.4497,
+        5.4118
+      ],
+      "bbox": [
+        100.1751,
+        5.122,
+        100.5506,
+        5.5857
+      ]
+    },
+    {
+      "id": "my-perak",
+      "nameVi": "Perak",
+      "nameEn": "Perak",
+      "iso": "MY-08",
+      "regionId": "my-northern",
+      "kind": "province",
+      "labelPoint": [
+        101.0217,
+        4.971
+      ],
+      "bbox": [
+        100.3607,
+        3.6676,
+        101.7523,
+        5.9344
+      ]
+    },
+    {
+      "id": "my-perlis",
+      "nameVi": "Perlis",
+      "nameEn": "Perlis",
+      "iso": "MY-09",
+      "regionId": "my-northern",
+      "kind": "province",
+      "labelPoint": [
+        100.2622,
+        6.5133
+      ],
+      "bbox": [
+        100.1204,
+        6.2532,
+        100.3781,
+        6.7261
+      ]
+    },
+    {
+      "id": "my-putrajaya",
+      "nameVi": "Putrajaya",
+      "nameEn": "Putrajaya",
+      "iso": "MY-16",
+      "regionId": "my-central",
+      "kind": "city",
+      "labelPoint": [
+        101.6944,
+        2.9455
+      ],
+      "bbox": [
+        101.6597,
+        2.8768,
+        101.7327,
+        2.9824
+      ]
+    },
+    {
+      "id": "my-sabah",
+      "nameVi": "Sabah",
+      "nameEn": "Sabah",
+      "iso": "MY-12",
+      "regionId": "my-borneo",
+      "kind": "province",
+      "labelPoint": [
+        116.8129,
+        5.357
+      ],
+      "bbox": [
+        115.3392,
+        4.1149,
+        119.2691,
+        7.3628
+      ]
+    },
+    {
+      "id": "my-sarawak",
+      "nameVi": "Sarawak",
+      "nameEn": "Sarawak",
+      "iso": "MY-13",
+      "regionId": "my-borneo",
+      "kind": "province",
+      "labelPoint": [
+        113.6825,
+        2.4049
+      ],
+      "bbox": [
+        109.538,
+        0.8538,
+        115.678,
+        4.9901
+      ]
+    },
+    {
+      "id": "my-selangor",
+      "nameVi": "Selangor",
+      "nameEn": "Selangor",
+      "iso": "MY-10",
+      "regionId": "my-central",
+      "kind": "province",
+      "labelPoint": [
+        101.4775,
+        3.4236
+      ],
+      "bbox": [
+        100.8096,
+        2.5941,
+        101.9712,
+        3.8702
+      ]
+    },
+    {
+      "id": "my-terengganu",
+      "nameVi": "Terengganu",
+      "nameEn": "Terengganu",
+      "iso": "MY-11",
+      "regionId": "my-east-coast",
+      "kind": "province",
+      "labelPoint": [
+        102.8502,
+        5.1787
+      ],
+      "bbox": [
+        102.3756,
+        3.9328,
+        103.691,
+        5.9384
+      ]
+    }
+  ],
+  "archipelagos": []
+}

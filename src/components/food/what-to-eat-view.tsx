@@ -33,6 +33,9 @@ import { DishThumb } from "./dish-image";
 import { useFoodData, useRealAvailability } from "./food-data";
 import { FilterDrawer, type FilterDef } from "@/components/engine/filter-drawer";
 
+import { forDestination } from "@/lib/i18n/destination-copy";
+import { getDestination } from "@/lib/places/destinations";
+
 type Lc = "en" | "vi";
 const T = {
   sub: { en: "Good food for every day, every mood — dishes and places in Ho Chi Minh City.", vi: "Món ngon cho mỗi ngày, mỗi tâm trạng — món ăn và quán ở TP.HCM." },
@@ -76,7 +79,9 @@ const T = {
   disclaimer: { en: "Suggestions use dish tags and HCMC places with a published source. Prices, opening hours, nutrition and allergens appear only when recorded — never assumed. Always check allergies with the venue.", vi: "Gợi ý dựa trên thành phần món và quán ở TP.HCM có nguồn. Giá, giờ mở cửa, dinh dưỡng và dị ứng chỉ hiện khi có dữ liệu — không phỏng đoán. Luôn hỏi quán về dị ứng." },
   collections: { en: "Quick collections", vi: "Bộ sưu tập nhanh" }, modes: { en: "More ways to choose", vi: "Thêm cách chọn" }, filters: { en: "Filters", vi: "Bộ lọc" }, showAll: { en: "Show all ({n})", vi: "Xem tất cả ({n})" }, showFewer: { en: "Show fewer", vi: "Thu gọn" }, removeFilter: { en: "Remove filter", vi: "Bỏ lọc" }, apply: { en: "Show suggestions", vi: "Xem gợi ý" },
 } as const;
-const t = (k: keyof typeof T, l: Lc, v: Record<string, string | number> = {}) => Object.entries(v).reduce<string>((s, [a, b]) => s.replace(`{${a}}`, String(b)), T[k][l]);
+// D183 — city/country names follow the chosen destination.
+const here = (s: string, l: Lc) => forDestination(s, getDestination(useUser.getState().destination), l);
+const t = (k: keyof typeof T, l: Lc, v: Record<string, string | number> = {}) => here(Object.entries(v).reduce<string>((s, [a, b]) => s.replace(`{${a}}`, String(b)), T[k][l]), l);
 
 const MEALS: Exclude<Meal, "any">[] = ["breakfast", "lunch", "dinner", "snack", "late-night"];
 const MEAL_L: Record<Exclude<Meal, "any">, LT> = { breakfast: { en: "Breakfast", vi: "Sáng" }, lunch: { en: "Lunch", vi: "Trưa" }, dinner: { en: "Dinner", vi: "Tối" }, snack: { en: "Snack", vi: "Ăn vặt" }, "late-night": { en: "Late night", vi: "Ăn khuya" } };
@@ -225,7 +230,7 @@ export function WhatToEatView() {
     { kind: "single", id: "portion", title: l === "vi" ? "Khẩu phần" : "Meal size", value: f.portion ?? "any", onPick: (v) => set({ portion: v === "any" ? null : (v as WhatToEatFilters["portion"]) }), options: [{ value: "any", label: l === "vi" ? "Bất kỳ" : "Any" }, { value: "light", label: l === "vi" ? "Nhẹ" : "Light" }, { value: "hearty", label: l === "vi" ? "No lâu" : "Hearty" }] },
     { kind: "chips", id: "veg", title: l === "vi" ? "Rau" : "Vegetables", options: [{ value: "yes", label: l === "vi" ? "Nhiều rau" : "More vegetables" }], selected: f.moreVeg ? ["yes"] : [], onToggle: () => set({ moreVeg: !f.moreVeg }) },
     { kind: "single", id: "spice", title: l === "vi" ? "Độ cay tối đa" : "Max spice", value: String(f.maxSpice), onPick: (v) => set({ maxSpice: Number(v) }), options: [0, 1, 2, 3].map((n) => ({ value: String(n), label: lbl(SPICE_LABELS, String(n), l) })) },
-    { kind: "heading", id: "hcmc", title: l === "vi" ? "Ở TP.HCM" : "In Ho Chi Minh City" },
+    { kind: "heading", id: "hcmc", title: here(l === "vi" ? "Ở TP.HCM" : "In Ho Chi Minh City", l) },
     { kind: "custom", id: "distance", title: l === "vi" ? "Khoảng cách" : "Distance", render: (
       <>
         <OriginSelect testid="wte-origin-drawer" />

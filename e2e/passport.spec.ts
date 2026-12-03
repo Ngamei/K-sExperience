@@ -13,7 +13,7 @@ test.describe("Guest passport (local mode)", () => {
     await expect(page.getByTestId("passport-notes")).toHaveText("1");
   });
 
-  test("visited establishments count towards the passport; passport modules show Food active (D176: no Coffee Passport)", async ({ page }) => {
+  test("visited establishments count towards the passport; passport modules show Food active (D180: no Coffee Passport)", async ({ page }) => {
     await page.goto("/places/pho-hoa-pasteur/");
     // D150: "I tried here" asks which dish you had (at least one), then stamps the dish and the restaurant.
     await page.getByTestId("visited-venue").click();
@@ -27,7 +27,7 @@ test.describe("Guest passport (local mode)", () => {
     await expect(page.getByTestId("passport-tried")).toHaveText(/^1\//);
     await expect(page.getByTestId("passport-module-food")).toContainText("Food Passport");
     await expect(page.getByTestId("passport-module-bars")).toContainText("Bar Passport");
-    await expect(page.getByTestId("passport-module-coffee")).toHaveCount(0); // D176: Coffee retired into Food
+    await expect(page.getByTestId("passport-module-coffee")).toHaveCount(0); // D180: Coffee retired into Food
     await expect(page.getByTestId("passport-guest-cta")).toContainText("Make this passport yours");
   });
 

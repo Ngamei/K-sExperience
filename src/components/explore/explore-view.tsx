@@ -15,6 +15,8 @@ import { ActiveChips, CategoryChips, FilterPanel, RegionChips, SearchBox } from 
 import { useFilteredDishes } from "@/components/food/use-filtered";
 import { statusOf } from "@/lib/food/availability";
 import type { MapFocus } from "./vietnam-map";
+import { getDestination } from "@/lib/places/destinations";
+import { useUser } from "@/lib/store/user";
 
 const VietnamMap = dynamic(() => import("./vietnam-map").then((m) => m.VietnamMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
@@ -26,14 +28,15 @@ export function ExploreView() {
   const { t, locale } = useT();
   const { provinceById, regionById, dishById } = useFoodData();
   const { dishes: matching, ctx } = useFilteredDishes();
-  // D176/D178: the map shows food, coffee & tea, or beer — chosen with three icons.
+  // D180/D178: the map shows food, coffee & tea, or beer — chosen with three icons.
   const [kind, setKind] = useState<MapKind>("food");
   const dishes = matching.filter((d) => kindOf(d) === kind);
   const filters = useFilters((s) => s.filters);
   const set = useFilters((s) => s.set);
   // D133: decided once, at first render, whether this visit opens on the default region.
   const [openOnDefault] = useState(() => {
-    if (defaultRegionApplied) return false;
+    // D183 — Thailand and Malaysia open on the whole country.
+    if (defaultRegionApplied || getDestination(useUser.getState().destination).cc !== "vn") return false;
     defaultRegionApplied = true;
     const f = useFilters.getState().filters;
     return !f.query && !f.regions.length && !f.provinces.length && !f.categories.length && !f.dishTypes.length && !f.ingredient;
@@ -59,7 +62,7 @@ export function ExploreView() {
   const dish = selectedDish ? dishById.get(selectedDish) : null;
 
   const heading = (() => {
-    if (province) return { title: province.nameVi, sub: `${regionById.get(province.regionId)?.nameVi} · ${province.current.id !== province.id || province.current.nameVi !== province.nameVi ? t("explore.now", { name: province.current.nameVi }) : province.current.nameVi}` };
+    if (province) return { title: province.nameVi, sub: `${regionById.get(province.regionId)?.nameVi} · ${!province.current ? province.nameEn : province.current.id !== province.id || province.current.nameVi !== province.nameVi ? t("explore.now", { name: province.current.nameVi }) : province.current.nameVi}` };
     if (region) return { title: region.nameVi, sub: locale === "vi" ? region.blurbVi : `${region.nameEn} — ${region.blurbEn}` };
     return { title: t("explore.title"), sub: t("explore.subtitle") };
   })();
@@ -89,7 +92,7 @@ export function ExploreView() {
           onDishClick={pick}
           selectedDish={selectedDish}
         />
-        {/* D176: desktop — Food / Drinks switch floats on the map's top-left corner. */}
+        {/* D180: desktop — Food / Drinks switch floats on the map's top-left corner. */}
         <div className="absolute left-3 top-3 z-10 hidden lg:block"><KindToggle kind={kind} onChange={(k) => { setKind(k); setSelectedDish(null); if (k !== "food") { set({ regions: [], provinces: [] }); focusOn({ kind: "all" }); } }} /></div>
         {/* Mobile overlays */}
         {/* D136: phones — one compact swipeable strip (filters button, region, category) so the map gets the room. */}
@@ -175,14 +178,16 @@ function DishPreview({ id, onClose }: { id: string; onClose: () => void }) {
 type MapKind = "food" | "coffee" | "beer";
 const kindOf = (d: { category: string; dishType: string }): MapKind => (d.category !== "drink" ? "food" : d.dishType === "beer" ? "beer" : "coffee");
 
-/** D176/D178: Food / Coffee & tea / Beer switch for the Food Map (icons, with names for screen readers and on hover). */
+/** D180/D178: Food / Coffee & tea / Beer switch for the Food Map (icons, with names for screen readers and on hover). */
 function KindToggle({ kind, onChange }: { kind: MapKind; onChange: (k: MapKind) => void }) {
   const { locale } = useT();
+  // D183: a country with no beer in its catalogue (Malaysia) shows no Beer icon.
+  const hasBeer = useFoodData().dishes.some((d) => d.dishType === "beer");
   const opts = [
     { id: "food" as const, Icon: Utensils, label: locale === "vi" ? "Món ăn" : "Food" },
     { id: "coffee" as const, Icon: Coffee, label: locale === "vi" ? "Cà phê & trà" : "Coffee & tea" },
     { id: "beer" as const, Icon: Beer, label: locale === "vi" ? "Bia" : "Beer" },
-  ];
+  ].filter((o) => o.id !== "beer" || hasBeer);
   return (
     <div className="pointer-events-auto inline-flex shrink-0 rounded-full border border-line bg-paper p-0.5 shadow-sm" role="radiogroup" aria-label={locale === "vi" ? "Hiển thị" : "Show"} data-testid="map-kind">
       {opts.map(({ id, Icon, label }) => (

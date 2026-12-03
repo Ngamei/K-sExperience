@@ -139,6 +139,21 @@ export async function saveDraft(sb: SupabaseClient, id: string, content: Partner
   const clean = PartnerContentSchema.parse(cleanContent(content));
   const { error } = await sb.from("partner_drafts").upsert({ establishment_id: id, content: clean }, { onConflict: "establishment_id" }); fail(error);
 }
+/** D184: partner photos live in the public `partner-media` bucket, under the branch's own folder (RLS: its team only). */
+export const PARTNER_MEDIA_BUCKET = "partner-media";
+const PHOTO_EXT: Record<string, "jpg" | "png" | "webp"> = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp" };
+export const PARTNER_PHOTO_MAX_BYTES = 5 * 1024 * 1024;
+export async function uploadPartnerPhoto(sb: SupabaseClient, id: string, file: File): Promise<string> {
+  const ext = PHOTO_EXT[file.type];
+  if (!ext) throw new Error("partner_refused:photo_type");
+  if (file.size > PARTNER_PHOTO_MAX_BYTES) throw new Error("partner_refused:photo_too_big");
+  const path = `${id}/${crypto.randomUUID().replace(/-/g, "").slice(0, 24)}.${ext}`;
+  const { error } = await sb.storage.from(PARTNER_MEDIA_BUCKET).upload(path, file, { contentType: file.type, upsert: false }); fail(error);
+  return path;
+}
+/** Public URL of a partner photo (the bucket is public; the path is validated by the schema and the database). */
+export const partnerPhotoUrl = (sb: SupabaseClient | null, path: string) =>
+  sb ? sb.storage.from(PARTNER_MEDIA_BUCKET).getPublicUrl(path).data.publicUrl : "";
 export async function publish(sb: SupabaseClient, id: string): Promise<{ published_at: string; name_or_address_changed: boolean }> {
   const { data, error } = await sb.rpc("publish_partner_page", { est: id }); fail(error);
   return data as { published_at: string; name_or_address_changed: boolean };

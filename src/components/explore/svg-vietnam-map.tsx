@@ -1,7 +1,8 @@
 "use client";
 import { useMemo } from "react";
 import type { Dish, Region } from "@/lib/data/schema";
-import { geometryToPath, makeProjector, VIETNAM_BBOX } from "@/lib/geo/svg";
+import { geometryToPath, makeProjector } from "@/lib/geo/svg";
+import { useDestination } from "@/lib/places/use-destination";
 import type { LngLat } from "@/lib/geo/geo";
 import { CATEGORY_COLORS } from "@/components/food/illustrations";
 
@@ -12,7 +13,8 @@ export function SvgVietnamMap({ geo, dishes, positions, selectedProvince, select
   geo: GeoFC; dishes: Dish[]; positions: Map<string, LngLat>; selectedProvince: string | null; selectedRegion: string | null;
   onProvinceClick: (id: string) => void; onDishClick: (id: string) => void; regionById: Map<string, Region>;
 }) {
-  const proj = useMemo(() => makeProjector(VIETNAM_BBOX, 600), []);
+  const bbox = useDestination().bbox;
+  const proj = useMemo(() => makeProjector(bbox, 600), [bbox]);
   const paths = useMemo(() => geo.features.map((f) => ({ ...f.properties, d: geometryToPath(f.geometry, proj.project) })), [geo, proj]);
   const shown = dishes.filter((d) => d.prominence <= (dishes.length <= 24 ? 3 : 2));
   return (

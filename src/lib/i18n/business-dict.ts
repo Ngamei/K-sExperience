@@ -14,6 +14,20 @@ const en = {
   partnerManaged: "Updated by the business", contactVerified: "Contact verified", fromBusiness: "From the business", sourceSystem: "K's Experience", sourceBusiness: "Business", bookVia: "Book via the business", walkIn: "Walk-ins welcome", zaloBook: "Book on Zalo", min: "min", addOn: "Add-on", inCatalogue: "See the dish in the catalogue",
   timezone: "Times in Ho Chi Minh City (GMT+7)", photo: "Photo", mapsPhotos: "See photos on Google Maps",
   photoKinds: { exterior: "Outside the venue", interior: "Inside the venue", signage: "The venue sign", "served-here": "Served at this venue" },
+  // D184 Pilates studio page (Partner Portal)
+  pilates: {
+    classes: "Classes & packages", updated: "Published by the studio · {date}", trialKicker: "Trial for new customers", trial: "Trial class",
+    classGroup: "Classes", packageGroup: "Packages", byAppointment: "By appointment", noTimes: "Times not published",
+    timetable: "The studio's fixed weekly timetable, not free spots. Ask the studio to hold a place.",
+    bookTrial: "Book the trial", book: "Book via the studio", ask: "Ask the studio", buy: "Buy via the studio", zalo: "Ask on Zalo",
+    perPerson: "/ person", perSession: "/ session", free: "Free", priceUnpublished: "Price not published",
+    sessions: "{n} sessions", unlimited: "Unlimited sessions", validFor: "valid {n} months", validOne: "valid 1 month", forClass: "for {name}", forAll: "for all classes",
+    perSessionApprox: "≈ {price}₫ / session", minutes: "{n} min", max: "max {n}",
+    illustration: "Default illustration · the studio has not added a photo",
+    researched: "Researched by K's from public sources",
+    studio: "Studio", languages: "Languages", equipment: "Equipment", audience: "Classes for", amenities: "Amenities", bring: "What to bring",
+    media: "Videos & photos", videos: "Videos", photos: "Photos", play: "Play video: {title}", mediaNote: "The studio's own videos and photos.",
+  },
   days: { mon: "Mon", tue: "Tue", wed: "Wed", thu: "Thu", fri: "Fri", sat: "Sat", sun: "Sun" },
 };
 const vi: typeof en = {
@@ -29,6 +43,20 @@ const vi: typeof en = {
   partnerManaged: "Cơ sở tự cập nhật", contactVerified: "Đã xác minh liên hệ", fromBusiness: "Từ cơ sở", sourceSystem: "Hệ thống", sourceBusiness: "Cơ sở", bookVia: "Đặt qua cơ sở", walkIn: "Nhận khách vãng lai", zaloBook: "Đặt qua Zalo", min: "phút", addOn: "Dịch vụ thêm", inCatalogue: "Xem món trong Danh mục",
   timezone: "Giờ TP. Hồ Chí Minh (GMT+7)", photo: "Ảnh", mapsPhotos: "Xem ảnh trên Google Maps",
   photoKinds: { exterior: "Bên ngoài cơ sở", interior: "Bên trong cơ sở", signage: "Biển hiệu", "served-here": "Phục vụ tại đây" },
+  // D184 Trang studio Pilates (Partner Portal)
+  pilates: {
+    classes: "Lớp học & gói tập", updated: "Studio tự đăng · {date}", trialKicker: "Buổi tập thử cho khách mới", trial: "Buổi tập thử",
+    classGroup: "Lớp học", packageGroup: "Gói tập", byAppointment: "Theo lịch hẹn", noTimes: "Chưa công bố giờ",
+    timetable: "Lịch cố định studio công bố, không phải chỗ trống. Hỏi studio để giữ chỗ.",
+    bookTrial: "Đặt buổi tập thử", book: "Đặt qua studio", ask: "Hỏi lịch qua studio", buy: "Mua qua studio", zalo: "Hỏi qua Zalo",
+    perPerson: "/ người", perSession: "/ buổi", free: "Miễn phí", priceUnpublished: "Giá chưa công bố",
+    sessions: "{n} buổi", unlimited: "Không giới hạn buổi", validFor: "dùng trong {n} tháng", validOne: "dùng trong 1 tháng", forClass: "cho lớp {name}", forAll: "cho mọi lớp",
+    perSessionApprox: "≈ {price}₫ / buổi", minutes: "{n} phút", max: "tối đa {n}",
+    illustration: "Hình minh họa mặc định · studio chưa đăng ảnh",
+    researched: "K’s thu thập từ nguồn công khai",
+    studio: "Thông tin studio", languages: "Ngôn ngữ", equipment: "Thiết bị", audience: "Lớp dành cho", amenities: "Tiện ích", bring: "Cần mang theo",
+    media: "Video & hình ảnh", videos: "Video", photos: "Hình ảnh", play: "Phát video: {title}", mediaNote: "Video và ảnh do chính studio đăng.",
+  },
   days: { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" },
 };
 export type BusinessStrings = typeof en;

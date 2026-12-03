@@ -8,6 +8,7 @@ export const DISH_TYPE_LABELS: L = {
   grilled: { en: "Grilled & roasted", vi: "Nướng, quay" }, salad: { en: "Salad", vi: "Gỏi, nộm" }, stew: { en: "Braised & stewed", vi: "Kho, hầm" },
   porridge: { en: "Porridge", vi: "Cháo" }, soup: { en: "Soup", vi: "Canh" }, che: { en: "Chè (sweet soup)", vi: "Chè" }, dessert: { en: "Dessert", vi: "Tráng miệng" },
   fried: { en: "Fried & crispy", vi: "Chiên, rán" }, cured: { en: "Cured & fermented", vi: "Nem, đồ khô" }, seafood: { en: "Seafood", vi: "Hải sản" }, confection: { en: "Sweets & confections", vi: "Kẹo, mứt" },
+  coffee: { en: "Coffee", vi: "Cà phê" }, tea: { en: "Tea", vi: "Trà" }, beer: { en: "Beer", vi: "Bia" }, curry: { en: "Curry", vi: "Cà ri" }, skewer: { en: "Skewers & satay", vi: "Xiên, sa tế" },
 };
 export const TASTE_LABELS: L = {
   savory: { en: "Savoury", vi: "Đậm đà" }, sweet: { en: "Sweet", vi: "Ngọt" }, sour: { en: "Sour", vi: "Chua" }, salty: { en: "Salty", vi: "Mặn" }, spicy: { en: "Spicy", vi: "Cay" },

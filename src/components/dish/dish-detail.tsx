@@ -23,7 +23,7 @@ import { MyNotes } from "./my-notes";
 import { VegBadge, useVegLevels } from "@/components/food/veg-badge";
 import { TriedStampButton } from "@/components/passport/tried-stamp-button";
 import { DishStamp, primaryRegion } from "@/components/passport/stamps";
-import { CategoryBadge } from "@/components/food/badges";
+import { CategoryBadge, SignatureBadge } from "@/components/food/badges";
 import { DishCard } from "@/components/food/dish-card";
 import { useFoodData } from "@/components/food/food-data";
 import type { Dish, DishRestaurantLink, Restaurant } from "@/lib/data/schema";
@@ -49,8 +49,23 @@ function VenueRow({ l, dish: d, restaurant: r }: { l: DishRestaurantLink; dish: 
   );
 }
 
+/** D183 — a dish of another country (shared link) waits while the app switches to that country. */
 export function DishDetail({ id, locator }: { id: string; locator: React.ReactNode }) {
-  const { t, locale } = useT();
+  const { dishById } = useFoodData();
+  if (!dishById.has(id)) return <OtherCountry />;
+  return <DishDetailInner id={id} locator={locator} />;
+}
+
+export function OtherCountry() {
+  return (
+    <div className="flex min-h-[50vh] items-center justify-center" aria-busy="true" data-testid="other-country">
+      <div className="size-8 animate-spin rounded-full border-2 border-sage border-t-forest" />
+    </div>
+  );
+}
+
+function DishDetailInner({ id, locator }: { id: string; locator: React.ReactNode }) {
+  const { t, locale, here } = useT();
   const { dishById, provinceById, regionById, dishes, restaurants, links } = useFoodData();
   const d = dishById.get(id)!;
   const saved = useUser((s) => s.saved.includes(id));
@@ -77,7 +92,13 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
   const originBlock = (
     <Block title={t("dish.origin")} testid="origin-block">
       <div className="flex h-72 justify-center">{locator}</div>
-      <ul className="mt-3 space-y-2 text-sm">
+      {d.nationwide && (
+        <p className="mt-3 text-sm" data-testid="dish-nationwide">
+          <strong className="font-medium">{here(locale === "vi" ? "Ăn khắp Việt Nam" : "Eaten across Vietnam")}</strong>
+          <span className="block text-xs text-muted">{locale === "vi" ? "Không gắn với một vùng — trên bản đồ, món nằm gần thủ đô." : "Not tied to one region — on the map it sits by the capital."}</span>
+        </p>
+      )}
+      <ul className={d.nationwide ? "hidden" : "mt-3 space-y-2 text-sm"}>
         {d.origins.map((o, i) => {
           const p = o.provinceId ? provinceById.get(o.provinceId) : null;
           return (
@@ -88,7 +109,7 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
                 <br />
                 <strong className="font-medium">{p ? p.nameVi : `${regionById.get(o.regionId)?.nameVi} (${t("dish.regionWide")})`}</strong>
                 {p && <span className="text-muted"> · {regionById.get(p.regionId)?.nameVi}</span>}
-                {p && p.current.nameVi !== p.nameVi && <span className="block text-xs text-muted" data-testid="current-admin">{t("explore.now", { name: p.current.nameVi })}</span>}
+                {p?.current && p.current.nameVi !== p.nameVi && <span className="block text-xs text-muted" data-testid="current-admin">{t("explore.now", { name: p.current.nameVi })}</span>}
               </span>
             </li>
           );
@@ -114,8 +135,9 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
             <div className="min-w-0">
               <div className="mb-2 flex flex-wrap gap-1.5">
                 <CategoryBadge category={d.category} />
+                <SignatureBadge dish={d} />
                 <Badge tone="outline">{lbl(DISH_TYPE_LABELS, d.dishType, locale)}</Badge>
-                {d.regionIds.map((r) => <Badge key={r} tone="forest">{regionById.get(r)?.nameVi}</Badge>)}
+                {d.nationwide ? <Badge tone="forest">{here(locale === "vi" ? "Khắp Việt Nam" : "Nationwide")}</Badge> : d.regionIds.map((r) => <Badge key={r} tone="forest">{regionById.get(r)?.nameVi}</Badge>)}
               </div>
               {/* D138: copy the Vietnamese name with a small icon next to it (no separate button). */}
               <div className="flex items-start gap-2">
@@ -133,7 +155,13 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
                   {copied ? <Check className="size-4 text-forest" /> : <Copy className="size-4" />}
                 </button>
               </div>
+              {d.nameScript && <p className="mt-1 text-xl text-charcoal/80" lang="th" data-testid="dish-name-script">{d.nameScript}</p>}
               <p className="mt-1 text-lg text-muted">{d.nameEn}</p>
+              {d.halalCommon !== undefined && (
+                <p className="mt-1.5 text-sm" data-testid="dish-halal">
+                  <Badge tone={d.halalCommon ? "forest" : "outline"}>{d.halalCommon ? (locale === "vi" ? "Thường có bản halal" : "Usually halal") : (locale === "vi" ? "Thường có thịt heo" : "Traditionally made with pork")}</Badge>
+                </p>
+              )}
               {d.altNames.length > 0 && <p className="mt-1 text-sm text-muted">{d.altNames.join(" · ")}</p>}
             </div>
           </div>
@@ -149,12 +177,13 @@ export function DishDetail({ id, locator }: { id: string; locator: React.ReactNo
             {/* D127: quick actions sit with Save / Mark as tried / Share. */}
             {(() => {
               const o = d.origins.find((x) => x.role === "primary" && x.provinceId) ?? d.origins.find((x) => x.provinceId);
-              const place = o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
+              // D186: a dish eaten across the country links to the whole country's catalogue ("More from Malaysia").
+              const place = d.nationwide ? here(locale === "vi" ? "Việt Nam" : "Vietnam") : o?.provinceId ? provinceById.get(o.provinceId)?.nameVi : regionById.get(d.origins[0].regionId)?.nameVi;
               return (
                 <Button
                   variant="outline"
                   onClick={() => {
-                    replaceFilters(o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
+                    replaceFilters(d.nationwide ? EMPTY_FILTERS : o?.provinceId ? { ...EMPTY_FILTERS, provinces: [o.provinceId] } : { ...EMPTY_FILTERS, regions: [d.origins[0].regionId] });
                     router.push("/catalogue/");
                   }}
                   data-testid="more-from-origin"

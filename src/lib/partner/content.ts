@@ -14,6 +14,22 @@ export type PartnerHours = z.infer<typeof PartnerHoursSchema>;
 
 export const OFFER_KINDS = ["trial", "class", "package", "dish", "drink", "service", "other"] as const;
 export const PRICE_TYPES = ["fixed", "from", "range", "per_nail"] as const;
+/** D184 · Pilates studios: format presets, equipment presets, studio-fact presets (owners can add their own: "Khác"). */
+export const PILATES_FORMATS = ["Nhóm nhỏ", "1 kèm 1", "Nhóm"] as const;
+export const PILATES_EQUIPMENT = ["Reformer", "Mat", "Cadillac / Tower", "Chair", "Barrel"] as const;
+export const STUDIO_FACT_OPTIONS = {
+  languages: ["Tiếng Việt", "English", "한국어", "日本語", "中文"],
+  equipment: PILATES_EQUIPMENT as readonly string[],
+  audience: ["Người mới", "Bà bầu / sau sinh", "Có huấn luyện viên nam"],
+  amenities: ["Phòng tắm", "Tủ đồ", "Chỗ để xe máy", "Đậu ô tô", "Nước uống"],
+} as const;
+export type StudioFactList = keyof typeof STUDIO_FACT_OPTIONS;
+/** A weekly class time: day + start, e.g. "tue-18:00". */
+export const SLOT_RE = /^(mon|tue|wed|thu|fri|sat|sun)-([01]\d|2[0-3]):[0-5]\d$/;
+/** Partner photos live in the public `partner-media` bucket under the branch's own folder. */
+export const PHOTO_PATH_RE = /^[a-z0-9][a-z0-9-]{1,119}\/[a-z0-9-]{8,64}\.(jpg|png|webp)$/;
+/** Video links: the studio's own posts on YouTube, TikTok, Facebook or Instagram (no uploads). */
+export const VIDEO_URL_RE = /^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be|tiktok\.com|vt\.tiktok\.com|facebook\.com|fb\.watch|instagram\.com)\/\S+$/;
 /** D107: default service groups for a nail salon menu (owners can type their own). */
 export const NAIL_GROUPS = ["Tay", "Chân", "Đắp & nối móng", "Vẽ móng", "Combo"] as const;
 export const PartnerOfferSchema = z.object({
@@ -33,6 +49,16 @@ export const PartnerOfferSchema = z.object({
   price_type: z.enum(PRICE_TYPES).optional(),
   price_max_vnd: z.number().int().min(0).max(100_000_000).optional(),
   addon_of: z.string().max(120).optional(),
+  // D184 · Pilates: format (+ max people), equipment, weekly times or by appointment, package sessions/validity, photo
+  format: z.string().trim().min(1).max(40).optional(),
+  max_people: z.number().int().min(1).max(100).optional(),
+  equipment: z.string().trim().min(1).max(40).optional(),
+  slots: z.array(z.string().regex(SLOT_RE)).max(50).optional(),
+  by_appointment: z.boolean().optional(),
+  sessions: z.number().int().min(0).max(200).optional(),
+  valid_months: z.number().int().min(1).max(24).optional(),
+  covers: z.string().max(120).optional(),
+  photo: z.string().regex(PHOTO_PATH_RE).optional(),
 }).refine((o) => o.price_max_vnd === undefined || (o.price_vnd !== undefined && o.price_max_vnd > o.price_vnd), { message: "range_goes_up", path: ["price_max_vnd"] });
 export type PartnerOffer = z.infer<typeof PartnerOfferSchema>;
 
@@ -50,6 +76,16 @@ export const PartnerContentSchema = z.object({
   // D107 · how to book: walk-in, and a Zalo number or zalo.me link (phone and booking_url above count too)
   walk_in: z.boolean().optional(),
   zalo: z.string().regex(/^(\+?[0-9 .-]{8,20}|https:\/\/(zalo\.me|oa\.zalo\.me)\/\S+)$/).max(200).optional(),
+  // D184 · studio facts (Pilates), photos (up to 6, the first is the banner) and video links (up to 6)
+  studio: z.object({
+    languages: z.array(z.string().trim().min(1).max(40)).max(12).optional(),
+    equipment: z.array(z.string().trim().min(1).max(40)).max(12).optional(),
+    audience: z.array(z.string().trim().min(1).max(40)).max(12).optional(),
+    amenities: z.array(z.string().trim().min(1).max(40)).max(12).optional(),
+    bring: z.string().trim().min(1).max(200).optional(),
+  }).strict().optional(),
+  photos: z.array(z.string().regex(PHOTO_PATH_RE)).max(6).optional(),
+  videos: z.array(z.object({ url: z.string().max(500).regex(VIDEO_URL_RE), title: z.string().trim().min(1).max(80).optional() }).strict()).max(6).optional(),
 }).strict().refine((c) => (c.lat === undefined) === (c.lon === undefined), { message: "pin_needs_both", path: ["lat"] });
 export type PartnerContent = z.infer<typeof PartnerContentSchema>;
 
@@ -62,12 +98,29 @@ export function cleanContent(c: PartnerContent): PartnerContent {
     if (Array.isArray(v) && v.length === 0) continue;
     out[k] = typeof v === "string" ? v.trim() : v;
   }
-  if (out.offers) out.offers = (out.offers as PartnerOffer[]).map((o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== "")) as PartnerOffer);
+  if (out.offers) out.offers = (out.offers as PartnerOffer[]).map((o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== "" && !(Array.isArray(v) && v.length === 0))) as PartnerOffer);
+  if (out.studio) {
+    const st = Object.fromEntries(Object.entries(out.studio as Record<string, unknown>).filter(([, v]) => v !== undefined && !(typeof v === "string" && !v.trim()) && !(Array.isArray(v) && v.length === 0)));
+    if (Object.keys(st).length) out.studio = st; else delete out.studio;
+  }
   return out as PartnerContent;
 }
 
-export type MissingItem = "address" | "hours" | "offer_schedule" | "offer_booking" | "service_duration" | "booking_method" | "unknown_dish";
-export interface BaseListing { address?: string | null; hasHours: boolean; sport: boolean; nail?: boolean; phone?: string | null }
+export type MissingItem = "address" | "hours" | "offer_schedule" | "offer_booking" | "offer_format" | "service_duration" | "booking_method" | "unknown_dish";
+export interface BaseListing { address?: string | null; hasHours: boolean; sport: boolean; nail?: boolean; pilates?: boolean; phone?: string | null }
+
+/** D184: a class has a time when it has weekly slots, is by appointment, or (older pages) a schedule text. */
+export const hasSchedule = (o: PartnerOffer) => Boolean(o.slots?.length || o.by_appointment || o.schedule?.trim());
+
+/** D184: what is still missing on one Pilates trial / class / package (shown on that row in the editor). */
+export function offerMissing(o: PartnerOffer, c: PartnerContent, base: BaseListing): MissingItem[] {
+  const out: MissingItem[] = [];
+  if (!["trial", "class", "package"].includes(o.kind)) return out;
+  if (base.pilates && o.kind !== "package" && !o.format?.trim()) out.push("offer_format");
+  if (o.kind !== "package" || !base.pilates) { if (!hasSchedule(o)) out.push("offer_schedule"); }
+  if (!(o.booking_url?.trim() || c.booking_url?.trim())) out.push("offer_booking");
+  return out;
+}
 
 /** Page complete for this business type (Flow 2 step 7 / Flow 4 step 6). Same rule as partner_page_missing(). */
 export function pageMissing(c: PartnerContent, base: BaseListing): MissingItem[] {
@@ -76,11 +129,7 @@ export function pageMissing(c: PartnerContent, base: BaseListing): MissingItem[]
   const hours = c.hours ? DAYS.some((d) => (c.hours![d] ?? []).length > 0) : base.hasHours;
   if (!hours) missing.add("hours");
   if (base.sport) {
-    for (const o of c.offers ?? []) {
-      if (!["trial", "class", "package"].includes(o.kind)) continue;
-      if (!o.schedule?.trim()) missing.add("offer_schedule");
-      if (!(o.booking_url?.trim() || c.booking_url?.trim())) missing.add("offer_booking");
-    }
+    for (const o of c.offers ?? []) for (const m of offerMissing(o, c, base)) missing.add(m);
   }
   if (base.nail) {
     if (!(c.offers ?? []).some((o) => o.kind === "service" && !o.addon_of && o.duration_min !== undefined)) missing.add("service_duration");

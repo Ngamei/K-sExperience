@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getFoodData, getRestaurant } from "@/lib/data/catalogue";
+import { allRestaurants, countryOfRestaurant, getRestaurant } from "@/lib/data/catalogue";
+import { EnsureDestination } from "@/components/shell/ensure-destination";
 import { PlaceView } from "@/components/nearby/place-view";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  const ids = getFoodData().restaurants.map((r) => ({ id: r.id }));
+  const ids = allRestaurants().map((r) => ({ id: r.id }));
   // Static export requires at least one param; a placeholder route renders "not found".
   return ids.length ? ids : [{ id: "none" }];
 }
@@ -19,5 +20,10 @@ export async function generateMetadata({ params }: PageProps<"/places/[id]">): P
 export default async function Page({ params }: PageProps<"/places/[id]">) {
   const r = getRestaurant((await params).id);
   if (!r) notFound();
-  return <PlaceView id={r.id} />;
+  return (
+    <>
+      <EnsureDestination cc={countryOfRestaurant(r.id)} />
+      <PlaceView id={r.id} />
+    </>
+  );
 }

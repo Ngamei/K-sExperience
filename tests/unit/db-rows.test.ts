@@ -13,7 +13,7 @@ describe("Supabase row mapping round-trips without loss", () => {
   const regions: RegionRow[] = data.regions.map((r) => ({ id: r.id, name_vi: r.nameVi, name_en: r.nameEn, color: r.color, sort_order: r.order, blurb_vi: r.blurbVi, blurb_en: r.blurbEn }));
   const provinces: ProvinceRow[] = data.provinces.map((p) => ({
     id: p.id, name_vi: p.nameVi, name_en: p.nameEn, iso: p.iso, region_id: p.regionId, kind: p.kind,
-    current_unit_id: p.current.id, current_unit_name_vi: p.current.nameVi, current_unit_name_en: p.current.nameEn, current_unit_kind: p.current.kind,
+    current_unit_id: p.current!.id, current_unit_name_vi: p.current!.nameVi, current_unit_name_en: p.current!.nameEn, current_unit_kind: p.current!.kind,
     label_lon: p.labelPoint[0], label_lat: p.labelPoint[1], bbox: p.bbox,
   }));
   const back = fromRows({

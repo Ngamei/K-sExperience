@@ -1,10 +1,10 @@
 # Business profile completeness
 
-Generated 2026-12-02 by `npm run data:profile-completeness` from the canonical data. Do not edit by hand. Machine-readable: `docs/profile-completeness.json`.
+Generated 2026-12-03 by `npm run data:profile-completeness` from the canonical data. Do not edit by hand. Machine-readable: `docs/profile-completeness.json`.
 
 **Targets** are the PO's proposed launch quality standard (2026-11-28) — target coverage, not measured coverage. **Current** is measured from the records; a field counts only if the record carries it. Real records only (no samples). ✅ meets target · 🟡 at least half way · 🔴 below half.
 
-**1123 real establishments** (Food 1042 · Coffee 9 · Bars 30 · Spa 6 · Sport 14). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 3; checked in the last 90 days: 100 %.
+**1123 real establishments** (Food 1042 · Coffee 9 · Bars 30 · Spa 6 · Sport 14). **Launch-ready profiles: 0** (every field with a target ≥ 70 % present). Median days since last check: 4; checked in the last 90 days: 100 %.
 
 ## Overall vs launch standard
 
@@ -31,10 +31,10 @@ Areas follow the PO's research split. An establishment is counted in the first a
 | Thảo Điền & An Phú | ChatGPT | 127 | 0 | 100 % | 100 % | 27.6 % | 0 % | 0 % | 0 % | 0 % | 9.4 % | 0 % | 0 % | 100 % |
 | Sala & Thủ Thiêm | ChatGPT | 4 | 0 | 100 % | 100 % | 50 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 | Q7 & Phú Mỹ Hưng | ChatGPT | 61 | 0 | 100 % | 100 % | 27.9 % | 21.3 % | 0 % | 21.3 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| Q1 & Q3 | Claude Code | 218 | 0 | 100 % | 100 % | 24.3 % | 42.2 % | 6.9 % | 39.4 % | 0 % | 10.6 % | 0.5 % | 6.9 % | 100 % |
-| Phú Nhuận & Bình Thạnh | Claude Code | 81 | 0 | 100 % | 100 % | 7.4 % | 35.8 % | 3.7 % | 33.3 % | 0 % | 4.9 % | 0 % | 3.7 % | 100 % |
-| Other districts | unassigned | 435 | 0 | 100 % | 100 % | 12.6 % | 37.7 % | 0 % | 37.7 % | 0 % | 0 % | 0 % | 0 % | 100 % |
-| District not in address | unassigned | 197 | 0 | 100 % | 98 % | 74.6 % | 1.5 % | 0 % | 1 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| Q1 & Q3 | Claude Code | 232 | 0 | 100 % | 100 % | 25.9 % | 39.7 % | 6.5 % | 37.1 % | 0 % | 9.9 % | 0.4 % | 6.5 % | 100 % |
+| Phú Nhuận & Bình Thạnh | Claude Code | 83 | 0 | 100 % | 100 % | 8.4 % | 34.9 % | 3.6 % | 32.5 % | 0 % | 4.8 % | 0 % | 3.6 % | 100 % |
+| Other districts | unassigned | 437 | 0 | 100 % | 100 % | 12.6 % | 37.5 % | 0 % | 37.5 % | 0 % | 0 % | 0 % | 0 % | 100 % |
+| District not in address | unassigned | 179 | 0 | 100 % | 97.8 % | 77.7 % | 1.7 % | 0 % | 1.1 % | 0 % | 0 % | 0 % | 0 % | 100 % |
 
 Columns: Name = Business name & category (target 100 %) · Address = Verified address (target 100 %) · Pin = Validated location (target 100 %) · Status = Operating status (target 90 %) · Contact = Phone or contact channel (target 85 %) · Hours = Opening hours (target 80 %) · Menu = Menu or service list (target 80 %) · Prices = Published prices (target 70 %) · Photo = Actual business photography (target 50 %).
 
@@ -117,7 +117,7 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Fumee Nail Beauty (`fumee-nail-beauty-143a-duong-79`) | beauty | 1 | location, status, contact, hours, menu, prices |
 | Hủ Tiếu Tài Anh (`hu-tieu-tai-anh-494-nguyen-thi-thap`) | food | 1 | location, status, contact, hours, menu, prices |
 
-### Q1 & Q3 — Claude Code (218 profiles missing fields)
+### Q1 & Q3 — Claude Code (232 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |
@@ -131,13 +131,13 @@ Existing profiles first (PO: enrich before adding). Ordered by number of linked 
 | Okkio Caffe (Lê Lợi) (`okkio-caffe-le-loi`) | food | 2 | status, contact, hours, menu, prices |
 | Okkio Caffe (Lê Lợi) (`okkio-caffe-le-loi`) | coffee | 2 | status, contact, hours, menu, prices |
 | Phở Minh (`pho-minh-63-6-pasteur`) | food | 2 | location, menu |
+| 7 Bridges – Đông Du (`7-bridges-dong-du-38-dong-du`) | food | 1 | location, status, contact, hours, menu, prices |
+| 7 Bridges – Little Japan (`7-bridges-little-japan-15b-12-le-thanh-ton`) | food | 1 | location, status, contact, hours, menu, prices |
 | An Miên Spa (`an-mien-spa-dinh-tien-hoang`) | spa | 1 | location, status, contact, hours, menu, prices |
 | Anh Lâm - Bánh Chuối Nướng (`anh-lam-banh-chuoi-nuong-45-ly-tu-trong`) | food | 1 | location, status, contact, hours, menu, prices |
 | Bà Bà - Bún Bò Nam Bộ & Bún Bò Xào - Nguyễn Thái Bình (`ba-ba-bun-bo-nam-bo-bun-bo-xao-nguyen-thai-binh-76-nguyen-thai-binh`) | food | 1 | location, status, contact, hours, menu, prices |
-| Bánh Bèo Huế Thùy Linh (`banh-beo-hue-thuy-linh-209-le-van-sy`) | food | 1 | location, status, contact, hours, menu, prices |
-| Bánh Bèo Xíu (`banh-beo-xiu-284-le-van-sy`) | food | 1 | location, status, contact, hours, menu, prices |
 
-### Phú Nhuận & Bình Thạnh — Claude Code (81 profiles missing fields)
+### Phú Nhuận & Bình Thạnh — Claude Code (83 profiles missing fields)
 
 | Venue | Experience | Links | Missing |
 | --- | --- | --- | --- |

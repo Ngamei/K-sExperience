@@ -1,0 +1,2781 @@
+[
+  {
+    "id": "nasi-tumpang",
+    "nameLocal": "Nasi tumpang",
+    "nameEn": "Layered rice cone in banana leaf",
+    "altNames": [
+      "nasik tupe"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "Kelantan",
+    "originNote": "Malay dish from Kelantan; 'tumpang' means overlaying. Folklore says it was packed by farmers' and fishermen's wives as a travel meal. Halal.",
+    "ingredients": [
+      "rice",
+      "omelette",
+      "beef or fish floss",
+      "shrimp or fish gulai",
+      "sweet sambal",
+      "cucumber",
+      "banana leaf"
+    ],
+    "taste": [
+      "savory",
+      "sweet",
+      "rich",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-egg",
+      "contains-seafood",
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Kelantanese rice layered with omelette, meat floss and fish or prawn curry, packed into a banana-leaf cone."
+    },
+    "sources": [
+      {
+        "title": "Nasi tumpang – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_tumpang"
+      },
+      {
+        "title": "Kelantan (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kelantan#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "nasi-berlauk",
+    "nameLocal": "Nasi berlauk",
+    "nameEn": "Kelantanese rice with side dishes",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "Kelantan",
+    "originNote": "Popular Kelantanese Malay breakfast; elsewhere nasi berlauk simply means rice with assorted dishes. Halal.",
+    "ingredients": [
+      "rice",
+      "fish or chicken",
+      "vegetables",
+      "turmeric and galangal yellow gravy"
+    ],
+    "taste": [
+      "savory",
+      "fragrant",
+      "rich"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish",
+      "contains-poultry"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Kelantan breakfast of rice with fish or chicken and vegetables in a turmeric-galangal yellow gravy."
+    },
+    "sources": [
+      {
+        "title": "Kelantan (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kelantan#Cuisine"
+      },
+      {
+        "title": "Nasi campur – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_campur"
+      }
+    ]
+  },
+  {
+    "id": "laksam",
+    "nameLocal": "Laksam",
+    "nameEn": "Rolled rice noodles in fish-coconut gravy",
+    "altNames": [
+      "laksang"
+    ],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Kelantan",
+    "originNote": "Malay specialty of Kelantan and Terengganu (laksang in Terengganu Malay), also in southern Thailand as lasae. Halal.",
+    "ingredients": [
+      "thick rolled rice-flour noodles",
+      "boiled fish (mackerel)",
+      "coconut milk",
+      "ulam (raw herbs and vegetables)",
+      "chilli",
+      "shallots"
+    ],
+    "taste": [
+      "savory",
+      "rich",
+      "creamy",
+      "sweet",
+      "fresh"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Wide rolled rice-flour noodles in a thick, slightly sweet white gravy of minced fish and coconut milk, with raw herbs."
+    },
+    "sources": [
+      {
+        "title": "Laksa – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laksa"
+      },
+      {
+        "title": "Terengganu (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Terengganu#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "laksa-kelantan",
+    "nameLocal": "Laksa Kelantan",
+    "nameEn": "Kelantan fish laksa",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Kelantan",
+    "originNote": "Kelantanese Malay laksa: like laksam but with standard laksa noodles. Halal.",
+    "ingredients": [
+      "laksa rice noodles",
+      "fish",
+      "coconut milk gravy",
+      "palm sugar",
+      "ulam",
+      "belacan"
+    ],
+    "taste": [
+      "savory",
+      "sweet",
+      "rich",
+      "creamy",
+      "fresh"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish",
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Round rice noodles in a rich fish-based gravy, slightly sweetened with palm sugar, served with ulam and belacan."
+    },
+    "sources": [
+      {
+        "title": "Laksa – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laksa"
+      },
+      {
+        "title": "Kelantan (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kelantan#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "laksa-terengganu-kuah-putih",
+    "nameLocal": "Laksa Terengganu kuah putih",
+    "nameEn": "Terengganu white-gravy laksa",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Terengganu",
+    "originNote": "Terengganu Malay laksa named for its creamy white coconut gravy, usually mixed without cooking. Halal.",
+    "ingredients": [
+      "laksa noodles",
+      "minced boiled mackerel",
+      "coconut milk",
+      "black pepper",
+      "onion",
+      "ulam",
+      "blended chilli"
+    ],
+    "taste": [
+      "savory",
+      "creamy",
+      "light",
+      "fresh"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Laksa noodles in a creamy, uncooked coconut-milk gravy with minced mackerel and pepper, with raw vegetables and chilli."
+    },
+    "sources": [
+      {
+        "title": "Laksa – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laksa"
+      }
+    ]
+  },
+  {
+    "id": "laksa-terengganu-kuah-merah",
+    "nameLocal": "Laksa Terengganu kuah merah",
+    "nameEn": "Terengganu red-gravy laksa",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Terengganu",
+    "originNote": "Terengganu Malay laksa whose spiced gravy resembles Johor laksa. Halal.",
+    "ingredients": [
+      "laksa noodles",
+      "fish",
+      "spiced coconut gravy",
+      "ulam"
+    ],
+    "taste": [
+      "savory",
+      "spicy",
+      "rich",
+      "fragrant"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Terengganu's spiced red-gravy laksa, akin to Johor laksa, served with laksa noodles and raw vegetables."
+    },
+    "sources": [
+      {
+        "title": "Laksa – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laksa"
+      }
+    ]
+  },
+  {
+    "id": "laksa-kedah",
+    "nameLocal": "Laksa Kedah",
+    "nameEn": "Kedah sour fish laksa",
+    "altNames": [
+      "laksa ikan sekoq (whole-fish version)"
+    ],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Kedah",
+    "originNote": "Kedah Malay laksa; similar to Penang laksa but uses asam gelugur and rice-flour noodles from the 'rice bowl' state. Halal.",
+    "ingredients": [
+      "rice-flour laksa noodles",
+      "fish (often eel)",
+      "asam gelugur",
+      "sliced boiled egg",
+      "herbs"
+    ],
+    "taste": [
+      "sour",
+      "savory",
+      "spicy",
+      "fresh"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-fish",
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Tangy fish laksa soured with asam gelugur instead of tamarind, topped with sliced boiled egg."
+    },
+    "sources": [
+      {
+        "title": "Laksa – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laksa"
+      }
+    ]
+  },
+  {
+    "id": "laksa-perlis",
+    "nameLocal": "Laksa Perlis",
+    "nameEn": "Perlis fish laksa",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Perlis",
+    "originNote": "Perlis Malay laksa, close to Kedah laksa but with a more concentrated, less red gravy. Halal.",
+    "ingredients": [
+      "laksa noodles",
+      "mackerel",
+      "selayang fish",
+      "torch ginger",
+      "laksa leaf"
+    ],
+    "taste": [
+      "savory",
+      "sour",
+      "fresh",
+      "rich"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "afternoon"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "A thick, fish-heavy laksa from Perlis with blended mackerel, torch ginger and laksa leaf; brighter than Kedah's."
+    },
+    "sources": [
+      {
+        "title": "Laksa – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laksa"
+      }
+    ]
+  },
+  {
+    "id": "laksa-pahang",
+    "nameLocal": "Laksa Pahang",
+    "nameEn": "Pahang laksa",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Pahang",
+    "originNote": "Pahang Malay laksa, similar to Terengganu kuah merah. Halal.",
+    "ingredients": [
+      "laksa noodles",
+      "salted fish",
+      "coriander",
+      "fennel",
+      "cumin",
+      "coconut gravy"
+    ],
+    "taste": [
+      "savory",
+      "salty",
+      "rich",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Pahang's laksa, like Terengganu's red version but spiced with salted fish, coriander, fennel and cumin."
+    },
+    "sources": [
+      {
+        "title": "Laksa – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laksa"
+      },
+      {
+        "title": "Pahang (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pahang#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kerutuk-daging",
+    "nameLocal": "Kerutuk daging",
+    "nameEn": "Kelantan beef coconut curry",
+    "altNames": [
+      "daging masak kerutuk"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "Kelantan",
+    "originNote": "Traditional Kelantanese Malay dish. Halal.",
+    "ingredients": [
+      "beef",
+      "coconut milk",
+      "spices",
+      "tamarind",
+      "ginger"
+    ],
+    "taste": [
+      "rich",
+      "savory",
+      "creamy",
+      "spicy"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-beef"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "A very rich Kelantanese beef curry in coconut milk, eaten with rice, sambal belacan and ulam."
+    },
+    "sources": [
+      {
+        "title": "Kerutuk daging – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kerutuk_daging"
+      }
+    ]
+  },
+  {
+    "id": "kuzi-ayam",
+    "nameLocal": "Kuzi ayam",
+    "nameEn": "Thick chicken kuzi curry",
+    "altNames": [
+      "ayam masak kuzi"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "Kelantan",
+    "originNote": "Traditional in Kelantan and to some extent Johor; Malay. Halal.",
+    "ingredients": [
+      "chicken",
+      "thick spiced curry gravy"
+    ],
+    "taste": [
+      "rich",
+      "savory",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Kelantan's thick, aromatic chicken curry, also served at weddings alongside nasi minyak."
+    },
+    "sources": [
+      {
+        "title": "Kuzi ayam – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuzi_ayam"
+      },
+      {
+        "title": "Nasi minyak – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_minyak"
+      }
+    ]
+  },
+  {
+    "id": "solok-lada",
+    "nameLocal": "Solok lada",
+    "nameEn": "Stuffed chillies",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "seafood",
+    "state": "Kelantan",
+    "originNote": "Kelantanese Malay side dish, commonly served with nasi kerabu. Halal.",
+    "ingredients": [
+      "chillies",
+      "minced fish",
+      "grated coconut"
+    ],
+    "taste": [
+      "savory",
+      "spicy",
+      "rich"
+    ],
+    "spiceLevel": null,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Chillies stuffed with minced fish and grated coconut, a classic side to Kelantan's nasi kerabu."
+    },
+    "sources": [
+      {
+        "title": "Kelantan (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kelantan#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "budu",
+    "nameLocal": "Budu",
+    "nameEn": "Fermented anchovy sauce",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "cured",
+    "state": "Kelantan",
+    "originNote": "Malay condiment of Kelantan and Terengganu (and southern Thailand); Bachok and Kg Penambang are famous makers. Halal.",
+    "ingredients": [
+      "anchovies",
+      "salt",
+      "palm sugar",
+      "tamarind"
+    ],
+    "taste": [
+      "salty",
+      "umami",
+      "fermented"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Pungent fermented anchovy sauce, mixed with lime, chilli and shallots and eaten with rice, grilled fish and ulam."
+    },
+    "sources": [
+      {
+        "title": "Budu (sauce) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Budu_(sauce)"
+      },
+      {
+        "title": "Kelantan (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kelantan#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kerabu-sare",
+    "nameLocal": "Kerabu sare",
+    "nameEn": "Kelantan seaweed salad",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "salad",
+    "state": "Kelantan",
+    "originNote": "Traditional Kelantanese Malay kerabu. Halal.",
+    "ingredients": [
+      "seaweed",
+      "stewed fish",
+      "coconut",
+      "sambal",
+      "lime juice"
+    ],
+    "taste": [
+      "fresh",
+      "sour",
+      "savory",
+      "spicy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "A Kelantan salad of seaweed tossed with stewed fish, coconut, sambal and lime juice."
+    },
+    "sources": [
+      {
+        "title": "'Kerabu sare' traditional seaweed dish of Kelantanese – New Straits Times",
+        "url": "https://www.nst.com.my/news/nation/2024/04/1037349/kerabu-sare-traditional-seaweed-dish-kelantanese"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sata",
+    "nameLocal": "Sata",
+    "nameEn": "Grilled spiced fish parcels",
+    "altNames": [
+      "satar",
+      "satak"
+    ],
+    "category": "snack",
+    "dishType": "grilled",
+    "state": "Terengganu",
+    "originNote": "East Coast Malay street snack, strongly associated with Marang and Kemaman (Terengganu); also in Kelantan and Pahang. Not satay. Halal.",
+    "ingredients": [
+      "fish (traditionally sardines)",
+      "grated coconut",
+      "ginger",
+      "onion",
+      "chilli",
+      "banana leaf"
+    ],
+    "taste": [
+      "smoky",
+      "savory",
+      "spicy",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Pyramids of spiced fish and coconut wrapped in banana leaf, skewered and grilled over charcoal."
+    },
+    "sources": [
+      {
+        "title": "Sata (food) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sata_(food)"
+      }
+    ]
+  },
+  {
+    "id": "ikan-celup-tepung",
+    "nameLocal": "Ikan celup tepung",
+    "nameEn": "Battered fried seafood",
+    "altNames": [
+      "sotong celup tepung"
+    ],
+    "category": "savory",
+    "dishType": "fried",
+    "state": "Terengganu",
+    "originNote": "Terengganu is known for beachside restaurants serving fresh battered seafood; 'celup tepung' means flour-dipped. Halal.",
+    "ingredients": [
+      "fresh fish, squid or prawns",
+      "flour batter",
+      "chilli sauce"
+    ],
+    "taste": [
+      "crunchy",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-fish",
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Fresh seafood dipped in flour batter and deep-fried, served at Terengganu's beachfront eateries."
+    },
+    "sources": [
+      {
+        "title": "Terengganu (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Terengganu#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "singgang",
+    "nameLocal": "Singgang",
+    "nameEn": "Turmeric-sour fish soup",
+    "altNames": [
+      "ikan singgang"
+    ],
+    "category": "savory",
+    "dishType": "soup",
+    "state": null,
+    "originNote": "East Coast Malay name for pindang-style fish, shared by Terengganu, Kelantan and Pahang. Halal.",
+    "ingredients": [
+      "fish",
+      "salt",
+      "spices",
+      "turmeric",
+      "asam (souring agent)"
+    ],
+    "taste": [
+      "sour",
+      "savory",
+      "light",
+      "fresh"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "East Coast fish simmered in a light, tangy spiced broth; the north-eastern counterpart of pindang."
+    },
+    "sources": [
+      {
+        "title": "Pindang – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pindang"
+      },
+      {
+        "title": "Pahang (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pahang#Cuisine"
+      }
+    ],
+    "myRegion": "my-east-coast"
+  },
+  {
+    "id": "nasi-minyak",
+    "nameLocal": "Nasi minyak",
+    "nameEn": "Ghee spiced rice",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "nationwide",
+    "originNote": "Malay ceremonial rice for weddings and kenduri; in Kelantan and Terengganu it is also a breakfast. Halal.",
+    "ingredients": [
+      "rice",
+      "ghee",
+      "cinnamon",
+      "cloves",
+      "cardamom",
+      "star anise"
+    ],
+    "taste": [
+      "rich",
+      "fragrant",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-dairy"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Buttery rice cooked with ghee and whole spices, the classic Malay wedding rice served with rendang and curries."
+    },
+    "sources": [
+      {
+        "title": "Nasi minyak – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_minyak"
+      },
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "nasi-beriani-gam",
+    "nameLocal": "Nasi beriani gam",
+    "nameEn": "Johor dum biryani",
+    "altNames": [
+      "beriani gam"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "Johor",
+    "originNote": "Johor specialty linked to Tamil Muslim communities from southern India; a feast and wedding dish. Halal.",
+    "ingredients": [
+      "rice",
+      "chicken or mutton",
+      "ghee",
+      "spices"
+    ],
+    "taste": [
+      "rich",
+      "fragrant",
+      "savory",
+      "spicy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-poultry",
+      "contains-dairy"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Johor's spiced biryani, with rice and chicken or mutton sealed and cooked together, a wedding favourite."
+    },
+    "sources": [
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      },
+      {
+        "title": "Nasi minyak – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_minyak"
+      }
+    ]
+  },
+  {
+    "id": "nasi-tomato",
+    "nameLocal": "Nasi tomato",
+    "nameEn": "Tomato rice",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "nationwide",
+    "originNote": "Malay rice usually paired with ayam masak merah at feasts. Halal.",
+    "ingredients": [
+      "rice",
+      "tomato sauce or paste",
+      "milk",
+      "dried spices",
+      "garlic",
+      "onion",
+      "ginger"
+    ],
+    "taste": [
+      "savory",
+      "sweet",
+      "fragrant",
+      "rich"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-dairy"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Rice cooked with tomato, milk and whole spices, the classic partner to ayam masak merah."
+    },
+    "sources": [
+      {
+        "title": "Ayam masak merah – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ayam_masak_merah"
+      }
+    ]
+  },
+  {
+    "id": "ayam-masak-merah",
+    "nameLocal": "Ayam masak merah",
+    "nameEn": "Chicken in red chilli-tomato sauce",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "stew",
+    "state": "nationwide",
+    "originNote": "Malay home-style and celebration dish, also in Singapore; many family variants. Halal.",
+    "ingredients": [
+      "chicken",
+      "turmeric",
+      "dried chillies",
+      "onion",
+      "tomato sauce",
+      "cloves",
+      "star anise",
+      "cinnamon"
+    ],
+    "taste": [
+      "spicy",
+      "sweet",
+      "savory",
+      "rich"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Turmeric-fried chicken braised in a sweet-spicy dried-chilli and tomato sauce, often with tomato rice."
+    },
+    "sources": [
+      {
+        "title": "Ayam masak merah – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ayam_masak_merah"
+      }
+    ]
+  },
+  {
+    "id": "daging-masak-hitam",
+    "nameLocal": "Daging masak hitam",
+    "nameEn": "Dark sweet-spiced beef",
+    "altNames": [
+      "rendang daging masak hitam"
+    ],
+    "category": "savory",
+    "dishType": "stew",
+    "state": "nationwide",
+    "originNote": "Malay wedding dish served with nasi minyak; a rendang-style version is made without coconut milk. Halal.",
+    "ingredients": [
+      "beef",
+      "sweet soy sauce",
+      "spices"
+    ],
+    "taste": [
+      "sweet",
+      "savory",
+      "rich",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-beef"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "A dark, sweet-spiced beef stew served at Malay weddings, typically alongside nasi minyak."
+    },
+    "sources": [
+      {
+        "title": "Nasi minyak – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_minyak"
+      },
+      {
+        "title": "Rendang – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rendang"
+      }
+    ]
+  },
+  {
+    "id": "ayam-goreng-berempah",
+    "nameLocal": "Ayam goreng berempah",
+    "nameEn": "Spiced fried chicken",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Malay fried chicken; a common side at nasi lemak and wedding spreads. Halal.",
+    "ingredients": [
+      "chicken",
+      "spice marinade",
+      "flour bits"
+    ],
+    "taste": [
+      "crunchy",
+      "savory",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Malay spice-marinated fried chicken, cooked until deep golden with crunchy spiced crumbs."
+    },
+    "sources": [
+      {
+        "title": "Ayam goreng – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ayam_goreng"
+      }
+    ]
+  },
+  {
+    "id": "nasi-ulam",
+    "nameLocal": "Nasi ulam",
+    "nameEn": "Herb rice",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": null,
+    "originNote": "Malay (especially northern Peninsula), Betawi and Peranakan rice dish. Halal.",
+    "ingredients": [
+      "rice",
+      "pegaga or kemangi leaves",
+      "shredded herbs",
+      "vegetables",
+      "dried fish",
+      "kerisik"
+    ],
+    "taste": [
+      "fresh",
+      "herbal",
+      "fragrant",
+      "savory"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Rice tossed with finely shredded fresh herbs, vegetables and spices, served with assorted side dishes."
+    },
+    "sources": [
+      {
+        "title": "Nasi ulam – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_ulam"
+      },
+      {
+        "title": "Heritage Foods in Malaysia – The Star",
+        "url": "https://www.thestar.com.my/lifestyle/living/2024/03/09/heritage-foods-in-malaysia"
+      }
+    ],
+    "myRegion": "my-northern"
+  },
+  {
+    "id": "nasi-lemuni",
+    "nameLocal": "Nasi lemuni",
+    "nameEn": "Lemuni-herb rice",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": null,
+    "originNote": "Rice dish from the northern Peninsula, cooked with lemuni (Vitex trifolia); traditional confinement food. Halal.",
+    "ingredients": [
+      "rice",
+      "lemuni leaves (Vitex trifolia)",
+      "sambal",
+      "fried chicken",
+      "anchovies",
+      "cucumber",
+      "boiled egg"
+    ],
+    "taste": [
+      "herbal",
+      "bitter",
+      "savory",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-fish",
+      "contains-egg",
+      "contains-poultry"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Dark rice cooked with lemuni herb and eaten like nasi lemak with sambal, chicken, anchovies and egg."
+    },
+    "sources": [
+      {
+        "title": "Nasi lemuni – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_lemuni"
+      }
+    ],
+    "myRegion": "my-northern"
+  },
+  {
+    "id": "ulam",
+    "nameLocal": "Ulam",
+    "nameEn": "Malay raw herb salad",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "salad",
+    "state": "nationwide",
+    "originNote": "Traditional Malay salad of foraged leaves, vegetables and fruits; over 120 species eaten in Malaysia.",
+    "ingredients": [
+      "pegaga",
+      "petai",
+      "cucumber",
+      "long beans",
+      "winged beans",
+      "banana blossom",
+      "sambal belacan or budu"
+    ],
+    "taste": [
+      "fresh",
+      "herbal",
+      "bitter",
+      "crunchy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "A spread of raw or blanched herbs and greens like pegaga and petai, eaten with sambal belacan or budu."
+    },
+    "sources": [
+      {
+        "title": "Ulam (salad) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ulam_(salad)"
+      },
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kerabu",
+    "nameLocal": "Kerabu",
+    "nameEn": "Malay salad",
+    "altNames": [
+      "kerabu taugeh",
+      "kerabu mangga"
+    ],
+    "category": "savory",
+    "dishType": "salad",
+    "state": "nationwide",
+    "originNote": "Malay salad family with many recipes, e.g. kerabu taugeh, kerabu mangga. Halal.",
+    "ingredients": [
+      "bean sprouts or green mango",
+      "kerisik",
+      "dried shrimp",
+      "shallots",
+      "lime",
+      "chilli"
+    ],
+    "taste": [
+      "fresh",
+      "sour",
+      "spicy",
+      "crunchy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Malay salads of raw or blanched produce, such as bean sprouts with toasted coconut or tangy green mango."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      },
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "nasi-goreng-kampung",
+    "nameLocal": "Nasi goreng kampung",
+    "nameEn": "Village-style fried rice",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "nationwide",
+    "originNote": "Malay kopitiam and warung staple. Halal.",
+    "ingredients": [
+      "rice",
+      "pounded fried fish or anchovies",
+      "chilli",
+      "kangkung",
+      "shallots",
+      "garlic"
+    ],
+    "taste": [
+      "savory",
+      "spicy",
+      "smoky",
+      "umami"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Rustic fried rice with chilli and pounded fried fish or crispy anchovies, often with water spinach."
+    },
+    "sources": [
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "nasi-goreng-pattaya",
+    "nameLocal": "Nasi goreng pattaya",
+    "nameEn": "Omelette-wrapped fried rice",
+    "altNames": [
+      "nasi pattaya"
+    ],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "nationwide",
+    "originNote": "Despite the name, believed to have originated in Malaysia; common at Malay eateries. Halal.",
+    "ingredients": [
+      "chicken fried rice",
+      "thin omelette",
+      "chilli sauce",
+      "ketchup",
+      "cucumber"
+    ],
+    "taste": [
+      "savory",
+      "sweet",
+      "rich"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-poultry",
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Chicken fried rice wrapped in a thin omelette envelope, served with chilli sauce and ketchup."
+    },
+    "sources": [
+      {
+        "title": "Nasi goreng pattaya – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_goreng_pattaya"
+      }
+    ]
+  },
+  {
+    "id": "bubur-lambuk",
+    "nameLocal": "Bubur lambuk",
+    "nameEn": "Spiced Ramadan porridge",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "porridge",
+    "state": "nationwide",
+    "originNote": "Malay Ramadan dish cooked communally at mosques; Kampung Baru (KL) is famous for it; Terengganu's version uses herbs and budu. Halal.",
+    "ingredients": [
+      "rice",
+      "lemongrass",
+      "spices",
+      "vegetables",
+      "chicken or beef"
+    ],
+    "taste": [
+      "savory",
+      "fragrant",
+      "light"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-beef",
+      "contains-poultry"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Spiced rice porridge cooked in big pots at mosques during Ramadan and handed out free to break the fast."
+    },
+    "sources": [
+      {
+        "title": "Bubur lambuk – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bubur_lambuk"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "soto-ayam",
+    "nameLocal": "Soto ayam",
+    "nameEn": "Spiced chicken soup",
+    "altNames": [
+      "soto nasi impit"
+    ],
+    "category": "savory",
+    "dishType": "soup",
+    "state": "nationwide",
+    "originNote": "Malay soup with Indonesian (Javanese) influence. Halal.",
+    "ingredients": [
+      "chicken",
+      "yellow spiced broth",
+      "nasi impit or ketupat",
+      "rice vermicelli",
+      "bean sprouts",
+      "boiled egg"
+    ],
+    "taste": [
+      "savory",
+      "fragrant",
+      "light",
+      "herbal"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-poultry",
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Yellow spiced chicken broth with shredded chicken, served over compressed rice cubes or vermicelli."
+    },
+    "sources": [
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      },
+      {
+        "title": "Soto (food) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Soto_(food)"
+      }
+    ]
+  },
+  {
+    "id": "mee-soto",
+    "nameLocal": "Mee soto",
+    "nameEn": "Noodle soto",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "nationwide",
+    "originNote": "Malaysian name for Indonesian soto mie; a Malay stall staple. Halal.",
+    "ingredients": [
+      "yellow noodles",
+      "spiced chicken broth",
+      "shredded chicken",
+      "bean sprouts",
+      "begedil",
+      "sambal kicap"
+    ],
+    "taste": [
+      "savory",
+      "fragrant",
+      "spicy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Yellow noodles in spicy soto broth with shredded chicken and bean sprouts."
+    },
+    "sources": [
+      {
+        "title": "Soto mi – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Soto_mi"
+      },
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sup-tulang",
+    "nameLocal": "Sup tulang",
+    "nameEn": "Spiced bone-marrow soup",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "soup",
+    "state": "nationwide",
+    "originNote": "Malay and Malay-Singaporean soup. Halal.",
+    "ingredients": [
+      "mutton or beef leg bones",
+      "spices",
+      "shallots"
+    ],
+    "taste": [
+      "rich",
+      "savory",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-beef"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Mutton or beef leg bones stewed in spices and cracked open so the marrow can be eaten."
+    },
+    "sources": [
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sup-kambing",
+    "nameLocal": "Sup kambing",
+    "nameEn": "Spiced mutton soup",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "soup",
+    "state": "nationwide",
+    "originNote": "Common across Malaysia; also associated with Malaysian Indian Muslims. Halal.",
+    "ingredients": [
+      "mutton",
+      "tomato",
+      "celery",
+      "spring onion",
+      "ginger",
+      "candlenut",
+      "lime leaf",
+      "fried shallots"
+    ],
+    "taste": [
+      "savory",
+      "herbal",
+      "rich",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Hearty mutton soup simmered with aromatic spices and herbs, topped with fried shallots and coriander."
+    },
+    "sources": [
+      {
+        "title": "Sup kambing – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sup_kambing"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sup-ekor",
+    "nameLocal": "Sup ekor",
+    "nameEn": "Spiced oxtail soup",
+    "altNames": [
+      "sup buntut"
+    ],
+    "category": "savory",
+    "dishType": "soup",
+    "state": "nationwide",
+    "originNote": "Malay variant of sup kambing made with oxtail and the same herbs and spices. Halal.",
+    "ingredients": [
+      "oxtail",
+      "spices",
+      "herbs",
+      "fried shallots"
+    ],
+    "taste": [
+      "rich",
+      "savory",
+      "herbal"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-beef"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner",
+      "late-night"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Oxtail simmered in the same aromatic spice broth as sup kambing until tender."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      },
+      {
+        "title": "Oxtail soup – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oxtail_soup"
+      }
+    ]
+  },
+  {
+    "id": "mee-bandung-muar",
+    "nameLocal": "Mee bandung Muar",
+    "nameEn": "Muar prawn-chilli noodles",
+    "altNames": [
+      "mee bandung"
+    ],
+    "category": "savory",
+    "dishType": "noodle-soup",
+    "state": "Johor",
+    "originNote": "Originated in Muar, Johor; 'bandung' means mixed. Halal.",
+    "ingredients": [
+      "yellow noodles",
+      "egg",
+      "dried shrimp",
+      "shrimp paste",
+      "chilli",
+      "prawns",
+      "beef",
+      "fish cake",
+      "vegetables"
+    ],
+    "taste": [
+      "savory",
+      "spicy",
+      "rich",
+      "umami"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-seafood",
+      "contains-egg",
+      "contains-beef"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Yellow noodles in a thick dried-shrimp and chilli gravy with prawns, beef and a half-boiled egg."
+    },
+    "sources": [
+      {
+        "title": "Mee bandung – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mee_bandung"
+      },
+      {
+        "title": "Johor (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Johor#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "kacang-pool",
+    "nameLocal": "Kacang pool",
+    "nameEn": "Johor broad-bean stew",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "stew",
+    "state": "Johor",
+    "originNote": "Arab-influenced adaptation of ful medames, popular in Johor; uses ghee and minced meat. Halal.",
+    "ingredients": [
+      "broad beans",
+      "ghee",
+      "minced meat",
+      "kidney or baked beans",
+      "fried egg",
+      "bread"
+    ],
+    "taste": [
+      "rich",
+      "savory",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-beef",
+      "contains-dairy",
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Johor's rich broad-bean and minced-meat stew cooked with ghee, eaten with toast and a fried egg."
+    },
+    "sources": [
+      {
+        "title": "Ful medames – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ful_medames"
+      },
+      {
+        "title": "Johor (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Johor#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "pajeri-nanas",
+    "nameLocal": "Pajeri nanas",
+    "nameEn": "Pineapple curry",
+    "altNames": [
+      "paceri nenas",
+      "pineapple pajeri"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "state": null,
+    "originNote": "Malay curried pineapple dish, listed among Johor and Pahang specialties and served at Malay feasts. Halal.",
+    "ingredients": [
+      "pineapple",
+      "curry spices",
+      "coconut milk"
+    ],
+    "taste": [
+      "sweet",
+      "sour",
+      "spicy",
+      "rich"
+    ],
+    "spiceLevel": 1,
+    "dietary": [],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Pineapple simmered in a sweet, sour and spiced curry gravy, a festive Malay side dish."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      },
+      {
+        "title": "Johor (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Johor#Cuisine"
+      }
+    ],
+    "states": [
+      "Johor",
+      "Pahang"
+    ]
+  },
+  {
+    "id": "nasi-ambeng",
+    "nameLocal": "Nasi ambeng",
+    "nameEn": "Javanese communal rice platter",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "Johor",
+    "originNote": "Javanese dish popular with Javanese-Malay communities in Johor and Selangor, served communally on a shared platter. Halal.",
+    "ingredients": [
+      "rice",
+      "chicken curry or soy-braised chicken",
+      "rendang",
+      "sambal goreng",
+      "urap",
+      "begedil",
+      "serunding",
+      "fried noodles"
+    ],
+    "taste": [
+      "savory",
+      "rich",
+      "spicy",
+      "sweet"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-poultry",
+      "contains-beef"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "A shared platter of rice with chicken, rendang, sambal goreng, urap, begedil and fried noodles."
+    },
+    "sources": [
+      {
+        "title": "Nasi ambeng – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasi_ambeng"
+      },
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "telur-pindang",
+    "nameLocal": "Telur pindang",
+    "nameEn": "Spiced marbled eggs",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "cured",
+    "state": "Johor",
+    "originNote": "Javanese-origin eggs, most popular in Johor; common at Malay weddings. Halal.",
+    "ingredients": [
+      "eggs",
+      "salt",
+      "soy sauce",
+      "shallot skins",
+      "teak or guava leaves",
+      "spices"
+    ],
+    "taste": [
+      "savory",
+      "salty",
+      "herbal"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "vegetarian"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Hard-boiled eggs slowly simmered with spices, shallot skins and teak leaves until marbled brown."
+    },
+    "sources": [
+      {
+        "title": "Telur pindang – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Telur_pindang"
+      },
+      {
+        "title": "Johor (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Johor#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "lontong",
+    "nameLocal": "Lontong",
+    "nameEn": "Rice cakes in vegetable coconut gravy",
+    "altNames": [
+      "nasi impit"
+    ],
+    "category": "savory",
+    "dishType": "stew",
+    "state": "nationwide",
+    "originNote": "Malay breakfast and Hari Raya dish (in Indonesia called sayur lodeh); popular in the south. Halal.",
+    "ingredients": [
+      "compressed rice",
+      "vegetables",
+      "coconut milk gravy",
+      "sambal",
+      "serunding",
+      "egg"
+    ],
+    "taste": [
+      "savory",
+      "creamy",
+      "rich",
+      "spicy"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-egg"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Compressed rice cakes in a lightly spiced vegetable and coconut-milk gravy, a festive Malay breakfast."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      },
+      {
+        "title": "Lontong – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lontong"
+      }
+    ]
+  },
+  {
+    "id": "ketupat",
+    "nameLocal": "Ketupat",
+    "nameEn": "Woven-leaf rice cake",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "rice",
+    "state": "nationwide",
+    "originNote": "Malay festive staple, especially at Hari Raya; served with rendang or satay. Halal.",
+    "ingredients": [
+      "rice",
+      "woven young palm leaf"
+    ],
+    "taste": [
+      "chewy",
+      "light"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Rice boiled in a woven palm-leaf pouch until compressed, cut and eaten with rendang or satay at Hari Raya."
+    },
+    "sources": [
+      {
+        "title": "Ketupat – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ketupat"
+      },
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "roti-jala",
+    "nameLocal": "Roti jala",
+    "nameEn": "Net pancake",
+    "altNames": [
+      "roti kirai",
+      "roti renjis"
+    ],
+    "category": "savory",
+    "dishType": "bread",
+    "state": "nationwide",
+    "originNote": "Traditional Malay tea-time food served at weddings and festivals. Halal.",
+    "ingredients": [
+      "flour",
+      "egg",
+      "milk or coconut milk",
+      "turmeric"
+    ],
+    "taste": [
+      "light",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "vegetarian"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Lacy net-patterned pancakes made with a special ladle, eaten with chicken curry or a sweet serawa sauce."
+    },
+    "sources": [
+      {
+        "title": "Roti jala – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roti_jala"
+      },
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "rendang-tok",
+    "nameLocal": "Rendang tok",
+    "nameEn": "Perak royal dry beef rendang",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "Perak",
+    "originNote": "Malay specialty of Bukit Chandan, Kuala Kangsar (Perak), rooted in royal tradition. Halal.",
+    "ingredients": [
+      "beef",
+      "coconut milk",
+      "cloves",
+      "star anise",
+      "cumin",
+      "cinnamon",
+      "chilli",
+      "turmeric",
+      "toasted coconut"
+    ],
+    "taste": [
+      "rich",
+      "spicy",
+      "fragrant",
+      "savory"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-beef"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Perak's very dry, dark beef rendang from Bukit Chandan, rich with toasted coconut and whole spices."
+    },
+    "sources": [
+      {
+        "title": "Rendang – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rendang"
+      }
+    ]
+  },
+  {
+    "id": "rendang-itik",
+    "nameLocal": "Rendang itik",
+    "nameEn": "Smoked duck rendang",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "Negeri Sembilan",
+    "originNote": "Negeri Sembilan Malay specialty in which the duck is smoked first. Halal.",
+    "ingredients": [
+      "duck (smoked)",
+      "coconut milk",
+      "chilli",
+      "spices"
+    ],
+    "taste": [
+      "rich",
+      "smoky",
+      "spicy",
+      "savory"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-poultry"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Negeri Sembilan's rendang of smoked duck, slow-cooked dry in coconut milk and spices."
+    },
+    "sources": [
+      {
+        "title": "Rendang – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rendang"
+      }
+    ]
+  },
+  {
+    "id": "rendang-cili-api",
+    "nameLocal": "Rendang cili api",
+    "nameEn": "Fiery bird's-eye chilli rendang",
+    "altNames": [
+      "rendang kerang"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "Melaka",
+    "originNote": "Malacca Malay rendang; often made with cockles (rendang kerang). Halal.",
+    "ingredients": [
+      "bird's eye chillies",
+      "coconut milk",
+      "spices",
+      "cockles or meat"
+    ],
+    "taste": [
+      "spicy",
+      "rich",
+      "savory"
+    ],
+    "spiceLevel": 3,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Melaka's fiery rendang with bird's-eye chillies, often made with cockles as rendang kerang."
+    },
+    "sources": [
+      {
+        "title": "Rendang – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rendang"
+      }
+    ]
+  },
+  {
+    "id": "gulai-tempoyak-ikan-patin",
+    "nameLocal": "Gulai tempoyak ikan patin",
+    "nameEn": "Catfish in fermented-durian curry",
+    "altNames": [
+      "ikan patin masak tempoyak"
+    ],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "Pahang",
+    "originNote": "Pahang's signature Malay dish; Temerloh is called the capital of ikan patin. Halal.",
+    "ingredients": [
+      "patin (pangasius catfish)",
+      "tempoyak (fermented durian)",
+      "turmeric",
+      "chilli",
+      "coconut milk"
+    ],
+    "taste": [
+      "sour",
+      "rich",
+      "spicy",
+      "fermented",
+      "creamy"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Tender patin catfish in a tangy yellow curry of fermented durian, Pahang's signature dish."
+    },
+    "sources": [
+      {
+        "title": "Pahang (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pahang#Cuisine"
+      },
+      {
+        "title": "Tempoyak – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tempoyak"
+      }
+    ]
+  },
+  {
+    "id": "gulai-patin-asam-rebus",
+    "nameLocal": "Gulai patin asam rebus",
+    "nameEn": "Sour patin catfish broth",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "soup",
+    "state": "Pahang",
+    "originNote": "Pahang Malay gulai, similar to tempoyak patin but watery and sour. Halal.",
+    "ingredients": [
+      "patin catfish",
+      "souring agent",
+      "chilli",
+      "spices"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "light"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Patin catfish in a thin, sour and spicy gravy, a lighter cousin of Pahang's tempoyak curry."
+    },
+    "sources": [
+      {
+        "title": "Pahang (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pahang#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "asam-rong",
+    "nameLocal": "Asam rong",
+    "nameEn": "Rubber-seed sour gulai",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "curry",
+    "state": "Pahang",
+    "originNote": "Pahang Malay gulai made from processed rubber tree fruits. Halal.",
+    "ingredients": [
+      "processed rubber tree fruit",
+      "gulai spices"
+    ],
+    "taste": [
+      "sour",
+      "bitter",
+      "savory"
+    ],
+    "spiceLevel": null,
+    "dietary": [],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "A sour, slightly bitter Pahang gulai made with processed rubber tree fruit."
+    },
+    "sources": [
+      {
+        "title": "Pahang (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pahang#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sambal-hitam-pahang",
+    "nameLocal": "Sambal hitam",
+    "nameEn": "Pahang black sambal",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "cured",
+    "state": "Pahang",
+    "originNote": "Pahang Malay sambal soured with belimbing. Halal.",
+    "ingredients": [
+      "chilli",
+      "belimbing (bilimbi)",
+      "anchovies or fish",
+      "shallots"
+    ],
+    "taste": [
+      "spicy",
+      "sour",
+      "umami",
+      "savory"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Pahang's dark, long-cooked chilli sambal soured with belimbing, eaten with rice and ulam."
+    },
+    "sources": [
+      {
+        "title": "Sambal – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sambal"
+      },
+      {
+        "title": "Pahang (Cuisine) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pahang#Cuisine"
+      }
+    ]
+  },
+  {
+    "id": "tempoyak",
+    "nameLocal": "Tempoyak",
+    "nameEn": "Fermented durian",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "cured",
+    "state": "Pahang",
+    "originNote": "Malay condiment, a specialty of the Peninsula's east coast; also used to make sambal tempoyak. Halal.",
+    "ingredients": [
+      "durian flesh",
+      "salt"
+    ],
+    "taste": [
+      "fermented",
+      "sour",
+      "creamy"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "vegan"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Fermented durian kept in a jar, eaten as a relish or cooked into gulai and sambal tempoyak."
+    },
+    "sources": [
+      {
+        "title": "Tempoyak – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tempoyak"
+      },
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "air-asam-picit",
+    "nameLocal": "Air asam picit",
+    "nameEn": "Squeezed tamarind chilli dip",
+    "altNames": [
+      "air asam cabai picit"
+    ],
+    "category": "savory",
+    "dishType": "cured",
+    "state": "Kedah",
+    "originNote": "Northern Malay dish from Kedah and Perlis; 'picit' means to squeeze. Halal.",
+    "ingredients": [
+      "tamarind paste",
+      "bird's eye chillies",
+      "belacan",
+      "shallots"
+    ],
+    "taste": [
+      "sour",
+      "spicy",
+      "salty",
+      "fresh"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "A tangy dip of tamarind, chillies and belacan squeezed by hand, eaten with boiled or grilled fish and ulam."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "pekasam",
+    "nameLocal": "Pekasam",
+    "nameEn": "Fermented freshwater fish",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "cured",
+    "state": null,
+    "originNote": "Malay fermented fish; production centres on Perlis, Kedah and Perak (Chenderoh Lake). Halal.",
+    "ingredients": [
+      "freshwater fish",
+      "salt",
+      "palm sugar",
+      "toasted rice",
+      "asam gelugur"
+    ],
+    "taste": [
+      "fermented",
+      "sour",
+      "salty",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-fish"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Freshwater fish fermented with salt, palm sugar, toasted rice and asam gelugur, then usually fried."
+    },
+    "sources": [
+      {
+        "title": "Pekasam – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pekasam"
+      },
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ],
+    "states": [
+      "Perak",
+      "Kedah",
+      "Perlis"
+    ]
+  },
+  {
+    "id": "kangkung-belacan",
+    "nameLocal": "Kangkung belacan",
+    "nameEn": "Water spinach with shrimp paste",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Malay stir-fry also cooked across communities in Malaysia and Singapore; halal at Malay stalls.",
+    "ingredients": [
+      "water spinach",
+      "belacan",
+      "chilli",
+      "garlic",
+      "shallots"
+    ],
+    "taste": [
+      "savory",
+      "spicy",
+      "umami"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Water spinach wok-fried hard with belacan shrimp paste and hot chillies."
+    },
+    "sources": [
+      {
+        "title": "Stir-fried water spinach – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stir-fried_water_spinach"
+      },
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "sambal-petai",
+    "nameLocal": "Sambal petai",
+    "nameEn": "Stink beans in sambal",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Malay sambal-style braise of petai (stink bean), often with prawns or anchovies. Halal.",
+    "ingredients": [
+      "petai",
+      "chilli sambal",
+      "belacan",
+      "shallots"
+    ],
+    "taste": [
+      "spicy",
+      "bitter",
+      "savory"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Pungent petai beans braised in spicy sambal, a bold Malay rice accompaniment."
+    },
+    "sources": [
+      {
+        "title": "Sambal – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sambal"
+      }
+    ]
+  },
+  {
+    "id": "sambal-sotong",
+    "nameLocal": "Sambal sotong",
+    "nameEn": "Squid in sambal",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "seafood",
+    "state": "nationwide",
+    "originNote": "Malay dish; a common nasi lemak topping. Halal.",
+    "ingredients": [
+      "squid",
+      "chilli",
+      "shallots",
+      "garlic",
+      "tomato",
+      "tamarind",
+      "belacan"
+    ],
+    "taste": [
+      "spicy",
+      "sweet",
+      "savory",
+      "umami"
+    ],
+    "spiceLevel": 2,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Squid cooked in a sweet-spicy chilli sambal with tamarind and belacan, a nasi lemak favourite."
+    },
+    "sources": [
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "cucur-udang",
+    "nameLocal": "Cucur udang",
+    "nameEn": "Prawn fritters",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Malay tea-time fritter; cucur is also called jemput-jemput. Halal.",
+    "ingredients": [
+      "flour batter",
+      "whole unshelled prawns",
+      "chives or onions"
+    ],
+    "taste": [
+      "crunchy",
+      "savory"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Crispy flour fritters studded with whole prawns, a Malay tea-time snack eaten with chilli sauce."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "pulut-panggang",
+    "nameLocal": "Pulut panggang",
+    "nameEn": "Grilled stuffed glutinous rice",
+    "altNames": [],
+    "category": "snack",
+    "dishType": "grilled",
+    "state": "nationwide",
+    "originNote": "Malay snack with regional fillings; Sarawak's version is unfilled and wrapped in pandan. Halal.",
+    "ingredients": [
+      "glutinous rice",
+      "coconut milk",
+      "spiced dried prawn or coconut filling",
+      "banana leaf"
+    ],
+    "taste": [
+      "smoky",
+      "chewy",
+      "savory",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-seafood"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "afternoon"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Glutinous rice rolls stuffed with spiced dried prawn or coconut, wrapped in banana leaf and char-grilled."
+    },
+    "sources": [
+      {
+        "title": "Malaysian cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malaysian_cuisine"
+      }
+    ]
+  },
+  {
+    "id": "serunding",
+    "nameLocal": "Serunding",
+    "nameEn": "Spiced meat floss",
+    "altNames": [
+      "serunding daging"
+    ],
+    "category": "savory",
+    "dishType": "fried",
+    "state": "nationwide",
+    "originNote": "Malay meat floss (Javanese origin), eaten with lemang, ketupat and nasi impit at Hari Raya. Halal.",
+    "ingredients": [
+      "beef or chicken",
+      "grated coconut",
+      "chilli",
+      "spices"
+    ],
+    "taste": [
+      "savory",
+      "sweet",
+      "spicy",
+      "fragrant"
+    ],
+    "spiceLevel": 1,
+    "dietary": [
+      "contains-beef"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "breakfast",
+      "lunch"
+    ],
+    "prominence": 2,
+    "description": {
+      "en": "Shredded meat dry-fried with spices and sometimes coconut into a fragrant floss for rice cakes."
+    },
+    "sources": [
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      },
+      {
+        "title": "Serundeng – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Serundeng"
+      }
+    ]
+  },
+  {
+    "id": "begedil",
+    "nameLocal": "Begedil",
+    "nameEn": "Potato patties",
+    "altNames": [],
+    "category": "savory",
+    "dishType": "fried",
+    "state": null,
+    "originNote": "Malay adaptation of Javanese perkedel, popular in the southern Peninsula; served with soto and nasi ambeng. Halal.",
+    "ingredients": [
+      "mashed potato",
+      "minced meat (optional)",
+      "shallots",
+      "egg"
+    ],
+    "taste": [
+      "savory",
+      "fragrant"
+    ],
+    "spiceLevel": 0,
+    "dietary": [
+      "contains-egg",
+      "vegetarian-version-common"
+    ],
+    "halalCommon": true,
+    "alcohol": false,
+    "mealTimes": [
+      "lunch",
+      "dinner"
+    ],
+    "prominence": 3,
+    "description": {
+      "en": "Fried patties of mashed potato, sometimes with minced meat, served alongside soto and rice dishes."
+    },
+    "sources": [
+      {
+        "title": "Malay cuisine – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malay_cuisine"
+      },
+      {
+        "title": "List of Malaysian dishes – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Malaysian_dishes"
+      }
+    ],
+    "myRegion": "my-southern"
+  }
+]

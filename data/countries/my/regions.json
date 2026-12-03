@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "note": "Culinary regions of Malaysia (D183).",
+    "source": "https://en.wikipedia.org/wiki/Peninsular_Malaysia"
+  },
+  "regions": [
+    {
+      "id": "my-northern",
+      "nameEn": "Northern Peninsula",
+      "color": "#C9D4C1",
+      "blurbEn": "Perlis, Kedah, Penang and Perak.",
+      "blurbVi": "Perlis, Kedah, Penang và Perak.",
+      "nameVi": "Northern",
+      "nameViTranslation": "Miền Bắc bán đảo",
+      "order": 1,
+      "provinceIds": [
+        "my-kedah",
+        "my-penang",
+        "my-perak",
+        "my-perlis"
+      ]
+    },
+    {
+      "id": "my-central",
+      "nameEn": "Central Peninsula",
+      "color": "#D8C9DE",
+      "blurbEn": "Selangor with Kuala Lumpur and Putrajaya.",
+      "blurbVi": "Selangor cùng Kuala Lumpur và Putrajaya.",
+      "nameVi": "Central",
+      "nameViTranslation": "Miền Trung bán đảo",
+      "order": 2,
+      "provinceIds": [
+        "my-kuala-lumpur",
+        "my-putrajaya",
+        "my-selangor"
+      ]
+    },
+    {
+      "id": "my-southern",
+      "nameEn": "Southern Peninsula",
+      "color": "#E3C9B4",
+      "blurbEn": "Negeri Sembilan, Melaka and Johor.",
+      "blurbVi": "Negeri Sembilan, Melaka và Johor.",
+      "nameVi": "Southern",
+      "nameViTranslation": "Miền Nam bán đảo",
+      "order": 3,
+      "provinceIds": [
+        "my-johor",
+        "my-melaka",
+        "my-negeri-sembilan"
+      ]
+    },
+    {
+      "id": "my-east-coast",
+      "nameEn": "East Coast",
+      "color": "#E8D9A8",
+      "blurbEn": "Kelantan, Terengganu and Pahang on the South China Sea.",
+      "blurbVi": "Kelantan, Terengganu và Pahang bên Biển Đông.",
+      "nameVi": "East Coast",
+      "nameViTranslation": "Bờ Đông",
+      "order": 4,
+      "provinceIds": [
+        "my-kelantan",
+        "my-pahang",
+        "my-terengganu"
+      ]
+    },
+    {
+      "id": "my-borneo",
+      "nameEn": "East Malaysia (Borneo)",
+      "color": "#BFD6D6",
+      "blurbEn": "Sabah, Sarawak and Labuan on the island of Borneo.",
+      "blurbVi": "Sabah, Sarawak và Labuan trên đảo Borneo.",
+      "nameVi": "Borneo",
+      "nameViTranslation": "Đông Malaysia (Borneo)",
+      "order": 5,
+      "provinceIds": [
+        "my-labuan",
+        "my-sabah",
+        "my-sarawak"
+      ]
+    }
+  ]
+}

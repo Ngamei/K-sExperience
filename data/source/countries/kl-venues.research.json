@@ -1,0 +1,1745 @@
+{
+ "batchId": "CC-KL-001",
+ "city": "Kuala Lumpur",
+ "researchedOn": "2026-12-02",
+ "venues": [
+  {
+   "name": "Kim Lian Kee",
+   "address": "49-51 Jalan Petaling, 50000 Kuala Lumpur",
+   "area": "Chinatown / Petaling Street",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.hungryonion.org/t/kuala-lumpur-kl-style-fried-hokkien-noodles-from-kim-lian-kee/19247",
+    "https://www.timeout.com/kuala-lumpur/restaurants/restoran-kim-lian-kee"
+   ],
+   "offerings": [
+    {
+     "item": "kl-hokkien-mee",
+     "evidence": "Time Out lists Kim Lian Kee at 49 Jalan Petaling for its Hokkien mee; credited as originator of the KL-style dark fried Hokkien noodles",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/restoran-kim-lian-kee"
+    }
+   ]
+  },
+  {
+   "name": "Nam Heong Chicken Rice",
+   "address": "56 Jalan Sultan, City Centre, 50000 Kuala Lumpur",
+   "area": "Chinatown / Petaling Street",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "Listed in the MICHELIN Guide Kuala Lumpur",
+    "Founded 1938"
+   ],
+   "sources": [
+    "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/nam-heong-chicken-rice",
+    "https://www.timeout.com/kuala-lumpur/restaurants/nam-heong-chicken-rice"
+   ],
+   "offerings": [
+    {
+     "item": "hainanese-chicken-rice",
+     "evidence": "Hainanese chicken rice shop founded in 1938 as a Hainanese kopitiam; listed by Time Out and the MICHELIN Guide",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/nam-heong-chicken-rice"
+    }
+   ]
+  },
+  {
+   "name": "Petaling Street Air Mata Kucing",
+   "address": "36 Jalan Petaling, 50000 Kuala Lumpur",
+   "area": "Chinatown / Petaling Street",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [
+    "Operating for over three decades (FMT, 2018)"
+   ],
+   "sources": [
+    "https://www.freemalaysiatoday.com/category/2018/07/30/the-mouth-watering-treats-of-petaling-street/",
+    "https://www.timeout.com/kuala-lumpur/restaurants/petaling-street-air-mata-kucing"
+   ],
+   "offerings": [
+    {
+     "item": "air-mata-kucing",
+     "evidence": "Time Out: stall at 36 Jalan Petaling around for decades selling air mata kucing; FMT says it has served its signature Air Mata Kuching for over three decades",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/petaling-street-air-mata-kucing"
+    }
+   ]
+  },
+  {
+   "name": "Nasi Lemak Tanglin",
+   "address": "Gerai No. 6, Kompleks Makan Tanglin, Jalan Cenderasari, 50480 Kuala Lumpur",
+   "area": "Tasik Perdana / Lake Gardens",
+   "venueType": "market-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.hungryonion.org/t/kuala-lumpur-malaysia-nasi-lemak-tanglin/14980",
+    "https://timeout.com/kuala-lumpur/restaurants-and-cafes/nasi-lemak-tanglin"
+   ],
+   "offerings": [
+    {
+     "item": "nasi-lemak",
+     "evidence": "Time Out lists the nasi lemak stall at Gerai no 6, Kompleks Makan Tanglin, open daily 7am-12noon",
+     "url": "https://timeout.com/kuala-lumpur/restaurants-and-cafes/nasi-lemak-tanglin"
+    }
+   ]
+  },
+  {
+   "name": "Nasi Lemak Wanjo",
+   "address": "8 Jalan Raja Muda Musa, Kampung Baru, 50300 Kuala Lumpur",
+   "area": "Kampung Baru",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://johorkaki.blogspot.com/2025/02/wanjo-nasi-lemak-kampung-baru-kuala.html",
+    "https://www.bangsarbabe.com/2025/03/nasi-lemak-wanjo-kampung-baru.html"
+   ],
+   "offerings": [
+    {
+     "item": "nasi-lemak",
+     "evidence": "Nasi lemak shop in Kampung Baru, established 1963 per blog reports, with long morning queues",
+     "url": "https://johorkaki.blogspot.com/2025/02/wanjo-nasi-lemak-kampung-baru-kuala.html"
+    },
+    {
+     "item": "rendang",
+     "evidence": "Sides include chicken rendang and beef rendang; 'Wanjo is heavy on rendang dishes'",
+     "url": "https://www.bangsarbabe.com/2025/03/nasi-lemak-wanjo-kampung-baru.html"
+    }
+   ]
+  },
+  {
+   "name": "Madam Kwan's (Suria KLCC)",
+   "address": "Lot 420-421, Level 4, Suria KLCC, 50088 Kuala Lumpur",
+   "area": "KLCC",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://burpple.com/madam-kwans-suria-klcc",
+    "https://www.hungryonion.org/t/kuala-lumpur-nasi-lemak-from-madam-kwan-suria-klcc/15078",
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/madam-kwans-klcc"
+   ],
+   "offerings": [
+    {
+     "item": "nasi-lemak",
+     "evidence": "Time Out: its nasi lemak and nasi bojari are its best-known dishes",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/madam-kwans-klcc"
+    }
+   ]
+  },
+  {
+   "name": "Valentine Roti",
+   "address": "1 Jalan Semarak, 54000 Kuala Lumpur",
+   "area": "Jalan Semarak / Kampung Datuk Keramat",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/valentine-roti",
+    "https://johorkaki.blogspot.com/2014/01/kuala-lumpur-kl-best-food-valentine.html",
+    "https://shopee.com.my/blog/best-roti-canai-kl/"
+   ],
+   "offerings": [
+    {
+     "item": "roti-canai",
+     "evidence": "Featured in roti canai round-ups ('8 Places To Get The Fluffiest... Roti Canai In KL'); Time Out lists it at 1 Jalan Semarak",
+     "url": "https://shopee.com.my/blog/best-roti-canai-kl/"
+    }
+   ]
+  },
+  {
+   "name": "Sun Fong Bak Kut Teh",
+   "address": "37 Medan Imbi, Imbi, 55100 Kuala Lumpur",
+   "area": "Pudu / Imbi",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://thesmartlocal.my/bak-kut-teh-in-kl/amp/"
+   ],
+   "offerings": [
+    {
+     "item": "bak-kut-teh",
+     "evidence": "Included in KL bak kut teh guides; listed at 37 Medan Imbi",
+     "url": "https://thesmartlocal.my/bak-kut-teh-in-kl/amp/"
+    }
+   ]
+  },
+  {
+   "name": "Ah Hei Bak Kut Teh",
+   "address": "33A Medan Imbi, Pudu, 55100 Kuala Lumpur",
+   "area": "Pudu / Imbi",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "MICHELIN Bib Gourmand (since 2023 inaugural KL list)"
+   ],
+   "sources": [
+    "https://guide.michelin.com/my/en/article/features/ah-hei-bak-kut-teh-feature-michelin-guide-bib-gourmand",
+    "https://guide.michelin.com/my/en/kuala-lumpur-region/kuala-lumpur/restaurant/ah-hei-bak-kut-teh"
+   ],
+   "offerings": [
+    {
+     "item": "bak-kut-teh",
+     "evidence": "MICHELIN Bib Gourmand bak kut teh shop at 33A Medan Imbi; featured by Michelin in 2024",
+     "url": "https://guide.michelin.com/my/en/kuala-lumpur-region/kuala-lumpur/restaurant/ah-hei-bak-kut-teh"
+    }
+   ]
+  },
+  {
+   "name": "Brickfields Fried Kuay Teow (Jalan Tun Sambanthan 4)",
+   "address": "19 Jalan Tun Sambanthan 4, Brickfields, 50470 Kuala Lumpur",
+   "area": "Brickfields",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/best-fried-kuay-teow"
+   ],
+   "offerings": [
+    {
+     "item": "char-kway-teow",
+     "evidence": "Time Out calls this fried kuay teow stall the best in Brickfields; open Mon-Sat 11.30am-5.30pm",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/best-fried-kuay-teow"
+    }
+   ]
+  },
+  {
+   "name": "Kedai Kopi Yuyi",
+   "address": "Jalan Brunei, off Jalan Pudu, 55100 Kuala Lumpur",
+   "area": "Pudu",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/kedai-kopi-yuyi"
+   ],
+   "offerings": [
+    {
+     "item": "char-kway-teow",
+     "evidence": "Time Out: char kuey teow topped with a fried egg, 'a tad wetter and sweeter than your run-of-the-mill version'",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/kedai-kopi-yuyi"
+    }
+   ]
+  },
+  {
+   "name": "Penang Famous Fried Koay Teow (Lot 10 Hutong)",
+   "address": "Lower Ground Floor, Lot 10 Shopping Centre, 50 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+   "area": "Bukit Bintang",
+   "venueType": "food-court",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/penang-famous-fried-koay-teow-lot-10-hutong"
+   ],
+   "offerings": [
+    {
+     "item": "char-kway-teow",
+     "evidence": "Time Out lists the Penang-style fried koay teow stall in Lot 10 Hutong",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/penang-famous-fried-koay-teow-lot-10-hutong"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Mun Wah",
+   "address": "155 Jalan Maharajalela, Kampung Attap, 50460 Kuala Lumpur",
+   "area": "Kampung Attap / Maharajalela",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://newswav.com/article/where-to-get-the-best-hokkien-mee-in-kl-and-pj-according-to-locals-A2509_DMZOAn",
+    "https://shopee.com.my/blog/best-hokkien-mee-kl-pj/"
+   ],
+   "offerings": [
+    {
+     "item": "kl-hokkien-mee",
+     "evidence": "Listed among the best Hokkien mee in KL & PJ; dinner-only shop on Jalan Maharajalela",
+     "url": "https://shopee.com.my/blog/best-hokkien-mee-kl-pj/"
+    }
+   ]
+  },
+  {
+   "name": "Sri Nirwana Maju",
+   "address": "43 Jalan Telawi 3, Bangsar Baru, 59100 Kuala Lumpur",
+   "area": "Bangsar",
+   "venueType": "restaurant",
+   "priceRange": "$$",
+   "halal": null,
+   "highlights": [
+    "MICHELIN Bib Gourmand (promoted from Selected in 2024 edition)"
+   ],
+   "sources": [
+    "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/sri-nirwana-maju"
+   ],
+   "offerings": [
+    {
+     "item": "banana-leaf-rice",
+     "evidence": "Michelin: set meal of rice and vegetable curries served on banana leaves, with fish, chicken or lamb add-ons",
+     "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/sri-nirwana-maju"
+    }
+   ]
+  },
+  {
+   "name": "Nasi Kandar Pelita (Jalan Ampang)",
+   "address": "113 Jalan Ampang, 50450 Kuala Lumpur",
+   "area": "KLCC",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "Open 24 hours"
+   ],
+   "sources": [
+    "https://newswav.com/article/top-10-mamak-in-kl-selangor-2026-A2608_tLGnnx",
+    "https://burpple.com/nasi-kandar-pelita-2",
+    "https://newswav.com/article/top-10-nasi-kandar-in-kl-selangor-2026-A2607_We0Rpg"
+   ],
+   "offerings": [
+    {
+     "item": "nasi-kandar",
+     "evidence": "Listed in 'Top 10 Nasi Kandar in KL & Selangor 2026'; 24-hour Jalan Ampang outlet known for nasi kandar with ayam goreng and thick curry",
+     "url": "https://newswav.com/article/top-10-nasi-kandar-in-kl-selangor-2026-A2607_We0Rpg"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Kudu Bin Abdul (Nasi Kandar Kudu)",
+   "address": "335 Jalan Tuanku Abdul Rahman, Chow Kit, 50100 Kuala Lumpur",
+   "area": "Chow Kit / Jalan TAR",
+   "venueType": "eatery",
+   "halal": "muslim-owned",
+   "highlights": [
+    "One of KL's oldest nasi kandar restaurants (since 1960s)"
+   ],
+   "sources": [
+    "https://thechowkit.com/neighbourhood-item/restoran-kudu-bin-abdul",
+    "https://www.freemalaysiatoday.com/category/2023/03/04/kudu-nasi-kandar-still-a-top-spot-for-hot-n-spicy-fare"
+   ],
+   "offerings": [
+    {
+     "item": "nasi-kandar",
+     "evidence": "FMT (2023): 'Kudu Nasi Kandar still a top spot for hot n' spicy fare'; started in 1960 by Kudu Bin Abdul",
+     "url": "https://www.freemalaysiatoday.com/category/2023/03/04/kudu-nasi-kandar-still-a-top-spot-for-hot-n-spicy-fare"
+    }
+   ]
+  },
+  {
+   "name": "Nasi Kandar Ibramsha",
+   "address": "375 Jalan Tuanku Abdul Rahman, 50100 Kuala Lumpur",
+   "area": "Chow Kit / Jalan TAR",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "On Jalan TAR for more than 50 years before a 2025 move; returned Sept 2026 (new address No. 375)"
+   ],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2026/08/13/nasi-kandar-ibramsha-to-move-back-to-jalan-tuanku-abdul-rahman-kuala-lumpur-on-september-2/231264"
+   ],
+   "offerings": [
+    {
+     "item": "nasi-kandar",
+     "evidence": "Malay Mail (Aug 2026): KL nasi kandar icon moving back from Shah Alam to No. 375 Jalan Tuanku Abdul Rahman on 2 September 2026",
+     "url": "https://www.malaymail.com/news/eat-drink/2026/08/13/nasi-kandar-ibramsha-to-move-back-to-jalan-tuanku-abdul-rahman-kuala-lumpur-on-september-2/231264"
+    }
+   ]
+  },
+  {
+   "name": "Yut Kee",
+   "address": "1 Jalan Kamunting, off Jalan Dang Wangi, 50300 Kuala Lumpur",
+   "area": "Chow Kit / Jalan TAR",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "Hainanese kopitiam founded 1928"
+   ],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/yut-kee",
+    "https://says.com/my/seismik/makan/roti-bakar-klang-valley"
+   ],
+   "offerings": [
+    {
+     "item": "kaya-toast",
+     "evidence": "Reviewers describe toast with homemade kaya and a pat of butter",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/yut-kee"
+    },
+    {
+     "item": "kopi",
+     "evidence": "Hainanese kopitiam founded 1928; kopi cham paired with the toast",
+     "url": "https://says.com/my/seismik/makan/roti-bakar-klang-valley"
+    }
+   ]
+  },
+  {
+   "name": "Ho Kow Hainam Kopitiam",
+   "address": "1 Jalan Balai Polis, City Centre, 50000 Kuala Lumpur",
+   "area": "Chinatown / Petaling Street",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "Hainanese kopitiam established 1956"
+   ],
+   "sources": [
+    "https://timeout.com/kuala-lumpur/restaurants/ho-kow-hainam",
+    "https://therantingpanda.com/2023/12/30/food-review-ho-kow-hainam-kopitiam-in-kuala-lumpur-popular-old-school-hainanese-breakfast-spot-in-kl-since-1956/",
+    "https://sethlui.com/ho-kow-hainan-kopitiam-malaysia/"
+   ],
+   "offerings": [
+    {
+     "item": "kopi",
+     "evidence": "Time Out suggests pairing kopi of any style, from cham to kopi C, with kaya and butter toast",
+     "url": "https://timeout.com/kuala-lumpur/restaurants/ho-kow-hainam"
+    },
+    {
+     "item": "kaya-toast",
+     "evidence": "Classic butter kaya toast described as buttery with sweet kaya",
+     "url": "https://therantingpanda.com/2023/12/30/food-review-ho-kow-hainam-kopitiam-in-kuala-lumpur-popular-old-school-hainanese-breakfast-spot-in-kl-since-1956/"
+    },
+    {
+     "item": "nasi-lemak",
+     "evidence": "Seth Lui: 'Must-try nasi lemak, kaya toast & dim sum in Chinatown'",
+     "url": "https://sethlui.com/ho-kow-hainan-kopitiam-malaysia/"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Kin Kin (Chilli Pan Mee)",
+   "address": "40 Jalan Dewan Sultan Sulaiman 1, Chow Kit, 50300 Kuala Lumpur",
+   "area": "Chow Kit / Jalan TAR",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "Credited with inventing chilli pan mee (1985)"
+   ],
+   "sources": [
+    "https://burpple.com/restoran-kin-kin-chilli-pan-mee",
+    "https://johorkaki.blogspot.com/2017/08/the-original-kin-kin-chili-pan-mee-in.html"
+   ],
+   "offerings": [
+    {
+     "item": "pan-mee",
+     "evidence": "Original chilli pan mee shop; the dry chilli pan mee is credited as invented here by Tan Kok Hong in 1985",
+     "url": "https://johorkaki.blogspot.com/2017/08/the-original-kin-kin-chili-pan-mee-in.html"
+    }
+   ]
+  },
+  {
+   "name": "Ah Keong ABC & Cendol",
+   "address": "21A Jalan Padang Belia, Brickfields, 50470 Kuala Lumpur",
+   "area": "Brickfields",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://blog.urbanadventures.com/best-cendol-kuala-lumpur/"
+   ],
+   "offerings": [
+    {
+     "item": "cendol",
+     "evidence": "Urban Adventures guide calls it the best cendol in KL",
+     "url": "https://blog.urbanadventures.com/best-cendol-kuala-lumpur/"
+    },
+    {
+     "item": "ais-kacang",
+     "evidence": "Stall name 'ABC & Cendol' (ABC = air batu campur / ais kacang)",
+     "url": "https://blog.urbanadventures.com/best-cendol-kuala-lumpur/"
+    }
+   ]
+  },
+  {
+   "name": "Cendol Sulaiman",
+   "address": "In front of Restoran MSS Maju, off Jalan Pudu, 55100 Kuala Lumpur",
+   "area": "Pudu",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/cendol-sulaiman"
+   ],
+   "offerings": [
+    {
+     "item": "cendol",
+     "evidence": "Time Out lists Sulaiman's cendol stall in front of Restoran MSS Maju off Jalan Pudu",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/cendol-sulaiman"
+    }
+   ]
+  },
+  {
+   "name": "Satay Capitol 1951 Warisan",
+   "address": "25 Jalan Raja Uda, Kampung Baru, 50300 Kuala Lumpur",
+   "area": "Kampung Baru",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://wanderlog.com/place/details/1534839/satay-capitol-1951-warisan",
+    "https://thesmartlocal.my/satay-in-kl/"
+   ],
+   "offerings": [
+    {
+     "item": "satay",
+     "evidence": "Most-cited Kampung Baru satay pick in KL satay guides; reviewers praise the well-marinated chicken satay and sambal kacang",
+     "url": "https://thesmartlocal.my/satay-in-kl/"
+    }
+   ]
+  },
+  {
+   "name": "Din Satay",
+   "address": "33 Lorong Raja Muda Musa 1, Kampung Baru, 50300 Kuala Lumpur",
+   "area": "Kampung Baru",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://thesmartlocal.my/satay-in-kl/"
+   ],
+   "offerings": [
+    {
+     "item": "satay",
+     "evidence": "Listed among KL satay spots at 33 Lorong Raja Muda Musa 1, Kampung Baru",
+     "url": "https://thesmartlocal.my/satay-in-kl/"
+    }
+   ]
+  },
+  {
+   "name": "Satay Zainah Ismail",
+   "address": "1077 Lorong Kiri 20, Kampung Datuk Keramat, 54000 Kuala Lumpur",
+   "area": "Kampung Datuk Keramat",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://says.com/my/makan/best-satay-stalls"
+   ],
+   "offerings": [
+    {
+     "item": "satay",
+     "evidence": "Listed among places for tender satay in KL & Selangor at Lorong Kiri 20, Kampung Datuk Keramat",
+     "url": "https://says.com/my/makan/best-satay-stalls"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Dapur Sarawak",
+   "address": "19 Jalan Sarikei, off Jalan Pahang, 53000 Kuala Lumpur",
+   "area": "Pekeliling / Jalan Pahang",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://klfoodie.com/10-best-sarawak-laksa-spots-in-kl-pj",
+    "https://sethlui.com/restoran-dapur-sarawak-malaysia/"
+   ],
+   "offerings": [
+    {
+     "item": "sarawak-laksa",
+     "evidence": "KL Foodie lists it among the 10 best Sarawak laksa spots in KL & PJ",
+     "url": "https://klfoodie.com/10-best-sarawak-laksa-spots-in-kl-pj"
+    },
+    {
+     "item": "kolo-mee",
+     "evidence": "Seth Lui: 'Restoran Dapur Sarawak: Muslim-friendly kolo mee done right, funky laksa Sarawak & authentic local snacks'",
+     "url": "https://sethlui.com/restoran-dapur-sarawak-malaysia/"
+    }
+   ]
+  },
+  {
+   "name": "Kedey Kamek (Sunway Putra Mall)",
+   "address": "Sunway Putra Mall, 100 Jalan Putra, Chow Kit, 50350 Kuala Lumpur",
+   "area": "Chow Kit / Jalan TAR",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://klfoodie.com/10-best-sarawak-laksa-spots-in-kl-pj"
+   ],
+   "offerings": [
+    {
+     "item": "sarawak-laksa",
+     "evidence": "KL Foodie Sarawak laksa guide lists Kedey Kamek at Sunway Putra Mall",
+     "url": "https://klfoodie.com/10-best-sarawak-laksa-spots-in-kl-pj"
+    }
+   ]
+  },
+  {
+   "name": "Aunt Christina's Sarawak Laksa (Kedai Kopi Nam Chun)",
+   "address": "2-4 Lorong Ara Kiri, Lucky Garden, Bangsar, 59100 Kuala Lumpur",
+   "area": "Bangsar",
+   "venueType": "market-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://timeout.com/kuala-lumpur/restaurants/sarawak-laksa-stall-nam-chun"
+   ],
+   "offerings": [
+    {
+     "item": "sarawak-laksa",
+     "evidence": "Time Out: Aunt Christina's Sarawak laksa stall in Kedai Kopi Nam Chun, daily 7am-3pm",
+     "url": "https://timeout.com/kuala-lumpur/restaurants/sarawak-laksa-stall-nam-chun"
+    }
+   ]
+  },
+  {
+   "name": "Restoran OK",
+   "address": "175 Jalan Aminuddin Baki, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+   "area": "Taman Tun Dr Ismail",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://foodadvisor.my/best-laksa-kl"
+   ],
+   "offerings": [
+    {
+     "item": "curry-laksa",
+     "evidence": "Food Advisor 'Best Laksa in KL' notes it serves curry laksa",
+     "url": "https://foodadvisor.my/best-laksa-kl"
+    },
+    {
+     "item": "kolo-mee",
+     "evidence": "Food Advisor notes it also serves kolo mee",
+     "url": "https://foodadvisor.my/best-laksa-kl"
+    },
+    {
+     "item": "char-kway-teow",
+     "evidence": "Food Advisor notes it also serves char kuey teow",
+     "url": "https://foodadvisor.my/best-laksa-kl"
+    }
+   ]
+  },
+  {
+   "name": "Alor Corner Curry Noodle",
+   "address": "Corner of Jalan Alor and Changkat Bukit Bintang, 50200 Kuala Lumpur",
+   "area": "Bukit Bintang / Jalan Alor",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/alor-corner-curry-noodle"
+   ],
+   "offerings": [
+    {
+     "item": "curry-laksa",
+     "evidence": "Time Out lists this curry mee stall at the corner of Jalan Alor, open 2pm-10pm daily",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/alor-corner-curry-noodle"
+    }
+   ]
+  },
+  {
+   "name": "Ah Chong Curry Laksa",
+   "address": "50 Jalan Doraisamy, Chow Kit, 50300 Kuala Lumpur",
+   "area": "Chow Kit / Jalan TAR",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://newswav.com/article/where-to-get-the-best-curry-laksa-in-kl-and-pj-today-A2508_e5NNyq"
+   ],
+   "offerings": [
+    {
+     "item": "curry-laksa",
+     "evidence": "Newswav round-up of the best curry laksa in KL and PJ names Ah Chong Curry Laksa at 50 Jalan Doraisamy",
+     "url": "https://newswav.com/article/where-to-get-the-best-curry-laksa-in-kl-and-pj-today-A2508_e5NNyq"
+    }
+   ]
+  },
+  {
+   "name": "Madras Lane Curry Mee",
+   "address": "69 Jalan Petaling (Madras Lane), City Centre, 50000 Kuala Lumpur",
+   "area": "Chinatown / Petaling Street",
+   "venueType": "market-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://timeout.com/kuala-lumpur/restaurants/madras-lane-petaling-street",
+    "https://newswav.com/article/where-to-get-the-best-curry-laksa-in-kl-and-pj-today-A2508_e5NNyq"
+   ],
+   "offerings": [
+    {
+     "item": "curry-laksa",
+     "evidence": "Newswav: 'the iconic destination for curry laksa in the heart of Kuala Lumpur'",
+     "url": "https://newswav.com/article/where-to-get-the-best-curry-laksa-in-kl-and-pj-today-A2508_e5NNyq"
+    }
+   ]
+  },
+  {
+   "name": "Guang Ji Ho Fun & Chicken Rice",
+   "address": "38 Jalan San Peng, Pudu, 55200 Kuala Lumpur",
+   "area": "Pudu",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://johorkaki.blogspot.com/2025/02/san-peng-chicken-rice-hor-fun-pudu.html",
+    "https://www.malaymail.com/news/eat-drink/2023/04/30/superb-kai-si-hor-fun-and-braised-pork-at-pudus-guang-ji-ho-fun-chicken-rice/67008"
+   ],
+   "offerings": [
+    {
+     "item": "kai-si-hor-fun",
+     "evidence": "Malay Mail: 'Superb kai si hor fun and braised pork at Pudu's Guang Ji Ho Fun & Chicken Rice'",
+     "url": "https://www.malaymail.com/news/eat-drink/2023/04/30/superb-kai-si-hor-fun-and-braised-pork-at-pudus-guang-ji-ho-fun-chicken-rice/67008"
+    },
+    {
+     "item": "hainanese-chicken-rice",
+     "evidence": "Malay Mail review covers its chicken rice alongside the hor fun",
+     "url": "https://www.malaymail.com/news/eat-drink/2023/04/30/superb-kai-si-hor-fun-and-braised-pork-at-pudus-guang-ji-ho-fun-chicken-rice/67008"
+    }
+   ]
+  },
+  {
+   "name": "Minji Bak Kut Teh",
+   "address": "7-6 Jalan Sungai Besi, Pudu, 57100 Kuala Lumpur",
+   "area": "Pudu",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "MICHELIN Bib Gourmand (new in 2027 edition)"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Michelin_Bib_Gourmand_restaurants_in_Malaysia",
+    "https://www.malaymail.com/news/eat-drink/2026/11/04/michelin-guide-kuala-lumpur-and-penang-2027-potager-earns-first-star-16-new-bib-gourmand-and-selected-entries-as-nasi-kandar-finally-enters-the-guide/241936",
+    "https://foodle.pro/restaurants/kuala-lumpur/minji-bak-kut-teh"
+   ],
+   "offerings": [
+    {
+     "item": "bak-kut-teh",
+     "evidence": "Bak kut teh shop at 7-6 Jalan Sungai Besi, Pudu; named a new KL Bib Gourmand in the MICHELIN Guide 2027",
+     "url": "https://foodle.pro/restaurants/kuala-lumpur/minji-bak-kut-teh"
+    }
+   ]
+  },
+  {
+   "name": "Nasi Ayam Hainan Chee Meng (Jalan Kelang Lama)",
+   "address": "Sub Lot-A1, Batu 4 1/4, Jalan Kelang Lama, 58200 Kuala Lumpur",
+   "area": "Old Klang Road",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "MICHELIN Bib Gourmand (2023-2027)",
+    "Since 1965"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Michelin_Bib_Gourmand_restaurants_in_Malaysia",
+    "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/nasi-ayam-hainan-chee-meng-jalan-kelang-lama"
+   ],
+   "offerings": [
+    {
+     "item": "hainanese-chicken-rice",
+     "evidence": "Michelin: serving Hainanese chicken rice on Old Klang Road since 1965, using local chicken",
+     "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/nasi-ayam-hainan-chee-meng-jalan-kelang-lama"
+    }
+   ]
+  },
+  {
+   "name": "Jalan Ipoh Claypot Chicken Rice",
+   "address": "Lot 1224, 7 Jalan Batu Ambar, Taman Kok Lian, 51200 Kuala Lumpur",
+   "area": "Jalan Ipoh / Segambut",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [
+    "MICHELIN Bib Gourmand (2024-2027)",
+    "Cash only"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Michelin_Bib_Gourmand_restaurants_in_Malaysia",
+    "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/jalan-ipoh-claypot-chicken-rice"
+   ],
+   "offerings": [
+    {
+     "item": "claypot-chicken-rice",
+     "evidence": "Michelin: for over 30 years this stall has sold chicken rice cooked to order over charcoal in claypots, with Cantonese sausage",
+     "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/jalan-ipoh-claypot-chicken-rice"
+    }
+   ]
+  },
+  {
+   "name": "Hing Kee Bakuteh (Jalan Kepong)",
+   "address": "121 Jalan Kepong, Taman Usahawan, 52100 Kuala Lumpur",
+   "area": "Kepong",
+   "venueType": "eatery",
+   "priceRange": "$",
+   "halal": null,
+   "highlights": [
+    "MICHELIN Bib Gourmand (2023-2027)",
+    "Open until 2.30am"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Michelin_Bib_Gourmand_restaurants_in_Malaysia",
+    "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/hing-kee-bakuteh-jalan-kepong"
+   ],
+   "offerings": [
+    {
+     "item": "bak-kut-teh",
+     "evidence": "Michelin: bak kut teh with a mild, herb-scented broth",
+     "url": "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/hing-kee-bakuteh-jalan-kepong"
+    }
+   ]
+  },
+  {
+   "name": "Anak Baba",
+   "address": "159 Jalan Sultan Abdul Samad, Brickfields, 50470 Kuala Lumpur",
+   "area": "Brickfields",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [
+    "MICHELIN Bib Gourmand (2023-2027)",
+    "Southern Peranakan cooking since 2018"
+   ],
+   "sources": [
+    "https://guide.michelin.com/en/kuala-lumpur-region/kuala-lumpur/restaurant/anak-baba",
+    "https://en.wikipedia.org/wiki/List_of_Michelin_Bib_Gourmand_restaurants_in_Malaysia",
+    "https://www.myfunnow.com/en/products/3676246127883"
+   ],
+   "offerings": [
+    {
+     "item": "ayam-pongteh",
+     "evidence": "Menu listing describes its ayam pongteh: chicken and potatoes braised in fermented soybean paste",
+     "url": "https://www.myfunnow.com/en/products/3676246127883"
+    }
+   ]
+  },
+  {
+   "name": "Pudu Wai Sek Kai Curry Chee Cheong Fun Stall",
+   "address": "Wai Sek Kai, Jalan Sayur, off Jalan Pudu, 55100 Kuala Lumpur",
+   "area": "Pudu",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/food-and-drink/pudus-best-street-food",
+    "https://timeout.com/kuala-lumpur/restaurants-and-cafes/pudu-curry-chee-cheong-fun-stall"
+   ],
+   "offerings": [
+    {
+     "item": "chee-cheong-fun",
+     "evidence": "Time Out Pudu round-up: favourite chee cheong fun 'drenched in a pleasingly piquant and velvety curry'",
+     "url": "https://timeout.com/kuala-lumpur/restaurants-and-cafes/pudu-curry-chee-cheong-fun-stall"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Koon Kee Wan Tan Mee",
+   "address": "95 Jalan Hang Lekir, 50000 Kuala Lumpur",
+   "area": "Chinatown / Petaling Street",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "Operating since 1942"
+   ],
+   "sources": [
+    "https://burpple.com/restaron-koon-kee",
+    "https://www.hungryonion.org/t/kuala-lumpur-malaysia-wantan-noodles-from-chinatown/4722",
+    "https://www.timeout.com/kuala-lumpur/restaurants/koon-kee-wantan-mee"
+   ],
+   "offerings": [
+    {
+     "item": "wantan-mee",
+     "evidence": "Reviewers call it 'arguably the best wantan mee in town', operating since 1942",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/koon-kee-wantan-mee"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Yap Hup Kee",
+   "address": "45 Jalan Brunei Barat, Pudu, 55100 Kuala Lumpur",
+   "area": "Pudu",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/yap-hup-kee",
+    "https://www.malaymail.com/amp/news/eat-drink/2023/08/11/pudus-restoran-yap-hup-kee-still-serves-some-of-the-best-hakka-style-yong-tau-fu-and-a-unique-curry-chee-cheong-fun/84641"
+   ],
+   "offerings": [
+    {
+     "item": "yong-tau-foo",
+     "evidence": "Malay Mail (2023): 'still serves some of the best Hakka-style yong tau fu'",
+     "url": "https://www.malaymail.com/amp/news/eat-drink/2023/08/11/pudus-restoran-yap-hup-kee-still-serves-some-of-the-best-hakka-style-yong-tau-fu-and-a-unique-curry-chee-cheong-fun/84641"
+    },
+    {
+     "item": "chee-cheong-fun",
+     "evidence": "Malay Mail: '...and a unique curry chee cheong fun'",
+     "url": "https://www.malaymail.com/amp/news/eat-drink/2023/08/11/pudus-restoran-yap-hup-kee-still-serves-some-of-the-best-hakka-style-yong-tau-fu-and-a-unique-curry-chee-cheong-fun/84641"
+    }
+   ]
+  },
+  {
+   "name": "Ah Huat Yong Tau Foo",
+   "address": "22 Jalan Seri Bintang 4, Taman Sri Bintang, Kepong, 52100 Kuala Lumpur",
+   "area": "Kepong",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2024/09/20/kepongs-ah-huat-yong-tau-foo-is-the-place-to-go-for-freshly-made-yong-tau-foo-enhanced-with-chillies-pickled-mustard-bacon-and-more/150996"
+   ],
+   "offerings": [
+    {
+     "item": "yong-tau-foo",
+     "evidence": "Malay Mail (2024): Kepong's Ah Huat Yong Tau Foo is 'the place to go for freshly made yong tau foo'",
+     "url": "https://www.malaymail.com/news/eat-drink/2024/09/20/kepongs-ah-huat-yong-tau-foo-is-the-place-to-go-for-freshly-made-yong-tau-foo-enhanced-with-chillies-pickled-mustard-bacon-and-more/150996"
+    }
+   ]
+  },
+  {
+   "name": "Sisters Crispy Popiah (ICC Pudu)",
+   "address": "ICC Pudu (Imbi Market), Jalan 1/77C, Pudu, 55100 Kuala Lumpur",
+   "area": "Pudu / Imbi",
+   "venueType": "market-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/shopping/imbi-market",
+    "https://www.burpple.com/f/dfGWruxY"
+   ],
+   "offerings": [
+    {
+     "item": "popiah",
+     "evidence": "Crispy popiah stall that moved with Imbi Market to ICC Pudu",
+     "url": "https://www.burpple.com/f/dfGWruxY"
+    }
+   ]
+  },
+  {
+   "name": "Ah Weng Koh Hainan Tea (ICC Pudu)",
+   "address": "Lot G85, ICC Pudu, Jalan 1/77C, Pudu, 55100 Kuala Lumpur",
+   "area": "Pudu / Imbi",
+   "venueType": "market-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/ah-weng-koh-kopitiam",
+    "https://www.bangsarbabe.com/2018/11/ah-weng-koh-hainan-tea-icc-pudu.html",
+    "https://www.burpple.com/dishes/1055608/signature-kaya-butter-toast"
+   ],
+   "offerings": [
+    {
+     "item": "kaya-toast",
+     "evidence": "Signature Kaya Butter Toast (RM2.40) paired with its Hainan tea",
+     "url": "https://www.burpple.com/dishes/1055608/signature-kaya-butter-toast"
+    }
+   ]
+  },
+  {
+   "name": "Fat Brother Satay Lok-Lok",
+   "address": "43 Jalan Alor, Bukit Bintang, 50200 Kuala Lumpur",
+   "area": "Bukit Bintang / Jalan Alor",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/fat-brother-satay-lok-lok"
+   ],
+   "offerings": [
+    {
+     "item": "lok-lok",
+     "evidence": "Time Out lists Fat Brother Satay Lok-Lok at 43 Jalan Alor, open daily 5pm-2am",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/fat-brother-satay-lok-lok"
+    }
+   ]
+  },
+  {
+   "name": "Chunburi Seafood",
+   "address": "7 Jalan Raja Muda Musa, Kampung Baru, 50300 Kuala Lumpur",
+   "area": "Kampung Baru",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [
+    "Since 1989"
+   ],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/chunburi-seafood",
+    "https://www.malaymail.com/news/eat/drink/2017/09/18/fine-local-fare-around-kampung-baru-lrt-station/1467289"
+   ],
+   "offerings": [
+    {
+     "item": "nasi-dagang",
+     "evidence": "Time Out: nasi dagang is the dish that stands out at this corner restaurant, around since 1989",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/chunburi-seafood"
+    },
+    {
+     "item": "nasi-kerabu",
+     "evidence": "Malay Mail: Chunburi and Kak Som offer 'addictive nasi kerabu, nasi dagang and laksam as well as the typical nasi campur dishes'",
+     "url": "https://www.malaymail.com/news/eat/drink/2017/09/18/fine-local-fare-around-kampung-baru-lrt-station/1467289"
+    },
+    {
+     "item": "nasi-campur",
+     "evidence": "Malay Mail: also offers 'the typical nasi campur dishes'",
+     "url": "https://www.malaymail.com/news/eat/drink/2017/09/18/fine-local-fare-around-kampung-baru-lrt-station/1467289"
+    }
+   ]
+  },
+  {
+   "name": "Kelantan Delights (Sooka Sentral)",
+   "address": "1-5, Level 1, Sooka Sentral, Jalan Stesen Sentral, 50470 Kuala Lumpur",
+   "area": "KL Sentral / Brickfields",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/kelantan-delights-sooka-sentral",
+    "https://theedgemalaysia.com/article/assam-garam-cooked-delights"
+   ],
+   "offerings": [
+    {
+     "item": "nasi-kerabu",
+     "evidence": "Edge review of Kelantan Delights: menu consists of Kelantan staples - nasi dagang, nasi kerabu, ayam percik, laksam",
+     "url": "https://theedgemalaysia.com/article/assam-garam-cooked-delights"
+    },
+    {
+     "item": "nasi-dagang",
+     "evidence": "Same review lists nasi dagang among its staples",
+     "url": "https://theedgemalaysia.com/article/assam-garam-cooked-delights"
+    },
+    {
+     "item": "ayam-percik",
+     "evidence": "Same review lists ayam percik among its staples",
+     "url": "https://theedgemalaysia.com/article/assam-garam-cooked-delights"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Rebung Chef Ismail",
+   "address": "5-2, Aras 5, Parkir Bertingkat Bukit Aman, Jalan Tanglin, Tasik Perdana, 50480 Kuala Lumpur",
+   "area": "Tasik Perdana / Lake Gardens",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.burpple.com/restoran-rebung-chef-ismail",
+    "https://johorkaki.blogspot.com/2015/05/restoran-rebung-by-dato-chef-ismail-in.html",
+    "https://www.timeout.com/kuala-lumpur/restaurants/restoran-rebung-chef-ismail"
+   ],
+   "offerings": [
+    {
+     "item": "asam-pedas",
+     "evidence": "Negeri Sembilan-focused Malay buffet; menu includes masak tempoyak and asam pedas",
+     "url": "https://johorkaki.blogspot.com/2015/05/restoran-rebung-by-dato-chef-ismail-in.html"
+    },
+    {
+     "item": "nasi-lemak",
+     "evidence": "Buffet has included nasi lemak wrapped in banana leaf",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/restoran-rebung-chef-ismail"
+    },
+    {
+     "item": "ais-kacang",
+     "evidence": "Desserts include traditional kuih, pengat pisang and ABC",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/restoran-rebung-chef-ismail"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Devi's Corner",
+   "address": "14 Jalan Telawi 4, Bangsar Baru, 59100 Kuala Lumpur",
+   "area": "Bangsar",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/devis-corner",
+    "https://thesmartlocal.com/read/banana-leaf-klang-valley/",
+    "https://burpple.com/devis-corner"
+   ],
+   "offerings": [
+    {
+     "item": "banana-leaf-rice",
+     "evidence": "Burpple lists banana leaf rice (RM7.50) served upstairs in the air-conditioned dining room",
+     "url": "https://burpple.com/devis-corner"
+    },
+    {
+     "item": "teh-tarik",
+     "evidence": "Burpple menu lists Teh Tarik (RM1.60)",
+     "url": "https://burpple.com/devis-corner"
+    }
+   ]
+  },
+  {
+   "name": "Vishal Food & Catering",
+   "address": "22 Jalan Scott, off Jalan Tun Sambanthan, Brickfields, 50470 Kuala Lumpur",
+   "area": "Brickfields",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/vishal-food-catering",
+    "https://www.malaymail.com/news/eat/drink/2017/11/20/a-banana-leaf-rendezvous/1514131",
+    "https://shopee.com.my/blog/best-banana-leaf-in-kl-pj/"
+   ],
+   "offerings": [
+    {
+     "item": "banana-leaf-rice",
+     "evidence": "Listed among the best banana leaf restaurants in KL & PJ; Malay Mail calls it an old timer with a loyal clientele",
+     "url": "https://shopee.com.my/blog/best-banana-leaf-in-kl-pj/"
+    }
+   ]
+  },
+  {
+   "name": "Mansion Tea Stall (Al Amna)",
+   "address": "No. 2, Ground Floor, Selangor Mansion, Lorong Bunus Satu, off Jalan Masjid India, 50100 Kuala Lumpur",
+   "area": "Masjid India",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [
+    "Open 24 hours (per Time Out)"
+   ],
+   "sources": [
+    "https://burpple.com/mansion-tea-stall-amnah-restoran",
+    "https://sethlui.com/mansion-tea-stall-malaysia/",
+    "https://www.timeout.com/kuala-lumpur/restaurants/mansion-tea-stall"
+   ],
+   "offerings": [
+    {
+     "item": "roti-canai",
+     "evidence": "Known for the Roti Banjir Special - roti canai topped with curry, dhal, sambal and two half-boiled eggs",
+     "url": "https://sethlui.com/mansion-tea-stall-malaysia/"
+    },
+    {
+     "item": "teh-tarik",
+     "evidence": "Time Out: famed for roti sardin and perfectly foamed teh tarik; 24-hour spot",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/mansion-tea-stall"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Mahbub",
+   "address": "15-17 Lorong Ara Kiri 1, Lucky Garden, Bangsar, 59100 Kuala Lumpur",
+   "area": "Bangsar",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/restoran-mahbub",
+    "https://www.tatlerasia.com/dining/food/where-and-what-to-eat-lucky-garden-bangsar",
+    "https://www.grab.com/my/articles/food/mamak-restaurants-in-kuala-lumpur/",
+    "https://wanderlog.com/place/details/2385649/mahbub-restaurant--bangsar"
+   ],
+   "offerings": [
+    {
+     "item": "mee-goreng-mamak",
+     "evidence": "Grab menu listing includes Mee Goreng Mamak and Mee Goreng Ayam Mamak",
+     "url": "https://www.grab.com/my/articles/food/mamak-restaurants-in-kuala-lumpur/"
+    },
+    {
+     "item": "murtabak",
+     "evidence": "Diner review praises its chicken, lamb, nan & murtabak",
+     "url": "https://wanderlog.com/place/details/2385649/mahbub-restaurant--bangsar"
+    }
+   ]
+  },
+  {
+   "name": "Saleem's Mee Goreng Stall",
+   "address": "Lorong Ara Kiri 3, Lucky Garden, Bangsar, 59100 Kuala Lumpur",
+   "area": "Bangsar",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2021/05/10/mco-takeaway-saleems-excellent-mee-goreng-is-back-in-bangsar-after-a-long-b/1972980",
+    "https://www.malaymail.com/news/eat-drink/2018/04/15/eat-this-mee-goreng-at-bangsars-saleem-stall/1620164"
+   ],
+   "offerings": [
+    {
+     "item": "mee-goreng-mamak",
+     "evidence": "Malay Mail: 'Eat this mee goreng at Bangsar's Saleem stall' - called one of the best in the Klang Valley",
+     "url": "https://www.malaymail.com/news/eat-drink/2018/04/15/eat-this-mee-goreng-at-bangsars-saleem-stall/1620164"
+    }
+   ]
+  },
+  {
+   "name": "Apam Balik Nusantara",
+   "address": "14 Jalan Hamzah, Kampung Baru, 50300 Kuala Lumpur",
+   "area": "Kampung Baru",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2016/08/21/our-5-favourite-places-for-apam-balik-in-kl-pj/1187901",
+    "https://timeout.com/kuala-lumpur/restaurants-and-cafes/apam-balik-nusantara"
+   ],
+   "offerings": [
+    {
+     "item": "apam-balik",
+     "evidence": "Time Out lists this Kampung Baru apam balik stall on a dark lane; pancakes more cake-like than crispy",
+     "url": "https://timeout.com/kuala-lumpur/restaurants-and-cafes/apam-balik-nusantara"
+    }
+   ]
+  },
+  {
+   "name": "Ah Loh Apam Balik (Jalan Hang Lekir)",
+   "address": "Jalan Hang Lekir, in front of Koon Kee Wantan Mee, 50000 Kuala Lumpur",
+   "area": "Chinatown / Petaling Street",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://timeout.com/kuala-lumpur/restaurants/jalan-hang-lekir-stall"
+   ],
+   "offerings": [
+    {
+     "item": "apam-balik",
+     "evidence": "Time Out: apam balik stall in front of Koon Kee Wantan Mee, open daily 1pm-9pm",
+     "url": "https://timeout.com/kuala-lumpur/restaurants/jalan-hang-lekir-stall"
+    }
+   ]
+  },
+  {
+   "name": "Uncle Chiam's Pisang Goreng",
+   "address": "Opposite YMCA, 95 Jalan Padang Belia, Brickfields, 50470 Kuala Lumpur",
+   "area": "Brickfields",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [
+    "Over 40 years in Brickfields"
+   ],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/mr-chiams-pisang-goreng-stall",
+    "https://burpple.com/brickfields-pisang-goreng",
+    "https://www.freemalaysiatoday.com/category/2023/07/21/brickfields-go-to-pisang-goreng-spot-still-hot-40-years-on/"
+   ],
+   "offerings": [
+    {
+     "item": "pisang-goreng",
+     "evidence": "FMT (2023): 'Brickfields' go-to pisang goreng spot still hot 40 years on'",
+     "url": "https://www.freemalaysiatoday.com/category/2023/07/21/brickfields-go-to-pisang-goreng-spot-still-hot-40-years-on/"
+    }
+   ]
+  },
+  {
+   "name": "Bangsar Utama Goreng Pisang Stall",
+   "address": "Junction of Jalan Bangsar Utama 1 and Jalan Bangsar Utama 9, Bangsar, 59000 Kuala Lumpur",
+   "area": "Bangsar",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2023/06/12/snack-on-awesome-ubi-kayu-balls-and-goreng-pisang-from-this-bangsar-stall/73796"
+   ],
+   "offerings": [
+    {
+     "item": "pisang-goreng",
+     "evidence": "Malay Mail (2023): 'Snack on awesome ubi kayu balls and goreng pisang from this Bangsar stall'",
+     "url": "https://www.malaymail.com/news/eat-drink/2023/06/12/snack-on-awesome-ubi-kayu-balls-and-goreng-pisang-from-this-bangsar-stall/73796"
+    }
+   ]
+  },
+  {
+   "name": "Jalan Mayang Keropok Lekor Food Truck",
+   "address": "Jalan Mayang, 50450 Kuala Lumpur",
+   "area": "KLCC / Jalan Ampang",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/the-best-malaysian-snacks-in-kl",
+    "https://www.timeout.com/kuala-lumpur/restaurants/food-truck-at-jalan-mayang"
+   ],
+   "offerings": [
+    {
+     "item": "keropok-lekor",
+     "evidence": "Time Out: food truck where office workers buy keropok lekor at lunchtime, Mon-Fri 11am until sold out",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/food-truck-at-jalan-mayang"
+    }
+   ]
+  },
+  {
+   "name": "Leekor Leekor (Pavilion KL)",
+   "address": "Pavilion Kuala Lumpur, 168 Jalan Bukit Bintang, 55100 Kuala Lumpur",
+   "area": "Bukit Bintang",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.pavilion-kl.com/?p=746646"
+   ],
+   "offerings": [
+    {
+     "item": "keropok-lekor",
+     "evidence": "Pavilion KL directory: snack outlet focused on freshly fried keropok lekor served with dipping sauces",
+     "url": "https://www.pavilion-kl.com/?p=746646"
+    }
+   ]
+  },
+  {
+   "name": "Mat Teh Ikan Bakar",
+   "address": "10x Jalan Keramat, Kampung Datuk Keramat, 54000 Kuala Lumpur",
+   "area": "Kampung Datuk Keramat",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://kyspeaks.com/2014/02/17/ky-eats-mat-teh-ikan-bakar-at-dato-keramat/",
+    "https://fmtv5.freemalaysiatoday.com/category/leisure/2020/03/10/mat-teh-ikan-bakar-is-sizzling-for-grilled-seafood"
+   ],
+   "offerings": [
+    {
+     "item": "ikan-bakar",
+     "evidence": "FMT (2020): 'Mat Teh Ikan Bakar is sizzling for grilled seafood'",
+     "url": "https://fmtv5.freemalaysiatoday.com/category/leisure/2020/03/10/mat-teh-ikan-bakar-is-sizzling-for-grilled-seafood"
+    }
+   ]
+  },
+  {
+   "name": "Fatimah Corner (Lorong Ceylon)",
+   "address": "Lorong Ceylon, Bukit Ceylon, 50200 Kuala Lumpur",
+   "area": "Bukit Bintang / Bukit Ceylon",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2025/12/26/when-in-the-city-centre-drop-by-lorong-ceylons-fatimah-corner-for-perfectly-cooked-ikan-bakar-for-lunch/203243"
+   ],
+   "offerings": [
+    {
+     "item": "ikan-bakar",
+     "evidence": "Malay Mail (Dec 2025): 'drop by Lorong Ceylon's Fatimah Corner for perfectly cooked ikan bakar for lunch'",
+     "url": "https://www.malaymail.com/news/eat-drink/2025/12/26/when-in-the-city-centre-drop-by-lorong-ceylons-fatimah-corner-for-perfectly-cooked-ikan-bakar-for-lunch/203243"
+    }
+   ]
+  },
+  {
+   "name": "Limapulo: Baba Can Cook",
+   "address": "50 Jalan Doraisamy, 50300 Kuala Lumpur",
+   "area": "Chow Kit / Jalan TAR",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [
+    "Listed in the MICHELIN Guide Kuala Lumpur"
+   ],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/limapulo-baba-can-cook",
+    "https://guide.michelin.com/mo/en/kuala-lumpur-region/kuala-lumpur/restaurant/limapulo",
+    "https://says.com/my/seismik/makan/where-to-find-good-nyonya-food-in-kl-pj"
+   ],
+   "offerings": [
+    {
+     "item": "otak-otak",
+     "evidence": "Known for otak-otak with large chunks of fish",
+     "url": "https://says.com/my/seismik/makan/where-to-find-good-nyonya-food-in-kl-pj"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Yong Len",
+   "address": "2 Jalan Tun Mohd Fuad 1, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+   "area": "Taman Tun Dr Ismail",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://timeout.com/kuala-lumpur/restaurants/restoran-yong-len"
+   ],
+   "offerings": [
+    {
+     "item": "otak-otak",
+     "evidence": "Time Out listing for its otak-otak at this TTDI kopitiam",
+     "url": "https://timeout.com/kuala-lumpur/restaurants/restoran-yong-len"
+    }
+   ]
+  },
+  {
+   "name": "Asam Laksa Petaling Street",
+   "address": "63 Jalan Petaling, City Centre, 50000 Kuala Lumpur",
+   "area": "Chinatown / Petaling Street",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [
+    "Over 50 years on Petaling Street"
+   ],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants-and-cafes/asam-laksa-stall",
+    "https://trustedmalaysia.com/top-laksa-spots-kuala-lumpur",
+    "https://thesmartlocal.my/petaling-street-asam-laksa/amp"
+   ],
+   "offerings": [
+    {
+     "item": "penang-asam-laksa",
+     "evidence": "TheSmartLocal: 'This Asam Laksa Stall In Petaling Street Has Been Serving Patrons For Over 50 Years'",
+     "url": "https://thesmartlocal.my/petaling-street-asam-laksa/amp"
+    }
+   ]
+  },
+  {
+   "name": "Aik Prawn Mee & Asam Laksa",
+   "address": "57 Jalan Raja Chulan, Bukit Ceylon, 50200 Kuala Lumpur",
+   "area": "Bukit Bintang / Bukit Ceylon",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://newswav.com/article/the-best-asam-laksa-in-kl-and-selangor-to-slurp-and-savour-A2510_nbdPGZ"
+   ],
+   "offerings": [
+    {
+     "item": "penang-asam-laksa",
+     "evidence": "Newswav round-up of the best asam laksa in KL and Selangor lists Aik Prawn Mee & Asam Laksa",
+     "url": "https://newswav.com/article/the-best-asam-laksa-in-kl-and-selangor-to-slurp-and-savour-A2510_nbdPGZ"
+    },
+    {
+     "item": "penang-hokkien-mee",
+     "evidence": "Shop name and listing: prawn mee (Penang-style Hokkien mee) alongside asam laksa",
+     "url": "https://newswav.com/article/the-best-asam-laksa-in-kl-and-selangor-to-slurp-and-savour-A2510_nbdPGZ"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Red Leaf (Penang Prawn Mee Stall)",
+   "address": "Ground Floor, 61 & 63 Jalan Loke Yew, 55200 Kuala Lumpur",
+   "area": "Pudu",
+   "venueType": "market-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2017/11/05/seek-out-this-hidden-prawn-mee-stall-in-pudu/1502351"
+   ],
+   "offerings": [
+    {
+     "item": "penang-hokkien-mee",
+     "evidence": "Malay Mail (2017): 'Seek out this hidden prawn mee stall in Pudu' - Penang-style prawn mee from the same spot for about 30 years",
+     "url": "https://www.malaymail.com/news/eat-drink/2017/11/05/seek-out-this-hidden-prawn-mee-stall-in-pudu/1502351"
+    }
+   ]
+  },
+  {
+   "name": "Soon Lee Prawn Mee",
+   "address": "34 Jalan Batu Ambar, Taman Kok Lian, 51200 Kuala Lumpur",
+   "area": "Jalan Ipoh / Segambut",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://sethlui.com/soon-lee-prawn-mee-malaysia/",
+    "https://thestar.com.my/food/food-news/2023/07/25/noodles-with-smokey-char"
+   ],
+   "offerings": [
+    {
+     "item": "penang-hokkien-mee",
+     "evidence": "The Star: prawn noodles whose broth is cooked with fresh prawn shells and pork bones for hours, among the best the writer has had; Seth Lui: 'We tried the highest-rated prawn noodles in KL'",
+     "url": "https://thestar.com.my/food/food-news/2023/07/25/noodles-with-smokey-char"
+    },
+    {
+     "item": "char-kway-teow",
+     "evidence": "The Star reviewer recommends its char kway teow (RM9) as good value",
+     "url": "https://thestar.com.my/food/food-news/2023/07/25/noodles-with-smokey-char"
+    }
+   ]
+  },
+  {
+   "name": "Setapak Breakfast Asam Laksa etc Inside House",
+   "address": "27 Jalan 6C/6, Taman Setapak Indah, 53300 Kuala Lumpur",
+   "area": "Setapak",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://malaymail.com/news/eat-drink/2026/02/15/one-of-kls-best-spots-for-asam-laksa-and-other-penang-specialities-is-hidden-inside-this-setapak-home/209249"
+   ],
+   "offerings": [
+    {
+     "item": "penang-asam-laksa",
+     "evidence": "Malay Mail (Feb 2026): 'One of KL's best spots for asam laksa and other Penang specialities is hidden inside this Setapak home', run by a Penang native",
+     "url": "https://malaymail.com/news/eat-drink/2026/02/15/one-of-kls-best-spots-for-asam-laksa-and-other-penang-specialities-is-hidden-inside-this-setapak-home/209249"
+    }
+   ]
+  },
+  {
+   "name": "So Good Kolo Mee",
+   "address": "1 Jalan Koop Cuepacs 4A, Taman Cheras Pertama, Cheras, 56100 Kuala Lumpur",
+   "area": "Cheras",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2026/10/12/so-good-kolo-mee-in-taman-cheras-pertama-woos-us-with-kolo-mee-kueh-chap-and-laksa-that-will-banish-any-sarawakians-homesickness/238726"
+   ],
+   "offerings": [
+    {
+     "item": "kolo-mee",
+     "evidence": "Malay Mail (Oct 2026): 'So Good Kolo Mee in Taman Cheras Pertama woos us with kolo mee, kueh chap and laksa'",
+     "url": "https://www.malaymail.com/news/eat-drink/2026/10/12/so-good-kolo-mee-in-taman-cheras-pertama-woos-us-with-kolo-mee-kueh-chap-and-laksa-that-will-banish-any-sarawakians-homesickness/238726"
+    },
+    {
+     "item": "sarawak-laksa",
+     "evidence": "Same review: its laksa 'will banish any Sarawakian's homesickness'",
+     "url": "https://www.malaymail.com/news/eat-drink/2026/10/12/so-good-kolo-mee-in-taman-cheras-pertama-woos-us-with-kolo-mee-kueh-chap-and-laksa-that-will-banish-any-sarawakians-homesickness/238726"
+    }
+   ]
+  },
+  {
+   "name": "Lin Li Xiang (Cheras Business Centre)",
+   "address": "20-1-3, Block C, Jalan 2/101C, Batu 5 Jalan Cheras, Cheras Business Centre, 56100 Kuala Lumpur",
+   "area": "Cheras",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://says.com/my/makan/where-to-find-east-malaysian-food-in-klang-valley"
+   ],
+   "offerings": [
+    {
+     "item": "kolo-mee",
+     "evidence": "East Malaysian food round-up: serves kolo mee, Sarawak laksa, tomato mee, Foo Chow fried noodles and three-layer tea",
+     "url": "https://says.com/my/makan/where-to-find-east-malaysian-food-in-klang-valley"
+    },
+    {
+     "item": "sarawak-laksa",
+     "evidence": "Same round-up lists Sarawak laksa",
+     "url": "https://says.com/my/makan/where-to-find-east-malaysian-food-in-klang-valley"
+    },
+    {
+     "item": "teh-c-peng-special",
+     "evidence": "Same round-up lists Sarawak-style three-layer tea",
+     "url": "https://says.com/my/makan/where-to-find-east-malaysian-food-in-klang-valley"
+    }
+   ]
+  },
+  {
+   "name": "Yeong's Curry Puff Stall",
+   "address": "Alleyway off Jalan Tun HS Lee and Jalan Hang Lekiu (near SEGi KL campus), 50050 Kuala Lumpur",
+   "area": "Masjid Jamek / City Centre",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://timeout.com/kuala-lumpur/restaurants/yeongs-curry-puff-stall"
+   ],
+   "offerings": [
+    {
+     "item": "curry-puff",
+     "evidence": "Time Out: curry puffs with a good filling-to-pastry ratio; stall in the second alleyway near the SEGi KL campus",
+     "url": "https://timeout.com/kuala-lumpur/restaurants/yeongs-curry-puff-stall"
+    }
+   ]
+  },
+  {
+   "name": "Cute Cute Angku",
+   "address": "No. 101, Block P/F, Lorong Kaskas, Taman Cheras, 56100 Kuala Lumpur",
+   "area": "Cheras",
+   "venueType": "street-stall",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/amp/news/eat/drink/2017/04/09/get-your-kuih-angku-fix-at-cute-cute-angku/1351107"
+   ],
+   "offerings": [
+    {
+     "item": "onde-onde",
+     "evidence": "Malay Mail (2017): kuih stall selling onde-onde at RM1 for three pieces alongside its angku",
+     "url": "https://www.malaymail.com/amp/news/eat/drink/2017/04/09/get-your-kuih-angku-fix-at-cute-cute-angku/1351107"
+    }
+   ]
+  },
+  {
+   "name": "Wannah's TTDI",
+   "address": "Lot 1, BAKTI TTDI, behind At-Taqwa Mosque, 3849 Lorong Datuk Sulaiman, Taman Tun Dr Ismail, 60000 Kuala Lumpur",
+   "area": "Taman Tun Dr Ismail",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2022/01/17/phase-four-takeaway-get-delicious-laksa-johor-and-wholesome-soto-ayam-at-ta/2035584"
+   ],
+   "offerings": [
+    {
+     "item": "laksa-johor",
+     "evidence": "Malay Mail (2022): 'Get delicious laksa Johor and wholesome soto ayam at Taman Tun Dr Ismail's Wannah's'",
+     "url": "https://www.malaymail.com/news/eat-drink/2022/01/17/phase-four-takeaway-get-delicious-laksa-johor-and-wholesome-soto-ayam-at-ta/2035584"
+    }
+   ]
+  },
+  {
+   "name": "Kecur",
+   "address": "64 Jalan Setiakasih, Bukit Damansara, 50490 Kuala Lumpur",
+   "area": "Bukit Damansara",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://thesmartlocal.com/malaysia/kecur-kl",
+    "https://www.freemalaysiatoday.com/category/2022/06/11/lontong-darat-and-laksa-johor-at-this-bukit-damansara-bungalow"
+   ],
+   "offerings": [
+    {
+     "item": "laksa-johor",
+     "evidence": "FMT (2022): 'Lontong darat and laksa Johor at this Bukit Damansara bungalow'",
+     "url": "https://www.freemalaysiatoday.com/category/2022/06/11/lontong-darat-and-laksa-johor-at-this-bukit-damansara-bungalow"
+    }
+   ]
+  },
+  {
+   "name": "Katie's Stove",
+   "address": "Unit G-1, 241B Hyde @ Hock Choon, Lorong Nibong, off Jalan Ampang, 50450 Kuala Lumpur",
+   "area": "KLCC / Jalan Ampang",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.timeout.com/kuala-lumpur/restaurants/katies-stove"
+   ],
+   "offerings": [
+    {
+     "item": "laksa-johor",
+     "evidence": "Time Out: serves Johor laksa made with ikan parang",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/katies-stove"
+    }
+   ]
+  },
+  {
+   "name": "Lado Podeh",
+   "address": "Lot A-01-02 & A-01-03, Aurora Place, Persiaran Jalil 1, Bukit Jalil, 57000 Kuala Lumpur",
+   "area": "Bukit Jalil",
+   "venueType": "restaurant",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2024/03/10/find-an-outstanding-daging-salai-masak-lemak-and-more-nogori-classics-at-bukit-jalils-lado-podeh/122558"
+   ],
+   "offerings": [
+    {
+     "item": "masak-lemak-cili-api",
+     "evidence": "Malay Mail (2024): Malay restaurant emphasising Negeri Sembilan classics 'like masak lemak cili api and daging salai'",
+     "url": "https://www.malaymail.com/news/eat-drink/2024/03/10/find-an-outstanding-daging-salai-masak-lemak-and-more-nogori-classics-at-bukit-jalils-lado-podeh/122558"
+    }
+   ]
+  },
+  {
+   "name": "Rosli Mee Rebus",
+   "address": "Medan Selera, Pusat Perdagangan Lorong Bunus, off Jalan Masjid India, 50100 Kuala Lumpur",
+   "area": "Masjid India",
+   "venueType": "food-court",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.thestar.com.my/news/community/2009/04/30/tasty-mee-rebus-served-at-stall-near-masjid-india",
+    "https://www.bangsarbabe.com/2012/01/rosli-mee-rebus-masjid-india.html",
+    "https://www.timeout.com/kuala-lumpur/restaurants/rosli-mee-rebus"
+   ],
+   "offerings": [
+    {
+     "item": "mee-rebus",
+     "evidence": "Time Out lists Rosli Mee Rebus at the Lorong Bunus food court off Jalan Masjid India; The Star: 'Tasty mee rebus served at stall near Masjid India'",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/rosli-mee-rebus"
+    }
+   ]
+  },
+  {
+   "name": "Restoran San Hong Hong Chicken Rice Shop",
+   "address": "3-56A, Jalan Desa 2/1, Desa Aman Puri, Kepong, 52100 Kuala Lumpur",
+   "area": "Kepong",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2024/04/11/for-satisfying-ipoh-style-poached-chicken-and-bean-sprouts-head-over-to-restoran-san-hong-hong-chicken-rice-shop-in-desa-aman-puri/128334"
+   ],
+   "offerings": [
+    {
+     "item": "ipoh-bean-sprout-chicken",
+     "evidence": "Malay Mail (2024): 'For satisfying Ipoh-style poached chicken and bean sprouts, head over to Restoran San Hong Hong Chicken Rice Shop in Desa Aman Puri'",
+     "url": "https://www.malaymail.com/news/eat-drink/2024/04/11/for-satisfying-ipoh-style-poached-chicken-and-bean-sprouts-head-over-to-restoran-san-hong-hong-chicken-rice-shop-in-desa-aman-puri/128334"
+    }
+   ]
+  },
+  {
+   "name": "Restoran Ipoh Delicious",
+   "address": "270-G, Ground Floor, Wisma Mutiara Genting, Jalan Genting Kelang, Taman Ayer Panas, Setapak, 53200 Kuala Lumpur",
+   "area": "Setapak",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2025/07/13/for-a-faithful-taste-of-ipoh-kai-si-hor-fun-poached-chicken-and-bean-sprouts-head-to-restoran-ipoh-delicious-in-setapak/183757"
+   ],
+   "offerings": [
+    {
+     "item": "ipoh-bean-sprout-chicken",
+     "evidence": "Malay Mail (2025): 'For a faithful taste of Ipoh kai si hor fun, poached chicken and bean sprouts, head to Restoran Ipoh Delicious in Setapak'; bean sprouts RM7",
+     "url": "https://www.malaymail.com/news/eat-drink/2025/07/13/for-a-faithful-taste-of-ipoh-kai-si-hor-fun-poached-chicken-and-bean-sprouts-head-to-restoran-ipoh-delicious-in-setapak/183757"
+    },
+    {
+     "item": "kai-si-hor-fun",
+     "evidence": "Same Malay Mail review covers its Ipoh kai si hor fun",
+     "url": "https://www.malaymail.com/news/eat-drink/2025/07/13/for-a-faithful-taste-of-ipoh-kai-si-hor-fun-poached-chicken-and-bean-sprouts-head-to-restoran-ipoh-delicious-in-setapak/183757"
+    }
+   ]
+  },
+  {
+   "name": "Hussain Pasembur King (KL outlet)",
+   "address": "No 11, Ground Floor, Jalan Dwitasik, Cheras, 56000 Kuala Lumpur",
+   "area": "Cheras",
+   "venueType": "cafe-dessert",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://klfoodie.com/hussain-pasembur-king-penang-outlet-kl",
+    "https://sethlui.com/hussain-pasembur-king-kl-malaysia-dec-2023/"
+   ],
+   "offerings": [
+    {
+     "item": "pasembur",
+     "evidence": "Seth Lui: Penang's famous Indian rojak (pasembur) stall opens its first KL cafe-concept outlet in Cheras",
+     "url": "https://sethlui.com/hussain-pasembur-king-kl-malaysia-dec-2023/"
+    }
+   ]
+  },
+  {
+   "name": "Satay Station (Kampung Pandan)",
+   "address": "55 Jalan Pandan Kemajuan A, Kampung Pandan Dalam, 55100 Kuala Lumpur",
+   "area": "Kampung Pandan",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://foodadvisor.my/best-satay-kuala-lumpur"
+   ],
+   "offerings": [
+    {
+     "item": "satay",
+     "evidence": "Listed in Food Advisor's 'Best Satays in KL'",
+     "url": "https://foodadvisor.my/best-satay-kuala-lumpur"
+    }
+   ]
+  },
+  {
+   "name": "Nasi Kandar Mohd Yaseen",
+   "address": "351 Jalan Tuanku Abdul Rahman, 50100 Kuala Lumpur",
+   "area": "Chow Kit / Jalan TAR",
+   "venueType": "eatery",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://www.malaymail.com/news/eat-drink/2026/08/13/nasi-kandar-ibramsha-to-move-back-to-jalan-tuanku-abdul-rahman-kuala-lumpur-on-september-2/231264",
+    "https://www.timeout.com/kuala-lumpur/restaurants/mohd-yaseen-nasi-kandar-pulau-pinang"
+   ],
+   "offerings": [
+    {
+     "item": "nasi-kandar",
+     "evidence": "Time Out lists Mohd Yaseen Nasi Kandar Pulau Pinang; Malay Mail (2026) places it at No. 351 Jalan TAR, neighbour to Ibramsha and Kudu",
+     "url": "https://www.timeout.com/kuala-lumpur/restaurants/mohd-yaseen-nasi-kandar-pulau-pinang"
+    }
+   ]
+  },
+  {
+   "name": "Lobby Lounge, Shangri-La Kuala Lumpur",
+   "address": "Shangri-La Kuala Lumpur, 11 Jalan Sultan Ismail, 50250 Kuala Lumpur",
+   "area": "KLCC",
+   "venueType": "bar",
+   "halal": null,
+   "highlights": [],
+   "sources": [
+    "https://sitecore-cd.shangri-la.com/-/media/Shangri-La/kualalumpur_shangrila/dining/bars-lounges/lobby-lounge/20250707_SLKLHERITAGEMENULL.pdf"
+   ],
+   "offerings": [
+    {
+     "item": "milo-dinosaur",
+     "evidence": "Hotel's heritage menu (July 2025) lists Milo Dinosaur - 'Iced Milo, with extra powder on top'",
+     "url": "https://sitecore-cd.shangri-la.com/-/media/Shangri-La/kualalumpur_shangrila/dining/bars-lounges/lobby-lounge/20250707_SLKLHERITAGEMENULL.pdf"
+    },
+    {
+     "item": "sirap-bandung",
+     "evidence": "Same heritage menu lists Sirap Bandung",
+     "url": "https://sitecore-cd.shangri-la.com/-/media/Shangri-La/kualalumpur_shangrila/dining/bars-lounges/lobby-lounge/20250707_SLKLHERITAGEMENULL.pdf"
+    }
+   ]
+  }
+ ]
+}

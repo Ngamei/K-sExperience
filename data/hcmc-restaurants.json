@@ -41832,6 +41832,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=C%E1%BB%99ng%20C%C3%A0%20Ph%C3%AA%2C%2026%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
       "deliveryLinks": [],
       "sources": [
         {
@@ -41850,8 +41851,7 @@
           "accessed": "2026-11-27"
         }
       ],
-      "lastVerified": "2026-11-27",
-      "venueType": "cafe-dessert"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "okkio-caffe-le-loi",
@@ -41865,6 +41865,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Okkio%20Caffe%2C%20122%20L%C3%AA%20L%E1%BB%A3i%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
       "deliveryLinks": [],
       "sources": [
         {
@@ -41883,8 +41884,7 @@
           "accessed": "2026-11-27"
         }
       ],
-      "lastVerified": "2026-11-27",
-      "venueType": "cafe-dessert"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "goc-ha-noi-nguyen-van-thu",
@@ -41898,6 +41898,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=G%C3%B3c%20H%C3%A0%20N%E1%BB%99i%2C%20102%20Nguy%E1%BB%85n%20V%C4%83n%20Th%E1%BB%A7%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
       "deliveryLinks": [],
       "sources": [
         {
@@ -41916,8 +41917,7 @@
           "accessed": "2026-11-27"
         }
       ],
-      "lastVerified": "2026-11-27",
-      "venueType": "cafe-dessert"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "tra-viet-hai-trieu",
@@ -41931,6 +41931,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tr%C3%A0%20Vi%E1%BB%87t%20%E2%80%94%20Tea%20Experience%20%26%20Boutique%2C%2019%20H%E1%BA%A3i%20Tri%E1%BB%81u%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
       "deliveryLinks": [],
       "sources": [
         {
@@ -41944,8 +41945,7 @@
           "accessed": "2026-11-27"
         }
       ],
-      "lastVerified": "2026-11-27",
-      "venueType": "cafe-dessert"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "ong-chu-cuoi-hem-cong-quynh",
@@ -41959,6 +41959,12 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/g7jBZwhJoZGJh3148",
+      "closure": {
+        "status": "permanently-closed",
+        "reportedOn": "2026-11-28",
+        "source": "Google Maps listing shows \"Permanently closed\" (https://maps.app.goo.gl/g7jBZwhJoZGJh3148); checked by the PO's operator"
+      },
+      "venueType": "cafe-dessert",
       "deliveryLinks": [],
       "sources": [
         {
@@ -41972,13 +41978,7 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "closure": {
-        "status": "permanently-closed",
-        "reportedOn": "2026-11-28",
-        "source": "Google Maps listing shows \"Permanently closed\" (https://maps.app.goo.gl/g7jBZwhJoZGJh3148); checked by the PO's operator"
-      },
-      "venueType": "cafe-dessert"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "runam-bistro-dong-khoi",
@@ -41992,6 +41992,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Runam%20Bistro%2C%202-4-6%20%C4%90%E1%BB%93ng%20Kh%E1%BB%9Fi%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "cafe-dessert",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42010,8 +42011,7 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "cafe-dessert"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-brewing-pasteur",
@@ -42025,6 +42025,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pasteur%20Street%20Brewing%20Company%2C%20144%20Pasteur%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42048,8 +42049,7 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-27",
-      "venueType": "bar"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "east-west-brewing-ly-tu-trong",
@@ -42063,6 +42063,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=East%20West%20Brewing%20Co.%2C%20181-185%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42091,8 +42092,7 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "bia-saigon-73-bui-vien",
@@ -42106,6 +42106,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bia%20Saigon%2073%2C%2073%20B%C3%B9i%20Vi%E1%BB%87n%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42119,14 +42120,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-dong-khoi-8-ngo-duc-ke",
       "name": "Pasteur Street Craft Beer – Đồng Khởi",
       "isSample": false,
-      "address": "8 Ngô Đức Kế, Grand Hotel",
+      "address": "8 Ngô Đức Kế, Grand Hotel, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Sài Gòn",
       "coordinates": [
         106.705743,
@@ -42134,6 +42134,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/Y7SkK2Gd6DjCrni17",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42147,14 +42148,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-ly-tu-trong-110-112-ly-tu-trong",
       "name": "Pasteur Street Craft Beer – Lý Tự Trọng",
       "isSample": false,
-      "address": "110-112 Lý Tự Trọng",
+      "address": "110-112 Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Bến Thành",
       "coordinates": [
         106.697119,
@@ -42162,6 +42162,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pasteur%20Street%20Craft%20Beer%20%E2%80%93%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20110-112%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42175,14 +42176,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-le-thanh-ton-26a-le-thanh-ton",
       "name": "Pasteur Street Craft Beer – Lê Thánh Tôn",
       "isSample": false,
-      "address": "26A Lê Thánh Tôn",
+      "address": "26A Lê Thánh Tôn, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Sài Gòn",
       "coordinates": [
         106.702357,
@@ -42190,6 +42190,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/BxJdieHryyBCfbsP6",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42203,14 +42204,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-ngo-thoi-nhiem-23a-ngo-thoi-nhiem",
       "name": "Pasteur Street Craft Beer – Ngô Thời Nhiệm",
       "isSample": false,
-      "address": "23A Ngô Thời Nhiệm",
+      "address": "23A Ngô Thời Nhiệm, Quận 3, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Xuân Hòa",
       "coordinates": [
         106.690109,
@@ -42218,6 +42218,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/y4FDKxNXGhNdikjN9",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42231,14 +42232,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-thao-dien-120-xuan-thuy",
       "name": "Pasteur Street Craft Beer – Thảo Điền",
       "isSample": false,
-      "address": "120 Xuân Thủy",
+      "address": "120 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",
       "neighbourhood": "Phường An Khánh",
       "coordinates": [
         106.734706,
@@ -42246,6 +42246,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/x17iheT11Z5XzsyK6",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42259,14 +42260,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-metropole-20-nguyen-thien-thanh",
       "name": "Pasteur Street Craft Beer – Metropole",
       "isSample": false,
-      "address": "20 Nguyễn Thiện Thành, C1.09, Galleria Metropole",
+      "address": "20 Nguyễn Thiện Thành, C1.09, Galleria Metropole, Thủ Thiêm, TP. Hồ Chí Minh",
       "neighbourhood": "Phường An Khánh",
       "coordinates": [
         106.712037,
@@ -42274,6 +42274,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/DwLQyYPu54tro12QA",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42287,14 +42288,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-sala-74-nguyen-co-thach",
       "name": "Pasteur Street Craft Beer – Sala",
       "isSample": false,
-      "address": "74 Nguyễn Cơ Thạch, Sarimi",
+      "address": "74 Nguyễn Cơ Thạch, Sarimi, Thủ Thiêm, TP. Hồ Chí Minh",
       "neighbourhood": "Phường An Khánh",
       "coordinates": [
         106.724472,
@@ -42302,6 +42302,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pasteur%20Street%20Craft%20Beer%20%E2%80%93%20Sala%2C%2074%20Nguy%E1%BB%85n%20C%C6%A1%20Th%E1%BA%A1ch%2C%20Sarimi%2C%20Th%E1%BB%A7%20Thi%C3%AAm%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42315,14 +42316,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-nguyen-duc-canh-123-nguyen-duc-canh",
       "name": "Pasteur Street Craft Beer – Nguyễn Đức Cảnh",
       "isSample": false,
-      "address": "123 Nguyễn Đức Cảnh",
+      "address": "123 Nguyễn Đức Cảnh, Quận 7, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Tân Hưng",
       "coordinates": [
         106.709985,
@@ -42330,6 +42330,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/ySdZJiafabJgDDxf9",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42343,14 +42344,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "heart-of-darkness-31d-ly-tu-trong",
       "name": "Heart of Darkness",
       "isSample": false,
-      "address": "31D Lý Tự Trọng",
+      "address": "31D Lý Tự Trọng, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Sài Gòn",
       "coordinates": [
         106.7029,
@@ -42358,6 +42358,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heart%20of%20Darkness%2C%2031D%20L%C3%BD%20T%E1%BB%B1%20Tr%E1%BB%8Dng%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42376,14 +42377,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "7-bridges-dong-du-38-dong-du",
       "name": "7 Bridges – Đông Du",
       "isSample": false,
-      "address": "38 Đông Du",
+      "address": "38 Đông Du, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Sài Gòn",
       "coordinates": [
         106.704516,
@@ -42391,6 +42391,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/wqzjtbRwawXCq8c6A",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42409,14 +42410,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "7-bridges-little-japan-15b-12-le-thanh-ton",
       "name": "7 Bridges – Little Japan",
       "isSample": false,
-      "address": "15B/12 Lê Thánh Tôn",
+      "address": "15B/12 Lê Thánh Tôn, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Bến Thành",
       "coordinates": [
         106.699295,
@@ -42424,6 +42424,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/r2Rd9mdDCnXSVwEo7",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42442,14 +42443,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "biacraft-thao-dien-90-xuan-thuy",
       "name": "BiaCraft – Thảo Điền",
       "isSample": false,
-      "address": "90 Xuân Thủy",
+      "address": "90 Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",
       "neighbourhood": "Phường An Khánh",
       "coordinates": [
         106.734531,
@@ -42457,6 +42457,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=BiaCraft%20%E2%80%93%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%2090%20Xu%C3%A2n%20Th%E1%BB%A7y%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42475,14 +42476,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "biacraft-le-ngo-cat-1-le-ngo-cat",
       "name": "BiaCraft – Lê Ngô Cát",
       "isSample": false,
-      "address": "1 Lê Ngô Cát",
+      "address": "1 Lê Ngô Cát, Quận 3, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Xuân Hòa",
       "coordinates": [
         106.685587,
@@ -42490,6 +42490,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://maps.app.goo.gl/6LnHe71pub3hdDzFA",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42508,14 +42509,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "belgo-159a-nguyen-van-thu",
       "name": "Belgo",
       "isSample": false,
-      "address": "159A Nguyễn Văn Thủ",
+      "address": "159A Nguyễn Văn Thủ, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Tân Định",
       "coordinates": [
         106.697965,
@@ -42523,6 +42523,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Belgo%2C%20159A%20Nguy%E1%BB%85n%20V%C4%83n%20Th%E1%BB%A7%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42541,14 +42542,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "tiem-bia-ga-bui-vien-40-bui-vien",
       "name": "Tiệm Bia Gà – Bùi Viện",
       "isSample": false,
-      "address": "40 Bùi Viện",
+      "address": "40 Bùi Viện, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Bến Thành",
       "coordinates": [
         106.694505,
@@ -42556,6 +42556,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://maps.app.goo.gl/DrQM4wk8wBu16NRN9",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42574,14 +42575,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "tiem-bia-ga-thao-dien-26b-xuan-thuy",
       "name": "Tiệm Bia Gà – Thảo Điền",
       "isSample": false,
-      "address": "26B Xuân Thủy",
+      "address": "26B Xuân Thủy, Thảo Điền, TP. Hồ Chí Minh",
       "neighbourhood": "Phường An Khánh",
       "coordinates": [
         106.734706,
@@ -42589,6 +42589,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/3E1MpvHKnnCEEKhr7",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42607,14 +42608,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "tiem-bia-ga-khanh-hoi-92-khanh-hoi",
       "name": "Tiệm Bia Gà – Khánh Hội",
       "isSample": false,
-      "address": "92 Khánh Hội",
+      "address": "92 Khánh Hội, Quận 4, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Khánh Hội",
       "coordinates": [
         106.700783,
@@ -42622,6 +42622,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/jafKQnFucwL2ZMBg7",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42640,14 +42641,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "tiem-bia-ga-dong-nai-29-dong-nai",
       "name": "Tiệm Bia Gà – Đồng Nai",
       "isSample": false,
-      "address": "29 Đồng Nai",
+      "address": "29 Đồng Nai, Quận 10, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Hòa Hưng",
       "coordinates": [
         106.663588,
@@ -42655,6 +42655,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/GKzj5JQZQz34zTzj6",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42673,14 +42674,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "tiem-bia-ga-pham-viet-chanh-38-pham-viet-chanh",
       "name": "Tiệm Bia Gà – Phạm Viết Chánh",
       "isSample": false,
-      "address": "38 Phạm Viết Chánh",
+      "address": "38 Phạm Viết Chánh, Bình Thạnh, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Thạnh Mỹ Tây",
       "coordinates": [
         106.710264,
@@ -42688,6 +42688,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://maps.app.goo.gl/JS8DgcYweAhJyuct5",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42706,14 +42707,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "belgica-brewpub-198a-nguyen-van-huong",
       "name": "Belgica Brewpub",
       "isSample": false,
-      "address": "198A Nguyễn Văn Hưởng",
+      "address": "198A Nguyễn Văn Hưởng, Thảo Điền, TP. Hồ Chí Minh",
       "neighbourhood": "Phường An Khánh",
       "coordinates": [
         106.725718,
@@ -42721,6 +42721,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Belgica%20Brewpub%2C%20198A%20Nguy%E1%BB%85n%20V%C4%83n%20H%C6%B0%E1%BB%9Fng%2C%20Th%E1%BA%A3o%20%C4%90i%E1%BB%81n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42734,14 +42735,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "steersman-brewery-84-pham-viet-chanh",
       "name": "Steersman Brewery",
       "isSample": false,
-      "address": "84 Phạm Viết Chánh",
+      "address": "84 Phạm Viết Chánh, Bình Thạnh, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Thạnh Mỹ Tây",
       "coordinates": [
         106.710659,
@@ -42749,6 +42749,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Steersman%20Brewery%2C%2084%20Ph%E1%BA%A1m%20Vi%E1%BA%BFt%20Ch%C3%A1nh%2C%20B%C3%ACnh%20Th%E1%BA%A1nh%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42762,14 +42763,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "malt-saigon-46-48-mac-thi-buoi",
       "name": "Malt Saigon",
       "isSample": false,
-      "address": "46-48 Mạc Thị Bưởi",
+      "address": "46-48 Mạc Thị Bưởi, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Sài Gòn",
       "coordinates": [
         106.704821,
@@ -42777,6 +42777,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Malt%20Saigon%2C%2046-48%20M%E1%BA%A1c%20Th%E1%BB%8B%20B%C6%B0%E1%BB%9Fi%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42790,14 +42791,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "mighty-moon-27-ly-van-phuc",
       "name": "Mighty Moon",
       "isSample": false,
-      "address": "27 Lý Văn Phức",
+      "address": "27 Lý Văn Phức, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Tân Định",
       "coordinates": [
         106.693915,
@@ -42805,6 +42805,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mighty%20Moon%2C%2027%20L%C3%BD%20V%C4%83n%20Ph%E1%BB%A9c%2C%20Qu%E1%BA%ADn%201%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42818,14 +42819,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "reham-saigon-taproom-165-37-nguyen-thai-binh",
       "name": "Reham Saigon Taproom",
       "isSample": false,
-      "address": "165/37 Nguyễn Thái Bình",
+      "address": "165/37 Nguyễn Thái Bình, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "Phường Bến Thành",
       "coordinates": [
         106.700455,
@@ -42833,6 +42833,7 @@
       ],
       "coordinatePrecision": "street",
       "googleMapsUrl": "https://maps.app.goo.gl/T1DXAS32GeAqLbA9A",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42846,14 +42847,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-bui-vien-212-de-tham",
       "name": "Pasteur Street Craft Beer – Bùi Viện",
       "isSample": false,
-      "address": "212 Đề Thám",
+      "address": "212 Đề Thám, Quận 1, TP. Hồ Chí Minh",
       "neighbourhood": "TP. Hồ Chí Minh",
       "coordinates": [
         106.6940607,
@@ -42861,6 +42861,7 @@
       ],
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://maps.app.goo.gl/oJASeKorKncWcP4L8",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42879,14 +42880,13 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     },
     {
       "id": "pasteur-street-craft-beer-phu-my-hung-cr5-01",
       "name": "Pasteur Street Craft Beer – Phú Mỹ Hưng",
       "isSample": false,
-      "address": "CR5-01, Crescent Residence 5, 8 Trần Văn Trà",
+      "address": "CR5-01, Crescent Residence 5, 8 Trần Văn Trà, Quận 7, TP. Hồ Chí Minh",
       "neighbourhood": "TP. Hồ Chí Minh",
       "coordinates": [
         106.7208204,
@@ -42894,6 +42894,7 @@
       ],
       "coordinatePrecision": "building",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pasteur%20Street%20Craft%20Beer%20%E2%80%93%20Ph%C3%BA%20M%E1%BB%B9%20H%C6%B0ng%2C%20CR5-01%2C%20Crescent%20Residence%205%2C%208%20Tr%E1%BA%A7n%20V%C4%83n%20Tr%C3%A0%2C%20Qu%E1%BA%ADn%207%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "bar",
       "deliveryLinks": [],
       "sources": [
         {
@@ -42912,8 +42913,7 @@
           "accessed": "2026-11-28"
         }
       ],
-      "lastVerified": "2026-11-28",
-      "venueType": "bar"
+      "lastVerified": "2026-11-28"
     }
   ]
 }
