@@ -27,14 +27,15 @@ const precision = (p: string) => [...est.values()].filter((e) => (e.coordinatePr
 const checks: [string, string, number][] = [
   ["dishes", "select count(*) from dishes where id <> all(array['kex-unknown-spice','sec-x'])", dishes.length],
   ["dishes with unknown spice stored as NULL (0009)", "select count(*) from dishes where spice_level is null and id <> 'kex-unknown-spice'", dishes.filter((d) => d.spiceLevel === undefined).length],
-  ["establishments (restaurants table)", "select count(*) from restaurants where id not in ('test-cafe')", est.size],
-  ["establishment ↔ experience tags", "select count(*) from establishment_experiences where establishment_id not in ('test-cafe','pho-hoa-pasteur') or experience_id = 'food'", [...tags].filter((t) => !t.startsWith("pho-hoa-pasteur@") || t.endsWith("@food")).length],
+  ["establishments (restaurants table)", "select count(*) from restaurants where id not in ('test-cafe') and not is_sample", est.size],
+  ["establishment ↔ experience tags", "select count(*) from establishment_experiences where (establishment_id not in ('test-cafe','pho-hoa-pasteur') or experience_id = 'food') and establishment_id not like 'sample-%'", [...tags].filter((t) => !t.startsWith("pho-hoa-pasteur@") || t.endsWith("@food")).length],
   ["food links", "select count(*) from dish_restaurant_links", links.length],
   ["module items", "select count(*) from experience_items where id not like 'test-%' and id not like 'sec-%'", items],
   ["module offerings", "select count(*) from offerings where item_id not like 'test-%'", offerings],
-  ["street-precision pins (0010)", "select count(*) from restaurants where coordinate_precision = 'street'", precision("street")],
+  ["street-precision pins (0010)", "select count(*) from restaurants where coordinate_precision = 'street' and not is_sample", precision("street")],
   ["building-precision pins (0010)", "select count(*) from restaurants where coordinate_precision = 'building' and id <> 'test-cafe'", precision("building")],
-  ["no sample establishments in the database", "select count(*) from restaurants where is_sample", 0],
+  ["no sample establishments in the database except the D187 partner test businesses", "select count(*) from restaurants where is_sample and id not like 'sample-%'", 0],
+  ["D187 partner test businesses: 8, all labelled [SAMPLE]", "select count(*) from restaurants where is_sample and id like 'sample-%' and name like '[SAMPLE]%'", 8],
   ["venue photos (0015)", "select count(*) from venue_photos", read("data/venue-photos.json").photos.length],
 ];
 console.log("-- seed parity (read-only)");

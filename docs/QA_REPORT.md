@@ -1,5 +1,14 @@
 # QA report
 
+## K's test businesses — D187 (2026-12-03, branch `claude/partner-test-businesses`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` | ✅ ALL DB TESTS PASSED; 6 new `X:` checks (8 labelled samples; anon reads none; request route refuses samples; staff invite; the tester reads only their own sample after accepting; another user reads none) + parity (real establishments only; 8 test businesses) |
+| 2 | `e2e-auth/partner-portal.spec.ts` "K's test business (D187)" | ✅ desktop + mobile: Admin invites to `sample-pilates-studio` → Accept lands on `/partner/sample/` with the [SAMPLE] warning → Pilates editor → publish → the private page shows the trial |
+| 3 | `npm run qa` (branch up to date with `main` @ `56a8d72`) | ✅ exit 0 — typecheck · lint · **408** unit/integration · build · e2e **229** + 3 skipped · auth e2e **90** · modules e2e **74** |
+| 4 | `npm run qa` after merging `main` @ `2e56d07` (passport hold fix) | ✅ exit 0 — **408** unit/integration · e2e **231** + 3 skipped · auth e2e **90** · modules e2e **74**; CI green on `a1fecb3` |
+
 ## Passport stamp: a full hold is honoured when the page is busy (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
 
 CI `e2e (main)` [desktop] failed intermittently on `passport.spec.ts:58` (press and hold during a layout shift): runs 46935575242 and 46938328769 on `main` @ `576b41b`, and 46927638254 on another branch, while the identical tree passed on run 46934870467. In the failure the button was still stamped and no longer "holding", so the hold had been cancelled without any pointer movement.
@@ -13,7 +22,7 @@ CI `e2e (main)` [desktop] failed intermittently on `passport.spec.ts:58` (press 
 | New e2e | "a full hold still removes the stamp when the page is busy as the hold ends": fails without the fix (Received "true"), passes with it; `passport.spec.ts` ×5 on desktop + mobile: 80 passed |
 | `npm run qa` | exit 0 — 408 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 88 ✓ · e2e-modules 74 ✓ |
 
-## SHOP-03 CC-SHOP-004: 23 stores for the D187 items (2026-12-03, branch `claude/shopping-cc-shop-003`)
+## SHOP-03 CC-SHOP-004: 23 stores for the D188 items (2026-12-03, branch `claude/shopping-cc-shop-003`)
 
 | Check | Result |
 | --- | --- |
@@ -25,14 +34,14 @@ CI `e2e (main)` [desktop] failed intermittently on `passport.spec.ts:58` (press 
 
 Known issue: intake accepts a geocoder `exact` pin without comparing its ward to the ward the source names (caught manually here) — proposed check in AGENT_HANDOVER.
 
-## D187 three new Shopping items (2026-12-03, branch `claude/shopping-cc-shop-003`, `origin/main` @ `56a8d72` merged in)
+## D188 three new Shopping items (2026-12-03, branch `claude/shopping-cc-shop-003`, `origin/main` @ `56a8d72` merged in)
 
 | Check | Result |
 | --- | --- |
 | `npm run data:research -- shopping` | 3 added, 0 updated, 0 errors → 11 items, 15 establishments, 19 offerings |
 | Generators after merging `main` | seed.sql, data reports, exchange export, profile completeness regenerated; `data:validate` passes |
 | `npm run qa` | typecheck, lint, 408 unit/integration ✓, build, e2e 229 ✓ (3 skipped), e2e-auth 88 ✓, e2e-modules 72 ✓ + **2 failed**: `journeys.spec.ts:115` expected exactly 8 Shopping cards |
-| Fix | test now reads the item count from `data/experiences/shopping.json` (≥ 11) and checks each D187 card by name |
+| Fix | test now reads the item count from `data/experiences/shopping.json` (≥ 11) and checks each D188 card by name |
 | `npx playwright test -c playwright.modules.config.ts` (same build) | 74 passed |
 
 ## Pilates studio editor + page — D184 (2026-12-02, branch `claude/pilates-portal`, `main` @ `51b8fd6` merged in)

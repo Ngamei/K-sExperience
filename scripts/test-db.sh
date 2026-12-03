@@ -15,6 +15,7 @@ for m in "$ROOT"/supabase/migrations/0*.sql; do [ "$m" = "$ROOT/supabase/migrati
 as_pg $PSQL -d "$DB" -f "$ROOT/supabase/local/grants.sql"
 as_pg $PSQL -d "$DB" -f "$ROOT/supabase/seed.sql"
 as_pg $PSQL -d "$DB" -f "$ROOT/supabase/seed.sql"                    # idempotency: second run must succeed
+as_pg $PSQL -d "$DB" -c "select partner_ensure_test_businesses()"   # D187 test businesses need the HCMC boundary (seed)
 # The exact columns the app reads must exist and be readable by the anon role.
 COLS_SQL=$(cd "$ROOT" && node scripts/ts.mjs scripts/print-read-columns-sql.ts)
 echo "$COLS_SQL" > "/tmp/ksx_cols_$$.sql"; chmod 644 "/tmp/ksx_cols_$$.sql"

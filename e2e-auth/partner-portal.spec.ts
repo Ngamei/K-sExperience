@@ -462,6 +462,45 @@ test("Pilates studio: studio facts, photos, videos, trial/class/package, week ca
   }
 });
 
+test("K's test business (D187): Admin invites to a labelled sample, the tester edits and publishes, and sees it on the private sample page", async ({ browser }) => {
+  const SAMPLE = "sample-pilates-studio";
+  const testerEmail = unique("po-tester");
+  const tester = await signedIn(browser, testerEmail);
+  const adminEmail = unique("admin");
+  const admin = await signedIn(browser, adminEmail);
+  await mock(`/__role?email=${encodeURIComponent(adminEmail)}&role=admin`);
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-invitations").click();
+  await admin.locator("#ai-est").fill(SAMPLE);
+  await admin.locator("#ai-email").fill(testerEmail);
+  await admin.locator("#ai-note").fill("PO test account.");
+  await admin.getByTestId("admin-create-invite").click();
+  const inv = new URL(await admin.getByTestId("admin-invite-url").inputValue());
+  await tester.goto(inv.pathname + inv.search);
+  await tester.getByTestId("partner-terms").check();
+  await tester.getByTestId("partner-accept").click();
+  // A test business has no customer page: the tester lands on its private, clearly labelled sample page
+  await expect(tester).toHaveURL(new RegExp(`/partner/sample/\\?id=${SAMPLE}&welcome=owner`));
+  await expect(tester.getByTestId("sample-warning")).toBeVisible();
+  await expect(tester.getByRole("heading", { level: 1 })).toContainText("[SAMPLE]");
+
+  await tester.goto(`/partner/edit/?id=${SAMPLE}`);
+  await expect(tester.getByTestId("partner-business-type")).toHaveText("Pilates studio");
+  for (const d of ["mon", "tue", "wed", "thu", "fri", "sat"]) await tester.getByTestId(`pe-hours-${d}`).fill("07:00–20:00");
+  await tester.getByTestId("pe-booking_url").fill("https://studio.example.com/book");
+  await tester.getByTestId("pilates-add").click();
+  await tester.getByTestId("pilates-add-trial").click();
+  const trial = tester.getByTestId("pilates-offer").first();
+  await trial.getByTestId("pilates-offer-title").fill("Buổi tập thử · Reformer");
+  await trial.getByTestId("pilates-offer-format").selectOption("Nhóm nhỏ");
+  await trial.locator('[data-slot="tue-18:00"][data-testid="pilates-calendar-cell"]').click();
+  await expect(tester.getByTestId("partner-missing")).toHaveCount(0);
+  await tester.getByTestId("partner-publish").click();
+  await expect(tester).toHaveURL(new RegExp(`/partner/sample/\\?id=${SAMPLE}&published=1`));
+  await expect(tester.getByTestId("pilates-public-trial")).toContainText("Buổi tập thử · Reformer", { timeout: 15000 });
+  await expect(tester.getByTestId("sample-warning")).toBeVisible();
+});
+
 test("signed-out visitors are asked to sign in; the partner workspace never shows partner data to guests", async ({ page }) => {
   await page.goto("/partner/");
   await expect(page.getByTestId("partner-signin")).toBeVisible();

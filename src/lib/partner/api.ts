@@ -274,8 +274,11 @@ export async function listingNames(sb: SupabaseClient, ids: string[]): Promise<M
 }
 
 /** Public page of a listing: Food venues live at /places/<id>/, other modules at /<module>/nearby/?id=<id>. */
+/** D187: K's labelled test businesses ("sample-…") are hidden from customers; their page is a private preview. */
+export const isTestBusiness = (id: string) => id.startsWith("sample-");
 export const publicPageHref = (id: string, experiences: string[]) =>
-  experiences.length === 0 || experiences.includes("food") ? `/places/${id}/` : `/${experiences[0]}/nearby/?id=${encodeURIComponent(id)}`;
+  isTestBusiness(id) ? `/partner/sample/?id=${encodeURIComponent(id)}`
+    : experiences.length === 0 || experiences.includes("food") ? `/places/${id}/` : `/${experiences[0]}/nearby/?id=${encodeURIComponent(id)}`;
 /** D107: a listing only has a public page when one of its experiences is built (Nail & beauty is coming soon). */
-export const hasPublicPage = (experiences: string[]) =>
-  experiences.length === 0 || experiences.some((e) => EXPERIENCES.some((x) => x.id === e && x.implemented));
+export const hasPublicPage = (experiences: string[], id = "") =>
+  isTestBusiness(id) || experiences.length === 0 || experiences.some((e) => EXPERIENCES.some((x) => x.id === e && x.implemented));

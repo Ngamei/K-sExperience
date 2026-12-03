@@ -1,7 +1,7 @@
 # Shopping leads from eva-darling.com (read 2026-12-03)
 
 Source: https://www.eva-darling.com/where-to-shop-in-saigon-vietnam/ (blog by Eva Phan, read in full once `www.eva-darling.com` was allowlisted).
-None of these fitted the original 8-item Shopping catalogue, so **nothing was imported**. **2026-12-03 (D187): the PO added the three items below** — `thoi-trang-nha-thiet-ke-viet` (Vietnamese designer fashion), `lua-va-vai-ao-dai-viet-nam` (Vietnamese silk & áo dài fabric), `so-co-la-viet-nam` (Vietnamese chocolate). Each lead still needs a second source (official site / store locator, or a Mytour/toplist page naming shop + address + product) before intake (SHOP-03).
+None of these fitted the original 8-item Shopping catalogue, so **nothing was imported**. **2026-12-03 (D188): the PO added the three items below** — `thoi-trang-nha-thiet-ke-viet` (Vietnamese designer fashion), `lua-va-vai-ao-dai-viet-nam` (Vietnamese silk & áo dài fabric), `so-co-la-viet-nam` (Vietnamese chocolate). Each lead still needs a second source (official site / store locator, or a Mytour/toplist page naming shop + address + product) before intake (SHOP-03).
 
 Also from another session (official sites not yet reachable): JM, LIBÉ, Dottie, Nosbyn (Nguyễn Trãi), Metiseko (157 Đồng Khởi — silk), Levents, LSOUL, Nina Saigon and Ki.atelier (Thảo Điền), Perrin Saigon.
 

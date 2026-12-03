@@ -372,7 +372,7 @@ function Invite({ token }: { token: string }) {
       // D101: land on the public page (view only) with a one-time note pointing to Settings → Your business.
       const l = await getListing(sb, est).catch(() => null);
       const exps = l?.experiences ?? ["food"];
-      if (!hasPublicPage(exps)) { router.push(`/partner/edit/?id=${encodeURIComponent(est)}`); return; } // no public page yet (coming-soon module)
+      if (!hasPublicPage(exps, est)) { router.push(`/partner/edit/?id=${encodeURIComponent(est)}`); return; } // no public page yet (coming-soon module)
       const href = publicPageHref(est, exps);
       router.push(href + (href.includes("?") ? "&" : "?") + "welcome=owner");
     } catch (e) { setMsg(errorText(s, e)); }

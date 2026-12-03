@@ -116,7 +116,7 @@ test("Shopping (D110): sourced catalogue of Vietnamese-made things to buy; real 
   await page.goto("/shopping/catalogue/");
   await expect(page.getByTestId("module-unavailable")).toHaveCount(0);
   const shopping = JSON.parse(readFileSync("data/experiences/shopping.json", "utf8"));
-  // D187: 11 items (8 from D110 + designer fashion, silk & áo dài fabric, chocolate); count read from the data
+  // D188: 11 items (8 from D110 + designer fashion, silk & áo dài fabric, chocolate); count read from the data
   expect(shopping.items.length).toBeGreaterThanOrEqual(11);
   await expect(page.getByTestId("item-card")).toHaveCount(shopping.items.length);
   for (const id of ["thoi-trang-nha-thiet-ke-viet", "lua-va-vai-ao-dai-viet-nam", "so-co-la-viet-nam"]) {

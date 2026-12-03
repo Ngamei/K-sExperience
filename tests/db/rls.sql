@@ -1116,6 +1116,30 @@ do $$ begin
 end $$;
 reset role;
 insert into results select 'P: partner photos only go into a branch the user manages', count(*) = 1 from storage.objects where bucket_id = 'partner-media';
+-- 0031 D187: labelled test businesses — hidden from customers, invitable by staff, readable by their test owner
+reset role;
+insert into results select 'X: 8 test businesses, all samples labelled [SAMPLE], one per page type', count(*) = 8
+  from restaurants where id like 'sample-%' and is_sample and name like '[SAMPLE]%' and last_verified is null;
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'X: customers never read a test business', count(*) = 0 from restaurants where id like 'sample-%';
+reset role;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
+do $$ begin
+  begin perform request_partner_invitation('sample-pilates-studio', 'owner', '{"full_name":"Nguyễn Văn A","contact_phone":"0901 234 567"}'::jsonb); insert into results values ('X: the public request route still refuses samples', false);
+  exception when others then insert into results values ('X: the public request route still refuses samples', sqlerrm like '%unknown_listing%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into ptok select 'xtok', create_partner_invitation('sample-pilates-studio', 'newowner@example.com', 'PO test account.');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+insert into results select 'X: before accepting, the tester cannot read the sample', count(*) = 0 from restaurants where id = 'sample-pilates-studio';
+select accept_partner_invitation((select v from ptok where k = 'xtok'));
+insert into results select 'X: the test owner reads their sample and nothing else', (select count(*) from restaurants where id = 'sample-pilates-studio') = 1
+  and (select count(*) from restaurants where id like 'sample-%') = 1;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000102';
+insert into results select 'X: another signed-in user cannot read it', count(*) = 0 from restaurants where id like 'sample-%';
+reset role;
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(ok) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;
