@@ -8,6 +8,7 @@
 | 2 | `tests/unit/booking-slots.test.ts` | ✅ 10 tests: weekly slot → dates in HCMC time (device-zone independent, month end, cutoff), labels, next free times, datetime-local → HCMC, `.ics` escaping, error codes |
 | 3 | `e2e-auth/bookings.spec.ts` | ✅ 3 tests × desktop + mobile: owner turns booking on (Book now / VietQR shown disabled) → customer taps a time → sheet → request → studio badge + note + shared phone → Confirm → customer sees confirmed with KS- code, `.ics` download, duplicate refused, cancel; suggest-time path → accept → confirmed at the new time; guests asked to sign in, strangers denied the Bookings tab |
 | 4 | `npm run qa` (branch up to date with `main` @ `8bf6ac7`) | ✅ exit 0 — typecheck · lint · **418** unit/integration · build · e2e **231** + 3 skipped · auth e2e **96** · modules e2e **74** |
+| 5 | `npm run test:db` + `npm run qa` after renumbering to **0035** and merging `main` @ `29c2c51` (0034 Q&A) | ✅ ALL DB TESTS PASSED · qa exit 0 — **424** unit/integration · e2e **231** + 3 skipped · auth e2e **98** · modules e2e **74** |
 
 Not verified: the live Supabase project (migration not applied — merge to `main` applies it, D65); email / Zalo alerts (needs PO).
 
