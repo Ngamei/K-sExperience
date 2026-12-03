@@ -113,7 +113,7 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
   const changed = changedFields(published?.content ?? null, candidate);
   const valid = PartnerContentSchema.safeParse(candidate);
   const href = publicPageHref(id, base.experiences);
-  const publicPage = hasPublicPage(base.experiences);
+  const publicPage = hasPublicPage(base.experiences, id);
 
   const ok = !busy && valid.success && parsedHours !== "invalid";
 

@@ -26,6 +26,9 @@ const PILATES_ID = "ufitu-pilates-thao-dien-3-38-quoc-huong";
 { const e = JSON.parse(readFileSync(new URL("../data/experiences/sport.json", import.meta.url), "utf8")).establishments.find((x) => x.id === PILATES_ID);
   RESTAURANTS.push({ id: e.id, name: e.name, address: e.address, neighbourhood: e.neighbourhood, venue_type: e.venueType, is_sample: false, opening_hours: e.openingHours ?? null, contact: e.contact ?? null }); }
 const SPORT_TAG = { establishment_id: PILATES_ID, experience_id: "sport" };
+// D187 (0031): one of K's labelled test businesses — a sample the PO / QA can take over to try the Pilates editor.
+const SAMPLE_PILATES_ID = "sample-pilates-studio";
+RESTAURANTS.push({ id: SAMPLE_PILATES_ID, name: "[SAMPLE] Studio Pilates thử nghiệm · K's test", address: "Địa chỉ mẫu, không có thật · Quận 1, TP. Hồ Chí Minh", neighbourhood: "Phường Bến Thành", venue_type: "pilates studio", is_sample: true, opening_hours: null, contact: null });
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
@@ -218,7 +221,7 @@ createServer(async (req, res) => {
       if (staffOnly.includes(fn) && !staffP) return denied("not_staff");
       if (!staffOnly.includes(fn) && fn !== "my_partner_listings" && !verified) return refuse("contact_not_verified");
       if (fn === "request_partner_invitation") {
-        if (!listing(a.est)) return refuse("unknown_listing");
+        if (!listing(a.est) || listing(a.est).is_sample) return refuse("unknown_listing");
         if (active(a.est).length) return refuse("listing_has_owner");
         // 0021 (D100): name + phone required; the optional fields follow the same format checks as the database.
         const d = a.details ?? {};
@@ -291,7 +294,7 @@ createServer(async (req, res) => {
         return send(res, 200, null);
       }
       if (fn === "create_partner_invitation") {
-        if (!listing(a.est)) return refuse("unknown_listing");
+        if (!listing(a.est) || (listing(a.est).is_sample && !a.est.startsWith("sample-"))) return refuse("unknown_listing");
         if (!a.from_transfer && active(a.est).length && (a.inv_role ?? "owner") === "owner") return refuse("listing_has_owner");
         const token = randomBytes(24).toString("hex");
         P.invitations.push({ id: randomUUID(), establishment_id: a.est, email: String(a.invite_email).toLowerCase().trim(), role: a.inv_role ?? "owner", token_hash: hash(token), request_id: a.from_request ?? null, transfer_id: a.from_transfer ?? null, created_at: new Date().toISOString(), expires_at: new Date(Date.now() + 7 * 86400e3).toISOString(), accepted_at: null, revoked_at: null });
@@ -342,7 +345,7 @@ createServer(async (req, res) => {
         if (!i.accepted_at) i.revoked_at = i.revoked_at ?? new Date().toISOString();
         return send(res, 200, null);
       }
-      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: x.establishment_id === PILATES_ID ? ["sport"] : ["food"], draft_updated_at: P.drafts[x.establishment_id]?.updated_at ?? null, draft_by_me: P.drafts[x.establishment_id]?.updated_by === sub })));
+      if (fn === "my_partner_listings") return send(res, 200, P.access.filter((x) => x.user_id === sub && !x.revoked_at).map((x) => ({ establishment_id: x.establishment_id, name: listing(x.establishment_id)?.name, address: listing(x.establishment_id)?.address, role: x.role, has_draft: Boolean(P.drafts[x.establishment_id]), published_at: P.pubs[x.establishment_id]?.published_at ?? null, hidden: Boolean(P.pubs[x.establishment_id]?.hidden), experiences: x.establishment_id === PILATES_ID || x.establishment_id === SAMPLE_PILATES_ID ? ["sport"] : ["food"], draft_updated_at: P.drafts[x.establishment_id]?.updated_at ?? null, draft_by_me: P.drafts[x.establishment_id]?.updated_by === sub })));
       if (fn === "publish_partner_page") {
         if (!isPartner(a.est)) return denied("not_partner");
         const d = P.drafts[a.est]?.content; if (!d) return refuse("no_draft");
@@ -356,7 +359,7 @@ createServer(async (req, res) => {
         }
         if ((d.offers ?? []).some((o) => o.catalogue_id && !DISHES.some((x) => x.id === o.catalogue_id))) miss.push("unknown_dish");
         // 0030 (D184): Pilates — format for each trial/class; a time (slots, by appointment or schedule text) except for packages; a booking link; own photos only
-        if (a.est === PILATES_ID) {
+        if (a.est === PILATES_ID || a.est === SAMPLE_PILATES_ID) {
           for (const o of d.offers ?? []) {
             if (!["trial", "class", "package"].includes(o.kind)) continue;
             if (o.kind !== "package" && !o.format) miss.push("offer_format");
@@ -415,8 +418,8 @@ createServer(async (req, res) => {
     }
     if (t === "establishment_experiences" && req.method === "GET") {
       const est = url.searchParams.get("establishment_id"), exp = url.searchParams.get("experience_id");
-      if (exp === "eq.beauty" || est?.startsWith("in.")) return send(res, 200, [...(exp === "eq.beauty" || est.includes("test-nail-salon") ? [NAIL_TAG] : []), ...(est?.includes(PILATES_ID) ? [SPORT_TAG] : [])]);
-      return send(res, 200, [{ experience_id: est === "eq.test-nail-salon" ? "beauty" : est === `eq.${PILATES_ID}` ? "sport" : "food" }]);
+      if (exp === "eq.beauty" || est?.startsWith("in.")) return send(res, 200, [...(exp === "eq.beauty" || est.includes("test-nail-salon") ? [NAIL_TAG] : []), ...(est?.includes(PILATES_ID) ? [SPORT_TAG] : []), ...(est?.includes(SAMPLE_PILATES_ID) ? [{ establishment_id: SAMPLE_PILATES_ID, experience_id: "sport" }] : [])]);
+      return send(res, 200, [{ experience_id: est === "eq.test-nail-salon" ? "beauty" : est === `eq.${PILATES_ID}` || est === `eq.${SAMPLE_PILATES_ID}` ? "sport" : "food" }]);
     }
     if (t === "experience_items" && req.method === "GET" && url.searchParams.get("experience_id") === "eq.beauty") return send(res, 200, BEAUTY_ITEMS);
     if (t === "restaurant_sources" && req.method === "GET" && url.searchParams.get("restaurant_id")?.includes("test-nail-salon")) return send(res, 200, []);
