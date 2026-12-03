@@ -1,6 +1,5 @@
 # QA report
 
-<<<<<<< HEAD
 ## Promotion: self-serve prepaid balance — D190 (2026-12-03, branch `claude/promotion-balance`, migration 0036)
 
 | # | Check | Result |
@@ -11,7 +10,6 @@
 | 4 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **427** unit/integration · build · e2e **231** + 3 skipped · auth e2e **96** · modules e2e **74** |
 
 Known: the QR encoder is in-tree (`src/lib/payments/qr.ts`; an npm package install was not permitted in this session) — verified by unit tests, not yet by scanning with a phone banking app (PO/QA: scan once after real bank details are set). Prices / bank / VAT / refund terms / attribution / auto-credit: needs PO (D190).
-=======
 ## Booking requests + pay at the studio — D189, migration 0035 (2026-12-03, branch `claude/booking-request` from `main` @ `8bf6ac7`)
 
 | # | Check | Result |
@@ -23,7 +21,6 @@ Known: the QR encoder is in-tree (`src/lib/payments/qr.ts`; an npm package insta
 | 5 | `npm run test:db` + `npm run qa` after renumbering to **0035** and merging `main` @ `29c2c51` (0034 Q&A) | ✅ ALL DB TESTS PASSED · qa exit 0 — **424** unit/integration · e2e **231** + 3 skipped · auth e2e **98** · modules e2e **74** |
 
 Not verified: the live Supabase project (migration not applied — merge to `main` applies it, D65); email / Zalo alerts (needs PO).
->>>>>>> origin/main
 
 ## Partner Q&A — D191 (2026-12-03, branch `claude/partner-qa`, up to date with `main` @ `8bf6ac7`)
 

@@ -34,12 +34,8 @@ const COORDS = Object.fromEntries(JSON.parse(readFileSync(new URL("../data/hcmc-
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
-<<<<<<< HEAD
 const PROMO_DEFAULTS = () => ({ enabled: false, price_per_booking: null, price_per_tap: null, weekly_slot_price: null, max_weekly_slots_per_area: 2, topup_amounts: [], bank_bin: null, bank_account_no: null, bank_account_name: null, updated_at: new Date().toISOString() });
-const reset = () => { db = { promo: { settings: PROMO_DEFAULTS(), ledger: [], topups: [], campaigns: [], slots: [], events: [] }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
-=======
-const reset = () => { db = { booking: { settings: {}, rows: [] }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
->>>>>>> origin/main
+const reset = () => { db = { promo: { settings: PROMO_DEFAULTS(), ledger: [], topups: [], campaigns: [], slots: [], events: [] }, booking: { settings: {}, rows: [] }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
 reset();
 
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");

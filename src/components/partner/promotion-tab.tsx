@@ -6,7 +6,6 @@
  * PO sets prices / K's bank account in Admin; a sample (test) business can try it all but is never shown as an ad.
  * The 0036 functions are the security boundary; this screen only explains and asks.
  */
-import Link from "next/link";
 import { useMemo, useState, type ReactNode } from "react";
 import { useSearchParams } from "next/navigation";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
@@ -25,27 +24,14 @@ import {
 } from "@/lib/promotion/api";
 import type { Placement } from "@/lib/promotion/sponsored";
 import { card, field, label, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
+import { BranchTabs } from "./partner-bookings";
+import { editorBusinessType } from "@/lib/partner/business-type";
 
 export function usePromotionStrings() { const { locale } = useT(); return promotionDict(locale); }
 const h = "text-xs font-semibold uppercase tracking-[0.1em] text-forest";
 const dm = (iso: string) => { const d = new Date(`${iso.slice(0, 10)}T00:00:00`); return `${d.getDate()}/${d.getMonth() + 1}`; };
 const addDays = (iso: string, n: number) => { const d = new Date(`${iso}T00:00:00`); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 const errText = (p: PromotionStrings, e: unknown) => p.errors[promotionErrorCode(e instanceof Error ? e.message : String(e))] ?? p.errors.unknown;
-
-/** Tabs shared by the page editor and this tab (mockup B3: "Trang công khai · … · Quảng cáo"). */
-export function PartnerTabs({ id, active }: { id: string; active: "page" | "promotion" }) {
-  const p = usePromotionStrings();
-  const tab = (key: "page" | "promotion", href: string) => (
-    <Link href={href} aria-current={active === key ? "page" : undefined} data-testid={`partner-tab-${key}`}
-      className={`border-b-2 px-3 py-2 text-sm ${active === key ? "border-forest font-semibold text-forest" : "border-transparent text-muted hover:text-forest"}`}>{p.tabs[key]}</Link>
-  );
-  return (
-    <nav className="-mt-2 flex gap-1 border-b border-line/80" aria-label={p.tab} data-testid="partner-tabs">
-      {tab("page", `/partner/edit/?id=${encodeURIComponent(id)}`)}
-      {tab("promotion", `/partner/promotion/?id=${encodeURIComponent(id)}`)}
-    </nav>
-  );
-}
 
 export function PartnerPromotion() {
   const s = usePartnerStrings();
@@ -73,7 +59,7 @@ function Promotion({ id, userId }: { id: string; userId: string }) {
   return (
     <div className="space-y-5" data-testid="promo-tab">
       <p className="text-sm text-muted">{listing.data.name}</p>
-      <PartnerTabs id={id} active="promotion" />
+      <BranchTabs id={id} active="promotion" bookings={editorBusinessType(mine.experiences, listing.data.venue_type) === "pilates"} />
       {listing.data.is_sample && <p className="rounded-2xl bg-[#fff1c2] p-3 text-sm text-[#5f4a0f]" data-testid="promo-sample-note">{p.sample}</p>}
       {!st?.enabled ? (
         <section className={card} data-testid="promo-coming-soon">

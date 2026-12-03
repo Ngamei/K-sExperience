@@ -14,6 +14,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { useT } from "@/lib/i18n/use-t";
 import { bookingDict, type BookingStrings } from "@/lib/i18n/booking-dict";
+import { promotionDict } from "@/lib/i18n/promotion-dict";
 import { fill } from "@/lib/i18n/partner-dict";
 import { getPublication, myListings } from "@/lib/partner/api";
 import type { PartnerOffer } from "@/lib/partner/content";
@@ -29,18 +30,20 @@ const small = "text-[12px] font-semibold uppercase tracking-[0.1em] text-forest"
 const HOUR = 60 * 60 * 1000;
 
 /** Page / Bookings tabs of one branch, with the in-app badge of new requests. */
-export function BranchTabs({ id, active }: { id: string; active: "page" | "bookings" }) {
+/** Branch tabs: public page · bookings (Pilates studios, D189) · promotion (every business, D190). */
+export function BranchTabs({ id, active, bookings = true }: { id: string; active: "page" | "bookings" | "promotion"; bookings?: boolean }) {
   const { locale } = useT();
   const b = bookingDict(locale);
-  const badges = useQuery({ queryKey: ["booking-badges"], queryFn: () => bookingBadges(getSupabase()!), retry: false });
+  const badges = useQuery({ queryKey: ["booking-badges"], queryFn: () => bookingBadges(getSupabase()!), retry: false, enabled: bookings });
   const n = badges.data?.get(id) ?? 0;
   const tab = (on: boolean) => cn("inline-flex min-h-11 items-center gap-2 border-b-2 px-4 text-sm", on ? "border-forest font-semibold text-forest" : "border-transparent text-muted hover:text-forest");
   return (
     <nav className="flex gap-1 border-b border-line" aria-label={b.studioTitle} data-testid="branch-tabs">
-      <Link href={`/partner/edit/?id=${encodeURIComponent(id)}`} className={tab(active === "page")} aria-current={active === "page" ? "page" : undefined}>{b.tabPage}</Link>
-      <Link href={`/partner/bookings/?id=${encodeURIComponent(id)}`} className={tab(active === "bookings")} aria-current={active === "bookings" ? "page" : undefined} data-testid="tab-bookings">
+      <Link href={`/partner/edit/?id=${encodeURIComponent(id)}`} className={tab(active === "page")} aria-current={active === "page" ? "page" : undefined} data-testid="partner-tab-page">{b.tabPage}</Link>
+      {bookings && <Link href={`/partner/bookings/?id=${encodeURIComponent(id)}`} className={tab(active === "bookings")} aria-current={active === "bookings" ? "page" : undefined} data-testid="tab-bookings">
         {b.tabBookings}{n > 0 && <Badge tone="ochre" data-testid="tab-bookings-badge">{fill(b.newCount, { n: String(n) })}</Badge>}
-      </Link>
+      </Link>}
+      <Link href={`/partner/promotion/?id=${encodeURIComponent(id)}`} className={tab(active === "promotion")} aria-current={active === "promotion" ? "page" : undefined} data-testid="partner-tab-promotion">{promotionDict(locale).tab}</Link>
     </nav>
   );
 }
