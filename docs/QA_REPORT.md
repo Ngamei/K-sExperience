@@ -17,6 +17,21 @@ Changed in `data/source/venue-research/geocoded.json` only; `npm run data:restau
 
 `npm run qa` (after merging `main` @ `1cf087d`): typecheck · lint · 429 unit/integration · build ✅ · e2e 230 ✓ (3 skipped) + **1 failed**: `[mobile] business-profile.spec.ts:56` (venue photo header; not touched by this PR) timed out under full-suite load — re-run alone `--repeat-each=5`: 5/5 ✓. Auth and modules e2e did not run after the failure; CI runs the full suite.
 
+## Promotion: self-serve prepaid balance — D190 (2026-12-03, branch `claude/promotion-balance`, migration 0036)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (after merging `main` @ `29c2c51`, with 0034) | ✅ ALL DB TESTS PASSED — 341 checks, **43 new `AD:`**: off by default (no prices / bank); top-up closed until K's bank is set; owners cannot change settings, credit their own top-up, write the ledger or call the booking-charge seam; `KSAD XXXXX` reference; credit once; balance never below 0; ledger append-only (no update / delete); placements only Nearby / category list; eligible ad shown near its area, not elsewhere / other placement; anon reads no promotion table; booking charge idempotent; daily cap stops the ad; no-show refund once; tap counted + charged once per viewer/day, none without a view; pause / resume; 3 open reports → stopped automatically, only staff resume; weekly grid 4 Mondays; slot needs balance (rolled back); weekly capacity; Monday-only weeks; another owner cannot touch my campaign; others' slots anonymous; a sample can't buy a slot and is never sponsored even with a campaign + balance; off → nothing; internal functions not executable by API roles |
+| 2 | `tests/unit/vietqr.test.ts`, `tests/unit/sponsored.test.ts` | ✅ 13 — CRC16 check value 29B1; NAPAS payload fields + CRC; static vs dynamic; bad BIN/account/amount/CRC refused; Reed–Solomon matches the published 1-M example; level-M format bits match the standard table; capacities v1–10 + alignment positions; finder / timing patterns; full decode round trip (incl. mixed short/long blocks, v7 version info 0x07C94); 1 ad per 5, organic order kept |
+| 3 | `e2e-auth/promotion.spec.ts` | ✅ desktop + mobile (also ×2 repeat): owner tab on `sample-pilates-studio` (coming soon while off → Admin saves test settings → VietQR payload carries K's BIN/account, amount and `KSAD` note → Admin credits → balance + history → campaign per booking ★ default, pause/resume → weekly slot refused for a sample → no ad on `/sport/nearby/`); public: one "Quảng cáo/Sponsored" card first in Nearby, organic ids unchanged, why-sheet + report dialog, off → none |
+| 4 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **427** unit/integration · build · e2e **231** + 3 skipped · auth e2e **96** · modules e2e **74** |
+
+| 5 | After merging `main` @ `9efca1c` (D189 bookings, 0035) + seam wiring, at `998e7a6` | ✅ `npm run test:db` ALL DB TESTS PASSED (404; 9 new `SEAM:` — attributed booking charged once, unattributed not, empty balance never blocks the confirm, no-show refunded, seam helpers not API-callable) · `npm run qa` exit 0 — **437** unit/integration · e2e **231** + 3 skipped · auth e2e **102** · modules e2e **74** |
+| 6 | CI `e2e (main)` on `998e7a6`: mobile `map.spec.ts:20` (Lai Châu chip) failed once | Not in this diff (static build: no Supabase → no sponsored query; the map is untouched); passed in every local `npm run qa`; `playwright test e2e/map.spec.ts --project=mobile --repeat-each 8` → **24 passed** at `8f2ae6a` |
+
+| 7 | After merging `main` @ `8b89153` (#71 D192 venues), at `2abd018` | ✅ `npm run test:db` ALL DB TESTS PASSED (404) · `npm run qa` exit 0 — **444** unit/integration · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74** |
+
+Known: the QR encoder is in-tree (`src/lib/payments/qr.ts`; an npm package install was not permitted in this session) — verified by unit tests, not yet by scanning with a phone banking app (PO/QA: scan once after real bank details are set). Prices / bank / VAT / refund terms / attribution / auto-credit: needs PO (D190).
 ## Photos for every business type — D195 (2026-12-03, branch `claude/partner-photos-all`, up to date with `main` @ `9efca1c`)
 
 No SQL changed (0030/0034 already allow `photos` for every type), so `test:db` was not needed.
