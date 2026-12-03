@@ -353,6 +353,115 @@ test("nail salon: services menu with groups, duration, price types, add-ons and 
   expect(pub.offers[1]).toMatchObject({ addon_of: "Sơn gel tay", price_type: "per_nail", price_vnd: 10000 });
 });
 
+test("Pilates studio: studio facts, photos, videos, trial/class/package, week calendar and the format rule; public page 2/3 + 1/3 (D184)", async ({ browser, isMobile }) => {
+  const STUDIO = "ufitu-pilates-thao-dien-3-38-quoc-huong";
+  const ownerEmail = unique("pilates-owner");
+  const owner = await signedIn(browser, ownerEmail);
+  const adminEmail = unique("admin");
+  const admin = await signedIn(browser, adminEmail);
+  await mock(`/__role?email=${encodeURIComponent(adminEmail)}&role=admin`);
+  await admin.goto("/admin/#partners");
+  await admin.getByTestId("admin-tab-invitations").click();
+  await admin.locator("#ai-est").fill(STUDIO);
+  await admin.locator("#ai-email").fill(ownerEmail);
+  await admin.locator("#ai-note").fill("Called the studio's own number.");
+  await admin.getByTestId("admin-create-invite").click();
+  const inv = new URL(await admin.getByTestId("admin-invite-url").inputValue());
+  await owner.goto(inv.pathname + inv.search);
+  await owner.getByTestId("partner-terms").check();
+  await owner.getByTestId("partner-accept").click();
+  await expect(owner).toHaveURL(new RegExp(`/sport/nearby/\\?id=${STUDIO}&welcome=owner`));
+
+  await owner.goto(`/partner/edit/?id=${STUDIO}`);
+  await expect(owner.getByTestId("partner-business-type")).toHaveText("Pilates studio");
+  await expect(owner.getByTestId("pilates-studio")).toBeVisible();
+  for (const d of ["mon", "tue", "wed", "thu", "fri", "sat"]) await owner.getByTestId(`pe-hours-${d}`).fill("07:00–20:00");
+  await owner.getByTestId("pe-booking_url").fill("https://ufitu.example.com/book");
+
+  // Studio facts: dropdown with presets + the owner's own value ("Khác")
+  await owner.getByTestId("pilates-pick-languages-button").click();
+  await owner.getByTestId("pilates-pick-languages").getByRole("option", { name: "English" }).click();
+  await owner.getByTestId("pilates-pick-equipment-button").click();
+  await owner.getByTestId("pilates-pick-equipment").getByRole("option", { name: "Reformer" }).click();
+  await owner.getByTestId("pilates-pick-equipment-other").fill("Spine Corrector");
+  await owner.getByTestId("pilates-pick-equipment-add").click();
+  await expect(owner.getByTestId("pilates-pick-equipment-button")).toContainText("Spine Corrector");
+  await owner.getByTestId("pe-bring").fill("Tất chống trượt");
+  // Photo upload into the branch's own folder; video link
+  await owner.getByTestId("pilates-photo-input").setInputFiles({ name: "room.png", mimeType: "image/png", buffer: Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64") });
+  await expect(owner.getByTestId("pilates-photo")).toHaveCount(1);
+  await owner.getByTestId("pilates-video-url").fill("https://evil.example.com/v");
+  await expect(owner.getByTestId("pilates-video-add")).toBeDisabled();
+  await owner.getByTestId("pilates-video-url").fill("https://www.youtube.com/watch?v=abc123");
+  await owner.getByTestId("pilates-video-title").fill("Một buổi Reformer");
+  await owner.getByTestId("pilates-video-add").click();
+  await expect(owner.getByTestId("pilates-video")).toHaveCount(1);
+
+  // + Add → Trial: format, max, length, price, two weekly times on the calendar
+  await owner.getByTestId("pilates-add").click();
+  await owner.getByTestId("pilates-add-trial").click();
+  const trial = owner.getByTestId("pilates-offer").first();
+  await expect(trial).toHaveAttribute("data-kind", "trial");
+  await trial.getByTestId("pilates-offer-title").fill("Buổi tập thử · Reformer");
+  await expect(trial.locator('[data-missing="offer_format"]')).toBeVisible();
+  await expect(owner.getByTestId("partner-publish")).toBeDisabled();
+  await trial.getByTestId("pilates-offer-format").selectOption("Nhóm nhỏ");
+  await trial.getByTestId("pilates-offer-max").fill("6");
+  await trial.getByTestId("pilates-offer-price").fill("350000");
+  await trial.locator('[data-slot="tue-18:00"][data-testid="pilates-calendar-cell"]').click();
+  await trial.locator('[data-slot="sat-09:00"][data-testid="pilates-calendar-cell"]').click();
+  await trial.locator('[data-slot="thu-10:00"][data-testid="pilates-calendar-cell"]').click();
+  await trial.locator('[data-slot="thu-10:00"][data-testid="pilates-calendar-slot"]').click(); // tap again: removed
+  await expect(trial.getByTestId("pilates-calendar-slot")).toHaveCount(2);
+  await expect(trial.getByTestId("pilates-offer-schedule")).toHaveText("T3 18:00 · T7 09:00");
+  await expect(trial.getByTestId("pilates-offer-missing")).toHaveCount(0);
+
+  // A class without a format blocks publishing until one is chosen; by appointment counts as its time
+  await owner.getByTestId("pilates-add").click();
+  await owner.getByTestId("pilates-add-class").click();
+  const cls = owner.getByTestId("pilates-offer").nth(1);
+  await cls.getByTestId("pilates-offer-title").fill("Reformer 1 kèm 1");
+  await cls.getByTestId("pilates-offer-appointment").check();
+  await expect(cls.locator('[data-missing="offer_format"]')).toBeVisible();
+  await expect(owner.locator('[data-missing="offer_format"]').first()).toBeVisible();
+  await cls.getByTestId("pilates-offer-format").selectOption("1 kèm 1");
+  await cls.getByTestId("pilates-offer-price").fill("900000");
+  // Package: no schedule needed; price per session shown
+  await owner.getByTestId("pilates-add").click();
+  await owner.getByTestId("pilates-add-package").click();
+  const pack = owner.getByTestId("pilates-offer").nth(2);
+  await pack.getByTestId("pilates-offer-title").fill("Gói 10 buổi Reformer");
+  await pack.getByTestId("pilates-package-price").fill("4000000");
+  await expect(pack.getByTestId("pilates-package-per-session")).toHaveText("≈ 400.000₫ / session");
+  await expect(owner.getByTestId("partner-missing")).toHaveCount(0);
+
+  await owner.getByTestId("partner-publish").click();
+  await expect(owner).toHaveURL(new RegExp(`/sport/nearby/\\?id=${STUDIO}&published=1`));
+  const pub = (await (await mock("/__partner")).json()).pubs[STUDIO].content;
+  expect(pub.studio).toMatchObject({ languages: ["English"], equipment: ["Reformer", "Spine Corrector"], bring: "Tất chống trượt" });
+  expect(pub.photos).toHaveLength(1);
+  expect(pub.photos[0].startsWith(`${STUDIO}/`)).toBe(true);
+  expect(pub.videos).toEqual([{ url: "https://www.youtube.com/watch?v=abc123", title: "Một buổi Reformer" }]);
+  expect(pub.offers[0]).toMatchObject({ kind: "trial", format: "Nhóm nhỏ", max_people: 6, duration_min: 50, price_vnd: 350000, slots: ["tue-18:00", "sat-09:00"] });
+  expect(pub.offers[1]).toMatchObject({ kind: "class", format: "1 kèm 1", by_appointment: true });
+  expect(pub.offers[2]).toMatchObject({ kind: "package", sessions: 10, valid_months: 3, price_vnd: 4000000 });
+
+  // Public page: trial highlighted on top of "Classes & packages", studio facts + videos & photos beside it
+  await expect(owner.getByTestId("pilates-public-trial")).toContainText("Buổi tập thử · Reformer", { timeout: 15000 });
+  await expect(owner.getByTestId("pilates-public-trial").getByTestId("pilates-public-week")).toContainText("18:00");
+  await expect(owner.getByTestId("pilates-public-offer").first()).toContainText("Reformer 1 kèm 1");
+  await expect(owner.getByTestId("pilates-public-packages")).toContainText("≈ 400.000₫ / session");
+  await expect(owner.getByTestId("pilates-fact-equipment")).toContainText("Spine Corrector");
+  await expect(owner.getByTestId("pilates-fact-audience")).toHaveAttribute("data-known", "false");
+  await expect(owner.getByTestId("pilates-public-video")).toHaveAttribute("href", "https://www.youtube.com/watch?v=abc123");
+  await expect(owner.getByTestId("hero-partner-photo")).toBeVisible();
+  if (!isMobile) {
+    const left = await owner.getByTestId("pilates-public-classes").boundingBox();
+    const right = await owner.getByTestId("pilates-public-studio").boundingBox();
+    expect(right!.x).toBeGreaterThan(left!.x + left!.width - 1); // 2/3 left, 1/3 right
+  }
+});
+
 test("signed-out visitors are asked to sign in; the partner workspace never shows partner data to guests", async ({ page }) => {
   await page.goto("/partner/");
   await expect(page.getByTestId("partner-signin")).toBeVisible();

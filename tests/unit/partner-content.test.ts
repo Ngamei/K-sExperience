@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { changedFields, cleanContent, nameOrAddressChanged, pageMissing, partnerErrorCode, PartnerContentSchema } from "@/lib/partner/content";
+import { changedFields, cleanContent, hasSchedule, nameOrAddressChanged, offerMissing, pageMissing, partnerErrorCode, PartnerContentSchema } from "@/lib/partner/content";
 import { applyPartnerOverlay } from "@/lib/partner/overlay";
 import type { BusinessProfileModel } from "@/lib/business/profile";
 
@@ -90,5 +90,48 @@ describe("D107 nail services + D108 dish links", () => {
     expect(pm({ offers: [{ kind: "service", title: "Đính đá", addon_of: "Sơn gel", duration_min: 10 }], walk_in: true }, base)).toEqual(["service_duration"]);
     expect(pm({ offers: [{ kind: "service", title: "Sơn gel tay", duration_min: 45 }], zalo: "0901 234 567" }, base)).toEqual([]);
     expect(pm({ offers: [{ kind: "service", title: "Sơn gel tay", duration_min: 45 }] }, { ...base, phone: "028 0000 0000" })).toEqual([]);
+  });
+});
+
+describe("D184 Pilates studio content (mirrors migration 0030)", () => {
+  const pilates = { address: "3/38 Quốc Hương", hasHours: true, sport: true, pilates: true };
+  const book = { booking_url: "https://ufitu.example.com/book" };
+
+  it("accepts studio facts, photos, videos and the new class fields; rejects bad slots, hosts and paths", () => {
+    const ok = PartnerContentSchema.safeParse({
+      studio: { languages: ["Tiếng Việt", "English"], equipment: ["Reformer", "Spine Corrector"], bring: "Tất chống trượt" },
+      photos: ["ufitu-pilates-thao-dien-3-38-quoc-huong/0a1b2c3d4e5f.jpg"],
+      videos: [{ url: "https://www.youtube.com/watch?v=abc", title: "Một buổi Reformer" }],
+      offers: [{ kind: "trial", title: "Buổi tập thử", format: "Nhóm nhỏ", max_people: 6, duration_min: 50, slots: ["tue-18:00", "sat-09:00"], price_vnd: 350000 },
+        { kind: "package", title: "Gói 10 buổi", sessions: 10, valid_months: 3, covers: "Reformer nhóm nhỏ", price_vnd: 4000000 }],
+    });
+    expect(ok.success).toBe(true);
+    expect(PartnerContentSchema.safeParse({ offers: [{ kind: "class", title: "Mat", slots: ["monday-7"] }] }).success).toBe(false);
+    expect(PartnerContentSchema.safeParse({ studio: { secret: ["x"] } }).success).toBe(false);
+    expect(PartnerContentSchema.safeParse({ videos: [{ url: "https://evil.example.com/v" }] }).success).toBe(false);
+    expect(PartnerContentSchema.safeParse({ photos: ["../etc/passwd"] }).success).toBe(false);
+    expect(PartnerContentSchema.safeParse({ photos: Array.from({ length: 7 }, (_, i) => `a-b/0a1b2c3d4e${i}.jpg`) }).success).toBe(false);
+  });
+
+  it("a Pilates trial/class needs a format and a time; a package needs no schedule; pickleball keeps the old rule", () => {
+    expect(offerMissing({ kind: "class", title: "Mat" }, book, pilates).sort()).toEqual(["offer_format", "offer_schedule"]);
+    expect(offerMissing({ kind: "class", title: "1 kèm 1", format: "1 kèm 1", by_appointment: true }, book, pilates)).toEqual([]);
+    expect(offerMissing({ kind: "trial", title: "Thử", format: "Nhóm nhỏ", slots: ["tue-18:00"] }, book, pilates)).toEqual([]);
+    expect(offerMissing({ kind: "package", title: "Gói 10", sessions: 10 }, book, pilates)).toEqual([]);
+    expect(offerMissing({ kind: "package", title: "Gói 10" }, {}, pilates)).toEqual(["offer_booking"]);
+    const pickleball = { ...pilates, pilates: false };
+    expect(offerMissing({ kind: "package", title: "10 giờ sân" }, book, pickleball)).toEqual(["offer_schedule"]);
+    expect(pageMissing({ ...book, offers: [{ kind: "class", title: "Mat", slots: ["sat-08:00"] }] }, pilates)).toEqual(["offer_format"]);
+    expect(hasSchedule({ kind: "class", title: "Old", schedule: "T3, T5 18:00" })).toBe(true);
+  });
+
+  it("cleanContent drops empty studio facts and empty slot lists", () => {
+    expect(cleanContent({ studio: { languages: [], bring: " " }, offers: [{ kind: "class", title: "Mat", slots: [] }] })).toEqual({ offers: [{ kind: "class", title: "Mat" }] });
+  });
+
+  it("the public overlay carries studio facts, photos and videos", () => {
+    const m = applyPartnerOverlay({ id: "x", name: "UFiTU", offerings: [] } as unknown as BusinessProfileModel,
+      { publishedAt: "2026-12-02T10:00:00Z", content: { studio: { bring: "Tất" }, photos: ["x/0a1b2c3d4e5f.jpg"], videos: [{ url: "https://youtu.be/abc" }] } });
+    expect(m.partner).toMatchObject({ studio: { bring: "Tất" }, photos: ["x/0a1b2c3d4e5f.jpg"], videos: [{ url: "https://youtu.be/abc" }] });
   });
 });
