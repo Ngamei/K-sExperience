@@ -4,6 +4,7 @@
  * The database stays the authority: the client check only explains, it never decides.
  */
 import { z } from "zod";
+import { QA_A_MAX, QA_KEY_RE, QA_MAX, QA_Q_MAX, QA_Q_MIN, qaProblems } from "./qa";
 
 export const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
 export type Day = (typeof DAYS)[number];
@@ -86,7 +87,14 @@ export const PartnerContentSchema = z.object({
   }).strict().optional(),
   photos: z.array(z.string().regex(PHOTO_PATH_RE)).max(6).optional(),
   videos: z.array(z.object({ url: z.string().max(500).regex(VIDEO_URL_RE), title: z.string().trim().min(1).max(80).optional() }).strict()).max(6).optional(),
-}).strict().refine((c) => (c.lat === undefined) === (c.lon === undefined), { message: "pin_needs_both", path: ["lat"] });
+  // D191 · Q&A: suggested questions (key) or the owner's own (q), answered in a (optional while drafting)
+  qa: z.array(z.object({
+    key: z.string().regex(QA_KEY_RE).optional(),
+    q: z.string().trim().min(QA_Q_MIN).max(QA_Q_MAX).optional(),
+    a: z.string().trim().min(1).max(QA_A_MAX).optional(),
+  }).strict()).max(QA_MAX).optional(),
+}).strict().refine((c) => (c.lat === undefined) === (c.lon === undefined), { message: "pin_needs_both", path: ["lat"] })
+  .refine((c) => qaProblems(c.qa).length === 0, { message: "qa_rules", path: ["qa"] });
 export type PartnerContent = z.infer<typeof PartnerContentSchema>;
 
 /** Remove empty strings / empty arrays so optional fields are really absent (the database rejects "" for most). */
@@ -103,6 +111,8 @@ export function cleanContent(c: PartnerContent): PartnerContent {
     const st = Object.fromEntries(Object.entries(out.studio as Record<string, unknown>).filter(([, v]) => v !== undefined && !(typeof v === "string" && !v.trim()) && !(Array.isArray(v) && v.length === 0)));
     if (Object.keys(st).length) out.studio = st; else delete out.studio;
   }
+  // D191: a blank answer means "not answered yet" (the field is dropped, the picked question stays in the draft).
+  if (out.qa) out.qa = (out.qa as NonNullable<PartnerContent["qa"]>).map((x) => Object.fromEntries(Object.entries(x).filter(([, v]) => v !== undefined && !(typeof v === "string" && !v.trim())).map(([k, v]) => [k, (v as string).trim()])));
   return out as PartnerContent;
 }
 
