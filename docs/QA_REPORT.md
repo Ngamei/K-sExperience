@@ -12,7 +12,8 @@ PO asked to fix the ~130 Food venues whose neighbourhood showed the city ("TP. H
 | 4 | `tests/unit/venue-wards.test.ts` (new) | ✅ no exact-pin venue shows the city; fails on `main` before this change (128 ids) |
 | 5 | Generators | `data:validate` ✅ · `db:seed-sql`, `data:report`, `data:coverage`, `data:what-to-eat`, `data:neighbourhoods`, `data:food-coverage`, `data:gaps`, `data:profile-completeness`, `data:pilot`, `data:pilot-brief`, `exchange:export` — changed: `supabase/seed.sql`, `docs/NEIGHBOURHOOD_COVERAGE.md`, `research-exchange/exports/establishments.csv` |
 | 6 | `npm run db:pull` | not run — no Supabase credentials in this session |
-| 7 | `npm run qa` | running — result recorded in the next commit |
+| 7 | `npm run qa` (on `main` @ `6eeba0a`) | ✅ exit 0 — typecheck · lint · **446** unit/integration · build · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74** |
+| 8 | `npm run qa` after merging `main` @ `f0add9b` (#75, exchange schema regenerated) | QA2 |
 
 PR #70 (two Pasteur taprooms), last local run before its merge (`main` @ `1cf087d`… `082c346`): `npm run qa` exit 0 — 432 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 102 ✓ · e2e-modules 74 ✓; CI green on `99cfdd5`, merged as `6eeba0a`.
 
