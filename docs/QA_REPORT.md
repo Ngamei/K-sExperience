@@ -1,5 +1,15 @@
 # QA report
 
+## D187 three new Shopping items (2026-12-03, branch `claude/shopping-cc-shop-003`, `origin/main` @ `56a8d72` merged in)
+
+| Check | Result |
+| --- | --- |
+| `npm run data:research -- shopping` | 3 added, 0 updated, 0 errors → 11 items, 15 establishments, 19 offerings |
+| Generators after merging `main` | seed.sql, data reports, exchange export, profile completeness regenerated; `data:validate` passes |
+| `npm run qa` | typecheck, lint, 408 unit/integration ✓, build, e2e 229 ✓ (3 skipped), e2e-auth 88 ✓, e2e-modules 72 ✓ + **2 failed**: `journeys.spec.ts:115` expected exactly 8 Shopping cards |
+| Fix | test now reads the item count from `data/experiences/shopping.json` (≥ 11) and checks each D187 card by name |
+| `npx playwright test -c playwright.modules.config.ts` (same build) | 74 passed |
+
 ## Pilates studio editor + page — D184 (2026-12-02, branch `claude/pilates-portal`, `main` @ `51b8fd6` merged in)
 
 | # | Check | Result |
