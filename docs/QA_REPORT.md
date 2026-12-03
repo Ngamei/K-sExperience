@@ -15,8 +15,7 @@ Changed in `data/source/venue-research/geocoded.json` only; `npm run data:restau
 
 **Known issue (not fixed here):** ~130 other Food venues also show "TP. Hồ Chí Minh" as their neighbourhood, mostly from Google Maps place-link batches (PO-GMAPS-*) whose geocodes carry no ward. They need a ward lookup pass from their stored coordinates.
 
-| `npm run qa` | QA_PENDING |
-| --- | --- |
+`npm run qa` (after merging `main` @ `29c2c51`): exit 0 — 414 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 92 ✓ · e2e-modules 74 ✓.
 ## Partner Q&A — D191 (2026-12-03, branch `claude/partner-qa`, up to date with `main` @ `8bf6ac7`)
 
 | # | Check | Result |
