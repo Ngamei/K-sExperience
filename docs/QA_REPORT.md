@@ -33,6 +33,18 @@ Evidence: screenshots of the editor and the published sample page (desktop + mob
 | 2 | Same test with the fix | ✅ desktop + mobile; whole `access-control.spec.ts` 20/20 |
 | 3 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **414** unit/integration · build · e2e **231** + 3 skipped · auth e2e **94** · modules e2e **74** |
 
+## D192 / KEX-QA-04 ward check + two pin fixes (2026-12-03, branch `claude/shop-ward-check`, `main` @ `9efca1c` merged in)
+
+| Check | Result |
+| --- | --- |
+| `npx vitest run tests/unit/exchange.test.ts` | 14 passed (new: ward check, exact pins included; numbered / missing wards not compared) |
+| `npm run intake -- research-exchange/inbox/CC-SHOP-004.json` with source wards | rejected exactly JM 120 Quang Trung (pin in Thông Tây Hội, source Gò Vấp) and Levents 386/10 Lê Văn Sỹ (pin in Phú Nhuận, source Nhiêu Lộc) |
+| After re-pinning to OSM ways 32584390 / 154823449 (street) | 23/23 accepted; `--apply`: 0 added, 2 updated |
+| `npm run db:pull` | 0 differences |
+| `npm run qa` (before merging `main`) | exit 0 — 415 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 92 ✓ · e2e-modules 74 ✓ |
+| `npm run qa` (after merging `main` @ `9efca1c`) | exit 0 — 425 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 98 ✓ · e2e-modules 74 ✓ |
+| `npm run qa` (after merging `main` @ `85b1c6b`) | exit 0 — 425 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 100 ✓ · e2e-modules 74 ✓ |
+
 ## Booking requests + pay at the studio — D189, migration 0035 (2026-12-03, branch `claude/booking-request` from `main` @ `8bf6ac7`)
 
 | # | Check | Result |
