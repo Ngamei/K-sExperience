@@ -12,19 +12,19 @@
   "reconciliation": {
     "dishes": 204,
     "bucketSum": 204,
-    "dishesWithVenue": 133,
-    "realVenues": 1039,
+    "dishesWithVenue": 143,
+    "realVenues": 1049,
     "realVenuesOutsideHcmc": 0,
-    "venuesWithAtLeastOneDish": 1039,
-    "publicRealLinks": 1088,
+    "venuesWithAtLeastOneDish": 1049,
+    "publicRealLinks": 1101,
     "candidateLinksExcluded": 0,
     "sampleLinksExcluded": 0,
     "temporarilyUnavailableLinksExcluded": 0,
     "ok": true
   },
   "buckets": {
-    "0": 71,
-    "1-4": 77,
+    "0": 61,
+    "1-4": 87,
     "5+": 56
   },
   "scouting": [
@@ -264,7 +264,7 @@
       "formerDistrict": "Quận 1",
       "researchOwner": "claude-code (CC-CBDFOOD-001)",
       "overlapsGptFood001": false,
-      "dishesWithVenueInArea": 33,
+      "dishesWithVenueInArea": 35,
       "topDishesToScout": [
         {
           "id": "banh-da-cua-hai-phong",
@@ -379,7 +379,7 @@
       "formerDistrict": "Quận 7",
       "researchOwner": "claude-code (proposed CC-PMHFOOD-001)",
       "overlapsGptFood001": false,
-      "dishesWithVenueInArea": 24,
+      "dishesWithVenueInArea": 25,
       "topDishesToScout": [
         {
           "id": "hu-tieu-my-tho",
@@ -1217,9 +1217,9 @@
       "dishType": "rice",
       "prominence": 3,
       "lunch": true,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -1505,15 +1505,15 @@
       "dishType": "fried",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
         "q1-cbd": 0,
-        "phu-my-hung": 0
+        "phu-my-hung": 1
       }
     },
     {
@@ -3413,9 +3413,9 @@
       "dishType": "noodles",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3557,9 +3557,9 @@
       "dishType": "salad",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3575,9 +3575,9 @@
       "dishType": "stew",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3629,9 +3629,9 @@
       "dishType": "fried",
       "prominence": 3,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3881,9 +3881,9 @@
       "dishType": "coffee",
       "prominence": 2,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
@@ -3917,14 +3917,14 @@
       "dishType": "coffee",
       "prominence": 2,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 2,
+      "venuesIncludingTemporarilyUnavailable": 2,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
-        "q1-cbd": 0,
+        "q1-cbd": 1,
         "phu-my-hung": 0
       }
     },
@@ -3953,14 +3953,14 @@
       "dishType": "coffee",
       "prominence": 2,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,
         "sala-thu-thiem": 0,
-        "q1-cbd": 0,
+        "q1-cbd": 1,
         "phu-my-hung": 0
       }
     },
@@ -3989,9 +3989,9 @@
       "dishType": "coffee",
       "prominence": 2,
       "lunch": false,
-      "venues": 0,
-      "venuesIncludingTemporarilyUnavailable": 0,
-      "bucket": "0",
+      "venues": 1,
+      "venuesIncludingTemporarilyUnavailable": 1,
+      "bucket": "1-4",
       "pricedVenues": 0,
       "byArea": {
         "thao-dien": 0,

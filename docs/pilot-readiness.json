@@ -7,7 +7,7 @@
       20,
       25
     ],
-    "venues": 68,
+    "venues": 69,
     "ready": 3,
     "fields": {
       "pin": 25,
@@ -16,7 +16,7 @@
       "shareLink": 14,
       "priceUnit": 0,
       "contact": 3,
-      "sourceDate": 68
+      "sourceDate": 69
     },
     "worklist": [
       {
@@ -193,6 +193,17 @@
         ]
       },
       {
+        "id": "cong-caphe-ly-tu-trong",
+        "ready": false,
+        "missing": [
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
         "id": "goc-hue-nguyen-thai-binh-155-nguyen-thai-binh",
         "ready": false,
         "missing": [
@@ -296,17 +307,6 @@
         "ready": false,
         "missing": [
           "pin",
-          "price",
-          "shareLink",
-          "priceUnit",
-          "contact"
-        ]
-      },
-      {
-        "id": "cong-caphe-ly-tu-trong",
-        "ready": false,
-        "missing": [
-          "hours",
           "price",
           "shareLink",
           "priceUnit",
@@ -626,6 +626,18 @@
       },
       {
         "id": "bun-thang-thanh-thao-176-13-ly-tu-trong",
+        "ready": false,
+        "missing": [
+          "pin",
+          "hours",
+          "price",
+          "shareLink",
+          "priceUnit",
+          "contact"
+        ]
+      },
+      {
+        "id": "ca-phe-muoi-chu-long-nguyen-hue-66-nguyen-hue",
         "ready": false,
         "missing": [
           "pin",
