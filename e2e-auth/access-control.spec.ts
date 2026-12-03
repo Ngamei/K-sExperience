@@ -148,6 +148,29 @@ test("reviewer staff: read-only Admin Portal (no database saving, no membership 
   await expectCustomerSettings(page); // staff never see admin tools inside customer Settings either
 });
 
+test("KEX-SEC-01 (D194): a slow staff-role answer that lands after sign-out never opens the Admin Portal", async ({ page }) => {
+  const email = unique("slowrole");
+  await signup(page, email);
+  await mock(`/__role?email=${encodeURIComponent(email)}&role=admin`);
+  // Every staff-role lookup is held for 3 s, so the lookups started on page load are still in flight at sign-out.
+  let released = 0;
+  await page.route("**/rest/v1/user_roles**", async (route) => {
+    await new Promise((r) => setTimeout(r, 3000));
+    released++;
+    await route.continue().catch(() => {});
+  });
+  await page.goto("/admin/");
+  const auth = page.getByTestId("admin-auth");
+  await expect(auth).toContainText(email);
+  await expect(page.getByTestId("admin-role")).toHaveCount(0); // role still pending
+  await auth.getByRole("button", { name: "Sign out" }).click();
+  await expect(page.getByTestId("admin-locked")).toHaveAttribute("data-state", "guest");
+  await expect.poll(() => released, { timeout: 10_000 }).toBeGreaterThan(0); // the stale answer ("admin") has arrived
+  await page.waitForTimeout(500);
+  await expect(page.getByTestId("admin-locked")).toHaveAttribute("data-state", "guest");
+  for (const id of [...ADMIN_UI, "admin-role"]) await expect(page.getByTestId(id), id).toHaveCount(0);
+});
+
 test("admin: full portal, grants a test entitlement that the customer then sees", async ({ page, browser }) => {
   const customer = unique("cust");
   const other = await browser.newContext();

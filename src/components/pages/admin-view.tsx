@@ -80,7 +80,9 @@ export function AdminView() {
   // D115 (PO-approved option C): one experience choice for the whole Admin; "all" = cross-experience summary.
   const [mode, setMode] = useState<ExperienceId | "all">("all");
   const [user, setUser] = useState<User | null>(null);
-  const [role, setRole] = useState<StaffRole | null>(null);
+  // D194: a role is stored with the account it was read for and only counts for that same signed-in account.
+  const [roleOf, setRoleOf] = useState<{ userId: string; role: StaffRole | null } | null>(null);
+  const role = user && roleOf?.userId === user.id ? roleOf.role : null;
   const [email, setEmail] = useState("");
   const [authMsg, setAuthMsg] = useState("");
   const [checked, setChecked] = useState(false);
@@ -90,14 +92,31 @@ export function AdminView() {
 
   useEffect(() => {
     if (!sb) return;
+    // D194 (KEX-SEC-01): refreshes are sequenced — only the latest one may set user/role/checked, and nothing is set
+    // after unmount, so a slow role answer from an earlier refresh can never land after a sign-out or account switch.
+    let seq = 0;
+    let live = true;
     const refresh = async () => {
-      try { const u = await currentUser(sb); setUser(u); setRole(await staffRole(sb, u)); }
-      catch { setUser(null); setRole(null); } // fail closed on any auth/role error
-      finally { setChecked(true); }
+      const mine = ++seq;
+      const latest = () => live && mine === seq;
+      try {
+        const u = await currentUser(sb);
+        if (!latest()) return;
+        setUser(u);
+        const r = await staffRole(sb, u);
+        if (latest()) setRoleOf(u ? { userId: u.id, role: r } : null);
+      } catch {
+        if (latest()) { setUser(null); setRoleOf(null); } // fail closed on any auth/role error
+      } finally {
+        if (latest()) setChecked(true);
+      }
     };
     refresh();
-    const { data: sub } = sb.auth.onAuthStateChange(() => { refresh(); });
-    return () => sub.subscription.unsubscribe();
+    const { data: sub } = sb.auth.onAuthStateChange((event) => {
+      if (event === "SIGNED_OUT") { seq++; setUser(null); setRoleOf(null); setChecked(true); return; } // clear first, no async work
+      refresh();
+    });
+    return () => { live = false; sub.subscription.unsubscribe(); };
   }, [sb]);
 
   const canPersist = Boolean(sb && canEdit(role));
