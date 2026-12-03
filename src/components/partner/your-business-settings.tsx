@@ -6,7 +6,10 @@
  * The public page itself stays view-only.
  */
 import { useQuery } from "@tanstack/react-query";
-import { Bell, Plus, Store } from "lucide-react";
+import { Bell, CalendarCheck, Plus, Store } from "lucide-react";
+import { bookingBadges } from "@/lib/booking/api";
+import { bookingDict } from "@/lib/i18n/booking-dict";
+import { useT } from "@/lib/i18n/use-t";
 import { getSupabase, supabaseEnabled } from "@/lib/supabase/client";
 import { useAuth } from "@/components/shell/auth-provider";
 import { Badge } from "@/components/ui/badge";
@@ -42,6 +45,10 @@ function Section({ userId }: { userId: string }) {
   const submissions = useQuery({ queryKey: ["partner-submissions", userId], queryFn: () => mySubmissions(sb, userId), retry: false });
   const any = Boolean(listings.data?.length || requests.data?.length || submissions.data?.length);
   const notes = useQuery({ queryKey: ["partner-notes", userId], queryFn: () => myNotifications(sb), retry: false, enabled: any });
+  // D189: the in-app booking badge (new requests per branch); a Bookings row for branches that can take bookings.
+  const badges = useQuery({ queryKey: ["booking-badges"], queryFn: () => bookingBadges(sb), retry: false, enabled: Boolean(listings.data?.length) });
+  const { locale } = useT();
+  const bk = bookingDict(locale);
   const rows = listings.data ?? [];
   const pending = (requests.data ?? []).filter((r) => r.status === "new").length + (submissions.data ?? []).filter((x) => x.status === "new").length;
   if (!any) return null;
@@ -55,6 +62,10 @@ function Section({ userId }: { userId: string }) {
             <div key={l.establishment_id} data-branch={l.establishment_id} data-status={st.key} className="contents">
               <SettingsRow icon={Store} title={l.name} subtitle={st.text} href={`/partner/edit/?id=${encodeURIComponent(l.establishment_id)}`} testId="settings-branch"
                 value={l.role === "owner" ? <Badge tone="forest" data-testid="verified-business">{s.verifiedBusiness}</Badge> : undefined} />
+              {l.experiences.includes("sport") && (
+                <SettingsRow icon={CalendarCheck} title={`${bk.tabBookings} · ${l.name}`} href={`/partner/bookings/?id=${encodeURIComponent(l.establishment_id)}`} testId="settings-branch-bookings"
+                  value={(badges.data?.get(l.establishment_id) ?? 0) > 0 ? <Badge tone="ochre" data-testid="settings-bookings-badge">{fill(bk.newCount, { n: String(badges.data!.get(l.establishment_id)) })}</Badge> : undefined} />
+              )}
             </div>
           );
         })}

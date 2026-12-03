@@ -311,7 +311,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
       {m.type === "pilates" && m.partner ? (<>
         <div className="grid gap-5 md:grid-cols-3" data-testid="pilates-public">
           <div className="min-w-0 md:col-span-2">
-            <PilatesClasses p={m.partner} s={s} researched={m.offerings.length ? <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} /> : undefined} />
+            <PilatesClasses p={m.partner} s={s} est={previewing ? undefined : overlayId ?? undefined} isSample={m.isSample} researched={m.offerings.length ? <OfferingList items={m.offerings} s={s} testid={offeringTestId} thumb={thumb} /> : undefined} />
           </div>
           <div className="min-w-0 space-y-5">
             <PilatesStudioFacts p={m.partner} s={s} />
