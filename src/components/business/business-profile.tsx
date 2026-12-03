@@ -32,6 +32,7 @@ import { priceText, type PartnerOffer } from "@/lib/partner/content";
 import { PartnerPhoto } from "@/components/partner/partner-photo";
 import { isTestBusiness } from "@/lib/partner/api";
 import { PilatesClasses, PilatesMedia, PilatesStudioFacts } from "./pilates-public";
+import { BusinessQa } from "./business-qa";
 
 const DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"] as const;
 
@@ -314,6 +315,7 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
           </div>
           <div className="min-w-0 space-y-5">
             <PilatesStudioFacts p={m.partner} s={s} />
+            <BusinessQa items={m.partner.qa} s={s} locale={locale} />
             <PilatesMedia p={m.partner} s={s} name={m.name} />
           </div>
         </div>
@@ -357,6 +359,8 @@ export function BusinessProfile({ model: researched, back, actions, offeringTest
               : <div className="flex items-center justify-between gap-2 opacity-70" data-testid="action-claim" aria-disabled><span className="flex items-center gap-2"><Store className="size-4" aria-hidden /> {s.claim}</span><Badge tone="outline">{s.soon}</Badge></div>}
           </div>
         </div>
+        {/* D191: Q&A from the business (the Pilates layout shows it in the right column instead). */}
+        {m.type !== "pilates" && m.partner?.qa?.length ? <div className="min-w-0"><BusinessQa items={m.partner.qa} s={s} locale={locale} /></div> : null}
       </div>
     </article>
   );
