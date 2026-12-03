@@ -149,3 +149,62 @@ test("guests are asked to sign in before booking; a customer cannot open the stu
   await stranger.goto(`/partner/bookings/?id=${SAMPLE}`);
   await expect(stranger.getByTestId("partner-bookings-denied")).toBeVisible();
 });
+
+test("D198: a class with weekly times + “Customers book on K's” publishes without an outside link; booking is on in request mode", async ({ browser }) => {
+  const ownerEmail = unique("ks-studio");
+  const owner = await signedIn(browser, ownerEmail);
+  await mock(`/__seed-booking-studio?email=${encodeURIComponent(ownerEmail)}`); // published class without a link or K's booking
+  await owner.goto(`/partner/edit/?id=${SAMPLE}`);
+  await expect(owner.getByTestId("pilates-offers")).toBeVisible();
+  for (const d of ["mon", "tue", "wed", "thu", "fri", "sat"]) await owner.getByTestId(`pe-hours-${d}`).fill("07:00–20:00");
+  await expect(owner.getByTestId("pe-booking_url")).toHaveValue("");
+  // The existing class (no link, K's booking off by default) blocks publishing until K's booking is turned on
+  const old = owner.getByTestId("pilates-offer").first();
+  await expect(old.locator('[data-missing="offer_booking"]')).toBeVisible();
+  await expect(owner.getByTestId("partner-publish")).toBeDisabled();
+  await old.getByTestId("pilates-offer-toggle").click();
+  await expect(old.getByTestId("pilates-offer-ks-booking")).not.toBeChecked();
+  await old.getByTestId("pilates-offer-ks-booking").check();
+  await expect(old.getByTestId("pilates-offer-missing")).toHaveCount(0);
+  await old.getByTestId("pilates-offer-toggle").click();
+  // A package cannot be booked on K's: without a link it still blocks publishing (rule unchanged); remove it here
+  const pack = owner.locator('[data-testid="pilates-offer"][data-kind="package"]');
+  await expect(pack.locator('[data-missing="offer_booking"]')).toBeVisible();
+  await pack.getByTestId("pilates-offer-remove").click();
+  // A new class has K's booking on by default; it needs weekly times for that to count
+  await owner.getByTestId("pilates-add").click();
+  await owner.getByTestId("pilates-add-class").click();
+  const cls = owner.locator('[data-testid="pilates-offer"][data-open="true"]');
+  await cls.getByTestId("pilates-offer-title").fill("Mat buổi tối");
+  await cls.getByTestId("pilates-offer-format").selectOption("Nhóm nhỏ");
+  await cls.getByTestId("pilates-offer-max").fill("4");
+  await expect(cls.getByTestId("pilates-offer-ks-booking")).toBeChecked();
+  await expect(cls.locator('[data-missing="offer_booking"]')).toBeVisible(); // no weekly times yet
+  await cls.locator('[data-slot="tue-18:00"][data-testid="pilates-calendar-cell"]').click();
+  await expect(cls.getByTestId("pilates-offer-missing")).toHaveCount(0);
+  await expect(owner.getByTestId("partner-missing")).toHaveCount(0);
+  await owner.getByTestId("partner-publish").click();
+  await expect(owner).toHaveURL(new RegExp(`/partner/sample/\\?id=${SAMPLE}&published=1`));
+  const pub = (await (await mock("/__partner")).json()).pubs[SAMPLE].content;
+  expect(pub.booking_url).toBeUndefined();
+  expect(pub.offers.find((o: { title: string }) => o.title === "Mat buổi tối")).toMatchObject({ kind: "class", ks_booking: true, slots: ["tue-18:00"], max_people: 4 });
+
+  // Bookings tab: both classes take requests already (spots = max people)
+  await owner.goto(`/partner/bookings/?id=${SAMPLE}`);
+  await owner.locator('[data-testid="booking-settings-offer"]', { hasText: "Mat buổi tối" }).click();
+  const form = owner.getByTestId("booking-settings-form");
+  await expect(form).toHaveAttribute("data-offer", "Mat buổi tối");
+  await expect(form.locator('[data-testid="booking-mode"] [data-value="request"]')).toHaveAttribute("aria-checked", "true");
+  await expect(form.getByTestId("booking-spots")).toHaveValue("4");
+
+  // Customer (K's staff may book a sample): the class's times open K's booking sheet; no outside studio link
+  const custEmail = unique("ks-customer");
+  const customer = await signedIn(browser, custEmail);
+  await mock(`/__role?email=${encodeURIComponent(custEmail)}&role=admin`);
+  await customer.goto(`/partner/sample/?id=${SAMPLE}`);
+  const row = customer.locator('[data-testid="pilates-public-offer"]', { hasText: "Mat buổi tối" });
+  await expect(row.getByTestId("pilates-bookable-hint")).toBeVisible({ timeout: 15000 });
+  await expect(row.locator('a[target="_blank"]')).toHaveCount(0);
+  await row.locator('[data-testid="pilates-slot-book"][data-slot="tue-18:00"]').click();
+  await expect(customer.getByTestId("booking-sheet")).toBeVisible();
+});

@@ -490,7 +490,9 @@ createServer(async (req, res) => {
             if (!["trial", "class", "package"].includes(o.kind)) continue;
             if (o.kind !== "package" && !o.format) miss.push("offer_format");
             if (o.kind !== "package" && !(o.slots?.length || o.by_appointment || o.schedule)) miss.push("offer_schedule");
-            if (!(o.booking_url || d.booking_url)) miss.push("offer_booking");
+            // 0037 (D198): "customers book on K's" + weekly times counts as the booking method
+            const onKs = ["trial", "class"].includes(o.kind) && o.ks_booking && !o.by_appointment && (o.slots ?? []).length > 0;
+            if (!(o.booking_url || d.booking_url || onKs)) miss.push("offer_booking");
           }
         }
         // 0030 (D184, every type since D195): photos must be this branch's own uploads
@@ -500,6 +502,12 @@ createServer(async (req, res) => {
         const changed = (d.name ?? base.name) !== (prev.name ?? base.name) || (d.address ?? base.address) !== (prev.address ?? base.address);
         P.pubs[a.est] = { establishment_id: a.est, content: d, published_at: new Date().toISOString(), hidden: false };
         P.history.push({ id: randomUUID(), establishment_id: a.est, action: "publish", content: d, actor: sub, reason: null, created_at: new Date().toISOString() });
+        // 0037 (D198): a K's-booking class with weekly times gets booking requests ON the first time it is published
+        for (const o of d.offers ?? []) {
+          if (!(["trial", "class"].includes(o.kind) && o.ks_booking && !o.by_appointment && (o.slots ?? []).length)) continue;
+          const k = `${a.est}|${createHash("sha256").update(String(o.title ?? "").trim().toLowerCase()).digest("hex").slice(0, 12)}`;
+          db.booking.settings[k] ??= { mode: "request", spots: Math.min(Math.max(o.max_people ?? 1, 1), 100), free_cancel_hours: 12, reply_hours: 12, cutoff_hours: 2, payment_mode: "at_studio" };
+        }
         if (changed) notifyAll(a.est, "name-address-changed", { by: sub });
         return send(res, 200, { published_at: P.pubs[a.est].published_at, name_or_address_changed: changed });
       }
