@@ -8,7 +8,6 @@
 | 2 | `npm run intake -- research-exchange/inbox/CC-FOOD-020.json --apply` | ✅ 1 accepted (Heo quay Tây Bắc Mr Nhoi → khâu nhục), warning: street-level pin (house number not mapped). HCMC **145/204** dishes with a place |
 | 3 | `npm run data:validate` | ✅ 50 tests |
 | 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **431** unit/integration · build · e2e **231** + 3 skipped · auth e2e **102** · modules e2e **74** |
-
 | 5 | `npm run qa` after merging `main` @ `0ea7fe9` (ward check → renumbered D196) and `8c95a60` (0036 promotion) | ✅ exit 0 — **445** unit/integration · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74**; CI green on `1681e94` |
 
 Not run: `npm run db:pull -- --check` (no Supabase public settings in this session).
