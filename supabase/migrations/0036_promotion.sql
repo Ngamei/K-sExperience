@@ -567,3 +567,152 @@ begin
 end $$;
 revoke execute on function promotion_stats(text) from public, anon;
 grant execute on function promotion_stats(text) to authenticated;
+
+-- ---------------------------------------------------------------- booking seam wired (D189 bookings, migration 0035)
+-- Attribution (orchestrator, 03/12/2026; final rule needs PO): a confirmed booking is charged only if that customer,
+-- signed in, tapped this business's ad in the 7 days before requesting it. For this, a tap by a signed-in customer keeps
+-- their account id (never used for targeting; cleared if the account is deleted); anonymous taps stay anonymous.
+alter table promotion_events add column if not exists customer_id uuid references auth.users on delete set null;
+create index if not exists promotion_events_attr_idx on promotion_events (establishment_id, customer_id, created_at) where kind = 'tap' and customer_id is not null;
+
+create or replace function record_ad_tap(target text, viewer text, placement text default 'nearby') returns jsonb
+language plpgsql volatile security definer set search_path = public as $$
+declare c promotion_campaigns; x promotion_weekly_slots; eid uuid; charged boolean := false; price integer;
+begin
+  if viewer is null or viewer !~ '^[A-Za-z0-9-]{8,64}$' or placement not in ('nearby', 'category_list') then raise exception 'promotion_refused:bad_viewer' using errcode = 'P0001'; end if;
+  select * into c from promotion_campaigns where id::text = target;
+  if c.id is null then select * into x from promotion_weekly_slots where id::text = target; end if;
+  if c.id is null and x.id is null then return jsonb_build_object('counted', false, 'charged', false); end if;
+  if not exists (select 1 from promotion_events e where coalesce(e.campaign_id, e.slot_id) = coalesce(c.id, x.id) and e.viewer = record_ad_tap.viewer and e.day = promotion_today() and e.kind = 'view') then
+    return jsonb_build_object('counted', false, 'charged', false);
+  end if;
+  insert into promotion_events (campaign_id, slot_id, establishment_id, kind, placement, viewer, customer_id)
+  values (c.id, x.id, coalesce(c.establishment_id, x.establishment_id), 'tap', placement, viewer, auth.uid())
+  on conflict do nothing returning id into eid;
+  if eid is null then return jsonb_build_object('counted', false, 'charged', false); end if;
+  if c.id is not null and c.pay_model = 'per_tap' then
+    perform pg_advisory_xact_lock(hashtext('promotion:' || c.establishment_id));
+    if promotion_campaign_ok(c) then
+      price := promotion_unit_price('per_tap');
+      insert into promotion_ledger (establishment_id, amount, kind, campaign_id, ref) values (c.establishment_id, -price, 'tap', c.id, eid::text);
+      charged := true;
+    end if;
+  end if;
+  return jsonb_build_object('counted', true, 'charged', charged);
+end $$;
+revoke execute on function record_ad_tap(text, text, text) from public;
+grant execute on function record_ad_tap(text, text, text) to anon, authenticated;
+
+create or replace function promotion_booking_attributed(b bookings) returns boolean
+language sql stable security definer set search_path = public as $$
+  select exists (select 1 from promotion_events e where e.kind = 'tap' and e.establishment_id = b.establishment_id and e.customer_id = b.customer_id
+                 and e.created_at <= b.created_at and e.created_at > b.created_at - interval '7 days')
+$$;
+revoke execute on function promotion_booking_attributed(bookings) from public, anon, authenticated;
+
+-- Never blocks or fails the booking: any problem with the charge is swallowed (the booking is the customer's and the studio's).
+create or replace function promotion_booking_confirmed(b bookings) returns void
+language plpgsql volatile security definer set search_path = public as $$
+begin
+  if promotion_booking_attributed(b) then perform promotion_charge_booking(b.establishment_id, b.code); end if;
+exception when others then null;
+end $$;
+revoke execute on function promotion_booking_confirmed(bookings) from public, anon, authenticated;
+
+create or replace function promotion_booking_no_show(b bookings) returns void
+language plpgsql volatile security definer set search_path = public as $$
+begin
+  perform promotion_refund_booking(b.establishment_id, b.code);
+exception when others then null;
+end $$;
+revoke execute on function promotion_booking_no_show(bookings) from public, anon, authenticated;
+
+-- 0035's functions, unchanged except for the marked promotion calls.
+create or replace function accept_suggestion(bid text, accept boolean) returns text
+language plpgsql volatile security definer set search_path = public as $$
+declare uid uuid := auth.uid(); b bookings; s booking_settings;
+begin
+  if uid is null then raise exception 'not_authenticated' using errcode = '28000'; end if;
+  perform booking_expire();
+  select * into b from bookings where id = booking_id(bid) for update;
+  if b is null or b.customer_id <> uid then raise exception 'booking_refused:not_found' using errcode = 'P0001'; end if;
+  if b.status <> 'suggested' then raise exception 'booking_refused:bad_transition' using errcode = 'P0001'; end if;
+  if not accept then
+    update bookings set status = 'cancelled_by_customer', updated_at = now() where id = b.id;
+    return 'cancelled_by_customer';
+  end if;
+  select * into s from booking_settings where establishment_id = b.establishment_id and offer_key = b.offer_key;
+  perform pg_advisory_xact_lock(hashtext(b.establishment_id || '|' || b.offer_key || '|' || b.suggested_start::text));
+  if booking_taken(b.establishment_id, b.offer_key, b.suggested_start, b.id) + b.party_size > coalesce(s.spots, 1) then
+    raise exception 'booking_refused:full' using errcode = 'P0001';
+  end if;
+  update bookings set status = 'confirmed', slot_start = b.suggested_start, slot_end = b.suggested_end, suggested_start = null, suggested_end = null, updated_at = now()
+  where id = b.id;
+  perform promotion_booking_confirmed(b);  -- D190 seam
+  perform partner_notify_all(b.establishment_id, 'booking-accepted', jsonb_build_object('booking', b.id, 'code', b.code));
+  return 'confirmed';
+end $$;
+revoke execute on function accept_suggestion(text, boolean) from public, anon;
+grant execute on function accept_suggestion(text, boolean) to authenticated;
+
+create or replace function respond_booking(bid text, action text, suggested timestamptz default null, message text default null) returns text
+language plpgsql volatile security definer set search_path = public as $$
+declare uid uuid := auth.uid(); b bookings; s booking_settings; o jsonb; msg text := nullif(btrim(coalesce(message, '')), '');
+begin
+  if uid is null then raise exception 'not_authenticated' using errcode = '28000'; end if;
+  perform booking_expire();
+  select * into b from bookings where id = booking_id(bid) for update;
+  if b is null or not is_partner_of(b.establishment_id) then raise exception 'booking_refused:not_found' using errcode = 'P0001'; end if;
+  if b.status <> 'requested' then raise exception 'booking_refused:bad_transition' using errcode = 'P0001'; end if;
+  if msg is not null and char_length(msg) > 500 then raise exception 'booking_refused:message_too_long' using errcode = 'P0001'; end if;
+  if action = 'confirm' then
+    update bookings set status = 'confirmed', studio_message = msg, updated_at = now(), decided_at = now() where id = b.id;
+    perform promotion_booking_confirmed(b);  -- D190 seam
+    return 'confirmed';
+  elsif action = 'decline' then
+    update bookings set status = 'declined', studio_message = msg, updated_at = now(), decided_at = now() where id = b.id;
+    return 'declined';
+  elsif action = 'suggest' then
+    select * into s from booking_settings where establishment_id = b.establishment_id and offer_key = b.offer_key;
+    if suggested is null or suggested <= now() + make_interval(hours => coalesce(s.cutoff_hours, 0)) or suggested > now() + interval '30 days'
+       or suggested = b.slot_start then
+      raise exception 'booking_refused:bad_suggestion' using errcode = 'P0001';
+    end if;
+    perform pg_advisory_xact_lock(hashtext(b.establishment_id || '|' || b.offer_key || '|' || suggested::text));
+    if booking_taken(b.establishment_id, b.offer_key, suggested, b.id) + b.party_size > coalesce(s.spots, 1) then
+      raise exception 'booking_refused:full' using errcode = 'P0001';
+    end if;
+    update bookings set status = 'suggested', suggested_start = suggested, suggested_end = suggested + (b.slot_end - b.slot_start),
+      studio_message = msg, updated_at = now(), decided_at = now() where id = b.id;
+    return 'suggested';
+  end if;
+  raise exception 'booking_refused:bad_action' using errcode = 'P0001';
+end $$;
+revoke execute on function respond_booking(text, text, timestamptz, text) from public, anon;
+grant execute on function respond_booking(text, text, timestamptz, text) to authenticated;
+
+create or replace function mark_attendance(bid text, attended boolean) returns text
+language plpgsql volatile security definer set search_path = public as $$
+declare uid uuid := auth.uid(); b bookings; exp text;
+begin
+  if uid is null then raise exception 'not_authenticated' using errcode = '28000'; end if;
+  select * into b from bookings where id = booking_id(bid) for update;
+  if b is null or not is_partner_of(b.establishment_id) then raise exception 'booking_refused:not_found' using errcode = 'P0001'; end if;
+  if not (b.status = 'confirmed' or (b.status = 'no_show' and attended)) then raise exception 'booking_refused:bad_transition' using errcode = 'P0001'; end if;
+  if now() < b.slot_start - interval '1 hour' then raise exception 'booking_refused:not_yet' using errcode = 'P0001'; end if;
+  update bookings set status = case when attended then 'attended' else 'no_show' end, updated_at = now() where id = b.id;
+  if not attended then perform promotion_booking_no_show(b); end if;  -- D190 seam
+  if attended and not (select r.is_sample from restaurants r where r.id = b.establishment_id) then
+    select e.experience_id into exp from establishment_experiences e where e.establishment_id = b.establishment_id
+      order by (e.experience_id = 'sport') desc, e.experience_id limit 1;
+    if exp is not null then
+      insert into experience_history (user_id, experience_id, item_type, item_id, action, occurred_on)
+      values (b.customer_id, exp, 'establishment', b.establishment_id, 'visited', (b.slot_start at time zone 'Asia/Ho_Chi_Minh')::date)
+      on conflict do nothing;
+    end if;
+  end if;
+  return case when attended then 'attended' else 'no_show' end;
+end $$;
+revoke execute on function mark_attendance(text, boolean) from public, anon;
+grant execute on function mark_attendance(text, boolean) to authenticated;
+

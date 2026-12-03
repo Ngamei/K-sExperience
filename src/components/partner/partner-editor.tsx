@@ -24,7 +24,11 @@ import { card, errorText, field, label, PartnerGate, PartnerShell, usePartnerStr
 import { PilatesOffers, PilatesStudioSection } from "./pilates-editor";
 import { QaSection } from "./qa-editor";
 import { PartnerPhoto } from "./partner-photo";
+<<<<<<< HEAD
 import { PartnerTabs } from "./promotion-tab";
+=======
+import { BranchTabs } from "./partner-bookings";
+>>>>>>> origin/main
 
 const DAY_LABEL: Record<Day, string> = { mon: "T2", tue: "T3", wed: "T4", thu: "T5", fri: "T6", sat: "T7", sun: "CN" };
 type HoursText = Record<Day, string>;
@@ -160,6 +164,8 @@ function EditorForm({ id, userId, role, listing: base, published, initial, draft
           <Button asChild size="sm" variant="outline" className="bg-paper text-forest"><Link href="/settings/#your-business">{s.close}</Link></Button>
         </span>
       </div>
+
+      {pilates && <BranchTabs id={id} active="page" />}
 
       {conflict && (
         <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-[#fff1c2] p-3 text-sm text-[#5f4a0f]" role="alert" data-testid="partner-conflict">

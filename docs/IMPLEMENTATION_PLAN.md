@@ -105,6 +105,8 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D103 Nail & beauty split from Spa & wellness (coming soon; migration 0024); next: BEAUTY-02 images, BEAUTY-03 venues
 - [x] D106–D108 (migration 0025): editor speaks the business type; nail services menu (groups, duration, price types, add-ons, how to book, nail page rule); restaurant dishes link to K's catalogue with variants
 - [x] D117 "My business isn't listed" (migration 0026, S6-04): submission with duplicate check → Admin calls back, links a listing (owner invite) or declines; Verified business endpoint, K's Partner optional
+- [x] D189 Booking requests + pay at the studio (migration 0035, WS1): per-class settings, customer sheet, My bookings, studio Bookings tab, attendance → Passport — `test:db`, unit, auth e2e
+- [ ] D189 follow-ups blocked on PO (rule 8): booking email / Zalo notifications (BOOK-02)
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
 - [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview
@@ -116,6 +118,6 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] Sponsored card in Nearby (food) and the experience category lists; "Why am I seeing this?" + report
 - [x] Tests: unit (VietQR payload/CRC, QR encoder round trip, insertion rule), e2e-auth (owner tab on `sample-pilates-studio`, public label, off → none)
 - [ ] **Needs PO:** prices, K's company bank account, VAT invoicing for top-ups, unused-balance refund terms, per-booking attribution rule, auto-credit provider (rule 8)
-- [ ] Wire the seam after D189 merges: confirmed booking → `promotion_charge_booking`, no-show → `promotion_refund_booking` (orchestrator)
+- [x] Seam wired to D189 (in 0036): confirm / accepted suggestion → charge if the customer tapped the ad ≤ 7 days before requesting; no-show → refund; never blocks the booking (`SEAM:` DB tests)
 - [ ] Later: map pins for ads; "Gợi ý tuần này" block outside the list top slot
 - [ ] D191 Q&A (migration 0034, PARTNER-17): suggested questions per business type + own questions in the editor, public "Hỏi đáp" accordion (answered only) — PR open; next: customer questions / chat (PARTNER-18, later)

@@ -1143,12 +1143,12 @@ reset role;
 -- 0036 D190: promotion — prepaid balance, campaigns, weekly slots, sponsored slot, booking-charge seam ------------
 reset role;
 insert into auth.users (id, email, email_confirmed_at) values
-  ('00000000-0000-0000-0000-000000000201', 'promo-a@example.com', now()),
-  ('00000000-0000-0000-0000-000000000202', 'promo-b@example.com', now());
+  ('00000000-0000-0000-0000-000000000301', 'promo-a@example.com', now()),
+  ('00000000-0000-0000-0000-000000000302', 'promo-b@example.com', now());
 -- A owns pho-bo-nam-dinh-725-tan-son, B owns goi-cuon-chi-lien-67-bui-quang-la (same neighbourhood); both pages published.
 insert into partner_access (establishment_id, user_id, role, source) values
-  ('pho-bo-nam-dinh-725-tan-son', '00000000-0000-0000-0000-000000000201', 'owner', 'invitation'),
-  ('goi-cuon-chi-lien-67-bui-quang-la', '00000000-0000-0000-0000-000000000202', 'owner', 'invitation');
+  ('pho-bo-nam-dinh-725-tan-son', '00000000-0000-0000-0000-000000000301', 'owner', 'invitation'),
+  ('goi-cuon-chi-lien-67-bui-quang-la', '00000000-0000-0000-0000-000000000302', 'owner', 'invitation');
 insert into partner_publications (establishment_id, content) values ('pho-bo-nam-dinh-725-tan-son', '{}'), ('goi-cuon-chi-lien-67-bui-quang-la', '{}'), ('sample-pilates-studio', '{}');
 create temp table promo (k text primary key, v text);
 grant all on promo to anon, authenticated;
@@ -1157,7 +1157,7 @@ insert into promo select 'lon', lon::text from restaurants where id = 'pho-bo-na
 insert into results select 'AD: off by default — disabled, no prices, no bank account (the PO sets them)', s.enabled = false and s.price_per_booking is null and s.price_per_tap is null
   and s.weekly_slot_price is null and s.bank_bin is null and s.bank_account_no is null and s.bank_account_name is null and s.max_weekly_slots_per_area = 2 from promotion_settings s;
 set role authenticated;
-set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
 do $$ begin
   begin perform create_topup('pho-bo-nam-dinh-725-tan-son', 500000); insert into results values ('AD: top-up closed until K''s bank account is set', false);
   exception when others then insert into results values ('AD: top-up closed until K''s bank account is set', sqlerrm like '%topup_not_open%'); end;
@@ -1172,7 +1172,7 @@ do $$ begin
   begin perform staff_save_promotion_settings('{"enabled":true,"bank_bin":"12"}'); insert into results values ('AD: a bad bank BIN is refused', false);
   exception when others then insert into results values ('AD: a bad bank BIN is refused', sqlerrm like '%bad_settings%'); end;
 end $$;
-set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
 insert into promo select 'topup', (create_topup('pho-bo-nam-dinh-725-tan-son', 100000))->>'id';
 insert into results select 'AD: the owner gets a unique "KSAD XXXXX" transfer reference', reference ~ '^KSAD [A-HJ-NP-Z2-9]{5}$' and status = 'pending' from promotion_topups where id = (select v::uuid from promo where k = 'topup');
 do $$ begin
@@ -1201,7 +1201,7 @@ do $$ begin
 end $$;
 -- campaign: per booking, Nearby, 3 km, daily cap = one booking
 set role authenticated;
-set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
 select save_campaign('pho-bo-nam-dinh-725-tan-son', '{"pay_model":"per_booking","placements":["nearby"],"radius_km":3,"daily_cap":50000}');
 do $$ begin
   begin perform save_campaign('pho-bo-nam-dinh-725-tan-son', '{"pay_model":"per_booking","placements":["passport"],"daily_cap":50000}'); insert into results values ('AD: ads only in Nearby / category lists (never passport, dishes, reviews)', false);
@@ -1228,7 +1228,7 @@ insert into results select 'AD: a no-show refunds that booking once', (select v 
   and promotion_balance('pho-bo-nam-dinh-725-tan-son') = 100000;
 -- per tap: counted once per viewer per day, only after a view; charged while the balance + cap allow
 set role authenticated;
-set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
 insert into promo select 'cid', save_campaign('pho-bo-nam-dinh-725-tan-son', '{"pay_model":"per_tap","placements":["nearby","category_list"],"radius_km":3,"daily_cap":4000}')::text;
 set role anon;
 set request.jwt.claim.sub = '';
@@ -1242,14 +1242,14 @@ reset role;
 insert into results select 'AD: one tap charge in the ledger', (select count(*) from promotion_ledger where kind = 'tap') = 1 and promotion_balance('pho-bo-nam-dinh-725-tan-son') = 98000;
 -- the owner pauses; an automatic stop (3 open reports) can only be lifted by staff
 set role authenticated;
-set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
 insert into results select 'AD: owner pauses → no ad', pause_campaign('pho-bo-nam-dinh-725-tan-son', true) = 'paused' and get_sponsored('category_list', 'food') is null;
 insert into results select 'AD: owner resumes their own pause', pause_campaign('pho-bo-nam-dinh-725-tan-son', false) = 'active';
 reset role;
 insert into info_reports (establishment_id, experience, category, details) select 'pho-bo-nam-dinh-725-tan-son', 'food', 'other', 'Test report ' || g from generate_series(1, 3) g;
 insert into results select 'AD: 3 open reports stop the campaign automatically', status = 'stopped_auto' and stop_reason = 'reports' from promotion_campaigns where establishment_id = 'pho-bo-nam-dinh-725-tan-son';
 set role authenticated;
-set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
 do $$ begin
   begin perform pause_campaign('pho-bo-nam-dinh-725-tan-son', false); insert into results values ('AD: only staff lift an automatic stop', false);
   exception when others then insert into results values ('AD: only staff lift an automatic stop', sqlerrm like '%staff_must_resume%'); end;
@@ -1264,10 +1264,10 @@ end $$;
 insert into results select 'AD: the refused purchase left no slot', count(*) = 0 from promotion_weekly_slots;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
 select staff_adjust_balance('pho-bo-nam-dinh-725-tan-son', 300000, 'Test credit for a slot'), staff_adjust_balance('goi-cuon-chi-lien-67-bui-quang-la', 300000, 'Test credit for a slot');
-set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
 insert into results select 'AD: A buys next week''s slot from the balance', buy_weekly_slot('pho-bo-nam-dinh-725-tan-son', 'food', promotion_next_monday()) = 98000;
 insert into results select 'AD: the grid shows it as mine', (promotion_weekly_grid('pho-bo-nam-dinh-725-tan-son', 'food')->0->>'mine')::boolean;
-set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000302';
 do $$ begin
   begin perform buy_weekly_slot('goi-cuon-chi-lien-67-bui-quang-la', 'food', promotion_next_monday()); insert into results values ('AD: weekly capacity per area is enforced', false);
   exception when others then insert into results values ('AD: weekly capacity per area is enforced', sqlerrm like '%week_full%'); end;
@@ -1300,6 +1300,254 @@ insert into results select 'AD: internal promotion functions are not executable 
   where n.nspname = 'public' and p.proname in ('promotion_ledger_guard', 'promotion_report_check', 'promotion_balance', 'promotion_unit_price', 'promotion_auto_stop', 'promotion_listing_ok', 'promotion_campaign_ok', 'promotion_spent_today', 'promotion_charge_booking', 'promotion_refund_booking')
     and (has_function_privilege('anon', p.oid, 'execute') or has_function_privilege('authenticated', p.oid, 'execute')));
 insert into results select 'AD: switched off → nothing is shown', get_sponsored('category_list', 'food') is null;
+-- 0035 D189: booking requests + pay at the studio -----------------------------------------------------------
+reset role;
+insert into auth.users (id, email, email_confirmed_at) values
+  ('00000000-0000-0000-0000-000000000201', 'studio@example.com', now()), ('00000000-0000-0000-0000-000000000202', 'custa@example.com', now()),
+  ('00000000-0000-0000-0000-000000000203', 'custb@example.com', now()), ('00000000-0000-0000-0000-000000000204', 'custc@example.com', now());
+insert into user_profiles (user_id, display_name) values ('00000000-0000-0000-0000-000000000202', 'Minh Anh')
+  on conflict (user_id) do update set display_name = excluded.display_name;
+insert into partner_access (establishment_id, user_id, source) values ('ufitu-pilates-dang-thi-nhu', '00000000-0000-0000-0000-000000000201', 'invitation');
+insert into partner_publications (establishment_id, content) values ('ufitu-pilates-dang-thi-nhu', '{"offers":[
+  {"kind":"class","title":"Reformer nhóm nhỏ","price_vnd":450000,"unit":"buổi","duration_min":50,"format":"Nhóm nhỏ","max_people":6,
+   "slots":["mon-18:00","tue-18:00","wed-18:00","thu-18:00","fri-18:00","sat-18:00","sun-18:00","mon-07:00","tue-07:00","wed-07:00","thu-07:00","fri-07:00","sat-07:00","sun-07:00"]},
+  {"kind":"trial","title":"Buổi tập thử","by_appointment":true},
+  {"kind":"package","title":"Gói 10 buổi","price_vnd":4000000,"sessions":10}]}'::jsonb);
+insert into partner_publications (establishment_id, content) values ('sample-pilates-studio', '{"offers":[
+  {"kind":"class","title":"Lớp mẫu","slots":["mon-18:00","tue-18:00","wed-18:00","thu-18:00","fri-18:00","sat-18:00","sun-18:00"]}]}'::jsonb)
+  on conflict (establishment_id) do update set content = excluded.content;
+insert into booking_settings (establishment_id, offer_key, mode, spots) values ('sample-pilates-studio', booking_offer_key('Lớp mẫu'), 'request', 5);
+create temp table bk (k text primary key, v text);
+grant all on bk to anon, authenticated;
+-- T = the day after tomorrow, 18:00 in HCMC; T2 = one day later; Y = yesterday 18:00
+insert into bk values
+  ('T', (((now() at time zone 'Asia/Ho_Chi_Minh')::date + 2 + time '18:00') at time zone 'Asia/Ho_Chi_Minh')::text),
+  ('T2', (((now() at time zone 'Asia/Ho_Chi_Minh')::date + 3 + time '18:00') at time zone 'Asia/Ho_Chi_Minh')::text),
+  ('Y', (((now() at time zone 'Asia/Ho_Chi_Minh')::date - 1 + time '18:00') at time zone 'Asia/Ho_Chi_Minh')::text),
+  ('key', booking_offer_key('Reformer nhóm nhỏ')), ('skey', booking_offer_key('Lớp mẫu')), ('tkey', booking_offer_key('Buổi tập thử')), ('pkey', booking_offer_key('Gói 10 buổi'));
+-- (a) guests: settings are public, nothing else
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'B: guests read bookable offers (trial + class, booking off by default; packages never)',
+  jsonb_array_length(booking_offer_settings('ufitu-pilates-dang-thi-nhu')->'offers') = 2
+  and (select bool_and(o->>'mode' = 'off') from jsonb_array_elements(booking_offer_settings('ufitu-pilates-dang-thi-nhu')->'offers') o)
+  and (booking_offer_settings('ufitu-pilates-dang-thi-nhu')->'offers'->0->>'spots')::int = 6;
+insert into results select 'B: guests learn nothing about a sample''s booking', jsonb_array_length(booking_offer_settings('sample-pilates-studio')->'offers') = 0;
+insert into results select 'B: guests read no bookings', count(*) = 0 from bookings;
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz); insert into results values ('B: guests cannot request', false);
+  exception when others then insert into results values ('B: guests cannot request', true); end;
+end $$;
+-- (b) booking is off until the studio turns it on; only the studio can
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz); insert into results values ('B: no request while booking is off', false);
+  exception when others then insert into results values ('B: no request while booking is off', sqlerrm like '%booking_off%'); end;
+  begin perform set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"request","spots":2}'); insert into results values ('B: a customer cannot change booking settings', false);
+  exception when others then insert into results values ('B: a customer cannot change booking settings', sqlerrm like '%not_partner%'); end;
+  begin insert into booking_settings (establishment_id, offer_key, mode) values ('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), 'request'); insert into results values ('B: settings are never written directly', false);
+  exception when others then insert into results values ('B: settings are never written directly', true); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+do $$ begin
+  begin perform set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'tkey'), '{"mode":"request"}'); insert into results values ('B: an offer without class times cannot take requests', false);
+  exception when others then insert into results values ('B: an offer without class times cannot take requests', sqlerrm like '%offer_has_no_times%'); end;
+  begin perform set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'pkey'), '{"mode":"request"}'); insert into results values ('B: packages are not bookable', false);
+  exception when others then insert into results values ('B: packages are not bookable', sqlerrm like '%offer_not_published%'); end;
+end $$;
+select set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"request","spots":2,"free_cancel_hours":12,"reply_hours":12,"cutoff_hours":2}');
+insert into results select 'B: the studio turns booking on for one class', (select mode from booking_settings where establishment_id = 'ufitu-pilates-dang-thi-nhu') = 'request';
+-- (c) requests: class times only, not too late / far, capacity, one per slot, phone only when shared
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+insert into bk select 'A', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz, 1, true, 'Lần đầu, hơi đau lưng', false, null)->>'id';
+insert into results select 'B: a request is stored with a KS- code, the studio''s own price and reply deadline', status = 'requested' and code ~ '^KS-[2-9A-HJ-NP-Z]{5}$'
+  and price_vnd = 450000 and price_unit = 'buổi' and customer_name = 'Minh Anh' and slot_end - slot_start = interval '50 minutes'
+  and reply_deadline <= now() + interval '12 hours' and payment_mode = 'at_studio' and customer_phone is null
+  from bookings where id = (select v from bk where k = 'A')::uuid;
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz + interval '30 minutes'); insert into results values ('B: only the studio''s weekly class times', false);
+  exception when others then insert into results values ('B: only the studio''s weekly class times', sqlerrm like '%not_a_class_time%'); end;
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'Y')::timestamptz); insert into results values ('B: no booking in the past', false);
+  exception when others then insert into results values ('B: no booking in the past', sqlerrm like '%too_late%'); end;
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz + interval '21 days'); insert into results values ('B: no booking beyond 2 weeks', false);
+  exception when others then insert into results values ('B: no booking beyond 2 weeks', sqlerrm like '%too_far%'); end;
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz); insert into results values ('B: one open booking per class time', false);
+  exception when others then insert into results values ('B: one open booking per class time', sqlerrm like '%already_booked%'); end;
+  begin perform request_booking('sample-pilates-studio', (select v from bk where k = 'skey'), (select v from bk where k = 'T')::timestamptz); insert into results values ('B: customers cannot book a sample', false);
+  exception when others then insert into results values ('B: customers cannot book a sample', sqlerrm like '%unknown_listing%'); end;
+  begin insert into bookings (code, establishment_id, customer_id, customer_name, offer_key, offer_title, offer_kind, slot_start, slot_end, party_size, free_cancel_hours, reply_deadline)
+    values ('KS-AAAAA', 'ufitu-pilates-dang-thi-nhu', '00000000-0000-0000-0000-000000000202', 'x', 'k', 't', 'class', now() + interval '1 day', now() + interval '25 hours', 1, 1, now() + interval '1 hour');
+    insert into results values ('B: bookings are never written directly', false);
+  exception when others then insert into results values ('B: bookings are never written directly', true); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000203';
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz, 2); insert into results values ('B: capacity counts requested places', false);
+  exception when others then insert into results values ('B: capacity counts requested places', sqlerrm like '%full%'); end;
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz, 1, false, null, true, 'abc'); insert into results values ('B: a shared phone must be a phone number', false);
+  exception when others then insert into results values ('B: a shared phone must be a phone number', sqlerrm like '%phone%'); end;
+end $$;
+insert into bk select 'B', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz, 1, false, null, true, '0901 234 567')->>'id';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000204';
+do $$ begin
+  begin perform request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz); insert into results values ('B: a full class time refuses more requests', false);
+  exception when others then insert into results values ('B: a full class time refuses more requests', sqlerrm like '%full%'); end;
+end $$;
+-- (d) who sees what
+insert into results select 'B: another customer sees no one else''s bookings', count(*) = 0 from bookings;
+do $$ begin
+  begin perform partner_bookings('ufitu-pilates-dang-thi-nhu'); insert into results values ('B: a customer cannot open the studio''s list', false);
+  exception when others then insert into results values ('B: a customer cannot open the studio''s list', sqlerrm like '%not_partner%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+insert into results select 'B: a customer sees only their own bookings', count(*) = 1 and bool_and(customer_id = '00000000-0000-0000-0000-000000000202') from bookings;
+insert into results select 'B: my_bookings lists the caller''s bookings with the place name', jsonb_array_length(my_bookings()) = 1 and my_bookings()->0->>'establishment_name' is not null;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'B: the studio sees its bookings (name + note), never the account id; the phone only when shared',
+  jsonb_array_length(j) = 2 and not (j->0 ? 'customer_id') and not (j->1 ? 'customer_id')
+  and (select count(*) from jsonb_array_elements(j) e where e->>'customer_phone' is not null) = 1
+  and (select e->>'customer_phone' from jsonb_array_elements(j) e where e->>'customer_name' = 'Minh Anh') is null
+  and (select e->>'note' from jsonb_array_elements(j) e where e->>'customer_name' = 'Minh Anh') = 'Lần đầu, hơi đau lưng'
+  from (select partner_bookings('ufitu-pilates-dang-thi-nhu') j) x;
+insert into results select 'B: the studio''s badge counts new requests', new_requests = 2 from partner_booking_badges() where establishment_id = 'ufitu-pilates-dang-thi-nhu';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'B: K''s staff can read bookings to help', count(*) >= 2 from bookings where establishment_id = 'ufitu-pilates-dang-thi-nhu';
+do $$ begin
+  begin perform respond_booking((select v from bk where k = 'A'), 'confirm'); insert into results values ('B: K''s staff cannot answer for the studio', false);
+  exception when others then insert into results values ('B: K''s staff cannot answer for the studio', sqlerrm like '%not_found%'); end;
+end $$;
+update bookings set status = 'confirmed' where id = (select v from bk where k = 'A')::uuid;
+reset role;
+insert into results select 'B: staff updates have no effect', status = 'requested' from bookings where id = (select v from bk where k = 'A')::uuid;
+-- (e) transitions: confirm / suggest → accept / decline; cancel; attendance
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+do $$ begin
+  begin perform respond_booking((select v from bk where k = 'A'), 'confirm'); insert into results values ('B: a customer cannot confirm their own request', false);
+  exception when others then insert into results values ('B: a customer cannot confirm their own request', sqlerrm like '%not_found%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'B: the studio confirms a request', respond_booking((select v from bk where k = 'A'), 'confirm', null, 'Hẹn gặp bạn') = 'confirmed';
+do $$ begin
+  begin perform respond_booking((select v from bk where k = 'A'), 'decline'); insert into results values ('B: a confirmed booking cannot be answered again', false);
+  exception when others then insert into results values ('B: a confirmed booking cannot be answered again', sqlerrm like '%bad_transition%'); end;
+  begin perform respond_booking((select v from bk where k = 'B'), 'suggest', (select v from bk where k = 'Y')::timestamptz); insert into results values ('B: a suggestion must be in the future', false);
+  exception when others then insert into results values ('B: a suggestion must be in the future', sqlerrm like '%bad_suggestion%'); end;
+  begin perform mark_attendance((select v from bk where k = 'A'), true); insert into results values ('B: attendance only once the class is near', false);
+  exception when others then insert into results values ('B: attendance only once the class is near', sqlerrm like '%not_yet%'); end;
+end $$;
+insert into results select 'B: the studio suggests another time', respond_booking((select v from bk where k = 'B'), 'suggest', (select v from bk where k = 'T2')::timestamptz, 'Thứ Năm còn chỗ ạ') = 'suggested';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+do $$ begin
+  begin perform accept_suggestion((select v from bk where k = 'B'), true); insert into results values ('B: only the customer answers a suggestion', false);
+  exception when others then insert into results values ('B: only the customer answers a suggestion', sqlerrm like '%not_found%'); end;
+  begin perform accept_suggestion((select v from bk where k = 'A'), true); insert into results values ('B: a confirmed booking has no suggestion to accept', false);
+  exception when others then insert into results values ('B: a confirmed booking has no suggestion to accept', sqlerrm like '%bad_transition%'); end;
+  begin perform cancel_booking((select v from bk where k = 'B')); insert into results values ('B: a customer cannot cancel someone else''s booking', false);
+  exception when others then insert into results values ('B: a customer cannot cancel someone else''s booking', sqlerrm like '%not_found%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000203';
+insert into results select 'B: the customer accepts → confirmed', accept_suggestion((select v from bk where k = 'B'), true) = 'confirmed';
+insert into results select 'B: an accepted suggestion moves the booking to the new time', slot_start = (select v from bk where k = 'T2')::timestamptz and suggested_start is null
+  from bookings where id = (select v from bk where k = 'B')::uuid;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000204';
+insert into bk select 'C', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz)->>'id';
+insert into results select 'B: a moved booking frees its place', (select v from bk where k = 'C') is not null;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'B: the studio declines with a message', respond_booking((select v from bk where k = 'C'), 'decline', null, 'Xin lỗi, lớp đã kín') = 'declined';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000204';
+do $$ begin
+  begin perform cancel_booking((select v from bk where k = 'C')); insert into results values ('B: a declined booking cannot be cancelled', false);
+  exception when others then insert into results values ('B: a declined booking cannot be cancelled', sqlerrm like '%bad_transition%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+insert into results select 'B: the customer cancels a confirmed booking in the free window', cancel_booking((select v from bk where k = 'A')) = 'cancelled_by_customer'
+  and not (select late_cancel from bookings where id = (select v from bk where k = 'A')::uuid);
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'B: the studio cancels a confirmed booking', cancel_booking((select v from bk where k = 'B'), 'Giáo viên ốm') = 'cancelled_by_studio';
+-- attendance on a class that has happened (inserted as the owner of the database: the past cannot be requested)
+reset role;
+insert into bookings (id, code, establishment_id, customer_id, customer_name, offer_key, offer_title, offer_kind, slot_start, slot_end, party_size, status, free_cancel_hours, reply_deadline) values
+  ('00000000-0000-0000-0000-00000000b001', 'KS-PAST2', 'ufitu-pilates-dang-thi-nhu', '00000000-0000-0000-0000-000000000202', 'Minh Anh', (select v from bk where k = 'key'), 'Reformer nhóm nhỏ', 'class',
+   (select v from bk where k = 'Y')::timestamptz, (select v from bk where k = 'Y')::timestamptz + interval '50 minutes', 1, 'confirmed', 12, (select v from bk where k = 'Y')::timestamptz),
+  ('00000000-0000-0000-0000-00000000b002', 'KS-PAST3', 'ufitu-pilates-dang-thi-nhu', '00000000-0000-0000-0000-000000000203', 'B', (select v from bk where k = 'key'), 'Reformer nhóm nhỏ', 'class',
+   (select v from bk where k = 'Y')::timestamptz, (select v from bk where k = 'Y')::timestamptz + interval '50 minutes', 1, 'confirmed', 12, (select v from bk where k = 'Y')::timestamptz),
+  ('00000000-0000-0000-0000-00000000b003', 'KS-STAL4', 'ufitu-pilates-dang-thi-nhu', '00000000-0000-0000-0000-000000000204', 'C', (select v from bk where k = 'key'), 'Reformer nhóm nhỏ', 'class',
+   (select v from bk where k = 'T2')::timestamptz, (select v from bk where k = 'T2')::timestamptz + interval '50 minutes', 1, 'requested', 12, now() - interval '1 minute');
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000202';
+do $$ begin
+  begin perform mark_attendance('00000000-0000-0000-0000-00000000b001', true); insert into results values ('B: a customer cannot mark their own attendance', false);
+  exception when others then insert into results values ('B: a customer cannot mark their own attendance', sqlerrm like '%not_found%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'B: Attended stamps the customer''s Passport (visited place)', mark_attendance('00000000-0000-0000-0000-00000000b001', true) = 'attended';
+insert into results select 'B: No-show is recorded and can be corrected to attended', mark_attendance('00000000-0000-0000-0000-00000000b002', false) = 'no_show'
+  and mark_attendance('00000000-0000-0000-0000-00000000b002', true) = 'attended';
+do $$ begin
+  begin perform mark_attendance('00000000-0000-0000-0000-00000000b001', false); insert into results values ('B: attended is final', false);
+  exception when others then insert into results values ('B: attended is final', sqlerrm like '%bad_transition%'); end;
+end $$;
+insert into results select 'B: an unanswered request expires on the next read', (select e->>'status' from jsonb_array_elements(partner_bookings('ufitu-pilates-dang-thi-nhu')) e where e->>'code' = 'KS-STAL4') = 'expired';
+reset role;
+insert into results select 'B: the stamp is the Passport''s visited row for that place', count(*) = 1 from experience_history
+  where user_id = '00000000-0000-0000-0000-000000000202' and item_type = 'establishment' and item_id = 'ufitu-pilates-dang-thi-nhu' and action = 'visited' and experience_id = 'sport';
+-- (f) samples: only the sample's own test team (0104 took over sample-pilates-studio above) and K's staff
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+insert into results select 'B: the sample''s test owner can try booking it', request_booking('sample-pilates-studio', (select v from bk where k = 'skey'), (select v from bk where k = 'T')::timestamptz)->>'code' like 'KS-%';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'B: K''s staff can try booking a sample', request_booking('sample-pilates-studio', (select v from bk where k = 'skey'), (select v from bk where k = 'T')::timestamptz)->>'code' like 'KS-%';
+reset role;
+insert into results select 'B: API functions never take a uuid; internal helpers are not callable',
+  not has_function_privilege('authenticated', 'booking_expire()', 'execute') and not has_function_privilege('authenticated', 'booking_published_offer(text, text)', 'execute')
+  and not has_function_privilege('anon', 'my_bookings()', 'execute');
+-- end 0035 ------------------------------------------------------------------------------------------------
+-- 0036 D190 × 0035: the booking seam — a confirmed booking is charged only when that customer tapped the ad first; a no-show refunds
+reset role;
+update promotion_settings set enabled = true, price_per_booking = 50000;
+insert into promotion_ledger (establishment_id, amount, kind, note) values ('ufitu-pilates-dang-thi-nhu', 200000, 'adjustment', 'test');
+insert into promotion_campaigns (establishment_id, pay_model, placements, neighbourhood, daily_cap)
+  select 'ufitu-pilates-dang-thi-nhu', 'per_booking', '{category_list}', neighbourhood, 1000000 from restaurants where id = 'ufitu-pilates-dang-thi-nhu';
+insert into bk select 'cid', id::text from promotion_campaigns where establishment_id = 'ufitu-pilates-dang-thi-nhu';
+-- customer 203 (signed in) sees and taps the ad, then requests; customer 204 requests without tapping
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000203';
+insert into results select 'SEAM: the funded studio is the sponsored pick for Sport lists', (get_sponsored('category_list', 'sport', null, null, 'viewer-seam00203'))->>'establishment_id' = 'ufitu-pilates-dang-thi-nhu';
+insert into results select 'SEAM: a signed-in tap is counted', (record_ad_tap((select v from bk where k = 'cid'), 'viewer-seam00203', 'category_list'))->>'counted' = 'true';
+insert into bk select 'S1', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz)->>'id';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000204';
+insert into bk select 'S2', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T')::timestamptz)->>'id';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'SEAM: the studio confirms both', respond_booking((select v from bk where k = 'S1'), 'confirm') = 'confirmed' and respond_booking((select v from bk where k = 'S2'), 'confirm') = 'confirmed';
+reset role;
+insert into results select 'SEAM: only the ad-attributed booking is charged, once', (select count(*) from promotion_ledger where kind = 'booking' and establishment_id = 'ufitu-pilates-dang-thi-nhu') = 1
+  and exists (select 1 from promotion_ledger l join bookings b on b.code = l.ref where l.kind = 'booking' and b.id = (select v from bk where k = 'S1')::uuid)
+  and promotion_balance('ufitu-pilates-dang-thi-nhu') = 150000;
+-- a charge that cannot happen never blocks the booking (balance below one charge)
+insert into promotion_ledger (establishment_id, amount, kind, note) values ('ufitu-pilates-dang-thi-nhu', -150000, 'adjustment', 'test: empty');
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000203';
+insert into bk select 'S3', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T2')::timestamptz)->>'id';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'SEAM: with no balance the booking is still confirmed, free', respond_booking((select v from bk where k = 'S3'), 'confirm') = 'confirmed';
+reset role;
+insert into results select 'SEAM: … and nothing was charged', (select count(*) from promotion_ledger where kind = 'booking') = 1 + (select count(*) from promotion_ledger where kind = 'booking' and establishment_id <> 'ufitu-pilates-dang-thi-nhu');
+-- no-show: a charged past booking is refunded when the studio marks it
+insert into promotion_ledger (establishment_id, amount, kind, note) values ('ufitu-pilates-dang-thi-nhu', 100000, 'adjustment', 'test: refill');
+insert into bookings (id, code, establishment_id, customer_id, customer_name, offer_key, offer_title, offer_kind, slot_start, slot_end, party_size, status, free_cancel_hours, reply_deadline) values
+  ('00000000-0000-0000-0000-00000000b004', 'KS-PAST5', 'ufitu-pilates-dang-thi-nhu', '00000000-0000-0000-0000-000000000203', 'B', (select v from bk where k = 'key'), 'Reformer nhóm nhỏ', 'class',
+   (select v from bk where k = 'Y')::timestamptz, (select v from bk where k = 'Y')::timestamptz + interval '50 minutes', 1, 'confirmed', 12, (select v from bk where k = 'Y')::timestamptz);
+select promotion_charge_booking('ufitu-pilates-dang-thi-nhu', 'KS-PAST5');
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'SEAM: the studio marks a no-show', mark_attendance('00000000-0000-0000-0000-00000000b004', false) = 'no_show';
+reset role;
+insert into results select 'SEAM: the no-show booking is refunded to the balance', exists (select 1 from promotion_ledger where kind = 'refund' and ref = 'KS-PAST5' and amount = 50000);
+insert into results select 'SEAM: seam helpers are not callable over the API', not has_function_privilege('authenticated', 'promotion_booking_confirmed(bookings)', 'execute')
+  and not has_function_privilege('authenticated', 'promotion_booking_no_show(bookings)', 'execute') and not has_function_privilege('anon', 'promotion_booking_attributed(bookings)', 'execute');
+update promotion_settings set enabled = false, price_per_booking = null;
 -- 0034 D191: Q&A (suggested + own questions) goes through the same draft → publish flow
 insert into results select 'Q: content accepts suggested and own questions, answered or not yet',
   partner_content_valid('{"qa":[{"key":"beginners","a":"Có, lớp nhóm nhỏ có huấn luyện viên kèm."},{"key":"parking"},{"q":"Có phòng tắm không?","a":"Có."}]}'::jsonb);
