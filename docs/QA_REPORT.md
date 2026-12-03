@@ -339,6 +339,7 @@ Known limits: deleting a dish or an establishment, and module edits (Bars, Coffe
 | 4 | `npm run qa` | ✅ typecheck · lint (1 pre-existing warning) · 268 unit/integration (incl. data integrity: HCMC boundary, evidence rules, reports current) · build · e2e 141 + 1 skipped · auth e2e 78 · modules e2e 66 |
 | 5 | `npm run test:db` | ✅ ALL DB TESTS PASSED (seed parity incl.) |
 
+
 ## Sprint 5 stream E — user-research kit (2026-11-30, branch `claude/laughing-babbage-ohmvtv` from `main` @ `d87e099`)
 
 | # | Check | Result |
@@ -424,6 +425,7 @@ Known limits (by design, PO approval needed): phone verification off (no SMS pro
 
 Follow-up: the venue-photo header test can time out under load (pre-existing, unrelated) — worth hardening if it recurs in CI.
 
+
 ## Sprint 5 B2 + B7 — serialised Passport sync; test runners + CI (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
 | # | Check | Result |
@@ -437,6 +439,7 @@ Follow-up: the venue-photo header test can time out under load (pre-existing, un
 | 7 | `npm run test:db` (now via `scripts/ts.mjs`) | ✅ ALL DB TESTS PASSED |
 | 8 | `.github/workflows/ci.yml` | YAML valid; first real run is this PR's checks |
 
+
 ## Sprint 5 C4–C7 — Confirm first, entry points, shared-pin picker, reference caption (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
 | # | Command | Result |
@@ -448,6 +451,7 @@ Follow-up: the venue-photo header test can time out under load (pre-existing, un
 
 New tests: `tests/unit/branch.test.ts` (Confirm first), `tests/unit/engine.test.ts` (unsupported chips hidden; selected value stays), `tests/unit/pin-groups.test.ts` (KEX-06 regression on real Sport data; every Food venue in exactly one group), e2e C4 (Confirm first vs branch facts per card), C5 (both doors), modules e2e C4/KEX-08 (no Wi-Fi chip; Bars too-narrow case), C6 (PickoLand + Bang Bang both reachable from the shared pin), business-profile C7 (visible caption).
 
+
 ## Sprint 5 C3 — "Distance from Bến Thành", no GPS (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
 | # | Command | Result |
@@ -456,6 +460,7 @@ New tests: `tests/unit/branch.test.ts` (Confirm first), `tests/unit/engine.test.
 | 2 | `npm run build:e2e` + `npx playwright test` | ✅ 135 passed + 1 skipped — new C3 e2e: origin text visible with Bến Thành selected, changing it changes distances and carries to Nearby, and no geolocation request is made on load |
 | 3 | typecheck, lint (1 pre-existing warning), 237 unit/integration, build, auth e2e, modules e2e | ✅ · ✅ · ✅ 237 · ✅ · ✅ 62 · ✅ 64 |
 | 4 | Visual check, Pixel 7 | ✅ "Distance from [Bến Thành ▾]" above the results; C2's two options still fit the first screen (e2e asserts) |
+
 
 ## Sprint 5 C2 — actionable results on the first phone screen (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
@@ -470,6 +475,7 @@ New tests: `tests/unit/branch.test.ts` (Confirm first), `tests/unit/engine.test.
 
 New e2e: `C2: the first screen shows actionable options` — phone: the first two cards' Maps links sit above the bottom nav without scrolling, and the "Occasion, budget, diet & more" link reaches the other controls; desktop: controls in the left column as one card, results to the right.
 
+
 ## Sprint 5 C1 — coherent branch card + link `priceUnit` (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
 | # | Command | Result |
@@ -480,6 +486,7 @@ New e2e: `C2: the first screen shows actionable options` — phone: the first tw
 | 4 | Visual check, Pixel 7, What-to-eat at Fri 12:00 | ✅ bánh mì Sài Gòn → Bánh Mì Huỳnh Hoa 0.6 km, 38.000–78.000₫, 06:00–22:00 · open now, checked 2026-11-27, "+18 other places"; a branch without a price reads "Not recorded at this branch" |
 
 New tests: `tests/unit/branch.test.ts` (bánh mì regression; every fact on every card belongs to the picked branch; walking-band choice; unknown stays unknown), `tests/unit/db-rows.test.ts` + `tests/unit/enrich.test.ts` (priceUnit round-trip, unit needs price, unit travels with its price, batch schema), `tests/db/rls.sql` (0019), `e2e/what-to-eat.spec.ts` (each card's price/hours/Maps link match that branch's data).
+
 
 ## Sprint 5 stream A — trust and privacy fixes (2026-11-29, branch `claude/laughing-babbage-ohmvtv`)
 
