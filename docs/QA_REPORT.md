@@ -1,5 +1,16 @@
 # QA report
 
+## D192 venue research round 3 (2026-12-03, branch `claude/laughing-babbage-ohmvtv`, `main` @ `1cf087d` merged in)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run data:countries` with `bkk-venues-more-r3` (CC-BKK-010) + `kl-venues-more-r3` (CC-KL-010) | ✅ Bangkok 96 → 107 venues, **98/236** dishes published; KL 135 → 146 venues, **134/264**; no existing venue lost, no pin moved (diffed against the previous build); 12 leads rejected (no pinnable address: corner / alley / junction / not geocoded) |
+| 2 | `npm run intake -- research-exchange/inbox/CC-FOOD-020.json --apply` | ✅ 1 accepted (Heo quay Tây Bắc Mr Nhoi → khâu nhục), warning: street-level pin (house number not mapped). HCMC **145/204** dishes with a place |
+| 3 | `npm run data:validate` | ✅ 50 tests |
+| 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **431** unit/integration · build · e2e **231** + 3 skipped · auth e2e **102** · modules e2e **74** |
+
+Not run: `npm run db:pull -- --check` (no Supabase public settings in this session).
+
 ## Photos for every business type — D195 (2026-12-03, branch `claude/partner-photos-all`, up to date with `main` @ `9efca1c`)
 
 No SQL changed (0030/0034 already allow `photos` for every type), so `test:db` was not needed.

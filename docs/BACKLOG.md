@@ -258,7 +258,7 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | ID | Owner | Item | Status |
 | --- | --- | --- | --- |
 | DP-01 | CC | Thailand / Malaysia publish a dish only with a sourced venue; full catalogue kept in source | ✅ build + test |
-| DP-02 | CC + R | Research rounds for dishes without a place (Bangkok, KL, HCMC) | 🟡 rounds 1–2 imported: Bangkok 80/236, KL 121/264, HCMC 144/204; ~140 Thai/Malay dishes not searched yet (search budget per turn) → round 3 |
+| DP-02 | CC + R | Research rounds for dishes without a place (Bangkok, KL, HCMC) | 🟡 rounds 1–3 imported: Bangkok 98/236, KL 134/264, HCMC 145/204 (round 3: CC-BKK-010, CC-KL-010, CC-FOOD-020; 12 leads rejected for no pinnable address) → next rounds |
 | DP-03 | CC | Vietnam: hide dishes without an HCMC place (needs a `published` flag in the database for Supabase mode) | ⬜ follow-up |
 | DP-04 | CC | Thai catalogue duplicate `tod-man-pla` / `thot-man-pla` → one dish | ⬜ |
 | DP-05 | PO | Allow food sites (Time Out, Wongnai, Burpple, Malay Mail, Michelin, SAYS) in the environment network so researchers read pages, not excerpts | ⬜ PO setting |

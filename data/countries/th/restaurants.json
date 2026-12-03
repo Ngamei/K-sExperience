@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "note": "D183 — real Bangkok venues from research batches CC-BKK-001, CC-BKK-002, CC-BKK-006 (sourced; pins from OpenStreetMap).",
+    "note": "D183 — real Bangkok venues from research batches CC-BKK-001, CC-BKK-002, CC-BKK-006, CC-BKK-010 (sourced; pins from OpenStreetMap).",
     "coverage": "Bangkok (administrative area). Real, sourced venues only."
   },
   "restaurants": [
@@ -148,6 +148,16 @@
         {
           "title": "chope.co",
           "url": "https://www.chope.co/bangkok-restaurants/restaurant/somtum-der-saladaeng?lang=en_US",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "bkmagazine.com",
+          "url": "https://www.bkmagazine.com/restaurant/somtam-der/",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/jp/en/bangkok-region/bangkok/restaurant/somtum-der-si-lom",
           "accessed": "2026-12-02"
         },
         {
@@ -1129,6 +1139,16 @@
         {
           "title": "enprimeurclub.com",
           "url": "https://www.enprimeurclub.com/restaurants/janhom-bangkok-restaurant",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/people/behind-the-dish-janhom-stir-fried-sticky-bean",
+          "accessed": "2026-12-02"
+        },
+        {
+          "title": "eatingthaifood.com",
+          "url": "https://eatingthaifood.com/best-southern-thai-food-bangkok",
           "accessed": "2026-12-02"
         },
         {
@@ -3350,8 +3370,371 @@
           "accessed": "2026-12-03"
         },
         {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/the-best-thai-dessert-shops-in-bangkok",
+          "accessed": "2026-12-03"
+        },
+        {
           "title": "OpenStreetMap / Nominatim (coordinates)",
           "url": "https://www.openstreetmap.org/way/481978379",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-krua-sa-ros-jad",
+      "name": "Krua Sa Ros Jad",
+      "isSample": false,
+      "address": "112/1 Soi Vibhavadi 44, Vibhavadi Rangsit Rd, Lat Yao, Chatuchak, Bangkok 10900",
+      "neighbourhood": "Chatuchak",
+      "coordinates": [
+        100.5592874,
+        13.7768094
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Krua%20Sa%20Ros%20Jad%2C%20112/1%20Soi%20Vibhavadi%2044%2C%20Vibhavadi%20Rangsit%20Rd%2C%20Lat%20Yao%2C%20Chatuchak%2C%20Bangkok%2010900",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/krua-sa-ros-jad",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/1363400965",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-coca-restaurant-centralworld",
+      "name": "COCA Restaurant (CentralWorld)",
+      "isSample": false,
+      "address": "6th Floor, CentralWorld, 999/9 Rama I Rd, Pathum Wan, Bangkok 10330",
+      "neighbourhood": "Pathum Wan",
+      "coordinates": [
+        100.5264527,
+        13.7469179
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=COCA%20Restaurant%20%28CentralWorld%29%2C%206th%20Floor%2C%20CentralWorld%2C%20999/9%20Rama%20I%20Rd%2C%20Pathum%20Wan%2C%20Bangkok%2010330",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/coca-restaurant-centralworld",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/the-best-suki-hotpot-restaurants-in-bangkok",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "nationthailand.com",
+          "url": "https://www.nationthailand.com/news/30358993",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/677212477",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-maan-muang",
+      "name": "Maan Muang",
+      "isSample": false,
+      "address": "165/7 Soi Ramkhamhaeng 112, Ramkhamhaeng Rd, Saphan Sung, Bangkok 10240",
+      "neighbourhood": "Saphan Sung",
+      "coordinates": [
+        100.6773371,
+        13.7691323
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Maan%20Muang%2C%20165/7%20Soi%20Ramkhamhaeng%20112%2C%20Ramkhamhaeng%20Rd%2C%20Saphan%20Sung%2C%20Bangkok%2010240",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/maan-muang",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "bkmagazine.com",
+          "url": "https://www.bkmagazine.com/restaurant/marn-mueng/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "eatingthaifood.com",
+          "url": "https://www.eatingthaifood.com/northern-thai-food-in-bangkok",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/5976025285",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-tek-heng-mee-krob-jeen-lee",
+      "name": "Tek Heng Mee Krob Jeen Lee",
+      "isSample": false,
+      "address": "326-330 Soi Thoet Thai 18, Talat Phlu, Thon Buri, Bangkok 10600",
+      "neighbourhood": "Thon Buri",
+      "coordinates": [
+        100.4762496,
+        13.7209272
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tek%20Heng%20Mee%20Krob%20Jeen%20Lee%2C%20326-330%20Soi%20Thoet%20Thai%2018%2C%20Talat%20Phlu%2C%20Thon%20Buri%2C%20Bangkok%2010600",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/tek-heng-mee-krob-jeen-lee",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/article/dining-out/get-to-know-the-secret-behind-bangkok-s-130-year-old-crispy-noodle-delicacy",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/629375670",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-baannok-bangkok",
+      "name": "Baannok Bangkok",
+      "isSample": false,
+      "address": "2F, VIVRE Building, 34/3 Lang Suan Rd, Lumphini, Pathum Wan, Bangkok",
+      "neighbourhood": "Pathum Wan",
+      "coordinates": [
+        100.5429758,
+        13.7390968
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Baannok%20Bangkok%2C%202F%2C%20VIVRE%20Building%2C%2034/3%20Lang%20Suan%20Rd%2C%20Lumphini%2C%20Pathum%20Wan%2C%20Bangkok",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/hk/en/bangkok-region/bangkok/restaurant/baannok-bangkok",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/25655919",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-somsong-pochana",
+      "name": "Somsong Pochana",
+      "isSample": false,
+      "address": "173 Samsen Rd (between Samsen Soi 3 and Soi 5), Phra Nakhon, Bangkok",
+      "neighbourhood": "Phra Nakhon",
+      "coordinates": [
+        100.5125577,
+        13.7862751
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Somsong%20Pochana%2C%20173%20Samsen%20Rd%20%28between%20Samsen%20Soi%203%20and%20Soi%205%29%2C%20Phra%20Nakhon%2C%20Bangkok",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/somsong-pochana",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "eatingthaifood.com",
+          "url": "https://www.eatingthaifood.com/restaurants/somsong-pochana/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/6391901692",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "eatery"
+    },
+    {
+      "id": "bkk-supanniga-eating-room-thonglor",
+      "name": "Supanniga Eating Room (Thonglor)",
+      "isSample": false,
+      "address": "160/11 Sukhumvit Soi 55, Khlong Tan Nuea, Watthana, Bangkok 10110",
+      "neighbourhood": "Watthana",
+      "coordinates": [
+        100.5814961,
+        13.7304519
+      ],
+      "coordinatePrecision": "building",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Supanniga%20Eating%20Room%20%28Thonglor%29%2C%20160/11%20Sukhumvit%20Soi%2055%2C%20Khlong%20Tan%20Nuea%2C%20Watthana%2C%20Bangkok%2010110",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "citynomads.com",
+          "url": "https://citynomads.com/restaurant-review-bangkoks-supanniga-eating-room-offers-a-taste-of-grandmothers-cooking-in-thonglor/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "bk.asia-city.com",
+          "url": "https://bk.asia-city.com/node/57925",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "silverkris.com",
+          "url": "https://www.silverkris.com/location/supanniga-eating-room/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/4192741189",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-wanlamun",
+      "name": "Wanlamun",
+      "isSample": false,
+      "address": "95 Chan Rd, Thung Wat Don, Sathon, Bangkok 10120",
+      "neighbourhood": "Sathon",
+      "coordinates": [
+        100.5218911,
+        13.7072547
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wanlamun%2C%2095%20Chan%20Rd%2C%20Thung%20Wat%20Don%2C%20Sathon%2C%20Bangkok%2010120",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/wanlamun",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/154773950",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "cafe-dessert"
+    },
+    {
+      "id": "bkk-huen-lamphun-suan-phak",
+      "name": "Huen Lamphun (Suan Phak)",
+      "isSample": false,
+      "address": "64/233 Mu 5, Suan Phak Rd, Taling Chan, Bangkok",
+      "neighbourhood": "Taling Chan",
+      "coordinates": [
+        100.4545549,
+        13.7959239
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Huen%20Lamphun%20%28Suan%20Phak%29%2C%2064/233%20Mu%205%2C%20Suan%20Phak%20Rd%2C%20Taling%20Chan%2C%20Bangkok",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/huen-lamphun-suan-phak",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "enprimeurclub.com",
+          "url": "https://www.enprimeurclub.com/restaurants/huen-lamphun-taling-chan-bangkok-restaurant",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/708422266",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-kin-kub-koi",
+      "name": "Kin Kub Koi",
+      "isSample": false,
+      "address": "83/3 Phuttha Monthon Sai 2 Rd, Sala Thammasop, Thawi Watthana, Bangkok 10170",
+      "neighbourhood": "Thawi Watthana",
+      "coordinates": [
+        100.3944768,
+        13.7987735
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kin%20Kub%20Koi%2C%2083/3%20Phuttha%20Monthon%20Sai%202%20Rd%2C%20Sala%20Thammasop%2C%20Thawi%20Watthana%2C%20Bangkok%2010170",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "guide.michelin.com",
+          "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/kin-kub-koi",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/way/624963875",
+          "accessed": "2026-12-03"
+        }
+      ],
+      "lastVerified": "2026-12-03",
+      "venueType": "restaurant"
+    },
+    {
+      "id": "bkk-thongyoy-cafe",
+      "name": "Thongyoy Cafe",
+      "isSample": false,
+      "address": "88/2 Soi Ari Samphan 7, Samsen Nai, Phaya Thai, Bangkok 10400",
+      "neighbourhood": "Phaya Thai",
+      "coordinates": [
+        100.5366985,
+        13.7796634
+      ],
+      "coordinatePrecision": "exact",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Thongyoy%20Cafe%2C%2088/2%20Soi%20Ari%20Samphan%207%2C%20Samsen%20Nai%2C%20Phaya%20Thai%2C%20Bangkok%2010400",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "thesmartlocal.com",
+          "url": "https://thesmartlocal.com/thailand/thongyoy-cafe",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "timeout.com",
+          "url": "https://www.timeout.com/bangkok/restaurants/thongyoy-cafe",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/node/7016459686",
           "accessed": "2026-12-03"
         }
       ],

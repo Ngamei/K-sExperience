@@ -1,10 +1,10 @@
 # CC-BKK-001 — Bangkok venues (D183)
 
-- Researched: 2026-12-02 · venues in batch: 103
-- Accepted: **96** venues, **136** dish links; pins: exact 20, building 10, street 66
-- Batches: CC-BKK-001, CC-BKK-002, CC-BKK-006
-- Dishes with at least one venue (published, D189): 80/236
-- Waiting for a venue: 156 (research-exchange/briefs/TH-DISHES-AWAITING-PLACES.md)
+- Researched: 2026-12-02 · venues in batch: 114
+- Accepted: **107** venues, **160** dish links; pins: exact 22, building 11, street 74
+- Batches: CC-BKK-001, CC-BKK-002, CC-BKK-006, CC-BKK-010
+- Dishes with at least one venue (published, D189): 98/236
+- Waiting for a venue: 138 (research-exchange/briefs/TH-DISHES-AWAITING-PLACES.md)
 
 ## Rejected
 
