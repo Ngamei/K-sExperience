@@ -23,7 +23,7 @@ export function TriedStampButton({ dishId, regionId, onStamped, testid = "tried-
   const [holding, setHolding] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const removed = useRef(false);
-  const start = useRef<{ x: number; y: number } | null>(null);
+  const start = useRef<{ x: number; y: number; t: number } | null>(null);
   const ink = inkFor(regionId);
 
   const stop = () => { if (timer.current) clearTimeout(timer.current); timer.current = null; start.current = null; setHolding(false); };
@@ -57,12 +57,14 @@ export function TriedStampButton({ dishId, regionId, onStamped, testid = "tried-
           // finger/mouse (e.g. the dish photo loading) can fire pointerleave without any movement, so leave events
           // never cancel it; the pointer is also captured so the release always reaches this button.
           e.currentTarget.setPointerCapture?.(e.pointerId);
-          start.current = { x: e.clientX, y: e.clientY };
+          start.current = { x: e.clientX, y: e.clientY, t: e.timeStamp };
           setHolding(true);
           timer.current = setTimeout(remove, HOLD_MS);
         }}
         onPointerMove={(e) => { const s0 = start.current; if (s0 && Math.hypot(e.clientX - s0.x, e.clientY - s0.y) > 12) stop(); }}
-        onPointerUp={stop}
+        // A release after a full hold removes the stamp even if the timer has not run yet: when the page is busy
+        // (e.g. a photo decoding), the browser handles the release before the overdue timer (QA 2026-12-03).
+        onPointerUp={(e) => { const s0 = start.current; if (s0 && e.timeStamp - s0.t >= HOLD_MS) remove(); else stop(); }}
         onPointerCancel={stop}
         onContextMenu={(e) => { if (tried) e.preventDefault(); }}
         onKeyDown={(e) => { if (tried && (e.key === "Delete" || e.key === "Backspace")) { e.preventDefault(); remove(); } }}

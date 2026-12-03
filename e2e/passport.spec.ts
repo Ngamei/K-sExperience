@@ -69,6 +69,25 @@ test.describe("Guest passport (local mode)", () => {
     await expect(btn).toHaveAttribute("aria-pressed", "false");
   });
 
+  test("D150: a full hold still removes the stamp when the page is busy as the hold ends (release handled before the timer)", async ({ page }) => {
+    // CI flake on the layout-shift test (2026-12-02): with the main thread busy around the 700 ms mark, the browser handled
+    // the release before the overdue hold timer, and the release cancelled it. Here the page is blocked from 600 ms to 1200 ms.
+    await page.goto("/dishes/bun-bo-hue/");
+    const btn = page.getByTestId("tried-dish");
+    await btn.click();
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
+    await btn.hover();
+    await page.evaluate(() => {
+      document.querySelector('[data-testid="tried-dish"]')!.addEventListener("pointerdown", () => {
+        setTimeout(() => { const end = performance.now() + 600; while (performance.now() < end) { /* busy page */ } }, 600);
+      }, { once: true });
+    });
+    await page.mouse.down();
+    await page.waitForTimeout(1000);
+    await page.mouse.up();
+    await expect(btn).toHaveAttribute("aria-pressed", "false");
+  });
+
   test("D150: sliding the pointer away during the hold cancels it (the stamp stays)", async ({ page }) => {
     await page.goto("/dishes/bun-bo-hue/");
     const btn = page.getByTestId("tried-dish");
