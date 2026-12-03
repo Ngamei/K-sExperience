@@ -1,5 +1,23 @@
 # QA report
 
+## Ward labels for two Pasteur Street taprooms (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
+
+PO asked to check the Bùi Viện taproom location (flagged in the D181 handover). **The pin is right.** Bars CC-BARS-003 (KEX-QA-02, 2026-11-28) replaced the street-segment point rejected in GPT-BARS-001 with OSM node 13541335701. That node is `amenity=bar`, "Pasteur Street Craft Beer", on Đường Đề Thám, Phường Bến Thành (Nominatim reverse, 2026-12-03), about 40 m from Bùi Viện. That matches the official directory entry recorded in CC-BARS-003: "212 Đề Thám, Bến Thành Ward". The node has no house number, and pasteurstreet.com is not reachable from this session, so "212" rests on the directory as recorded.
+
+Only the ward label was wrong: two taprooms showed the city ("TP. Hồ Chí Minh"), carried over unchanged into `batch-drinks-04` (D181).
+
+| Venue | Ward (Nominatim reverse of the stored point) | Before → after |
+| --- | --- | --- |
+| `pasteur-street-craft-beer-bui-vien-212-de-tham` | node 13541335701 → Phường Bến Thành | TP. Hồ Chí Minh → Phường Bến Thành |
+| `pasteur-street-craft-beer-phu-my-hung-cr5-01` | way 1510577907 (Crescent Residence 5, 8 Trần Văn Trà) → Phường Tân Mỹ | TP. Hồ Chí Minh → Phường Tân Mỹ |
+
+Changed in `data/source/venue-research/geocoded.json` only; `npm run data:restaurants` changes exactly these two `neighbourhood` values (ids, coordinates, links unchanged). Seed and exports regenerated.
+
+**Known issue (not fixed here):** ~130 other Food venues also show "TP. Hồ Chí Minh" as their neighbourhood, mostly from Google Maps place-link batches (PO-GMAPS-*) whose geocodes carry no ward. They need a ward lookup pass from their stored coordinates.
+
+| `npm run qa` | QA_PENDING |
+| --- | --- |
+
 ## K's test businesses — D187 (2026-12-03, branch `claude/partner-test-businesses`)
 
 | # | Check | Result |
