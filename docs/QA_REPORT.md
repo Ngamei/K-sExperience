@@ -22,6 +22,29 @@ CI `e2e (main)` [desktop] failed intermittently on `passport.spec.ts:58` (press 
 | New e2e | "a full hold still removes the stamp when the page is busy as the hold ends": fails without the fix (Received "true"), passes with it; `passport.spec.ts` ×5 on desktop + mobile: 80 passed |
 | `npm run qa` | exit 0 — 408 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 88 ✓ · e2e-modules 74 ✓ |
 
+## SHOP-03 CC-SHOP-004: 23 stores for the D188 items (2026-12-03, branch `claude/shopping-cc-shop-003`)
+
+| Check | Result |
+| --- | --- |
+| `npm run db:pull` (public anon key) | 0 differences |
+| `npm run intake -- research-exchange/inbox/CC-SHOP-004.json` | first dry run 17/28 accepted; manual review found LIBÉ 52 Nguyễn Trãi geocoded `exact` in former Quận 5 (source: Phường Bến Thành) → Quận 1 Nguyễn Trãi / Phan Chu Trinh shops pinned to OSM street ways, LIBÉ Lý Tự Trọng to The New Playground node; 5 withheld → 23/23 accepted; apply: 23 venues, 23 offerings |
+| README step 6 generators | seed.sql shopping 11 items / 38 establishments / 42 offerings; export 1146 establishments, 1221 offerings |
+| `npm run qa` | exit 0 — 408 unit/integration · e2e 229 ✓ (3 skipped) · e2e-auth 88 ✓ · e2e-modules 74 ✓ |
+| `npm run qa` after merging `main` @ `2e56d07` | exit 0 — 408 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 88 ✓ · e2e-modules 74 ✓ |
+| `npm run qa` after merging `main` @ `19db867` (Shopping decision renumbered D187 → D188; D187 = K's test businesses) | exit 0 — 408 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 90 ✓ · e2e-modules 74 ✓ |
+
+Known issue: intake accepts a geocoder `exact` pin without comparing its ward to the ward the source names (caught manually here) — proposed check in AGENT_HANDOVER.
+
+## D188 three new Shopping items (2026-12-03, branch `claude/shopping-cc-shop-003`, `origin/main` @ `56a8d72` merged in)
+
+| Check | Result |
+| --- | --- |
+| `npm run data:research -- shopping` | 3 added, 0 updated, 0 errors → 11 items, 15 establishments, 19 offerings |
+| Generators after merging `main` | seed.sql, data reports, exchange export, profile completeness regenerated; `data:validate` passes |
+| `npm run qa` | typecheck, lint, 408 unit/integration ✓, build, e2e 229 ✓ (3 skipped), e2e-auth 88 ✓, e2e-modules 72 ✓ + **2 failed**: `journeys.spec.ts:115` expected exactly 8 Shopping cards |
+| Fix | test now reads the item count from `data/experiences/shopping.json` (≥ 11) and checks each D188 card by name |
+| `npx playwright test -c playwright.modules.config.ts` (same build) | 74 passed |
+
 ## Pilates studio editor + page — D184 (2026-12-02, branch `claude/pilates-portal`, `main` @ `51b8fd6` merged in)
 
 | # | Check | Result |
@@ -56,6 +79,18 @@ CI `e2e (main)` [desktop] failed intermittently on `passport.spec.ts:58` (press 
 | `npm run qa` (after merging `main`) | exit 0 — 384 unit/integration · e2e 213 ✓ (3 skipped) · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
 | Known issue | First run (before the merge) had 1 failure: `business-profile.spec.ts:56` [desktop], Phở Hòa Pasteur hero photo fell back to the illustration. The photo is hot-linked from Commons and falls back on load error; the mobile run passed and the re-run passed. Not related to this change |
 | Not run | `npm run db:pull` (D112): no Supabase public env in this session |
+
+## SHOP-02 CC-SHOP-003: Bến Thành Market, lacquer, Vietnamese ceramics (2026-12-02, branch `claude/shopping-cc-shop-003`)
+
+| Check | Result |
+| --- | --- |
+| `npm run db:pull` (public anon key) | `Live vs repository: 0 difference(s)` |
+| `npm run intake -- research-exchange/inbox/CC-SHOP-003.json` (dry run) | 6 accepted, 0 rejected; pins: 2 building (OSM way 39514795, Bến Thành), 1 exact (Minh Long Tower, 17 Bà Huyện Thanh Quan), 3 street (correct wards) |
+| `… --apply` | first apply failed on `unknown attribute "brand"` and auto-restored (nothing changed); attribute removed → `shopping: 16 added, 0 updated, 0 errors` (6 venues, 10 offerings) |
+| README step 6 generators | seed.sql shopping 15 establishments / 19 offerings; exchange export 1123 establishments, 1198 offerings |
+| `npm run qa` | exit 0: 382 unit/integration · e2e 213 ✓ · e2e-auth 86 ✓ · e2e-modules 74 ✓ |
+
+Known issues: PO-suggested source www.eva-darling.com, and the official sites of the fashion leads passed on by another session, are refused by this environment's proxy (403), so none was read. Street-level pins (Inoceramic, Vườn Gốm Việt, Mỹ Nghệ Việt) are approximate and labelled as such.
 
 ## D176 Nearby map: overlapping pins cluster when zoomed out (2026-12-02, PR #57)
 

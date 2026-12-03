@@ -115,11 +115,16 @@ test("Nail & beauty (D109): sourced service catalogue; real salons from BEAUTY-0
 test("Shopping (D110): sourced catalogue of Vietnamese-made things to buy; real District 1 shops from SHOP-02 research", async ({ page }) => {
   await page.goto("/shopping/catalogue/");
   await expect(page.getByTestId("module-unavailable")).toHaveCount(0);
-  await expect(page.getByTestId("item-card")).toHaveCount(8);
-  await expect(page.getByTestId("item-card").filter({ hasText: "Áo dài" })).toHaveCount(1);
+  const shopping = JSON.parse(readFileSync("data/experiences/shopping.json", "utf8"));
+  // D188: 11 items (8 from D110 + designer fashion, silk & áo dài fabric, chocolate); count read from the data
+  expect(shopping.items.length).toBeGreaterThanOrEqual(11);
+  await expect(page.getByTestId("item-card")).toHaveCount(shopping.items.length);
+  for (const id of ["thoi-trang-nha-thiet-ke-viet", "lua-va-vai-ao-dai-viet-nam", "so-co-la-viet-nam"]) {
+    const it = shopping.items.find((i: { id: string }) => i.id === id);
+    await expect(page.getByTestId("item-card").filter({ hasText: new RegExp(`${it.nameEn}|${it.nameVi}`) })).toHaveCount(1);
+  }
   await page.goto("/shopping/item/?id=non-la");
   await expect(page.getByTestId("item-sources")).toHaveCount(0); // D125: sources stay in the data, not on the page
-  const shopping = JSON.parse(readFileSync("data/experiences/shopping.json", "utf8"));
   const aoDai = shopping.offerings.filter((o: { itemId: string }) => o.itemId === "ao-dai").length;
   expect(aoDai).toBeGreaterThan(0);
   await page.goto("/shopping/item/?id=ao-dai");

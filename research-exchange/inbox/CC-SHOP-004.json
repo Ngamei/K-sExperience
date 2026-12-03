@@ -1,0 +1,536 @@
+{
+  "batchId": "CC-SHOP-004",
+  "experience": "shopping",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-03",
+  "method": "SHOP-03 (D188 items). Designer fashion: each brand's OFFICIAL store page read in full (jm.com.vn, libeworkshop.com, dottie.vn, nosbyn.com, levents.asia, ninasaigon.com, kiatelier.webflow.io — allowlisted 2026-12-03); 'Vietnamese label' = business registered in Vietnam per the site footer, or a local shop selling its own designs. Mall units without a street number (Levents Vincom Đồng Khởi / AEON Tân Phú / Vạn Hạnh Mall) and JM's Bình Dương / Vũng Tàu branches left out. Silk & áo dài fabric and chocolate: Mytour.vn guides read in full (last updated 15/11/2026) naming shop + address + product with Vietnamese origin stated; Maison Marou also Wikipedia. Not used: Metiseko and Marou official sites (bot-verification page), Eva Darling-only boutiques (DAPHALE, Dear José, Cong Tri, DATT, CICI, Môi Điên, Devons Studio — single, undated blog source; Nosbyn's address there is outdated), La Belvie (Belgian-style, Vietnamese cacao not stated), silk shops with origin unstated or alley addresses (Thượng Uyển, Phương Mai, Cường Hoàn), áo dài fabric workshops, Tân Định Market (fabric origin unstated). No prices, hours or photos imported. Withheld after the dry run: Maison Marou 90 Xuân Thủy (same address already listed for BiaCraft – Thảo Điền), Dottie The Box Icon (geocoder matched an unrelated building; no OSM object), JM 382 Cách Mạng Tháng 8 / 288 & 468 Lê Văn Sỹ (street pins nearer a neighbouring district). Nguyễn Trãi and Phan Chu Trinh shops in former Quận 1 are pinned to the OSM street way in Phường Bến Thành (street precision), because the geocoder matched the same numbers in Quận 5 / Bình Thạnh.",
+  "venues": [
+    {
+      "name": "JM 178 Võ Văn Ngân",
+      "address": "178 Võ Văn Ngân",
+      "district": "Thủ Đức",
+      "venueType": "boutique",
+      "sources": [
+        "https://jm.com.vn/he-thong-cua-hang"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 178 Võ Văn Ngân” at 178 Võ Văn Ngân, TP. Hồ Chí Minh.",
+          "url": "https://jm.com.vn/he-thong-cua-hang"
+        }
+      ]
+    },
+    {
+      "name": "JM 680 Sư Vạn Hạnh",
+      "address": "680 Sư Vạn Hạnh",
+      "district": "Quận 10",
+      "venueType": "boutique",
+      "sources": [
+        "https://jm.com.vn/he-thong-cua-hang"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 680 Sư Vạn Hạnh” at 680 Sư Vạn Hạnh, TP. Hồ Chí Minh.",
+          "url": "https://jm.com.vn/he-thong-cua-hang"
+        }
+      ]
+    },
+    {
+      "name": "JM 283 Nguyễn Trãi",
+      "address": "283 Nguyễn Trãi",
+      "district": "Quận 5",
+      "venueType": "boutique",
+      "sources": [
+        "https://jm.com.vn/he-thong-cua-hang"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 283 Nguyễn Trãi” at 283 Nguyễn Trãi, TP. Hồ Chí Minh.",
+          "url": "https://jm.com.vn/he-thong-cua-hang"
+        }
+      ]
+    },
+    {
+      "name": "JM 22 Nguyễn Trãi",
+      "address": "22T1 Nguyễn Trãi",
+      "district": "Quận 1",
+      "venueType": "boutique",
+      "sources": [
+        "https://jm.com.vn/he-thong-cua-hang"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 22 Nguyễn Trãi” at 22T1 Nguyễn Trãi, TP. Hồ Chí Minh.",
+          "url": "https://jm.com.vn/he-thong-cua-hang"
+        }
+      ],
+      "lon": 106.691696,
+      "lat": 10.7702241,
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/35115101",
+      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used."
+    },
+    {
+      "name": "JM 120 Quang Trung",
+      "address": "120 Quang Trung",
+      "district": "Gò Vấp",
+      "venueType": "boutique",
+      "sources": [
+        "https://jm.com.vn/he-thong-cua-hang"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 120 Quang Trung” at 120 Quang Trung, TP. Hồ Chí Minh.",
+          "url": "https://jm.com.vn/he-thong-cua-hang"
+        }
+      ]
+    },
+    {
+      "name": "JM 649 Quang Trung",
+      "address": "649 Quang Trung",
+      "district": "Gò Vấp",
+      "venueType": "boutique",
+      "sources": [
+        "https://jm.com.vn/he-thong-cua-hang"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "JM's official store list (jm.com.vn, Công ty registered in Hà Nội, ĐKKD 0110596586 — a Vietnamese womenswear label) lists “JM 649 Quang Trung” at 649 Quang Trung, TP. Hồ Chí Minh.",
+          "url": "https://jm.com.vn/he-thong-cua-hang"
+        }
+      ]
+    },
+    {
+      "name": "LIBÉ Nguyễn Trãi",
+      "address": "52 Nguyễn Trãi",
+      "district": "Quận 1",
+      "venueType": "boutique",
+      "sources": [
+        "https://libeworkshop.com/pages/stores",
+        "https://www.eva-darling.com/where-to-shop-in-saigon-vietnam/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "LIBÉ's official store page (libeworkshop.com; Công ty TNHH CORÉ COLLECTIVE, ĐKKD 0319338322 — a Vietnamese clothing label) lists “LIBÉ NGUYỄN TRÃI” at 52 Nguyễn Trãi, Phường Bến Thành, TP. HCM.",
+          "url": "https://libeworkshop.com/pages/stores"
+        }
+      ],
+      "lon": 106.691696,
+      "lat": 10.7702241,
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/35115101",
+      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used."
+    },
+    {
+      "name": "LIBÉ Lý Tự Trọng",
+      "address": "Tầng 1, 26 Lý Tự Trọng",
+      "district": "Quận 1",
+      "venueType": "boutique",
+      "sources": [
+        "https://libeworkshop.com/pages/stores"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "LIBÉ's official store page (libeworkshop.com; Công ty TNHH CORÉ COLLECTIVE, ĐKKD 0319338322 — a Vietnamese clothing label) lists “LIBÉ LÝ TỰ TRỌNG” at Tầng 1, 26 Lý Tự Trọng, Phường Sài Gòn, TP. HCM.",
+          "url": "https://libeworkshop.com/pages/stores"
+        }
+      ],
+      "note": "Inside The New Playground building (26 Lý Tự Trọng), which also houses Saigon Ceramics, Dottie and Cộng Cà Phê. Pin: OpenStreetMap node 7110722696 'The New Playground', 26 Lý Tự Trọng (building; LIBÉ is on floor 1).",
+      "confirmDistinct": true,
+      "lon": 106.701136,
+      "lat": 10.7781958,
+      "coordinatePrecision": "building",
+      "coordinateSource": "https://www.openstreetmap.org/node/7110722696"
+    },
+    {
+      "name": "Dottie Nguyễn Trãi",
+      "address": "170 Nguyễn Trãi",
+      "district": "Quận 1",
+      "venueType": "boutique",
+      "sources": [
+        "https://dottie.vn/pages/cua-hang/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "Dottie's official store page (dottie.vn; registered Hộ Kinh Doanh MNG, Vietnam — a Vietnamese womenswear label) lists Store 1: 170 Nguyễn Trãi, Phường Bến Thành, Hồ Chí Minh.",
+          "url": "https://dottie.vn/pages/cua-hang/"
+        }
+      ],
+      "lon": 106.691696,
+      "lat": 10.7702241,
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/35115101",
+      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used."
+    },
+    {
+      "name": "Dottie Lý Tự Trọng",
+      "address": "26 Lý Tự Trọng",
+      "district": "Quận 1",
+      "venueType": "boutique",
+      "sources": [
+        "https://dottie.vn/pages/cua-hang/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "Dottie's official store page (dottie.vn; registered Hộ Kinh Doanh MNG, Vietnam — a Vietnamese womenswear label) lists Store 2: 26 Lý Tự Trọng, Phường Sài Gòn, Hồ Chí Minh.",
+          "url": "https://dottie.vn/pages/cua-hang/"
+        }
+      ],
+      "note": "Inside The New Playground building (26 Lý Tự Trọng).",
+      "confirmDistinct": true
+    },
+    {
+      "name": "Dottie Lê Văn Sỹ",
+      "address": "26 Lê Văn Sỹ",
+      "district": "Phú Nhuận",
+      "venueType": "boutique",
+      "sources": [
+        "https://dottie.vn/pages/cua-hang/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "Dottie's official store page (dottie.vn; registered Hộ Kinh Doanh MNG, Vietnam — a Vietnamese womenswear label) lists Store 3: 26 Lê Văn Sỹ, Phường Phú Nhuận, Hồ Chí Minh.",
+          "url": "https://dottie.vn/pages/cua-hang/"
+        }
+      ]
+    },
+    {
+      "name": "Nosbyn",
+      "address": "9 Phan Chu Trinh",
+      "district": "Quận 1",
+      "venueType": "boutique",
+      "sources": [
+        "https://nosbyn.com/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "Nosbyn's official site (NOSBYN COMPANY LIMITED, tax code 0319318742, Vietnam): “Store address 9 Phan Chu Trinh, Ben Thanh Ward, Ho Chi Minh City”; own designs “made in limited numbers from natural materials”.",
+          "url": "https://nosbyn.com/"
+        }
+      ],
+      "note": "Eva Darling's older guide gives 28 Nguyễn Trãi; the official site's current address is used. Pin: OpenStreetMap way 691380029 (Phan Chu Trinh, Phường Bến Thành, beside Bến Thành Market); house number not mapped. The geocoder matched Phan Chu Trinh in Bình Thạnh, not used.",
+      "lon": 106.6973621,
+      "lat": 10.7725218,
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/691380029"
+    },
+    {
+      "name": "Levents Nguyễn Trãi",
+      "address": "139E Nguyễn Trãi",
+      "district": "Quận 1",
+      "venueType": "boutique",
+      "sources": [
+        "https://www.levents.asia/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "Levents' official store list (levents.asia; company registered in TP. Hồ Chí Minh, MSDN 0316737985 — a Vietnamese streetwear label): “Levents Nguyễn Trãi — 139E Nguyễn Trãi, Bến Thành”.",
+          "url": "https://www.levents.asia/"
+        }
+      ],
+      "lon": 106.691696,
+      "lat": 10.7702241,
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/35115101",
+      "note": "Pin: OpenStreetMap way 35115101 (Nguyễn Trãi, Phường Bến Thành — the former Quận 1 section); house number not mapped, street-level only. The geocoder's own match was a Nguyễn Trãi number in former Quận 5, so it is not used. Distinct from Cô 7 Bạc Liêu (139L Nguyễn Trãi): different house number and business.",
+      "confirmDistinct": true
+    },
+    {
+      "name": "Levents Lê Văn Sỹ",
+      "address": "386/10 Lê Văn Sỹ",
+      "district": "Quận 3",
+      "venueType": "boutique",
+      "sources": [
+        "https://www.levents.asia/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "Levents' official store list (levents.asia; company registered in TP. Hồ Chí Minh, MSDN 0316737985 — a Vietnamese streetwear label): “Cửa hàng - Lê Văn Sỹ — 386/10 Lê Văn Sỹ, Nhiêu Lộc”.",
+          "url": "https://www.levents.asia/"
+        }
+      ]
+    },
+    {
+      "name": "Levents Sư Vạn Hạnh",
+      "address": "842 Sư Vạn Hạnh",
+      "district": "Quận 10",
+      "venueType": "boutique",
+      "sources": [
+        "https://www.levents.asia/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "Levents' official store list (levents.asia; company registered in TP. Hồ Chí Minh, MSDN 0316737985 — a Vietnamese streetwear label): “Cửa hàng - Sư Vạn Hạnh — 842 Sư Vạn Hạnh, Hòa Hưng”.",
+          "url": "https://www.levents.asia/"
+        }
+      ]
+    },
+    {
+      "name": "Nina Saigon (Saigon Concept)",
+      "address": "14 Trần Ngọc Diện",
+      "district": "Thảo Điền",
+      "venueType": "boutique",
+      "sources": [
+        "https://ninasaigon.com/en/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "Nina Saigon's official site: own linen and silk designs, “minimalism meets Vietnam sun-drenched days | Responsibly made” — Address: Saigon Concept, 14 Tran Ngoc Dien street, An Khanh ward (Thao Dien), Ho Chi Minh City.",
+          "url": "https://ninasaigon.com/en/"
+        }
+      ]
+    },
+    {
+      "name": "Ki.atelier",
+      "address": "34/3 Trần Ngọc Diện",
+      "district": "Thảo Điền",
+      "venueType": "boutique",
+      "sources": [
+        "https://kiatelier.webflow.io/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "thoi-trang-nha-thiet-ke-viet",
+          "evidence": "Ki.atelier's own page: “bộ sưu tập độc quyền các trang phục linen được thiết kế dành riêng cho phụ nữ hiện đại” — 34/3 đường Trần Ngọc Diện, phường Thảo Điền, quận 2.",
+          "url": "https://kiatelier.webflow.io/"
+        }
+      ]
+    },
+    {
+      "name": "Bảo Lộc Silk",
+      "address": "12 Mạc Đĩnh Chi",
+      "district": "Quận 1",
+      "venueType": "boutique",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "lua-va-vai-ao-dai-viet-nam",
+          "evidence": "Mytour: Bảo Lộc Silk (silk from Bảo Lộc, Lâm Đồng), “lụa tơ tằm… Số 12 Mạc Đĩnh Chi, Phường Đa Kao, Quận 1”.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+        }
+      ]
+    },
+    {
+      "name": "Vietnam Silk House",
+      "address": "149B Hai Bà Trưng",
+      "district": "Quận 3",
+      "venueType": "boutique",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "lua-va-vai-ao-dai-viet-nam",
+          "evidence": "Mytour: Vietnam Silk House — “sử dụng tơ tằm 100% từ Bảo Lộc - Lâm Đồng” — 149B Hai Bà Trưng, Phường Võ Thị Sáu, Quận 3.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+        }
+      ]
+    },
+    {
+      "name": "Nha Silk",
+      "address": "82 Hoa Lan",
+      "district": "Phú Nhuận",
+      "venueType": "boutique",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "lua-va-vai-ao-dai-viet-nam",
+          "evidence": "Mytour: Nha Silk — lụa tơ tằm “dệt tại những làng nghề lụa”, “Sản phẩm có xuất xứ hoàn toàn từ Việt Nam” — 82 Hoa Lan, Phường 2, Quận Phú Nhuận.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+        }
+      ]
+    },
+    {
+      "name": "Lụa Tơ Tằm Toàn Thịnh",
+      "address": "12-14 Phạm Phú Thứ",
+      "district": "Tân Bình",
+      "venueType": "boutique",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html",
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-10-cua-hang-hang-dau-cung-cap-vai-ao-dai-dep-va-chat-luong-tai-tp-hcm.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "lua-va-vai-ao-dai-viet-nam",
+          "evidence": "Mytour (silk and áo dài fabric guides): Lụa Tơ Tằm Toàn Thịnh (Công ty TNHH Dệt Lụa Tơ Tằm Toàn Thịnh, a Vietnamese silk weaver) — 12-14 Phạm Phú Thứ, Phường 11, Quận Tân Bình.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-7-dia-chi-ban-lua-to-tam-uy-tin-tai-ho-chi-minh-mytourvn.html"
+        }
+      ]
+    },
+    {
+      "name": "Thái Tuấn Fashion (Phan Chu Trinh)",
+      "address": "27-29 Phan Chu Trinh",
+      "district": "Quận 1",
+      "venueType": "boutique",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/danh-sach-10-cua-hang-hang-dau-cung-cap-vai-ao-dai-dep-va-chat-luong-tai-tp-hcm.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "boutique"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "lua-va-vai-ao-dai-viet-nam",
+          "evidence": "Mytour (áo dài fabric shops): Thái Tuấn — “một trong những tên tuổi hàng đầu trong ngành dệt may tại Việt Nam”, vải áo dài / vải dệt Jacquard — 27-29 Phan Chu Trinh, Quận 1.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/danh-sach-10-cua-hang-hang-dau-cung-cap-vai-ao-dai-dep-va-chat-luong-tai-tp-hcm.html"
+        }
+      ],
+      "note": "Other branches listed (Quận 3, 5, 9, 10, Gò Vấp, Tân Phú) not imported; 419 vs 419A Hai Bà Trưng differs between Mytour and Eva Darling. Pin: OpenStreetMap way 691380029 (Phan Chu Trinh, Phường Bến Thành, beside Bến Thành Market); house number not mapped. The geocoder matched Phan Chu Trinh in Bình Thạnh, not used.",
+      "lon": 106.6973621,
+      "lat": 10.7725218,
+      "coordinatePrecision": "street",
+      "coordinateSource": "https://www.openstreetmap.org/way/691380029"
+    },
+    {
+      "name": "Maison Marou Calmette",
+      "address": "167-169 Calmette",
+      "district": "Quận 1",
+      "venueType": "speciality food",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-10-cua-hang-ban-socola-den-chat-luong-tai-tp-ho-chi-minh-mytourvn.html",
+        "https://en.wikipedia.org/wiki/Maison_Marou",
+        "https://www.eva-darling.com/where-to-shop-in-saigon-vietnam/"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "speciality-food"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "so-co-la-viet-nam",
+          "evidence": "Mytour: Maison Marou sô-cô-la — 167-169 Calmette, Quận 1; Wikipedia: Maison Marou is a Vietnamese chocolate company sourcing cacao from 6 southern provinces, first store on Calmette Street (2016).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-cua-hang-ban-socola-den-chat-luong-tai-tp-ho-chi-minh-mytourvn.html"
+        }
+      ]
+    }
+  ]
+}

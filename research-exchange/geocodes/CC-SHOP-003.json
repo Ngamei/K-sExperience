@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-02T17:51:20.659Z",
+  "pins": {
+    "Chợ Bến Thành|Lê Lợi|Quận 1": {
+      "lon": 106.6980365,
+      "lat": 10.7725301,
+      "precision": "building",
+      "ward": null,
+      "displayName": "supplied (building): https://www.openstreetmap.org/way/39514795",
+      "origin": "supplied",
+      "sourceRef": "https://www.openstreetmap.org/way/39514795"
+    },
+    "Mỹ Nghệ Sơn Mài Ngọc Lan (Chợ Bến Thành)|Shop 1427, Chợ Bến Thành, Phan Bội Châu|Quận 1": {
+      "lon": 106.6980365,
+      "lat": 10.7725301,
+      "precision": "building",
+      "ward": null,
+      "displayName": "supplied (building): https://www.openstreetmap.org/way/39514795",
+      "origin": "supplied",
+      "sourceRef": "https://www.openstreetmap.org/way/39514795"
+    },
+    "Gốm Sứ Minh Long I (Bà Huyện Thanh Quan)|17 Bà Huyện Thanh Quan|Quận 3": {
+      "lon": 106.689987,
+      "lat": 10.775004,
+      "precision": "exact",
+      "ward": "Phường Xuân Hòa",
+      "displayName": "Minh Long Tower, 17, Bà Huyện Thanh Quan, Khu phố 3, Phường Xuân Hòa, Thành phố Hồ Chí Minh, 72421, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Inoceramic – Gốm Sáng Tạo|6 Chế Lan Viên|Tân Phú": {
+      "lon": 106.63074,
+      "lat": 10.812316,
+      "precision": "street",
+      "ward": "Phường Tây Thạnh",
+      "displayName": "Chế Lan Viên, Khu phố 24, Phường Tây Thạnh, Thành phố Hồ Chí Minh, 72009, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Vườn Gốm Việt (Tân Phú)|6B Nguyễn Hữu Tiến|Tân Phú": {
+      "lon": 106.624414,
+      "lat": 10.811673,
+      "precision": "street",
+      "ward": "Phường Tây Thạnh",
+      "displayName": "Nguyễn Hữu Tiến, Khu phố 12, Phường Tây Thạnh, Thành phố Hồ Chí Minh, 72009, Việt Nam",
+      "origin": "geocoder"
+    },
+    "Mỹ Nghệ Việt|212 Bùi Tá Hán|An Phú": {
+      "lon": 106.744911,
+      "lat": 10.7939,
+      "precision": "street",
+      "ward": "Phường Bình Trưng",
+      "displayName": "Bùi Tá Hán, Khu phố 1, Phường Bình Trưng, Thành phố Hồ Chí Minh, 71322, Việt Nam",
+      "origin": "geocoder"
+    }
+  }
+}

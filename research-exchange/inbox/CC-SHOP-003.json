@@ -1,0 +1,173 @@
+{
+  "batchId": "CC-SHOP-003",
+  "experience": "shopping",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-02",
+  "method": "Desk research from Mytour.vn guides read in full (pages last updated 15/11/2026; found through Mytour's own blog sitemap), each naming the venue, its address AND the exact product. Kept only shops where the page says the goods are Vietnamese (Bát Tràng, Minh Long, Vietnamese craft villages) or names the exact catalogue item (tranh sơn mài, nón lá, áo dài). Not used: the PO's suggested eva-darling.com guide — the research environment's proxy refuses that host (HTTP 403), so it was not read. Left out: wholesale/production workshops with no shopfront stated (nón lá workshops in Gò Vấp, Bình Tân, Bình Chánh, Hóc Môn; lacquer producers in Hóc Môn, Bình Thạnh, Quận 5, Thủ Đức); Japanese or unstated-origin ceramics (Green Bell, Ceramic Muse, Artisan Atelier, Hilltop, Pink Cloud, Mikasa, Gốm Nhà Mây, Gốm Xinh, Grandma's Pottery, CK Ceramics, Làng An — alley address and origin only implied); 'Bát Tràng Pottery' Gò Vấp (page says both Japanese and Bát Tràng ceramics — conflicting); Viet Pottery Garden 96–98 Võ Thị Sau (same address was rejected in CC-SHOP-001 for a Quận 3 pin); 101 Nguyễn Huệ lacquer showroom (sells lacquerware, not lacquer paintings; ceramics origin unstated); coffee roasters (alley addresses or origin unstated); lotus tea, fish sauce and Đông Hồ prints (no HCMC shop page naming address + product found). Bến Thành Market and the Ngọc Lan stall (Shop 1427, inside the market) are pinned to the market building (OpenStreetMap way 39514795, building precision). No prices, hours or photos imported.",
+  "venues": [
+    {
+      "name": "Chợ Bến Thành",
+      "address": "Lê Lợi",
+      "district": "Quận 1",
+      "venueType": "market",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/kham-pha-cho-ben-thanh-bieu-tuong-lich-su-cua-van-hoa-sai-gon.html",
+        "https://mytour.vn/vi/blog/bai-viet/chia-se-thong-tin-huu-ich-ve-cho-ben-thanh-ban-da-biet-gi-chua.html",
+        "https://www.openstreetmap.org/way/39514795"
+      ],
+      "lon": 106.6980365,
+      "lat": 10.7725301,
+      "coordinatePrecision": "building",
+      "coordinateSource": "https://www.openstreetmap.org/way/39514795",
+      "attributes": {
+        "storeTypes": [
+          "market"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "ao-dai",
+          "evidence": "Mytour (Chợ Bến Thành, Đường Lê Lợi, Phường Bến Thành, Quận 1): “Chợ Bến Thành bày bán nhiều món quà lưu niệm đặc trưng như áo dài, nón lá, sản phẩm thủ công mỹ nghệ, trà, cà phê…”; “không thể không kể đến áo dài và nón lá”.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/kham-pha-cho-ben-thanh-bieu-tuong-lich-su-cua-van-hoa-sai-gon.html"
+        },
+        {
+          "item": "non-la",
+          "evidence": "Mytour (Chợ Bến Thành, Đường Lê Lợi, Quận 1): “Chợ Bến Thành bày bán nhiều món quà lưu niệm đặc trưng như áo dài, nón lá…”.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/kham-pha-cho-ben-thanh-bieu-tuong-lich-su-cua-van-hoa-sai-gon.html"
+        },
+        {
+          "item": "ca-phe-viet",
+          "evidence": "Mytour: “ở chợ Bến Thành, các chủ sạp cà phê tự tay đảm bảo mọi quy trình từ thu mua, rang, đến xay cà phê… hãy thử mua vài gói cà phê trong chợ này” (names the Thời Vinh coffee stall).",
+          "url": "https://mytour.vn/vi/blog/bai-viet/chia-se-thong-tin-huu-ich-ve-cho-ben-thanh-ban-da-biet-gi-chua.html"
+        }
+      ],
+      "note": "Pin: OpenStreetMap way 39514795 'Chợ Bến Thành' (market building, Phường Bến Thành). Address has no house number; the market occupies the block on Lê Lợi facing Quách Thị Trang square."
+    },
+    {
+      "name": "Mỹ Nghệ Sơn Mài Ngọc Lan (Chợ Bến Thành)",
+      "address": "Shop 1427, Chợ Bến Thành, Phan Bội Châu",
+      "district": "Quận 1",
+      "venueType": "craft shop",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-4-nha-cung-cap-tranh-son-mai-tai-tp-ho-chi-minh-chat-luong-va-doi-moi-mytour.html",
+        "https://mytour.vn/vi/blog/bai-viet/top-10-nha-cung-cap-do-son-mai-tai-tp-ho-chi-minh-mytour.html",
+        "https://www.openstreetmap.org/way/39514795"
+      ],
+      "lon": 106.6980365,
+      "lat": 10.7725301,
+      "coordinatePrecision": "building",
+      "coordinateSource": "https://www.openstreetmap.org/way/39514795",
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "son-mai",
+          "evidence": "Mytour (two guides): Mỹ Nghệ Sơn Mài Ngọc Lan (Công Ty TNHH Thủ Công Mỹ Nghệ Ngọc Lan) lists “Tranh sơn mài” among its products and the field “Tranh Sơn Mài - Sản Xuất Và Cung Cấp”; address Shop 1427, Chợ Bến Thành, Cổng số 11, Cửa Đông Đường Phan Bội Châu, P. Bến Thành, Q. 1.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-4-nha-cung-cap-tranh-son-mai-tai-tp-ho-chi-minh-chat-luong-va-doi-moi-mytour.html"
+        }
+      ],
+      "confirmDistinct": true,
+      "note": "A stall inside Bến Thành Market (gate 11, east side on Phan Bội Châu); pinned to the market building (OpenStreetMap way 39514795), never shown as the stall itself. Distinct from the market record."
+    },
+    {
+      "name": "Gốm Sứ Minh Long I (Bà Huyện Thanh Quan)",
+      "address": "17 Bà Huyện Thanh Quan",
+      "district": "Quận 3",
+      "venueType": "craft shop",
+      "sources": [
+        "https://mytour.vn/en/blog/bai-viet/top-3-most-beautiful-ceramic-stores-in-district-3-ho-chi-minh-city.html",
+        "https://mytour.vn/en/blog/bai-viet/top-7-trusted-and-high-quality-ceramic-shops-in-ho-chi-minh-city.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "gom-viet-nam",
+          "evidence": "Mytour (District 3 ceramic stores): “Minh Long I Ceramic was established in 1970… Minh Long I has contributed to elevating the value of Vietnamese ceramics” — Address: 17 Ba Huyen Thanh Quan, Ward 6, District 3. Second Mytour guide gives the same address (tea sets, dining sets, vases).",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-3-most-beautiful-ceramic-stores-in-district-3-ho-chi-minh-city.html"
+        }
+      ]
+    },
+    {
+      "name": "Inoceramic – Gốm Sáng Tạo",
+      "address": "6 Chế Lan Viên",
+      "district": "Tân Phú",
+      "venueType": "craft shop",
+      "sources": [
+        "https://mytour.vn/en/blog/bai-viet/top-7-trusted-and-high-quality-ceramic-shops-in-ho-chi-minh-city.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "gom-viet-nam",
+          "evidence": "Mytour: Inoceramic – Creative Pottery, “formed on the foundation of handmade Bat Trang ceramics by local artisans… visit Inoceramic stores to purchase authentic Bat Trang ceramics” — Address: 6 Che Lan Vien, Tay Thanh, Tan Phu.",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-7-trusted-and-high-quality-ceramic-shops-in-ho-chi-minh-city.html"
+        }
+      ]
+    },
+    {
+      "name": "Vườn Gốm Việt (Tân Phú)",
+      "address": "6B Nguyễn Hữu Tiến",
+      "district": "Tân Phú",
+      "venueType": "craft shop",
+      "sources": [
+        "https://mytour.vn/en/blog/bai-viet/top-7-trusted-and-high-quality-ceramic-shops-in-ho-chi-minh-city.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "gom-viet-nam",
+          "evidence": "Mytour: Viet Pottery Garden (vuongomviet.co / dothobattrang.vn), “the Vietnamese ceramic workshop… gift ceramics and decorative ceramics… you can also experience or create your own products with the guidance of artisans in Bat Trang” — Address: 6B Nguyen Huu Tien, Ward Tay Thanh, Tan Phu.",
+          "url": "https://mytour.vn/en/blog/bai-viet/top-7-trusted-and-high-quality-ceramic-shops-in-ho-chi-minh-city.html"
+        }
+      ],
+      "note": "The guide also lists 96–98 Võ Thị Sau (Tân Định); not imported — that address was withheld in CC-SHOP-001 (pin nearer Quận 3)."
+    },
+    {
+      "name": "Mỹ Nghệ Việt",
+      "address": "212 Bùi Tá Hán",
+      "district": "An Phú",
+      "venueType": "craft shop",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/top-10-nha-cung-cap-do-son-mai-tai-tp-ho-chi-minh-mytour.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "craft-shop"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "son-mai",
+          "evidence": "Mytour: Công Ty CP Đầu Tư - Phát Triển Mỹ Nghệ Việt sells products “từ những làng nghề uy tín… Sơn mài Bình Dương”, listing “Sơn mài mỹ nghệ: … Tranh sơn mài”; “du khách quốc tế tin cậy, tham quan mua sắm” — Địa chỉ: 212 Bùi Tá Hán, P. An Phú, TP. Thủ Đức.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-nha-cung-cap-do-son-mai-tai-tp-ho-chi-minh-mytour.html"
+        },
+        {
+          "item": "gom-viet-nam",
+          "evidence": "Mytour: Mỹ Nghệ Việt lists “Gốm sứ mỹ nghệ: … Gốm sứ Bát Tràng” from Vietnamese craft villages — 212 Bùi Tá Hán, P. An Phú, TP. Thủ Đức.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-nha-cung-cap-do-son-mai-tai-tp-ho-chi-minh-mytour.html"
+        },
+        {
+          "item": "ao-dai",
+          "evidence": "Mytour: Mỹ Nghệ Việt lists “Lụa Hà Đông: Khăn lụa, Áo dài vải lụa…” — 212 Bùi Tá Hán, P. An Phú, TP. Thủ Đức.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/top-10-nha-cung-cap-do-son-mai-tai-tp-ho-chi-minh-mytour.html"
+        }
+      ]
+    }
+  ]
+}
