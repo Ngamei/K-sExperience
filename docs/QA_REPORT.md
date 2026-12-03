@@ -7,6 +7,7 @@
 | 1 | `e2e-auth/access-control.spec.ts` "KEX-SEC-01 (D194)" on the **old** code (role lookups held 3 s, sign-out while pending) | ❌ as expected: after the stale "admin" answer the Admin Portal opened for the signed-out visitor (`admin-locked` gone) — desktop + mobile |
 | 2 | Same test with the fix | ✅ desktop + mobile; whole `access-control.spec.ts` 20/20 |
 | 3 | `npm run qa` (after merging `main` @ `29c2c51`) | ✅ exit 0 — typecheck · lint · **414** unit/integration · build · e2e **231** + 3 skipped · auth e2e **94** · modules e2e **74** |
+| 4 | `npm run qa` (after merging `main` @ `9efca1c`, bookings D189 / 0035) | ✅ exit 0 — typecheck · lint · **424** unit/integration · build · e2e **231** + 3 skipped · auth e2e **100** · modules e2e **74** |
 
 ## Booking requests + pay at the studio — D189, migration 0035 (2026-12-03, branch `claude/booking-request` from `main` @ `8bf6ac7`)
 
