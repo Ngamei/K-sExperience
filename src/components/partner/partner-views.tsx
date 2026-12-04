@@ -20,6 +20,7 @@ import {
   type BusinessDetails, type InvitationRequest, type RequestDetails,
 } from "@/lib/partner/api";
 import { card, errorText, field, label, PartnerGate, PartnerShell, Terms, usePartnerStrings } from "./partner-common";
+import { EvidenceFiles } from "./evidence-files";
 
 const date = (iso?: string | null) => (iso ? new Date(iso).toLocaleDateString("vi-VN") : "—");
 
@@ -172,7 +173,8 @@ function Claim({ id, userId, email }: { id: string; userId: string; email: strin
     <div className="mb-3"><p className="font-medium">{listing.data.name}</p><p className="text-xs text-muted">{listing.data.address} · {listing.data.neighbourhood}</p></div>
   );
   if (owned.data) {
-    if (open?.status === "open") return <section className={card} data-testid="partner-dispute-sent">{head}<h2 className="font-display text-xl text-forest">{s.disputeSent}</h2><p className="mt-1 text-sm text-muted">{s.disputeSentBody}</p></section>;
+    // D206 (PARTNER-06): while K's checks, the claimant can still add evidence files (licence, tax registration…).
+    if (open?.status === "open") return <section className={card} data-testid="partner-dispute-sent">{head}<h2 className="font-display text-xl text-forest">{s.disputeSent}</h2><p className="mt-1 text-sm text-muted">{s.disputeSentBody}</p><EvidenceFiles disputeId={open.id} editable /></section>;
     return (
       <section className={card} data-testid="partner-dispute">
         {head}
@@ -183,6 +185,7 @@ function Claim({ id, userId, email }: { id: string; userId: string; email: strin
         <div className="mt-3"><label className={label} htmlFor="pd-ev">{s.evidence}</label>
           <textarea id="pd-ev" className={field + " h-28 py-2"} value={evidence} onChange={(e) => setEvidence(e.target.value)} data-testid="partner-evidence" />
           <p className="mt-1 text-xs text-muted">{s.evidenceHint}</p></div>
+        {open ? <EvidenceFiles disputeId={open.id} editable /> : <p className="mt-2 text-xs text-muted" data-testid="evidence-files-after">{s.evidenceFilesAfter}</p>}
         <Button className="mt-4" disabled={busy || evidence.trim().length < 10} data-testid="partner-send-dispute"
           onClick={() => run(() => open ? addDisputeEvidence(sb, open.id, evidence) : openDispute(sb, id, role, evidence))}>{open ? s.addEvidence : s.sendForReview}</Button>
         {msg && <p className="mt-2 text-sm text-[#8a3f26]" role="alert">{msg}</p>}

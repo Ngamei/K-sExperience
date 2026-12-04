@@ -169,6 +169,48 @@ createServer(async (req, res) => {
     res.writeHead(200, { "content-type": "image/png", "access-control-allow-origin": "*" });
     return res.end(Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64"));
   }
+  // ---- 0043 (D206, PARTNER-06): private partner-evidence bucket — <dispute id>/<file>; the claimant adds/removes while
+  // the dispute is open or more evidence is asked (≤ 6 files); the claimant and staff list / open (signed link).
+  {
+    const EV = "partner-evidence";
+    const dispOf = (path) => db.partner.disputes.find((d) => d.id === String(path).split("/")[0]);
+    const writable = (sub, path) => { const d = dispOf(path); return Boolean(sub && d && d.claimant_id === sub && ["open", "more-evidence"].includes(d.status)); };
+    const readable = (sub, path) => { const d = dispOf(path); return Boolean(sub && (isStaff(sub) || (d && d.claimant_id === sub))); };
+    const files = (did) => Object.keys(db.objects).filter((k) => k.startsWith(`${EV}/${did}/`));
+    const rls = () => send(res, 403, { statusCode: "403", error: "Unauthorized", message: "new row violates row-level security policy" });
+    if (p.startsWith(`/storage/v1/object/${EV}/`) && req.method === "POST") {
+      const sub = subOf(req), path = decodeURIComponent(p.slice(`/storage/v1/object/${EV}/`.length));
+      const chunks = []; for await (const c of req) chunks.push(c);
+      if (!writable(sub, path) || path.split("/").length !== 2 || files(path.split("/")[0]).length >= 6) return rls();
+      db.objects[`${EV}/${path}`] = Buffer.concat(chunks);
+      return send(res, 200, { Key: `${EV}/${path}`, Id: randomUUID() });
+    }
+    if (p === `/storage/v1/object/list/${EV}` && req.method === "POST") {
+      const sub = subOf(req), body = await readBody(req), did = String(body.prefix ?? "").replace(/\/$/, "");
+      if (!readable(sub, `${did}/x`)) return send(res, 200, []);
+      return send(res, 200, files(did).map((k) => ({ name: k.split("/").pop(), id: randomUUID(), created_at: new Date().toISOString(), metadata: { size: db.objects[k].length } })));
+    }
+    if (p.startsWith(`/storage/v1/object/sign/${EV}/`) && req.method === "POST") {
+      const path = decodeURIComponent(p.slice(`/storage/v1/object/sign/${EV}/`.length));
+      if (!readable(subOf(req), path) || !db.objects[`${EV}/${path}`]) return send(res, 400, { statusCode: "404", error: "not_found", message: "Object not found" });
+      return send(res, 200, { signedURL: `/object/sign/${EV}/${path}?token=mock` });
+    }
+    if (p.startsWith(`/storage/v1/object/sign/${EV}/`) && req.method === "GET") {
+      res.writeHead(200, { "content-type": "image/png", "access-control-allow-origin": "*" });
+      return res.end(PNG);
+    }
+    if (p === `/storage/v1/object/${EV}` && req.method === "DELETE") {
+      const sub = subOf(req), body = await readBody(req), gone = [];
+      for (const path of body.prefixes ?? []) if ((writable(sub, path) || isStaff(sub)) && db.objects[`${EV}/${path}`]) { delete db.objects[`${EV}/${path}`]; gone.push({ name: path }); }
+      return send(res, 200, gone);
+    }
+  }
+  // D206 (PARTNER-15): staff (or the branch's team) delete a partner-media file.
+  if (p === "/storage/v1/object/partner-media" && req.method === "DELETE") {
+    const sub = subOf(req), body = await readBody(req), gone = [];
+    for (const path of body.prefixes ?? []) if (isStaff(sub) || db.partner.access.some((a) => a.establishment_id === path.split("/")[0] && a.user_id === sub && !a.revoked_at)) { delete db.objects[`partner-media/${path}`]; gone.push({ name: path }); }
+    return send(res, 200, gone);
+  }
   if (p === "/rest/v1/info_reports") { // emulates the 0017 RLS: anyone inserts a NEW report; reporter reads own; staff read + triage
     const sub = subOf(req), staff = isStaff(sub);
     if (req.method === "POST") {
@@ -450,6 +492,14 @@ createServer(async (req, res) => {
   }
   // ---- 0020 Partner Portal (D99). Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -------
   if (p === "/__partner") return send(res, 200, db.partner);
+  // Test hook (D206): a published page (optionally with photos) whose owner is this signed-up test user.
+  if (p === "/__partner-pub") {
+    const est = url.searchParams.get("est"), photos = (url.searchParams.get("photos") ?? "").split(",").filter(Boolean), u = db.users.find((x) => x.email === url.searchParams.get("owner"));
+    if (u && !db.partner.access.some((a) => a.establishment_id === est && a.user_id === u.id && !a.revoked_at)) db.partner.access.push({ id: randomUUID(), establishment_id: est, user_id: u.id, role: "owner", source: "invitation", created_at: new Date().toISOString(), revoked_at: null });
+    db.partner.pubs[est] = { establishment_id: est, content: photos.length ? { photos } : {}, published_at: new Date().toISOString(), hidden: false };
+    if (photos.length) db.partner.drafts[est] = { content: { photos }, updated_at: new Date().toISOString(), updated_by: u?.id ?? null };
+    return send(res, 200, { ok: true });
+  }
   // D101 test hook: another manager of the branch saves its one draft (simulates a concurrent edit).
   if (p === "/__other-draft") { const est = url.searchParams.get("est"); const P = db.partner; P.drafts[est] = { content: { ...(P.drafts[est]?.content ?? {}), phone: "028 0000 0000" }, updated_at: new Date(Date.now() + 1000).toISOString(), updated_by: "00000000-0000-0000-0000-0000000000ff" }; return send(res, 200, { ok: true }); }
   {
@@ -467,7 +517,7 @@ createServer(async (req, res) => {
     function one(list) { return (req.headers.accept ?? "").includes("vnd.pgrst.object") ? (list.length === 1 ? send(res, 200, list[0]) : list.length === 0 ? send(res, 200, null) : send(res, 406, { code: "PGRST116" })) : send(res, 200, list); }
     if (p.startsWith("/rest/v1/rpc/") && ["my_contact_status", "listing_has_owner", "request_partner_invitation", "set_partner_request_checks", "peek_partner_invitation", "accept_partner_invitation", "my_partner_listings", "publish_partner_page",
       "create_partner_invitation", "decline_partner_invitation_request", "staff_user_emails", "remove_partner_update", "set_partner_page_hidden", "open_partner_dispute", "decide_partner_dispute", "request_partner_transfer", "decide_partner_transfer", "revoke_partner_invitation", "cancel_partner_transfer", "add_partner_dispute_evidence", "invite_partner_manager", "partner_team", "remove_partner_manager", "revoke_partner_manager_invite",
-      "submit_partner_business", "cancel_partner_business", "set_partner_business_checks", "link_partner_business", "decline_partner_business"].includes(p.slice(13))) {
+      "submit_partner_business", "cancel_partner_business", "set_partner_business_checks", "link_partner_business", "decline_partner_business", "staff_remove_partner_photo"].includes(p.slice(13))) {
       const fn = p.slice(13), a = await readBody(req);
       const verified = Boolean(me?.email);
       if (fn === "my_contact_status") return me ? send(res, 200, { email_confirmed: verified, phone_confirmed: Boolean(me.phone), phone_required: false, verified }) : send(res, 401, { message: "not_authenticated" });
@@ -479,7 +529,7 @@ createServer(async (req, res) => {
       }
       if (fn === "staff_user_emails") return staffP ? send(res, 200, db.users.filter((u) => a.ids.includes(u.id)).map((u) => ({ id: u.id, email: u.email }))) : denied("not_staff");
       if (!sub) return send(res, 401, { message: "not_authenticated" });
-      const staffOnly = ["set_partner_business_checks", "link_partner_business", "decline_partner_business", "set_partner_request_checks", "create_partner_invitation", "decline_partner_invitation_request", "remove_partner_update", "set_partner_page_hidden", "decide_partner_dispute", "decide_partner_transfer", "revoke_partner_invitation"];
+      const staffOnly = ["set_partner_business_checks", "link_partner_business", "decline_partner_business", "set_partner_request_checks", "create_partner_invitation", "decline_partner_invitation_request", "remove_partner_update", "set_partner_page_hidden", "decide_partner_dispute", "decide_partner_transfer", "revoke_partner_invitation", "staff_remove_partner_photo"];
       if (staffOnly.includes(fn) && !staffP) return denied("not_staff");
       if (!staffOnly.includes(fn) && fn !== "my_partner_listings" && !verified) return refuse("contact_not_verified");
       if (fn === "request_partner_invitation") {
@@ -649,6 +699,18 @@ createServer(async (req, res) => {
         return send(res, 200, { published_at: P.pubs[a.est].published_at, name_or_address_changed: changed });
       }
       if (fn === "remove_partner_update") { const pubs = P.history.filter((h) => h.establishment_id === a.est && h.action === "publish"); const prev = pubs[pubs.length - 2]; if (prev) P.pubs[a.est].content = prev.content; else delete P.pubs[a.est]; notifyAll(a.est, "update-removed", { reason: a.reason }); return send(res, 204); }
+      // 0043 (D206): one photo off the published page and the draft, with a reason the partners are told
+      if (fn === "staff_remove_partner_photo") {
+        if ((a.reason ?? "").trim().length < 5) return refuse("reason_required");
+        const pub = P.pubs[a.est]; if (!pub) return refuse("nothing_published");
+        if (!(pub.content.photos ?? []).includes(a.photo)) return refuse("photo_not_found");
+        pub.content = { ...pub.content, photos: pub.content.photos.filter((x) => x !== a.photo) };
+        if (!pub.content.photos.length) delete pub.content.photos;
+        const d = P.drafts[a.est]; if (d?.content?.photos?.includes(a.photo)) d.content = { ...d.content, photos: d.content.photos.filter((x) => x !== a.photo) };
+        P.history.push({ id: randomUUID(), establishment_id: a.est, action: "remove-photo", content: { photo: a.photo }, actor: sub, reason: a.reason.trim(), created_at: new Date().toISOString() });
+        notifyAll(a.est, "photo-removed", { reason: a.reason.trim() });
+        return send(res, 200, pub.content.photos ?? []);
+      }
       if (fn === "set_partner_page_hidden") { if (!P.pubs[a.est]) return refuse("nothing_published"); P.pubs[a.est].hidden = a.hide; notifyAll(a.est, a.hide ? "page-hidden" : "page-unhidden", { reason: a.reason }); return send(res, 204); }
       if (fn === "open_partner_dispute") {
         if (!active(a.est).length) return refuse("listing_has_no_owner");

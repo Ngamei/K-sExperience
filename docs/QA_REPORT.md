@@ -1,11 +1,22 @@
 # QA report
 
-## Eat today filter audit + fixes — D206 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, `main` @ `f3ceade` merged in; was D203, renumbered — D203–D205 taken on main)
+## Eat today filter audit + fixes — D207 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, `main` @ `f3ceade` merged in; was D203 → D206, renumbered — D203–D206 taken on main)
 - **Audit** (vitest script over the real data, lunch, Bến Thành, 2026-12-04 12:00; script not committed): diet 0 violations for all 7 preferences; distance ≤2/5/10 km never shows a farther place; open now never keeps a known-closed place (hours known for 300/1,053 places); allergens remove 3–33 dishes; spice limits drop unknown-spice dishes (49/204) by design. Weak/empty: meal is ranking-only (Lunch: 56 of 135 placed dishes fit; "Only lunch" narrows); budget — price tier on 22/1,053 places, Under 30k leaves 133/135 shown branches "unconfirmed"; dine-in = takeaway = delivery (0 places with delivery links); atmosphere — 0 places with atmosphere; office lunch = everyday top 6; goals barely change the top 6.
 - **After the fix:** "thịt heo" excludes 58 dishes (was 1), "tôm" = "shrimp" (24), "nghêu" 3 (was 0); taste umami/herbal/rich/sweet/sour/savory → 6/6 matches in the top 6 (was 3–5/6), salty 0→2/6, spicy 1→3/6; protein poultry 3→6/6, fish 4→6/6, egg 2→4/6.
 - Phone check (iPhone 13 emulation): How → "Takeaway · not enough data yet", "Delivery · not enough data yet"; Atmosphere shows the note.
-- `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **461/461** (60 files, incl. new `tests/unit/ingredient-terms.test.ts`), build ✓, `test:e2e` **235 passed** (incl. new D206 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
+- `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **461/461** (60 files, incl. new `tests/unit/ingredient-terms.test.ts`), build ✓, `test:e2e` **235 passed** (incl. new D207 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
 - After merging `main` @ `f3ceade`: `npm run qa` (exit 0) — unit+integration **493/493** (64 files), build ✓, `test:e2e` **235 passed**, `test:e2e-auth` **124 passed**, `test:e2e-modules` **74 passed**.
+
+## Dispute evidence files + Admin removes one photo — D206, migration 0043 (2026-12-04, branch `claude/partner-evidence-photo-removal`, from `main` @ `a16cdb0`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` — 23 new `E:` checks (private bucket; claimant ≤ 6 files, flat paths, non-dispute folders refused; others / current owner / public read nothing and cannot add or delete; staff read; claimant deletes while open; decided → read-only; helpers not public; photo removal: staff only, reason, unknown photo, page + draft keep order, history + owner notification, last photo drops the key) | ⏳ CI |
+| 2 | `e2e-auth/partner-evidence.spec.ts` (2 tests × desktop + mobile): claimant adds a PNG + PDF, removes one, a .txt is refused; Admin sees and opens the file (signed link), cannot remove it; Admin removes one of two photos with a reason → page + draft lose exactly that photo, history keeps the reason, owner notified | ⏳ CI |
+| 3 | Local: 0043 applied to PostgreSQL 16 with stand-in tables; `staff_remove_partner_photo` removed 1 → 2 → 3 photos (order kept, draft fields kept, `photos` key dropped at the end), history + `photo-removed` rows, new kind kept with the earlier ones | ✅ |
+| 4 | `npm run qa` | ✅ CI on `ba47b5f` (original session could not run it locally); see row 5 |
+| 5 | After merging `main` @ `029991e` (0041 → **0043**, D201 → **D206**; `exchange:export` regenerated) | ✅ `npm run test:db` ALL DB TESTS PASSED (**512**, 23 `E:`) · `npm run qa` exit 0: typecheck · lint · unit+integration **458/458** · build · `test:e2e` **233 passed** (3 skipped) · `test:e2e-auth` **122 passed** (incl. `partner-evidence.spec.ts`) · `test:e2e-modules` **74 passed** |
+| 6 | After merging `main` @ `f3ceade` (#80 0040 · #83 0041 · #84 0042 landed; `exchange:export` regenerated) | ✅ `npm run test:db` ALL DB TESTS PASSED (**565**: 23 `E:` + 0042's `AC:`/`EM:`; 0042's `booking-auto-paid` notice still accepted after 0043 rewrites the kind check) · `npm run qa` exit 0: typecheck · lint · unit+integration **490/490** · build · `test:e2e` **233 passed** (3 skipped) · `test:e2e-auth` **128 passed** · `test:e2e-modules` **74 passed** |
 
 ## Auto-confirm (SePay) + booking e-mails (Resend) — D205, migration 0042 (2026-12-04, branch `claude/payments-notify`, merged with `main` @ `ad542d3`)
 
