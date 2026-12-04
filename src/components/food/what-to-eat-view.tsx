@@ -77,6 +77,8 @@ const T = {
   dataNote: { en: "Data note: only {n} of {t} dishes in our catalogue are tagged {x}.", vi: "Lưu ý dữ liệu: chỉ {n}/{t} món trong danh mục được gắn nhãn {x}." },
   budgetNote: { en: "Few places have a recorded price yet, so budget is shown as unconfirmed instead of hiding dishes.", vi: "Ít quán có giá đã ghi nhận, nên ngân sách được ghi là chưa xác nhận thay vì ẩn món." },
   disclaimer: { en: "Suggestions use dish tags and HCMC places with a published source. Prices, opening hours, nutrition and allergens appear only when recorded — never assumed. Always check allergies with the venue.", vi: "Gợi ý dựa trên thành phần món và quán ở TP.HCM có nguồn. Giá, giờ mở cửa, dinh dưỡng và dị ứng chỉ hiện khi có dữ liệu — không phỏng đoán. Luôn hỏi quán về dị ứng." },
+  noData: { en: "not enough data yet", vi: "chưa đủ dữ liệu" },
+  noDataNote: { en: "Not enough data yet: no place has this recorded, so it doesn't narrow the results.", vi: "Chưa đủ dữ liệu: chưa quán nào có thông tin này, nên bộ lọc chưa thu hẹp kết quả." },
   gSavory: { en: "Savoury dishes", vi: "Món mặn" }, gSweet: { en: "Sweets & snacks", vi: "Món ngọt & ăn vặt" },
   collections: { en: "Quick collections", vi: "Bộ sưu tập nhanh" }, modes: { en: "More ways to choose", vi: "Thêm cách chọn" }, filters: { en: "Filters", vi: "Bộ lọc" }, showAll: { en: "Show all ({n})", vi: "Xem tất cả ({n})" }, showFewer: { en: "Show fewer", vi: "Thu gọn" }, removeFilter: { en: "Remove filter", vi: "Bỏ lọc" }, apply: { en: "Show suggestions", vi: "Xem gợi ý" },
 } as const;
@@ -173,7 +175,7 @@ export function useWteRecommend() {
 export function WhatToEatView() {
   const { locale } = useT();
   const l = locale as Lc;
-  const { dishes } = useFoodData();
+  const { dishes, restaurants } = useFoodData();
   const prefs = useUser((s) => s.preferences);
   const st = useWte();
   const { f, set, setUi } = st;
@@ -226,6 +228,11 @@ export function WhatToEatView() {
     if (map[id]) set(map[id]);
   };
 
+  // D203 (PO): filters with no data behind them stay, labelled "not enough data yet". Takeaway has no field in the
+  // data at all; delivery and atmosphere are labelled until at least one place has them recorded.
+  const noData = new Set<string>(["takeaway",
+    ...(restaurants.some((r) => !r.isSample && r.deliveryLinks.length) ? [] : ["delivery"]),
+    ...(restaurants.some((r) => !r.isSample && r.dining?.atmosphere?.length) ? [] : ["atmosphere"])]);
   const defs: FilterDef[] = [
     { kind: "custom", id: "people", title: t("people", l), render: (
       <span className="inline-flex h-8 items-center gap-2 rounded-full border border-line px-3 text-xs">
@@ -253,8 +260,8 @@ export function WhatToEatView() {
       </>
     ) },
     { kind: "chips", id: "open", title: l === "vi" ? "Giờ mở cửa" : "Opening hours", options: [{ value: "yes", label: l === "vi" ? "Đang mở (khi biết giờ)" : "Open now (where known)" }], selected: f.openNow ? ["yes"] : [], onToggle: () => set({ openNow: !f.openNow }) },
-    { kind: "single", id: "service", title: l === "vi" ? "Hình thức" : "How", value: f.service, onPick: (v) => set({ service: v as WhatToEatFilters["service"] }), options: [["any", "Any", "Bất kỳ"], ["dine-in", "Dine in", "Ăn tại quán"], ["takeaway", "Takeaway", "Mang đi"], ["delivery", "Delivery", "Giao hàng"], ["home-cooking", "Cook at home", "Tự nấu"]].map(([v, en, vi]) => ({ value: v, label: l === "vi" ? vi : en, testid: `wte-service-${v}` })) },
-    { kind: "chips", id: "atmosphere", title: l === "vi" ? "Không gian (khi có dữ liệu)" : "Atmosphere (where recorded)", options: ["romantic", "quiet", "lively", "family-friendly", "upscale", "outdoor"].map((x) => ({ value: x, label: valueLabel(x, l) })), selected: f.atmosphere, onToggle: (v) => set({ atmosphere: toggle(f.atmosphere, v) }) },
+    { kind: "single", id: "service", title: l === "vi" ? "Hình thức" : "How", value: f.service, onPick: (v) => set({ service: v as WhatToEatFilters["service"] }), options: [["any", "Any", "Bất kỳ"], ["dine-in", "Dine in", "Ăn tại quán"], ["takeaway", "Takeaway", "Mang đi"], ["delivery", "Delivery", "Giao hàng"], ["home-cooking", "Cook at home", "Tự nấu"]].map(([v, en, vi]) => ({ value: v, label: l === "vi" ? vi : en, testid: `wte-service-${v}`, ...(noData.has(v) ? { hint: t("noData", l) } : {}) })) },
+    { kind: "chips", id: "atmosphere", title: l === "vi" ? "Không gian (khi có dữ liệu)" : "Atmosphere (where recorded)", ...(noData.has("atmosphere") ? { note: t("noDataNote", l) } : {}), options: ["romantic", "quiet", "lively", "family-friendly", "upscale", "outdoor"].map((x) => ({ value: x, label: valueLabel(x, l) })), selected: f.atmosphere, onToggle: (v) => set({ atmosphere: toggle(f.atmosphere, v) }) },
     { kind: "heading", id: "you", title: l === "vi" ? "Của bạn" : "Personal" },
     { kind: "single", id: "recent", title: l === "vi" ? "Bỏ món đã ăn gần đây" : "Skip recently eaten", value: String(f.excludeRecentDays), onPick: (v) => set({ excludeRecentDays: Number(v) }), options: [["0", "Off", "Tắt"], ["3", "3 days", "3 ngày"], ["7", "7 days", "7 ngày"], ["14", "14 days", "14 ngày"]].map(([v, en, vi]) => ({ value: v, label: l === "vi" ? vi : en, testid: `wte-recent-${v}` })) },
     { kind: "chips", id: "personal", title: l === "vi" ? "Lọc" : "Only", options: [{ value: "new", label: l === "vi" ? "Món chưa thử" : "Not tried yet" }, { value: "saved", label: l === "vi" ? "Đã lưu" : "Saved" }], selected: [...(f.newOnly ? ["new"] : []), ...(f.savedOnly ? ["saved"] : [])], onToggle: (v) => set(v === "new" ? { newOnly: !f.newOnly } : { savedOnly: !f.savedOnly }) },

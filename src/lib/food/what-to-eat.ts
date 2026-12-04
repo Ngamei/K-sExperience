@@ -20,6 +20,7 @@ import { pickBranch } from "./branch";
 import { isOpenAt } from "./hours";
 import { haversineKm, type LngLat } from "../geo/geo";
 import { normalizeVi } from "../search/normalize";
+import { excludeTerms, hasTerm } from "./ingredient-terms";
 import { PROTEIN_LABELS, TASTE_LABELS, lbl } from "../i18n/labels";
 
 export interface L { en: string; vi: string }
@@ -232,16 +233,24 @@ export function dishBlocker(d: Dish, f: WhatToEatFilters, ctx: WteContext): stri
   const triedAt = ctx.history.tried[d.id];
   if (f.newOnly && triedAt) return "newOnly";
   if (f.excludeRecentDays > 0 && triedAt && daysAgo(triedAt, ctx.now) <= f.excludeRecentDays) return "excludeRecentDays";
-  const words = f.excludeIngredients.split(",").map((w) => normalizeVi(w.trim())).filter(Boolean);
-  if (words.length) {
+  // D203: Vietnamese words are matched to the English ingredient terms; whole words only ("tôm" ≠ "tomato").
+  const terms = f.excludeIngredients.split(",").flatMap(excludeTerms);
+  if (terms.length) {
     const text = d.ingredients.map(normalizeVi).join(" | ") + " | " + normalizeVi(`${d.nameVi} ${d.nameEn}`);
-    if (words.some((w) => text.includes(w))) return "excludeIngredients";
+    if (terms.some((t) => hasTerm(text, t))) return "excludeIngredients";
   }
   const prof = eatingProfile(d);
   if (f.avoidCooking.length && (prof.cookingMethods.value ?? []).some((c) => f.avoidCooking.includes(c))) return "avoidCooking";
   if (f.allergens.some((a) => (prof.allergens.value ?? []).includes(a))) return "allergens";
   return null;
 }
+
+/**
+ * D203: weights of the preferences the person picks. Before, a chosen taste (+0.8), protein, cooking style or meal
+ * size (+1) rarely moved a dish past the place/distance/prominence bonuses, so choosing one changed nothing visible.
+ * They now lift matching dishes into the top picks; the meal-time fit (+2.5 / −1.5) still outweighs any one of them.
+ */
+const W = { taste: 2, protein: 2.5, cooking: 2, portion: 2.5, veg: 2, goal: 2.5, goalAgainst: 2 };
 
 /** Scores one dish, or returns null when a hard constraint excludes it. */
 export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recommendation | null {
@@ -260,38 +269,38 @@ export function evaluate(d: Dish, f: WhatToEatFilters, ctx: WteContext): Recomme
     else { s -= 1.5; cautions.push(r(`Usually eaten at: ${d.mealTimes.join(", ")}`, `Thường ăn vào: ${d.mealTimes.map((m) => ({ breakfast: "bữa sáng", lunch: "bữa trưa", afternoon: "buổi chiều", dinner: "bữa tối", "late-night": "ăn khuya" } as Record<string, string>)[m] ?? m).join(", ")}`)); }
   }
   const tasteHits = f.tastes.filter((t) => d.taste.includes(t));
-  if (tasteHits.length) { s += 0.8 * tasteHits.length; reasons.push(r(`Matches your taste: ${tasteHits.map((x) => lbl(TASTE_LABELS, x, "en").toLowerCase()).join(", ")}`, `Đúng khẩu vị: ${tasteHits.map((x) => lbl(TASTE_LABELS, x, "vi").toLowerCase()).join(", ")}`)); }
+  if (tasteHits.length) { s += W.taste * tasteHits.length; reasons.push(r(`Matches your taste: ${tasteHits.map((x) => lbl(TASTE_LABELS, x, "en").toLowerCase()).join(", ")}`, `Đúng khẩu vị: ${tasteHits.map((x) => lbl(TASTE_LABELS, x, "vi").toLowerCase()).join(", ")}`)); }
   const prot = prof.proteins.value ?? [];
   const hasTofu = d.ingredients.some((i) => /đậu phụ|đậu hũ|tofu/i.test(i));
   const protHits = f.proteins.filter((p) => prot.includes(p) || (p === "tofu" && hasTofu));
-  if (protHits.length) { s += 1; reasons.push(r(`Protein you chose: ${protHits.map((x) => lbl(PROTEIN_LABELS, x, "en")).join(", ")}`, `Có đạm bạn chọn: ${protHits.map((x) => lbl(PROTEIN_LABELS, x, "vi")).join(", ")}`)); }
+  if (protHits.length) { s += W.protein; reasons.push(r(`Protein you chose: ${protHits.map((x) => lbl(PROTEIN_LABELS, x, "en")).join(", ")}`, `Có đạm bạn chọn: ${protHits.map((x) => lbl(PROTEIN_LABELS, x, "vi")).join(", ")}`)); }
   const cooking = prof.cookingMethods.value ?? [];
-  if (f.cooking.length && cooking.some((c) => f.cooking.includes(c))) { s += 1; reasons.push(r("Cooking style you like", "Cách nấu bạn thích")); }
+  if (f.cooking.length && cooking.some((c) => f.cooking.includes(c))) { s += W.cooking; reasons.push(r("Cooking style you like", "Cách nấu bạn thích")); }
   if (f.portion) {
-    if (prof.portion.value === f.portion) { s += 1; reasons.push(r(f.portion === "light" ? "Light portion" : f.portion === "hearty" ? "Hearty portion" : "Regular portion", f.portion === "light" ? "Món nhẹ" : f.portion === "hearty" ? "Món no lâu" : "Phần vừa")); }
+    if (prof.portion.value === f.portion) { s += W.portion; reasons.push(r(f.portion === "light" ? "Light portion" : f.portion === "hearty" ? "Hearty portion" : "Regular portion", f.portion === "light" ? "Món nhẹ" : f.portion === "hearty" ? "Món no lâu" : "Phần vừa")); }
     else if (prof.portion.value === null) cautions.push(r("Portion size not recorded", "Chưa có thông tin khẩu phần"));
   }
   const veggie = prof.vegetables.value === "high" || d.taste.includes("fresh") || d.taste.includes("herbal");
   const lighter = cooking.some((c) => ["simmered", "steamed", "raw-fresh"].includes(c));
   const fried = cooking.includes("fried");
-  if (f.moreVeg && veggie) { s += 1; reasons.push(r("Fresh herbs and vegetables", "Nhiều rau thơm, rau tươi")); }
+  if (f.moreVeg && veggie) { s += W.veg; reasons.push(r("Fresh herbs and vegetables", "Nhiều rau thơm, rau tươi")); }
 
   // goals — ranking only, wording by ingredients/cooking (no calorie or health claims)
   if (f.goals.includes("balanced")) {
-    if (veggie || lighter) { s += 1.5; reasons.push(r("Balanced: herbs/vegetables or lighter cooking", "Cân bằng: nhiều rau hoặc cách nấu nhẹ")); }
-    if (fried) s -= 1;
+    if (veggie || lighter) { s += W.goal; reasons.push(r("Balanced: herbs/vegetables or lighter cooking", "Cân bằng: nhiều rau hoặc cách nấu nhẹ")); }
+    if (fried) s -= W.goalAgainst;
   }
   if (f.goals.includes("weight")) {
-    if ((veggie || lighter) && !fried && d.category !== "sweet") { s += 1.5; reasons.push(r("Satisfying, with vegetables and lighter cooking", "No bụng, nhiều rau, cách nấu nhẹ")); }
-    if (fried || d.category === "sweet") s -= 1.5;
+    if ((veggie || lighter) && !fried && d.category !== "sweet") { s += W.goal; reasons.push(r("Satisfying, with vegetables and lighter cooking", "No bụng, nhiều rau, cách nấu nhẹ")); }
+    if (fried || d.category === "sweet") s -= W.goalAgainst;
   }
   if (f.goals.includes("protein")) {
     const from = [...prot, ...(hasTofu && !prot.includes("tofu") ? ["tofu"] : [])];
-    if (prot.length || hasTofu) { s += 1.5; reasons.push(r(`Protein from ${from.map((x) => lbl(PROTEIN_LABELS, x, "en")).join(", ")} (by ingredients)`, `Có đạm từ ${from.map((x) => lbl(PROTEIN_LABELS, x, "vi")).join(", ")} (theo thành phần)`)); }
-    else s -= 1;
+    if (prot.length || hasTofu) { s += W.goal; reasons.push(r(`Protein from ${from.map((x) => lbl(PROTEIN_LABELS, x, "en")).join(", ")} (by ingredients)`, `Có đạm từ ${from.map((x) => lbl(PROTEIN_LABELS, x, "vi")).join(", ")} (theo thành phần)`)); }
+    else s -= W.goalAgainst;
   }
-  if (f.goals.includes("budget") && (EVERYDAY_TYPES.includes(d.dishType) || d.category === "snack")) { s += 1; reasons.push(r("Everyday street-food style dish", "Món bình dân, đường phố")); }
-  if (f.goals.includes("quick") && (QUICK_TYPES.includes(d.dishType) || prof.portion.value === "light")) { s += 1; reasons.push(r("Quick to eat", "Ăn nhanh, gọn")); }
+  if (f.goals.includes("budget") && (EVERYDAY_TYPES.includes(d.dishType) || d.category === "snack")) { s += W.goal; reasons.push(r("Everyday street-food style dish", "Món bình dân, đường phố")); }
+  if (f.goals.includes("quick") && (QUICK_TYPES.includes(d.dishType) || prof.portion.value === "light")) { s += W.goal; reasons.push(r("Quick to eat", "Ăn nhanh, gọn")); }
 
   // KEX-03: allergen avoidance never reads as "fits". No venue records how a dish is prepared, so a dish not KNOWN to
   // contain the allergen is "unknown — confirm first", shown as its own status on the card (allergenUnknown).
