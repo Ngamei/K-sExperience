@@ -1,5 +1,11 @@
 # QA report
 
+## Eat today filter audit + fixes — D203 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, from `main` @ `029991e`)
+- **Audit** (vitest script over the real data, lunch, Bến Thành, 2026-12-04 12:00; script not committed): diet 0 violations for all 7 preferences; distance ≤2/5/10 km never shows a farther place; open now never keeps a known-closed place (hours known for 300/1,053 places); allergens remove 3–33 dishes; spice limits drop unknown-spice dishes (49/204) by design. Weak/empty: meal is ranking-only (Lunch: 56 of 135 placed dishes fit; "Only lunch" narrows); budget — price tier on 22/1,053 places, Under 30k leaves 133/135 shown branches "unconfirmed"; dine-in = takeaway = delivery (0 places with delivery links); atmosphere — 0 places with atmosphere; office lunch = everyday top 6; goals barely change the top 6.
+- **After the fix:** "thịt heo" excludes 58 dishes (was 1), "tôm" = "shrimp" (24), "nghêu" 3 (was 0); taste umami/herbal/rich/sweet/sour/savory → 6/6 matches in the top 6 (was 3–5/6), salty 0→2/6, spicy 1→3/6; protein poultry 3→6/6, fish 4→6/6, egg 2→4/6.
+- Phone check (iPhone 13 emulation): How → "Takeaway · not enough data yet", "Delivery · not enough data yet"; Atmosphere shows the note.
+- `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **461/461** (60 files, incl. new `tests/unit/ingredient-terms.test.ts`), build ✓, `test:e2e` **235 passed** (incl. new D203 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
+
 ## Eat today: savoury dishes and sweets & snacks shown apart — D202 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, from `main` @ `2b2ac6a`)
 - Browser check (Playwright 1280×900, `next dev`, clock 12:00 HCMC): Lunch + Office lunch + Under 50k + No pork + Vegan, Show all → headings **Savoury dishes**, **Sweets & snacks**; card order `savory | sweet sweet sweet snack sweet snack sweet` (was mixed). Default lunch (all savoury) shows no headings.
 - `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **458/458**, build ✓, `test:e2e` **233 passed** (incl. the updated D157/D163/D202 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
