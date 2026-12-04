@@ -1,4 +1,4 @@
-/** D207: "Exclude ingredients" understands Vietnamese words (dish ingredients are recorded in English). */
+/** D208: "Exclude ingredients" understands Vietnamese words (dish ingredients are recorded in English). */
 import { describe, expect, it } from "vitest";
 import { getFoodData } from "@/lib/data/catalogue";
 import { buildAvailabilityIndex } from "@/lib/food/availability";
@@ -10,7 +10,7 @@ const data = getFoodData();
 const ctx: WteContext = { availability: buildAvailabilityIndex(data.restaurants, data.links, { includeSamples: false }), origin: HCMC_CENTER, now: new Date("2026-12-04T12:00:00+07:00"), dishById: new Map(data.dishes.map((d) => [d.id, d])), history: { tried: {}, saved: [], ratings: {}, notInterested: new Set() } };
 const excluded = (w: string) => new Set(data.dishes.filter((d) => dishBlocker(d, { ...DEFAULT_WTE, excludeIngredients: w }, ctx) === "excludeIngredients").map((d) => d.id));
 
-describe("exclude ingredients in Vietnamese (D207)", () => {
+describe("exclude ingredients in Vietnamese (D208)", () => {
   it("maps accented and unaccented words; accents decide bò vs bơ", () => {
     expect(excludeTerms("thịt heo")).toContain("pork");
     expect(excludeTerms("tom")).toContain("shrimp");

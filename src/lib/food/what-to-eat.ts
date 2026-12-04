@@ -233,7 +233,7 @@ export function dishBlocker(d: Dish, f: WhatToEatFilters, ctx: WteContext): stri
   const triedAt = ctx.history.tried[d.id];
   if (f.newOnly && triedAt) return "newOnly";
   if (f.excludeRecentDays > 0 && triedAt && daysAgo(triedAt, ctx.now) <= f.excludeRecentDays) return "excludeRecentDays";
-  // D207: Vietnamese words are matched to the English ingredient terms; whole words only ("tôm" ≠ "tomato").
+  // D208: Vietnamese words are matched to the English ingredient terms; whole words only ("tôm" ≠ "tomato").
   const terms = f.excludeIngredients.split(",").flatMap(excludeTerms);
   if (terms.length) {
     const text = d.ingredients.map(normalizeVi).join(" | ") + " | " + normalizeVi(`${d.nameVi} ${d.nameEn}`);
@@ -246,7 +246,7 @@ export function dishBlocker(d: Dish, f: WhatToEatFilters, ctx: WteContext): stri
 }
 
 /**
- * D207: weights of the preferences the person picks. Before, a chosen taste (+0.8), protein, cooking style or meal
+ * D208: weights of the preferences the person picks. Before, a chosen taste (+0.8), protein, cooking style or meal
  * size (+1) rarely moved a dish past the place/distance/prominence bonuses, so choosing one changed nothing visible.
  * They now lift matching dishes into the top picks; the meal-time fit (+2.5 / −1.5) still outweighs any one of them.
  */

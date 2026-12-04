@@ -98,7 +98,7 @@ test.describe("Hôm nay ăn gì?", () => {
     }
   });
 
-  test("D207: filters with no data behind them say so — Takeaway, Delivery, Atmosphere", async ({ page }) => {
+  test("D208: filters with no data behind them say so — Takeaway, Delivery, Atmosphere", async ({ page }) => {
     await page.goto("/what-to-eat/");
     await results(page).first().waitFor();
     await openFilters(page);
