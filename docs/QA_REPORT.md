@@ -1,10 +1,11 @@
 # QA report
 
-## Eat today filter audit + fixes — D206 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, from `main` @ `029991e`)
+## Eat today filter audit + fixes — D206 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, `main` @ `f3ceade` merged in; was D203, renumbered — D203–D205 taken on main)
 - **Audit** (vitest script over the real data, lunch, Bến Thành, 2026-12-04 12:00; script not committed): diet 0 violations for all 7 preferences; distance ≤2/5/10 km never shows a farther place; open now never keeps a known-closed place (hours known for 300/1,053 places); allergens remove 3–33 dishes; spice limits drop unknown-spice dishes (49/204) by design. Weak/empty: meal is ranking-only (Lunch: 56 of 135 placed dishes fit; "Only lunch" narrows); budget — price tier on 22/1,053 places, Under 30k leaves 133/135 shown branches "unconfirmed"; dine-in = takeaway = delivery (0 places with delivery links); atmosphere — 0 places with atmosphere; office lunch = everyday top 6; goals barely change the top 6.
 - **After the fix:** "thịt heo" excludes 58 dishes (was 1), "tôm" = "shrimp" (24), "nghêu" 3 (was 0); taste umami/herbal/rich/sweet/sour/savory → 6/6 matches in the top 6 (was 3–5/6), salty 0→2/6, spicy 1→3/6; protein poultry 3→6/6, fish 4→6/6, egg 2→4/6.
 - Phone check (iPhone 13 emulation): How → "Takeaway · not enough data yet", "Delivery · not enough data yet"; Atmosphere shows the note.
 - `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **461/461** (60 files, incl. new `tests/unit/ingredient-terms.test.ts`), build ✓, `test:e2e` **235 passed** (incl. new D206 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
+- After merging `main` @ `f3ceade`: `npm run qa` (exit 0) — unit+integration **493/493** (64 files), build ✓, `test:e2e` **235 passed**, `test:e2e-auth` **124 passed**, `test:e2e-modules` **74 passed**.
 
 ## Auto-confirm (SePay) + booking e-mails (Resend) — D205, migration 0042 (2026-12-04, branch `claude/payments-notify`, merged with `main` @ `ad542d3`)
 
