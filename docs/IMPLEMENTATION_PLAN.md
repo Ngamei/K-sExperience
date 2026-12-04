@@ -109,9 +109,9 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] D189 follow-ups blocked on PO (rule 8): booking email / Zalo notifications (BOOK-02)
 - [x] D198 Customers book on K's counts as the booking method (migration 0037): publish without an outside link, booking auto-on in request mode — `test:db` (`K:`), unit, auth e2e
 - [x] D199 Prepaid bookings (migration 0038, WS2): payout account, deposit / full per class, awaiting payment + VietQR to the studio + I've paid + Received, expiry + late payment, first-visit offer (BOOK-03)
-- [ ] D199 follow-ups blocked on PO: automatic confirmation via payOS / SePay / Casso (BOOK-04); payment window + first-visit discount cap defaults; phone verification for one-offer-per-customer
+- [ ] D199 follow-ups blocked on PO: automatic confirmation via payOS / SePay / Casso (BOOK-04); phone verification for one-offer-per-customer. (30-min payment window confirmed and first-visit cap set to 90 % by the PO on 04/12/2026 — D201)
 - [x] D197 Book now (migration 0039, WS3): instant mode, confirmed at once at the studio, 15-min hold while paying by VietQR, places left on the page (BOOK-05)
-- [ ] D197 follow-up blocked on PO: confirm the 15-min hold default (and auto-confirm, BOOK-04)
+- [x] D197: 15-min hold default confirmed by the PO (04/12/2026, D201); auto-confirm stays with BOOK-04
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
 - [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview
@@ -123,6 +123,8 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] Sponsored card in Nearby (food) and the experience category lists; "Why am I seeing this?" + report
 - [x] Tests: unit (VietQR payload/CRC, QR encoder round trip, insertion rule), e2e-auth (owner tab on `sample-pilates-studio`, public label, off → none)
 - [ ] **Needs PO:** prices, K's company bank account, VAT invoicing for top-ups, unused-balance refund terms, per-booking attribution rule, auto-credit provider (rule 8)
+- [x] D201 campaign presets (migration 0041, branch `claude/promotion-presets`): "Khách mới · Lên đầu Gần đây", "Lớp thử · Danh sách Pilates", "Tăng lượt xem", "Tự chọn"; staff default daily cap (`default_daily_cap`, null → owner chooses); estimates from staff prices only; first-visit discount cap 90 % shown + enforced (PROMO-07)
+- [ ] D201 follow-up: a "Gợi ý tuần này" preset once PR #80's weekly block (D200) is on `main`
 - [x] Seam wired to D189 (in 0036): confirm / accepted suggestion → charge if the customer tapped the ad ≤ 7 days before requesting; no-show → refund; never blocks the booking (`SEAM:` DB tests)
 - [ ] Later: map pins for ads; "Gợi ý tuần này" block outside the list top slot
 - [ ] D195 Photos for every business type (PARTNER-19, no migration): clickable editor banner "Change photo", shared gallery, public gallery — PR open; unit + auth e2e (desktop + mobile)

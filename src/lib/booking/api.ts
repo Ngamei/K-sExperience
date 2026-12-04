@@ -102,6 +102,11 @@ export async function payoutAccount(sb: SupabaseClient, est: string): Promise<Pa
 export async function setPayoutAccount(sb: SupabaseClient, est: string, v: { bin: string; account: string; holder: string } | null) {
   const { error } = await sb.rpc("set_payout_account", { est, bin: v?.bin ?? null, account: v?.account.trim() ?? null, holder: v?.holder ?? null }); fail(error);
 }
+/** D201 · K's cap on the first-visit discount (PO: 90 %); null = no cap. Anyone may read it (0038 policy). */
+export async function firstVisitDiscountCap(sb: SupabaseClient): Promise<number | null> {
+  const { data, error } = await sb.from("booking_admin_settings").select("max_first_visit_discount_pct").maybeSingle(); fail(error);
+  return (data as { max_first_visit_discount_pct: number | null } | null)?.max_first_visit_discount_pct ?? null;
+}
 export async function myFirstVisitOffer(sb: SupabaseClient, est: string): Promise<SavedFirstVisit | null> {
   const { data, error } = await sb.rpc("my_first_visit_offer", { est }); fail(error);
   return (data ?? null) as SavedFirstVisit | null;
