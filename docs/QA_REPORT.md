@@ -1,8 +1,9 @@
 # QA report
 
-## Eat today filter pills keep their size — D200 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, `main` @ `61a59ae` merged in)
-- Phone check (Playwright, iPhone 13 emulation, `next dev`): opened Filters, tapped each of the 30 option pills; **0 changed width** (before the fix a chosen pill grew ~18 px because of the inner ✓). All pills in the panel are 32 px tall (top section was 36 px).
-- `npm run qa`: typecheck ✓, lint ✓, unit+integration **458/458** (59 files) ✓, build ✓, `test:e2e` **231 passed** (incl. `e2e/what-to-eat.spec.ts`) ✓. The run hit the session's 10-min limit during `test:e2e-auth` (113 tests passed, 0 failed at that point); `test:e2e-modules` was not reached. Neither suite covers this screen; CI runs them in full.
+## Eat today: filter pills keep their size (D200) + Surprise me follows the filters (D201) (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, `main` @ `61a59ae` merged in, head `c3a931d`)
+- D200 phone check (Playwright, iPhone 13 emulation, `next dev`): opened Filters, tapped each of the 30 option pills; **0 changed width** (before the fix a chosen pill grew ~18 px because of the inner ✓). All pills in the panel are 32 px tall (top section was 36 px).
+- D201 phone check (same setup, clock 12:00 HCMC): default lunch deck 104 dishes; + Office lunch, Under 100k, ≤ 2 km → **35**, every one in the filtered suggestions, every place shown ≤ 1.9 km; + Vegan → no cards, button disabled, "change a filter" note. New e2e `D201: Surprise me follows the chosen filters` (`e2e/what-to-eat.spec.ts`).
+- `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **458/458** (59 files), build ✓, `test:e2e` **233 passed**, `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
 
 ## KEX-SEC-01 live checks on production — issue #4, AUTH_CHECKLIST D2/D3 (2026-12-04, branch `claude/issue4-live-checks`, `main` @ `a16cdb0`)
 
