@@ -6,6 +6,7 @@
 - Phone check (iPhone 13 emulation): How → "Takeaway · not enough data yet", "Delivery · not enough data yet"; Atmosphere shows the note.
 - `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **461/461** (60 files, incl. new `tests/unit/ingredient-terms.test.ts`), build ✓, `test:e2e` **235 passed** (incl. new D207 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
 - After merging `main` @ `f3ceade`: `npm run qa` (exit 0) — unit+integration **493/493** (64 files), build ✓, `test:e2e` **235 passed**, `test:e2e-auth` **124 passed**, `test:e2e-modules` **74 passed**.
+- After merging `main` @ `964af2e` (renumbered D206 → D207): `npm run qa` (exit 0) — unit+integration **493/493** (64 files), build ✓, `test:e2e` **235 passed**, `test:e2e-auth` **128 passed**, `test:e2e-modules` **74 passed**.
 
 ## Dispute evidence files + Admin removes one photo — D206, migration 0043 (2026-12-04, branch `claude/partner-evidence-photo-removal`, from `main` @ `a16cdb0`)
 
