@@ -12,7 +12,7 @@ import { BadgeCheck, MessageCircle, Play } from "lucide-react";
 import { getSupabase, supabaseEnabled } from "@/lib/supabase/client";
 import { bookingFacts, type FirstVisitOffer, type OfferBooking } from "@/lib/booking/api";
 import { discountPct } from "@/lib/booking/payment";
-import { weekOf } from "@/lib/booking/slots";
+import { nextLeft, weekOf } from "@/lib/booking/slots";
 import { payDict } from "@/lib/i18n/pay-dict";
 import { BookingSheet, type BookingPick } from "@/components/booking/booking-sheet";
 import { useT } from "@/lib/i18n/use-t";
@@ -40,7 +40,11 @@ function price(o: PartnerOffer, s: BusinessStrings["pilates"]) {
  * Days of the week with this class's start times (the studio's fixed timetable). D189: when the studio takes
  * booking requests for this class, every time is a button that opens the booking sheet.
  */
-function WeekGrid({ o, s, onPick }: { o: PartnerOffer; s: BusinessStrings; onPick?: (slot: string) => void }) {
+/** D197: for a Book now class, `leftOf` gives the real places left at the slot's next date (owner's numbers only). */
+type LeftOf = (slot: string) => number | null;
+function WeekGrid({ o, s, onPick, leftOf }: { o: PartnerOffer; s: BusinessStrings; onPick?: (slot: string) => void; leftOf?: LeftOf }) {
+  const { locale } = useT();
+  const bd = bookingDict(locale);
   const at = (d: Day) => (o.slots ?? []).filter((x) => x.startsWith(d + "-")).map((x) => x.slice(4)).sort();
   const chip = "rounded-lg bg-sage-soft py-1.5 text-center text-[11.5px] font-semibold text-forest";
   return (
@@ -48,13 +52,13 @@ function WeekGrid({ o, s, onPick }: { o: PartnerOffer; s: BusinessStrings; onPic
       <div role="row" className="contents">{DAYS.map((d) => <span key={d} role="columnheader" className="border-b border-line pb-1 text-center text-[11px] font-semibold text-muted">{s.days[d]}</span>)}</div>
       <div role="row" className="contents">{DAYS.map((d) => { const t = at(d); return (
         <span key={d} role="cell" className="flex flex-col gap-1">{t.length ? t.map((x) => onPick
-          ? <button key={x} type="button" className={chip + " min-h-11 border border-forest/30 hover:bg-forest hover:text-paper focus-visible:outline-2 focus-visible:outline-forest"} aria-label={`${s.days[d]} ${x}`} onClick={() => onPick(`${d}-${x}`)} data-testid="pilates-slot-book" data-slot={`${d}-${x}`}>{x}</button>
+          ? <button key={x} type="button" className={chip + " min-h-11 border border-forest/30 hover:bg-forest hover:text-paper focus-visible:outline-2 focus-visible:outline-forest"} aria-label={`${s.days[d]} ${x}`} onClick={() => onPick(`${d}-${x}`)} data-testid="pilates-slot-book" data-slot={`${d}-${x}`}>{x}{(() => { const l = leftOf?.(`${d}-${x}`); return l == null ? null : <span className={cn("block text-[10px] font-medium", l <= 0 ? "text-[#8a3f26]" : "text-forest/80")} data-testid="pilates-slot-left" data-left={l}>{l <= 0 ? bd.fullShort : fill(bd.leftShort, { n: String(l) })}</span>; })()}</button>
           : <span key={x} className={chip}>{x}</span>) : <span className="py-1.5 text-center text-[11px] text-muted/70">—</span>}</span>); })}</div>
     </div>
   );
 }
 
-function OfferRow({ o, p, s, trial, booking, onPick }: { o: PartnerOffer; p: Partner; s: BusinessStrings; trial?: boolean; booking?: OfferBooking; onPick?: (pick: BookingPick) => void }) {
+function OfferRow({ o, p, s, trial, booking, onPick, leftOf }: { o: PartnerOffer; p: Partner; s: BusinessStrings; trial?: boolean; booking?: OfferBooking; onPick?: (pick: BookingPick) => void; leftOf?: (b: OfferBooking) => LeftOf | undefined }) {
   const sp = s.pilates;
   const { locale } = useT();
   const isPack = o.kind === "package";
@@ -79,8 +83,8 @@ function OfferRow({ o, p, s, trial, booking, onPick }: { o: PartnerOffer; p: Par
         {chips.length > 0 && <ul className="flex flex-wrap gap-1.5">{chips.map((c) => <li key={c} className="rounded-full border border-line bg-ivory px-2.5 py-0.5 text-xs text-[#3A5A52]">{c}</li>)}</ul>}
         {packLine && <p className="text-[13px] text-muted">{packLine}</p>}
         {o.note && <p className="text-[13px] text-muted">{o.note}</p>}
-        {booking && <p className="text-xs font-medium text-forest" data-testid="pilates-bookable-hint">{bookingDict(locale).tapToBook}</p>}
-        {!isPack && !o.by_appointment && (o.slots?.length ? <WeekGrid o={o} s={s} onPick={booking && onPick ? (slot) => onPick({ offer: o, booking, slot }) : undefined} /> : o.schedule ? <p className="text-[13px] text-muted">{o.schedule}</p> : <p className="text-[13px] text-muted">{sp.noTimes}</p>)}
+        {booking && <p className="text-xs font-medium text-forest" data-testid="pilates-bookable-hint" data-mode={booking.mode}>{booking.mode === "instant" ? bookingDict(locale).tapToBookInstant : bookingDict(locale).tapToBook}</p>}
+        {!isPack && !o.by_appointment && (o.slots?.length ? <WeekGrid o={o} s={s} onPick={booking && onPick ? (slot) => onPick({ offer: o, booking, slot }) : undefined} leftOf={booking ? leftOf?.(booking) : undefined} /> : o.schedule ? <p className="text-[13px] text-muted">{o.schedule}</p> : <p className="text-[13px] text-muted">{sp.noTimes}</p>)}
         {trial ? (
           <div className="flex flex-wrap items-center gap-2">
             {book && <Button asChild size="sm"><a href={book} target="_blank" rel="noreferrer" data-testid="pilates-public-book-trial">{sp.bookTrial} ↗</a></Button>}
@@ -98,7 +102,7 @@ function OfferRow({ o, p, s, trial, booking, onPick }: { o: PartnerOffer; p: Par
  * own published price (never an invented "before" price), places left this week, dates, always prepaid. Tapping a
  * class time opens the booking sheet in offer mode.
  */
-function FirstVisitCard({ fv, o, s, booking, name, onPick }: { fv: FirstVisitOffer; o: PartnerOffer; s: BusinessStrings; booking: OfferBooking; name: string; onPick: (pick: BookingPick) => void }) {
+function FirstVisitCard({ fv, o, s, booking, name, onPick, leftOf }: { fv: FirstVisitOffer; o: PartnerOffer; s: BusinessStrings; booking: OfferBooking; name: string; onPick: (pick: BookingPick) => void; leftOf?: (b: OfferBooking) => LeftOf | undefined }) {
   const { locale } = useT();
   const p = payDict(locale);
   const used = fv.used.find((u) => u.week === weekOf(new Date()))?.n ?? 0;
@@ -125,7 +129,7 @@ function FirstVisitCard({ fv, o, s, booking, name, onPick }: { fv: FirstVisitOff
         <p className="text-[13px] text-muted">{p.fvRules}</p>
         {fv.mine_used ? <p className="text-xs font-medium text-[#8a3f26]" data-testid="first-visit-used">{p.fvUsed}</p> : <>
           <p className="text-xs font-medium text-forest">{p.fvBook}</p>
-          {o.slots?.length ? <WeekGrid o={o} s={s} onPick={(slot) => onPick({ offer: o, booking, slot, firstVisit: fv })} /> : null}
+          {o.slots?.length ? <WeekGrid o={o} s={s} onPick={(slot) => onPick({ offer: o, booking, slot, firstVisit: fv })} leftOf={leftOf?.(booking)} /> : null}
         </>}
       </div>
     </li>
@@ -141,11 +145,15 @@ export function PilatesClasses({ p, s, researched, est, isSample, name }: { p: P
   const sp = s.pilates;
   const facts = useBookingFacts(est);
   const [pick, setPick] = useState<BookingPick | null>(null);
-  const bookable = (o: PartnerOffer) => facts.data?.offers.find((b) => b.title === o.title && b.mode === "request" && b.has_times && (o.slots?.length ?? 0) > 0 && !o.by_appointment);
+  const bookable = (o: PartnerOffer) => facts.data?.offers.find((b) => b.title === o.title && (b.mode === "request" || b.mode === "instant") && b.has_times && (o.slots?.length ?? 0) > 0 && !o.by_appointment);
   const trials = p.offers.filter((o) => o.kind === "trial");
   const classes = p.offers.filter((o) => o.kind === "class");
   const packs = p.offers.filter((o) => o.kind === "package");
   const others = p.offers.filter((o) => !["trial", "class", "package"].includes(o.kind));
+  const [now] = useState(() => new Date());
+  // D197: "còn 2 chỗ" on a Book now class — the owner's places per class minus open bookings, at the next date.
+  const leftOf = (b: OfferBooking): LeftOf | undefined => b.mode !== "instant" ? undefined
+    : (slot) => nextLeft(slot, b.spots, b.offer_key, facts.data?.taken ?? [], now, b.cutoff_hours)?.left ?? null;
   const fv = facts.data?.first_visit ?? null;
   const fvOffer = fv ? p.offers.find((o) => o.title === fv.title && (o.kind === "class" || o.kind === "trial")) : undefined;
   const fvBooking = fv && fvOffer ? facts.data?.offers.find((b) => b.offer_key === fv.offer_key && b.mode !== "off") : undefined;
@@ -154,11 +162,11 @@ export function PilatesClasses({ p, s, researched, est, isSample, name }: { p: P
       <h2 className="font-display text-2xl text-forest">{sp.classes}</h2>
       <p className="mb-3 text-xs text-muted">{fill(sp.updated, { date: p.publishedAt })}</p>
       {p.description && <p className="mb-3 max-w-prose text-sm">{p.description}</p>}
-      {fv && fvOffer && fvBooking && <ul className="mb-3"><FirstVisitCard fv={fv} o={fvOffer} s={s} booking={fvBooking} name={name ?? ""} onPick={setPick} /></ul>}
-      {trials.length > 0 && <ul className="space-y-3">{trials.map((o, i) => <OfferRow key={`t${i}`} o={o} p={p} s={s} trial booking={bookable(o)} onPick={setPick} />)}</ul>}
+      {fv && fvOffer && fvBooking && <ul className="mb-3"><FirstVisitCard fv={fv} o={fvOffer} s={s} booking={fvBooking} name={name ?? ""} onPick={setPick} leftOf={leftOf} /></ul>}
+      {trials.length > 0 && <ul className="space-y-3">{trials.map((o, i) => <OfferRow key={`t${i}`} o={o} p={p} s={s} trial booking={bookable(o)} onPick={setPick} leftOf={leftOf} />)}</ul>}
       {[...classes, ...others].length > 0 && <>
         <p className="mt-5 text-xs font-semibold uppercase tracking-[0.1em] text-muted">{sp.classGroup}</p>
-        <ul>{[...classes, ...others].map((o, i) => <OfferRow key={`c${i}`} o={o} p={p} s={s} booking={o.kind === "class" ? bookable(o) : undefined} onPick={setPick} />)}</ul>
+        <ul>{[...classes, ...others].map((o, i) => <OfferRow key={`c${i}`} o={o} p={p} s={s} booking={o.kind === "class" ? bookable(o) : undefined} onPick={setPick} leftOf={leftOf} />)}</ul>
       </>}
       {packs.length > 0 && <>
         <p className="mt-4 text-xs font-semibold uppercase tracking-[0.1em] text-muted">{sp.packageGroup}</p>

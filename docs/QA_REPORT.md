@@ -19,6 +19,17 @@ PR #70 (two Pasteur taprooms), last local run before its merge (`main` @ `1cf087
 
 **Known issue (not fixed here):** 16 Food venues show an area or pre-2025 district name instead of a ward (9 × "Thảo Điền", "Quận 7", "Quận 8", "Bình Tân", 2 × "Gò Vấp", 2 × "Tân Bình") — set by their batches, not by a missing geocode.
 
+## Book now (instant + holds) — D197, migration 0039 (2026-12-03, branch `claude/booking-instant`, up to date with `main` @ `b273113`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS) | ✅ ALL DB TESTS PASSED (**489**); 18 new `B3:` checks — hold 5–60 min; Book now needs class times; guests see the 15-min default; at-studio Book now confirmed at once (no studio answer) and the ad-attributed one charged once at confirm; `booking-instant` notice; never overfills the owner's places; places taken from real bookings only; prepaid Book now held 15 min; pay details + "I've paid" keep it held; a held place counts and is a payment due; an unpaid hold expires and releases its place; a late payment cannot take a place someone else holds; Received confirms; cancel held / confirmed. The run now fails on a NULL check (it used to pass) |
+| 2 | `tests/unit/booking-payment.test.ts` | ✅ 11 tests (+ `nextLeft` / `isWaitingForPayment`) |
+| 3 | `e2e-auth/booking-instant.spec.ts` | ✅ 2 tests × desktop + mobile on `sample-pilates-studio`: Book now at the studio — "1 left" on the week grid → confirmed at once → "full" → nothing for the studio to answer; Book now prepaid — held + QR + ~15-min countdown → Received → confirmed. `bookings.spec.ts` updated: Book now enabled |
+| 4 | `npm run qa` | ✅ exit 0 — typecheck · lint · **457** unit/integration · build · e2e **231** + 3 skipped · auth e2e **118** · modules e2e **74** |
+
+Not verified: the live Supabase project (merge to `main` applies 0039, D65); auto-confirm (needs PO).
+
 ## Prepaid bookings + first-visit offer — D199, migration 0038 (2026-12-03, branch `claude/booking-prepay`, merged with `main` @ `1cf087d`)
 
 | # | Check | Result |

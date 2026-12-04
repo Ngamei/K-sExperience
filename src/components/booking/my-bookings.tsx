@@ -60,7 +60,7 @@ function List({ userId, b }: { userId: string; b: BookingStrings }) {
 }
 
 const TONE: Record<string, string> = {
-  requested: "bg-[#f3e6c6] text-[#6b4a10]", awaiting_payment: "bg-[#fde8e4] text-[#7a2e1f]", suggested: "bg-[#f3e6c6] text-[#6b4a10]", confirmed: "bg-forest text-paper", attended: "bg-sage-soft text-[#1d5a4f]",
+  requested: "bg-[#f3e6c6] text-[#6b4a10]", awaiting_payment: "bg-[#fde8e4] text-[#7a2e1f]", held: "bg-[#fde8e4] text-[#7a2e1f]", suggested: "bg-[#f3e6c6] text-[#6b4a10]", confirmed: "bg-forest text-paper", attended: "bg-sage-soft text-[#1d5a4f]",
 };
 
 function download(r: Booking) {
@@ -115,7 +115,7 @@ function BookingCard({ r, b }: { r: Booking; b: BookingStrings }) {
         </ol>
       )}
 
-      {r.status === "awaiting_payment" && <PayPanel r={r} />}
+      {(r.status === "awaiting_payment" || r.status === "held") && <PayPanel r={r} />}
       {r.status === "expired" && r.pay_deadline && <p className="rounded-2xl bg-[#fde8e4] px-3 py-2 text-xs text-[#7a2e1f]" data-testid="my-booking-pay-expired">{p.payLate}</p>}
 
       {r.status === "suggested" && r.suggested_start && (
@@ -140,7 +140,7 @@ function BookingCard({ r, b }: { r: Booking; b: BookingStrings }) {
       )}
       {r.status === "confirmed" && r.paid_at && <p className="text-xs text-muted">{p.refundRule}</p>}
       {r.status === "confirmed" && open && <>
-        {!r.paid_at && <p className="rounded-2xl bg-[#fff1c2] px-3 py-2 text-xs text-[#5f4a0f]">{b.notGuaranteed}</p>}
+        {!r.paid_at && <p className="rounded-2xl bg-[#fff1c2] px-3 py-2 text-xs text-[#5f4a0f]" data-testid="my-booking-not-guaranteed">{r.instant ? b.instantAtStudio : b.notGuaranteed}</p>}
         <div className="grid grid-cols-2 gap-2">
           <Button variant="outline" className="h-11" onClick={() => download(r)} data-testid="my-booking-ics"><CalendarPlus /> {b.addToCalendar}</Button>
           {directions ? <Button asChild variant="outline" className="h-11"><a href={directions} target="_blank" rel="noreferrer" data-testid="my-booking-directions"><Navigation /> {b.directions}</a></Button>
