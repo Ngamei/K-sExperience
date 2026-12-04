@@ -98,6 +98,15 @@ test.describe("Hôm nay ăn gì?", () => {
     }
   });
 
+  test("D208: filters with no data behind them say so — Takeaway, Delivery, Atmosphere", async ({ page }) => {
+    await page.goto("/what-to-eat/");
+    await results(page).first().waitFor();
+    await openFilters(page);
+    for (const v of ["takeaway", "delivery"]) await expect(page.getByTestId(`wte-service-${v}`)).toContainText("not enough data yet");
+    for (const v of ["any", "dine-in", "home-cooking"]) await expect(page.getByTestId(`wte-service-${v}`)).not.toContainText("not enough data");
+    await expect(page.locator('[data-filter="atmosphere"]')).toContainText("Not enough data yet");
+  });
+
   test("guest: entry from Find food near me (D154: not in the menu); D157: no page heading, three lunch suggestions, filters in a sheet; D158: cards show the description", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByRole("navigation", { name: /Main/ }).filter({ visible: true }).getByRole("link", { name: /Eat today|What to eat/ })).toHaveCount(0);
