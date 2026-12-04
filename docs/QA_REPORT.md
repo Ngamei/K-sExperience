@@ -1,5 +1,24 @@
 # QA report
 
+## Ward labels for 128 more Food venues (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
+
+PO asked to fix the ~130 Food venues whose neighbourhood showed the city ("TP. Hồ Chí Minh") — the known issue in the Pasteur Street entry below. Traced to geocodes with no `ward`: PO-GMAPS-002 (92), PO-GMAPS-003 (13), PO-GMAPS-004 (11), PO-GMAPS-005 (7), CC-FOOD-014 (7).
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | Nominatim reverse lookup of each stored point (zoom 18, 1 req/s, cached) | 128 exact pins → 125 with `suburb`/`quarter`/`city_district`/`town` + 3 communes from `village` (Xã Bình Khánh, Xã Bình Hưng, Xã Bà Điểm); OSM object recorded in `wardSource` |
+| 2 | `npm run data:restaurants` diff vs `main` @ `6eeba0a` | ✅ same 1052 ids; the **only** field changed is `neighbourhood`, on exactly 128 venues; 72 distinct wards/communes, all "Phường …"/"Xã …" (incl. former Bình Dương / Bà Rịa–Vũng Tàu wards inside the merged city) |
+| 3 | Skipped on purpose | 2 street-level pins (`chau-banh-canh-cua-tom-tich-217-trung-my-tan-xuan`, `chi-trang-banh-canh-cua-2-7-song-hanh`) stay "TP. Hồ Chí Minh" — a reverse lookup of an approximate point could name the wrong ward |
+| 4 | `tests/unit/venue-wards.test.ts` (new) | ✅ no exact-pin venue shows the city; fails on `main` before this change (128 ids) |
+| 5 | Generators | `data:validate` ✅ · `db:seed-sql`, `data:report`, `data:coverage`, `data:what-to-eat`, `data:neighbourhoods`, `data:food-coverage`, `data:gaps`, `data:profile-completeness`, `data:pilot`, `data:pilot-brief`, `exchange:export` — changed: `supabase/seed.sql`, `docs/NEIGHBOURHOOD_COVERAGE.md`, `research-exchange/exports/establishments.csv` |
+| 6 | `npm run db:pull` | not run — no Supabase credentials in this session |
+| 7 | `npm run qa` (on `main` @ `6eeba0a`) | ✅ exit 0 — typecheck · lint · **446** unit/integration · build · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74** |
+| 8 | `npm run qa` after merging `main` @ `f0add9b` (#75, exchange schema regenerated) | ✅ exit 0 — typecheck · lint · **447** unit/integration · build · e2e **231** + 3 skipped · auth e2e **108** · modules e2e **74** |
+
+PR #70 (two Pasteur taprooms), last local run before its merge (`main` @ `1cf087d`… `082c346`): `npm run qa` exit 0 — 432 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 102 ✓ · e2e-modules 74 ✓; CI green on `99cfdd5`, merged as `6eeba0a`.
+
+**Known issue (not fixed here):** 16 Food venues show an area or pre-2025 district name instead of a ward (9 × "Thảo Điền", "Quận 7", "Quận 8", "Bình Tân", 2 × "Gò Vấp", 2 × "Tân Bình") — set by their batches, not by a missing geocode.
+
 ## Book now (instant + holds) — D197, migration 0039 (2026-12-03, branch `claude/booking-instant`, up to date with `main` @ `b273113`)
 
 | # | Check | Result |
