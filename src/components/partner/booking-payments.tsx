@@ -17,7 +17,7 @@ import type { BookingStrings } from "@/lib/i18n/booking-dict";
 import { payDict } from "@/lib/i18n/pay-dict";
 import { fill } from "@/lib/i18n/partner-dict";
 import {
-  bookingErrorCode, markPaid, myFirstVisitOffer, payoutAccount, setFirstVisitOffer, setPayoutAccount,
+  bookingErrorCode, firstVisitDiscountCap, markPaid, myFirstVisitOffer, payoutAccount, setFirstVisitOffer, setPayoutAccount,
   type Booking, type OfferBooking, type PayoutAccount,
 } from "@/lib/booking/api";
 import { accountHolder, discountPct, offerPriceProblem, transferMessage } from "@/lib/booking/payment";
@@ -131,11 +131,12 @@ function PayoutForm({ est, owner, b, p, acc }: { est: string; owner: boolean; b:
 /** First-visit offer editor (one per business). */
 export function FirstVisitEditor({ est, offers, b }: { est: string; offers: OfferBooking[]; b: BookingStrings }) {
   const q = useQuery({ queryKey: ["first-visit", est], queryFn: () => myFirstVisitOffer(getSupabase()!, est), enabled: Boolean(est) });
-  if (q.isLoading) return <p className="text-sm text-muted">…</p>;
-  return <FirstVisitForm key={q.data ? `${q.data.offer_key}:${q.data.price_vnd}:${q.data.active}` : "none"} est={est} offers={offers} b={b} saved={q.data ?? null} />;
+  const cap = useQuery({ queryKey: ["first-visit-cap"], queryFn: () => firstVisitDiscountCap(getSupabase()!) });
+  if (q.isLoading || cap.isLoading) return <p className="text-sm text-muted">…</p>;
+  return <FirstVisitForm key={q.data ? `${q.data.offer_key}:${q.data.price_vnd}:${q.data.active}` : "none"} est={est} offers={offers} b={b} saved={q.data ?? null} cap={cap.data ?? null} />;
 }
 
-function FirstVisitForm({ est, offers, b, saved }: { est: string; offers: OfferBooking[]; b: BookingStrings; saved: Awaited<ReturnType<typeof myFirstVisitOffer>> }) {
+function FirstVisitForm({ est, offers, b, saved, cap }: { est: string; offers: OfferBooking[]; b: BookingStrings; saved: Awaited<ReturnType<typeof myFirstVisitOffer>>; cap: number | null }) {
   const { locale } = useT();
   const p = payDict(locale);
   const { busy, err, run } = useAct(b);
@@ -151,12 +152,13 @@ function FirstVisitForm({ est, offers, b, saved }: { est: string; offers: OfferB
   const [ok, setOk] = useState(false);
   const cls = offers.find((o) => o.offer_key === okey);
   const n = Number(price);
-  const problem = cls ? offerPriceProblem(n, cls.price_vnd) : "price_unpublished";
+  const problem = cls ? offerPriceProblem(n, cls.price_vnd, cap) : "price_unpublished";
   const valid = !problem && Number(perWeek) >= 1 && Number(perWeek) <= 50 && from && to && to >= from;
   return (
     <section className={card + " space-y-3"} data-testid="first-visit-editor" data-live={Boolean(saved?.active && saved.live)}>
       <p className={small}>★ {p.fvEditor}</p>
       <p className="text-xs text-muted">{p.fvEditorIntro}</p>
+      {cap != null && <p className="text-xs font-medium" data-testid="first-visit-cap" data-cap={cap}>{fill(p.fvCap, { pct: String(cap) })}</p>}
       {saved?.active && <p className={saved.live ? "text-xs font-medium text-forest" : "text-xs text-[#8a3f26]"} data-testid="first-visit-status">{saved.live ? p.fvLive : p.fvNotLive}</p>}
       {eligible.length === 0 ? <p className="text-sm text-muted">{p.fvNeedClass}</p> : <>
         <label className="block space-y-1"><span className={lbl}>{p.fvClass}</span>

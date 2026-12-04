@@ -18,7 +18,7 @@ import { BookingSheet, type BookingPick } from "@/components/booking/booking-she
 import { useT } from "@/lib/i18n/use-t";
 import { bookingDict } from "@/lib/i18n/booking-dict";
 import type { BusinessProfileModel } from "@/lib/business/profile";
-import { DAYS, type Day, type PartnerOffer } from "@/lib/partner/content";
+import { DAYS, pageBooksOnKs, type Day, type PartnerOffer } from "@/lib/partner/content";
 import type { BusinessStrings } from "@/lib/i18n/business-dict";
 import { fill } from "@/lib/i18n/partner-dict";
 import { PartnerPhoto } from "@/components/partner/partner-photo";
@@ -68,6 +68,8 @@ function OfferRow({ o, p, s, trial, booking, onPick, leftOf }: { o: PartnerOffer
   const packLine = isPack ? [o.sessions ? fill(sp.sessions, { n: String(o.sessions) }) : sp.unlimited, o.valid_months ? (o.valid_months === 1 ? sp.validOne : fill(sp.validFor, { n: String(o.valid_months) })) : null, o.covers ? fill(sp.forClass, { name: o.covers }) : sp.forAll].filter(Boolean).join(" · ") : "";
   const perSession = isPack && o.sessions && o.price_vnd ? fill(sp.perSessionApprox, { price: vnd(Math.round(o.price_vnd / o.sessions)) }) : "";
   const zalo = zaloHref(p.zalo);
+  // D204: no link on a package of a studio that takes bookings on K's → "Buy at the studio" (the owner's link wins when set).
+  const buyAtStudio = isPack && !book && pageBooksOnKs(p);
   return (
     <li className={cn("grid gap-4 sm:grid-cols-2", trial ? "rounded-2xl border-2 border-forest/50 bg-[#F3FBF8] p-3.5 shadow-[0_10px_24px_-18px_rgba(34,102,90,.7)]" : "border-t border-line/70 py-4")} data-testid={trial ? "pilates-public-trial" : "pilates-public-offer"} data-kind={o.kind}>
       <div className="relative min-h-44">
@@ -91,7 +93,8 @@ function OfferRow({ o, p, s, trial, booking, onPick, leftOf }: { o: PartnerOffer
             {zalo && <Button asChild size="sm" variant="outline"><a href={zalo} target="_blank" rel="noreferrer"><MessageCircle /> {sp.zalo}</a></Button>}
             {!isPack && o.slots?.length ? <span className="basis-full text-xs text-muted">{sp.timetable}</span> : null}
           </div>
-        ) : book && <a href={book} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-[13px] font-medium underline">{isPack ? sp.buy : o.by_appointment ? sp.ask : sp.book} ↗</a>}
+        ) : book ? <a href={book} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-[13px] font-medium underline">{isPack ? sp.buy : o.by_appointment ? sp.ask : sp.book} ↗</a>
+          : buyAtStudio ? <p className="text-[13px] font-medium text-forest" data-testid="pilates-buy-at-studio">{sp.buyAtStudio}</p> : null}
       </div>
     </li>
   );

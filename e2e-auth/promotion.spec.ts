@@ -61,6 +61,7 @@ test("owner Promotion tab on the K's test business: closed until Admin sets it u
   await admin.getByTestId("ps-price_per_booking").fill("50000");
   await admin.getByTestId("ps-price_per_tap").fill("2000");
   await admin.getByTestId("ps-weekly_slot_price").fill("300000");
+  await admin.getByTestId("ps-default_daily_cap").fill("200000");
   await admin.getByTestId("ps-topup_amounts").fill("200000, 500000, 1000000");
   await admin.getByTestId("ps-bank_bin").fill("970436");
   await admin.getByTestId("ps-bank_account_no").fill("0123456789");
@@ -94,7 +95,46 @@ test("owner Promotion tab on the K's test business: closed until Admin sets it u
   await expect(tester.getByTestId("promo-ledger-row").first()).toHaveAttribute("data-kind", "topup");
   await expect(tester.getByTestId("promo-qr-card")).toHaveCount(0);
 
-  // Campaign: pay per booking is the default; daily cap; save → running; pause / resume
+  // D204 presets: "Khách mới" is picked first; the daily cap starts from the staff default; estimate from staff prices only
+  await expect(tester.getByTestId("promo-presets")).toBeVisible();
+  await expect(tester.getByTestId("promo-preset-new_customers")).toHaveAttribute("aria-checked", "true");
+  await expect(tester.getByTestId("promo-preset-trial_list")).toHaveAttribute("data-blocked", "needs_trial"); // no trial class published
+  await expect(tester.getByTestId("promo-preset-trial_list")).toBeDisabled();
+  await expect(tester.getByTestId("promo-cap")).toHaveValue("200000");
+  const est = tester.getByTestId("promo-preset-estimate");
+  await expect(est).toHaveAttribute("data-unit", "50000");
+  await expect(est).toHaveAttribute("data-per-day", "4");
+  await expect(est).toHaveAttribute("data-from-balance", "10");
+  await expect(tester.getByTestId("promo-preset-offer")).toContainText(/Whole studio|Cả studio/);
+  await tester.getByTestId("promo-save").click();
+  await expect(tester.getByTestId("promo-campaign")).toHaveAttribute("data-status", "active");
+  let saved = ((await (await mock("/__promo")).json()) as { campaigns: { establishment_id: string; pay_model: string; placements: string[]; radius_km: number; daily_cap: number; offer_key: string | null }[] }).campaigns.find((c) => c.establishment_id === SAMPLE);
+  expect(saved).toMatchObject({ pay_model: "per_booking", placements: ["nearby"], radius_km: 2, daily_cap: 200000, offer_key: null });
+  await tester.reload();
+  await expect(tester.getByTestId("promo-preset-new_customers")).toHaveAttribute("aria-checked", "true"); // recognised as its preset
+
+  // "Tăng lượt xem": per tap, Nearby + category list
+  await tester.getByTestId("promo-preset-more_views").click();
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-unit", "2000");
+  await tester.getByTestId("promo-cap").fill("20000");
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-per-day", "10");
+  await tester.getByTestId("promo-save").click();
+  await expect(tester.getByTestId("promo-preset-more_views")).toContainText(/Current campaign|Chiến dịch hiện tại/);
+  saved = ((await (await mock("/__promo")).json()) as { campaigns: NonNullable<typeof saved>[] }).campaigns.find((c) => c.establishment_id === SAMPLE);
+  expect(saved).toMatchObject({ pay_model: "per_tap", placements: ["nearby", "category_list"], radius_km: 3, daily_cap: 20000, offer_key: null });
+
+  // D204 "Gợi ý tuần này": staff weekly price, weeks the balance covers, buys the next open week (a sample is refused)
+  await expect(tester.getByTestId("promo-preset-weekly_pick")).toContainText(/300\.000/);
+  await tester.getByTestId("promo-preset-weekly_pick").click();
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-unit", "300000");
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-from-balance", "1");
+  await expect(tester.getByTestId("promo-save")).toHaveCount(0);
+  await tester.getByTestId("promo-preset-week-buy").click();
+  await expect(tester.getByTestId("promo-msg")).toContainText(/never promoted|không bao giờ/);
+
+  // "Tự chọn / Custom": the full form; pay per booking; daily cap; save → running; pause / resume
+  await tester.getByTestId("promo-preset-custom").click();
+  await tester.getByTestId("promo-model-per_booking").click();
   await expect(tester.getByTestId("promo-model-per_booking")).toHaveAttribute("aria-checked", "true");
   await tester.getByTestId("promo-cap").fill("150000");
   await tester.getByTestId("promo-save").click();
