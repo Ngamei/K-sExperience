@@ -157,8 +157,19 @@ createServer(async (req, res) => {
     return send(res, 200, { Key: `partner-media/${path}`, Id: randomUUID() });
   }
   if (p.startsWith("/storage/v1/object/public/partner-media/") && req.method === "GET") {
-    res.writeHead(200, { "content-type": "image/png", "access-control-allow-origin": "*" });
-    return res.end(PNG);
+    // Serves the uploaded bytes when present (canvas screenshots show the labelled mock photos); else a tiny PNG
+    let obj = db.objects[`partner-media/${decodeURIComponent(p.slice("/storage/v1/object/public/partner-media/".length))}`];
+    if (obj && obj.slice(0, 2).toString() === "--") { // multipart upload (storage-js sends FormData): keep the file part only
+      const boundary = obj.slice(0, obj.indexOf("\r\n"));
+      for (let at = 0; (at = obj.indexOf(boundary, at)) !== -1; at += boundary.length) {
+        const head = obj.indexOf("\r\n\r\n", at), next = obj.indexOf(boundary, at + boundary.length);
+        if (head === -1 || next === -1) break;
+        if (/content-type:\s*image\//i.test(obj.slice(at, head).toString())) { obj = obj.slice(head + 4, next - 2); break; }
+      }
+    }
+    const type = obj && obj[0] === 0xff && obj[1] === 0xd8 ? "image/jpeg" : obj && obj.slice(8, 12).toString() === "WEBP" ? "image/webp" : "image/png";
+    res.writeHead(200, { "content-type": obj ? type : "image/png", "access-control-allow-origin": "*" });
+    return res.end(obj ?? PNG);
   }
   if (p.startsWith(SIGN) && req.method === "POST") { // signed URL: staff only
     const path = decodeURIComponent(p.slice(SIGN.length));

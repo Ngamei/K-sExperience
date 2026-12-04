@@ -1,0 +1,502 @@
+{
+  "note": "Real built screens captured from the static auth-test build against e2e-auth/mock-supabase.mjs (mock data only; K's labelled test businesses). Regenerate: npm run build:auth-test && npx playwright test -c playwright.canvas.config.ts",
+  "screens": [
+    {
+      "file": "01-partner-qa-editor-desktop.png",
+      "screen": "Partner editor · Q&A section (Hỏi đáp), 2 answered",
+      "decision": "D191",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Two suggested questions picked and answered (mock answers on the labelled test studio)."
+    },
+    {
+      "file": "01-partner-qa-editor-phone.png",
+      "screen": "Partner editor · Q&A section (Hỏi đáp), 2 answered",
+      "decision": "D191",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Two suggested questions picked and answered (mock answers on the labelled test studio)."
+    },
+    {
+      "file": "02-public-qa-accordion-desktop.png",
+      "screen": "Public business page · Q&A accordion",
+      "decision": "D191",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "First question opened."
+    },
+    {
+      "file": "02-public-qa-accordion-phone.png",
+      "screen": "Public business page · Q&A accordion",
+      "decision": "D191",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "First question opened."
+    },
+    {
+      "file": "03-boutique-editor-cover-desktop.png",
+      "screen": "Partner editor · cover banner “Đổi ảnh” (sample-boutique)",
+      "decision": "D195",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Top of the editor; photos are labelled MOCK placeholders."
+    },
+    {
+      "file": "03-boutique-editor-cover-phone.png",
+      "screen": "Partner editor · cover banner “Đổi ảnh” (sample-boutique)",
+      "decision": "D195",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Top of the editor; photos are labelled MOCK placeholders."
+    },
+    {
+      "file": "03-boutique-editor-gallery-desktop.png",
+      "screen": "Partner editor · photo gallery (sample-boutique)",
+      "decision": "D195",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "03-boutique-editor-gallery-phone.png",
+      "screen": "Partner editor · photo gallery (sample-boutique)",
+      "decision": "D195",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "04-boutique-public-gallery-desktop.png",
+      "screen": "Public business page · gallery",
+      "decision": "D195",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "04-boutique-public-gallery-phone.png",
+      "screen": "Public business page · gallery",
+      "decision": "D195",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "04-boutique-public-page-desktop.png",
+      "screen": "Public business page with cover + gallery (sample-boutique)",
+      "decision": "D195",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "04-boutique-public-page-phone.png",
+      "screen": "Public business page with cover + gallery (sample-boutique)",
+      "decision": "D195",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "05-pilates-editor-class-desktop.png",
+      "screen": "Pilates editor · a class with weekly times and “Khách đặt chỗ qua K's” on",
+      "decision": "D198",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "New class “Mat buổi tối” (max 4) with Tue/Thu 18:00 + Sat 07:00 picked on the week calendar; switch on by default."
+    },
+    {
+      "file": "05-pilates-editor-class-phone.png",
+      "screen": "Pilates editor · a class with weekly times and “Khách đặt chỗ qua K's” on",
+      "decision": "D198",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "New class “Mat buổi tối” (max 4) with Tue/Thu 18:00 + Sat 07:00 picked on the week calendar; switch on by default."
+    },
+    {
+      "file": "06-pilates-public-page-desktop.png",
+      "screen": "Pilates public page (whole page)",
+      "decision": "D184/D197",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Labelled [SAMPLE] test studio, as K's staff sees it."
+    },
+    {
+      "file": "06-pilates-public-page-phone.png",
+      "screen": "Pilates public page (whole page)",
+      "decision": "D184/D197",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Labelled [SAMPLE] test studio, as K's staff sees it."
+    },
+    {
+      "file": "06-pilates-week-grid-desktop.png",
+      "screen": "Pilates public page · week grid with “còn N chỗ” under times",
+      "decision": "D197",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "“Mat buổi tối” is Book now: places left shown under each time; Reformer is request mode."
+    },
+    {
+      "file": "06-pilates-week-grid-phone.png",
+      "screen": "Pilates public page · week grid with “còn N chỗ” under times",
+      "decision": "D197",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "“Mat buổi tối” is Book now: places left shown under each time; Reformer is request mode."
+    },
+    {
+      "file": "07-booking-sheet-booknow-en-desktop.png",
+      "screen": "Booking sheet · Book now mode (full prepayment, place held)",
+      "decision": "D197",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "en",
+      "notes": ""
+    },
+    {
+      "file": "07-booking-sheet-booknow-en-phone.png",
+      "screen": "Booking sheet · Book now mode (full prepayment, place held)",
+      "decision": "D197",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "en",
+      "notes": ""
+    },
+    {
+      "file": "07-booking-sheet-booknow-vi-desktop.png",
+      "screen": "Booking sheet · Book now mode (full prepayment, place held)",
+      "decision": "D197",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "07-booking-sheet-booknow-vi-phone.png",
+      "screen": "Booking sheet · Book now mode (full prepayment, place held)",
+      "decision": "D197",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "07-booking-sheet-request-en-desktop.png",
+      "screen": "Booking sheet · request mode (30% deposit)",
+      "decision": "D189/D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "en",
+      "notes": ""
+    },
+    {
+      "file": "07-booking-sheet-request-en-phone.png",
+      "screen": "Booking sheet · request mode (30% deposit)",
+      "decision": "D189/D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "en",
+      "notes": ""
+    },
+    {
+      "file": "07-booking-sheet-request-vi-desktop.png",
+      "screen": "Booking sheet · request mode (30% deposit)",
+      "decision": "D189/D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "07-booking-sheet-request-vi-phone.png",
+      "screen": "Booking sheet · request mode (30% deposit)",
+      "decision": "D189/D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "08-booking-requests-list-desktop.png",
+      "screen": "Studio Bookings tab · requests card",
+      "decision": "D189",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "08-booking-requests-list-phone.png",
+      "screen": "Studio Bookings tab · requests card",
+      "decision": "D189",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "08-booking-settings-booknow-full-desktop.png",
+      "screen": "Studio Bookings tab · settings panel: Book now, payment “full”, hold minutes",
+      "decision": "D197/D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Book now with full prepayment; 15-minute hold (default, needs PO confirmation)."
+    },
+    {
+      "file": "08-booking-settings-booknow-full-phone.png",
+      "screen": "Studio Bookings tab · settings panel: Book now, payment “full”, hold minutes",
+      "decision": "D197/D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Book now with full prepayment; 15-minute hold (default, needs PO confirmation)."
+    },
+    {
+      "file": "08-booking-settings-request-deposit-desktop.png",
+      "screen": "Studio Bookings tab · settings panel: request mode, payment “deposit”",
+      "decision": "D189/D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Payment modes at studio / deposit / full; 30% deposit, 6 places."
+    },
+    {
+      "file": "08-booking-settings-request-deposit-phone.png",
+      "screen": "Studio Bookings tab · settings panel: request mode, payment “deposit”",
+      "decision": "D189/D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Payment modes at studio / deposit / full; 30% deposit, 6 places."
+    },
+    {
+      "file": "08-booking-suggest-panel-desktop.png",
+      "screen": "Studio Bookings tab · Suggest another time panel",
+      "decision": "D189",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "08-booking-suggest-panel-phone.png",
+      "screen": "Studio Bookings tab · Suggest another time panel",
+      "decision": "D189",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "08-bookings-tab-after-desktop.png",
+      "screen": "Studio Bookings tab after answering (upcoming list, payments due)",
+      "decision": "D189/D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "08-bookings-tab-after-phone.png",
+      "screen": "Studio Bookings tab after answering (upcoming list, payments due)",
+      "decision": "D189/D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "08-bookings-tab-requests-desktop.png",
+      "screen": "Studio Bookings tab · new requests with Confirm / Suggest / Decline",
+      "decision": "D189",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "08-bookings-tab-requests-phone.png",
+      "screen": "Studio Bookings tab · new requests with Confirm / Suggest / Decline",
+      "decision": "D189",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "09-payout-account-form-desktop.png",
+      "screen": "Studio payout account form (bank / account / name)",
+      "decision": "D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Filled before saving. MOCK account: Vietcombank 0123456789, NGUYEN VAN A."
+    },
+    {
+      "file": "09-payout-account-form-phone.png",
+      "screen": "Studio payout account form (bank / account / name)",
+      "decision": "D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Filled before saving. MOCK account: Vietcombank 0123456789, NGUYEN VAN A."
+    },
+    {
+      "file": "10-first-visit-owner-form-desktop.png",
+      "screen": "First-visit offer · owner form",
+      "decision": "D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Mock offer 35.000₫ vs the published 450.000₫, 3 per week."
+    },
+    {
+      "file": "10-first-visit-owner-form-phone.png",
+      "screen": "First-visit offer · owner form",
+      "decision": "D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Mock offer 35.000₫ vs the published 450.000₫, 3 per week."
+    },
+    {
+      "file": "10-first-visit-public-card-desktop.png",
+      "screen": "First-visit offer · public card on top of “Lớp học & gói tập”",
+      "decision": "D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "10-first-visit-public-card-phone.png",
+      "screen": "First-visit offer · public card on top of “Lớp học & gói tập”",
+      "decision": "D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "11-payment-en-desktop.png",
+      "screen": "Customer payment screen (EN)",
+      "decision": "D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "en",
+      "notes": ""
+    },
+    {
+      "file": "11-payment-en-phone.png",
+      "screen": "Customer payment screen (EN)",
+      "decision": "D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "en",
+      "notes": ""
+    },
+    {
+      "file": "11-payment-vi-desktop.png",
+      "screen": "Customer payment screen · VietQR, amount, transfer message, countdown, “Tôi đã chuyển”",
+      "decision": "D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "30% deposit to the studio's own (MOCK) account."
+    },
+    {
+      "file": "11-payment-vi-phone.png",
+      "screen": "Customer payment screen · VietQR, amount, transfer message, countdown, “Tôi đã chuyển”",
+      "decision": "D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "30% deposit to the studio's own (MOCK) account."
+    },
+    {
+      "file": "12-my-bookings-desktop.png",
+      "screen": "Customer “Đặt chỗ của tôi” (/bookings/) with several statuses",
+      "decision": "D189/D197/D199",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Statuses on the page: requested, suggested, awaiting_payment, confirmed, held."
+    },
+    {
+      "file": "12-my-bookings-phone.png",
+      "screen": "Customer “Đặt chỗ của tôi” (/bookings/) with several statuses",
+      "decision": "D189/D197/D199",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Statuses on the page: requested, suggested, awaiting_payment, confirmed, held."
+    },
+    {
+      "file": "13-payments-due-desktop.png",
+      "screen": "Studio “Đã nhận tiền” (payments due list)",
+      "decision": "D199/D197",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Two deposits waiting (one where the customer said they paid) + one Book-now hold."
+    },
+    {
+      "file": "13-payments-due-phone.png",
+      "screen": "Studio “Đã nhận tiền” (payments due list)",
+      "decision": "D199/D197",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Two deposits waiting (one where the customer said they paid) + one Book-now hold."
+    },
+    {
+      "file": "14-promotion-campaign-desktop.png",
+      "screen": "Owner Promotion tab · balance, running campaign, weekly slots",
+      "decision": "D190",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "MOCK 500.000₫ top-up credited by Admin; per-booking campaign, daily cap 150.000₫."
+    },
+    {
+      "file": "14-promotion-campaign-phone.png",
+      "screen": "Owner Promotion tab · balance, running campaign, weekly slots",
+      "decision": "D190",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "MOCK 500.000₫ top-up credited by Admin; per-booking campaign, daily cap 150.000₫."
+    },
+    {
+      "file": "14-promotion-topup-qr-desktop.png",
+      "screen": "Owner Promotion tab · top-up by VietQR",
+      "decision": "D190",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Promotion enabled in the mock with MOCK prices and bank (see 15). Test business: never actually promoted."
+    },
+    {
+      "file": "14-promotion-topup-qr-phone.png",
+      "screen": "Owner Promotion tab · top-up by VietQR",
+      "decision": "D190",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Promotion enabled in the mock with MOCK prices and bank (see 15). Test business: never actually promoted."
+    },
+    {
+      "file": "15-admin-promotion-desktop.png",
+      "screen": "Admin → Promotion section (settings)",
+      "decision": "D190",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Mock test values: 50.000₫/booking, 2.000₫/tap, 300.000₫/week slot, bank 970436 / 0123456789 / CONG TY TEST."
+    },
+    {
+      "file": "15-admin-promotion-phone.png",
+      "screen": "Admin → Promotion section (settings)",
+      "decision": "D190",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Mock test values: 50.000₫/booking, 2.000₫/tap, 300.000₫/week slot, bank 970436 / 0123456789 / CONG TY TEST."
+    },
+    {
+      "file": "16-nearby-sponsored-desktop.png",
+      "screen": "Nearby list with the labelled “Quảng cáo” card",
+      "decision": "D190",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": "Mock campaign seeded on okkio-caffe-le-loi (test hook), offer text “Ưu đãi thử (mock)”."
+    },
+    {
+      "file": "16-nearby-sponsored-phone.png",
+      "screen": "Nearby list with the labelled “Quảng cáo” card",
+      "decision": "D190",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": "Mock campaign seeded on okkio-caffe-le-loi (test hook), offer text “Ưu đãi thử (mock)”."
+    },
+    {
+      "file": "16-nearby-sponsored-why-desktop.png",
+      "screen": "Nearby · “Why am I seeing this?” sheet",
+      "decision": "D190",
+      "viewport": "desktop 1440×900 @2x",
+      "locale": "vi",
+      "notes": ""
+    },
+    {
+      "file": "16-nearby-sponsored-why-phone.png",
+      "screen": "Nearby · “Why am I seeing this?” sheet",
+      "decision": "D190",
+      "viewport": "phone iPhone 13 390×844 @2x",
+      "locale": "vi",
+      "notes": ""
+    }
+  ],
+  "skipped": []
+}
