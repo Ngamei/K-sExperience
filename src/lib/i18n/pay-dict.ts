@@ -63,7 +63,7 @@ const vi = {
   fvClass: "Lớp", fvPrice: "Giá ưu đãi (₫)", fvPerWeek: "Số suất mỗi tuần", fvFrom: "Từ ngày", fvTo: "Đến ngày",
   fvPreview: "{price} thay vì {published} · −{pct}%", fvSave: "Lưu ưu đãi", fvOff: "Tắt ưu đãi", fvSaved: "Đã lưu ưu đãi.",
   fvLive: "Đang hiển thị trên trang", fvNotLive: "Chưa hiển thị (kiểm tra: lớp đang nhận đặt, có tài khoản nhận tiền, còn trong thời gian).",
-  fvNeedClass: "Bật đặt chỗ cho một lớp có giá trước.",
+  fvNeedClass: "Bật đặt chỗ cho một lớp có giá trước.", fvCap: "K’s cho phép tối đa giảm {pct}% so với giá đã công bố.",
   errors: {
     no_webhook_key: "Hãy tạo khóa webhook trước.", no_payout_account: "Studio chưa có tài khoản nhận tiền.", price_unpublished: "Lớp này chưa công bố giá.", payout_in_use: "Đang có lớp nhận trả trước — chuyển các lớp về “Tại studio” trước khi gỡ tài khoản.",
     bad_bank: "Chọn ngân hàng.", bad_account: "Số tài khoản không hợp lệ.", bad_account_name: "Tên chủ tài khoản: chữ in hoa không dấu.",
@@ -129,7 +129,7 @@ const en: typeof vi = {
   fvClass: "Class", fvPrice: "Offer price (₫)", fvPerWeek: "Places per week", fvFrom: "From", fvTo: "Until",
   fvPreview: "{price} instead of {published} · −{pct}%", fvSave: "Save offer", fvOff: "Turn offer off", fvSaved: "Offer saved.",
   fvLive: "Shown on your page", fvNotLive: "Not shown (check: the class takes bookings, a payout account is set, the dates are current).",
-  fvNeedClass: "Turn on booking for a class with a published price first.",
+  fvNeedClass: "Turn on booking for a class with a published price first.", fvCap: "K's allows at most {pct}% off the published price.",
   errors: {
     no_webhook_key: "Create a webhook key first.", no_payout_account: "The studio has no payout account.", price_unpublished: "This class has no published price.", payout_in_use: "A class still takes prepayment — switch classes to “At the studio” before removing the account.",
     bad_bank: "Choose a bank.", bad_account: "Invalid account number.", bad_account_name: "Account name: upper case without accents.",

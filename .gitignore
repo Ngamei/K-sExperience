@@ -53,3 +53,6 @@ next-env.d.ts
 research-exchange/backups/
 public/hub/
 vietmap-trial-report.md
+
+# KEX-SEC-01 live check screenshots (contain the signed-in email)
+/kex-sec-01-*.png
