@@ -4,10 +4,11 @@
 
 | # | Check | Result |
 | --- | --- | --- |
-| 1 | `npm run test:db` (11 new `WP:` checks: max per area, one view per viewer, both weekly places near the point, `exclude`, far point / other placement, samples never, a tap counted but never charged, hidden page drops out, anon-callable, off → empty) | ⏳ CI (`supabase-deploy.yml` → test:db on the PR) |
-| 2 | `tests/unit/sponsored.test.ts` (+3 `withWeeklyBlock` tests) | ⏳ CI |
-| 3 | `e2e-auth/promotion.spec.ts` new test: top ad + block after the 8th result holding the two weekly places, organic order unchanged, "weekly spot" explanation, 3 labelled map callouts, opening one counts a slot tap and opens the place, off → nothing | ⏳ CI |
-| 4 | `npm run qa` | ⏳ CI — this session could not install packages (npm registry unreachable) and has no PostGIS; the migration body was parsed on local PostgreSQL 16 only |
+| 1 | `npm run test:db` (11 new `WP:` checks: max per area, one view per viewer, both weekly places near the point, `exclude`, far point / other placement, samples never, a tap counted but never charged, hidden page drops out, anon-callable, off → empty) | ✅ CI on `e6e6623`; after merging `main` @ `029991e`: ALL DB TESTS PASSED (**500**, 11 `WP:`) (`supabase-deploy.yml` → test:db on the PR) |
+| 2 | `tests/unit/sponsored.test.ts` (+3 `withWeeklyBlock` tests) | ✅ CI on `e6e6623`; locally after the merge (rows 1, 5) |
+| 3 | `e2e-auth/promotion.spec.ts` new test: top ad + block after the 8th result holding the two weekly places, organic order unchanged, "weekly spot" explanation, 3 labelled map callouts, opening one counts a slot tap and opens the place, off → nothing | ✅ CI on `e6e6623`; locally after the merge (rows 1, 5) |
+| 4 | `npm run qa` | ✅ CI on `e6e6623` (original session could not run it locally); see row 5 |
+| 5 | After merging `main` @ `029991e` (D200 → **D203**; `exchange:export` regenerated): `npm run qa` | ✅ typecheck · lint · unit+integration **461/461** (59 files) · build · `test:e2e` **233 passed** · `test:e2e-auth` **120 passed** (incl. PROMO-06) · `test:e2e-modules` **74 passed** (auth + modules steps re-run separately after a 30-min tool time-out; no failures) |
 
 Not verified: the live Supabase project (merge to `main` applies 0040, D65); promotion stays off until the PO sets prices.
 
