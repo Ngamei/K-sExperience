@@ -112,6 +112,7 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] D199 follow-ups blocked on PO: automatic confirmation via payOS / SePay / Casso (BOOK-04); phone verification for one-offer-per-customer. (30-min payment window confirmed and first-visit cap set to 90 % by the PO on 04/12/2026 — D204)
 - [x] D197 Book now (migration 0039, WS3): instant mode, confirmed at once at the studio, 15-min hold while paying by VietQR, places left on the page (BOOK-05)
 - [x] D197: 15-min hold default confirmed by the PO (04/12/2026, D204); auto-confirm stays with BOOK-04
+- [ ] D203 Ad map pins + "Gợi ý tuần này" block (migration 0040, PROMO-06) — PR open; CI evidence pending; block position needs PO confirmation
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
 - [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview

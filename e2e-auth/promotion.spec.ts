@@ -186,3 +186,54 @@ test("customers see one labelled ad first in Nearby; the organic list is unchang
   await expect(list).toBeVisible();
   await expect(page.getByTestId("sponsored-card")).toHaveCount(0);
 });
+
+test("PROMO-06: the list's ads stand on the map, labelled; this week's weekly slots form a 'Gợi ý tuần này' block further down", async ({ page }) => {
+  await page.goto("/nearby/");
+  const list = page.getByTestId("venue-list");
+  await expect(list).toBeVisible();
+  await page.getByTestId("nearby-km-all").click(); // whole city: enough results for the block
+  const organicIds = () => list.locator("li[data-venue-id]").evaluateAll((els) => els.map((e) => e.getAttribute("data-venue-id")));
+  const before = await organicIds();
+  expect(before.length).toBeGreaterThanOrEqual(12);
+  await expect(page.getByTestId("weekly-picks")).toHaveCount(0);
+  await expect(page.getByTestId("sponsored-marker")).toHaveCount(0);
+
+  // Test values only: promotion on, a Nearby campaign for the first place, weekly slots this week for the next two
+  await mock("/__promo-settings", { enabled: true, price_per_booking: 50000 });
+  await mock(`/__promo-seed?est=${before[0]}&placements=nearby`);
+  await mock(`/__promo-slot?est=${before[1]}`);
+  await mock(`/__promo-slot?est=${before[2]}`);
+  await page.reload();
+  await page.getByTestId("nearby-km-all").click();
+  await expect(list.locator(":scope > li").first()).toHaveAttribute("data-sponsored", "1");
+
+  // The block comes after the 8th organic result (never first), holds the two weekly places, each labelled
+  const block = page.getByTestId("weekly-picks");
+  await expect(block).toHaveCount(1);
+  await expect(page.getByTestId("weekly-picks-title")).toHaveText(/^(Gợi ý tuần này|Suggested this week)$/);
+  await expect(list.locator(":scope > li").nth(9).getByTestId("weekly-picks")).toHaveCount(1);
+  const weeklyIds = await block.getByTestId("sponsored-card").evaluateAll((els) => els.map((e) => e.getAttribute("data-establishment")));
+  expect(weeklyIds.sort()).toEqual([before[1], before[2]].sort());
+  await expect(block.getByTestId("sponsored-label")).toHaveCount(2);
+  expect(await organicIds()).toEqual(before); // organic order unchanged
+  await block.getByTestId("sponsored-why").first().click();
+  await expect(page.getByTestId("sponsored-why-sheet")).toContainText(/weekly|theo tuần/);
+  await page.keyboard.press("Escape");
+
+  // Every ad in the list also stands on the map as a labelled callout; opening one counts a tap and opens the place
+  const pins = page.getByTestId("sponsored-marker");
+  await expect(pins).toHaveCount(3);
+  await expect(page.getByTestId("sponsored-marker-label").first()).toHaveText(/^(Quảng cáo|Sponsored)$/);
+  await page.locator(`[data-testid="sponsored-marker"][data-id="${before[1]}"]`).dispatchEvent("click");
+  await expect(page).toHaveURL(new RegExp(`/places/${before[1]}/`));
+  await expect.poll(async () => ((await (await mock("/__promo")).json()) as { events: { kind: string; establishment_id: string; slot_id?: string }[] }).events
+    .filter((e) => e.kind === "tap" && e.establishment_id === before[1] && e.slot_id).length).toBe(1);
+
+  // Off → no block, no pins
+  await mock("/__promo-settings", { enabled: false });
+  await page.goto("/nearby/");
+  await page.getByTestId("nearby-km-all").click();
+  await expect(list).toBeVisible();
+  await expect(page.getByTestId("weekly-picks")).toHaveCount(0);
+  await expect(page.getByTestId("sponsored-marker")).toHaveCount(0);
+});

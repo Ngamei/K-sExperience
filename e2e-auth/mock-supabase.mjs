@@ -672,7 +672,16 @@ createServer(async (req, res) => {
         Q.campaigns.push({ id: randomUUID(), establishment_id: est, pay_model: "per_booking", placements: (url.searchParams.get("placements") ?? "nearby,category_list").split(","), neighbourhood: listing(est)?.neighbourhood ?? "", radius_km: 3, daily_cap: 1000000, offer_key: url.searchParams.get("offer"), status: "active", stop_reason: null, stop_note: null, updated_at: new Date().toISOString() });
         return send(res, 200, { ok: true });
       }
-      const PROMO_FNS = ["promotion_my_balance", "promotion_stats", "create_topup", "cancel_topup", "staff_credit_topup", "staff_adjust_balance", "staff_save_promotion_settings", "save_campaign", "pause_campaign", "promotion_weekly_grid", "buy_weekly_slot", "get_sponsored", "record_ad_tap"];
+      // Test hook (PROMO-06): give a listing a weekly slot for THIS week (owner + published page as a real one would have).
+      if (p === "/__promo-slot") {
+        const est = url.searchParams.get("est"), uid = "00000000-0000-0000-0000-0000000000ab";
+        if (!active(est).some((x) => x.role === "owner")) P.access.push({ id: randomUUID(), establishment_id: est, user_id: uid, role: "owner", source: "invitation", created_at: new Date().toISOString(), revoked_at: null });
+        P.pubs[est] ??= { establishment_id: est, content: {}, published_at: new Date().toISOString(), hidden: false };
+        const d = new Date(`${today()}T00:00:00Z`); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() || 7) - 1));
+        Q.slots.push({ id: randomUUID(), establishment_id: est, area: listing(est)?.neighbourhood ?? "", experience_id: expOf(est), week_start: d.toISOString().slice(0, 10), price: 1 });
+        return send(res, 200, { ok: true });
+      }
+      const PROMO_FNS = ["promotion_my_balance", "promotion_stats", "create_topup", "cancel_topup", "staff_credit_topup", "staff_adjust_balance", "staff_save_promotion_settings", "save_campaign", "pause_campaign", "promotion_weekly_grid", "buy_weekly_slot", "get_sponsored", "record_ad_tap", "get_weekly_picks"];
       if (p.startsWith("/rest/v1/rpc/") && PROMO_FNS.includes(p.slice(13))) {
         const fn = p.slice(13), a = await readBody(req);
         if (fn === "get_sponsored") {
@@ -683,7 +692,23 @@ createServer(async (req, res) => {
           if (a.viewer && !Q.events.some((e) => e.campaign_id === c.id && e.viewer === a.viewer && e.day === today() && e.kind === "view")) Q.events.push({ campaign_id: c.id, establishment_id: c.establishment_id, kind: "view", viewer: a.viewer, day: today() });
           return send(res, 200, { campaign_id: c.id, slot_id: null, kind: "campaign", establishment_id: r.id, name: P.pubs[r.id]?.content?.name ?? r.name, neighbourhood: r.neighbourhood, venue_type: r.venue_type, lat, lon, offer: c.offer_key ?? null, experience: a.exp, radius_km: c.radius_km });
         }
+        // 0040 (PROMO-06): this week's weekly-slot holders (eligible, same experience), minus `exclude`, ≤ max per area; one view each.
+        if (fn === "get_weekly_picks") {
+          if (!S.enabled || !["nearby", "category_list"].includes(a.placement)) return send(res, 200, []);
+          const d = new Date(`${today()}T00:00:00Z`); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() || 7) - 1));
+          const wk = d.toISOString().slice(0, 10);
+          const picks = Q.slots.filter((x) => x.week_start === wk && x.experience_id === a.exp && x.establishment_id !== a.exclude && listingOk(x.establishment_id)).slice(0, S.max_weekly_slots_per_area);
+          for (const x of picks) if (a.viewer && !Q.events.some((e) => e.slot_id === x.id && e.viewer === a.viewer && e.day === today() && e.kind === "view")) Q.events.push({ slot_id: x.id, establishment_id: x.establishment_id, kind: "view", viewer: a.viewer, day: today() });
+          return send(res, 200, picks.map((x) => { const r = listing(x.establishment_id), [lon, lat] = COORDS[r.id] ?? [106.7, 10.77];
+            return { campaign_id: null, slot_id: x.id, kind: "weekly", establishment_id: r.id, name: P.pubs[r.id]?.content?.name ?? r.name, neighbourhood: r.neighbourhood, venue_type: r.venue_type, lat, lon, offer: null, experience: a.exp, radius_km: null }; }));
+        }
         if (fn === "record_ad_tap") {
+          const slot = Q.slots.find((x) => x.id === a.target);
+          if (slot) { // a weekly slot is paid when bought: a tap is counted (after a view, once a day), never charged
+            if (!Q.events.some((e) => e.slot_id === slot.id && e.viewer === a.viewer && e.kind === "view" && e.day === today()) || Q.events.some((e) => e.slot_id === slot.id && e.viewer === a.viewer && e.kind === "tap" && e.day === today())) return send(res, 200, { counted: false, charged: false });
+            Q.events.push({ slot_id: slot.id, establishment_id: slot.establishment_id, kind: "tap", viewer: a.viewer, day: today() });
+            return send(res, 200, { counted: true, charged: false });
+          }
           const c = Q.campaigns.find((x) => x.id === a.target);
           if (!c || !Q.events.some((e) => e.campaign_id === c.id && e.viewer === a.viewer && e.kind === "view" && e.day === today()) || Q.events.some((e) => e.campaign_id === c.id && e.viewer === a.viewer && e.kind === "tap" && e.day === today())) return send(res, 200, { counted: false, charged: false });
           Q.events.push({ campaign_id: c.id, establishment_id: c.establishment_id, kind: "tap", viewer: a.viewer, day: today() });

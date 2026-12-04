@@ -67,9 +67,11 @@ const en = {
   // customer side (B4)
   ad: "Sponsored", whySee: "Why am I seeing this?", aboutAd: "About this ad",
   aboutAdBody: "{name} pays to appear first in this list near {area}.",
+  aboutWeeklyBody: "{name} pays for a weekly spot in this list near {area}.",
   aboutAdRules: "K's only promotes published pages with a verified owner. Ads never change ratings, Passport stamps or the order of the other places.",
   aboutAdPrivacy: "K's does not use your personal data to target ads — only the area and type of experience you are looking at.",
   reportAd: "Report this ad", close: "Close", view: "View",
+  weeklyTitle: "Suggested this week", adPin: "Sponsored", adPinOpen: "Sponsored: {name} — open",
   // admin
   admin: {
     title: "Promotion", settings: "Settings", settingsNote: "Prices and K's bank account are set by the PO. Leave empty until approved — promotion stays hidden.",
@@ -148,9 +150,11 @@ const vi: PromotionStrings = {
   },
   ad: "Quảng cáo", whySee: "Vì sao tôi thấy?", aboutAd: "Về quảng cáo",
   aboutAdBody: "{name} trả phí để hiện ở đầu danh sách này gần {area}.",
+  aboutWeeklyBody: "{name} trả phí cho một vị trí theo tuần trong danh sách này gần {area}.",
   aboutAdRules: "K's chỉ quảng cáo những trang đã đăng, có chủ đã xác minh. Quảng cáo không thay đổi đánh giá, tem Hộ chiếu hay thứ tự của các nơi khác.",
   aboutAdPrivacy: "K's không dùng dữ liệu cá nhân của bạn để nhắm quảng cáo — chỉ khu vực và loại trải nghiệm bạn đang xem.",
   reportAd: "Báo cáo quảng cáo", close: "Đóng", view: "Xem",
+  weeklyTitle: "Gợi ý tuần này", adPin: "Quảng cáo", adPinOpen: "Quảng cáo: {name} — mở",
   admin: {
     title: "Quảng cáo", settings: "Cài đặt", settingsNote: "Giá và tài khoản ngân hàng của K's do PO quyết. Để trống tới khi được duyệt — quảng cáo vẫn ẩn.",
     enabled: "Bật quảng cáo", pricePerBooking: "Giá mỗi lượt đặt (₫)", pricePerTap: "Giá mỗi lượt bấm (₫)", weeklyPrice: "Giá vị trí tuần (₫)", maxSlots: "Tối đa vị trí tuần mỗi khu", defaultCap: "Mức chi tối đa/ngày mặc định cho chiến dịch có sẵn (₫, trống = chủ tự chọn)",
