@@ -1,5 +1,15 @@
 # QA report
 
+## Sample test content + PO test guide — D207, migration 0044 (2026-12-04, branch `claude/sample-test-data`, `main` @ `964af2e` (0040–0043) merged in)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` — 19 new `S44:` checks: the seed publishes only the 7 content-less `is_sample` D187 rows, leaves a sample with the PO's own draft alone, real listings' drafts / pages / history / booking settings / offers / payout accounts unchanged (fingerprint), every title + Q&A answer says [MẪU], draft = page and `partner_page_missing` = `{}` for all, Pilates offers / 4 booking settings / fake payout account / live first-visit 45.000₫ vs 450.000₫ (−90 %), promotion settings + campaigns untouched, re-run changes nothing; guests and a signed-in customer see no sample listing, page, booking facts or first-visit offer; never in `get_sponsored` (nearby / list) nor `get_weekly_picks`; only service-role can run the seed; staff see the 4 bookable classes | ✅ ALL DB TESTS PASSED (**584**) |
+| 2 | Seeded content of all 8 samples parsed with the app's `PartnerContentSchema` (Zod) | ✅ 8/8 OK |
+| 3 | `npm run qa` | ✅ exit 0: typecheck · lint · unit+integration **490/490** · build · `test:e2e` **233 passed** (3 skipped) · `test:e2e-auth` **128 passed** · `test:e2e-modules` **74 passed** |
+| 4 | e2e-auth mock | unchanged — its own sample-studio hook already drives the booking specs; the seed is covered by row 1 |
+| 5 | Live site walk-through | ⏳ PO, with `docs/PO_TEST_GUIDE.md` after the deploy |
+
 ## Dispute evidence files + Admin removes one photo — D206, migration 0043 (2026-12-04, branch `claude/partner-evidence-photo-removal`, from `main` @ `a16cdb0`)
 
 | # | Check | Result |
