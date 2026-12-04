@@ -118,14 +118,10 @@ export const useWte = create<WteState>()((set, get) => ({
 }));
 
 /** Selection pill in the pastel theme (soft sage when active). */
+// Same chip as the advanced filters below (one size in the whole panel). No tick inside: adding one made a
+// selected option wider and pushed the rest of the row on phones; the filled sage state + aria-pressed mark it.
 function Pill({ active, onClick, children, testid, title, className }: { active: boolean; onClick: () => void; children: React.ReactNode; testid?: string; title?: string; className?: string }) {
-  return (
-    <button type="button" onClick={onClick} aria-pressed={active} data-testid={testid} title={title}
-      className={cn("inline-flex h-9 shrink-0 items-center gap-1 rounded-full border px-3.5 text-[13px] font-medium transition-colors",
-        active ? "border-forest/50 bg-sage-soft text-forest" : "border-line bg-paper text-charcoal hover:border-forest/40", className)}>
-      {active && <Check className="size-3.5" />}{children}
-    </button>
-  );
+  return <Chip active={active} onClick={onClick} data-testid={testid} title={title} className={className}>{children}</Chip>;
 }
 function Row({ label, children, scroll = true, labelClassName }: { label: string; children: React.ReactNode; scroll?: boolean; labelClassName?: string }) {
   return (
@@ -136,9 +132,11 @@ function Row({ label, children, scroll = true, labelClassName }: { label: string
   );
 }
 
-export function WhatToEatView() {
-  const { locale } = useT();
-  const l = locale as Lc;
+/**
+ * The filters the person chose (temporary choices + saved preferences) and the matching recommendations. Shared by
+ * the suggestion list and "Surprise me" (D201), so both always answer the same filters.
+ */
+export function useWteRecommend() {
   const { dishes, dishById } = useFoodData();
   const availability = useRealAvailability(); // never sample venues in recommendations
   const tried = useUser((s) => s.tried);
@@ -146,13 +144,9 @@ export function WhatToEatView() {
   const notes = useUser((s) => s.notes);
   const prefs = useUser((s) => s.preferences);
   const st = useWte();
-  const { f, set, setUi } = st;
-  const [open, setOpen] = useState(false);
-  const resultsRef = useRef<HTMLElement>(null);
+  const { f } = st;
   // C3: one shared origin (Bến Thành by default, no GPS) — the same one Nearby and the Catalogue use.
   const origin = useFilters((s) => s.originCoords);
-  useAutoLocate(true);
-
   const { savedOff, spiceOff, budgetId, budgetMode, customBudget } = st;
   const filters: WhatToEatFilters = useMemo(() => {
     const preset = BUDGET_PRESETS.find((b) => b.id === budgetId);
@@ -172,6 +166,21 @@ export function WhatToEatView() {
     history: { tried, saved, ratings: Object.fromEntries(Object.entries(notes).filter(([, n]) => n.rating).map(([id, n]) => [id, n.rating!])), notInterested: new Set(st.notInterested) },
   }), [availability, origin, dishById, tried, saved, notes, st.notInterested]);
   const res = useMemo(() => recommend(dishes, filters, ctx), [dishes, filters, ctx]);
+  return { filters, ctx, res };
+}
+
+export function WhatToEatView() {
+  const { locale } = useT();
+  const l = locale as Lc;
+  const { dishes } = useFoodData();
+  const prefs = useUser((s) => s.preferences);
+  const st = useWte();
+  const { f, set, setUi } = st;
+  const [open, setOpen] = useState(false);
+  const resultsRef = useRef<HTMLElement>(null);
+  useAutoLocate(true);
+
+  const { filters, ctx, res } = useWteRecommend();
   const blockers = useMemo(() => (res.eligible === 0 ? explainEmpty(dishes, filters, ctx) : []), [res.eligible, dishes, filters, ctx]);
   const pickedRec = st.picked ? res.results.concat(res.alternatives).find((x) => x.dish.id === st.picked) ?? null : null;
   const [pickedState] = useState<Recommendation | null>(null);
@@ -307,8 +316,8 @@ export function WhatToEatView() {
               {MEALS.map((m) => <Pill key={m} active={f.meal === m} onClick={() => set({ meal: f.meal === m ? "any" : m })} testid={`wte-meal-${m}`}>{MEAL_L[m][l]}</Pill>)}
               {f.meal !== "any" && (
                 <button type="button" onClick={() => set({ strictMeal: !f.strictMeal })} aria-pressed={f.strictMeal} data-testid="wte-strict-meal"
-                  className={cn("inline-flex h-9 shrink-0 items-center gap-1 rounded-full border border-dashed px-3 text-[12px]", f.strictMeal ? "border-forest/60 bg-sage-soft text-forest" : "border-line text-muted")}>
-                  {f.strictMeal && <Check className="size-3.5" />}{t("onlyMeal", l, { m: MEAL_L[f.meal as Exclude<Meal, "any">][l].toLowerCase() })}
+                  className={cn("inline-flex h-8 shrink-0 items-center rounded-full border border-dashed px-3 text-xs font-medium transition-colors", f.strictMeal ? "border-solid border-forest/50 bg-sage-soft text-forest" : "border-line text-muted")}>
+                  {t("onlyMeal", l, { m: MEAL_L[f.meal as Exclude<Meal, "any">][l].toLowerCase() })}
                 </button>
               )}
             </Row>
