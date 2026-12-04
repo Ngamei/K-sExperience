@@ -1,5 +1,9 @@
 # QA report
 
+## Eat today filter pills keep their size — D200 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, up to date with `main`)
+- Phone check (Playwright, iPhone 13 emulation, `next dev`): opened Filters, tapped each of the 30 option pills; **0 changed width** (before the fix a chosen pill grew ~18 px because of the inner ✓). All pills in the panel are 32 px tall (top section was 36 px).
+- `npm run qa`: typecheck ✓, lint ✓, unit+integration **458/458** (59 files) ✓, build ✓, `test:e2e` **231 passed** (incl. `e2e/what-to-eat.spec.ts`) ✓. The run hit the session's 10-min limit during `test:e2e-auth` (113 tests passed, 0 failed at that point); `test:e2e-modules` was not reached. Neither suite covers this screen; CI runs them in full.
+
 ## Ward labels for 128 more Food venues (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
 
 PO asked to fix the ~130 Food venues whose neighbourhood showed the city ("TP. Hồ Chí Minh") — the known issue in the Pasteur Street entry below. Traced to geocodes with no `ward`: PO-GMAPS-002 (92), PO-GMAPS-003 (13), PO-GMAPS-004 (11), PO-GMAPS-005 (7), CC-FOOD-014 (7).
