@@ -248,7 +248,15 @@ test.describe("Hôm nay ăn gì?", () => {
     await showAll.click();
     await expect(results(page)).toHaveCount(total);
     const all = await placed();
-    expect(all.slice(0, now.length)).toEqual(now);
+    // D202: savoury dishes first, then sweets & snacks; within each group the top picks stay on top.
+    const cats = await results(page).evaluateAll((xs) => xs.map((x) => x.getAttribute("data-category")));
+    const firstSweet = cats.findIndex((c) => c !== "savory");
+    if (firstSweet >= 0) expect(cats.slice(firstSweet).every((c) => c !== "savory"), "no savoury dish after the sweets").toBe(true);
+    const savory = all.slice(0, firstSweet < 0 ? all.length : firstSweet), sweet = firstSweet < 0 ? [] : all.slice(firstSweet);
+    const nowSavory = now.filter((id) => savory.includes(id)), nowSweet = now.filter((id) => sweet.includes(id));
+    expect(savory.slice(0, nowSavory.length)).toEqual(nowSavory);
+    expect(sweet.slice(0, nowSweet.length)).toEqual(nowSweet);
+    if (firstSweet > 0) await expect(page.getByTestId("wte-group-title")).toHaveText(["Savoury dishes", "Sweets & snacks"]);
     expect(all).not.toContain(first);
     expect(new Set(all).size).toBe(all.length);
     await expect(page.getByTestId("wte-no-place")).toHaveCount(0); // every listed match has a place
