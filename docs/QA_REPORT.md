@@ -1,5 +1,16 @@
 # QA report
 
+## Dispute evidence files + Admin removes one photo — D206, migration 0043 (2026-12-04, branch `claude/partner-evidence-photo-removal`, from `main` @ `a16cdb0`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` — 23 new `E:` checks (private bucket; claimant ≤ 6 files, flat paths, non-dispute folders refused; others / current owner / public read nothing and cannot add or delete; staff read; claimant deletes while open; decided → read-only; helpers not public; photo removal: staff only, reason, unknown photo, page + draft keep order, history + owner notification, last photo drops the key) | ⏳ CI |
+| 2 | `e2e-auth/partner-evidence.spec.ts` (2 tests × desktop + mobile): claimant adds a PNG + PDF, removes one, a .txt is refused; Admin sees and opens the file (signed link), cannot remove it; Admin removes one of two photos with a reason → page + draft lose exactly that photo, history keeps the reason, owner notified | ⏳ CI |
+| 3 | Local: 0043 applied to PostgreSQL 16 with stand-in tables; `staff_remove_partner_photo` removed 1 → 2 → 3 photos (order kept, draft fields kept, `photos` key dropped at the end), history + `photo-removed` rows, new kind kept with the earlier ones | ✅ |
+| 4 | `npm run qa` | ✅ CI on `ba47b5f` (original session could not run it locally); see row 5 |
+| 5 | After merging `main` @ `029991e` (0041 → **0043**, D201 → **D206**; `exchange:export` regenerated) | ✅ `npm run test:db` ALL DB TESTS PASSED (**512**, 23 `E:`) · `npm run qa` exit 0: typecheck · lint · unit+integration **458/458** · build · `test:e2e` **233 passed** (3 skipped) · `test:e2e-auth` **122 passed** (incl. `partner-evidence.spec.ts`) · `test:e2e-modules` **74 passed** |
+| 6 | After merging `main` @ `f3ceade` (#80 0040 · #83 0041 · #84 0042 landed; `exchange:export` regenerated) | ✅ `npm run test:db` ALL DB TESTS PASSED (**565**: 23 `E:` + 0042's `AC:`/`EM:`; 0042's `booking-auto-paid` notice still accepted after 0043 rewrites the kind check) · `npm run qa` exit 0: typecheck · lint · unit+integration **490/490** · build · `test:e2e` **233 passed** (3 skipped) · `test:e2e-auth` **128 passed** · `test:e2e-modules` **74 passed** |
+
 ## Auto-confirm (SePay) + booking e-mails (Resend) — D205, migration 0042 (2026-12-04, branch `claude/payments-notify`, merged with `main` @ `ad542d3`)
 
 | # | Check | Result |
