@@ -1,0 +1,54 @@
+{
+  "batchId": "CC-SHOP-005",
+  "experience": "shopping",
+  "kind": "venues",
+  "agent": "claude-code",
+  "researchedOn": "2026-12-04",
+  "method": "SHOP-02 gap items (fish sauce, lotus tea, Đông Hồ prints). Searched Mytour's full blog sitemap (tea, fish-sauce, regional-specialty and souvenir guides), mia.vn, Foody and Toplist; pages read in full. Imported only shops whose page names the shop, an HCMC address AND the product. Fish sauce: Đặc Sản Ba Miền VOVE (Mytour, updated 15/11/2026) and Nước mắm Phú Quốc Thịnh Phát's HCMC outlet (mia.vn, 05/06/2025 — the search-engine summary attributed this address to Ông Kỳ; the page itself gives it under Thịnh Phát). Lotus tea: no HCMC shop page found (Mytour tea-brand pages give no HCMC address; Foody results are drinks, not tea to take home; a yellowpages listing for Trà Việt, 19 Hải Triều, is a directory entry on a host not reachable here). Đông Hồ prints: no HCMC shop found (Toplist covers Hà Nội only). No prices, hours or photos imported. Pin upgrades: Nominatim/OSM checked for all 27 street-level Shopping stores — no mapped POI or house number for any (Overpass unavailable: overpass-api.de resets, overpass.kumi.systems database offline), so none upgraded.",
+  "venues": [
+    {
+      "name": "Đặc Sản Ba Miền VOVE",
+      "address": "571/3H Cách Mạng Tháng Tám",
+      "district": "Quận 10",
+      "venueType": "speciality food",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/tong-hop-10-dia-chi-mua-dac-san-da-nang-chat-luong-tai-tphcm.html"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "speciality-food"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "nuoc-mam",
+          "evidence": "Mytour: “VOVE - Địa chỉ lớn bán đa dạng đặc sản từ nhiều tỉnh thành trên cả nước… mua quà… từ hải sản, nước mắm, đến các loại khô” — Địa chỉ: 571/3H Cách Mạng Tháng Tám, phường 15, quận 10.",
+          "url": "https://mytour.vn/vi/blog/bai-viet/tong-hop-10-dia-chi-mua-dac-san-da-nang-chat-luong-tai-tphcm.html"
+        }
+      ],
+      "note": "Alley address (571/3H); pin at most street-level."
+    },
+    {
+      "name": "Nước Mắm Phú Quốc Thịnh Phát (cơ sở TP.HCM)",
+      "address": "109D/40E2 Lạc Long Quân",
+      "district": "Quận 11",
+      "venueType": "speciality food",
+      "sources": [
+        "https://mia.vn/cam-nang-du-lich/kinh-nghiem-chon-mua-nuoc-mam-phu-quoc-lam-qua-chinh-hang-khong-lo-chat-chem-251"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "speciality-food"
+        ]
+      },
+      "offerings": [
+        {
+          "item": "nuoc-mam",
+          "evidence": "mia.vn (05/06/2025): “Nước mắm Phú Quốc Thịnh Phát… Cơ sở TP.HCM: 109D/40E2 Lạc Long Quân, Phường 3, Quận 11” (Phú Quốc fish sauce, 40–43 độ đạm).",
+          "url": "https://mia.vn/cam-nang-du-lich/kinh-nghiem-chon-mua-nuoc-mam-phu-quoc-lam-qua-chinh-hang-khong-lo-chat-chem-251"
+        }
+      ],
+      "note": "The brand's HCMC outlet (cơ sở) in an alley off Lạc Long Quân; pin at most street-level."
+    }
+  ]
+}

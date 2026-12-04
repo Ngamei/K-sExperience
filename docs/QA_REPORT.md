@@ -19,6 +19,15 @@ PR #70 (two Pasteur taprooms), last local run before its merge (`main` @ `1cf087
 
 **Known issue (not fixed here):** 16 Food venues show an area or pre-2025 district name instead of a ward (9 × "Thảo Điền", "Quận 7", "Quận 8", "Bình Tân", 2 × "Gò Vấp", 2 × "Tân Bình") — set by their batches, not by a missing geocode.
 
+## SHOP-02 CC-SHOP-005: fish sauce + pin audit (2026-12-04, branch `claude/shopping-cc-shop-005`)
+
+| Check | Result |
+| --- | --- |
+| `npm run db:pull` | 128 Food venues' wards pulled from the live database (repo had "TP. Hồ Chí Minh"); 0 dishes / links |
+| `npm run intake -- research-exchange/inbox/CC-SHOP-005.json` | dry run 2/2 accepted (street pins in Phường Hòa Hưng and Phường Hòa Bình, matching the stated districts); apply: 2 venues, 2 offerings → shopping 11 items, 40 establishments, 44 offerings |
+| OSM exact-pin audit (27 street-level stores) | 0 upgradable: no mapped POI or house number (Overpass unavailable; Nominatim lookups) |
+| `npm run qa` | exit 0 — 457 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 118 ✓ · e2e-modules 74 ✓ |
+
 ## Book now (instant + holds) — D197, migration 0039 (2026-12-03, branch `claude/booking-instant`, up to date with `main` @ `b273113`)
 
 | # | Check | Result |

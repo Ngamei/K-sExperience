@@ -41362,9 +41362,9 @@
       "coordinatePrecision": "exact",
       "googleMapsUrl": "https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8",
       "closure": {
+        "source": "Google Maps listing shows \"Temporarily closed\" (https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8); checked 2026-11-29",
         "status": "temporarily-closed",
-        "reportedOn": "2026-11-29",
-        "source": "Google Maps listing shows \"Temporarily closed\" (https://maps.app.goo.gl/dT2dT2D4gbTx68Vv8); checked 2026-11-29"
+        "reportedOn": "2026-11-29"
       },
       "venueType": "restaurant",
       "deliveryLinks": [],

@@ -3,7 +3,7 @@
     "experienceId": "shopping",
     "note": "shopping pilot: catalogue items from published references (seed, not yet reviewed); venues and offerings from desk research — every offering cites a published source; status source-listed. Built by scripts/build-experience-research.ts.",
     "dataset": "seed",
-    "generatedAt": "2026-12-03"
+    "generatedAt": "2026-12-04"
   },
   "items": [
     {
@@ -1734,6 +1734,78 @@
           "speciality-food"
         ]
       }
+    },
+    {
+      "id": "dac-san-ba-mien-vove-571-3h-cach-mang-thang-tam",
+      "name": "Đặc Sản Ba Miền VOVE",
+      "isSample": false,
+      "address": "571/3H Cách Mạng Tháng Tám",
+      "neighbourhood": "Phường Hòa Hưng",
+      "coordinates": [
+        106.668236,
+        10.784985
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%C4%90%E1%BA%B7c%20S%E1%BA%A3n%20Ba%20Mi%E1%BB%81n%20VOVE%2C%20571%2F3H%20C%C3%A1ch%20M%E1%BA%A1ng%20Th%C3%A1ng%20T%C3%A1m%2C%20Qu%E1%BA%ADn%2010%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "speciality food",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mytour.vn",
+          "url": "https://mytour.vn/vi/blog/bai-viet/tong-hop-10-dia-chi-mua-dac-san-da-nang-chat-luong-tai-tphcm.html",
+          "accessed": "2026-12-04"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "lastVerified": "2026-12-04",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "speciality-food"
+        ]
+      }
+    },
+    {
+      "id": "nuoc-mam-phu-quoc-thinh-phat-co-so-tp-hcm-109d-40e2-lac-long-quan",
+      "name": "Nước Mắm Phú Quốc Thịnh Phát (cơ sở TP.HCM)",
+      "isSample": false,
+      "address": "109D/40E2 Lạc Long Quân",
+      "neighbourhood": "Phường Hòa Bình",
+      "coordinates": [
+        106.646132,
+        10.772238
+      ],
+      "coordinatePrecision": "street",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=N%C6%B0%E1%BB%9Bc%20M%E1%BA%AFm%20Ph%C3%BA%20Qu%E1%BB%91c%20Th%E1%BB%8Bnh%20Ph%C3%A1t%2C%20109D%2F40E2%20L%E1%BA%A1c%20Long%20Qu%C3%A2n%2C%20Qu%E1%BA%ADn%2011%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh",
+      "venueType": "speciality food",
+      "deliveryLinks": [],
+      "sources": [
+        {
+          "title": "mia.vn",
+          "url": "https://mia.vn/cam-nang-du-lich/kinh-nghiem-chon-mua-nuoc-mam-phu-quoc-lam-qua-chinh-hang-khong-lo-chat-chem-251",
+          "accessed": "2026-12-04"
+        },
+        {
+          "title": "OpenStreetMap / Nominatim (coordinates)",
+          "url": "https://www.openstreetmap.org/",
+          "accessed": "2026-12-04"
+        }
+      ],
+      "lastVerified": "2026-12-04",
+      "experiences": [
+        "shopping"
+      ],
+      "attributes": {
+        "storeTypes": [
+          "speciality-food"
+        ]
+      }
     }
   ],
   "offerings": [
@@ -2240,6 +2312,30 @@
         "url": "https://mytour.vn/vi/blog/bai-viet/top-10-cua-hang-ban-socola-den-chat-luong-tai-tp-ho-chi-minh-mytourvn.html"
       },
       "lastVerified": "2026-12-03"
+    },
+    {
+      "itemId": "nuoc-mam",
+      "establishmentId": "dac-san-ba-mien-vove-571-3h-cach-mang-thang-tam",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "Mytour: “VOVE - Địa chỉ lớn bán đa dạng đặc sản từ nhiều tỉnh thành trên cả nước… mua quà… từ hải sản, nước mắm, đến các loại khô” — Địa chỉ: 571/3H Cách Mạng Tháng Tám, phường 15, quận 10.",
+        "url": "https://mytour.vn/vi/blog/bai-viet/tong-hop-10-dia-chi-mua-dac-san-da-nang-chat-luong-tai-tphcm.html"
+      },
+      "lastVerified": "2026-12-04"
+    },
+    {
+      "itemId": "nuoc-mam",
+      "establishmentId": "nuoc-mam-phu-quoc-thinh-phat-co-so-tp-hcm-109d-40e2-lac-long-quan",
+      "status": "source-listed",
+      "isSample": false,
+      "menuEvidence": {
+        "type": "published-source",
+        "note": "mia.vn (05/06/2025): “Nước mắm Phú Quốc Thịnh Phát… Cơ sở TP.HCM: 109D/40E2 Lạc Long Quân, Phường 3, Quận 11” (Phú Quốc fish sauce, 40–43 độ đạm).",
+        "url": "https://mia.vn/cam-nang-du-lich/kinh-nghiem-chon-mua-nuoc-mam-phu-quoc-lam-qua-chinh-hang-khong-lo-chat-chem-251"
+      },
+      "lastVerified": "2026-12-04"
     }
   ]
 }

@@ -278,5 +278,19 @@
     "precision": "exact",
     "ward": "Phường Bến Thành",
     "displayName": "Cà Phê Maison Marou French, 167-169, Calmette, Khu phố 15, Phường Bến Thành, Thành phố Hồ Chí Minh, 71009, Việt Nam"
+  },
+  "Đặc Sản Ba Miền VOVE|571/3H Cách Mạng Tháng Tám|Quận 10": {
+    "lon": 106.668236,
+    "lat": 10.784985,
+    "precision": "street",
+    "ward": "Phường Hòa Hưng",
+    "displayName": "Cách Mạng Tháng Tám, Khu phố 12, Phường Hòa Hưng, Thành phố Hồ Chí Minh, 72523, Việt Nam"
+  },
+  "Nước Mắm Phú Quốc Thịnh Phát (cơ sở TP.HCM)|109D/40E2 Lạc Long Quân|Quận 11": {
+    "lon": 106.646132,
+    "lat": 10.772238,
+    "precision": "street",
+    "ward": "Phường Hòa Bình",
+    "displayName": "Lạc Long Quân, Khu phố 4, Phường Hòa Bình, Thành phố Hồ Chí Minh, 72623, Việt Nam"
   }
 }

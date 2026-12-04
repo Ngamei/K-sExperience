@@ -1,6 +1,6 @@
 # Neighbourhood coverage audit
 
-Generated 2026-12-03 by `npm run data:neighbourhoods` from the canonical data. Do not edit by hand.
+Generated 2026-12-04 by `npm run data:neighbourhoods` from the canonical data. Do not edit by hand.
 
 **Method.** An establishment belongs to a neighbourhood only if its coordinates fall inside the neighbourhood's **provisional** search polygon (`data/neighbourhoods/neighbourhoods.json`), never because of a district name. *Exact* = mapped POI/house number; *approx* = street-level pin (house number not located — may sit elsewhere on the street, so membership near an edge is uncertain). Real records only (no samples, no candidates). Targets are the PO's Phase 1 proposals; gaps compare against **all** in-area records, the exact count is the conservative figure.
 
@@ -51,7 +51,7 @@ Generated 2026-12-03 by `npm run data:neighbourhoods` from the canonical data. D
 
 ## Outside all 12 areas and overlaps
 
-- Establishment records (experience × venue) inside at least one area: **405 / 1157**; outside all areas: 752 (kept — nothing outside the priority areas is removed).
+- Establishment records (experience × venue) inside at least one area: **405 / 1159**; outside all areas: 754 (kept — nothing outside the priority areas is removed).
 - Overlap: Thảo Điền ∩ An Phú – An Khánh: 28 records (provisional polygons touch; resolve when boundaries are reviewed).
 - Overlap: Quận 1 – Trung tâm ∩ Hồ Con Rùa – Quận 3: 3 records (provisional polygons touch; resolve when boundaries are reviewed).
 - Overlap: Quận 1 – Trung tâm ∩ Ba Son – Golden River: 1 records (provisional polygons touch; resolve when boundaries are reviewed).

@@ -2303,6 +2303,36 @@
         "report": "research-exchange/reports/CC-FOOD-020.md"
       },
       "updatedAt": "2026-12-03"
+    },
+    {
+      "batchId": "CC-SHOP-005",
+      "experience": "shopping",
+      "kind": "venues",
+      "scope": "SHOP-02 gap items: fish sauce (VOVE Quận 10, Thịnh Phát Quận 11); lotus tea and Đông Hồ prints searched, none found",
+      "claims": {
+        "items": [
+          "nuoc-mam"
+        ],
+        "districts": [
+          "Quận 10",
+          "Quận 11"
+        ]
+      },
+      "assignedTo": "claude-code",
+      "status": "imported",
+      "sources": [
+        "https://mytour.vn/vi/blog/bai-viet/tong-hop-10-dia-chi-mua-dac-san-da-nang-chat-luong-tai-tphcm.html",
+        "https://mia.vn/cam-nang-du-lich/kinh-nghiem-chon-mua-nuoc-mam-phu-quoc-lam-qua-chinh-hang-khong-lo-chat-chem-251"
+      ],
+      "importStatus": "imported 2026-12-04 (2 venues)",
+      "validation": {
+        "at": "2026-12-04",
+        "accepted": 2,
+        "rejected": 0,
+        "warnings": 1,
+        "report": "research-exchange/reports/CC-SHOP-005.md"
+      },
+      "updatedAt": "2026-12-04"
     }
   ]
 }
