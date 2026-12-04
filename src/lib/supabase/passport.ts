@@ -54,9 +54,9 @@ export async function syncPassportDiff(sb: SupabaseClient, userId: string, prev:
   if (dn.upserts.length) fail("note", (await sb.from("tasting_notes").upsert(dn.upserts, { onConflict: NOTE_PK })).error);
 }
 
-export interface Profile { user_id: string; display_name: string | null; avatar_url: string | null; locale: "en" | "vi"; share_passport: boolean; created_at: string }
+export interface Profile { user_id: string; display_name: string | null; avatar_url: string | null; locale: "en" | "vi"; share_passport: boolean; /** D205 booking e-mails (default on) */ email_notifications?: boolean; created_at: string }
 export async function loadProfile(sb: SupabaseClient, userId: string): Promise<Profile | null> {
-  const { data, error } = await sb.from("user_profiles").select("user_id,display_name,avatar_url,locale,share_passport,created_at").eq("user_id", userId).maybeSingle();
+  const { data, error } = await sb.from("user_profiles").select("user_id,display_name,avatar_url,locale,share_passport,email_notifications,created_at").eq("user_id", userId).maybeSingle();
   fail("profile", error);
   return data as Profile | null;
 }

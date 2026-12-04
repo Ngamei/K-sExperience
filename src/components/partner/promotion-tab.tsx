@@ -4,7 +4,8 @@
  * credited by K's staff), history, one campaign per business (pay per booking ★ default / per tap, placements, area,
  * daily cap, what to promote), 7-day stats, the weekly-slot grid, and the trust rules. Everything is closed until the
  * PO sets prices / K's bank account in Admin; a sample (test) business can try it all but is never shown as an ad.
- * The 0036 functions are the security boundary; this screen only explains and asks.
+ * D204: ready-made campaign presets (src/lib/promotion/presets.ts) above the full form ("Tự chọn"); estimates use only
+ * the staff-set prices. The 0036 functions are the security boundary; this screen only explains and asks.
  */
 import { useMemo, useState, type ReactNode } from "react";
 import { useSearchParams } from "next/navigation";
@@ -23,6 +24,11 @@ import {
   unitPrice, vnd, weeklyGrid, type Campaign, type CampaignInput, type PayModel, type PromotionSettings,
 } from "@/lib/promotion/api";
 import type { Placement } from "@/lib/promotion/sponsored";
+import {
+  defaultDailyCap, matchPreset, nextOpenWeek, weeklyEstimate, presetBlock, presetCampaign, presetEstimate, presetOffer, presetSpec, PRESET_IDS, PRESETS,
+  type PresetContext, type PresetId, type ReadyPresetId,
+} from "@/lib/promotion/presets";
+import { bookingFacts, myFirstVisitOffer } from "@/lib/booking/api";
 import { card, field, label, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
 import { BranchTabs } from "./partner-bookings";
 import { editorBusinessType } from "@/lib/partner/business-type";
@@ -75,7 +81,7 @@ function Promotion({ id, userId }: { id: string; userId: string }) {
               <History id={id} />
             </div>
             <div className="space-y-5">
-              <CampaignCard id={id} st={st} area={listing.data.neighbourhood} />
+              <CampaignCard id={id} st={st} area={listing.data.neighbourhood} exp={mine.experiences[0] ?? "food"} />
               <WeeklyGrid id={id} st={st} area={listing.data.neighbourhood} exp={mine.experiences[0] ?? "food"} />
             </div>
           </div>
@@ -202,24 +208,39 @@ function History({ id }: { id: string }) {
   );
 }
 
-function CampaignCard({ id, st, area }: { id: string; st: PromotionSettings; area: string }) {
+function CampaignCard({ id, st, area, exp }: { id: string; st: PromotionSettings; area: string; exp: string }) {
   const sb = getSupabase()!;
   const camp = useQuery({ queryKey: ["promo-campaign", id], queryFn: () => campaigns(sb, id) });
   const pub = useQuery({ queryKey: ["partner-pub", id], queryFn: () => getPublication(sb, id) });
-  if (camp.isLoading || pub.isLoading) return <section className={card}><p className="text-sm text-muted">…</p></section>;
-  const offers = [...new Set((pub.data?.content.offers ?? []).map((o) => o.title).filter(Boolean))];
-  return <CampaignForm key={camp.data?.[0]?.updated_at ?? "new"} id={id} st={st} area={area} c={camp.data?.[0] ?? null} offers={offers} />;
+  // D204: the class the live first-visit offer is on (title), for the "Khách mới" preset. Missing data → no offer, never an error.
+  const fv = useQuery({ queryKey: ["promo-first-visit", id], queryFn: () => myFirstVisitOffer(sb, id).catch(() => null), retry: false });
+  const facts = useQuery({ queryKey: ["promo-booking-offers", id], queryFn: () => bookingFacts(sb, id).catch(() => null), retry: false, enabled: Boolean(fv.data?.active && fv.data.live) });
+  const bal = useQuery({ queryKey: ["promo-balance", id], queryFn: () => balance(sb, id) });
+  if (camp.isLoading || pub.isLoading || fv.isLoading || (facts.isLoading && facts.fetchStatus !== "idle")) return <section className={card}><p className="text-sm text-muted">…</p></section>;
+  const published = (pub.data?.content.offers ?? []).filter((o) => o.title);
+  const offers = [...new Set(published.map((o) => o.title))];
+  const fvTitle = fv.data?.active && fv.data.live ? facts.data?.offers.find((o) => o.offer_key === fv.data!.offer_key)?.title ?? null : null;
+  const ctx: PresetContext = { offers: published.map((o) => ({ title: o.title, kind: (o as { kind?: string }).kind })), firstVisitTitle: fvTitle };
+  return <CampaignForm key={camp.data?.[0]?.updated_at ?? "new"} id={id} st={st} area={area} c={camp.data?.[0] ?? null} offers={offers} ctx={ctx} bal={bal.data ?? null} exp={exp} />;
 }
 
-function CampaignForm({ id, st, area, c, offers }: { id: string; st: PromotionSettings; area: string; c: Campaign | null; offers: string[] }) {
+function CampaignForm({ id, st, area, c, offers, ctx, bal, exp }: { id: string; st: PromotionSettings; area: string; c: Campaign | null; offers: string[]; ctx: PresetContext; bal: number | null; exp: string }) {
   const p = usePromotionStrings();
   const sb = getSupabase()!;
   const qc = useQueryClient();
-  const [v, setV] = useState<CampaignInput>(() => ({
-    pay_model: c?.pay_model ?? "per_booking", placements: c?.placements ?? ["nearby", "category_list"], radius_km: c?.radius_km ?? 3,
-    daily_cap: c?.daily_cap ?? 0, offer_key: c?.offer_key ?? null,
-  }));
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  // D204: a saved campaign opens on the preset it matches (else Custom); a new one on the first preset that can start.
+  const [preset, setPreset] = useState<PresetId>(() => c ? matchPreset(c, ctx) : PRESETS.find((x) => !presetBlock(x.id, st, ctx))?.id ?? "custom");
+  const [v, setV] = useState<CampaignInput>(() => c
+    ? { pay_model: c.pay_model, placements: c.placements, radius_km: c.radius_km, daily_cap: c.daily_cap, offer_key: c.offer_key }
+    : preset !== "custom" && preset !== "weekly_pick" ? presetCampaign(preset, ctx, defaultDailyCap(st, presetSpec(preset).pay_model) ?? 0)
+    : { pay_model: "per_booking", placements: ["nearby", "category_list"], radius_km: 3, daily_cap: 0, offer_key: null });
+  const pick = (id2: PresetId) => {
+    setMsg(null); setPreset(id2);
+    if (id2 === "custom" || id2 === "weekly_pick") return;
+    const m = presetSpec(id2).pay_model;
+    setV((x) => presetCampaign(id2, ctx, x.pay_model === m && x.daily_cap > 0 ? x.daily_cap : defaultDailyCap(st, m) ?? 0));
+  };
   const sts = useQuery({ queryKey: ["promo-stats", id], queryFn: () => stats(sb, id) });
   const refresh = () => Promise.all(["promo-campaign", "promo-stats"].map((k) => qc.invalidateQueries({ queryKey: [k, id] })));
   const run = async (fn: () => Promise<void>, ok?: string) => {
@@ -253,6 +274,31 @@ function CampaignForm({ id, st, area, c, offers }: { id: string; st: PromotionSe
         )}
       </div>
       {c && status !== "active" && c.stop_reason && <p className="text-xs text-muted" data-testid="promo-stop-reason">{p.stopReasons[c.stop_reason]}{c.stop_reason !== "owner" ? ` · ${p.staffResume}` : ""}{c.stop_note ? ` · ${c.stop_note}` : ""}</p>}
+      <div>
+        <p className={label}>{p.presets}</p>
+        <p className="mb-2 text-xs text-muted">{p.presetsBody}</p>
+        <div className="grid gap-2 sm:grid-cols-2" role="radiogroup" aria-label={p.presets} data-testid="promo-presets">
+          {PRESET_IDS.map((pid) => {
+            const block = pid === "custom" ? null : presetBlock(pid, st, ctx);
+            const on = preset === pid;
+            const m = pid === "custom" || pid === "weekly_pick" ? null : presetSpec(pid).pay_model;
+            const unit = m ? unitPrice(st, m) : null;
+            const weekly = pid === "weekly_pick";
+            return (
+              <button key={pid} type="button" role="radio" aria-checked={on} disabled={Boolean(block)} onClick={() => pick(pid)} data-testid={`promo-preset-${pid}`} data-blocked={block ?? ""}
+                className={`rounded-xl border p-3 text-left text-sm leading-snug disabled:opacity-60 ${on ? "border-2 border-forest bg-[#F6FBF9]" : "border-line bg-white"}`}>
+                <strong>{p.presetNames[pid]}</strong>{c && pid === matchPreset(c, ctx) ? <span className="text-forest"> · {p.presetCurrent}</span> : null}<br />
+                <span className="text-muted">{fillP(p.presetWhy[pid], { area, n: st.max_weekly_slots_per_area })}</span>
+                {weekly && <span className="mt-1 block text-xs font-medium">{p.presetPays.weekly} · {st.weekly_slot_price ? fillP(p.presetUnitWeek, { price: vnd(st.weekly_slot_price) }) : p.priceNotSet}</span>}
+                {m && <span className="mt-1 block text-xs font-medium">{p.presetPays[m]} · {unit ? fillP(m === "per_tap" ? p.presetUnitTap : p.presetUnit, { price: vnd(unit) }) : p.priceNotSet}</span>}
+                {block === "price_not_set" && <span className="mt-1 block text-xs text-[#8a3f26]">{p.presetNoPrice}</span>}
+                {block === "needs_trial" && <span className="mt-1 block text-xs text-[#8a3f26]">{p.presetNeedsTrial}</span>}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+      {preset === "weekly_pick" ? <WeeklyPresetSummary id={id} st={st} exp={exp} bal={bal} /> : preset !== "custom" ? <PresetSummary id={preset} st={st} area={area} ctx={ctx} v={v} setV={setV} bal={bal} /> : <>
       <div>
         <p className={label}>{p.payBy}</p>
         <div className="grid gap-2 sm:grid-cols-2" role="radiogroup" aria-label={p.payBy}>
@@ -291,7 +337,10 @@ function CampaignForm({ id, st, area, c, offers }: { id: string; st: PromotionSe
           ))}
         </div>
       </div>
-      <Button onClick={() => run(() => saveCampaign(sb, id, v), p.saved)} data-testid="promo-save">{c ? p.save : p.start}</Button>
+      </>}
+      {preset !== "weekly_pick" && <Button onClick={() => run(() => saveCampaign(sb, id, v), p.saved)} data-testid="promo-save" data-preset={preset}>
+        {preset === "custom" ? (c ? p.save : p.start) : (c ? p.presetSave : p.presetStart)}
+      </Button>}
       <Msg m={msg} />
       <div className="grid grid-cols-2 gap-3 border-t border-line/70 pt-3 sm:grid-cols-4" data-testid="promo-stats">
         {([["views", p.views], ["taps", p.taps], ["bookings", p.bookings]] as const).map(([k, l]) => (
@@ -301,6 +350,68 @@ function CampaignForm({ id, st, area, c, offers }: { id: string; st: PromotionSe
       </div>
       <p className="text-[11px] text-muted">{p.stats} · {p.statsNote}</p>
     </section>
+  );
+}
+
+/** D204: what a ready-made campaign does, its price (staff-set only), and the daily maximum — the one field the owner sets. */
+function PresetSummary({ id, st, area, ctx, v, setV, bal }: { id: ReadyPresetId; st: PromotionSettings; area: string; ctx: PresetContext; v: CampaignInput; setV: (f: (x: CampaignInput) => CampaignInput) => void; bal: number | null }) {
+  const p = usePromotionStrings();
+  const spec = presetSpec(id);
+  const offer = presetOffer(spec, ctx);
+  const def = defaultDailyCap(st, spec.pay_model);
+  const est = presetEstimate(st, spec.pay_model, v.daily_cap || null, bal);
+  return (
+    <div className="space-y-3 rounded-xl border border-line bg-white p-3 text-sm" data-testid="promo-preset-summary" data-preset={id}>
+      <p data-testid="promo-preset-offer">{fillP(p.presetPromotes, { offer: offer ?? p.wholeVenue })}</p>
+      <p className="text-muted">{fillP(p.presetShows, { where: spec.placements.map((x) => p.placements[x]).join(" + "), area, km: spec.radius_km })}</p>
+      <div>
+        <label className={label} htmlFor="promo-preset-cap">{p.dailyCap}</label>
+        <input id="promo-preset-cap" className={field} inputMode="numeric" value={v.daily_cap || ""} data-testid="promo-cap"
+          onChange={(e) => { const n = Number(e.target.value.replace(/\D/g, "")); setV((x) => ({ ...x, daily_cap: n })); }} />
+        <p className="mt-1 text-[11px] text-muted" data-testid="promo-cap-hint">{def != null ? fillP(p.presetCapDefault, { cap: vnd(def) }) : p.presetCapChoose}</p>
+      </div>
+      {est ? (
+        <div className="rounded-lg bg-[#F6FBF9] p-2 text-xs" data-testid="promo-preset-estimate" data-unit={est.unit} data-per-day={est.perDay ?? ""} data-from-balance={est.fromBalance ?? ""}>
+          <p className="font-medium">{p.presetPays[spec.pay_model]} · {fillP(spec.pay_model === "per_tap" ? p.presetUnitTap : p.presetUnit, { price: vnd(est.unit) })}</p>
+          {est.perDay != null && <p>{fillP(p.presetPerDay, { n: est.perDay })}</p>}
+          {est.fromBalance != null && <p>{fillP(p.presetFromBalance, { n: est.fromBalance })}</p>}
+        </div>
+      ) : <p className="text-xs text-[#8a3f26]" data-testid="promo-preset-no-price">{p.presetNoPrice}</p>}
+    </div>
+  );
+}
+
+/** D204 "Gợi ý tuần này": buy the next open week (0036 buy_weekly_slot) at the staff price; the grid below shows all 4. */
+function WeeklyPresetSummary({ id, st, exp, bal }: { id: string; st: PromotionSettings; exp: string; bal: number | null }) {
+  const p = usePromotionStrings();
+  const sb = getSupabase()!;
+  const qc = useQueryClient();
+  const grid = useQuery({ queryKey: ["promo-weekly", id, exp], queryFn: () => weeklyGrid(sb, id, exp) });
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const est = weeklyEstimate(st, bal);
+  const next = nextOpenWeek(grid.data);
+  const buy = async (week: string) => {
+    setMsg(null);
+    try {
+      await buyWeeklySlot(sb, id, exp, week);
+      setMsg({ ok: true, text: p.saved });
+      await Promise.all(["promo-weekly", "promo-balance", "promo-ledger", "promo-stats"].map((k) => qc.invalidateQueries({ queryKey: [k, id] })));
+    } catch (e) { setMsg({ ok: false, text: errText(p, e) }); }
+  };
+  return (
+    <div className="space-y-3 rounded-xl border border-line bg-white p-3 text-sm" data-testid="promo-preset-summary" data-preset="weekly_pick">
+      {est ? (
+        <div className="rounded-lg bg-[#F6FBF9] p-2 text-xs" data-testid="promo-preset-estimate" data-unit={est.unit} data-from-balance={est.fromBalance ?? ""}>
+          <p className="font-medium">{p.presetPays.weekly} · {fillP(p.presetUnitWeek, { price: vnd(est.unit) })}</p>
+          {est.fromBalance != null && <p>{fillP(p.presetWeekFromBalance, { n: est.fromBalance })}</p>}
+        </div>
+      ) : <p className="text-xs text-[#8a3f26]" data-testid="promo-preset-no-price">{p.presetNoPrice}</p>}
+      <p className="text-xs text-muted">{p.presetWeekNote}</p>
+      {grid.isLoading ? <p className="text-muted">…</p> : next
+        ? <Button onClick={() => buy(next.week_start)} disabled={!est} data-testid="promo-preset-week-buy" data-week={next.week_start}>{fillP(p.presetWeekBuy, { from: dm(next.week_start), to: dm(addDays(next.week_start, 6)) })}</Button>
+        : <p className="text-xs text-muted" data-testid="promo-preset-week-none">{p.presetWeekNone}</p>}
+      <Msg m={msg} />
+    </div>
   );
 }
 

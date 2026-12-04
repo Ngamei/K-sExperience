@@ -37,8 +37,8 @@ RESTAURANTS.push({ id: SAMPLE_BOUTIQUE_ID, name: "[SAMPLE] Cửa hàng thử ngh
 const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64");
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
-const PROMO_DEFAULTS = () => ({ enabled: false, price_per_booking: null, price_per_tap: null, weekly_slot_price: null, max_weekly_slots_per_area: 2, topup_amounts: [], bank_bin: null, bank_account_no: null, bank_account_name: null, updated_at: new Date().toISOString() });
-const reset = () => { db = { promo: { settings: PROMO_DEFAULTS(), ledger: [], topups: [], campaigns: [], slots: [], events: [] }, booking: { settings: {}, rows: [], payout: {}, firstVisit: {} }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
+const PROMO_DEFAULTS = () => ({ enabled: false, price_per_booking: null, price_per_tap: null, weekly_slot_price: null, max_weekly_slots_per_area: 2, default_daily_cap: null, topup_amounts: [], bank_bin: null, bank_account_no: null, bank_account_name: null, updated_at: new Date().toISOString() });
+const reset = () => { db = { promo: { settings: PROMO_DEFAULTS(), ledger: [], topups: [], campaigns: [], slots: [], events: [] }, booking: { settings: {}, rows: [], payout: {}, firstVisit: {}, admin: { max_first_visit_discount_pct: 90 }, auto: {}, events: [] }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
 reset();
 
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
@@ -93,7 +93,7 @@ createServer(async (req, res) => {
     if (db.users.some((u) => u.email === email)) return send(res, 422, { code: 422, error_code: "user_already_exists", msg: "User already registered" });
     const u = { id: randomUUID(), email, password, meta: data ?? {}, created_at: new Date().toISOString() };
     db.users.push(u);
-    db.tables.user_profiles.push({ user_id: u.id, display_name: data?.display_name || email.split("@")[0], avatar_url: null, locale: "en", share_passport: false, created_at: u.created_at });
+    db.tables.user_profiles.push({ user_id: u.id, display_name: data?.display_name || email.split("@")[0], avatar_url: null, locale: "en", share_passport: false, email_notifications: true, created_at: u.created_at });
     return send(res, 200, session(u));
   }
   if (p === "/auth/v1/token" && req.method === "POST") {
@@ -129,7 +129,7 @@ createServer(async (req, res) => {
     if (!u) {
       u = { id: randomUUID(), phone: key, password: null, meta: {}, created_at: new Date().toISOString() };
       db.users.push(u);
-      db.tables.user_profiles.push({ user_id: u.id, display_name: null, avatar_url: null, locale: "en", share_passport: false, created_at: u.created_at });
+      db.tables.user_profiles.push({ user_id: u.id, display_name: null, avatar_url: null, locale: "en", share_passport: false, email_notifications: true, created_at: u.created_at });
     }
     delete db.otp[key];
     return send(res, 200, session(u));
@@ -169,6 +169,48 @@ createServer(async (req, res) => {
     res.writeHead(200, { "content-type": "image/png", "access-control-allow-origin": "*" });
     return res.end(Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64"));
   }
+  // ---- 0043 (D206, PARTNER-06): private partner-evidence bucket — <dispute id>/<file>; the claimant adds/removes while
+  // the dispute is open or more evidence is asked (≤ 6 files); the claimant and staff list / open (signed link).
+  {
+    const EV = "partner-evidence";
+    const dispOf = (path) => db.partner.disputes.find((d) => d.id === String(path).split("/")[0]);
+    const writable = (sub, path) => { const d = dispOf(path); return Boolean(sub && d && d.claimant_id === sub && ["open", "more-evidence"].includes(d.status)); };
+    const readable = (sub, path) => { const d = dispOf(path); return Boolean(sub && (isStaff(sub) || (d && d.claimant_id === sub))); };
+    const files = (did) => Object.keys(db.objects).filter((k) => k.startsWith(`${EV}/${did}/`));
+    const rls = () => send(res, 403, { statusCode: "403", error: "Unauthorized", message: "new row violates row-level security policy" });
+    if (p.startsWith(`/storage/v1/object/${EV}/`) && req.method === "POST") {
+      const sub = subOf(req), path = decodeURIComponent(p.slice(`/storage/v1/object/${EV}/`.length));
+      const chunks = []; for await (const c of req) chunks.push(c);
+      if (!writable(sub, path) || path.split("/").length !== 2 || files(path.split("/")[0]).length >= 6) return rls();
+      db.objects[`${EV}/${path}`] = Buffer.concat(chunks);
+      return send(res, 200, { Key: `${EV}/${path}`, Id: randomUUID() });
+    }
+    if (p === `/storage/v1/object/list/${EV}` && req.method === "POST") {
+      const sub = subOf(req), body = await readBody(req), did = String(body.prefix ?? "").replace(/\/$/, "");
+      if (!readable(sub, `${did}/x`)) return send(res, 200, []);
+      return send(res, 200, files(did).map((k) => ({ name: k.split("/").pop(), id: randomUUID(), created_at: new Date().toISOString(), metadata: { size: db.objects[k].length } })));
+    }
+    if (p.startsWith(`/storage/v1/object/sign/${EV}/`) && req.method === "POST") {
+      const path = decodeURIComponent(p.slice(`/storage/v1/object/sign/${EV}/`.length));
+      if (!readable(subOf(req), path) || !db.objects[`${EV}/${path}`]) return send(res, 400, { statusCode: "404", error: "not_found", message: "Object not found" });
+      return send(res, 200, { signedURL: `/object/sign/${EV}/${path}?token=mock` });
+    }
+    if (p.startsWith(`/storage/v1/object/sign/${EV}/`) && req.method === "GET") {
+      res.writeHead(200, { "content-type": "image/png", "access-control-allow-origin": "*" });
+      return res.end(PNG);
+    }
+    if (p === `/storage/v1/object/${EV}` && req.method === "DELETE") {
+      const sub = subOf(req), body = await readBody(req), gone = [];
+      for (const path of body.prefixes ?? []) if ((writable(sub, path) || isStaff(sub)) && db.objects[`${EV}/${path}`]) { delete db.objects[`${EV}/${path}`]; gone.push({ name: path }); }
+      return send(res, 200, gone);
+    }
+  }
+  // D206 (PARTNER-15): staff (or the branch's team) delete a partner-media file.
+  if (p === "/storage/v1/object/partner-media" && req.method === "DELETE") {
+    const sub = subOf(req), body = await readBody(req), gone = [];
+    for (const path of body.prefixes ?? []) if (isStaff(sub) || db.partner.access.some((a) => a.establishment_id === path.split("/")[0] && a.user_id === sub && !a.revoked_at)) { delete db.objects[`partner-media/${path}`]; gone.push({ name: path }); }
+    return send(res, 200, gone);
+  }
   if (p === "/rest/v1/info_reports") { // emulates the 0017 RLS: anyone inserts a NEW report; reporter reads own; staff read + triage
     const sub = subOf(req), staff = isStaff(sub);
     if (req.method === "POST") {
@@ -205,12 +247,32 @@ createServer(async (req, res) => {
     return send(res, 200, { ok: true });
   }
   if (p === "/__bookings") return send(res, 200, db.booking);
+  // 0038/0041 (D204): staff settings — anyone reads; the first-visit discount cap is 90 % (PO).
+  if (p === "/rest/v1/booking_admin_settings" && req.method === "GET") {
+    const r = { max_first_visit_discount_pct: db.booking.admin.max_first_visit_discount_pct };
+    return (req.headers.accept ?? "").includes("vnd.pgrst.object") ? send(res, 200, r) : send(res, 200, [r]);
+  }
   // D199 test hook: the money "arrived" late — push a waiting booking's payment deadline into the past.
   if (p === "/__expire-payment") { const b = db.booking.rows.find((x) => x.code === url.searchParams.get("code")); if (b) b.pay_deadline = new Date(Date.now() - 60e3).toISOString(); return send(res, 200, { ok: Boolean(b) }); }
+  // D205 test hook: SePay calls payment-webhook for a transfer (emulates booking_auto_confirm, migration 0042).
+  if (p === "/__sepay") {
+    const q = Object.fromEntries(url.searchParams), B = db.booking, sha = (x) => createHash("sha256").update(x).digest("hex");
+    const est = Object.keys(B.auto).find((k) => B.auto[k].key_hash && B.auto[k].key_hash === sha(q.key ?? ""));
+    if (!est) return send(res, 401, { success: false, error: "bad_api_key" });
+    if (B.events.some((e) => e.est === est && e.ref === q.ref)) return send(res, 200, { success: true, outcome: "duplicate" });
+    const code = (q.code ?? "").toUpperCase().replace(/[^0-9A-Z]/g, ""), amount = Number(q.amount), b = B.rows.find((x) => x.establishment_id === est && x.code.replace("-", "") === code);
+    const outcome = !B.auto[est].enabled ? "disabled" : B.payout[est]?.account_no !== q.account ? "account_mismatch" : !b ? "no_booking"
+      : amount !== b.amount_due_vnd ? "amount_mismatch" : b.paid_at ? "already_paid" : !["held", "awaiting_payment"].includes(b.status) ? "refused:bad_transition" : "confirmed";
+    if (outcome === "confirmed") Object.assign(b, { status: "confirmed", paid_at: new Date().toISOString() });
+    B.events.push({ est, ref: q.ref, at: new Date().toISOString(), outcome, code: b?.code ?? null, amount });
+    return send(res, 200, { success: true, outcome });
+  }
   if (p.startsWith("/rest/v1/rpc/") && ["booking_offer_settings", "set_booking_settings", "request_booking", "my_bookings", "partner_bookings", "partner_booking_badges",
     "respond_booking", "accept_suggestion", "cancel_booking", "mark_attendance",
     // 0038 D199: prepaid bookings
-    "payout_account", "set_payout_account", "set_first_visit_offer", "my_first_visit_offer", "booking_payment", "booking_customer_paid", "mark_booking_paid"].includes(p.slice(13))) {
+    "payout_account", "set_payout_account", "set_first_visit_offer", "my_first_visit_offer", "booking_payment", "booking_customer_paid", "mark_booking_paid",
+    // 0042 D205: auto-confirm when the money arrives
+    "payment_autoconfirm_settings", "new_payment_webhook_key", "set_payment_autoconfirm"].includes(p.slice(13))) {
     const fn = p.slice(13), a = await readBody(req), sub = subOf(req), B = db.booking, P = db.partner;
     const staff = Boolean(sub && ["admin", "editor", "researcher", "reviewer"].includes(db.roles[sub]));
     const isPartner = (est) => P.access.some((x) => x.establishment_id === est && x.user_id === sub && !x.revoked_at);
@@ -285,6 +347,8 @@ createServer(async (req, res) => {
       if (!B.payout[a.est]) return refuse("no_payout_account");
       if (!(o.price_vnd > 0)) return refuse("price_unpublished");
       if (!(d.price_vnd >= 1000 && d.price_vnd < o.price_vnd)) return refuse("offer_not_below_price");
+      const cap = B.admin.max_first_visit_discount_pct;
+      if (cap != null && 100 - (d.price_vnd * 100) / o.price_vnd > cap) return refuse("discount_over_cap");
       if (!d.starts_on || !d.ends_on || d.ends_on < d.starts_on || d.ends_on < hcmcDate(now)) return refuse("bad_dates");
       B.firstVisit[a.est] = { offer_key: d.offer_key, price_vnd: d.price_vnd, spots_per_week: d.spots_per_week, starts_on: d.starts_on, ends_on: d.ends_on, active: true };
       return send(res, 204);
@@ -388,6 +452,25 @@ createServer(async (req, res) => {
       b.customer_paid_at ??= new Date().toISOString();
       return send(res, 204);
     }
+    if (fn === "payment_autoconfirm_settings") {
+      if (!isPartner(a.est) && !staff) return send(res, 403, { code: "42501", message: "not_partner" });
+      const x = B.auto[a.est], ev = B.events.filter((e) => e.est === a.est).at(-1);
+      return send(res, 200, { provider: "sepay", enabled: Boolean(x?.enabled), has_key: Boolean(x?.key_hash), key_hint: x?.key_hint ?? null, key_created_at: x?.key_created_at ?? null,
+        last_event: ev ? { at: ev.at, outcome: ev.outcome, code: ev.code, amount: ev.amount } : null });
+    }
+    if (fn === "new_payment_webhook_key") {
+      if (!isOwner(a.est)) return send(res, 403, { code: "42501", message: "not_owner" });
+      const k = "ks" + randomBytes(20).toString("hex");
+      B.auto[a.est] = { ...(B.auto[a.est] ?? { enabled: false }), key_hash: createHash("sha256").update(k).digest("hex"), key_hint: k.slice(-4), key_created_at: new Date().toISOString() };
+      return send(res, 200, k);
+    }
+    if (fn === "set_payment_autoconfirm") {
+      if (!isOwner(a.est)) return send(res, 403, { code: "42501", message: "not_owner" });
+      if (a.turn_on && !B.payout[a.est]) return refuse("no_payout_account");
+      if (a.turn_on && !B.auto[a.est]?.key_hash) return refuse("no_webhook_key");
+      B.auto[a.est] = { ...(B.auto[a.est] ?? {}), enabled: Boolean(a.turn_on) };
+      return send(res, 204);
+    }
     if (fn === "mark_booking_paid") {
       if (!b || !isPartner(b.establishment_id)) return refuse("not_found");
       if (b.amount_due_vnd == null) return refuse("nothing_to_pay");
@@ -409,6 +492,14 @@ createServer(async (req, res) => {
   }
   // ---- 0020 Partner Portal (D99). Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -------
   if (p === "/__partner") return send(res, 200, db.partner);
+  // Test hook (D206): a published page (optionally with photos) whose owner is this signed-up test user.
+  if (p === "/__partner-pub") {
+    const est = url.searchParams.get("est"), photos = (url.searchParams.get("photos") ?? "").split(",").filter(Boolean), u = db.users.find((x) => x.email === url.searchParams.get("owner"));
+    if (u && !db.partner.access.some((a) => a.establishment_id === est && a.user_id === u.id && !a.revoked_at)) db.partner.access.push({ id: randomUUID(), establishment_id: est, user_id: u.id, role: "owner", source: "invitation", created_at: new Date().toISOString(), revoked_at: null });
+    db.partner.pubs[est] = { establishment_id: est, content: photos.length ? { photos } : {}, published_at: new Date().toISOString(), hidden: false };
+    if (photos.length) db.partner.drafts[est] = { content: { photos }, updated_at: new Date().toISOString(), updated_by: u?.id ?? null };
+    return send(res, 200, { ok: true });
+  }
   // D101 test hook: another manager of the branch saves its one draft (simulates a concurrent edit).
   if (p === "/__other-draft") { const est = url.searchParams.get("est"); const P = db.partner; P.drafts[est] = { content: { ...(P.drafts[est]?.content ?? {}), phone: "028 0000 0000" }, updated_at: new Date(Date.now() + 1000).toISOString(), updated_by: "00000000-0000-0000-0000-0000000000ff" }; return send(res, 200, { ok: true }); }
   {
@@ -426,7 +517,7 @@ createServer(async (req, res) => {
     function one(list) { return (req.headers.accept ?? "").includes("vnd.pgrst.object") ? (list.length === 1 ? send(res, 200, list[0]) : list.length === 0 ? send(res, 200, null) : send(res, 406, { code: "PGRST116" })) : send(res, 200, list); }
     if (p.startsWith("/rest/v1/rpc/") && ["my_contact_status", "listing_has_owner", "request_partner_invitation", "set_partner_request_checks", "peek_partner_invitation", "accept_partner_invitation", "my_partner_listings", "publish_partner_page",
       "create_partner_invitation", "decline_partner_invitation_request", "staff_user_emails", "remove_partner_update", "set_partner_page_hidden", "open_partner_dispute", "decide_partner_dispute", "request_partner_transfer", "decide_partner_transfer", "revoke_partner_invitation", "cancel_partner_transfer", "add_partner_dispute_evidence", "invite_partner_manager", "partner_team", "remove_partner_manager", "revoke_partner_manager_invite",
-      "submit_partner_business", "cancel_partner_business", "set_partner_business_checks", "link_partner_business", "decline_partner_business"].includes(p.slice(13))) {
+      "submit_partner_business", "cancel_partner_business", "set_partner_business_checks", "link_partner_business", "decline_partner_business", "staff_remove_partner_photo"].includes(p.slice(13))) {
       const fn = p.slice(13), a = await readBody(req);
       const verified = Boolean(me?.email);
       if (fn === "my_contact_status") return me ? send(res, 200, { email_confirmed: verified, phone_confirmed: Boolean(me.phone), phone_required: false, verified }) : send(res, 401, { message: "not_authenticated" });
@@ -438,7 +529,7 @@ createServer(async (req, res) => {
       }
       if (fn === "staff_user_emails") return staffP ? send(res, 200, db.users.filter((u) => a.ids.includes(u.id)).map((u) => ({ id: u.id, email: u.email }))) : denied("not_staff");
       if (!sub) return send(res, 401, { message: "not_authenticated" });
-      const staffOnly = ["set_partner_business_checks", "link_partner_business", "decline_partner_business", "set_partner_request_checks", "create_partner_invitation", "decline_partner_invitation_request", "remove_partner_update", "set_partner_page_hidden", "decide_partner_dispute", "decide_partner_transfer", "revoke_partner_invitation"];
+      const staffOnly = ["set_partner_business_checks", "link_partner_business", "decline_partner_business", "set_partner_request_checks", "create_partner_invitation", "decline_partner_invitation_request", "remove_partner_update", "set_partner_page_hidden", "decide_partner_dispute", "decide_partner_transfer", "revoke_partner_invitation", "staff_remove_partner_photo"];
       if (staffOnly.includes(fn) && !staffP) return denied("not_staff");
       if (!staffOnly.includes(fn) && fn !== "my_partner_listings" && !verified) return refuse("contact_not_verified");
       if (fn === "request_partner_invitation") {
@@ -586,8 +677,9 @@ createServer(async (req, res) => {
             if (o.kind !== "package" && !o.format) miss.push("offer_format");
             if (o.kind !== "package" && !(o.slots?.length || o.by_appointment || o.schedule)) miss.push("offer_schedule");
             // 0037 (D198): "customers book on K's" + weekly times counts as the booking method
-            const onKs = ["trial", "class"].includes(o.kind) && o.ks_booking && !o.by_appointment && (o.slots ?? []).length > 0;
-            if (!(o.booking_url || d.booking_url || onKs)) miss.push("offer_booking");
+            const ksOk = (x) => ["trial", "class"].includes(x.kind) && x.ks_booking && !x.by_appointment && (x.slots ?? []).length > 0;
+            // 0041 (D204): a package needs no link once the page has a trial / class booked on K's
+            if (!(o.booking_url || d.booking_url || ksOk(o) || (o.kind === "package" && (d.offers ?? []).some(ksOk)))) miss.push("offer_booking");
           }
         }
         // 0030 (D184, every type since D195): photos must be this branch's own uploads
@@ -607,6 +699,18 @@ createServer(async (req, res) => {
         return send(res, 200, { published_at: P.pubs[a.est].published_at, name_or_address_changed: changed });
       }
       if (fn === "remove_partner_update") { const pubs = P.history.filter((h) => h.establishment_id === a.est && h.action === "publish"); const prev = pubs[pubs.length - 2]; if (prev) P.pubs[a.est].content = prev.content; else delete P.pubs[a.est]; notifyAll(a.est, "update-removed", { reason: a.reason }); return send(res, 204); }
+      // 0043 (D206): one photo off the published page and the draft, with a reason the partners are told
+      if (fn === "staff_remove_partner_photo") {
+        if ((a.reason ?? "").trim().length < 5) return refuse("reason_required");
+        const pub = P.pubs[a.est]; if (!pub) return refuse("nothing_published");
+        if (!(pub.content.photos ?? []).includes(a.photo)) return refuse("photo_not_found");
+        pub.content = { ...pub.content, photos: pub.content.photos.filter((x) => x !== a.photo) };
+        if (!pub.content.photos.length) delete pub.content.photos;
+        const d = P.drafts[a.est]; if (d?.content?.photos?.includes(a.photo)) d.content = { ...d.content, photos: d.content.photos.filter((x) => x !== a.photo) };
+        P.history.push({ id: randomUUID(), establishment_id: a.est, action: "remove-photo", content: { photo: a.photo }, actor: sub, reason: a.reason.trim(), created_at: new Date().toISOString() });
+        notifyAll(a.est, "photo-removed", { reason: a.reason.trim() });
+        return send(res, 200, pub.content.photos ?? []);
+      }
       if (fn === "set_partner_page_hidden") { if (!P.pubs[a.est]) return refuse("nothing_published"); P.pubs[a.est].hidden = a.hide; notifyAll(a.est, a.hide ? "page-hidden" : "page-unhidden", { reason: a.reason }); return send(res, 204); }
       if (fn === "open_partner_dispute") {
         if (!active(a.est).length) return refuse("listing_has_no_owner");
@@ -664,7 +768,16 @@ createServer(async (req, res) => {
         Q.campaigns.push({ id: randomUUID(), establishment_id: est, pay_model: "per_booking", placements: (url.searchParams.get("placements") ?? "nearby,category_list").split(","), neighbourhood: listing(est)?.neighbourhood ?? "", radius_km: 3, daily_cap: 1000000, offer_key: url.searchParams.get("offer"), status: "active", stop_reason: null, stop_note: null, updated_at: new Date().toISOString() });
         return send(res, 200, { ok: true });
       }
-      const PROMO_FNS = ["promotion_my_balance", "promotion_stats", "create_topup", "cancel_topup", "staff_credit_topup", "staff_adjust_balance", "staff_save_promotion_settings", "save_campaign", "pause_campaign", "promotion_weekly_grid", "buy_weekly_slot", "get_sponsored", "record_ad_tap"];
+      // Test hook (PROMO-06): give a listing a weekly slot for THIS week (owner + published page as a real one would have).
+      if (p === "/__promo-slot") {
+        const est = url.searchParams.get("est"), uid = "00000000-0000-0000-0000-0000000000ab";
+        if (!active(est).some((x) => x.role === "owner")) P.access.push({ id: randomUUID(), establishment_id: est, user_id: uid, role: "owner", source: "invitation", created_at: new Date().toISOString(), revoked_at: null });
+        P.pubs[est] ??= { establishment_id: est, content: {}, published_at: new Date().toISOString(), hidden: false };
+        const d = new Date(`${today()}T00:00:00Z`); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() || 7) - 1));
+        Q.slots.push({ id: randomUUID(), establishment_id: est, area: listing(est)?.neighbourhood ?? "", experience_id: expOf(est), week_start: d.toISOString().slice(0, 10), price: 1 });
+        return send(res, 200, { ok: true });
+      }
+      const PROMO_FNS = ["promotion_my_balance", "promotion_stats", "create_topup", "cancel_topup", "staff_credit_topup", "staff_adjust_balance", "staff_save_promotion_settings", "save_campaign", "pause_campaign", "promotion_weekly_grid", "buy_weekly_slot", "get_sponsored", "record_ad_tap", "get_weekly_picks"];
       if (p.startsWith("/rest/v1/rpc/") && PROMO_FNS.includes(p.slice(13))) {
         const fn = p.slice(13), a = await readBody(req);
         if (fn === "get_sponsored") {
@@ -675,7 +788,23 @@ createServer(async (req, res) => {
           if (a.viewer && !Q.events.some((e) => e.campaign_id === c.id && e.viewer === a.viewer && e.day === today() && e.kind === "view")) Q.events.push({ campaign_id: c.id, establishment_id: c.establishment_id, kind: "view", viewer: a.viewer, day: today() });
           return send(res, 200, { campaign_id: c.id, slot_id: null, kind: "campaign", establishment_id: r.id, name: P.pubs[r.id]?.content?.name ?? r.name, neighbourhood: r.neighbourhood, venue_type: r.venue_type, lat, lon, offer: c.offer_key ?? null, experience: a.exp, radius_km: c.radius_km });
         }
+        // 0040 (PROMO-06): this week's weekly-slot holders (eligible, same experience), minus `exclude`, ≤ max per area; one view each.
+        if (fn === "get_weekly_picks") {
+          if (!S.enabled || !["nearby", "category_list"].includes(a.placement)) return send(res, 200, []);
+          const d = new Date(`${today()}T00:00:00Z`); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() || 7) - 1));
+          const wk = d.toISOString().slice(0, 10);
+          const picks = Q.slots.filter((x) => x.week_start === wk && x.experience_id === a.exp && x.establishment_id !== a.exclude && listingOk(x.establishment_id)).slice(0, S.max_weekly_slots_per_area);
+          for (const x of picks) if (a.viewer && !Q.events.some((e) => e.slot_id === x.id && e.viewer === a.viewer && e.day === today() && e.kind === "view")) Q.events.push({ slot_id: x.id, establishment_id: x.establishment_id, kind: "view", viewer: a.viewer, day: today() });
+          return send(res, 200, picks.map((x) => { const r = listing(x.establishment_id), [lon, lat] = COORDS[r.id] ?? [106.7, 10.77];
+            return { campaign_id: null, slot_id: x.id, kind: "weekly", establishment_id: r.id, name: P.pubs[r.id]?.content?.name ?? r.name, neighbourhood: r.neighbourhood, venue_type: r.venue_type, lat, lon, offer: null, experience: a.exp, radius_km: null }; }));
+        }
         if (fn === "record_ad_tap") {
+          const slot = Q.slots.find((x) => x.id === a.target);
+          if (slot) { // a weekly slot is paid when bought: a tap is counted (after a view, once a day), never charged
+            if (!Q.events.some((e) => e.slot_id === slot.id && e.viewer === a.viewer && e.kind === "view" && e.day === today()) || Q.events.some((e) => e.slot_id === slot.id && e.viewer === a.viewer && e.kind === "tap" && e.day === today())) return send(res, 200, { counted: false, charged: false });
+            Q.events.push({ slot_id: slot.id, establishment_id: slot.establishment_id, kind: "tap", viewer: a.viewer, day: today() });
+            return send(res, 200, { counted: true, charged: false });
+          }
           const c = Q.campaigns.find((x) => x.id === a.target);
           if (!c || !Q.events.some((e) => e.campaign_id === c.id && e.viewer === a.viewer && e.kind === "view" && e.day === today()) || Q.events.some((e) => e.campaign_id === c.id && e.viewer === a.viewer && e.kind === "tap" && e.day === today())) return send(res, 200, { counted: false, charged: false });
           Q.events.push({ campaign_id: c.id, establishment_id: c.establishment_id, kind: "tap", viewer: a.viewer, day: today() });
@@ -686,7 +815,7 @@ createServer(async (req, res) => {
         if (fn === "staff_save_promotion_settings") {
           if (!adminP) return denied("not_admin");
           const v = a.v ?? {}, n = (x) => (x === null || x === undefined || x === "" ? null : Number(x));
-          const next = { enabled: Boolean(v.enabled), price_per_booking: n(v.price_per_booking), price_per_tap: n(v.price_per_tap), weekly_slot_price: n(v.weekly_slot_price), max_weekly_slots_per_area: n(v.max_weekly_slots_per_area) ?? 2,
+          const next = { enabled: Boolean(v.enabled), price_per_booking: n(v.price_per_booking), price_per_tap: n(v.price_per_tap), weekly_slot_price: n(v.weekly_slot_price), max_weekly_slots_per_area: n(v.max_weekly_slots_per_area) ?? 2, default_daily_cap: n(v.default_daily_cap),
             topup_amounts: [...(v.topup_amounts ?? [])].map(Number).sort((x, y) => x - y), bank_bin: v.bank_bin?.trim() || null, bank_account_no: v.bank_account_no?.trim() || null, bank_account_name: v.bank_account_name?.trim().toUpperCase() || null, updated_at: new Date().toISOString() };
           if ((next.bank_bin && !/^\d{6}$/.test(next.bank_bin)) || (next.bank_account_no && !/^[0-9A-Za-z]{4,19}$/.test(next.bank_account_no)) || (next.bank_account_name && !/^[A-Z0-9 .,&()-]{2,70}$/.test(next.bank_account_name))) return prefuse("bad_settings");
           Object.assign(S, next); return send(res, 204);

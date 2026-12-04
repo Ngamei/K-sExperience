@@ -45,6 +45,7 @@ function ProfileForm({ user, profile, refreshProfile, signOut }: Pick<ReturnType
   const [name, setName] = useState(profile?.display_name ?? "");
   const [avatar, setAvatar] = useState(profile?.avatar_url ?? "");
   const [share, setShare] = useState(profile?.share_passport ?? false);
+  const [emails, setEmails] = useState(profile?.email_notifications ?? true);
   const [msg, setMsg] = useState("");
   const sb = getSupabase()!;
   const providers = [...new Set((user.identities ?? []).map((i) => i.provider))];
@@ -69,7 +70,8 @@ function ProfileForm({ user, profile, refreshProfile, signOut }: Pick<ReturnType
           <Chip active={locale === "vi"} onClick={() => setLocale("vi")}>Tiếng Việt</Chip>
         </div>
         <label className="flex items-start gap-2 text-sm"><input type="checkbox" className="mt-1" checked={share} onChange={(e) => setShare(e.target.checked)} /> {a.sharePassport}</label>
-        <Button onClick={async () => { try { await saveProfile(sb, user.id, { display_name: name || null, avatar_url: avatar || null, locale, share_passport: share }); await refreshProfile(); setMsg(a.saved); } catch (e) { setMsg((e as Error).message); } }} data-testid="profile-save">{a.save}</Button>
+        <label className="flex items-start gap-2 text-sm"><input type="checkbox" className="mt-1" checked={emails} onChange={(e) => setEmails(e.target.checked)} data-testid="profile-email-notifications" /> {a.emailNotifications}</label>
+        <Button onClick={async () => { try { await saveProfile(sb, user.id, { display_name: name || null, avatar_url: avatar || null, locale, share_passport: share, email_notifications: emails }); await refreshProfile(); setMsg(a.saved); } catch (e) { setMsg((e as Error).message); } }} data-testid="profile-save">{a.save}</Button>
         {msg && <p className="text-sm text-forest" data-testid="profile-message">{msg}</p>}
       </section>
 

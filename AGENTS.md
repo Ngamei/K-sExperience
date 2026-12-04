@@ -25,6 +25,7 @@ The repository and the canonical docs below are the source of truth between agen
 | `docs/EXPERIENCE_ENGINE.md` | Multi-experience architecture: registry, reuse matrix, sequence |
 | `docs/NEIGHBOURHOODS.md`, `docs/NEIGHBOURHOOD_COVERAGE.md` | Neighbourhood-first strategy proposal; generated coverage audit (`npm run data:neighbourhoods`) |
 | `research-exchange/README.md` | Shared research contract, queue and intake workflow (Claude Code · ChatGPT · Codex) |
+| `docs/PAYMENTS_NOTIFY.md` | Auto-confirm (each studio's SePay webhook) + booking e-mails (Resend): provider choice with sources, PO setup checklist, secret names (D205) |
 | `docs/AUTH_SETUP.md` | Sign-in providers (email, Google, Facebook, phone/SMS): Supabase, provider and Vercel setup |
 | `docs/PLATFORM_AUDIT.md` | Platform & membership blueprint: existing vs missing, schema gaps, component reuse, phased backlog |
 | `docs/STAGING_RUNBOOK.md` | Ordered Supabase staging steps: migrations, seed parity, security + account checks, rollback |
@@ -34,6 +35,7 @@ The repository and the canonical docs below are the source of truth between agen
 | `docs/PROFILE_COMPLETENESS.md`, `docs/profile-completeness.json` | Generated business-profile completeness vs the PO launch standard, per research area (`npm run data:profile-completeness`) |
 | `docs/AUTH_CHECKLIST.md` | Auth + cross-device persistence launch checklist: what is verified, by whom, with what evidence |
 | `docs/QA_HANDOVER.md` | Independent QA departments, customer journeys, usability script |
+| `docs/PO_TEST_GUIDE.md` | PO step-by-step test script on the [SAMPLE] businesses (two browser profiles; seeded by migration 0044, D207) |
 | `research-exchange/briefs/S6-02-PILOT.md`, `.csv` | Generated pilot-gate research brief + fill-in sheet (`npm run data:pilot-brief` after `data:pilot`); filled sheet → batch with `npm run data:pilot-sheet` |
 | `research-exchange/briefs/DISH-GAPS.md` | Generated checklist of dishes still missing an HCMC venue and/or a photo (`npm run data:gaps`, after `data:food-coverage`) |
 | `docs/RESTAURANT_VERIFICATION_PLAN.md` | Evidence levels and workflow for HCMC venues |
