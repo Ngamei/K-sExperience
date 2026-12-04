@@ -25,6 +25,7 @@ The repository and the canonical docs below are the source of truth between agen
 | `docs/EXPERIENCE_ENGINE.md` | Multi-experience architecture: registry, reuse matrix, sequence |
 | `docs/NEIGHBOURHOODS.md`, `docs/NEIGHBOURHOOD_COVERAGE.md` | Neighbourhood-first strategy proposal; generated coverage audit (`npm run data:neighbourhoods`) |
 | `research-exchange/README.md` | Shared research contract, queue and intake workflow (Claude Code · ChatGPT · Codex) |
+| `docs/PAYMENTS_NOTIFY.md` | Auto-confirm (each studio's SePay webhook) + booking e-mails (Resend): provider choice with sources, PO setup checklist, secret names (D202) |
 | `docs/AUTH_SETUP.md` | Sign-in providers (email, Google, Facebook, phone/SMS): Supabase, provider and Vercel setup |
 | `docs/PLATFORM_AUDIT.md` | Platform & membership blueprint: existing vs missing, schema gaps, component reuse, phased backlog |
 | `docs/STAGING_RUNBOOK.md` | Ordered Supabase staging steps: migrations, seed parity, security + account checks, rollback |

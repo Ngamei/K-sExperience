@@ -122,3 +122,25 @@ export async function customerPaid(sb: SupabaseClient, id: string) {
 export async function markPaid(sb: SupabaseClient, id: string) {
   const { error } = await sb.rpc("mark_booking_paid", { bid: id }); fail(error);
 }
+
+// ------------------------------------------------------------ D202 · auto-confirm when the money arrives (migration 0042)
+export interface AutoConfirm {
+  provider: "sepay"; enabled: boolean; has_key: boolean; key_hint: string | null; key_created_at: string | null;
+  last_event: { at: string; outcome: string; code: string | null; amount: number | null } | null;
+}
+/** The branch's auto-confirm setting (owners + managers + K's staff; never the key). */
+export async function autoConfirmSettings(sb: SupabaseClient, est: string): Promise<AutoConfirm> {
+  const { data, error } = await sb.rpc("payment_autoconfirm_settings", { est }); fail(error);
+  return data as AutoConfirm;
+}
+/** Owners only: a new webhook key, returned once (only its hash is stored). */
+export async function newWebhookKey(sb: SupabaseClient, est: string): Promise<string> {
+  const { data, error } = await sb.rpc("new_payment_webhook_key", { est }); fail(error);
+  return data as string;
+}
+/** Owners only. On needs a payout account and a key. */
+export async function setAutoConfirm(sb: SupabaseClient, est: string, on: boolean) {
+  const { error } = await sb.rpc("set_payment_autoconfirm", { est, turn_on: on }); fail(error);
+}
+/** The URL each studio pastes into SePay → Webhooks (the payment-webhook Edge Function of this Supabase project). */
+export const paymentWebhookUrl = (supabaseUrl: string) => (supabaseUrl ? `${supabaseUrl.replace(/\/+$/, "")}/functions/v1/payment-webhook` : "");

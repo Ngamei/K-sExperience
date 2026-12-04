@@ -101,6 +101,13 @@ unknown provinces/categories/types and duplicate ids, warns on unknown vocabular
 link, `status` + `menuEvidence {type, note, url?}` + `lastVerified` for `verified-available`. Enforced by
 `tests/integration/data-integrity.test.ts` and by DB constraints/trigger in `supabase/migrations/0001_init.sql`.
 
+## Payment webhook + e-mail providers (D202)
+Not datasets — service facts used for the D202 choice, checked 04/12/2026. Full comparison and links: `docs/PAYMENTS_NOTIFY.md` §1 and §5.
+- **SePay** webhook fields, `Authorization: Apikey <key>`, `{"success": true}` + HTTP 200/201, retries with the same `id`: developer.sepay.vn / docs.sepay.vn (via search results — the sites are blocked from the build environment). **Verbatim sample payload** used in `tests/unit/sepay-webhook.test.ts`: SePay's own GitHub, https://github.com/sepayvn/laravel-sepay README ("Kiểm tra với Postman"). Pricing (sepay.vn/bang-gia.html): **not verified**.
+- **Resend** free plan 3,000 e-mails/month, 100/day, 1 domain; `onboarding@resend.dev` only to the account's own address: resend.com/pricing and resend.com/docs (via search results). API call as in Supabase's guide https://supabase.com/docs/guides/functions/examples/send-emails.
+- **Supabase** Database Webhooks (pg_net), Edge Function secrets, `verify_jwt`, deploy, pricing: Supabase docs source (github.com/supabase/supabase, apps/docs), read 04/12/2026.
+- **Casso / payOS / Zalo ZNS**: compared, not used (see PAYMENTS_NOTIFY.md).
+
 ## NAPAS bank list for VietQR (D199)
 `src/lib/payments/banks.ts` — the banks a studio can pick for its payout account (6-digit NAPAS BIN, short name, full
 name). **Source:** the VietQR bank list bundled in the open-source vietqr-node library,

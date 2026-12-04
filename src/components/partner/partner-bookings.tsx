@@ -24,7 +24,7 @@ import {
 } from "@/lib/booking/api";
 import { dateLabel, fromHcmcLocal, nextFreeTimes, sameHcmcDay, timeLabel, whenLabel, type Taken } from "@/lib/booking/slots";
 import { card, field, PartnerGate, PartnerShell, usePartnerStrings } from "./partner-common";
-import { FirstVisitEditor, PaymentsDue, PayoutCard, usePayout } from "./booking-payments";
+import { AutoConfirmCard, FirstVisitEditor, PaymentsDue, PayoutCard, usePayout } from "./booking-payments";
 import { payDict } from "@/lib/i18n/pay-dict";
 import { amountDue } from "@/lib/booking/payment";
 import { cn } from "@/lib/utils";
@@ -91,6 +91,7 @@ function Studio({ id, userId }: { id: string; userId: string }) {
           <SettingsPanel est={id} offers={facts.data?.offers ?? []} b={b} />
           <FirstVisitEditor est={id} offers={facts.data?.offers ?? []} b={b} />
           <PayoutCard est={id} owner={mine.role === "owner"} b={b} />
+          <AutoConfirmCard est={id} owner={mine.role === "owner"} b={b} />
         </div>
       </div>
       <p className="text-xs text-muted">{b.notifySeam}</p>

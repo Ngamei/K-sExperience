@@ -38,7 +38,7 @@ const PNG = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR
 const DISHES = (() => { const d = JSON.parse(readFileSync(new URL("../data/vietnamese-dishes.json", import.meta.url), "utf8")); return (Array.isArray(d) ? d : d.dishes).map((x) => ({ id: x.id, name_vi: x.nameVi, name_en: x.nameEn, family: x.family ?? null })); })();
 let db;
 const PROMO_DEFAULTS = () => ({ enabled: false, price_per_booking: null, price_per_tap: null, weekly_slot_price: null, max_weekly_slots_per_area: 2, topup_amounts: [], bank_bin: null, bank_account_no: null, bank_account_name: null, updated_at: new Date().toISOString() });
-const reset = () => { db = { promo: { settings: PROMO_DEFAULTS(), ledger: [], topups: [], campaigns: [], slots: [], events: [] }, booking: { settings: {}, rows: [], payout: {}, firstVisit: {} }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
+const reset = () => { db = { promo: { settings: PROMO_DEFAULTS(), ledger: [], topups: [], campaigns: [], slots: [], events: [] }, booking: { settings: {}, rows: [], payout: {}, firstVisit: {}, auto: {}, events: [] }, partner: { access: [], invitations: [], requests: [], submissions: [], drafts: {}, pubs: {}, history: [], notes: [], transfers: [], disputes: [] }, users: [], roles: {}, memberships: {}, refresh: {}, fail: false, reports: [], objects: {}, tables: { saved_experiences: [], experience_history: [], tasting_notes: [], user_profiles: [] } }; };
 reset();
 
 const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
@@ -93,7 +93,7 @@ createServer(async (req, res) => {
     if (db.users.some((u) => u.email === email)) return send(res, 422, { code: 422, error_code: "user_already_exists", msg: "User already registered" });
     const u = { id: randomUUID(), email, password, meta: data ?? {}, created_at: new Date().toISOString() };
     db.users.push(u);
-    db.tables.user_profiles.push({ user_id: u.id, display_name: data?.display_name || email.split("@")[0], avatar_url: null, locale: "en", share_passport: false, created_at: u.created_at });
+    db.tables.user_profiles.push({ user_id: u.id, display_name: data?.display_name || email.split("@")[0], avatar_url: null, locale: "en", share_passport: false, email_notifications: true, created_at: u.created_at });
     return send(res, 200, session(u));
   }
   if (p === "/auth/v1/token" && req.method === "POST") {
@@ -129,7 +129,7 @@ createServer(async (req, res) => {
     if (!u) {
       u = { id: randomUUID(), phone: key, password: null, meta: {}, created_at: new Date().toISOString() };
       db.users.push(u);
-      db.tables.user_profiles.push({ user_id: u.id, display_name: null, avatar_url: null, locale: "en", share_passport: false, created_at: u.created_at });
+      db.tables.user_profiles.push({ user_id: u.id, display_name: null, avatar_url: null, locale: "en", share_passport: false, email_notifications: true, created_at: u.created_at });
     }
     delete db.otp[key];
     return send(res, 200, session(u));
@@ -207,10 +207,25 @@ createServer(async (req, res) => {
   if (p === "/__bookings") return send(res, 200, db.booking);
   // D199 test hook: the money "arrived" late — push a waiting booking's payment deadline into the past.
   if (p === "/__expire-payment") { const b = db.booking.rows.find((x) => x.code === url.searchParams.get("code")); if (b) b.pay_deadline = new Date(Date.now() - 60e3).toISOString(); return send(res, 200, { ok: Boolean(b) }); }
+  // D202 test hook: SePay calls payment-webhook for a transfer (emulates booking_auto_confirm, migration 0042).
+  if (p === "/__sepay") {
+    const q = Object.fromEntries(url.searchParams), B = db.booking, sha = (x) => createHash("sha256").update(x).digest("hex");
+    const est = Object.keys(B.auto).find((k) => B.auto[k].key_hash && B.auto[k].key_hash === sha(q.key ?? ""));
+    if (!est) return send(res, 401, { success: false, error: "bad_api_key" });
+    if (B.events.some((e) => e.est === est && e.ref === q.ref)) return send(res, 200, { success: true, outcome: "duplicate" });
+    const code = (q.code ?? "").toUpperCase().replace(/[^0-9A-Z]/g, ""), amount = Number(q.amount), b = B.rows.find((x) => x.establishment_id === est && x.code.replace("-", "") === code);
+    const outcome = !B.auto[est].enabled ? "disabled" : B.payout[est]?.account_no !== q.account ? "account_mismatch" : !b ? "no_booking"
+      : amount !== b.amount_due_vnd ? "amount_mismatch" : b.paid_at ? "already_paid" : !["held", "awaiting_payment"].includes(b.status) ? "refused:bad_transition" : "confirmed";
+    if (outcome === "confirmed") Object.assign(b, { status: "confirmed", paid_at: new Date().toISOString() });
+    B.events.push({ est, ref: q.ref, at: new Date().toISOString(), outcome, code: b?.code ?? null, amount });
+    return send(res, 200, { success: true, outcome });
+  }
   if (p.startsWith("/rest/v1/rpc/") && ["booking_offer_settings", "set_booking_settings", "request_booking", "my_bookings", "partner_bookings", "partner_booking_badges",
     "respond_booking", "accept_suggestion", "cancel_booking", "mark_attendance",
     // 0038 D199: prepaid bookings
-    "payout_account", "set_payout_account", "set_first_visit_offer", "my_first_visit_offer", "booking_payment", "booking_customer_paid", "mark_booking_paid"].includes(p.slice(13))) {
+    "payout_account", "set_payout_account", "set_first_visit_offer", "my_first_visit_offer", "booking_payment", "booking_customer_paid", "mark_booking_paid",
+    // 0042 D202: auto-confirm when the money arrives
+    "payment_autoconfirm_settings", "new_payment_webhook_key", "set_payment_autoconfirm"].includes(p.slice(13))) {
     const fn = p.slice(13), a = await readBody(req), sub = subOf(req), B = db.booking, P = db.partner;
     const staff = Boolean(sub && ["admin", "editor", "researcher", "reviewer"].includes(db.roles[sub]));
     const isPartner = (est) => P.access.some((x) => x.establishment_id === est && x.user_id === sub && !x.revoked_at);
@@ -386,6 +401,25 @@ createServer(async (req, res) => {
       if (!b || b.customer_id !== sub) return refuse("not_found");
       if (!["held", "awaiting_payment"].includes(b.status)) return refuse("bad_transition");
       b.customer_paid_at ??= new Date().toISOString();
+      return send(res, 204);
+    }
+    if (fn === "payment_autoconfirm_settings") {
+      if (!isPartner(a.est) && !staff) return send(res, 403, { code: "42501", message: "not_partner" });
+      const x = B.auto[a.est], ev = B.events.filter((e) => e.est === a.est).at(-1);
+      return send(res, 200, { provider: "sepay", enabled: Boolean(x?.enabled), has_key: Boolean(x?.key_hash), key_hint: x?.key_hint ?? null, key_created_at: x?.key_created_at ?? null,
+        last_event: ev ? { at: ev.at, outcome: ev.outcome, code: ev.code, amount: ev.amount } : null });
+    }
+    if (fn === "new_payment_webhook_key") {
+      if (!isOwner(a.est)) return send(res, 403, { code: "42501", message: "not_owner" });
+      const k = "ks" + randomBytes(20).toString("hex");
+      B.auto[a.est] = { ...(B.auto[a.est] ?? { enabled: false }), key_hash: createHash("sha256").update(k).digest("hex"), key_hint: k.slice(-4), key_created_at: new Date().toISOString() };
+      return send(res, 200, k);
+    }
+    if (fn === "set_payment_autoconfirm") {
+      if (!isOwner(a.est)) return send(res, 403, { code: "42501", message: "not_owner" });
+      if (a.turn_on && !B.payout[a.est]) return refuse("no_payout_account");
+      if (a.turn_on && !B.auto[a.est]?.key_hash) return refuse("no_webhook_key");
+      B.auto[a.est] = { ...(B.auto[a.est] ?? {}), enabled: Boolean(a.turn_on) };
       return send(res, 204);
     }
     if (fn === "mark_booking_paid") {

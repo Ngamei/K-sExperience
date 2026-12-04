@@ -6,10 +6,12 @@
  *   • Payout account — the studio's own bank (NAPAS BIN list), account number and name. Owners write; owners and
  *     managers read it through payout_account(); never public.
  *   • First-visit offer — class, offer price (below the published price, rule 1), places per week, dates.
+ *   • D202 · Auto-confirm when the money arrives — the studio's own SePay account calls K's payment-webhook with a
+ *     per-studio API key (shown once). Off by default; owners turn it on; "Received" stays as the fallback.
  */
 import { useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { getSupabase } from "@/lib/supabase/client";
+import { getSupabase, SUPABASE_URL } from "@/lib/supabase/client";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { useT } from "@/lib/i18n/use-t";
@@ -17,8 +19,8 @@ import type { BookingStrings } from "@/lib/i18n/booking-dict";
 import { payDict } from "@/lib/i18n/pay-dict";
 import { fill } from "@/lib/i18n/partner-dict";
 import {
-  bookingErrorCode, markPaid, myFirstVisitOffer, payoutAccount, setFirstVisitOffer, setPayoutAccount,
-  type Booking, type OfferBooking, type PayoutAccount,
+  autoConfirmSettings, bookingErrorCode, markPaid, myFirstVisitOffer, newWebhookKey, paymentWebhookUrl, payoutAccount, setAutoConfirm,
+  setFirstVisitOffer, setPayoutAccount, type Booking, type OfferBooking, type PayoutAccount,
 } from "@/lib/booking/api";
 import { accountHolder, discountPct, offerPriceProblem, transferMessage } from "@/lib/booking/payment";
 import { dateLabel, hcmcDate, timeLabel, whenLabel } from "@/lib/booking/slots";
@@ -37,7 +39,7 @@ function useAct(b: BookingStrings) {
     setBusy(true); setErr("");
     try {
       await fn();
-      await Promise.all(["partner-bookings", "booking-facts", "booking-badges", "payout-account", "first-visit"].map((k) => qc.invalidateQueries({ queryKey: [k] })));
+      await Promise.all(["partner-bookings", "booking-facts", "booking-badges", "payout-account", "first-visit", "auto-confirm"].map((k) => qc.invalidateQueries({ queryKey: [k] })));
       return true;
     } catch (e) { setErr(b.errors[bookingErrorCode((e as Error).message)] ?? b.errors.unknown); return false; } finally { setBusy(false); }
   };
@@ -182,6 +184,66 @@ function FirstVisitForm({ est, offers, b, saved }: { est: string; offers: OfferB
           {ok && <span className="text-sm text-forest" role="status" data-testid="first-visit-saved">{p.fvSaved}</span>}
         </div>
       </>}
+      {err && <p className="text-sm text-[#8a3f26]" role="alert">{err}</p>}
+    </section>
+  );
+}
+
+/** D202 · "Tự xác nhận khi tiền về": SePay → payment-webhook, per-studio key, off by default. */
+export function AutoConfirmCard({ est, owner, b }: { est: string; owner: boolean; b: BookingStrings }) {
+  const { locale } = useT();
+  const p = payDict(locale);
+  const { busy, err, run } = useAct(b);
+  const q = useQuery({ queryKey: ["auto-confirm", est], queryFn: () => autoConfirmSettings(getSupabase()!, est), enabled: Boolean(est) });
+  const payout = usePayout(est);
+  const [key, setKey] = useState("");
+  const [copied, setCopied] = useState("");
+  const url = paymentWebhookUrl(SUPABASE_URL);
+  const s = q.data;
+  if (q.isLoading || !s) return <p className="text-sm text-muted">…</p>;
+  const copy = (what: string, v: string) => { void navigator.clipboard?.writeText(v).catch(() => undefined); setCopied(what); };
+  const at = (iso: string) => `${timeLabel(new Date(iso))}, ${dateLabel(new Date(iso), locale)}`;
+  return (
+    <section className={card + " space-y-3"} data-testid="auto-confirm-card" data-enabled={s.enabled}>
+      <div className="flex items-center justify-between gap-2">
+        <p className={small}>{p.acTitle}</p>
+        <Badge tone={s.enabled ? "forest" : "neutral"} data-testid="auto-confirm-state">{s.enabled ? p.acOn : p.acOff}</Badge>
+      </div>
+      <p className="text-xs text-muted">{p.acIntro}</p>
+      <ol className="list-decimal space-y-1 pl-5 text-[13px]">{p.acSteps.map((t) => <li key={t}>{t}</li>)}</ol>
+      <div className="space-y-1">
+        <span className={lbl}>{p.acUrl}</span>
+        <div className="flex items-center gap-2">
+          <code className="min-w-0 flex-1 break-all rounded-lg bg-[#f3f1ea] px-2 py-1.5 text-xs" data-testid="auto-confirm-url">{url}</code>
+          <Button size="sm" variant="outline" onClick={() => copy("url", url)} data-testid="auto-confirm-copy-url">{copied === "url" ? p.copied : p.copy}</Button>
+        </div>
+      </div>
+      <div className="space-y-1">
+        <span className={lbl}>{p.acKey}</span>
+        {key ? (
+          <div className="space-y-1">
+            <div className="flex items-center gap-2">
+              <code className="min-w-0 flex-1 break-all rounded-lg bg-[#fff1c2] px-2 py-1.5 text-xs" data-testid="auto-confirm-key">{key}</code>
+              <Button size="sm" variant="outline" onClick={() => copy("key", key)} data-testid="auto-confirm-copy-key">{copied === "key" ? p.copied : p.copy}</Button>
+            </div>
+            <p className="text-xs font-medium text-[#8a3f26]">{p.acKeyShown}</p>
+          </div>
+        ) : <p className="text-xs text-muted" data-testid="auto-confirm-key-hint">{s.has_key && s.key_hint ? fill(p.acKeyHint, { hint: s.key_hint }) : p.acNoKey}</p>}
+      </div>
+      {owner ? (
+        <div className="flex flex-wrap items-center gap-2">
+          <Button variant="outline" disabled={busy} onClick={() => run(async () => { setKey(await newWebhookKey(getSupabase()!, est)); })} data-testid="auto-confirm-new-key">{p.acNewKey}</Button>
+          {s.enabled
+            ? <Button variant="outline" disabled={busy} onClick={() => run(() => setAutoConfirm(getSupabase()!, est, false))} data-testid="auto-confirm-off">{p.acTurnOff}</Button>
+            : <Button disabled={busy || !payout.data || !s.has_key} onClick={() => run(() => setAutoConfirm(getSupabase()!, est, true))} data-testid="auto-confirm-on">{p.acTurnOn}</Button>}
+          {!s.enabled && !payout.data && <span className="text-xs text-muted" data-testid="auto-confirm-need-payout">{p.acNeedPayout}</span>}
+          {!s.enabled && payout.data && !s.has_key && <span className="text-xs text-muted" data-testid="auto-confirm-need-key">{p.acNeedKey}</span>}
+        </div>
+      ) : <p className="text-xs text-muted">{p.acOwnerOnly}</p>}
+      <p className="text-xs text-muted" data-testid="auto-confirm-last">{s.last_event
+        ? fill(p.acLast, { time: at(s.last_event.at), outcome: p.acOutcome[s.last_event.outcome] ?? s.last_event.outcome })
+        : p.acNever}</p>
+      <p className="text-xs text-muted">{p.acCost}</p>
       {err && <p className="text-sm text-[#8a3f26]" role="alert">{err}</p>}
     </section>
   );

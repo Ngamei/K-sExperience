@@ -1,5 +1,6 @@
 -- LOCAL TESTING ONLY: Supabase grants these privileges to its API roles by default.
 grant usage on schema public, extensions, auth to anon, authenticated;
+grant usage on schema public, extensions, auth to service_role;  -- 0042: Edge Function seams
 grant select on all tables in schema public to anon, authenticated;
 grant insert, update, delete on all tables in schema public to authenticated;
 grant usage on all sequences in schema public to authenticated;
