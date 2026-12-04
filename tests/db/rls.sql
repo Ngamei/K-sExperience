@@ -1969,5 +1969,102 @@ insert into results select 'K: republishing keeps the owner''s choice (booking s
   from booking_settings where establishment_id = 'sample-pilates-studio' and offer_key = (select v from bk where k = 'kskey');
 -- end 0037 ------------------------------------------------------------------------------------------------
 -- end 0020 ------------------------------------------------------------------------------------------------
+-- 0041 D201: dispute evidence files (PARTNER-06) + Admin removes one partner photo (PARTNER-15) -------------------
+reset role;
+insert into auth.users (id, email, email_confirmed_at) values
+  ('00000000-0000-0000-0000-000000000501', 'ev-owner@example.com', now()),
+  ('00000000-0000-0000-0000-000000000502', 'ev-claimant@example.com', now()),
+  ('00000000-0000-0000-0000-000000000503', 'ev-other@example.com', now());
+insert into partner_access (establishment_id, user_id, role, source) values ('banh-mi-huynh-hoa', '00000000-0000-0000-0000-000000000501', 'owner', 'invitation');
+create temp table ev (k text primary key, v text);
+grant all on ev to anon, authenticated;
+with d as (insert into partner_disputes (establishment_id, claimant_id, role, evidence)
+  values ('banh-mi-huynh-hoa', '00000000-0000-0000-0000-000000000502', 'owner', 'I run this shop; licence and tax registration attached.') returning id)
+insert into ev select 'did', id::text from d;
+insert into results select 'E: the evidence bucket is private (5 MB, images + PDF)', not public and file_size_limit = 5242880 and 'application/pdf' = any(allowed_mime_types)
+  from storage.buckets where id = 'partner-evidence';
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000502';
+do $$ declare i int; n int := 0; did text := (select v from ev where k = 'did'); begin
+  for i in 1..7 loop
+    begin insert into storage.objects (bucket_id, name) values ('partner-evidence', did || '/f' || i || '.jpg'); n := n + 1; exception when others then null; end;
+  end loop;
+  insert into results values ('E: the claimant adds up to 6 files to their open dispute, not a 7th', n = 6);
+  begin insert into storage.objects (bucket_id, name) values ('partner-evidence', did || '/sub/x.jpg'); insert into results values ('E: only <dispute id>/<file> paths', false);
+  exception when others then insert into results values ('E: only <dispute id>/<file> paths', true); end;
+  begin insert into storage.objects (bucket_id, name) values ('partner-evidence', 'banh-mi-huynh-hoa/x.jpg'); insert into results values ('E: a folder that is not a dispute is refused', false);
+  exception when others then insert into results values ('E: a folder that is not a dispute is refused', true); end;
+end $$;
+insert into results select 'E: the claimant reads their files', count(*) = 6 from storage.objects where bucket_id = 'partner-evidence';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000503';
+do $$ begin
+  begin insert into storage.objects (bucket_id, name) values ('partner-evidence', (select v from ev where k = 'did') || '/intruder.jpg'); insert into results values ('E: someone else cannot add to the dispute', false);
+  exception when others then insert into results values ('E: someone else cannot add to the dispute', true); end;
+end $$;
+delete from storage.objects where bucket_id = 'partner-evidence';
+insert into results select 'E: someone else reads nothing', count(*) = 0 from storage.objects where bucket_id = 'partner-evidence';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000501';
+delete from storage.objects where bucket_id = 'partner-evidence';
+insert into results select 'E: the current owner never reads the evidence', count(*) = 0 from storage.objects where bucket_id = 'partner-evidence';
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'E: the public reads nothing', count(*) = 0 from storage.objects where bucket_id = 'partner-evidence';
+reset role;
+insert into results select 'E: nobody else could delete the claimant''s files', count(*) = 6 from storage.objects where bucket_id = 'partner-evidence';
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'E: K''s staff read the files', count(*) = 6 from storage.objects where bucket_id = 'partner-evidence';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000502';
+delete from storage.objects where bucket_id = 'partner-evidence' and name like '%/f6.jpg';
+reset role;
+insert into results select 'E: the claimant removes a file while the dispute is open', count(*) = 5 from storage.objects where bucket_id = 'partner-evidence';
+update partner_disputes set status = 'current-owner', decision_reason = 'Test decision.', decided_at = now() where id = (select v::uuid from ev where k = 'did');
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000502';
+do $$ begin
+  begin insert into storage.objects (bucket_id, name) values ('partner-evidence', (select v from ev where k = 'did') || '/late.jpg'); insert into results values ('E: no new files once the dispute is decided', false);
+  exception when others then insert into results values ('E: no new files once the dispute is decided', true); end;
+end $$;
+delete from storage.objects where bucket_id = 'partner-evidence';
+insert into results select 'E: decided → the claimant can still read but not delete', count(*) = 5 from storage.objects where bucket_id = 'partner-evidence';
+reset role;
+insert into results select 'E: evidence helpers are not callable by the public', not has_function_privilege('anon', 'partner_evidence_upload_ok(text)', 'execute')
+  and not has_function_privilege('anon', 'partner_evidence_readable(text)', 'execute');
+-- PARTNER-15: one photo off the published page and the draft
+insert into partner_publications (establishment_id, content) values ('banh-mi-huynh-hoa', '{"photos":["banh-mi-huynh-hoa/aaaaaaaa11.jpg","banh-mi-huynh-hoa/bbbbbbbb22.jpg","banh-mi-huynh-hoa/cccccccc33.jpg"]}')
+  on conflict (establishment_id) do update set content = excluded.content, hidden = false;
+insert into partner_drafts (establishment_id, content) values ('banh-mi-huynh-hoa', '{"photos":["banh-mi-huynh-hoa/aaaaaaaa11.jpg","banh-mi-huynh-hoa/bbbbbbbb22.jpg","banh-mi-huynh-hoa/cccccccc33.jpg"]}')
+  on conflict (establishment_id) do update set content = excluded.content;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000501';
+do $$ begin
+  begin perform staff_remove_partner_photo('banh-mi-huynh-hoa', 'banh-mi-huynh-hoa/bbbbbbbb22.jpg', 'Not this shop.'); insert into results values ('E: only staff remove a single photo', false);
+  exception when others then insert into results values ('E: only staff remove a single photo', sqlerrm like '%not_staff%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+do $$ begin
+  begin perform staff_remove_partner_photo('banh-mi-huynh-hoa', 'banh-mi-huynh-hoa/bbbbbbbb22.jpg', 'no'); insert into results values ('E: a reason is required', false);
+  exception when others then insert into results values ('E: a reason is required', sqlerrm like '%reason_required%'); end;
+  begin perform staff_remove_partner_photo('banh-mi-huynh-hoa', 'banh-mi-huynh-hoa/zzzzzzzz99.jpg', 'Not this shop.'); insert into results values ('E: a photo not on the page is refused', false);
+  exception when others then insert into results values ('E: a photo not on the page is refused', sqlerrm like '%photo_not_found%'); end;
+end $$;
+insert into ev select 'left', staff_remove_partner_photo('banh-mi-huynh-hoa', 'banh-mi-huynh-hoa/bbbbbbbb22.jpg', 'This photo shows another shop''s sign.')::text;
+reset role;
+insert into results select 'E: the photo leaves the page and the draft, the order of the rest is kept',
+  (select v from ev where k = 'left')::jsonb = '["banh-mi-huynh-hoa/aaaaaaaa11.jpg","banh-mi-huynh-hoa/cccccccc33.jpg"]'::jsonb
+  and (select content->'photos' from partner_publications where establishment_id = 'banh-mi-huynh-hoa') = '["banh-mi-huynh-hoa/aaaaaaaa11.jpg","banh-mi-huynh-hoa/cccccccc33.jpg"]'::jsonb
+  and (select content->'photos' from partner_drafts where establishment_id = 'banh-mi-huynh-hoa') = '["banh-mi-huynh-hoa/aaaaaaaa11.jpg","banh-mi-huynh-hoa/cccccccc33.jpg"]'::jsonb;
+insert into results select 'E: the history keeps the removal and its reason', count(*) = 1 from partner_publication_history
+  where establishment_id = 'banh-mi-huynh-hoa' and action = 'remove-photo' and content->>'photo' = 'banh-mi-huynh-hoa/bbbbbbbb22.jpg' and reason = 'This photo shows another shop''s sign.';
+insert into results select 'E: the owner is told why', count(*) = 1 from partner_notifications
+  where establishment_id = 'banh-mi-huynh-hoa' and recipient_id = '00000000-0000-0000-0000-000000000501' and kind = 'photo-removed' and payload->>'reason' = 'This photo shows another shop''s sign.';
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+select staff_remove_partner_photo('banh-mi-huynh-hoa', 'banh-mi-huynh-hoa/aaaaaaaa11.jpg', 'Removed for the test.');
+select staff_remove_partner_photo('banh-mi-huynh-hoa', 'banh-mi-huynh-hoa/cccccccc33.jpg', 'Removed for the test.');
+reset role;
+insert into results select 'E: the last photo removed → no photos key left', not (content ? 'photos') from partner_publications where establishment_id = 'banh-mi-huynh-hoa';
+insert into results select 'E: staff_remove_partner_photo is not callable by anon', not has_function_privilege('anon', 'staff_remove_partner_photo(text, text, text)', 'execute');
+-- end 0041 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(coalesce(ok, false)) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;  -- a NULL check (e.g. a row RLS hid) is a failure

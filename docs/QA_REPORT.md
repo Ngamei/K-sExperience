@@ -1,5 +1,14 @@
 # QA report
 
+## Dispute evidence files + Admin removes one photo — D201, migration 0041 (2026-12-04, branch `claude/partner-evidence-photo-removal`, from `main` @ `a16cdb0`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` — 23 new `E:` checks (private bucket; claimant ≤ 6 files, flat paths, non-dispute folders refused; others / current owner / public read nothing and cannot add or delete; staff read; claimant deletes while open; decided → read-only; helpers not public; photo removal: staff only, reason, unknown photo, page + draft keep order, history + owner notification, last photo drops the key) | ⏳ CI |
+| 2 | `e2e-auth/partner-evidence.spec.ts` (2 tests × desktop + mobile): claimant adds a PNG + PDF, removes one, a .txt is refused; Admin sees and opens the file (signed link), cannot remove it; Admin removes one of two photos with a reason → page + draft lose exactly that photo, history keeps the reason, owner notified | ⏳ CI |
+| 3 | Local: 0041 applied to PostgreSQL 16 with stand-in tables; `staff_remove_partner_photo` removed 1 → 2 → 3 photos (order kept, draft fields kept, `photos` key dropped at the end), history + `photo-removed` rows, new kind kept with the earlier ones | ✅ |
+| 4 | `npm run qa` | ⏳ CI — this session cannot install packages or use PostGIS |
+
 ## Book now (instant + holds) — D197, migration 0039 (2026-12-03, branch `claude/booking-instant`, up to date with `main` @ `b273113`)
 
 | # | Check | Result |

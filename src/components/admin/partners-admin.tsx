@@ -11,8 +11,9 @@ import { getSupabase } from "@/lib/supabase/client";
 import {
   adminAccess, adminDisputes, adminInvitations, adminPublications, adminRequests, adminSubmissions, adminTransfers, createInvitation, decideDispute,
   decideTransfer, declineRequest, declineSubmission, linkSubmission, listingNames, REQUEST_CHECKS, setRequestChecks, setSubmissionChecks,
-  type BusinessSubmission, type InvitationRequest, type RequestCheck, removeUpdate, revokeInvitation, setHidden, staffEmails,
+  type BusinessSubmission, type InvitationRequest, type RequestCheck, partnerPhotoUrl, removePartnerPhoto, removeUpdate, revokeInvitation, setHidden, staffEmails,
 } from "@/lib/partner/api";
+import { EvidenceFiles } from "@/components/partner/evidence-files";
 import { partnerErrorCode } from "@/lib/partner/content";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -305,13 +306,28 @@ function Updates() {
   return (
     <section className={box} data-testid="admin-partner-updates">
       <h3 className="font-display text-lg">Studio updates</h3>
-      <p className="mb-3 text-xs text-muted">Owner updates publish directly. Spot-check them; remove one update (the previous version comes back) or hide the business page. The owner is told why.</p>
+      <p className="mb-3 text-xs text-muted">Owner updates publish directly. Spot-check them; remove one photo, remove one update (the previous version comes back) or hide the business page. Type the reason first — the owner is told why.</p>
       <ul className="space-y-3">
         {rows.map((p) => (
           <li key={p.establishment_id} className="rounded-xl border border-line/70 p-3 text-sm" data-testid="admin-update-row">
             <div className="flex flex-wrap items-center gap-2"><strong className="font-medium">{look.name(p.establishment_id)}</strong> <span className="text-xs text-muted">published {when(p.published_at)}</span>{p.hidden && <Badge tone="warn">hidden</Badge>}
               <a href={`/places/${p.establishment_id}/`} target="_blank" rel="noreferrer" className="ml-auto text-xs underline">View published page <ExternalLink className="inline size-3" /></a></div>
             <pre className="mt-2 max-h-40 overflow-auto rounded-lg bg-ivory-deep p-2 text-[11px]">{JSON.stringify(p.content, null, 2)}</pre>
+            {/* D201 (PARTNER-15): take one photo off the page (and the draft) instead of the whole update; the owner is told why. */}
+            {(p.content.photos ?? []).length > 0 && (
+              <div className="mt-2 flex flex-wrap gap-2" data-testid="admin-update-photos">
+                {(p.content.photos ?? []).map((ph, i) => (
+                  <figure key={ph} className="w-28 text-[11px]" data-testid="admin-update-photo" data-photo={ph}>
+                    {/* eslint-disable-next-line @next/next/no-img-element -- a partner upload in the public partner-media bucket */}
+                    <img src={partnerPhotoUrl(sb, ph)} alt="" className="h-20 w-28 rounded-lg object-cover" loading="lazy" />
+                    <figcaption className="mt-1 flex items-center justify-between gap-1">{i === 0 ? "Cover" : `Photo ${i + 1}`}
+                      <button type="button" className="text-[#8a3f26] underline disabled:opacity-40" disabled={(reason[p.establishment_id] ?? "").trim().length < 5}
+                        onClick={() => act(() => removePartnerPhoto(sb, p.establishment_id, ph, reason[p.establishment_id]))} data-testid="admin-remove-photo">Remove</button>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            )}
             <div className="mt-2 flex flex-wrap items-center gap-2">
               <input className={field + " h-9 max-w-md flex-1"} placeholder="Reason (shown to the owner)" value={reason[p.establishment_id] ?? ""} onChange={(e) => setReason({ ...reason, [p.establishment_id]: e.target.value })} />
               <Button size="sm" variant="outline" disabled={(reason[p.establishment_id] ?? "").trim().length < 5} onClick={() => act(() => removeUpdate(sb, p.establishment_id, reason[p.establishment_id]))} data-testid="admin-remove-update">Remove this update</Button>
@@ -381,6 +397,8 @@ function Disputes() {
           <li key={d.id} className="rounded-xl border border-line/70 p-3 text-sm" data-testid="admin-dispute-row">
             <p><strong className="font-medium">{look.name(d.establishment_id)}</strong> · claimant {look.email(d.claimant_id)} ({d.role}) <Badge tone={d.status === "open" ? "warn" : "outline"}>{d.status}</Badge></p>
             <p className="mt-1 whitespace-pre-wrap rounded-lg bg-ivory-deep p-2 text-xs">{d.evidence}</p>
+            {/* D201 (PARTNER-06): the claimant's files (private bucket; 10-minute links) */}
+            <EvidenceFiles disputeId={d.id} editable={false} strings={{ title: "Evidence files", empty: "No files.", open: "Open" }} />
             {d.decision_reason && <p className="mt-1 text-xs text-muted">Decision: {d.decision_reason}</p>}
             {d.status === "open" && (
               <div className="mt-2 flex flex-wrap items-center gap-2">

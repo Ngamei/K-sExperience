@@ -39,7 +39,7 @@ export interface PartnerNotification { id: string; establishment_id: string | nu
 export interface Transfer { id: string; establishment_id: string; from_user: string; new_owner_email: string; reason: string | null; status: "pending" | "invited" | "declined" | "cancelled" | "completed"; decision_reason: string | null; created_at: string }
 export interface Dispute { id: string; establishment_id: string; claimant_id: string; role: string; evidence: string; status: "open" | "more-evidence" | "claimant" | "current-owner"; decision_reason: string | null; created_at: string }
 export interface Publication { establishment_id: string; content: PartnerContent; published_at: string; hidden: boolean }
-export interface HistoryRow { id: string; establishment_id: string; action: "publish" | "remove-update" | "hide" | "unhide"; content: PartnerContent | null; actor: string | null; reason: string | null; created_at: string }
+export interface HistoryRow { id: string; establishment_id: string; action: "publish" | "remove-update" | "hide" | "unhide" | "remove-photo"; content: PartnerContent | null; actor: string | null; reason: string | null; created_at: string }
 export interface InvitationRow { id: string; establishment_id: string; email: string; role: string; created_at: string; expires_at: string; accepted_at: string | null; revoked_at: string | null; request_id: string | null; transfer_id: string | null }
 
 // ------------------------------------------------------------ owner side
@@ -187,6 +187,35 @@ export async function openDispute(sb: SupabaseClient, id: string, role: "owner" 
 export async function addDisputeEvidence(sb: SupabaseClient, disputeId: string, evidence: string): Promise<void> {
   const { error } = await sb.rpc("add_partner_dispute_evidence", { did: disputeId, evidence_text: evidence }); fail(error);
 }
+/**
+ * D201 (PARTNER-06, migration 0041): evidence files for a dispute, in the private `partner-evidence` bucket under
+ * `<dispute id>/…`. RLS: only the claimant adds / removes (while open or more evidence is asked, ≤ 6 files); the
+ * claimant and K's staff read (short-lived signed links); never the current owner or the public.
+ */
+export const PARTNER_EVIDENCE_BUCKET = "partner-evidence";
+export const EVIDENCE_MAX_FILES = 6;
+const EVIDENCE_EXT: Record<string, string> = { "image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "application/pdf": "pdf" };
+export interface EvidenceFile { path: string; name: string; size: number | null }
+export async function uploadDisputeEvidence(sb: SupabaseClient, disputeId: string, file: File): Promise<string> {
+  const ext = EVIDENCE_EXT[file.type];
+  if (!ext) throw new Error("partner_refused:evidence_type");
+  if (file.size > PARTNER_PHOTO_MAX_BYTES) throw new Error("partner_refused:photo_too_big");
+  const path = `${disputeId}/${crypto.randomUUID().replace(/-/g, "").slice(0, 24)}.${ext}`;
+  const { error } = await sb.storage.from(PARTNER_EVIDENCE_BUCKET).upload(path, file, { contentType: file.type, upsert: false }); fail(error);
+  return path;
+}
+export async function listDisputeEvidence(sb: SupabaseClient, disputeId: string): Promise<EvidenceFile[]> {
+  const { data, error } = await sb.storage.from(PARTNER_EVIDENCE_BUCKET).list(disputeId, { limit: 20, sortBy: { column: "created_at", order: "asc" } }); fail(error);
+  return (data ?? []).filter((f) => f.name && !f.name.startsWith(".")).map((f) => ({ path: `${disputeId}/${f.name}`, name: f.name, size: (f.metadata as { size?: number } | null)?.size ?? null }));
+}
+/** A 10-minute link to one evidence file (private bucket). */
+export async function disputeEvidenceUrl(sb: SupabaseClient, path: string): Promise<string> {
+  const { data, error } = await sb.storage.from(PARTNER_EVIDENCE_BUCKET).createSignedUrl(path, 600); fail(error);
+  return data?.signedUrl ?? "";
+}
+export async function removeDisputeEvidence(sb: SupabaseClient, path: string): Promise<void> {
+  const { error } = await sb.storage.from(PARTNER_EVIDENCE_BUCKET).remove([path]); fail(error);
+}
 export async function myDisputes(sb: SupabaseClient, userId: string): Promise<Dispute[]> {
   const { data, error } = await sb.from("partner_disputes").select("*").eq("claimant_id", userId).order("created_at", { ascending: false }).limit(20); fail(error);
   return (data ?? []) as Dispute[];
@@ -255,6 +284,15 @@ export async function adminPublications(sb: SupabaseClient): Promise<Publication
 export async function publicationHistory(sb: SupabaseClient, id: string): Promise<HistoryRow[]> {
   const { data, error } = await sb.from("partner_publication_history").select("*").eq("establishment_id", id).order("created_at", { ascending: false }).limit(20); fail(error);
   return (data ?? []) as HistoryRow[];
+}
+/**
+ * D201 (PARTNER-15, migration 0041): staff take one photo off a published page (and its draft) with a reason the
+ * partners are told; the file is then deleted from `partner-media` (staff may). Returns the page's remaining photos.
+ */
+export async function removePartnerPhoto(sb: SupabaseClient, id: string, photo: string, reason: string): Promise<string[]> {
+  const { data, error } = await sb.rpc("staff_remove_partner_photo", { est: id, photo, reason }); fail(error);
+  await sb.storage.from(PARTNER_MEDIA_BUCKET).remove([photo]).catch(() => undefined); // the page no longer uses it either way
+  return (data ?? []) as string[];
 }
 export async function removeUpdate(sb: SupabaseClient, id: string, reason: string) {
   const { error } = await sb.rpc("remove_partner_update", { est: id, reason }); fail(error);
