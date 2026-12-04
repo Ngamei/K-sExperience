@@ -70,7 +70,11 @@ test("Studio turns on auto-confirm with its own SePay key; a matching transfer c
   await form.getByTestId("booking-settings-save").click();
   await expect(form.getByTestId("booking-settings-saved")).toBeVisible();
   await customer.goto(`/partner/sample/?id=${SAMPLE}`);
+  // EN reader: the owner's unit "buổi" reads "session" on the page and in the sheet (#84 follow-up)
+  await expect(customer.getByTestId("pilates-public-price").first()).toContainText("/ session");
   await customer.locator('[data-testid="pilates-slot-book"][data-slot="wed-18:00"]').click();
+  await expect(customer.getByTestId("booking-sheet")).toContainText("450.000₫/ session");
+  await expect(customer.getByTestId("booking-sheet")).not.toContainText("buổi");
   await customer.getByTestId("booking-sheet").getByTestId("booking-send").click();
   await expect(customer.getByTestId("booking-sent")).toHaveAttribute("data-status", "held");
   const code = (await (await mock("/__bookings")).json()).rows[0].code as string;

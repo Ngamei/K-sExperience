@@ -23,6 +23,7 @@ import { dateLabel, hcmcDate, takenAt, timeLabel, upcomingOccurrences, weekOf, w
 import { amountDue, discountPct } from "@/lib/booking/payment";
 import { payDict } from "@/lib/i18n/pay-dict";
 import { cn } from "@/lib/utils";
+import { unitLabel } from "@/lib/i18n/unit";
 
 const vnd = (n: number) => n.toLocaleString("vi-VN");
 const field = "h-11 w-full rounded-xl border border-line bg-paper px-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-forest/40";
@@ -130,7 +131,7 @@ function SheetBody({ est, pick, taken, isSample }: { est: string; pick: BookingP
         <div className={row}><span className="text-muted">{b.price}</span>
           {fv ? <span className="text-right" data-testid="booking-fv-price"><strong className="font-semibold text-forest">{vnd(fv.price_vnd)}₫</strong> <s className="text-xs text-muted">{vnd(fv.published_price_vnd)}₫</s> <span className="text-xs font-semibold text-[#b06a00]">−{discountPct(fv.price_vnd, fv.published_price_vnd)}%</span></span>
           : offer.price_vnd === undefined ? <span className="text-muted">{b.priceUnpublished}</span>
-            : <strong className="font-semibold text-forest">{vnd(offer.price_vnd)}₫{offer.unit && <span className="ml-1 text-xs font-normal text-muted">/ {offer.unit}</span>}</strong>}
+            : <strong className="font-semibold text-forest">{vnd(offer.price_vnd)}₫{offer.unit && <span className="ml-1 text-xs font-normal text-muted">/ {unitLabel(offer.unit, locale)}</span>}</strong>}
         </div>
       </div>
       {!fv && <label className="flex min-h-11 items-center gap-2 text-sm"><input type="checkbox" className="size-5 accent-forest" checked={first} onChange={(e) => setFirst(e.target.checked)} data-testid="booking-first" /> {b.firstTime}</label>}
