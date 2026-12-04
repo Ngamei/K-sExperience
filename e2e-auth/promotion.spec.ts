@@ -61,6 +61,7 @@ test("owner Promotion tab on the K's test business: closed until Admin sets it u
   await admin.getByTestId("ps-price_per_booking").fill("50000");
   await admin.getByTestId("ps-price_per_tap").fill("2000");
   await admin.getByTestId("ps-weekly_slot_price").fill("300000");
+  await admin.getByTestId("ps-default_daily_cap").fill("200000");
   await admin.getByTestId("ps-topup_amounts").fill("200000, 500000, 1000000");
   await admin.getByTestId("ps-bank_bin").fill("970436");
   await admin.getByTestId("ps-bank_account_no").fill("0123456789");
@@ -94,7 +95,46 @@ test("owner Promotion tab on the K's test business: closed until Admin sets it u
   await expect(tester.getByTestId("promo-ledger-row").first()).toHaveAttribute("data-kind", "topup");
   await expect(tester.getByTestId("promo-qr-card")).toHaveCount(0);
 
-  // Campaign: pay per booking is the default; daily cap; save → running; pause / resume
+  // D204 presets: "Khách mới" is picked first; the daily cap starts from the staff default; estimate from staff prices only
+  await expect(tester.getByTestId("promo-presets")).toBeVisible();
+  await expect(tester.getByTestId("promo-preset-new_customers")).toHaveAttribute("aria-checked", "true");
+  await expect(tester.getByTestId("promo-preset-trial_list")).toHaveAttribute("data-blocked", "needs_trial"); // no trial class published
+  await expect(tester.getByTestId("promo-preset-trial_list")).toBeDisabled();
+  await expect(tester.getByTestId("promo-cap")).toHaveValue("200000");
+  const est = tester.getByTestId("promo-preset-estimate");
+  await expect(est).toHaveAttribute("data-unit", "50000");
+  await expect(est).toHaveAttribute("data-per-day", "4");
+  await expect(est).toHaveAttribute("data-from-balance", "10");
+  await expect(tester.getByTestId("promo-preset-offer")).toContainText(/Whole studio|Cả studio/);
+  await tester.getByTestId("promo-save").click();
+  await expect(tester.getByTestId("promo-campaign")).toHaveAttribute("data-status", "active");
+  let saved = ((await (await mock("/__promo")).json()) as { campaigns: { establishment_id: string; pay_model: string; placements: string[]; radius_km: number; daily_cap: number; offer_key: string | null }[] }).campaigns.find((c) => c.establishment_id === SAMPLE);
+  expect(saved).toMatchObject({ pay_model: "per_booking", placements: ["nearby"], radius_km: 2, daily_cap: 200000, offer_key: null });
+  await tester.reload();
+  await expect(tester.getByTestId("promo-preset-new_customers")).toHaveAttribute("aria-checked", "true"); // recognised as its preset
+
+  // "Tăng lượt xem": per tap, Nearby + category list
+  await tester.getByTestId("promo-preset-more_views").click();
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-unit", "2000");
+  await tester.getByTestId("promo-cap").fill("20000");
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-per-day", "10");
+  await tester.getByTestId("promo-save").click();
+  await expect(tester.getByTestId("promo-preset-more_views")).toContainText(/Current campaign|Chiến dịch hiện tại/);
+  saved = ((await (await mock("/__promo")).json()) as { campaigns: NonNullable<typeof saved>[] }).campaigns.find((c) => c.establishment_id === SAMPLE);
+  expect(saved).toMatchObject({ pay_model: "per_tap", placements: ["nearby", "category_list"], radius_km: 3, daily_cap: 20000, offer_key: null });
+
+  // D204 "Gợi ý tuần này": staff weekly price, weeks the balance covers, buys the next open week (a sample is refused)
+  await expect(tester.getByTestId("promo-preset-weekly_pick")).toContainText(/300\.000/);
+  await tester.getByTestId("promo-preset-weekly_pick").click();
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-unit", "300000");
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-from-balance", "1");
+  await expect(tester.getByTestId("promo-save")).toHaveCount(0);
+  await tester.getByTestId("promo-preset-week-buy").click();
+  await expect(tester.getByTestId("promo-msg")).toContainText(/never promoted|không bao giờ/);
+
+  // "Tự chọn / Custom": the full form; pay per booking; daily cap; save → running; pause / resume
+  await tester.getByTestId("promo-preset-custom").click();
+  await tester.getByTestId("promo-model-per_booking").click();
   await expect(tester.getByTestId("promo-model-per_booking")).toHaveAttribute("aria-checked", "true");
   await tester.getByTestId("promo-cap").fill("150000");
   await tester.getByTestId("promo-save").click();
@@ -154,4 +194,55 @@ test("customers see one labelled ad first in Nearby; the organic list is unchang
   await page.reload();
   await expect(list).toBeVisible();
   await expect(page.getByTestId("sponsored-card")).toHaveCount(0);
+});
+
+test("PROMO-06: the list's ads stand on the map, labelled; this week's weekly slots form a 'Gợi ý tuần này' block further down", async ({ page }) => {
+  await page.goto("/nearby/");
+  const list = page.getByTestId("venue-list");
+  await expect(list).toBeVisible();
+  await page.getByTestId("nearby-km-all").click(); // whole city: enough results for the block
+  const organicIds = () => list.locator("li[data-venue-id]").evaluateAll((els) => els.map((e) => e.getAttribute("data-venue-id")));
+  const before = await organicIds();
+  expect(before.length).toBeGreaterThanOrEqual(12);
+  await expect(page.getByTestId("weekly-picks")).toHaveCount(0);
+  await expect(page.getByTestId("sponsored-marker")).toHaveCount(0);
+
+  // Test values only: promotion on, a Nearby campaign for the first place, weekly slots this week for the next two
+  await mock("/__promo-settings", { enabled: true, price_per_booking: 50000 });
+  await mock(`/__promo-seed?est=${before[0]}&placements=nearby`);
+  await mock(`/__promo-slot?est=${before[1]}`);
+  await mock(`/__promo-slot?est=${before[2]}`);
+  await page.reload();
+  await page.getByTestId("nearby-km-all").click();
+  await expect(list.locator(":scope > li").first()).toHaveAttribute("data-sponsored", "1");
+
+  // The block comes after the 8th organic result (never first), holds the two weekly places, each labelled
+  const block = page.getByTestId("weekly-picks");
+  await expect(block).toHaveCount(1);
+  await expect(page.getByTestId("weekly-picks-title")).toHaveText(/^(Gợi ý tuần này|Suggested this week)$/);
+  await expect(list.locator(":scope > li").nth(9).getByTestId("weekly-picks")).toHaveCount(1);
+  const weeklyIds = await block.getByTestId("sponsored-card").evaluateAll((els) => els.map((e) => e.getAttribute("data-establishment")));
+  expect(weeklyIds.sort()).toEqual([before[1], before[2]].sort());
+  await expect(block.getByTestId("sponsored-label")).toHaveCount(2);
+  expect(await organicIds()).toEqual(before); // organic order unchanged
+  await block.getByTestId("sponsored-why").first().click();
+  await expect(page.getByTestId("sponsored-why-sheet")).toContainText(/weekly|theo tuần/);
+  await page.keyboard.press("Escape");
+
+  // Every ad in the list also stands on the map as a labelled callout; opening one counts a tap and opens the place
+  const pins = page.getByTestId("sponsored-marker");
+  await expect(pins).toHaveCount(3);
+  await expect(page.getByTestId("sponsored-marker-label").first()).toHaveText(/^(Quảng cáo|Sponsored)$/);
+  await page.locator(`[data-testid="sponsored-marker"][data-id="${before[1]}"]`).dispatchEvent("click");
+  await expect(page).toHaveURL(new RegExp(`/places/${before[1]}/`));
+  await expect.poll(async () => ((await (await mock("/__promo")).json()) as { events: { kind: string; establishment_id: string; slot_id?: string }[] }).events
+    .filter((e) => e.kind === "tap" && e.establishment_id === before[1] && e.slot_id).length).toBe(1);
+
+  // Off → no block, no pins
+  await mock("/__promo-settings", { enabled: false });
+  await page.goto("/nearby/");
+  await page.getByTestId("nearby-km-all").click();
+  await expect(list).toBeVisible();
+  await expect(page.getByTestId("weekly-picks")).toHaveCount(0);
+  await expect(page.getByTestId("sponsored-marker")).toHaveCount(0);
 });

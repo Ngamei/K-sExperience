@@ -11,6 +11,7 @@ const fail = (e: { message: string } | null) => { if (e) throw new PromotionErro
 
 export interface PromotionSettings {
   enabled: boolean; price_per_booking: number | null; price_per_tap: number | null; weekly_slot_price: number | null; max_weekly_slots_per_area: number;
+  /** D204 · daily cap a preset starts from; null = the owner chooses */ default_daily_cap?: number | null;
   topup_amounts: number[]; bank_bin: string | null; bank_account_no: string | null; bank_account_name: string | null; updated_at?: string;
 }
 export type PayModel = "per_booking" | "per_tap";
@@ -39,7 +40,7 @@ export const unitPrice = (s: PromotionSettings | null | undefined, m: PayModel) 
 export const vnd = (n: number) => `${new Intl.NumberFormat("vi-VN").format(n)}₫`;
 
 export async function getSettings(sb: SupabaseClient): Promise<PromotionSettings | null> {
-  const { data, error } = await sb.from("promotion_settings").select("enabled,price_per_booking,price_per_tap,weekly_slot_price,max_weekly_slots_per_area,topup_amounts,bank_bin,bank_account_no,bank_account_name,updated_at").maybeSingle(); fail(error);
+  const { data, error } = await sb.from("promotion_settings").select("enabled,price_per_booking,price_per_tap,weekly_slot_price,max_weekly_slots_per_area,default_daily_cap,topup_amounts,bank_bin,bank_account_no,bank_account_name,updated_at").maybeSingle(); fail(error);
   return (data as PromotionSettings | null) ?? null;
 }
 export async function saveSettings(sb: SupabaseClient, v: Partial<PromotionSettings>) { const { error } = await sb.rpc("staff_save_promotion_settings", { v }); fail(error); }
@@ -80,6 +81,12 @@ export async function getSponsored(sb: SupabaseClient, placement: Placement, exp
   const { data, error } = await sb.rpc("get_sponsored", { placement, exp, lat: point?.lat ?? null, lon: point?.lon ?? null, viewer });
   if (error) return null; // an ad is never worth an error on the customer's screen
   return (data as SponsoredPick | null) ?? null;
+}
+/** PROMO-06 (D203, migration 0040): this week's weekly-slot holders for the "Gợi ý tuần này" block, minus `exclude`. */
+export async function getWeeklyPicks(sb: SupabaseClient, placement: Placement, exp: string, point: { lat: number; lon: number } | null, viewer: string, exclude: string | null): Promise<SponsoredPick[]> {
+  const { data, error } = await sb.rpc("get_weekly_picks", { placement, exp, lat: point?.lat ?? null, lon: point?.lon ?? null, viewer, exclude });
+  if (error || !Array.isArray(data)) return []; // never an error on the customer's screen
+  return data as SponsoredPick[];
 }
 export async function recordAdTap(sb: SupabaseClient, target: string, viewer: string, placement: Placement) {
   await sb.rpc("record_ad_tap", { target, viewer, placement });

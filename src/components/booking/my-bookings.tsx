@@ -19,6 +19,7 @@ import { bookingIcs, dateLabel, freeCancelUntil, isOpenBooking, timeLabel, whenL
 import { payDict } from "@/lib/i18n/pay-dict";
 import { PayPanel } from "./pay-panel";
 import { cn } from "@/lib/utils";
+import { unitLabel } from "@/lib/i18n/unit";
 
 const vnd = (n: number) => n.toLocaleString("vi-VN");
 const card = "rounded-3xl border border-line/80 bg-paper p-5";
@@ -90,7 +91,7 @@ function BookingCard({ r, b }: { r: Booking; b: BookingStrings }) {
   const paidFull = r.paid_at != null && r.amount_due_vnd != null && r.price_vnd != null && r.amount_due_vnd >= r.price_vnd * r.party_size;
   const priceText = r.paid_at && r.amount_due_vnd != null
     ? fill(paidFull ? p.paid : p.paidRest, { amount: `${vnd(r.amount_due_vnd)}₫` })
-    : r.price_vnd != null ? fill(b.atStudio, { price: `${vnd(r.price_vnd)}₫${r.price_unit ? ` / ${r.price_unit}` : ""}` }) : b.atStudioNoPrice;
+    : r.price_vnd != null ? fill(b.atStudio, { price: `${vnd(r.price_vnd)}₫${r.price_unit ? ` / ${unitLabel(r.price_unit, locale)}` : ""}` }) : b.atStudioNoPrice;
   const due = r.amount_due_vnd != null ? `${vnd(r.amount_due_vnd)}₫` : null;
   const freeUntil = freeCancelUntil(start, r.free_cancel_hours);
   const late = r.status === "confirmed" && now > freeUntil.getTime();

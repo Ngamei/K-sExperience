@@ -146,8 +146,14 @@ test("first-visit offer: owner sets it below the published price → card on top
   await ed.getByTestId("first-visit-price").fill("450000");
   await expect(ed.getByTestId("first-visit-problem")).toBeVisible();  // not below the published 450.000₫
   await expect(ed.getByTestId("first-visit-save")).toBeDisabled();
+  // D204: K's caps the discount at 90 % (PO) — shown in the form; 91 %+ is refused, 90 % is fine
+  await expect(ed.getByTestId("first-visit-cap")).toHaveAttribute("data-cap", "90");
+  await expect(ed.getByTestId("first-visit-cap")).toContainText(/tối đa giảm 90%|at most 90% off/);
   await ed.getByTestId("first-visit-price").fill("35000");
-  await expect(ed.getByTestId("first-visit-preview")).toContainText("−92%");
+  await expect(ed.getByTestId("first-visit-problem")).toContainText(/tối đa|maximum/);
+  await expect(ed.getByTestId("first-visit-save")).toBeDisabled();
+  await ed.getByTestId("first-visit-price").fill("45000");
+  await expect(ed.getByTestId("first-visit-preview")).toContainText("−90%");
   await ed.getByTestId("first-visit-per-week").fill("3");
   await ed.getByTestId("first-visit-save").click();
   await expect(owner.getByTestId("first-visit-editor")).toHaveAttribute("data-live", "true");
@@ -155,19 +161,19 @@ test("first-visit offer: owner sets it below the published price → card on top
   await customer.goto(`/partner/sample/?id=${SAMPLE}`);
   const fv = customer.getByTestId("first-visit-card");
   await expect(fv).toBeVisible();
-  await expect(fv.getByTestId("first-visit-price")).toContainText("35.000");
+  await expect(fv.getByTestId("first-visit-price")).toContainText("45.000");
   await expect(fv.getByTestId("first-visit-price")).toContainText("450.000"); // the studio's own published price
   await expect(fv.getByTestId("first-visit-left")).toContainText("3/3");
   await fv.locator('[data-testid="pilates-slot-book"][data-slot="thu-18:00"]').click();
   const sheet = customer.getByTestId("booking-sheet");
-  await expect(sheet.getByTestId("booking-fv-price")).toContainText("−92%");
+  await expect(sheet.getByTestId("booking-fv-price")).toContainText("−90%");
   await expect(sheet.getByRole("button", { name: /^(Thêm|More)$/ })).toBeDisabled(); // one person
-  await expect(sheet.getByTestId("booking-prepay-note")).toHaveAttribute("data-amount", "35000");
+  await expect(sheet.getByTestId("booking-prepay-note")).toHaveAttribute("data-amount", "45000");
   await sheet.getByTestId("booking-send").click();
   await expect(customer.getByTestId("booking-sent")).toBeVisible();
 
   const row = ((await (await mock("/__bookings")).json()) as { rows: { first_visit_offer: boolean; payment_mode: string; amount_due_vnd: number }[] }).rows[0];
-  expect(row).toMatchObject({ first_visit_offer: true, payment_mode: "full", amount_due_vnd: 35000 });
+  expect(row).toMatchObject({ first_visit_offer: true, payment_mode: "full", amount_due_vnd: 45000 });
 
   await customer.goto(`/partner/sample/?id=${SAMPLE}`);
   await expect(customer.getByTestId("first-visit-used")).toBeVisible();
