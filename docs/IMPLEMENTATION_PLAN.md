@@ -109,7 +109,8 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] D189 follow-ups blocked on PO (rule 8): booking email / Zalo notifications (BOOK-02)
 - [x] D198 Customers book on K's counts as the booking method (migration 0037): publish without an outside link, booking auto-on in request mode — `test:db` (`K:`), unit, auth e2e
 - [x] D199 Prepaid bookings (migration 0038, WS2): payout account, deposit / full per class, awaiting payment + VietQR to the studio + I've paid + Received, expiry + late payment, first-visit offer (BOOK-03)
-- [ ] D199 follow-ups blocked on PO: automatic confirmation via payOS / SePay / Casso (BOOK-04); phone verification for one-offer-per-customer. (30-min payment window confirmed and first-visit cap set to 90 % by the PO on 04/12/2026 — D204)
+- [ ] D199 follow-ups blocked on PO: phone verification for one-offer-per-customer. (30-min payment window confirmed and first-visit cap set to 90 % by the PO on 04/12/2026 — D204)
+- [x] D205 Auto-confirm via each studio's SePay webhook + booking e-mails via Resend (migration 0042, BOOK-04/BOOK-02): code + tests done; **PO setup pending** (deploy 2 Edge Functions, Resend domain + secrets, database webhook — `docs/PAYMENTS_NOTIFY.md`)
 - [x] D197 Book now (migration 0039, WS3): instant mode, confirmed at once at the studio, 15-min hold while paying by VietQR, places left on the page (BOOK-05)
 - [x] D197: 15-min hold default confirmed by the PO (04/12/2026, D204); auto-confirm stays with BOOK-04
 - [ ] D203 Ad map pins + "Gợi ý tuần này" block (migration 0040, PROMO-06) — PR open; CI evidence pending; block position needs PO confirmation

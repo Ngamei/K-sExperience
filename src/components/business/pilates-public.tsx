@@ -24,16 +24,18 @@ import { fill } from "@/lib/i18n/partner-dict";
 import { PartnerPhoto } from "@/components/partner/partner-photo";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { unitLabel } from "@/lib/i18n/unit";
+import type { Locale } from "@/lib/i18n/dict";
 
 type Partner = NonNullable<BusinessProfileModel["partner"]>;
 const vnd = (n: number) => n.toLocaleString("vi-VN");
 const zaloHref = (z?: string) => (z ? (z.startsWith("http") ? z : `https://zalo.me/${z.replace(/[^0-9]/g, "")}`) : undefined);
 const videoHost = (u: string) => { try { return new URL(u).host.replace(/^www\.|^m\./, ""); } catch { return ""; } };
 
-function price(o: PartnerOffer, s: BusinessStrings["pilates"]) {
+function price(o: PartnerOffer, s: BusinessStrings["pilates"], locale: Locale) {
   if (o.price_vnd === undefined) return <span className="text-[13px] text-muted">{s.priceUnpublished}</span>;
   if (o.price_vnd === 0) return <span className="font-semibold text-forest">{s.free}</span>;
-  return <span className="whitespace-nowrap font-semibold text-forest" data-testid="pilates-public-price">{vnd(o.price_vnd)}₫{o.unit && <span className="ml-1 text-xs font-normal text-muted">/ {o.unit}</span>}</span>;
+  return <span className="whitespace-nowrap font-semibold text-forest" data-testid="pilates-public-price">{vnd(o.price_vnd)}₫{o.unit && <span className="ml-1 text-xs font-normal text-muted">/ {unitLabel(o.unit, locale)}</span>}</span>;
 }
 
 /**
@@ -80,7 +82,7 @@ function OfferRow({ o, p, s, trial, booking, onPick, leftOf }: { o: PartnerOffer
         {trial && <p className="text-[11px] font-semibold uppercase tracking-[0.1em] text-forest">{sp.trialKicker}</p>}
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <h3 className={cn("min-w-0 flex-1", trial ? "font-display text-2xl text-forest" : "font-medium")}>{o.title}</h3>
-          <span className="text-right">{price(o, sp)}{perSession && <span className="block text-xs text-muted">{perSession}</span>}</span>
+          <span className="text-right">{price(o, sp, locale)}{perSession && <span className="block text-xs text-muted">{perSession}</span>}</span>
         </div>
         {chips.length > 0 && <ul className="flex flex-wrap gap-1.5">{chips.map((c) => <li key={c} className="rounded-full border border-line bg-ivory px-2.5 py-0.5 text-xs text-[#3A5A52]">{c}</li>)}</ul>}
         {packLine && <p className="text-[13px] text-muted">{packLine}</p>}

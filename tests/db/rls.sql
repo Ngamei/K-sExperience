@@ -2048,5 +2048,160 @@ insert into results select 'D204: a page with a K''s-booked class publishes a pa
           where p.establishment_id = 'sample-pilates-studio' and o->>'kind' = 'package' and o->>'booking_url' is null and p.content->>'booking_url' is null);
 -- end 0037 ------------------------------------------------------------------------------------------------
 -- end 0020 ------------------------------------------------------------------------------------------------
+-- 0042 D205: auto-confirm from the studio's SePay webhook + booking e-mail outbox ---------------------------------
+reset role;
+insert into auth.users (id, email, email_confirmed_at) values ('00000000-0000-0000-0000-000000000208', 'custf@example.com', now());
+insert into bk values
+  ('T8', (((now() at time zone 'Asia/Ho_Chi_Minh')::date + 8 + time '18:00') at time zone 'Asia/Ho_Chi_Minh')::text),
+  ('T9', (((now() at time zone 'Asia/Ho_Chi_Minh')::date + 9 + time '18:00') at time zone 'Asia/Ho_Chi_Minh')::text);
+set role authenticated;
+-- (a) the studio setting: off by default, owner-only, needs a key + payout account
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into results select 'AC: auto-confirm is off by default (no key)', not (j->>'enabled')::boolean and not (j->>'has_key')::boolean and j->>'provider' = 'sepay'
+  from (select payment_autoconfirm_settings('ufitu-pilates-dang-thi-nhu') j) x;
+do $$ begin
+  begin perform set_payment_autoconfirm('ufitu-pilates-dang-thi-nhu', true); insert into results values ('AC: cannot turn on without a webhook key', false);
+  exception when others then insert into results values ('AC: cannot turn on without a webhook key', sqlerrm like '%no_webhook_key%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000205';
+do $$ begin
+  begin perform new_payment_webhook_key('ufitu-pilates-dang-thi-nhu'); insert into results values ('AC: a manager cannot create the webhook key', false);
+  exception when others then insert into results values ('AC: a manager cannot create the webhook key', sqlerrm like '%not_owner%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000206';
+do $$ begin
+  begin perform payment_autoconfirm_settings('ufitu-pilates-dang-thi-nhu'); insert into results values ('AC: a customer cannot read the setting', false);
+  exception when others then insert into results values ('AC: a customer cannot read the setting', sqlerrm like '%not_partner%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+insert into bk select 'wk0', new_payment_webhook_key('ufitu-pilates-dang-thi-nhu');
+insert into bk select 'wk', new_payment_webhook_key('ufitu-pilates-dang-thi-nhu');   -- a new key replaces the old one
+select set_payment_autoconfirm('ufitu-pilates-dang-thi-nhu', true);
+insert into results select 'AC: the owner gets a letters+digits key once; only a hint is readable', (select v from bk where k = 'wk') ~ '^ks[0-9a-f]{40}$'
+  and (j->>'enabled')::boolean and (j->>'has_key')::boolean and j->>'key_hint' = right((select v from bk where k = 'wk'), 4) and not (j::text like '%' || (select v from bk where k = 'wk') || '%')
+  from (select payment_autoconfirm_settings('ufitu-pilates-dang-thi-nhu') j) x;
+insert into results select 'AC: partners never read the setting table or the event log directly', (select count(*) from payment_autoconfirm) = 0 and (select count(*) from payment_events) = 0;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'AC: K''s staff read the setting (hash only)', count(*) = 1 and bool_and(key_hash ~ '^[0-9a-f]{64}$') from payment_autoconfirm where establishment_id = 'ufitu-pilates-dang-thi-nhu';
+-- (b) only the server (service_role) calls the seams
+insert into results select 'AC: guests and signed-in users cannot call booking_auto_confirm / the e-mail seams',
+  not has_function_privilege('anon', 'booking_auto_confirm(text, text, text, text, integer, text, jsonb)', 'execute')
+  and not has_function_privilege('authenticated', 'booking_auto_confirm(text, text, text, text, integer, text, jsonb)', 'execute')
+  and has_function_privilege('service_role', 'booking_auto_confirm(text, text, text, text, integer, text, jsonb)', 'execute')
+  and not has_function_privilege('authenticated', 'email_outbox_claim(uuid)', 'execute') and not has_function_privilege('anon', 'email_outbox_done(uuid, boolean, text)', 'execute');
+do $$ begin
+  begin perform booking_auto_confirm('sepay', 'x', 'k', 'KSAAAAA', 1000, '1', '{}'); insert into results values ('AC: a signed-in caller is refused', false);
+  exception when insufficient_privilege then insert into results values ('AC: a signed-in caller is refused', true); end;
+end $$;
+-- (c) an ad-attributed Book now, paid in full → held; the money arrives
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"instant","spots":3,"payment_mode":"full","hold_min":15}');
+reset role;
+update promotion_settings set enabled = true, price_per_booking = 50000;
+insert into promotion_ledger (establishment_id, amount, kind, note) values ('ufitu-pilates-dang-thi-nhu', 200000, 'adjustment', 'test: auto-confirm seam');
+insert into promotion_events (campaign_id, establishment_id, kind, placement, viewer, customer_id, created_at)
+  values ((select v from bk where k = 'cid')::uuid, 'ufitu-pilates-dang-thi-nhu', 'tap', 'category_list', 'viewer-auto0208', '00000000-0000-0000-0000-000000000208', now() - interval '1 minute');
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000208';
+insert into bk select 'A1', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T8')::timestamptz)->>'id';
+reset role;
+insert into bk select 'A1c', replace(code, '-', '') from bookings where id = (select v from bk where k = 'A1')::uuid;
+create temp table ac (k text primary key, j jsonb);
+grant all on ac to service_role;
+grant select on bk, results to service_role; grant insert on results to service_role;
+set role service_role;
+insert into ac select 'badkey', booking_auto_confirm('sepay', 'tx-0', 'ks-not-a-key', (select v from bk where k = 'A1c'), 450000, '0987654321', '{}');
+insert into ac select 'oldkey', booking_auto_confirm('sepay', 'tx-0', (select v from bk where k = 'wk0'), (select v from bk where k = 'A1c'), 450000, '0987654321', '{}');
+insert into ac select 'amount', booking_auto_confirm('sepay', 'tx-1', (select v from bk where k = 'wk'), (select v from bk where k = 'A1c'), 440000, '0987654321', '{}');
+insert into ac select 'account', booking_auto_confirm('sepay', 'tx-2', (select v from bk where k = 'wk'), (select v from bk where k = 'A1c'), 450000, '0123456789', '{}');
+insert into ac select 'nocode', booking_auto_confirm('sepay', 'tx-3', (select v from bk where k = 'wk'), 'KSZZZZZ', 450000, '0987654321', '{}');
+reset role;
+insert into results select 'AC: an unknown or replaced key is refused and not logged', (select j->>'outcome' from ac where k = 'badkey') = 'bad_key'
+  and (select j->>'outcome' from ac where k = 'oldkey') = 'bad_key' and not exists (select 1 from payment_events where provider_ref = 'tx-0');
+insert into results select 'AC: a wrong amount is logged, never confirmed', (select j->>'outcome' from ac where k = 'amount') = 'amount_mismatch';
+insert into results select 'AC: a transfer to another account is logged, never confirmed', (select j->>'outcome' from ac where k = 'account') = 'account_mismatch';
+insert into results select 'AC: a code that is not this studio''s booking is logged, never confirmed', (select j->>'outcome' from ac where k = 'nocode') = 'no_booking';
+insert into results select 'AC: after the mismatches the place is still held, nothing charged', status = 'held' and paid_at is null
+  and not exists (select 1 from promotion_ledger l where l.kind = 'booking' and l.ref = b.code) from bookings b where id = (select v from bk where k = 'A1')::uuid;
+set role service_role;
+-- the bank shows the code with the dash removed and odd spacing / case; the account number with spaces
+insert into ac select 'ok', booking_auto_confirm('sepay', 'tx-4', (select v from bk where k = 'wk'), lower((select v from bk where k = 'A1c')), 450000, '0987 654 321', '{"id":4}');
+insert into ac select 'dup', booking_auto_confirm('sepay', 'tx-4', (select v from bk where k = 'wk'), (select v from bk where k = 'A1c'), 450000, '0987654321', '{"id":4}');
+insert into ac select 'again', booking_auto_confirm('sepay', 'tx-5', (select v from bk where k = 'wk'), (select v from bk where k = 'A1c'), 450000, '0987654321', '{"id":5}');
+reset role;
+insert into results select 'AC: right code + amount + account → confirmed (paid), no studio user recorded', (select j->>'outcome' from ac where k = 'ok') = 'confirmed'
+  and status = 'confirmed' and paid_at is not null and paid_marked_by is null from bookings where id = (select v from bk where k = 'A1')::uuid;
+insert into results select 'AC: the same transaction again is a duplicate; a second transfer is "already paid"',
+  (select j->>'outcome' from ac where k = 'dup') = 'duplicate' and (select j->>'outcome' from ac where k = 'again') = 'already_paid';
+insert into results select 'AC: the ad-attributed booking is charged exactly once', count(*) = 1
+  from promotion_ledger l join bookings b on b.code = l.ref where l.kind = 'booking' and b.id = (select v from bk where k = 'A1')::uuid;
+update promotion_settings set enabled = false, price_per_booking = null;
+insert into results select 'AC: the studio gets an in-app "booking-auto-paid" notice (owner + manager)', count(*) = 2
+  from partner_notifications where kind = 'booking-auto-paid' and payload->>'booking' = (select v from bk where k = 'A1');
+insert into results select 'AC: every delivery with the studio''s key is logged once', count(*) = 5 and count(distinct provider_ref) = 5
+  from payment_events where establishment_id = 'ufitu-pilates-dang-thi-nhu';
+-- (d) a late transfer (hold expired, class still has room) is still accepted; a turned-off setting confirms nothing
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000207';
+insert into bk select 'A2', request_booking('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), (select v from bk where k = 'T9')::timestamptz)->>'id';
+reset role;
+update bookings set pay_deadline = now() - interval '1 minute' where id = (select v from bk where k = 'A2')::uuid;
+insert into bk select 'A2c', replace(code, '-', '') from bookings where id = (select v from bk where k = 'A2')::uuid;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_payment_autoconfirm('ufitu-pilates-dang-thi-nhu', false);
+set role service_role;
+insert into ac select 'off', booking_auto_confirm('sepay', 'tx-6', (select v from bk where k = 'wk'), (select v from bk where k = 'A2c'), 450000, '0987654321', '{}');
+reset role;
+insert into results select 'AC: turned off → logged, nothing confirmed', (select j->>'outcome' from ac where k = 'off') = 'disabled'
+  and (select status from bookings where id = (select v from bk where k = 'A2')::uuid) = 'expired';
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_payment_autoconfirm('ufitu-pilates-dang-thi-nhu', true);
+set role service_role;
+insert into ac select 'late', booking_auto_confirm('sepay', 'tx-7', (select v from bk where k = 'wk'), (select v from bk where k = 'A2c'), 450000, '0987654321', '{}');
+reset role;
+insert into results select 'AC: a late transfer is confirmed while the class has room', (select j->>'outcome' from ac where k = 'late') = 'confirmed'
+  and (select status from bookings where id = (select v from bk where k = 'A2')::uuid) = 'confirmed';
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000205';
+insert into results select 'AC: the portal shows the last delivery to owners / managers', (payment_autoconfirm_settings('ufitu-pilates-dang-thi-nhu')->'last_event'->>'outcome') = 'confirmed';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
+select set_booking_settings('ufitu-pilates-dang-thi-nhu', (select v from bk where k = 'key'), '{"mode":"request","spots":2,"payment_mode":"at_studio"}');
+-- (e) e-mail outbox: studio notices + customer status changes; staff-only; opt-out; claim / done
+reset role;
+insert into results select 'EM: a studio e-mail per owner/manager for the auto-paid notice', count(*) = 2
+  from email_outbox where kind = 'studio-auto-paid' and audience = 'studio' and booking_id = (select v from bk where k = 'A1')::uuid;
+insert into results select 'EM: the customer gets a "confirmed" e-mail when the money arrived', count(*) = 1
+  from email_outbox where kind = 'customer-confirmed' and recipient_id = '00000000-0000-0000-0000-000000000208' and booking_id = (select v from bk where k = 'A1')::uuid;
+insert into results select 'EM: earlier flows queued requested / instant / awaiting-payment / expired e-mails',
+  exists (select 1 from email_outbox where kind = 'studio-requested') and exists (select 1 from email_outbox where kind = 'customer-awaiting-payment')
+  and exists (select 1 from email_outbox where kind = 'customer-expired') and exists (select 1 from email_outbox where kind = 'studio-instant');
+insert into results select 'EM: a held place (the customer is paying now) queues no customer e-mail', not exists (select 1 from email_outbox where audience = 'customer'
+  and booking_id = (select v from bk where k = 'A1')::uuid and kind <> 'customer-confirmed');
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000208';
+insert into results select 'EM: customers never read the outbox', count(*) = 0 from email_outbox;
+update user_profiles set email_notifications = false where user_id = '00000000-0000-0000-0000-000000000208';
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'EM: K''s staff read the outbox', count(*) > 0 from email_outbox;
+reset role;
+insert into user_profiles (user_id, email_notifications) values ('00000000-0000-0000-0000-000000000208', false) on conflict (user_id) do nothing;
+insert into bk select 'eo_cust', id::text from email_outbox where kind = 'customer-confirmed' and booking_id = (select v from bk where k = 'A1')::uuid;
+insert into bk select 'eo_owner', id::text from email_outbox where kind = 'studio-auto-paid' and recipient_id = '00000000-0000-0000-0000-000000000201' and booking_id = (select v from bk where k = 'A1')::uuid;
+set role service_role;
+insert into ac select 'claim_cust', email_outbox_claim((select v from bk where k = 'eo_cust')::uuid);
+insert into ac select 'claim_owner', email_outbox_claim((select v from bk where k = 'eo_owner')::uuid);
+select email_outbox_done((select v from bk where k = 'eo_owner')::uuid, true, null);
+insert into ac select 'claim_again', coalesce(email_outbox_claim((select v from bk where k = 'eo_owner')::uuid), 'null'::jsonb);
+reset role;
+insert into results select 'EM: an opted-out customer is skipped (recorded)', (select j->>'skip' from ac where k = 'claim_cust') = 'opted_out'
+  and (select status from email_outbox where id = (select v from bk where k = 'eo_cust')::uuid) = 'skipped';
+insert into results select 'EM: the claim gives the studio''s e-mail, locale and booking facts', j->>'to' = 'studio@example.com' and j->>'kind' = 'studio-auto-paid'
+  and j->'booking'->>'code' = (select code from bookings where id = (select v from bk where k = 'A1')::uuid) and (j->'booking'->>'amount_due_vnd')::int = 450000
+  and j->'booking'->>'establishment_name' is not null from ac where k = 'claim_owner';
+insert into results select 'EM: a sent e-mail is never claimed again', (select j from ac where k = 'claim_again') = 'null'::jsonb
+  and (select status from email_outbox where id = (select v from bk where k = 'eo_owner')::uuid) = 'sent';
+-- end 0042 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(coalesce(ok, false)) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;  -- a NULL check (e.g. a row RLS hid) is a failure
