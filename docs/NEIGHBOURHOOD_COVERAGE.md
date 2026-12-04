@@ -19,17 +19,17 @@ Generated 2026-12-03 by `npm run data:neighbourhoods` from the canonical data. D
 
 | Neighbourhood | Tier | Food | Coffee | Bars | Spa | Sport | Dishes with a place here | Priced links | Venues with hours | Current wards (from geocoded records) |
 | --- | ---: | --- | --- | --- | --- | --- | ---: | ---: | ---: | --- |
-| Thảo Điền | 1 | 115 (33 exact · 82 approx) | 1 (0 exact · 1 approx) | 4 (1 exact · 3 approx) | 0 | 3 (0 exact · 3 approx) | 46 | 14 | 0 | Phường An Khánh, Phường Bình Trưng, TP. Hồ Chí Minh, Thảo Điền |
+| Thảo Điền | 1 | 115 (33 exact · 82 approx) | 1 (0 exact · 1 approx) | 4 (1 exact · 3 approx) | 0 | 3 (0 exact · 3 approx) | 46 | 14 | 0 | Phường An Khánh, Phường Bình Trưng, Thảo Điền |
 | Sala – Thủ Thiêm | 1 | 2 (1 exact · 1 approx) | 0 | 2 (1 exact · 1 approx) | 0 | 0 | 1 | 0 | 0 | Phường An Khánh |
-| Quận 1 – Trung tâm | 1 | 69 (25 exact · 44 approx) | 5 (3 exact · 2 approx) | 14 (8 exact · 6 approx) | 0 | 3 (2 exact · 1 approx) | 35 | 7 | 18 | Phường Bến Thành, Phường Sài Gòn, Phường Xuân Hòa, Quận 1, TP. Hồ Chí Minh |
-| Phú Mỹ Hưng | 1 | 40 (13 exact · 26 approx) | 0 | 2 (0 exact · 1 approx) | 0 | 0 | 25 | 0 | 7 | Phường Tân Hưng, Phường Tân Mỹ, Phường Tân Thuận, Quận 7, TP. Hồ Chí Minh, Xã Nhà Bè |
+| Quận 1 – Trung tâm | 1 | 69 (25 exact · 44 approx) | 5 (3 exact · 2 approx) | 14 (8 exact · 6 approx) | 0 | 3 (2 exact · 1 approx) | 35 | 7 | 18 | Phường Bến Thành, Phường Sài Gòn, Phường Xuân Hòa, Quận 1 |
+| Phú Mỹ Hưng | 1 | 40 (13 exact · 26 approx) | 0 | 2 (0 exact · 1 approx) | 0 | 0 | 25 | 0 | 7 | Phường Tân Hưng, Phường Tân Mỹ, Phường Tân Thuận, Quận 7, Xã Nhà Bè |
 | Vinhomes Central Park – Nguyễn Hữu Cảnh | 1 | 2 (1 exact · 1 approx) | 0 | 0 | 0 | 0 | 2 | 0 | 1 | Phường Thạnh Mỹ Tây |
-| Phan Xích Long – Phú Nhuận | 1 | 14 (5 exact · 9 approx) | 0 | 0 | 0 | 0 | 12 | 1 | 3 | Phường Cầu Kiệu, Phường Gia Định, Phường Đức Nhuận, TP. Hồ Chí Minh |
+| Phan Xích Long – Phú Nhuận | 1 | 14 (5 exact · 9 approx) | 0 | 0 | 0 | 0 | 12 | 1 | 3 | Phường Cầu Kiệu, Phường Gia Định, Phường Đức Nhuận |
 | Phạm Viết Chánh | 2 | 9 (3 exact · 6 approx) | 0 | 2 (1 exact · 1 approx) | 0 | 0 | 9 | 0 | 1 | Phường Gia Định, Phường Sài Gòn, Phường Thạnh Mỹ Tây |
-| An Phú – An Khánh | 2 | 24 (9 exact · 15 approx) | 1 (0 exact · 1 approx) | 0 | 0 | 0 | 21 | 4 | 0 | Phường An Khánh, Phường Bình Trưng, TP. Hồ Chí Minh, Thảo Điền |
-| Hồ Con Rùa – Quận 3 | 2 | 19 (5 exact · 14 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 1 (0 exact · 1 approx) | 14 | 2 | 10 | Phường Sài Gòn, Phường Tân Định, Phường Xuân Hòa, TP. Hồ Chí Minh |
-| Bến Vân Đồn – Quận 4 | 2 | 51 (12 exact · 39 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 0 | 21 | 1 | 19 | Phường Cầu Ông Lãnh, Phường Khánh Hội, Phường Vĩnh Hội, Phường Xóm Chiếu, TP. Hồ Chí Minh |
-| Hồ Thị Kỷ – Quận 10 | 2 | 17 (4 exact · 13 approx) | 0 | 0 | 0 | 0 | 15 | 0 | 5 | Phường Bàn Cờ, Phường Chợ Quán, Phường Cầu Ông Lãnh, Phường Vườn Lài, TP. Hồ Chí Minh |
+| An Phú – An Khánh | 2 | 24 (9 exact · 15 approx) | 1 (0 exact · 1 approx) | 0 | 0 | 0 | 21 | 4 | 0 | Phường An Khánh, Phường Bình Trưng, Thảo Điền |
+| Hồ Con Rùa – Quận 3 | 2 | 19 (5 exact · 14 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 1 (0 exact · 1 approx) | 14 | 2 | 10 | Phường Sài Gòn, Phường Tân Định, Phường Xuân Hòa |
+| Bến Vân Đồn – Quận 4 | 2 | 51 (12 exact · 39 approx) | 0 | 1 (0 exact · 1 approx) | 0 | 0 | 21 | 1 | 19 | Phường Cầu Ông Lãnh, Phường Khánh Hội, Phường Vĩnh Hội, Phường Xóm Chiếu |
+| Hồ Thị Kỷ – Quận 10 | 2 | 17 (4 exact · 13 approx) | 0 | 0 | 0 | 0 | 15 | 0 | 5 | Phường Bàn Cờ, Phường Chợ Quán, Phường Cầu Ông Lãnh, Phường Vườn Lài |
 | Ba Son – Golden River | 2 | 2 (1 exact · 1 approx) | 0 | 1 (1 exact · 0 approx) | 0 | 0 | 2 | 1 | 1 | Phường Sài Gòn |
 
 ## Category-level coverage (establishments offering ≥1 item in the category)
