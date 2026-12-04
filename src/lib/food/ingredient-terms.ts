@@ -1,5 +1,5 @@
 /**
- * D203 — "Exclude ingredients" understands Vietnamese. Dish ingredients are recorded in English ("grilled pork chop"),
+ * D206 — "Exclude ingredients" understands Vietnamese. Dish ingredients are recorded in English ("grilled pork chop"),
  * so a typed "thịt heo" or "nghêu" used to match almost nothing. Each typed word is looked up here (with its accents
  * first — "bò" beef vs "bơ" avocado — then without, for people who type without accents) and the dish is excluded
  * when the word or any of its English terms appears in its ingredients or names, as a whole word (so "tôm" no longer

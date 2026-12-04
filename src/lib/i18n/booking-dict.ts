@@ -77,7 +77,7 @@ const vi = {
   save: "Lưu cài đặt", saved: "Đã lưu.",
   noOffers: "Chưa có lớp nào có lịch tuần để nhận đặt chỗ. Thêm giờ học cho lớp trong trang của bạn rồi xuất bản.",
   noTimes: "Lớp này chưa có giờ học hằng tuần (hoặc “Theo lịch hẹn”) — chưa nhận đặt chỗ.",
-  notifySeam: "Báo yêu cầu mới: chấm đỏ trên tab này. Email / Zalo: cần PO duyệt (dịch vụ ngoài).",
+  notifySeam: "Báo yêu cầu mới: chấm đỏ trên tab này, và email khi K’s đã bật gửi email (tắt trong Tài khoản → Hồ sơ). Zalo: sau.",
   errors: {
     booking_off: "Lớp này chưa nhận đặt chỗ.", not_a_class_time: "Đây không phải giờ học của studio.", too_late: "Đã quá giờ nhận đặt cho buổi này.",
     too_far: "Chỉ đặt được trong 2 tuần tới.", full: "Buổi này đã đầy.", already_booked: "Bạn đã có yêu cầu cho buổi này.",
@@ -161,7 +161,7 @@ const en: typeof vi = {
   save: "Save settings", saved: "Saved.",
   noOffers: "No class has a weekly timetable to book yet. Add class times on your page and publish it.",
   noTimes: "This class has no weekly times (or is by appointment) — it cannot take bookings yet.",
-  notifySeam: "New requests: a red dot on this tab. Email / Zalo: needs PO approval (outside service).",
+  notifySeam: "New requests: a red dot on this tab, plus an e-mail once K's has e-mail turned on (switch off in Account → Profile). Zalo: later.",
   errors: {
     booking_off: "This class is not taking bookings.", not_a_class_time: "That is not one of the studio's class times.", too_late: "Bookings for this class have closed.",
     too_far: "You can book up to 2 weeks ahead.", full: "This class is full.", already_booked: "You already have a request for this class.",

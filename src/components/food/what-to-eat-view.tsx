@@ -228,7 +228,7 @@ export function WhatToEatView() {
     if (map[id]) set(map[id]);
   };
 
-  // D203 (PO): filters with no data behind them stay, labelled "not enough data yet". Takeaway has no field in the
+  // D206 (PO): filters with no data behind them stay, labelled "not enough data yet". Takeaway has no field in the
   // data at all; delivery and atmosphere are labelled until at least one place has them recorded.
   const noData = new Set<string>(["takeaway",
     ...(restaurants.some((r) => !r.isSample && r.deliveryLinks.length) ? [] : ["delivery"]),

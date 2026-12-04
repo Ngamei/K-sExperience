@@ -1,10 +1,49 @@
 # QA report
 
-## Eat today filter audit + fixes — D203 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, from `main` @ `029991e`)
+## Eat today filter audit + fixes — D206 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, from `main` @ `029991e`)
 - **Audit** (vitest script over the real data, lunch, Bến Thành, 2026-12-04 12:00; script not committed): diet 0 violations for all 7 preferences; distance ≤2/5/10 km never shows a farther place; open now never keeps a known-closed place (hours known for 300/1,053 places); allergens remove 3–33 dishes; spice limits drop unknown-spice dishes (49/204) by design. Weak/empty: meal is ranking-only (Lunch: 56 of 135 placed dishes fit; "Only lunch" narrows); budget — price tier on 22/1,053 places, Under 30k leaves 133/135 shown branches "unconfirmed"; dine-in = takeaway = delivery (0 places with delivery links); atmosphere — 0 places with atmosphere; office lunch = everyday top 6; goals barely change the top 6.
 - **After the fix:** "thịt heo" excludes 58 dishes (was 1), "tôm" = "shrimp" (24), "nghêu" 3 (was 0); taste umami/herbal/rich/sweet/sour/savory → 6/6 matches in the top 6 (was 3–5/6), salty 0→2/6, spicy 1→3/6; protein poultry 3→6/6, fish 4→6/6, egg 2→4/6.
 - Phone check (iPhone 13 emulation): How → "Takeaway · not enough data yet", "Delivery · not enough data yet"; Atmosphere shows the note.
-- `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **461/461** (60 files, incl. new `tests/unit/ingredient-terms.test.ts`), build ✓, `test:e2e` **235 passed** (incl. new D203 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
+- `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **461/461** (60 files, incl. new `tests/unit/ingredient-terms.test.ts`), build ✓, `test:e2e` **235 passed** (incl. new D206 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
+
+## Auto-confirm (SePay) + booking e-mails (Resend) — D205, migration 0042 (2026-12-04, branch `claude/payments-notify`, merged with `main` @ `ad542d3`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS) | ✅ ALL DB TESTS PASSED (**520**); 22 new `AC:` checks — off by default; on needs key + payout account; owner-only key (letters+digits, shown once, hash + hint only); customers / managers refused where expected; `booking_auto_confirm` not executable by anon / authenticated, executable by service_role; unknown or replaced key → `bad_key`, not logged; wrong amount / other account / foreign code → logged, booking still held, nothing charged; right code (lower-case, dash-less) + amount + spaced account → confirmed, `paid_marked_by` null; same SePay id → `duplicate`; second transfer → `already_paid`; ad-attributed booking charged **exactly once**; `booking-auto-paid` notice to owner + manager; turned off → `disabled`; late transfer with room → confirmed; last outcome visible to managers. 9 new `EM:` checks — studio e-mail per owner/manager, customer "confirmed" e-mail, earlier flows queued, no e-mail for a held place, outbox staff-only, opt-out skipped, claim returns e-mail + booking facts, a sent row is never claimed again |
+| 2 | `tests/unit/sepay-webhook.test.ts` | ✅ 10 tests — SePay **doc sample** (verbatim from github.com/sepayvn/laravel-sepay README) + derived variants: API-Key header forms, booking-code extraction (no false matches), refusals |
+| 3 | `tests/unit/email-templates.test.ts` | ✅ 6 tests — VI + EN for all 12 kinds, HCMC time, amount + transfer message, studio / customer links, HTML escaping, one-line subjects |
+| 4 | `e2e-auth/payments-notify.spec.ts` | ✅ 2 tests × desktop + mobile: owner adds payout account → creates key (shown once, then hint) → turns on → Book now held → wrong amount / wrong key do nothing → matching transfer (mock `/__sepay`) confirms → owner turns off; Profile e-mail opt-out persists |
+| 5 | Deno `deno check` of both Edge Functions (deno 2.9.6, supabase-js from jsr) + local smoke of `payment-webhook` against a stub RPC server | ✅ confirmed → 200 `{"success":true}`; bad / missing key → 401; money out → 200 `ignored_out`; RPC parameters as in the SQL signature |
+| 6 | `npm run qa` | ✅ exit 0 — typecheck · lint · **474** unit/integration · build · e2e **231** + 3 skipped · auth e2e **122** · modules e2e **74** |
+| 7 | Follow-up: EN price unit (`src/lib/i18n/unit.ts`, "buổi" → "session", "người" → "person", owner's own text unchanged) + renumber D202 → D205 | ✅ unit `unit-label.test.ts` (2); auth e2e `payments-notify` asserts "/ session" on the page and "450.000₫/ session" in the sheet; `npm run qa` exit 0 — **476** unit/integration · e2e **231** + 3 skipped · auth e2e **122** · modules e2e **74** |
+| 8 | After merging `main` @ `527b39a` (#80 0040, #83 0041) | ✅ `npm run test:db` ALL DB TESTS PASSED (**542**); `npm run qa`: typecheck · lint · **490** unit/integration · build · e2e **233** + 3 skipped · auth e2e **124** · modules e2e 73 + 1 timing flake (`business-profiles` cafe hero image `naturalWidth` read before load; unrelated) → re-run `npm run test:e2e-modules` **74/74**. An earlier run hit the same kind of image-load flake in `e2e/business-profile.spec.ts` (re-run 12/12). |
+
+Not verified: the live Supabase project (merge applies 0042; the two Edge Functions need the PO's manual deploy); real SePay / Resend deliveries (need the PO's accounts and secrets, `docs/PAYMENTS_NOTIFY.md`); vendor pages (sepay.vn, resend.com, payos.vn) were blocked from the build environment.
+## Promotion presets + first-visit cap 90 % + package rule — D204, migration 0041 (2026-12-04, branch `claude/promotion-presets`, `main` @ `df0d7e4` (#80, 0040) merged in)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS) | ✅ ALL DB TESTS PASSED (**511**, incl. #80's `WP:`); 11 new `D204:` checks — no preset default daily cap until staff set one; admin sets it (other settings kept); < 1.000₫ refused; an owner cannot set it but reads it; first-visit cap is 90 % after 0041; **91 % refused, 90 % allowed**; a package without a link is refused with no K's-booked class (incl. by-appointment) and allowed with one; a page with a K's-booked class publishes a package without a link |
+| 2 | `tests/unit/promotion-presets.test.ts` | ✅ 10 tests — each preset → exact `save_campaign` payload (pay model, placements, radius, offer: first-visit class → trial → venue); blocks (promotion off, staff price null, no trial); default daily cap (null → owner chooses, raised to one charge); estimates from staff prices only; saved campaign → preset; "Gợi ý tuần này" (staff weekly price only, next open week); cap 90 % (45.000/450.000 ok, 40.500 refused) |
+| 3 | `tests/unit/partner-content.test.ts` | ✅ + D204 package rule (`offerMissing` / `pageBooksOnKs`) |
+| 4 | `e2e-auth/promotion.spec.ts` (desktop + mobile, `sample-pilates-studio`) | ✅ Admin sets the default daily cap; owner sees presets, "Khách mới" picked, cap prefilled 200.000, estimate 50.000/booking · 4/day · balance 10, "Lớp thử" blocked (no trial); start → mock campaign `per_booking`, `["nearby"]`, 2 km, cap 200.000; reload → recognised as its preset; "Tăng lượt xem" → `per_tap`, both placements; "Gợi ý tuần này" → 300.000/week, balance covers 1, buys the next open week (sample refused); "Tự chọn" → full form, pause/resume as before |
+| 5 | `e2e-auth/booking-prepay.spec.ts` (desktop + mobile) | ✅ first-visit form shows "tối đa giảm 90%"; 35.000 of 450.000 (−92 %) refused + save disabled; 45.000 (−90 %) saved and booked |
+| 6 | `e2e-auth/bookings.spec.ts` D198 (desktop + mobile) | ✅ the package needs a link until a class is booked on K's, then publishes without one; public page shows "Mua tại studio" with no outside link |
+| 7 | `npm run qa` | ✅ exit 0 — typecheck · lint · **472** unit/integration · build · e2e **233** + 3 skipped · auth e2e **120** · modules e2e **74** |
+
+Not verified: the live Supabase project (0041 applies on merge to `main`, after 0040, D65).
+## Ad map pins + "Gợi ý tuần này" — D203, migration 0040 (2026-12-04, branch `claude/promo-map-pins-weekly`, from `main` @ `a16cdb0`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (11 new `WP:` checks: max per area, one view per viewer, both weekly places near the point, `exclude`, far point / other placement, samples never, a tap counted but never charged, hidden page drops out, anon-callable, off → empty) | ✅ CI on `e6e6623`; after merging `main` @ `029991e`: ALL DB TESTS PASSED (**500**, 11 `WP:`) (`supabase-deploy.yml` → test:db on the PR) |
+| 2 | `tests/unit/sponsored.test.ts` (+3 `withWeeklyBlock` tests) | ✅ CI on `e6e6623`; locally after the merge (rows 1, 5) |
+| 3 | `e2e-auth/promotion.spec.ts` new test: top ad + block after the 8th result holding the two weekly places, organic order unchanged, "weekly spot" explanation, 3 labelled map callouts, opening one counts a slot tap and opens the place, off → nothing | ✅ CI on `e6e6623`; locally after the merge (rows 1, 5) |
+| 4 | `npm run qa` | ✅ CI on `e6e6623` (original session could not run it locally); see row 5 |
+| 5 | After merging `main` @ `029991e` (D200 → **D203**; `exchange:export` regenerated): `npm run qa` | ✅ typecheck · lint · unit+integration **461/461** (59 files) · build · `test:e2e` **233 passed** · `test:e2e-auth` **120 passed** (incl. PROMO-06) · `test:e2e-modules` **74 passed** (auth + modules steps re-run separately after a 30-min tool time-out; no failures) |
+
+Not verified: the live Supabase project (merge to `main` applies 0040, D65); promotion stays off until the PO sets prices.
 
 ## Eat today: savoury dishes and sweets & snacks shown apart — D202 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, from `main` @ `2b2ac6a`)
 - Browser check (Playwright 1280×900, `next dev`, clock 12:00 HCMC): Lunch + Office lunch + Under 50k + No pork + Vegan, Show all → headings **Savoury dishes**, **Sweets & snacks**; card order `savory | sweet sweet sweet snack sweet snack sweet` (was mixed). Default lunch (all savoury) shows no headings.

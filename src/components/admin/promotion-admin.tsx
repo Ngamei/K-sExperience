@@ -48,7 +48,7 @@ function SettingsForm({ s }: { s: PromotionSettings | null }) {
   const num = (n: number | null | undefined) => (n == null ? "" : String(n));
   const [v, setV] = useState({
     enabled: s?.enabled ?? false, price_per_booking: num(s?.price_per_booking), price_per_tap: num(s?.price_per_tap), weekly_slot_price: num(s?.weekly_slot_price),
-    max_weekly_slots_per_area: num(s?.max_weekly_slots_per_area ?? 2), topup_amounts: (s?.topup_amounts ?? []).join(", "),
+    max_weekly_slots_per_area: num(s?.max_weekly_slots_per_area ?? 2), default_daily_cap: num(s?.default_daily_cap), topup_amounts: (s?.topup_amounts ?? []).join(", "),
     bank_bin: s?.bank_bin ?? "", bank_account_no: s?.bank_account_no ?? "", bank_account_name: s?.bank_account_name ?? "",
   });
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
@@ -58,7 +58,7 @@ function SettingsForm({ s }: { s: PromotionSettings | null }) {
     try {
       await saveSettings(sb, {
         enabled: v.enabled, price_per_booking: toNum(v.price_per_booking), price_per_tap: toNum(v.price_per_tap), weekly_slot_price: toNum(v.weekly_slot_price),
-        max_weekly_slots_per_area: toNum(v.max_weekly_slots_per_area) ?? 2,
+        max_weekly_slots_per_area: toNum(v.max_weekly_slots_per_area) ?? 2, default_daily_cap: toNum(v.default_daily_cap),
         topup_amounts: v.topup_amounts.split(",").map((x) => toNum(x)).filter((x): x is number => x !== null),
         bank_bin: v.bank_bin, bank_account_no: v.bank_account_no, bank_account_name: v.bank_account_name,
       });
@@ -77,6 +77,7 @@ function SettingsForm({ s }: { s: PromotionSettings | null }) {
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {input("price_per_booking", A.pricePerBooking)}{input("price_per_tap", A.pricePerTap)}{input("weekly_slot_price", A.weeklyPrice)}{input("max_weekly_slots_per_area", A.maxSlots)}
       </div>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">{input("default_daily_cap", A.defaultCap)}</div>
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {input("topup_amounts", A.amounts)}{input("bank_bin", A.bin)}{input("bank_account_no", A.account)}{input("bank_account_name", A.accountName)}
       </div>
