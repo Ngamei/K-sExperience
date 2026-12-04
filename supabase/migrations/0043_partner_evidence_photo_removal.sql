@@ -1,4 +1,4 @@
--- 0041 · D201 — PO "3-4-2" step 4 (04/12/2026): partner portal gaps.
+-- 0043 · D206 — PO "3-4-2" step 4 (04/12/2026): partner portal gaps.
 --
 --   PARTNER-06 · Evidence files for ownership disputes (Flow 5). Until now a claimant could only type evidence (D104
 --   kept uploads "not built"). A private bucket `partner-evidence` now takes up to 6 files per dispute (JPG / PNG /

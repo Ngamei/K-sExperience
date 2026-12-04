@@ -169,7 +169,7 @@ createServer(async (req, res) => {
     res.writeHead(200, { "content-type": "image/png", "access-control-allow-origin": "*" });
     return res.end(Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mN8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg==", "base64"));
   }
-  // ---- 0041 (D201, PARTNER-06): private partner-evidence bucket — <dispute id>/<file>; the claimant adds/removes while
+  // ---- 0043 (D206, PARTNER-06): private partner-evidence bucket — <dispute id>/<file>; the claimant adds/removes while
   // the dispute is open or more evidence is asked (≤ 6 files); the claimant and staff list / open (signed link).
   {
     const EV = "partner-evidence";
@@ -205,7 +205,7 @@ createServer(async (req, res) => {
       return send(res, 200, gone);
     }
   }
-  // D201 (PARTNER-15): staff (or the branch's team) delete a partner-media file.
+  // D206 (PARTNER-15): staff (or the branch's team) delete a partner-media file.
   if (p === "/storage/v1/object/partner-media" && req.method === "DELETE") {
     const sub = subOf(req), body = await readBody(req), gone = [];
     for (const path of body.prefixes ?? []) if (isStaff(sub) || db.partner.access.some((a) => a.establishment_id === path.split("/")[0] && a.user_id === sub && !a.revoked_at)) { delete db.objects[`partner-media/${path}`]; gone.push({ name: path }); }
@@ -451,7 +451,7 @@ createServer(async (req, res) => {
   }
   // ---- 0020 Partner Portal (D99). Emulates the RPC rules; the real RLS + functions are tested in PostgreSQL. -------
   if (p === "/__partner") return send(res, 200, db.partner);
-  // Test hook (D201): a published page (optionally with photos) whose owner is this signed-up test user.
+  // Test hook (D206): a published page (optionally with photos) whose owner is this signed-up test user.
   if (p === "/__partner-pub") {
     const est = url.searchParams.get("est"), photos = (url.searchParams.get("photos") ?? "").split(",").filter(Boolean), u = db.users.find((x) => x.email === url.searchParams.get("owner"));
     if (u && !db.partner.access.some((a) => a.establishment_id === est && a.user_id === u.id && !a.revoked_at)) db.partner.access.push({ id: randomUUID(), establishment_id: est, user_id: u.id, role: "owner", source: "invitation", created_at: new Date().toISOString(), revoked_at: null });
@@ -657,7 +657,7 @@ createServer(async (req, res) => {
         return send(res, 200, { published_at: P.pubs[a.est].published_at, name_or_address_changed: changed });
       }
       if (fn === "remove_partner_update") { const pubs = P.history.filter((h) => h.establishment_id === a.est && h.action === "publish"); const prev = pubs[pubs.length - 2]; if (prev) P.pubs[a.est].content = prev.content; else delete P.pubs[a.est]; notifyAll(a.est, "update-removed", { reason: a.reason }); return send(res, 204); }
-      // 0041 (D201): one photo off the published page and the draft, with a reason the partners are told
+      // 0043 (D206): one photo off the published page and the draft, with a reason the partners are told
       if (fn === "staff_remove_partner_photo") {
         if ((a.reason ?? "").trim().length < 5) return refuse("reason_required");
         const pub = P.pubs[a.est]; if (!pub) return refuse("nothing_published");

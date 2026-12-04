@@ -77,6 +77,7 @@ const T = {
   dataNote: { en: "Data note: only {n} of {t} dishes in our catalogue are tagged {x}.", vi: "Lưu ý dữ liệu: chỉ {n}/{t} món trong danh mục được gắn nhãn {x}." },
   budgetNote: { en: "Few places have a recorded price yet, so budget is shown as unconfirmed instead of hiding dishes.", vi: "Ít quán có giá đã ghi nhận, nên ngân sách được ghi là chưa xác nhận thay vì ẩn món." },
   disclaimer: { en: "Suggestions use dish tags and HCMC places with a published source. Prices, opening hours, nutrition and allergens appear only when recorded — never assumed. Always check allergies with the venue.", vi: "Gợi ý dựa trên thành phần món và quán ở TP.HCM có nguồn. Giá, giờ mở cửa, dinh dưỡng và dị ứng chỉ hiện khi có dữ liệu — không phỏng đoán. Luôn hỏi quán về dị ứng." },
+  gSavory: { en: "Savoury dishes", vi: "Món mặn" }, gSweet: { en: "Sweets & snacks", vi: "Món ngọt & ăn vặt" },
   collections: { en: "Quick collections", vi: "Bộ sưu tập nhanh" }, modes: { en: "More ways to choose", vi: "Thêm cách chọn" }, filters: { en: "Filters", vi: "Bộ lọc" }, showAll: { en: "Show all ({n})", vi: "Xem tất cả ({n})" }, showFewer: { en: "Show fewer", vi: "Thu gọn" }, removeFilter: { en: "Remove filter", vi: "Bỏ lọc" }, apply: { en: "Show suggestions", vi: "Xem gợi ý" },
 } as const;
 // D183 — city/country names follow the chosen destination.
@@ -118,14 +119,10 @@ export const useWte = create<WteState>()((set, get) => ({
 }));
 
 /** Selection pill in the pastel theme (soft sage when active). */
+// Same chip as the advanced filters below (one size in the whole panel). No tick inside: adding one made a
+// selected option wider and pushed the rest of the row on phones; the filled sage state + aria-pressed mark it.
 function Pill({ active, onClick, children, testid, title, className }: { active: boolean; onClick: () => void; children: React.ReactNode; testid?: string; title?: string; className?: string }) {
-  return (
-    <button type="button" onClick={onClick} aria-pressed={active} data-testid={testid} title={title}
-      className={cn("inline-flex h-9 shrink-0 items-center gap-1 rounded-full border px-3.5 text-[13px] font-medium transition-colors",
-        active ? "border-forest/50 bg-sage-soft text-forest" : "border-line bg-paper text-charcoal hover:border-forest/40", className)}>
-      {active && <Check className="size-3.5" />}{children}
-    </button>
-  );
+  return <Chip active={active} onClick={onClick} data-testid={testid} title={title} className={className}>{children}</Chip>;
 }
 function Row({ label, children, scroll = true, labelClassName }: { label: string; children: React.ReactNode; scroll?: boolean; labelClassName?: string }) {
   return (
@@ -136,9 +133,11 @@ function Row({ label, children, scroll = true, labelClassName }: { label: string
   );
 }
 
-export function WhatToEatView() {
-  const { locale } = useT();
-  const l = locale as Lc;
+/**
+ * The filters the person chose (temporary choices + saved preferences) and the matching recommendations. Shared by
+ * the suggestion list and "Surprise me" (D201), so both always answer the same filters.
+ */
+export function useWteRecommend() {
   const { dishes, dishById } = useFoodData();
   const availability = useRealAvailability(); // never sample venues in recommendations
   const tried = useUser((s) => s.tried);
@@ -146,13 +145,9 @@ export function WhatToEatView() {
   const notes = useUser((s) => s.notes);
   const prefs = useUser((s) => s.preferences);
   const st = useWte();
-  const { f, set, setUi } = st;
-  const [open, setOpen] = useState(false);
-  const resultsRef = useRef<HTMLElement>(null);
+  const { f } = st;
   // C3: one shared origin (Bến Thành by default, no GPS) — the same one Nearby and the Catalogue use.
   const origin = useFilters((s) => s.originCoords);
-  useAutoLocate(true);
-
   const { savedOff, spiceOff, budgetId, budgetMode, customBudget } = st;
   const filters: WhatToEatFilters = useMemo(() => {
     const preset = BUDGET_PRESETS.find((b) => b.id === budgetId);
@@ -172,6 +167,21 @@ export function WhatToEatView() {
     history: { tried, saved, ratings: Object.fromEntries(Object.entries(notes).filter(([, n]) => n.rating).map(([id, n]) => [id, n.rating!])), notInterested: new Set(st.notInterested) },
   }), [availability, origin, dishById, tried, saved, notes, st.notInterested]);
   const res = useMemo(() => recommend(dishes, filters, ctx), [dishes, filters, ctx]);
+  return { filters, ctx, res };
+}
+
+export function WhatToEatView() {
+  const { locale } = useT();
+  const l = locale as Lc;
+  const { dishes } = useFoodData();
+  const prefs = useUser((s) => s.preferences);
+  const st = useWte();
+  const { f, set, setUi } = st;
+  const [open, setOpen] = useState(false);
+  const resultsRef = useRef<HTMLElement>(null);
+  useAutoLocate(true);
+
+  const { filters, ctx, res } = useWteRecommend();
   const blockers = useMemo(() => (res.eligible === 0 ? explainEmpty(dishes, filters, ctx) : []), [res.eligible, dishes, filters, ctx]);
   const pickedRec = st.picked ? res.results.concat(res.alternatives).find((x) => x.dish.id === st.picked) ?? null : null;
   const [pickedState] = useState<Recommendation | null>(null);
@@ -179,6 +189,11 @@ export function WhatToEatView() {
   // D163: the first three matches; "Show all" lists every match with a place (top picks first).
   const [showAll, setShowAll] = useState(false);
   const shown: Recommendation[] = picked ? [picked] : showAll ? res.allPlaced : res.results.slice(0, 3);
+  // D202: savoury first, then sweets & snacks — each keeps the ranking order.
+  const groups = ([
+    { key: "savory", title: "gSavory", items: shown.filter((x) => x.dish.category === "savory") },
+    { key: "sweet", title: "gSweet", items: shown.filter((x) => x.dish.category !== "savory") },
+  ] as const).filter((g) => g.items.length > 0);
 
   const toggle = <V extends string>(xs: V[], v: V) => (xs.includes(v) ? xs.filter((x) => x !== v) : [...xs, v]);
   const scrollToResults = () => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -275,8 +290,16 @@ export function WhatToEatView() {
               <>
                 {shown.length === 0
                   ? <p className="mt-2 rounded-2xl border border-dashed border-line bg-paper p-4 text-sm text-muted" data-testid="wte-no-placed">{t("noPlacedMatch", l)}</p>
-                  : <div className="mt-3 grid gap-3 md:grid-cols-3" data-testid="wte-results">
-                      {shown.map((x) => <RecCard key={x.dish.id} rec={x} l={l} onNotInterested={() => setUi({ notInterested: [...st.notInterested, x.dish.id], picked: null })} />)}
+                  : <div className="mt-3 space-y-5" data-testid="wte-results">
+                      {/* D202 (PO): savoury dishes and sweets/snacks are shown apart; headings only when both are present. */}
+                      {groups.map((g) => (
+                        <section key={g.key} data-testid={`wte-group-${g.key}`} aria-label={groups.length > 1 ? t(g.title, l) : undefined}>
+                          {groups.length > 1 && <h3 className="mb-2 font-display text-lg text-forest" data-testid="wte-group-title">{t(g.title, l)}</h3>}
+                          <div className="grid gap-3 md:grid-cols-3">
+                            {g.items.map((x) => <RecCard key={x.dish.id} rec={x} l={l} onNotInterested={() => setUi({ notInterested: [...st.notInterested, x.dish.id], picked: null })} />)}
+                          </div>
+                        </section>
+                      ))}
                     </div>}
               </>
             )}
@@ -307,8 +330,8 @@ export function WhatToEatView() {
               {MEALS.map((m) => <Pill key={m} active={f.meal === m} onClick={() => set({ meal: f.meal === m ? "any" : m })} testid={`wte-meal-${m}`}>{MEAL_L[m][l]}</Pill>)}
               {f.meal !== "any" && (
                 <button type="button" onClick={() => set({ strictMeal: !f.strictMeal })} aria-pressed={f.strictMeal} data-testid="wte-strict-meal"
-                  className={cn("inline-flex h-9 shrink-0 items-center gap-1 rounded-full border border-dashed px-3 text-[12px]", f.strictMeal ? "border-forest/60 bg-sage-soft text-forest" : "border-line text-muted")}>
-                  {f.strictMeal && <Check className="size-3.5" />}{t("onlyMeal", l, { m: MEAL_L[f.meal as Exclude<Meal, "any">][l].toLowerCase() })}
+                  className={cn("inline-flex h-8 shrink-0 items-center rounded-full border border-dashed px-3 text-xs font-medium transition-colors", f.strictMeal ? "border-solid border-forest/50 bg-sage-soft text-forest" : "border-line text-muted")}>
+                  {t("onlyMeal", l, { m: MEAL_L[f.meal as Exclude<Meal, "any">][l].toLowerCase() })}
                 </button>
               )}
             </Row>
@@ -438,7 +461,7 @@ function RecCard({ rec, l, onNotInterested }: { rec: Recommendation; l: Lc; onNo
   return (
     // C2: compact on phones (one reason, one caution, icon-only secondary actions); the allergen status and the branch
     // block are never trimmed. Hidden lines stay in the DOM for screen readers' context and wider screens.
-    <article className="flex flex-col rounded-3xl border border-line/80 bg-paper p-3 shadow-sm sm:p-4" data-testid="wte-card" data-dish-id={d.id}>
+    <article className="flex flex-col rounded-3xl border border-line/80 bg-paper p-3 shadow-sm sm:p-4" data-testid="wte-card" data-dish-id={d.id} data-category={d.category}>
       <div className="flex items-center gap-3 sm:items-start">
         <DishThumb dish={d} size={56} className="bg-ivory sm:hidden" />
         <DishThumb dish={d} size={72} className="hidden bg-ivory sm:block" />

@@ -1969,7 +1969,7 @@ insert into results select 'K: republishing keeps the owner''s choice (booking s
   from booking_settings where establishment_id = 'sample-pilates-studio' and offer_key = (select v from bk where k = 'kskey');
 -- end 0037 ------------------------------------------------------------------------------------------------
 -- end 0020 ------------------------------------------------------------------------------------------------
--- 0041 D201: dispute evidence files (PARTNER-06) + Admin removes one partner photo (PARTNER-15) -------------------
+-- 0043 D206: dispute evidence files (PARTNER-06) + Admin removes one partner photo (PARTNER-15) -------------------
 reset role;
 insert into auth.users (id, email, email_confirmed_at) values
   ('00000000-0000-0000-0000-000000000501', 'ev-owner@example.com', now()),
@@ -2065,6 +2065,6 @@ select staff_remove_partner_photo('banh-mi-huynh-hoa', 'banh-mi-huynh-hoa/cccccc
 reset role;
 insert into results select 'E: the last photo removed → no photos key left', not (content ? 'photos') from partner_publications where establishment_id = 'banh-mi-huynh-hoa';
 insert into results select 'E: staff_remove_partner_photo is not callable by anon', not has_function_privilege('anon', 'staff_remove_partner_photo(text, text, text)', 'execute');
--- end 0041 ------------------------------------------------------------------------------------------------
+-- end 0043 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(coalesce(ok, false)) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;  -- a NULL check (e.g. a row RLS hid) is a failure

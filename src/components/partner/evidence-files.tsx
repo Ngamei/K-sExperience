@@ -1,6 +1,6 @@
 "use client";
 /**
- * D201 (PARTNER-06): evidence files of one ownership dispute (Flow 5), private bucket `partner-evidence`.
+ * D206 (PARTNER-06): evidence files of one ownership dispute (Flow 5), private bucket `partner-evidence`.
  * The claimant adds and removes files while the dispute is open or more evidence is asked (`editable`); the claimant
  * and K's Admin open them through 10-minute signed links. RLS decides who may do what; this only shows it.
  */

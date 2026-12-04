@@ -173,7 +173,7 @@ function Claim({ id, userId, email }: { id: string; userId: string; email: strin
     <div className="mb-3"><p className="font-medium">{listing.data.name}</p><p className="text-xs text-muted">{listing.data.address} · {listing.data.neighbourhood}</p></div>
   );
   if (owned.data) {
-    // D201 (PARTNER-06): while K's checks, the claimant can still add evidence files (licence, tax registration…).
+    // D206 (PARTNER-06): while K's checks, the claimant can still add evidence files (licence, tax registration…).
     if (open?.status === "open") return <section className={card} data-testid="partner-dispute-sent">{head}<h2 className="font-display text-xl text-forest">{s.disputeSent}</h2><p className="mt-1 text-sm text-muted">{s.disputeSentBody}</p><EvidenceFiles disputeId={open.id} editable /></section>;
     return (
       <section className={card} data-testid="partner-dispute">

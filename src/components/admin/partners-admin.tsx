@@ -313,7 +313,7 @@ function Updates() {
             <div className="flex flex-wrap items-center gap-2"><strong className="font-medium">{look.name(p.establishment_id)}</strong> <span className="text-xs text-muted">published {when(p.published_at)}</span>{p.hidden && <Badge tone="warn">hidden</Badge>}
               <a href={`/places/${p.establishment_id}/`} target="_blank" rel="noreferrer" className="ml-auto text-xs underline">View published page <ExternalLink className="inline size-3" /></a></div>
             <pre className="mt-2 max-h-40 overflow-auto rounded-lg bg-ivory-deep p-2 text-[11px]">{JSON.stringify(p.content, null, 2)}</pre>
-            {/* D201 (PARTNER-15): take one photo off the page (and the draft) instead of the whole update; the owner is told why. */}
+            {/* D206 (PARTNER-15): take one photo off the page (and the draft) instead of the whole update; the owner is told why. */}
             {(p.content.photos ?? []).length > 0 && (
               <div className="mt-2 flex flex-wrap gap-2" data-testid="admin-update-photos">
                 {(p.content.photos ?? []).map((ph, i) => (
@@ -397,7 +397,7 @@ function Disputes() {
           <li key={d.id} className="rounded-xl border border-line/70 p-3 text-sm" data-testid="admin-dispute-row">
             <p><strong className="font-medium">{look.name(d.establishment_id)}</strong> · claimant {look.email(d.claimant_id)} ({d.role}) <Badge tone={d.status === "open" ? "warn" : "outline"}>{d.status}</Badge></p>
             <p className="mt-1 whitespace-pre-wrap rounded-lg bg-ivory-deep p-2 text-xs">{d.evidence}</p>
-            {/* D201 (PARTNER-06): the claimant's files (private bucket; 10-minute links) */}
+            {/* D206 (PARTNER-06): the claimant's files (private bucket; 10-minute links) */}
             <EvidenceFiles disputeId={d.id} editable={false} strings={{ title: "Evidence files", empty: "No files.", open: "Open" }} />
             {d.decision_reason && <p className="mt-1 text-xs text-muted">Decision: {d.decision_reason}</p>}
             {d.status === "open" && (

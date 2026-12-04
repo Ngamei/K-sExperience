@@ -1,5 +1,5 @@
 /**
- * D201 — partner portal gaps, end to end against the mock (mock-supabase.mjs emulates 0041; the real storage policies,
+ * D206 — partner portal gaps, end to end against the mock (mock-supabase.mjs emulates 0043; the real storage policies,
  * the 6-file cap and the RPC are tested in PostgreSQL by `npm run test:db`, `E:` checks).
  * PARTNER-06: a claimant adds evidence files to an ownership dispute; Admin opens them; the current owner never sees them.
  * PARTNER-15: Admin removes one photo from a published page (not the whole update); the owner is told why.

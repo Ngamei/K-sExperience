@@ -188,7 +188,7 @@ export async function addDisputeEvidence(sb: SupabaseClient, disputeId: string, 
   const { error } = await sb.rpc("add_partner_dispute_evidence", { did: disputeId, evidence_text: evidence }); fail(error);
 }
 /**
- * D201 (PARTNER-06, migration 0041): evidence files for a dispute, in the private `partner-evidence` bucket under
+ * D206 (PARTNER-06, migration 0043): evidence files for a dispute, in the private `partner-evidence` bucket under
  * `<dispute id>/…`. RLS: only the claimant adds / removes (while open or more evidence is asked, ≤ 6 files); the
  * claimant and K's staff read (short-lived signed links); never the current owner or the public.
  */
@@ -286,7 +286,7 @@ export async function publicationHistory(sb: SupabaseClient, id: string): Promis
   return (data ?? []) as HistoryRow[];
 }
 /**
- * D201 (PARTNER-15, migration 0041): staff take one photo off a published page (and its draft) with a reason the
+ * D206 (PARTNER-15, migration 0043): staff take one photo off a published page (and its draft) with a reason the
  * partners are told; the file is then deleted from `partner-media` (staff may). Returns the page's remaining photos.
  */
 export async function removePartnerPhoto(sb: SupabaseClient, id: string, photo: string, reason: string): Promise<string[]> {

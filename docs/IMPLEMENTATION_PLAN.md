@@ -112,7 +112,7 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] D199 follow-ups blocked on PO: automatic confirmation via payOS / SePay / Casso (BOOK-04); payment window + first-visit discount cap defaults; phone verification for one-offer-per-customer
 - [x] D197 Book now (migration 0039, WS3): instant mode, confirmed at once at the studio, 15-min hold while paying by VietQR, places left on the page (BOOK-05)
 - [ ] D197 follow-up blocked on PO: confirm the 15-min hold default (and auto-confirm, BOOK-04)
-- [ ] D201 Dispute evidence files + Admin single-photo removal (migration 0041, PARTNER-06 / PARTNER-15) — PR open; CI evidence pending
+- [ ] D206 Dispute evidence files + Admin single-photo removal (migration 0043, PARTNER-06 / PARTNER-15) — PR open; CI evidence pending
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`
 - [x] D110 Shopping built and open as a pilot (8 sourced products, no stores yet) — all seven experiences built
 - [x] D115 Admin experience switch (option C): one experience choice for the whole Admin, per-experience Overview
