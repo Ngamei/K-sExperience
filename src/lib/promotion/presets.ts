@@ -7,20 +7,20 @@
  *                   first-visit offer (or else the trial class) when one exists.
  *   trial_list    — "Lớp thử · Danh sách Pilates": per booking, category list, promotes the trial class (needs one).
  *   more_views    — "Tăng lượt xem": per tap, Nearby + category list, the whole venue.
+ *   weekly_pick   — "Gợi ý tuần này": buy the next open weekly slot (0036 buy_weekly_slot) — the place then shows in the
+ *                   customer-side weekly block (D203, 0040). Fixed staff price per week, paid from the balance.
  *   custom        — "Tự chọn": the full form.
- *
- * Left out on purpose: "Gợi ý tuần này" (a weekly slot) waits for the customer-side weekly block (PR #80, D200) to be
- * on main; the weekly grid below the campaign still sells slots as before.
  *
  * Estimates come ONLY from the staff-set prices in promotion_settings — never invented. If a price is null the preset
  * is shown as "price not set" and cannot be started. The daily cap starts from the staff default (null → the owner
  * must type one).
  */
-import type { Campaign, CampaignInput, PayModel, PromotionSettings } from "./api";
+import type { Campaign, CampaignInput, PayModel, PromotionSettings, WeekCell } from "./api";
 import type { Placement } from "./sponsored";
 
-export type PresetId = "new_customers" | "trial_list" | "more_views" | "custom";
-export type ReadyPresetId = Exclude<PresetId, "custom">;
+/** Presets that build a campaign (save_campaign). */
+export type ReadyPresetId = "new_customers" | "trial_list" | "more_views";
+export type PresetId = ReadyPresetId | "weekly_pick" | "custom";
 
 export interface PresetSpec {
   id: ReadyPresetId;
@@ -38,7 +38,7 @@ export const PRESETS: readonly PresetSpec[] = [
   { id: "trial_list", pay_model: "per_booking", placements: ["category_list"], radius_km: 3, offer: "trial", needsOffer: true },
   { id: "more_views", pay_model: "per_tap", placements: ["nearby", "category_list"], radius_km: 3, offer: "venue", needsOffer: false },
 ];
-export const PRESET_IDS: readonly PresetId[] = [...PRESETS.map((p) => p.id), "custom"];
+export const PRESET_IDS: readonly PresetId[] = [...PRESETS.map((p) => p.id), "weekly_pick", "custom"];
 export const presetSpec = (id: ReadyPresetId): PresetSpec => PRESETS.find((p) => p.id === id)!;
 
 /** What the business has published, as the preset needs it. Titles are the published offer titles (campaign offer_key). */
@@ -58,9 +58,10 @@ export function presetOffer(spec: PresetSpec, ctx: PresetContext): string | null
 export type PresetBlock = "promotion_off" | "price_not_set" | "needs_trial";
 
 /** Why a preset cannot be started right now, or null when it can. */
-export function presetBlock(id: ReadyPresetId, st: PromotionSettings | null | undefined, ctx: PresetContext): PresetBlock | null {
-  const spec = presetSpec(id);
+export function presetBlock(id: Exclude<PresetId, "custom">, st: PromotionSettings | null | undefined, ctx: PresetContext): PresetBlock | null {
   if (!st?.enabled) return "promotion_off";
+  if (id === "weekly_pick") return st.weekly_slot_price == null ? "price_not_set" : null;
+  const spec = presetSpec(id);
   if (presetUnitPrice(st, spec.pay_model) == null) return "price_not_set";
   if (spec.needsOffer && presetOffer(spec, ctx) == null) return "needs_trial";
   return null;
@@ -112,4 +113,16 @@ export function matchPreset(c: Pick<Campaign, "pay_model" | "placements" | "radi
     if (spec.pay_model === c.pay_model && same(spec.placements, c.placements) && Number(c.radius_km) === spec.radius_km && (c.offer_key ?? null) === presetOffer(spec, ctx)) return spec.id;
   }
   return "custom";
+}
+
+/** "Gợi ý tuần này": the weekly price (staff-set) and how many weeks the balance pays for; null when no price. */
+export function weeklyEstimate(st: PromotionSettings | null | undefined, balance: number | null): { unit: number; fromBalance: number | null } | null {
+  const unit = st?.weekly_slot_price ?? null;
+  if (unit == null || unit <= 0) return null;
+  return { unit, fromBalance: balance != null ? Math.floor(balance / unit) : null };
+}
+
+/** The first of the upcoming weeks (promotion_weekly_grid) this business does not hold and that still has a place. */
+export function nextOpenWeek(grid: readonly WeekCell[] | null | undefined): WeekCell | null {
+  return (grid ?? []).find((w) => !w.mine && w.taken < w.capacity) ?? null;
 }

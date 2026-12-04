@@ -270,7 +270,7 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | PROMO-05 | PO | Automatic top-up credit from a bank-notification service (payOS / SePay / Casso) — paid/external service (rule 8) | ⬜ needs PO |
 | PROMO-06 | CC | Map pins for ads ("later" on the B4 board); a "Gợi ý tuần này" block beyond the list's top slot | 🟡 PR open (D203, migration 0040): labelled map callouts for the list's ads; this week's weekly-slot holders as a block after the 8th result; `test:db` `WP:` + unit + auth e2e; block position needs PO confirmation |
 | PROMO-07 | CC | **Campaign presets** (D204, migration 0041): Khách mới · Lên đầu Gần đây / Lớp thử · Danh sách Pilates / Tăng lượt xem / Tự chọn; staff default daily cap; estimates from staff prices only. Also the first-visit discount cap = 90 % (PO), the 30-min / 15-min defaults confirmed, and the package rule (no link needed for packages on a page booked on K's; "Mua tại studio") | ✅ PR (branch `claude/promotion-presets`) |
-| PROMO-08 | CC | "Gợi ý tuần này" preset (buy a weekly slot from the preset list) — after PR #80's weekly block (D200) merges | ⬜ waits for #80 |
+| PROMO-08 | CC | "Gợi ý tuần này" preset (buy the next open weekly slot from the preset list), after #80's weekly block (D203) | ✅ in PR #83 (D204) |
 ## Dishes with places (D192, PO 2026-12-03)
 
 | ID | Owner | Item | Status |

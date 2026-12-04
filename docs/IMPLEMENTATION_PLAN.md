@@ -125,7 +125,7 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] Tests: unit (VietQR payload/CRC, QR encoder round trip, insertion rule), e2e-auth (owner tab on `sample-pilates-studio`, public label, off → none)
 - [ ] **Needs PO:** prices, K's company bank account, VAT invoicing for top-ups, unused-balance refund terms, per-booking attribution rule, auto-credit provider (rule 8)
 - [x] D204 campaign presets (migration 0041, branch `claude/promotion-presets`): "Khách mới · Lên đầu Gần đây", "Lớp thử · Danh sách Pilates", "Tăng lượt xem", "Tự chọn"; staff default daily cap (`default_daily_cap`, null → owner chooses); estimates from staff prices only; first-visit discount cap 90 % shown + enforced; package rule — packages need no link when a class is booked on K's, "Mua tại studio" (PROMO-07)
-- [ ] D204 follow-up: a "Gợi ý tuần này" preset once PR #80's weekly block (D200) is on `main`
+- [x] D204 "Gợi ý tuần này" preset (buys the next open weekly slot) after #80's weekly block (D203) merged (PROMO-08)
 - [x] Seam wired to D189 (in 0036): confirm / accepted suggestion → charge if the customer tapped the ad ≤ 7 days before requesting; no-show → refund; never blocks the booking (`SEAM:` DB tests)
 - [ ] Later: map pins for ads; "Gợi ý tuần này" block outside the list top slot
 - [ ] D195 Photos for every business type (PARTNER-19, no migration): clickable editor banner "Change photo", shared gallery, public gallery — PR open; unit + auth e2e (desktop + mobile)

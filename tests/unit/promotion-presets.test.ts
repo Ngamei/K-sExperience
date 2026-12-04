@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { PromotionSettings } from "@/lib/promotion/api";
-import { defaultDailyCap, matchPreset, PRESET_IDS, presetBlock, presetCampaign, presetEstimate, presetOffer, presetSpec, type PresetContext } from "@/lib/promotion/presets";
+import { defaultDailyCap, matchPreset, nextOpenWeek, PRESET_IDS, weeklyEstimate, presetBlock, presetCampaign, presetEstimate, presetOffer, presetSpec, type PresetContext } from "@/lib/promotion/presets";
 import { offerPriceProblem } from "@/lib/booking/payment";
 
 // TEST VALUES only — the PO / staff set the real prices in Admin.
@@ -13,8 +13,20 @@ const withFirstVisit: PresetContext = { ...withTrial, firstVisitTitle: "Reformer
 const bare: PresetContext = { offers: [{ title: "Gói 10 buổi", kind: "package" }], firstVisitTitle: null };
 
 describe("promotion presets → save_campaign payload (D204)", () => {
-  it("lists the three ready-made presets and Custom; no weekly preset until the weekly block is on main", () => {
-    expect(PRESET_IDS).toEqual(["new_customers", "trial_list", "more_views", "custom"]);
+  it("lists the three campaign presets, the weekly pick and Custom", () => {
+    expect(PRESET_IDS).toEqual(["new_customers", "trial_list", "more_views", "weekly_pick", "custom"]);
+  });
+
+  it("Gợi ý tuần này: staff weekly price only; buys the first open week the business does not hold", () => {
+    expect(presetBlock("weekly_pick", st(), bare)).toBe("price_not_set"); // weekly_slot_price null in the fixture
+    expect(presetBlock("weekly_pick", st({ weekly_slot_price: 300000 }), bare)).toBeNull();
+    expect(presetBlock("weekly_pick", st({ enabled: false, weekly_slot_price: 300000 }), bare)).toBe("promotion_off");
+    expect(weeklyEstimate(st({ weekly_slot_price: 300000 }), 1000000)).toEqual({ unit: 300000, fromBalance: 3 });
+    expect(weeklyEstimate(st(), 1000000)).toBeNull();
+    const w = (week_start: string, taken: number, mine = false) => ({ week_start, capacity: 2, price: 300000, taken, mine });
+    expect(nextOpenWeek([w("2026-12-07", 2), w("2026-12-14", 1, true), w("2026-12-21", 1)])?.week_start).toBe("2026-12-21");
+    expect(nextOpenWeek([w("2026-12-07", 2)])).toBeNull();
+    expect(nextOpenWeek(null)).toBeNull();
   });
 
   it("Khách mới: per booking, Nearby, own area + 2 km, the first-visit class first, else the trial, else the whole venue", () => {

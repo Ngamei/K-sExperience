@@ -123,6 +123,15 @@ test("owner Promotion tab on the K's test business: closed until Admin sets it u
   saved = ((await (await mock("/__promo")).json()) as { campaigns: NonNullable<typeof saved>[] }).campaigns.find((c) => c.establishment_id === SAMPLE);
   expect(saved).toMatchObject({ pay_model: "per_tap", placements: ["nearby", "category_list"], radius_km: 3, daily_cap: 20000, offer_key: null });
 
+  // D204 "Gợi ý tuần này": staff weekly price, weeks the balance covers, buys the next open week (a sample is refused)
+  await expect(tester.getByTestId("promo-preset-weekly_pick")).toContainText(/300\.000/);
+  await tester.getByTestId("promo-preset-weekly_pick").click();
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-unit", "300000");
+  await expect(tester.getByTestId("promo-preset-estimate")).toHaveAttribute("data-from-balance", "1");
+  await expect(tester.getByTestId("promo-save")).toHaveCount(0);
+  await tester.getByTestId("promo-preset-week-buy").click();
+  await expect(tester.getByTestId("promo-msg")).toContainText(/never promoted|không bao giờ/);
+
   // "Tự chọn / Custom": the full form; pay per booking; daily cap; save → running; pause / resume
   await tester.getByTestId("promo-preset-custom").click();
   await tester.getByTestId("promo-model-per_booking").click();
