@@ -1,6 +1,6 @@
 # QA report
 
-## Promotion presets + first-visit cap 90 % + package rule — D204, migration 0041 (2026-12-04, branch `claude/promotion-presets`, `main` @ `ad542d3` merged in)
+## Promotion presets + first-visit cap 90 % + package rule — D204, migration 0041 (2026-12-04, branch `claude/promotion-presets`, `main` @ `029991e` merged in)
 
 | # | Check | Result |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 4 | `e2e-auth/promotion.spec.ts` (desktop + mobile, `sample-pilates-studio`) | ✅ Admin sets the default daily cap; owner sees presets, "Khách mới" picked, cap prefilled 200.000, estimate 50.000/booking · 4/day · balance 10, "Lớp thử" blocked (no trial); start → mock campaign `per_booking`, `["nearby"]`, 2 km, cap 200.000; reload → recognised as its preset; "Tăng lượt xem" → `per_tap`, both placements; "Tự chọn" → full form, pause/resume as before |
 | 5 | `e2e-auth/booking-prepay.spec.ts` (desktop + mobile) | ✅ first-visit form shows "tối đa giảm 90%"; 35.000 of 450.000 (−92 %) refused + save disabled; 45.000 (−90 %) saved and booked |
 | 6 | `e2e-auth/bookings.spec.ts` D198 (desktop + mobile) | ✅ the package needs a link until a class is booked on K's, then publishes without one; public page shows "Mua tại studio" with no outside link |
-| 7 | `npm run qa` | ✅ exit 0 — typecheck · lint · **468** unit/integration · build · e2e **231** + 3 skipped · auth e2e **118** · modules e2e **74** |
+| 7 | `npm run qa` | ✅ exit 0 — typecheck · lint · **468** unit/integration · build · e2e **233** + 3 skipped · auth e2e **118** · modules e2e **74** |
 
 Not verified: the live Supabase project (0041 applies on merge to `main`, after #80's 0040, D65). Not built: a "Gợi ý tuần này" preset (waits for #80 / D200).
 ## Eat today: savoury dishes and sweets & snacks shown apart — D202 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, from `main` @ `2b2ac6a`)
