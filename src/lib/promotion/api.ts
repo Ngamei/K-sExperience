@@ -81,7 +81,7 @@ export async function getSponsored(sb: SupabaseClient, placement: Placement, exp
   if (error) return null; // an ad is never worth an error on the customer's screen
   return (data as SponsoredPick | null) ?? null;
 }
-/** PROMO-06 (D200, migration 0040): this week's weekly-slot holders for the "Gợi ý tuần này" block, minus `exclude`. */
+/** PROMO-06 (D203, migration 0040): this week's weekly-slot holders for the "Gợi ý tuần này" block, minus `exclude`. */
 export async function getWeeklyPicks(sb: SupabaseClient, placement: Placement, exp: string, point: { lat: number; lon: number } | null, viewer: string, exclude: string | null): Promise<SponsoredPick[]> {
   const { data, error } = await sb.rpc("get_weekly_picks", { placement, exp, lat: point?.lat ?? null, lon: point?.lon ?? null, viewer, exclude });
   if (error || !Array.isArray(data)) return []; // never an error on the customer's screen

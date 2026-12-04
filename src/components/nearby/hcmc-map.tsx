@@ -34,7 +34,7 @@ async function loadStyle(): Promise<{ style: StyleSpecification | string; basema
 
 /** Shared HCMC establishment map (Food Nearby and every other module's map slot). */
 export interface MarkerVisual { svg: string; accent: string }
-/** PROMO-06 (D200): an ad shown in the list, pinned on the map as a labelled callout. Callers memoise the array. */
+/** PROMO-06 (D203): an ad shown in the list, pinned on the map as a labelled callout. Callers memoise the array. */
 export interface MapAd { id: string; name: string; coordinates: LngLat; onOpen: () => void }
 
 export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art, radiusKm, destination = getDestination("vn-hcmc"), ads }: {
@@ -50,7 +50,7 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
   /** D183 — whose city outline and centre to show (defaults to Ho Chi Minh City; other modules are HCMC-only). */
   destination?: Destination;
   /**
-   * PROMO-06 (D200): the ads shown in the list (top slot + "Gợi ý tuần này"), each as a "Quảng cáo / Sponsored" callout
+   * PROMO-06 (D203): the ads shown in the list (top slot + "Gợi ý tuần này"), each as a "Quảng cáo / Sponsored" callout
    * standing above its point — never clustered, never replacing the place's own pin (organic pins stay as they are).
    */
   ads?: MapAd[];
@@ -208,7 +208,7 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
       el.onclick = () => map.easeTo({ center: [lng, lat], zoom: Math.min(index.getClusterExpansionZoom(props.cluster_id!) + 0.2, 17), duration: 500 });
       markers.current.push(new ml.Marker({ element: el }).setLngLat([lng, lat]).addTo(map));
     }
-    // PROMO-06 (D200): ad callouts last, on top. A dark label pill on a stem ending in a dot at the place's point, tall
+    // PROMO-06 (D203): ad callouts last, on top. A dark label pill on a stem ending in a dot at the place's point, tall
     // enough to stand above the place's own pin. Text via textContent only (a name can never inject HTML). Opening it
     // counts as a tap on the ad (the caller's onOpen), exactly like tapping the ad's card.
     const pd = promotionDict(locale);

@@ -1,6 +1,6 @@
 # QA report
 
-## Ad map pins + "Gợi ý tuần này" — D200, migration 0040 (2026-12-04, branch `claude/promo-map-pins-weekly`, from `main` @ `a16cdb0`)
+## Ad map pins + "Gợi ý tuần này" — D203, migration 0040 (2026-12-04, branch `claude/promo-map-pins-weekly`, from `main` @ `a16cdb0`)
 
 | # | Check | Result |
 | --- | --- | --- |
@@ -10,6 +10,55 @@
 | 4 | `npm run qa` | ⏳ CI — this session could not install packages (npm registry unreachable) and has no PostGIS; the migration body was parsed on local PostgreSQL 16 only |
 
 Not verified: the live Supabase project (merge to `main` applies 0040, D65); promotion stays off until the PO sets prices.
+
+## Eat today: savoury dishes and sweets & snacks shown apart — D202 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, from `main` @ `2b2ac6a`)
+- Browser check (Playwright 1280×900, `next dev`, clock 12:00 HCMC): Lunch + Office lunch + Under 50k + No pork + Vegan, Show all → headings **Savoury dishes**, **Sweets & snacks**; card order `savory | sweet sweet sweet snack sweet snack sweet` (was mixed). Default lunch (all savoury) shows no headings.
+- `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **458/458**, build ✓, `test:e2e` **233 passed** (incl. the updated D157/D163/D202 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
+
+## Eat today: filter pills keep their size (D200) + Surprise me follows the filters (D201) (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, `main` @ `61a59ae` merged in, head `c3a931d`)
+- D200 phone check (Playwright, iPhone 13 emulation, `next dev`): opened Filters, tapped each of the 30 option pills; **0 changed width** (before the fix a chosen pill grew ~18 px because of the inner ✓). All pills in the panel are 32 px tall (top section was 36 px).
+- D201 phone check (same setup, clock 12:00 HCMC): default lunch deck 104 dishes; + Office lunch, Under 100k, ≤ 2 km → **35**, every one in the filtered suggestions, every place shown ≤ 1.9 km; + Vegan → no cards, button disabled, "change a filter" note. New e2e `D201: Surprise me follows the chosen filters` (`e2e/what-to-eat.spec.ts`).
+- `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **458/458** (59 files), build ✓, `test:e2e` **233 passed**, `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.
+
+## KEX-SEC-01 live checks on production — issue #4, AUTH_CHECKLIST D2/D3 (2026-12-04, branch `claude/issue4-live-checks`, `main` @ `a16cdb0`)
+
+Target: https://k-s-experience.vercel.app (deployment `dpl_3vu2HN9bhrXFpBDc4T9sR7NesE2s`), Supabase project `aibainipwgqbluhnqepu`.
+**Read-only:** no account created, no data changed, no service-role key; only the public publishable key from the site bundle.
+Issue #4 was already closed (2026-12-03) when these checks ran; they are the independent live evidence for D2/D3.
+
+| # | Check | Command / request | Result |
+| --- | --- | --- | --- |
+| 1 | **Guest** `/admin/` + deep links `#partners #users #system #catalogue #promotion #bookings`, desktop 1280×900 + mobile 390×844 (Chromium, signed out) | Playwright: `page.goto('/admin/<hash>')`, wait for network idle + 2.5 s, read `[data-testid=admin-locked]` and count the Admin testids (`admin-nav`, `admin-section-overview`, `admin-kpis`, `admin-modes`, `admin-save`, `admin-coverage`, `admin-system`, `admin-users`, `admin-memberships`) | ✅ **PASS** — 14/14 pages: `admin-locked` `data-state="guest"`, text "Access denied. Sign in with a staff account to open the Admin Portal."; every Admin testid count **0**; `/settings/` has no `admin-link`; **0 console errors**. Only public catalogue tables were requested (`regions`, `provinces`, `dishes`, `dish_origins`, `dish_photos`, `dish_sources`, `restaurants`, `establishment_experiences`, `restaurant_sources`, `dish_restaurant_links`). Screenshots: `docs/screenshots/kex-sec-01-live/guest-desktop-admin.png`, `guest-mobile-admin.png` |
+| 2 | **Anon REST bypass** — every table in `supabase/migrations` (53 live; `user_saved`, `user_tried`, `user_collections`, `user_collection_items` → 404 PGRST205, no longer exist) | `node scripts/live-anon-rls-probe.mjs` — per table: `GET /rest/v1/<t>?select=*&limit=1`; `POST /rest/v1/<t>` with the NOT NULL key columns set to `null` (cannot succeed; `restaurants` gets an HCMC point and `offerings` a real item/venue pair so the validation triggers pass and RLS decides); `PATCH` + `DELETE /rest/v1/<t>?<key>=eq.__kex_sec_probe_none__` (or the zero UUID / -1) | ✅ **PASS** — staff/private tables return **0 rows**: `user_roles`, `content_audit`, `user_profiles`, `user_preferences`, `saved_experiences`, `experience_history`, `tasting_notes`, `user_media`, `user_achievements`, `user_memberships`, `menu_unlocks`, `founding_claims`, `info_reports`, `partner_access`, `partner_notifications`, `partner_invitations`, `partner_invitation_requests`, `partner_drafts`, `partner_publication_history`, `partner_transfers`, `partner_disputes`, `partner_business_submissions`, `bookings`, `promotion_settings`, `promotion_campaigns`, `promotion_ledger`, `promotion_topups`, `promotion_weekly_slots`, `promotion_events`, `partner_payout_accounts`, `first_visit_offers`. Public-by-design tables return rows (catalogue, `membership_settings`, `membership_limits`, `founding_programme`, `partner_settings`, `partner_publications`, `booking_settings`, `booking_admin_settings`, `venue_photos`, `service_areas`). **Every INSERT refused**: `401 42501 new row violates row-level security policy` (or `permission denied for table` where the grant is revoked: `menu_unlocks`, `founding_claims`, `partner_*`); `info_reports` (anon insert allowed by design, D4) → `409 23503 unknown_establishment`. UPDATE/DELETE on a non-existent key → `204` (nothing matched) or `401 42501 permission denied` |
+| 3 | **Anon staff RPCs** with non-existent / invalid arguments | same script — `POST /rest/v1/rpc/<fn>` for `staff_user_emails`, `create_partner_invitation`, `revoke_partner_invitation`, `decline_partner_invitation_request`, `set_partner_request_checks`, `set_partner_business_checks`, `link_partner_business`, `decline_partner_business`, `decide_partner_transfer`, `decide_partner_dispute`, `set_partner_page_hidden`, `remove_partner_update`, `staff_credit_topup`, `staff_verify_payout_account`, `staff_adjust_balance`, `staff_promotion_booking`, `staff_save_promotion_settings`, `staff_set_booking_admin`, `mark_booking_paid`, `payout_account`, `set_payout_account`, `create_topup`, `promotion_stats`, `partner_bookings`, `my_partner_listings`, `my_member_tier` | ✅ **PASS** — all 26 → `401 42501 permission denied for function …`; `is_editor`, `is_staff`, `is_admin` → `200 false` |
+| 4 | D1 spot check — secret key in the `/admin/` bundle (18 chunks) | `grep -E 'sb_secret_[A-Za-z0-9]|service_role'` over the downloaded chunks | ✅ no key; the only hit is supabase-js's `startsWith("sb_secret_")` helper. Publishable key `sb_publishable_…` present (expected) |
+| 5 | Non-editor + editor on the real site | `scripts/live-admin-access-check.mjs` (PO runs it with their own sessions; steps in `docs/AUTH_CHECKLIST.md` → *D2/D3 signed-in steps*) | ⬜ **PO** — needs real accounts; not created by Claude Code. Script verified to the sign-in step against production (usage error; a wrong password is refused with "Invalid login credentials") |
+| 6 | `npm run qa` (branch = `main` @ `a16cdb0` + these docs/scripts); `npx eslint` on the two new scripts | ✅ exit 0 — typecheck · lint · **457** unit/integration (58 files) · build · e2e **231** + 3 skipped · auth e2e **118** · modules e2e **74**; eslint clean |
+| 7 | `npm run qa` after merging `main` @ `ad542d3` | ✅ exit 0 — typecheck · lint · **458** unit/integration (59 files) · build · e2e **231** + 3 skipped · auth e2e **118** · modules e2e **74** |
+
+Observations (no staff data exposed; follow-ups, not blockers):
+- **O1** `content_audit` read by anon **without a filter** → `500 57014 canceling statement due to statement timeout` after ≈ 4 s (the anon statement timeout). With `order=id.desc&limit=1` → `200 []` in 0.4 s; `id=eq.1` → `200 []` in 0.8 s. No rows leak, but any visitor can make the database run a statement until the anon timeout. Suggest `EXPLAIN` as anon in the SQL editor and, if it is the `(select is_staff())` policy scanning the table, revoke `select` on `content_audit` from `anon` (staff are always `authenticated`).
+- **O2** `booking_settings.updated_by` (the account id of the studio user who saved the settings) is readable by anon together with the public settings (1 row has it set). An account id is not a credential and every RPC is caller-bound (KEX-01), but D189 keeps account ids away from other parties — suggest a column-level grant or omitting `updated_by` from the public read. `membership_settings`, `founding_programme`, `booking_admin_settings` expose an `updated_by` column too (currently null).
+- Limits: UPDATE/DELETE were sent only with a non-existent key (by instruction), so for publicly readable tables they show "no effect", not RLS denial; RLS denial of real-row updates is covered by `npm run test:db` (KEX-SEC-01 block in `tests/db/rls.sql`) and by the INSERT results above.
+
+## Ward labels for 128 more Food venues (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
+
+PO asked to fix the ~130 Food venues whose neighbourhood showed the city ("TP. Hồ Chí Minh") — the known issue in the Pasteur Street entry below. Traced to geocodes with no `ward`: PO-GMAPS-002 (92), PO-GMAPS-003 (13), PO-GMAPS-004 (11), PO-GMAPS-005 (7), CC-FOOD-014 (7).
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | Nominatim reverse lookup of each stored point (zoom 18, 1 req/s, cached) | 128 exact pins → 125 with `suburb`/`quarter`/`city_district`/`town` + 3 communes from `village` (Xã Bình Khánh, Xã Bình Hưng, Xã Bà Điểm); OSM object recorded in `wardSource` |
+| 2 | `npm run data:restaurants` diff vs `main` @ `6eeba0a` | ✅ same 1052 ids; the **only** field changed is `neighbourhood`, on exactly 128 venues; 72 distinct wards/communes, all "Phường …"/"Xã …" (incl. former Bình Dương / Bà Rịa–Vũng Tàu wards inside the merged city) |
+| 3 | Skipped on purpose | 2 street-level pins (`chau-banh-canh-cua-tom-tich-217-trung-my-tan-xuan`, `chi-trang-banh-canh-cua-2-7-song-hanh`) stay "TP. Hồ Chí Minh" — a reverse lookup of an approximate point could name the wrong ward |
+| 4 | `tests/unit/venue-wards.test.ts` (new) | ✅ no exact-pin venue shows the city; fails on `main` before this change (128 ids) |
+| 5 | Generators | `data:validate` ✅ · `db:seed-sql`, `data:report`, `data:coverage`, `data:what-to-eat`, `data:neighbourhoods`, `data:food-coverage`, `data:gaps`, `data:profile-completeness`, `data:pilot`, `data:pilot-brief`, `exchange:export` — changed: `supabase/seed.sql`, `docs/NEIGHBOURHOOD_COVERAGE.md`, `research-exchange/exports/establishments.csv` |
+| 6 | `npm run db:pull` | not run — no Supabase credentials in this session |
+| 7 | `npm run qa` (on `main` @ `6eeba0a`) | ✅ exit 0 — typecheck · lint · **446** unit/integration · build · e2e **231** + 3 skipped · auth e2e **106** · modules e2e **74** |
+| 8 | `npm run qa` after merging `main` @ `f0add9b` (#75, exchange schema regenerated) | ✅ exit 0 — typecheck · lint · **447** unit/integration · build · e2e **231** + 3 skipped · auth e2e **108** · modules e2e **74** |
+
+PR #70 (two Pasteur taprooms), last local run before its merge (`main` @ `1cf087d`… `082c346`): `npm run qa` exit 0 — 432 unit/integration · e2e 231 ✓ (3 skipped) · e2e-auth 102 ✓ · e2e-modules 74 ✓; CI green on `99cfdd5`, merged as `6eeba0a`.
+
+**Known issue (not fixed here):** 16 Food venues show an area or pre-2025 district name instead of a ward (9 × "Thảo Điền", "Quận 7", "Quận 8", "Bình Tân", 2 × "Gò Vấp", 2 × "Tân Bình") — set by their batches, not by a missing geocode.
 
 ## Book now (instant + holds) — D197, migration 0039 (2026-12-03, branch `claude/booking-instant`, up to date with `main` @ `b273113`)
 

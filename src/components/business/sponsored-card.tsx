@@ -33,7 +33,7 @@ export function useSponsored(placement: Placement, exp: string, point: { lat: nu
 }
 
 /**
- * PROMO-06 (D200): this week's weekly-slot holders for the "Gợi ý tuần này" block. Asked only after the top slot has
+ * PROMO-06 (D203): this week's weekly-slot holders for the "Gợi ý tuần này" block. Asked only after the top slot has
  * settled, so the business already shown first is left out (`exclude`).
  */
 export function useWeeklyPicks(placement: Placement, exp: string, point: { lat: number; lon: number } | null, exclude: string | null, enabled = true) {
@@ -89,7 +89,7 @@ export function SponsoredCard({ ad, placement, href, km }: { ad: SponsoredPick; 
 }
 
 /**
- * PROMO-06 (D200): "Gợi ý tuần này / Suggested this week" — one labelled block of this week's weekly-slot holders,
+ * PROMO-06 (D203): "Gợi ý tuần này / Suggested this week" — one labelled block of this week's weekly-slot holders,
  * placed by withWeeklyBlock (never first, density kept). Each card is a normal SponsoredCard, so it carries the
  * "Quảng cáo" label, "Why am I seeing this?" and "Report this ad".
  */

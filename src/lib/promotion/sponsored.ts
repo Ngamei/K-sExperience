@@ -19,7 +19,7 @@ export function insertSponsored<T, A>(organic: readonly T[], ads: readonly A[]):
 }
 
 /**
- * "Gợi ý tuần này / Suggested this week" (PROMO-06, D200): this week's weekly-slot holders as one labelled block further
+ * "Gợi ý tuần này / Suggested this week" (PROMO-06, D203): this week's weekly-slot holders as one labelled block further
  * down the list. The block never opens the list (that is the single top slot) and the whole list keeps the D190 density:
  * at most one ad per 4 organic results, counting the top ad. So the block needs 8 organic results before it (4 after the
  * top ad's own block) and holds at most floor(organic / 4) − top cards. The organic order is never changed.

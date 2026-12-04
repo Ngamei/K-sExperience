@@ -307,7 +307,7 @@ export function EstablishmentsView({ d, title }: { d: ModuleData; title: L }) {
   );
   // D190: the category list may carry one labelled ad (whole-HCMC list, so no point); never on a detail page.
   const sponsored = useSponsored("category_list", m.id, null, !id);
-  // PROMO-06 (D200): "Gợi ý tuần này" block further down + the list's ads as labelled pins on the map.
+  // PROMO-06 (D203): "Gợi ý tuần này" block further down + the list's ads as labelled pins on the map.
   const weekly = useWeeklyPicks("category_list", m.id, null, sponsored.data?.establishment_id ?? null, !id && !sponsored.isPending);
   const rows = useMemo(() => withWeeklyBlock(insertSponsored(list, sponsored.data ? [sponsored.data] : []), weekly.data ?? []), [list, sponsored.data, weekly.data]);
   const adHref = (eid: string) => `${m.routes.establishment}?id=${eid}`;

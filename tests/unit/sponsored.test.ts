@@ -28,7 +28,7 @@ describe("sponsored slot insertion (D190)", () => {
 
 const shapeW = (xs: ReturnType<typeof withWeeklyBlock<string, string>>) => xs.map((x) => (x.kind === "ad" ? `AD:${x.ad}` : x.kind === "weekly" ? `WEEK:${x.ads.join("+")}` : x.item));
 
-describe("Gợi ý tuần này block (PROMO-06, D200)", () => {
+describe("Gợi ý tuần này block (PROMO-06, D203)", () => {
   it("goes after the 8th organic result, never first, and keeps the organic order", () => {
     const out = shapeW(withWeeklyBlock(insertSponsored(org(12), ["a"]), ["w1", "w2"]));
     expect(out).toEqual(["AD:a", "v0", "v1", "v2", "v3", "v4", "v5", "v6", "v7", "WEEK:w1+w2", "v8", "v9", "v10", "v11"]);

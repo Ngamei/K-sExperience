@@ -1291,7 +1291,7 @@ insert into promotion_ledger (establishment_id, amount, kind, note) values ('sam
 set role anon;
 set request.jwt.claim.sub = '';
 insert into results select 'AD: a sample with a campaign and balance is never sponsored', get_sponsored('category_list', 'sport') is null and get_sponsored('nearby', 'sport', 10.7769, 106.7009) is null;
--- 0040 PROMO-06 (D200): "Gợi ý tuần này" — this week's weekly-slot holders (test values; slots inserted directly for
+-- 0040 PROMO-06 (D203): "Gợi ý tuần này" — this week's weekly-slot holders (test values; slots inserted directly for
 -- THIS week, since buy_weekly_slot only sells upcoming weeks). Max per area is 1 in this run until raised below.
 reset role;
 insert into promotion_weekly_slots (establishment_id, area, experience_id, week_start, price)

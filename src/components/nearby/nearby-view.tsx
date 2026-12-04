@@ -69,7 +69,7 @@ export function NearbyView() {
   }, [venues, selected]);
   // D190: at most one labelled ad, inserted first (never while a place is selected); the organic order is unchanged.
   const sponsored = useSponsored("nearby", "food", { lat: origin[1], lon: origin[0] }, !selected);
-  // PROMO-06 (D200): this week's weekly-slot holders as a "Gợi ý tuần này" block further down (asked once the top slot
+  // PROMO-06 (D203): this week's weekly-slot holders as a "Gợi ý tuần này" block further down (asked once the top slot
   // has settled, without the business already shown first); hidden with the top ad while a place is selected.
   const weekly = useWeeklyPicks("nearby", "food", { lat: origin[1], lon: origin[0] }, sponsored.data?.establishment_id ?? null, !selected && !sponsored.isPending);
   const rows = useMemo(() => withWeeklyBlock(insertSponsored(listed, selected || !sponsored.data ? [] : [sponsored.data]), selected ? [] : weekly.data ?? []),

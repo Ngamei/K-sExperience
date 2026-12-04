@@ -1,4 +1,4 @@
--- 0040 · PROMO-06 (D200): "Gợi ý tuần này / Suggested this week" — the businesses holding a weekly slot for the current
+-- 0040 · PROMO-06 (D203): "Gợi ý tuần này / Suggested this week" — the businesses holding a weekly slot for the current
 -- week, shown as one labelled block further down Nearby and the category lists (beyond the single top slot of
 -- get_sponsored, D190). The map pins for ads are UI only (they reuse the picks already returned; no new view is counted).
 --
