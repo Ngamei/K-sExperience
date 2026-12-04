@@ -1,4 +1,4 @@
-// D202 · Supabase Edge Function: SePay → auto-confirm a prepaid booking when the transfer reaches the STUDIO's account.
+// D205 · Supabase Edge Function: SePay → auto-confirm a prepaid booking when the transfer reaches the STUDIO's account.
 //
 // Each studio adds a webhook in its own my.sepay.vn → Webhooks: URL = https://<project>.supabase.co/functions/v1/payment-webhook,
 // "Kiểu chứng thực / Auth" = API Key, key = the one K's portal generated for that studio (Đặt chỗ → Tự xác nhận khi tiền về).

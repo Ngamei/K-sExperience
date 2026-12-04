@@ -30,7 +30,7 @@ const vi = {
   lateTitle: "Hết hạn chưa thanh toán", lateHint: "Nếu tiền đến muộn, bấm “Đã nhận tiền” — chỉ được khi lớp còn chỗ.",
   autoSeam: "Muốn tự xác nhận khi tiền về? Bật “Tự xác nhận khi tiền về” (SePay) bên phải. Nút “Đã nhận tiền” luôn dùng được.",
   paidBadge: "Đã trả {amount}", fvBadge: "Ưu đãi lần đầu",
-  // studio · auto-confirm when the money arrives (D202, SePay)
+  // studio · auto-confirm when the money arrives (D205, SePay)
   acTitle: "Tự xác nhận khi tiền về",
   acIntro: "Nối tài khoản ngân hàng nhận tiền của bạn với SePay (sepay.vn — tài khoản SePay của chính studio). Khi tiền chuyển đúng số tiền + đúng nội dung (mã đặt chỗ) vào tài khoản ở trên, lượt đặt tự được xác nhận. K’s không giữ tiền.",
   acOff: "Đang tắt", acOn: "Đang bật", acTurnOn: "Bật tự xác nhận", acTurnOff: "Tắt tự xác nhận",

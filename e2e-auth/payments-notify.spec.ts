@@ -1,5 +1,5 @@
 /**
- * D202 — "Tự xác nhận khi tiền về / Auto-confirm when money arrives" (SePay → payment-webhook) and the booking e-mail
+ * D205 — "Tự xác nhận khi tiền về / Auto-confirm when money arrives" (SePay → payment-webhook) and the booking e-mail
  * opt-out, end to end against the mock (mock-supabase.mjs emulates migration 0042; the real rules — key, account,
  * code, exact amount, idempotency, service_role only — are tested in PostgreSQL by `npm run test:db`).
  * The /__sepay hook stands in for SePay calling the Edge Function with the studio's API key.
@@ -25,7 +25,7 @@ async function signedIn(browser: Browser, email: string): Promise<Page> {
 
 test.beforeEach(async () => { await mock("/__reset"); });
 
-test("Studio turns on auto-confirm with its own SePay key; a matching transfer confirms the held booking (D202)", async ({ browser }) => {
+test("Studio turns on auto-confirm with its own SePay key; a matching transfer confirms the held booking (D205)", async ({ browser }) => {
   const ownerEmail = unique("studio");
   const owner = await signedIn(browser, ownerEmail);
   await mock(`/__seed-booking-studio?email=${encodeURIComponent(ownerEmail)}`);
@@ -101,7 +101,7 @@ test("Studio turns on auto-confirm with its own SePay key; a matching transfer c
   await expect(owner.getByTestId("auto-confirm-card")).toHaveAttribute("data-enabled", "false");
 });
 
-test("Members can opt out of booking e-mails in their profile (D202)", async ({ browser }) => {
+test("Members can opt out of booking e-mails in their profile (D205)", async ({ browser }) => {
   const email = unique("member");
   const page = await signedIn(browser, email);
   await page.goto("/profile/");

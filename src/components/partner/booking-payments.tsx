@@ -6,7 +6,7 @@
  *   • Payout account — the studio's own bank (NAPAS BIN list), account number and name. Owners write; owners and
  *     managers read it through payout_account(); never public.
  *   • First-visit offer — class, offer price (below the published price, rule 1), places per week, dates.
- *   • D202 · Auto-confirm when the money arrives — the studio's own SePay account calls K's payment-webhook with a
+ *   • D205 · Auto-confirm when the money arrives — the studio's own SePay account calls K's payment-webhook with a
  *     per-studio API key (shown once). Off by default; owners turn it on; "Received" stays as the fallback.
  */
 import { useState } from "react";
@@ -189,7 +189,7 @@ function FirstVisitForm({ est, offers, b, saved }: { est: string; offers: OfferB
   );
 }
 
-/** D202 · "Tự xác nhận khi tiền về": SePay → payment-webhook, per-studio key, off by default. */
+/** D205 · "Tự xác nhận khi tiền về": SePay → payment-webhook, per-studio key, off by default. */
 export function AutoConfirmCard({ est, owner, b }: { est: string; owner: boolean; b: BookingStrings }) {
   const { locale } = useT();
   const p = payDict(locale);

@@ -110,7 +110,7 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] D198 Customers book on K's counts as the booking method (migration 0037): publish without an outside link, booking auto-on in request mode — `test:db` (`K:`), unit, auth e2e
 - [x] D199 Prepaid bookings (migration 0038, WS2): payout account, deposit / full per class, awaiting payment + VietQR to the studio + I've paid + Received, expiry + late payment, first-visit offer (BOOK-03)
 - [ ] D199 follow-ups blocked on PO: automatic confirmation via payOS / SePay / Casso (BOOK-04); payment window + first-visit discount cap defaults; phone verification for one-offer-per-customer
-- [x] D202 Auto-confirm via each studio's SePay webhook + booking e-mails via Resend (migration 0042, BOOK-04/BOOK-02): code + tests done; **PO setup pending** (deploy 2 Edge Functions, Resend domain + secrets, database webhook — `docs/PAYMENTS_NOTIFY.md`)
+- [x] D205 Auto-confirm via each studio's SePay webhook + booking e-mails via Resend (migration 0042, BOOK-04/BOOK-02): code + tests done; **PO setup pending** (deploy 2 Edge Functions, Resend domain + secrets, database webhook — `docs/PAYMENTS_NOTIFY.md`)
 - [x] D197 Book now (migration 0039, WS3): instant mode, confirmed at once at the studio, 15-min hold while paying by VietQR, places left on the page (BOOK-05)
 - [ ] D197 follow-up blocked on PO: confirm the 15-min hold default (and auto-confirm, BOOK-04)
 - [x] D109 Nail & beauty built and open as a pilot (8 sourced services, no venues yet); nail owners publish to `/beauty/nearby/`

@@ -207,7 +207,7 @@ createServer(async (req, res) => {
   if (p === "/__bookings") return send(res, 200, db.booking);
   // D199 test hook: the money "arrived" late — push a waiting booking's payment deadline into the past.
   if (p === "/__expire-payment") { const b = db.booking.rows.find((x) => x.code === url.searchParams.get("code")); if (b) b.pay_deadline = new Date(Date.now() - 60e3).toISOString(); return send(res, 200, { ok: Boolean(b) }); }
-  // D202 test hook: SePay calls payment-webhook for a transfer (emulates booking_auto_confirm, migration 0042).
+  // D205 test hook: SePay calls payment-webhook for a transfer (emulates booking_auto_confirm, migration 0042).
   if (p === "/__sepay") {
     const q = Object.fromEntries(url.searchParams), B = db.booking, sha = (x) => createHash("sha256").update(x).digest("hex");
     const est = Object.keys(B.auto).find((k) => B.auto[k].key_hash && B.auto[k].key_hash === sha(q.key ?? ""));
@@ -224,7 +224,7 @@ createServer(async (req, res) => {
     "respond_booking", "accept_suggestion", "cancel_booking", "mark_attendance",
     // 0038 D199: prepaid bookings
     "payout_account", "set_payout_account", "set_first_visit_offer", "my_first_visit_offer", "booking_payment", "booking_customer_paid", "mark_booking_paid",
-    // 0042 D202: auto-confirm when the money arrives
+    // 0042 D205: auto-confirm when the money arrives
     "payment_autoconfirm_settings", "new_payment_webhook_key", "set_payment_autoconfirm"].includes(p.slice(13))) {
     const fn = p.slice(13), a = await readBody(req), sub = subOf(req), B = db.booking, P = db.partner;
     const staff = Boolean(sub && ["admin", "editor", "researcher", "reviewer"].includes(db.roles[sub]));

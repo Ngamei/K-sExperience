@@ -1,6 +1,6 @@
 # QA report
 
-## Auto-confirm (SePay) + booking e-mails (Resend) — D202, migration 0042 (2026-12-04, branch `claude/payments-notify`, merged with `main` @ `ad542d3`)
+## Auto-confirm (SePay) + booking e-mails (Resend) — D205, migration 0042 (2026-12-04, branch `claude/payments-notify`, merged with `main` @ `ad542d3`)
 
 | # | Check | Result |
 | --- | --- | --- |

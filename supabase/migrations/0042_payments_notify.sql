@@ -1,5 +1,5 @@
 -- 0042 · Auto-confirm a prepaid booking when the transfer reaches the STUDIO's bank account (SePay webhook), and
--- booking emails (outbox → Edge Function notify-email → Resend) (D202; PO approved "the easiest setup", 04/12/2026).
+-- booking emails (outbox → Edge Function notify-email → Resend) (D205; PO approved "the easiest setup", 04/12/2026).
 --
 --   * K's never holds booking money (D199). Each studio links ITS OWN bank account to its own SePay account and adds a
 --     webhook in my.sepay.vn → K's Edge Function payment-webhook, with "API Key" auth and a key K's generates for that

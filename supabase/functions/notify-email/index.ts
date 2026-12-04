@@ -1,4 +1,4 @@
-// D202 · Supabase Edge Function: send one booking e-mail (VI / EN) through Resend for a new email_outbox row.
+// D205 · Supabase Edge Function: send one booking e-mail (VI / EN) through Resend for a new email_outbox row.
 //
 // Called by a Supabase Database Webhook (Dashboard → Database → Webhooks): table public.email_outbox, event INSERT,
 // type "Supabase Edge Functions" → notify-email, HTTP header  x-ks-hook-secret: <NOTIFY_HOOK_SECRET>.

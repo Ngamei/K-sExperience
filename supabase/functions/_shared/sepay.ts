@@ -1,5 +1,5 @@
 /**
- * D202 · SePay webhook parsing (pure; used by the Edge Function payment-webhook and by tests/unit/sepay.test.ts).
+ * D205 · SePay webhook parsing (pure; used by the Edge Function payment-webhook and by tests/unit/sepay.test.ts).
  * No Deno / Node APIs and no imports, so both runtimes load it unchanged.
  *
  * What SePay sends (developer.sepay.vn → SePay Webhooks → "Tích hợp Webhook"; sample in SePay's own GitHub

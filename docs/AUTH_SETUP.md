@@ -61,5 +61,5 @@ On a Preview first, then production: sign up by email (confirm the email), Googl
 
 Optional Vercel setting `NEXT_PUBLIC_CONTACT_EMAIL`: a public contact address shown on the privacy and data-deletion pages (leave unset to offer in-app deletion only).
 
-## Booking e-mails are not Auth e-mails (D202)
+## Booking e-mails are not Auth e-mails (D205)
 Sign-in / confirmation e-mails stay with Supabase Auth (above). Booking e-mails (requests, confirmations, payments) are sent by the Edge Function `notify-email` through Resend with their own secrets and a Database Webhook — setup in `docs/PAYMENTS_NOTIFY.md`. A verified Resend domain can also be used as Supabase Auth custom SMTP later (PO decision).

@@ -1,4 +1,4 @@
-/** D202 · booking e-mail templates (supabase/functions/_shared/email-templates.ts, used by the notify-email Edge Function). */
+/** D205 · booking e-mail templates (supabase/functions/_shared/email-templates.ts, used by the notify-email Edge Function). */
 import { describe, expect, it } from "vitest";
 import { EMAIL_KINDS, escapeHtml, renderBookingEmail, type EmailBooking } from "../../supabase/functions/_shared/email-templates";
 

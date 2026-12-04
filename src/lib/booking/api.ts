@@ -123,7 +123,7 @@ export async function markPaid(sb: SupabaseClient, id: string) {
   const { error } = await sb.rpc("mark_booking_paid", { bid: id }); fail(error);
 }
 
-// ------------------------------------------------------------ D202 · auto-confirm when the money arrives (migration 0042)
+// ------------------------------------------------------------ D205 · auto-confirm when the money arrives (migration 0042)
 export interface AutoConfirm {
   provider: "sepay"; enabled: boolean; has_key: boolean; key_hint: string | null; key_created_at: string | null;
   last_event: { at: string; outcome: string; code: string | null; amount: number | null } | null;

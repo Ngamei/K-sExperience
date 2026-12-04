@@ -1,5 +1,5 @@
 /**
- * D202 · SePay webhook parsing for supabase/functions/payment-webhook (pure module, shared with the Edge Function).
+ * D205 · SePay webhook parsing for supabase/functions/payment-webhook (pure module, shared with the Edge Function).
  * DOC SAMPLE: the payload below is copied verbatim from SePay's own GitHub (github.com/sepayvn/laravel-sepay, README
  * "Kiểm tra với Postman", checked 04/12/2026); docs.sepay.vn / developer.sepay.vn list the same fields. Variants below it
  * are derived from that sample and labelled as such.

@@ -1969,7 +1969,7 @@ insert into results select 'K: republishing keeps the owner''s choice (booking s
   from booking_settings where establishment_id = 'sample-pilates-studio' and offer_key = (select v from bk where k = 'kskey');
 -- end 0037 ------------------------------------------------------------------------------------------------
 -- end 0020 ------------------------------------------------------------------------------------------------
--- 0042 D202: auto-confirm from the studio's SePay webhook + booking e-mail outbox ---------------------------------
+-- 0042 D205: auto-confirm from the studio's SePay webhook + booking e-mail outbox ---------------------------------
 reset role;
 insert into auth.users (id, email, email_confirmed_at) values ('00000000-0000-0000-0000-000000000208', 'custf@example.com', now());
 insert into bk values

@@ -1,5 +1,5 @@
 /**
- * D202 · booking e-mails, Vietnamese + English (pure; used by the Edge Function notify-email and tests/unit/email-templates.test.ts).
+ * D205 · booking e-mails, Vietnamese + English (pure; used by the Edge Function notify-email and tests/unit/email-templates.test.ts).
  * No Deno / Node APIs and no imports. Facts only from the booking row (rule 1: nothing invented); every value that a
  * person typed (names, class titles, studio messages) is HTML-escaped.
  */

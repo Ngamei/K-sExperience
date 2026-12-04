@@ -1,4 +1,4 @@
-# Payments auto-confirm + booking e-mails (D202, migration 0042)
+# Payments auto-confirm + booking e-mails (D205, migration 0042)
 
 The PO approved "the easiest setup" on 04/12/2026 for two things:
 
