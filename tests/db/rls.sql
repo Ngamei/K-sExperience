@@ -1969,5 +1969,106 @@ insert into results select 'K: republishing keeps the owner''s choice (booking s
   from booking_settings where establishment_id = 'sample-pilates-studio' and offer_key = (select v from bk where k = 'kskey');
 -- end 0037 ------------------------------------------------------------------------------------------------
 -- end 0020 ------------------------------------------------------------------------------------------------
+-- 0044 · D207 sample test content ------------------------------------------------------------------------------
+-- The seed writes ONLY the 8 D187 sample rows, skips a sample that already has the PO's own draft / page, is
+-- idempotent, and its content never reaches customers (lists, booking facts, ads).
+reset role;
+create temp table s44 (k text primary key, v text);
+grant all on s44 to anon, authenticated;
+create or replace function pg_temp.s44_fp(samples boolean) returns text language sql as $f$
+  select md5(concat_ws('|',
+    (select string_agg(establishment_id || content::text, ',' order by establishment_id) from partner_drafts where (establishment_id like 'sample-%') = samples),
+    (select string_agg(establishment_id || content::text || hidden::text, ',' order by establishment_id) from partner_publications where (establishment_id like 'sample-%') = samples),
+    (select count(*)::text from partner_publication_history where (establishment_id like 'sample-%') = samples),
+    (select string_agg(establishment_id || offer_key || mode || spots || payment_mode, ',' order by establishment_id, offer_key) from booking_settings where (establishment_id like 'sample-%') = samples),
+    (select string_agg(establishment_id || offer_key || price_vnd || active::text, ',' order by establishment_id) from first_visit_offers where (establishment_id like 'sample-%') = samples),
+    (select string_agg(establishment_id || bank_bin || account_no || account_name, ',' order by establishment_id) from partner_payout_accounts where (establishment_id like 'sample-%') = samples)))
+$f$;
+insert into s44 values ('real_before', pg_temp.s44_fp(false));
+insert into s44 select 'promo_before', md5(to_jsonb(s)::text) from promotion_settings s;
+insert into s44 select 'campaigns_before', count(*)::text from promotion_campaigns;
+-- start from samples with no content (earlier sections used sample-pilates-studio); the PO already edited sample-bar
+delete from bookings where establishment_id like 'sample-%';
+delete from first_visit_offers where establishment_id like 'sample-%';
+delete from booking_settings where establishment_id like 'sample-%';
+delete from partner_payout_accounts where establishment_id like 'sample-%';
+delete from partner_publication_history where establishment_id like 'sample-%';
+delete from partner_publications where establishment_id like 'sample-%';
+delete from partner_drafts where establishment_id like 'sample-%';
+insert into partner_drafts (establishment_id, content) values ('sample-bar', '{"description":"PO test edit"}');
+select partner_ensure_sample_content();
+insert into results select 'S44: the seed publishes the 7 samples without content, all is_sample', count(*) = 7 and bool_and(r.is_sample and r.id like 'sample-%')
+  from partner_publications p join restaurants r on r.id = p.establishment_id where p.establishment_id like 'sample-%';
+insert into results select 'S44: a sample with the PO''s own draft is left alone', (select content from partner_drafts where establishment_id = 'sample-bar') = '{"description":"PO test edit"}'
+  and not exists (select 1 from partner_publications where establishment_id = 'sample-bar');
+insert into results select 'S44: real listings are untouched', pg_temp.s44_fp(false) = (select v from s44 where k = 'real_before');
+insert into results select 'S44: every offer title and Q&A answer says [MẪU]; the description says Dữ liệu mẫu',
+  bool_and(p.content->>'description' like '%Dữ liệu mẫu%')
+  and bool_and(not exists (select 1 from jsonb_array_elements(p.content->'offers') o where o->>'title' not like '[MẪU]%'))
+  and bool_and(not exists (select 1 from jsonb_array_elements(p.content->'qa') q where q->>'a' not like '[MẪU]%'))
+  and bool_and(jsonb_array_length(p.content->'qa') >= 2) and bool_and(p.content->'photos' is null)
+  from partner_publications p where p.establishment_id like 'sample-%';
+insert into results select 'S44: draft = published page, and every seeded page is complete (Pilates package rule: 0041)',
+  bool_and(d.content = p.content)
+  and bool_and(array_remove(partner_page_missing(p.establishment_id, p.content), case when p.establishment_id = 'sample-pilates-studio' then 'offer_booking' end) = '{}')
+  from partner_publications p join partner_drafts d using (establishment_id) where p.establishment_id like 'sample-%';
+insert into results select 'S44: Pilates — 3 classes + trial + package (no link, bought at the studio), studio facts, 6 Q&A',
+  jsonb_array_length(content->'offers') = 5
+  and (select count(*) from jsonb_array_elements(content->'offers') o where o->>'kind' = 'class' and (o->>'ks_booking')::boolean and jsonb_array_length(o->'slots') = 3) = 3
+  and (select count(*) from jsonb_array_elements(content->'offers') o where o->>'kind' = 'trial' and (o->>'ks_booking')::boolean) = 1
+  and (select count(*) from jsonb_array_elements(content->'offers') o where o->>'kind' = 'package' and o->'booking_url' is null and o->>'note' like '%Mua tại studio%') = 1
+  and content->'studio'->'equipment' = '["Reformer","Mat"]' and jsonb_array_length(content->'qa') = 6
+  from partner_publications where establishment_id = 'sample-pilates-studio';
+insert into results select 'S44: Pilates booking — request at studio, Book now at studio, Book now full prepay, trial request',
+  string_agg(mode || ':' || payment_mode || ':' || spots, ',' order by mode, payment_mode, spots) = 'instant:at_studio:4,instant:full:4,request:at_studio:1,request:at_studio:8'
+  from booking_settings where establishment_id = 'sample-pilates-studio';
+insert into results select 'S44: obviously fake payout account (NAPAS BIN, all-zero number, MAU KHONG CO THAT), not verified',
+  bank_bin = '970436' and account_no = '000000000000' and account_name = 'MAU KHONG CO THAT' and not verified_by_ks
+  from partner_payout_accounts where establishment_id = 'sample-pilates-studio';
+insert into results select 'S44: first-visit offer 45.000₫ instead of 450.000₫ (−90 %) on the prepaid Book now class, live',
+  (booking_first_visit('sample-pilates-studio')->>'price_vnd')::integer = 45000
+  and (booking_first_visit('sample-pilates-studio')->>'published_price_vnd')::integer = 450000
+  and (booking_first_visit('sample-pilates-studio')->>'discount_pct')::integer = 90
+  and booking_first_visit('sample-pilates-studio')->>'title' = '[MẪU] Reformer trả trước · Đặt ngay';
+insert into results select 'S44: only the Pilates sample gets booking / payout / offer rows',
+  not exists (select 1 from booking_settings where establishment_id like 'sample-%' and establishment_id <> 'sample-pilates-studio')
+  and not exists (select 1 from partner_payout_accounts where establishment_id like 'sample-%' and establishment_id <> 'sample-pilates-studio')
+  and not exists (select 1 from first_visit_offers where establishment_id like 'sample-%' and establishment_id <> 'sample-pilates-studio');
+insert into results select 'S44: promotion settings / campaigns are not changed by the seed', md5((select to_jsonb(s)::text from promotion_settings s)) = (select v from s44 where k = 'promo_before')
+  and (select count(*) from promotion_campaigns)::text = (select v from s44 where k = 'campaigns_before');
+insert into s44 values ('samples_once', pg_temp.s44_fp(true));
+select partner_ensure_sample_content();
+insert into results select 'S44: running the seed again changes nothing (idempotent)', pg_temp.s44_fp(true) = (select v from s44 where k = 'samples_once')
+  and pg_temp.s44_fp(false) = (select v from s44 where k = 'real_before');
+insert into s44 select 'lat', st_y(location::geometry)::text from restaurants where id = 'sample-pilates-studio';
+insert into s44 select 'lon', st_x(location::geometry)::text from restaurants where id = 'sample-pilates-studio';
+set request.jwt.claim.sub = '';
+set role anon;
+insert into results select 'S44: guests see no sample listing nor its published page', (select count(*) from restaurants where id like 'sample-%') = 0
+  and (select count(*) from partner_publications where establishment_id like 'sample-%') = 0
+  and (select count(*) from partner_publications where establishment_id = 'pho-bo-nam-dinh-725-tan-son') = 1;
+insert into results select 'S44: guests learn nothing about the sample''s booking or first-visit offer',
+  jsonb_array_length(booking_offer_settings('sample-pilates-studio')->'offers') = 0 and booking_offer_settings('sample-pilates-studio')->'first_visit' = 'null'::jsonb;
+insert into results select 'S44: a sample is never the sponsored pick (nearby / list, at the sample''s own spot)',
+  coalesce(get_sponsored('nearby', 'sport', (select v::float8 from s44 where k = 'lat'), (select v::float8 from s44 where k = 'lon'), 'viewer-s44aaaa1')->>'establishment_id', '') not like 'sample-%'
+  and coalesce(get_sponsored('category_list', 'sport', null, null, 'viewer-s44aaaa1')->>'establishment_id', '') not like 'sample-%';
+do $$ begin
+  begin perform partner_ensure_sample_content(); insert into results values ('S44: guests cannot run the seed', false);
+  exception when others then insert into results values ('S44: guests cannot run the seed', sqlerrm like '%permission denied%'); end;
+end $$;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
+insert into results select 'S44: a signed-in customer sees no sample content either', (select count(*) from partner_publications where establishment_id like 'sample-%') = 0
+  and jsonb_array_length(booking_offer_settings('sample-pilates-studio')->'offers') = 0;
+do $$ begin
+  begin perform partner_ensure_sample_content(); insert into results values ('S44: signed-in users cannot run the seed', false);
+  exception when others then insert into results values ('S44: signed-in users cannot run the seed', sqlerrm like '%permission denied%'); end;
+end $$;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
+insert into results select 'S44: K''s staff see the sample''s 4 bookable classes and its first-visit offer',
+  jsonb_array_length(booking_offer_settings('sample-pilates-studio')->'offers') = 4
+  and (booking_offer_settings('sample-pilates-studio')->'first_visit'->>'price_vnd')::integer = 45000;
+reset role;
+-- end 0044 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;
 select case when bool_and(coalesce(ok, false)) then 'ALL DB TESTS PASSED' else 'DB TESTS FAILED' end from results;  -- a NULL check (e.g. a row RLS hid) is a failure
