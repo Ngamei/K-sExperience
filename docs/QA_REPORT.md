@@ -1,5 +1,17 @@
 # QA report
 
+## Ad map pins + "Gợi ý tuần này" — D203, migration 0040 (2026-12-04, branch `claude/promo-map-pins-weekly`, from `main` @ `a16cdb0`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (11 new `WP:` checks: max per area, one view per viewer, both weekly places near the point, `exclude`, far point / other placement, samples never, a tap counted but never charged, hidden page drops out, anon-callable, off → empty) | ✅ CI on `e6e6623`; after merging `main` @ `029991e`: ALL DB TESTS PASSED (**500**, 11 `WP:`) (`supabase-deploy.yml` → test:db on the PR) |
+| 2 | `tests/unit/sponsored.test.ts` (+3 `withWeeklyBlock` tests) | ✅ CI on `e6e6623`; locally after the merge (rows 1, 5) |
+| 3 | `e2e-auth/promotion.spec.ts` new test: top ad + block after the 8th result holding the two weekly places, organic order unchanged, "weekly spot" explanation, 3 labelled map callouts, opening one counts a slot tap and opens the place, off → nothing | ✅ CI on `e6e6623`; locally after the merge (rows 1, 5) |
+| 4 | `npm run qa` | ✅ CI on `e6e6623` (original session could not run it locally); see row 5 |
+| 5 | After merging `main` @ `029991e` (D200 → **D203**; `exchange:export` regenerated): `npm run qa` | ✅ typecheck · lint · unit+integration **461/461** (59 files) · build · `test:e2e` **233 passed** · `test:e2e-auth` **120 passed** (incl. PROMO-06) · `test:e2e-modules` **74 passed** (auth + modules steps re-run separately after a 30-min tool time-out; no failures) |
+
+Not verified: the live Supabase project (merge to `main` applies 0040, D65); promotion stays off until the PO sets prices.
+
 ## Eat today: savoury dishes and sweets & snacks shown apart — D202 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, from `main` @ `2b2ac6a`)
 - Browser check (Playwright 1280×900, `next dev`, clock 12:00 HCMC): Lunch + Office lunch + Under 50k + No pork + Vegan, Show all → headings **Savoury dishes**, **Sweets & snacks**; card order `savory | sweet sweet sweet snack sweet snack sweet` (was mixed). Default lunch (all savoury) shows no headings.
 - `npm run qa` (exit 0): typecheck ✓, lint ✓, unit+integration **458/458**, build ✓, `test:e2e` **233 passed** (incl. the updated D157/D163/D202 test), `test:e2e-auth` **118 passed**, `test:e2e-modules` **74 passed**.

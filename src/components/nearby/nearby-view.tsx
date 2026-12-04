@@ -26,8 +26,10 @@ import { venuePinPhoto, autoRadiusKm } from "@/lib/food/nearby";
 import { isApproximatePin } from "@/lib/geo/pin-groups";
 import { dishSvg } from "@/components/food/illustrations";
 import type { Restaurant } from "@/lib/data/schema";
-import { SponsoredCard, useSponsored } from "@/components/business/sponsored-card";
-import { insertSponsored } from "@/lib/promotion/sponsored";
+import { useRouter } from "next/navigation";
+import { SponsoredCard, WeeklyPicksBlock, tapAd, useSponsored, useWeeklyPicks } from "@/components/business/sponsored-card";
+import { insertSponsored, withWeeklyBlock, type SponsoredPick } from "@/lib/promotion/sponsored";
+import type { MapAd } from "./hcmc-map";
 
 const HcmcMap = dynamic(() => import("./hcmc-map").then((m) => m.HcmcMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
@@ -67,7 +69,16 @@ export function NearbyView() {
   }, [venues, selected]);
   // D190: at most one labelled ad, inserted first (never while a place is selected); the organic order is unchanged.
   const sponsored = useSponsored("nearby", "food", { lat: origin[1], lon: origin[0] }, !selected);
-  const rows = useMemo(() => insertSponsored(listed, selected || !sponsored.data ? [] : [sponsored.data]), [listed, selected, sponsored.data]);
+  // PROMO-06 (D203): this week's weekly-slot holders as a "Gợi ý tuần này" block further down (asked once the top slot
+  // has settled, without the business already shown first); hidden with the top ad while a place is selected.
+  const weekly = useWeeklyPicks("nearby", "food", { lat: origin[1], lon: origin[0] }, sponsored.data?.establishment_id ?? null, !selected && !sponsored.isPending);
+  const rows = useMemo(() => withWeeklyBlock(insertSponsored(listed, selected || !sponsored.data ? [] : [sponsored.data]), selected ? [] : weekly.data ?? []),
+    [listed, selected, sponsored.data, weekly.data]);
+  // The ads actually in the list also stand on the map, labelled; opening one counts as a tap, like its card.
+  const router = useRouter();
+  const mapAds = useMemo<MapAd[]>(() => rows.flatMap((r): SponsoredPick[] => (r.kind === "ad" ? [r.ad] : r.kind === "weekly" ? r.ads : []))
+    .map((ad): MapAd => ({ id: ad.establishment_id, name: ad.name, coordinates: [ad.lon, ad.lat], onOpen: () => { tapAd(ad, "nearby"); router.push(`/places/${ad.establishment_id}/`); } })),
+  [rows, router]);
   const photoFor = useMemo(() => (id: string) => venuePinPhoto(availability.linksByRestaurant.get(id) ?? [], dishById), [availability, dishById]);
   // No photo → our own illustration of the venue's first dish (never a third-party map icon).
   const artFor = useMemo(() => (id: string, px = 32) => {
@@ -84,7 +95,7 @@ export function NearbyView() {
   return (
     <div className="flex h-full flex-col lg:flex-row">
       <div className="relative h-[60%] shrink-0 lg:h-full lg:flex-1 lg:border-r lg:border-line">
-        <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} photo={photoFor} art={artFor} radiusKm={radiusKm} destination={dest} />
+        <HcmcMap venues={venues.map((v) => v.r)} origin={origin} selected={selected} onSelect={setSelected} photo={photoFor} art={artFor} radiusKm={radiusKm} destination={dest} ads={mapAds} />
       </div>
       <section ref={listRef} className="min-h-0 flex-1 overflow-y-auto px-3 py-2 lg:max-w-xl lg:px-6 lg:py-6">
         {/* D136: on phones the title is for screen readers only and the filters are one compact scrolling strip, so the map gets more room. */}
@@ -123,6 +134,11 @@ export function NearbyView() {
         ) : (
           <ul className="mt-2.5 grid gap-2.5 lg:mt-5" data-testid="venue-list">
             {rows.map((row) => {
+              if (row.kind === "weekly") return (
+                <li key="weekly-picks" data-sponsored="1">
+                  <WeeklyPicksBlock ads={row.ads} placement="nearby" href={(ad) => `/places/${ad.establishment_id}/`} km={(ad) => haversineKm(origin, [ad.lon, ad.lat])} />
+                </li>
+              );
               if (row.kind === "ad") return (
                 <li key={`ad-${row.ad.establishment_id}`} data-sponsored="1">
                   <SponsoredCard ad={row.ad} placement="nearby" href={`/places/${row.ad.establishment_id}/`} km={haversineKm(origin, [row.ad.lon, row.ad.lat])} />

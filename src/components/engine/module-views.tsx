@@ -37,8 +37,9 @@ import { HeroPhoto, PhotoThumb, VenueThumb } from "@/components/food/dish-image"
 import type { ModuleData } from "./experience-data";
 import { BusinessProfile } from "@/components/business/business-profile";
 import { businessTypeOf, type BusinessProfileModel } from "@/lib/business/profile";
-import { SponsoredCard, useSponsored } from "@/components/business/sponsored-card";
-import { insertSponsored } from "@/lib/promotion/sponsored";
+import { SponsoredCard, WeeklyPicksBlock, tapAd, useSponsored, useWeeklyPicks } from "@/components/business/sponsored-card";
+import { insertSponsored, withWeeklyBlock, type SponsoredPick } from "@/lib/promotion/sponsored";
+import type { MapAd } from "@/components/nearby/hcmc-map";
 
 const HcmcMap = dynamic(() => import("@/components/nearby/hcmc-map").then((m) => m.HcmcMap), { ssr: false, loading: () => <div className="h-full w-full bg-sea" /> });
 
@@ -306,6 +307,13 @@ export function EstablishmentsView({ d, title }: { d: ModuleData; title: L }) {
   );
   // D190: the category list may carry one labelled ad (whole-HCMC list, so no point); never on a detail page.
   const sponsored = useSponsored("category_list", m.id, null, !id);
+  // PROMO-06 (D203): "Gợi ý tuần này" block further down + the list's ads as labelled pins on the map.
+  const weekly = useWeeklyPicks("category_list", m.id, null, sponsored.data?.establishment_id ?? null, !id && !sponsored.isPending);
+  const rows = useMemo(() => withWeeklyBlock(insertSponsored(list, sponsored.data ? [sponsored.data] : []), weekly.data ?? []), [list, sponsored.data, weekly.data]);
+  const adHref = (eid: string) => `${m.routes.establishment}?id=${eid}`;
+  const mapAds = useMemo<MapAd[]>(() => rows.flatMap((r): SponsoredPick[] => (r.kind === "ad" ? [r.ad] : r.kind === "weekly" ? r.ads : []))
+    .map((ad): MapAd => ({ id: ad.establishment_id, name: ad.name, coordinates: [ad.lon, ad.lat], onOpen: () => { tapAd(ad, "category_list"); router.push(`${m.routes.establishment}?id=${ad.establishment_id}`); } })),
+  [rows, router, m.routes.establishment]);
   const estFilters = m.establishmentAttributes.filter((a) => a.filterable);
   const detail = id ? d.index.establishments.get(id) : undefined;
   if (detail) {
@@ -349,7 +357,7 @@ export function EstablishmentsView({ d, title }: { d: ModuleData; title: L }) {
     <div className="flex h-full flex-col lg:flex-row">
       <div className="relative h-[42%] shrink-0 lg:h-full lg:flex-1 lg:border-r lg:border-line">
         <HcmcMap venues={list.map((x) => x.e)} origin={HCMC_CENTER} selected={selected} onSelect={(eid) => { setSelected(eid); router.push(`${m.routes.establishment}?id=${eid}`); }}
-          marker={(eid) => ({ svg: itemSvg(`${m.id}:${topCategoryOf(d, eid)}`, 26), accent: m.accent })} />
+          marker={(eid) => ({ svg: itemSvg(`${m.id}:${topCategoryOf(d, eid)}`, 26), accent: m.accent })} ads={mapAds} />
       </div>
       <section className="min-h-0 flex-1 overflow-y-auto px-4 py-4 lg:max-w-xl lg:px-6 lg:py-6">
         <h1 className="font-display text-3xl text-forest">{loc(title, locale)}</h1>
@@ -379,8 +387,10 @@ export function EstablishmentsView({ d, title }: { d: ModuleData; title: L }) {
           );
         })() : (
           <div className="grid gap-2" data-testid="establishment-list">
-            {insertSponsored(list, sponsored.data ? [sponsored.data] : []).map((row) => row.kind === "ad" ? (
-              <SponsoredCard key={`ad-${row.ad.establishment_id}`} ad={row.ad} placement="category_list" href={`${m.routes.establishment}?id=${row.ad.establishment_id}`} />
+            {rows.map((row) => row.kind === "weekly" ? (
+              <WeeklyPicksBlock key="weekly-picks" ads={row.ads} placement="category_list" href={(ad) => adHref(ad.establishment_id)} />
+            ) : row.kind === "ad" ? (
+              <SponsoredCard key={`ad-${row.ad.establishment_id}`} ad={row.ad} placement="category_list" href={adHref(row.ad.establishment_id)} />
             ) : (({ e, km }) => (
               <Link key={e.id} href={`${m.routes.establishment}?id=${e.id}`} className="flex items-center gap-3 rounded-2xl border border-line/80 bg-paper p-3 hover:border-forest/30" data-testid="establishment-card">
                 <EstablishmentArt d={d} id={e.id} />
