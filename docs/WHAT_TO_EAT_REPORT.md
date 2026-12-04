@@ -1,6 +1,6 @@
 # Hôm nay ăn gì? — data completeness
 
-Generated 2026-12-03 by `npm run data:what-to-eat`. Do not edit by hand.
+Generated 2026-12-04 by `npm run data:what-to-eat`. Do not edit by hand.
 
 Provenance: **sourced** = recorded with a citation (catalogue tags count as sourced); **estimate** = recorded, marked as an estimate;
 **derived** = inferred from existing tags (e.g. proteins from `contains-*`, cooking method from dish type); **unknown** = not recorded — the engine never assumes a value.

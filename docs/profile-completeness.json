@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "targets": [
     {
       "key": "nameCategory",
@@ -70,14 +70,14 @@
     "fresh90": "last checked ≤ 90 days ago"
   },
   "overall": {
-    "total": 1157,
+    "total": 1159,
     "fields": {
       "nameCategory": {
-        "count": 1157,
+        "count": 1159,
         "pct": 100
       },
       "address": {
-        "count": 1153,
+        "count": 1155,
         "pct": 99.7
       },
       "location": {
@@ -113,12 +113,12 @@
         "pct": 1.6
       },
       "fresh90": {
-        "count": 1157,
+        "count": 1159,
         "pct": 100
       }
     },
     "launchReady": 0,
-    "medianAgeDays": 4
+    "medianAgeDays": 5
   },
   "byArea": [
     {
@@ -174,7 +174,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 2
+      "medianAgeDays": 3
     },
     {
       "id": "sala-thu-thiem",
@@ -229,7 +229,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 5
+      "medianAgeDays": 6
     },
     {
       "id": "q7-phu-my-hung",
@@ -284,7 +284,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 5
+      "medianAgeDays": 6
     },
     {
       "id": "q1-q3",
@@ -339,7 +339,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 5
+      "medianAgeDays": 6
     },
     {
       "id": "phu-nhuan-binh-thanh",
@@ -394,7 +394,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 4
+      "medianAgeDays": 5
     },
     {
       "id": "other",
@@ -449,26 +449,26 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 5
+      "medianAgeDays": 6
     },
     {
       "id": "unknown",
       "label": "District not in address",
       "owner": "unassigned",
       "rule": "address omits the district (pin-only)",
-      "total": 200,
+      "total": 202,
       "fields": {
         "nameCategory": {
-          "count": 200,
+          "count": 202,
           "pct": 100
         },
         "address": {
-          "count": 196,
+          "count": 198,
           "pct": 98
         },
         "location": {
           "count": 144,
-          "pct": 72
+          "pct": 71.3
         },
         "status": {
           "count": 3,
@@ -499,12 +499,12 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 200,
+          "count": 202,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 4
+      "medianAgeDays": 5
     }
   ],
   "byExperience": [
@@ -558,7 +558,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 4
+      "medianAgeDays": 5
     },
     {
       "experience": "coffee",
@@ -610,7 +610,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 6
+      "medianAgeDays": 7
     },
     {
       "experience": "bars",
@@ -662,7 +662,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 5
+      "medianAgeDays": 6
     },
     {
       "experience": "spa",
@@ -714,7 +714,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 6
+      "medianAgeDays": 7
     },
     {
       "experience": "beauty",
@@ -766,23 +766,23 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 2
+      "medianAgeDays": 3
     },
     {
       "experience": "shopping",
-      "total": 38,
+      "total": 40,
       "fields": {
         "nameCategory": {
-          "count": 38,
+          "count": 40,
           "pct": 100
         },
         "address": {
-          "count": 37,
-          "pct": 97.4
+          "count": 39,
+          "pct": 97.5
         },
         "location": {
           "count": 11,
-          "pct": 28.9
+          "pct": 27.5
         },
         "status": {
           "count": 0,
@@ -813,12 +813,12 @@
           "pct": 0
         },
         "fresh90": {
-          "count": 38,
+          "count": 40,
           "pct": 100
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 0
+      "medianAgeDays": 1
     },
     {
       "experience": "sport",
@@ -870,7 +870,7 @@
         }
       },
       "launchReady": 0,
-      "medianAgeDays": 6
+      "medianAgeDays": 7
     }
   ],
   "worklist": [
