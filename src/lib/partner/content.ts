@@ -126,7 +126,7 @@ export const hasSchedule = (o: PartnerOffer) => Boolean(o.slots?.length || o.by_
 
 /** D198: a trial / class with weekly times whose customers book on K's (no outside link needed). */
 export const booksOnKs = (o: PartnerOffer) => Boolean((o.kind === "trial" || o.kind === "class") && o.ks_booking && !o.by_appointment && o.slots?.length);
-/** D201 package rule: a page where at least one trial / class is booked on K's sells its packages at the studio — no link needed. */
+/** D204 package rule: a page where at least one trial / class is booked on K's sells its packages at the studio — no link needed. */
 export const pageBooksOnKs = (c: Pick<PartnerContent, "offers">) => (c.offers ?? []).some(booksOnKs);
 
 /** D184: what is still missing on one Pilates trial / class / package (shown on that row in the editor). */

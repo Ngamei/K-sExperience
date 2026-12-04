@@ -169,7 +169,7 @@ test("D198: a class with weekly times + “Customers book on K's” publishes wi
   await old.getByTestId("pilates-offer-ks-booking").check();
   await expect(old.getByTestId("pilates-offer-missing")).toHaveCount(0);
   await old.getByTestId("pilates-offer-toggle").click();
-  // D201 package rule: with a class booked on K's, the package needs no link (sold at the studio) — it stays on the page
+  // D204 package rule: with a class booked on K's, the package needs no link (sold at the studio) — it stays on the page
   await expect(pack.locator('[data-missing="offer_booking"]')).toHaveCount(0);
   // A new class has K's booking on by default; it needs weekly times for that to count
   await owner.getByTestId("pilates-add").click();
@@ -207,7 +207,7 @@ test("D198: a class with weekly times + “Customers book on K's” publishes wi
   const row = customer.locator('[data-testid="pilates-public-offer"]', { hasText: "Mat buổi tối" });
   await expect(row.getByTestId("pilates-bookable-hint")).toBeVisible({ timeout: 15000 });
   await expect(row.locator('a[target="_blank"]')).toHaveCount(0);
-  // D201: the package without a link reads "Mua tại studio / Buy at the studio"
+  // D204: the package without a link reads "Mua tại studio / Buy at the studio"
   const packRow = customer.getByTestId("pilates-public-packages").locator('[data-testid="pilates-public-offer"]', { hasText: "Gói 10 buổi" });
   await expect(packRow.getByTestId("pilates-buy-at-studio")).toHaveText(/^(Mua tại studio|Buy at the studio)$/);
   await expect(packRow.locator('a[target="_blank"]')).toHaveCount(0);

@@ -68,7 +68,7 @@ function OfferRow({ o, p, s, trial, booking, onPick, leftOf }: { o: PartnerOffer
   const packLine = isPack ? [o.sessions ? fill(sp.sessions, { n: String(o.sessions) }) : sp.unlimited, o.valid_months ? (o.valid_months === 1 ? sp.validOne : fill(sp.validFor, { n: String(o.valid_months) })) : null, o.covers ? fill(sp.forClass, { name: o.covers }) : sp.forAll].filter(Boolean).join(" · ") : "";
   const perSession = isPack && o.sessions && o.price_vnd ? fill(sp.perSessionApprox, { price: vnd(Math.round(o.price_vnd / o.sessions)) }) : "";
   const zalo = zaloHref(p.zalo);
-  // D201: no link on a package of a studio that takes bookings on K's → "Buy at the studio" (the owner's link wins when set).
+  // D204: no link on a package of a studio that takes bookings on K's → "Buy at the studio" (the owner's link wins when set).
   const buyAtStudio = isPack && !book && pageBooksOnKs(p);
   return (
     <li className={cn("grid gap-4 sm:grid-cols-2", trial ? "rounded-2xl border-2 border-forest/50 bg-[#F3FBF8] p-3.5 shadow-[0_10px_24px_-18px_rgba(34,102,90,.7)]" : "border-t border-line/70 py-4")} data-testid={trial ? "pilates-public-trial" : "pilates-public-offer"} data-kind={o.kind}>

@@ -1172,20 +1172,20 @@ do $$ begin
   begin perform staff_save_promotion_settings('{"enabled":true,"bank_bin":"12"}'); insert into results values ('AD: a bad bank BIN is refused', false);
   exception when others then insert into results values ('AD: a bad bank BIN is refused', sqlerrm like '%bad_settings%'); end;
 end $$;
--- D201 (0041): the daily cap a campaign preset starts from is a staff setting; null until set (the owner then chooses).
-insert into results select 'D201: no preset default daily cap until staff set one', default_daily_cap is null from promotion_settings;
+-- D204 (0041): the daily cap a campaign preset starts from is a staff setting; null until set (the owner then chooses).
+insert into results select 'D204: no preset default daily cap until staff set one', default_daily_cap is null from promotion_settings;
 select staff_save_promotion_settings('{"enabled":true,"price_per_booking":50000,"price_per_tap":2000,"weekly_slot_price":300000,"max_weekly_slots_per_area":1,"topup_amounts":[500000,200000],"bank_bin":"970436","bank_account_no":"0123456789","bank_account_name":"cong ty test","default_daily_cap":200000}');
-insert into results select 'D201: admin sets the preset default daily cap (other settings kept)', default_daily_cap = 200000 and price_per_booking = 50000 and bank_account_name = 'CONG TY TEST' from promotion_settings;
+insert into results select 'D204: admin sets the preset default daily cap (other settings kept)', default_daily_cap = 200000 and price_per_booking = 50000 and bank_account_name = 'CONG TY TEST' from promotion_settings;
 do $$ begin
-  begin perform staff_save_promotion_settings('{"enabled":true,"price_per_booking":50000,"default_daily_cap":500}'); insert into results values ('D201: a default daily cap below 1.000₫ is refused', false);
-  exception when others then insert into results values ('D201: a default daily cap below 1.000₫ is refused', sqlerrm like '%bad_settings%'); end;
+  begin perform staff_save_promotion_settings('{"enabled":true,"price_per_booking":50000,"default_daily_cap":500}'); insert into results values ('D204: a default daily cap below 1.000₫ is refused', false);
+  exception when others then insert into results values ('D204: a default daily cap below 1.000₫ is refused', sqlerrm like '%bad_settings%'); end;
 end $$;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
 do $$ begin
-  begin perform staff_save_promotion_settings('{"enabled":true,"default_daily_cap":100000000}'); insert into results values ('D201: an owner cannot set the preset default daily cap', false);
-  exception when others then insert into results values ('D201: an owner cannot set the preset default daily cap', sqlerrm like '%not_admin%'); end;
+  begin perform staff_save_promotion_settings('{"enabled":true,"default_daily_cap":100000000}'); insert into results values ('D204: an owner cannot set the preset default daily cap', false);
+  exception when others then insert into results values ('D204: an owner cannot set the preset default daily cap', sqlerrm like '%not_admin%'); end;
 end $$;
-insert into results select 'D201: owners read the preset default daily cap', (select default_daily_cap from promotion_settings) = 200000;
+insert into results select 'D204: owners read the preset default daily cap', (select default_daily_cap from promotion_settings) = 200000;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000301';
 insert into promo select 'topup', (create_topup('pho-bo-nam-dinh-725-tan-son', 100000))->>'id';
 insert into results select 'AD: the owner gets a unique "KSAD XXXXX" transfer reference', reference ~ '^KSAD [A-HJ-NP-Z2-9]{5}$' and status = 'pending' from promotion_topups where id = (select v::uuid from promo where k = 'topup');
@@ -1735,17 +1735,17 @@ do $$ begin
   begin perform staff_set_booking_admin('{"max_first_visit_discount_pct":50}'); insert into results values ('P2: only K''s admins set the discount cap', false);
   exception when others then insert into results values ('P2: only K''s admins set the discount cap', sqlerrm like '%not_admin%'); end;
 end $$;
--- D201 (0041): the PO capped the first-visit discount at 90 % — 91 % is refused, 90 % exactly is allowed.
-insert into results select 'D201: the first-visit discount cap is 90 % (PO)', max_first_visit_discount_pct = 90 from booking_admin_settings;
+-- D204 (0041): the PO capped the first-visit discount at 90 % — 91 % is refused, 90 % exactly is allowed.
+insert into results select 'D204: the first-visit discount cap is 90 % (PO)', max_first_visit_discount_pct = 90 from booking_admin_settings;
 do $$ begin
   begin perform set_first_visit_offer('ufitu-pilates-dang-thi-nhu', jsonb_build_object('offer_key', (select v from bk where k = 'key'), 'price_vnd', 40500, 'spots_per_week', 1,
       'starts_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date, 'ends_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date + 20));
-    insert into results values ('D201: a 91 % first-visit discount is refused', false);
-  exception when others then insert into results values ('D201: a 91 % first-visit discount is refused', sqlerrm like '%discount_over_cap%'); end;
+    insert into results values ('D204: a 91 % first-visit discount is refused', false);
+  exception when others then insert into results values ('D204: a 91 % first-visit discount is refused', sqlerrm like '%discount_over_cap%'); end;
 end $$;
 select set_first_visit_offer('ufitu-pilates-dang-thi-nhu', jsonb_build_object('offer_key', (select v from bk where k = 'key'), 'price_vnd', 45000, 'spots_per_week', 1,
   'starts_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date, 'ends_on', (now() at time zone 'Asia/Ho_Chi_Minh')::date + 20));
-insert into results select 'D201: a 90 % first-visit discount is allowed', active and price_vnd = 45000 from first_visit_offers where establishment_id = 'ufitu-pilates-dang-thi-nhu';
+insert into results select 'D204: a 90 % first-visit discount is allowed', active and price_vnd = 45000 from first_visit_offers where establishment_id = 'ufitu-pilates-dang-thi-nhu';
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
 select staff_set_booking_admin('{"max_first_visit_discount_pct":50}');
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000201';
@@ -1974,11 +1974,11 @@ insert into results select 'K: ks_booking + weekly times needs no outside link; 
   and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"1 kèm 1","format":"1 kèm 1","by_appointment":true,"ks_booking":true}]}'::jsonb))
   and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"trial","title":"Thử","format":"Nhóm","ks_booking":true}]}'::jsonb))
   and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"package","title":"Gói 10","sessions":10,"ks_booking":true}]}'::jsonb));
--- D201 (0041) package rule: packages need no link once the page has a trial / class booked on K's.
-insert into results select 'D201: a package without a link is refused when no class is booked on K''s',
+-- D204 (0041) package rule: packages need no link once the page has a trial / class booked on K's.
+insert into results select 'D204: a package without a link is refused when no class is booked on K''s',
   'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"Mat","format":"Nhóm","slots":["sat-08:00"],"booking_url":"https://example.com/book"},{"kind":"package","title":"Gói 10","sessions":10}]}'::jsonb))
   and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"1 kèm 1","format":"1 kèm 1","by_appointment":true,"ks_booking":true},{"kind":"package","title":"Gói 10","sessions":10}]}'::jsonb));
-insert into results select 'D201: a package without a link is allowed when a class is booked on K''s',
+insert into results select 'D204: a package without a link is allowed when a class is booked on K''s',
   not ('offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"Mat","format":"Nhóm","slots":["sat-08:00"],"ks_booking":true},{"kind":"package","title":"Gói 10","sessions":10}]}'::jsonb)));
 insert into bk values ('kskey', booking_offer_key('Lớp đặt trên K''s'));
 set role authenticated;
@@ -2004,7 +2004,7 @@ update partner_drafts set content = jsonb_set(content, '{offers}', (content->'of
   where establishment_id = 'sample-pilates-studio';
 select publish_partner_page('sample-pilates-studio');
 reset role;
-insert into results select 'D201: a page with a K''s-booked class publishes a package without a link',
+insert into results select 'D204: a page with a K''s-booked class publishes a package without a link',
   exists (select 1 from partner_publications p, jsonb_array_elements(p.content->'offers') o
           where p.establishment_id = 'sample-pilates-studio' and o->>'kind' = 'package' and o->>'booking_url' is null and p.content->>'booking_url' is null);
 -- end 0037 ------------------------------------------------------------------------------------------------

@@ -146,7 +146,7 @@ test("first-visit offer: owner sets it below the published price → card on top
   await ed.getByTestId("first-visit-price").fill("450000");
   await expect(ed.getByTestId("first-visit-problem")).toBeVisible();  // not below the published 450.000₫
   await expect(ed.getByTestId("first-visit-save")).toBeDisabled();
-  // D201: K's caps the discount at 90 % (PO) — shown in the form; 91 %+ is refused, 90 % is fine
+  // D204: K's caps the discount at 90 % (PO) — shown in the form; 91 %+ is refused, 90 % is fine
   await expect(ed.getByTestId("first-visit-cap")).toHaveAttribute("data-cap", "90");
   await expect(ed.getByTestId("first-visit-cap")).toContainText(/tối đa giảm 90%|at most 90% off/);
   await ed.getByTestId("first-visit-price").fill("35000");

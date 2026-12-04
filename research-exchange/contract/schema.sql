@@ -4980,7 +4980,7 @@ grant execute on function set_payout_account(text, text, text, text) to authenti
 
 
 -- ===== 0041_promotion_presets.sql =====
--- 0041 · Promotion presets + first-visit discount cap (D201, PO 04/12/2026).
+-- 0041 · Promotion presets + first-visit discount cap (D204, PO 04/12/2026).
 --
 --   • Ready-made campaign presets ("Khách mới · Lên đầu Gần đây", "Lớp thử · Danh sách Pilates", "Tăng lượt xem",
 --     "Tự chọn") live in code (src/lib/promotion/presets.ts): each preset only fills the same save_campaign payload,
@@ -5040,7 +5040,7 @@ language sql immutable set search_path = public as $$
     and coalesce(jsonb_array_length(case when jsonb_typeof(o->'slots') = 'array' then o->'slots' end), 0) > 0
 $$;
 
--- Page complete for this business type — 0037's function, unchanged except for the marked D201 lines.
+-- Page complete for this business type — 0037's function, unchanged except for the marked D204 lines.
 create or replace function partner_page_missing(est text, c jsonb) returns text[]
 language plpgsql stable security definer set search_path = public as $$
 declare r restaurants; missing text[] := '{}'; sport boolean; nail boolean; pilates boolean; o jsonb;
@@ -5066,7 +5066,7 @@ begin
           missing := missing || 'offer_schedule'::text;
         end if;
         -- D198: "customers book on K's" counts as the booking method for a trial / class with weekly times.
-        -- D201 (0041): a package needs no link when the page has at least one such trial / class (sold at the studio).
+        -- D204 (0041): a package needs no link when the page has at least one such trial / class (sold at the studio).
         if nullif(btrim(coalesce(o->>'booking_url', c->>'booking_url', '')), '') is null
            and not (coalesce(o->>'kind', '') in ('trial', 'class') and partner_offer_books_on_ks(o))
            and not (o->>'kind' = 'package' and ks_page) then

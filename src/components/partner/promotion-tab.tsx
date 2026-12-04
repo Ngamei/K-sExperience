@@ -4,7 +4,7 @@
  * credited by K's staff), history, one campaign per business (pay per booking ★ default / per tap, placements, area,
  * daily cap, what to promote), 7-day stats, the weekly-slot grid, and the trust rules. Everything is closed until the
  * PO sets prices / K's bank account in Admin; a sample (test) business can try it all but is never shown as an ad.
- * D201: ready-made campaign presets (src/lib/promotion/presets.ts) above the full form ("Tự chọn"); estimates use only
+ * D204: ready-made campaign presets (src/lib/promotion/presets.ts) above the full form ("Tự chọn"); estimates use only
  * the staff-set prices. The 0036 functions are the security boundary; this screen only explains and asks.
  */
 import { useMemo, useState, type ReactNode } from "react";
@@ -212,7 +212,7 @@ function CampaignCard({ id, st, area }: { id: string; st: PromotionSettings; are
   const sb = getSupabase()!;
   const camp = useQuery({ queryKey: ["promo-campaign", id], queryFn: () => campaigns(sb, id) });
   const pub = useQuery({ queryKey: ["partner-pub", id], queryFn: () => getPublication(sb, id) });
-  // D201: the class the live first-visit offer is on (title), for the "Khách mới" preset. Missing data → no offer, never an error.
+  // D204: the class the live first-visit offer is on (title), for the "Khách mới" preset. Missing data → no offer, never an error.
   const fv = useQuery({ queryKey: ["promo-first-visit", id], queryFn: () => myFirstVisitOffer(sb, id).catch(() => null), retry: false });
   const facts = useQuery({ queryKey: ["promo-booking-offers", id], queryFn: () => bookingFacts(sb, id).catch(() => null), retry: false, enabled: Boolean(fv.data?.active && fv.data.live) });
   const bal = useQuery({ queryKey: ["promo-balance", id], queryFn: () => balance(sb, id) });
@@ -229,7 +229,7 @@ function CampaignForm({ id, st, area, c, offers, ctx, bal }: { id: string; st: P
   const sb = getSupabase()!;
   const qc = useQueryClient();
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
-  // D201: a saved campaign opens on the preset it matches (else Custom); a new one on the first preset that can start.
+  // D204: a saved campaign opens on the preset it matches (else Custom); a new one on the first preset that can start.
   const [preset, setPreset] = useState<PresetId>(() => c ? matchPreset(c, ctx) : PRESETS.find((x) => !presetBlock(x.id, st, ctx))?.id ?? "custom");
   const [v, setV] = useState<CampaignInput>(() => c
     ? { pay_model: c.pay_model, placements: c.placements, radius_km: c.radius_km, daily_cap: c.daily_cap, offer_key: c.offer_key }
@@ -351,7 +351,7 @@ function CampaignForm({ id, st, area, c, offers, ctx, bal }: { id: string; st: P
   );
 }
 
-/** D201: what a ready-made campaign does, its price (staff-set only), and the daily maximum — the one field the owner sets. */
+/** D204: what a ready-made campaign does, its price (staff-set only), and the daily maximum — the one field the owner sets. */
 function PresetSummary({ id, st, area, ctx, v, setV, bal }: { id: ReadyPresetId; st: PromotionSettings; area: string; ctx: PresetContext; v: CampaignInput; setV: (f: (x: CampaignInput) => CampaignInput) => void; bal: number | null }) {
   const p = usePromotionStrings();
   const spec = presetSpec(id);

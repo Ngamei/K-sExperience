@@ -1,5 +1,5 @@
 /**
- * Promotion campaign presets (D201, PO 04/12/2026). A preset is a ready-made answer to the campaign form: the owner
+ * Promotion campaign presets (D204, PO 04/12/2026). A preset is a ready-made answer to the campaign form: the owner
  * picks one instead of filling every field. Each preset only builds the same save_campaign payload the full form
  * sends; the database (0036) still validates every field, so a preset can never do more than the form.
  *

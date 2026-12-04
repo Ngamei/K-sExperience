@@ -12,7 +12,7 @@ const withTrial: PresetContext = { offers: [{ title: "Reformer nhóm nhỏ", kin
 const withFirstVisit: PresetContext = { ...withTrial, firstVisitTitle: "Reformer nhóm nhỏ" };
 const bare: PresetContext = { offers: [{ title: "Gói 10 buổi", kind: "package" }], firstVisitTitle: null };
 
-describe("promotion presets → save_campaign payload (D201)", () => {
+describe("promotion presets → save_campaign payload (D204)", () => {
   it("lists the three ready-made presets and Custom; no weekly preset until the weekly block is on main", () => {
     expect(PRESET_IDS).toEqual(["new_customers", "trial_list", "more_views", "custom"]);
   });
@@ -64,7 +64,7 @@ describe("promotion presets → save_campaign payload (D201)", () => {
   });
 });
 
-describe("first-visit discount cap = 90 % (PO, D201)", () => {
+describe("first-visit discount cap = 90 % (PO, D204)", () => {
   it("90 % off is allowed, 91 % is refused", () => {
     expect(offerPriceProblem(45000, 450000, 90)).toBeNull();
     expect(offerPriceProblem(40500, 450000, 90)).toBe("discount_over_cap");

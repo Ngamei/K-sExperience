@@ -95,7 +95,7 @@ test("owner Promotion tab on the K's test business: closed until Admin sets it u
   await expect(tester.getByTestId("promo-ledger-row").first()).toHaveAttribute("data-kind", "topup");
   await expect(tester.getByTestId("promo-qr-card")).toHaveCount(0);
 
-  // D201 presets: "Khách mới" is picked first; the daily cap starts from the staff default; estimate from staff prices only
+  // D204 presets: "Khách mới" is picked first; the daily cap starts from the staff default; estimate from staff prices only
   await expect(tester.getByTestId("promo-presets")).toBeVisible();
   await expect(tester.getByTestId("promo-preset-new_customers")).toHaveAttribute("aria-checked", "true");
   await expect(tester.getByTestId("promo-preset-trial_list")).toHaveAttribute("data-blocked", "needs_trial"); // no trial class published

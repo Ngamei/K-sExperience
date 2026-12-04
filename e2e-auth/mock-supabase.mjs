@@ -205,7 +205,7 @@ createServer(async (req, res) => {
     return send(res, 200, { ok: true });
   }
   if (p === "/__bookings") return send(res, 200, db.booking);
-  // 0038/0041 (D201): staff settings — anyone reads; the first-visit discount cap is 90 % (PO).
+  // 0038/0041 (D204): staff settings — anyone reads; the first-visit discount cap is 90 % (PO).
   if (p === "/rest/v1/booking_admin_settings" && req.method === "GET") {
     const r = { max_first_visit_discount_pct: db.booking.admin.max_first_visit_discount_pct };
     return (req.headers.accept ?? "").includes("vnd.pgrst.object") ? send(res, 200, r) : send(res, 200, [r]);
@@ -594,7 +594,7 @@ createServer(async (req, res) => {
             if (o.kind !== "package" && !(o.slots?.length || o.by_appointment || o.schedule)) miss.push("offer_schedule");
             // 0037 (D198): "customers book on K's" + weekly times counts as the booking method
             const ksOk = (x) => ["trial", "class"].includes(x.kind) && x.ks_booking && !x.by_appointment && (x.slots ?? []).length > 0;
-            // 0041 (D201): a package needs no link once the page has a trial / class booked on K's
+            // 0041 (D204): a package needs no link once the page has a trial / class booked on K's
             if (!(o.booking_url || d.booking_url || ksOk(o) || (o.kind === "package" && (d.offers ?? []).some(ksOk)))) miss.push("offer_booking");
           }
         }

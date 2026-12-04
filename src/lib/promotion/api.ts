@@ -11,7 +11,7 @@ const fail = (e: { message: string } | null) => { if (e) throw new PromotionErro
 
 export interface PromotionSettings {
   enabled: boolean; price_per_booking: number | null; price_per_tap: number | null; weekly_slot_price: number | null; max_weekly_slots_per_area: number;
-  /** D201 · daily cap a preset starts from; null = the owner chooses */ default_daily_cap?: number | null;
+  /** D204 · daily cap a preset starts from; null = the owner chooses */ default_daily_cap?: number | null;
   topup_amounts: number[]; bank_bin: string | null; bank_account_no: string | null; bank_account_name: string | null; updated_at?: string;
 }
 export type PayModel = "per_booking" | "per_tap";

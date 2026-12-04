@@ -1,12 +1,12 @@
 # QA report
 
-## Promotion presets + first-visit cap 90 % + package rule — D201, migration 0041 (2026-12-04, branch `claude/promotion-presets`, `main` @ `ad542d3` merged in)
+## Promotion presets + first-visit cap 90 % + package rule — D204, migration 0041 (2026-12-04, branch `claude/promotion-presets`, `main` @ `ad542d3` merged in)
 
 | # | Check | Result |
 | --- | --- | --- |
-| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS) | ✅ ALL DB TESTS PASSED (**500**); 11 new `D201:` checks — no preset default daily cap until staff set one; admin sets it (other settings kept); < 1.000₫ refused; an owner cannot set it but reads it; first-visit cap is 90 % after 0041; **91 % refused, 90 % allowed**; a package without a link is refused with no K's-booked class (incl. by-appointment) and allowed with one; a page with a K's-booked class publishes a package without a link |
+| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS) | ✅ ALL DB TESTS PASSED (**500**); 11 new `D204:` checks — no preset default daily cap until staff set one; admin sets it (other settings kept); < 1.000₫ refused; an owner cannot set it but reads it; first-visit cap is 90 % after 0041; **91 % refused, 90 % allowed**; a package without a link is refused with no K's-booked class (incl. by-appointment) and allowed with one; a page with a K's-booked class publishes a package without a link |
 | 2 | `tests/unit/promotion-presets.test.ts` | ✅ 9 tests — each preset → exact `save_campaign` payload (pay model, placements, radius, offer: first-visit class → trial → venue); blocks (promotion off, staff price null, no trial); default daily cap (null → owner chooses, raised to one charge); estimates from staff prices only; saved campaign → preset; cap 90 % (45.000/450.000 ok, 40.500 refused) |
-| 3 | `tests/unit/partner-content.test.ts` | ✅ + D201 package rule (`offerMissing` / `pageBooksOnKs`) |
+| 3 | `tests/unit/partner-content.test.ts` | ✅ + D204 package rule (`offerMissing` / `pageBooksOnKs`) |
 | 4 | `e2e-auth/promotion.spec.ts` (desktop + mobile, `sample-pilates-studio`) | ✅ Admin sets the default daily cap; owner sees presets, "Khách mới" picked, cap prefilled 200.000, estimate 50.000/booking · 4/day · balance 10, "Lớp thử" blocked (no trial); start → mock campaign `per_booking`, `["nearby"]`, 2 km, cap 200.000; reload → recognised as its preset; "Tăng lượt xem" → `per_tap`, both placements; "Tự chọn" → full form, pause/resume as before |
 | 5 | `e2e-auth/booking-prepay.spec.ts` (desktop + mobile) | ✅ first-visit form shows "tối đa giảm 90%"; 35.000 of 450.000 (−92 %) refused + save disabled; 45.000 (−90 %) saved and booked |
 | 6 | `e2e-auth/bookings.spec.ts` D198 (desktop + mobile) | ✅ the package needs a link until a class is booked on K's, then publishes without one; public page shows "Mua tại studio" with no outside link |

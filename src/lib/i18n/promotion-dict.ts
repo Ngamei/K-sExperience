@@ -22,7 +22,7 @@ const en = {
   payBy: "Pay by", perBooking: "Each booking", perBookingBody: "Charged only when a customer books and you confirm. No-show → refunded to your balance.",
   perTap: "Each tap", perTapBody: "Charged when a customer taps your ad. Repeat taps from the same person on the same day are free.",
   priceNotSet: "price not set yet",
-  // D201 presets
+  // D204 presets
   presets: "Choose a campaign type", presetsBody: "Pick a ready-made campaign, or choose Custom to set every field yourself.",
   presetNames: { new_customers: "New customers · first in Nearby", trial_list: "Trial class · Pilates list", more_views: "More views", custom: "Custom" } as Record<string, string>,
   presetWhy: {

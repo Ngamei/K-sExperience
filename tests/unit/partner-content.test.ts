@@ -136,7 +136,7 @@ describe("D184 Pilates studio content (mirrors migration 0030)", () => {
     expect(pageMissing({ offers: [{ ...mat, ks_booking: true }] }, pilates)).toEqual([]);
   });
 
-  it("D201: a package needs no link once the page has a trial / class booked on K's", () => {
+  it("D204: a package needs no link once the page has a trial / class booked on K's", () => {
     const mat = { kind: "class" as const, title: "Mat", format: "Nhóm", slots: ["sat-08:00"] };
     const pack = { kind: "package" as const, title: "Gói 10", sessions: 10 };
     expect(offerMissing(pack, { offers: [{ ...mat, booking_url: "https://example.com" }, pack] }, pilates)).toEqual(["offer_booking"]);
