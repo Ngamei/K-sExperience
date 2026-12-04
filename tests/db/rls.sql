@@ -1291,6 +1291,44 @@ insert into promotion_ledger (establishment_id, amount, kind, note) values ('sam
 set role anon;
 set request.jwt.claim.sub = '';
 insert into results select 'AD: a sample with a campaign and balance is never sponsored', get_sponsored('category_list', 'sport') is null and get_sponsored('nearby', 'sport', 10.7769, 106.7009) is null;
+-- 0040 PROMO-06 (D200): "Gợi ý tuần này" — this week's weekly-slot holders (test values; slots inserted directly for
+-- THIS week, since buy_weekly_slot only sells upcoming weeks). Max per area is 1 in this run until raised below.
+reset role;
+insert into promotion_weekly_slots (establishment_id, area, experience_id, week_start, price)
+select r.id, r.neighbourhood, e.exp, promotion_today() - (extract(isodow from promotion_today())::integer - 1), 1
+from restaurants r join (values ('pho-bo-nam-dinh-725-tan-son', 'food'), ('goi-cuon-chi-lien-67-bui-quang-la', 'food'), ('sample-pilates-studio', 'sport')) e(id, exp) on e.id = r.id;
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'WP: at most max_weekly_slots_per_area picks (test max = 1)', jsonb_array_length(get_weekly_picks('nearby', 'food', (select v::float8 from promo where k = 'lat'), (select v::float8 from promo where k = 'lon'), 'viewer-dddd4444')) = 1;
+insert into results select 'WP: anon cannot read the events it caused', (select count(*) from promotion_events) = 0;
+reset role;
+insert into results select 'WP: one view recorded for the shown slot', count(*) = 1 from promotion_events where viewer = 'viewer-dddd4444' and kind = 'view' and slot_id is not null and campaign_id is null;
+update promotion_settings set max_weekly_slots_per_area = 2;
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'WP: both eligible weekly places near the point, labelled weekly, no campaign', jsonb_array_length(w) = 2
+  and (select bool_and(x->>'kind' = 'weekly' and x->>'campaign_id' is null and x->>'slot_id' is not null and x->>'experience' = 'food') from jsonb_array_elements(w) x)
+  and (select array_agg(x->>'establishment_id' order by x->>'establishment_id') from jsonb_array_elements(w) x) = array['goi-cuon-chi-lien-67-bui-quang-la', 'pho-bo-nam-dinh-725-tan-son']
+  from (select get_weekly_picks('nearby', 'food', (select v::float8 from promo where k = 'lat'), (select v::float8 from promo where k = 'lon'), 'viewer-eeee5555') w) q;
+insert into results select 'WP: the place already in the top slot is left out', (get_weekly_picks('category_list', 'food', null, null, null, 'pho-bo-nam-dinh-725-tan-son'))->0->>'establishment_id' = 'goi-cuon-chi-lien-67-bui-quang-la'
+  and jsonb_array_length(get_weekly_picks('category_list', 'food', null, null, null, 'pho-bo-nam-dinh-725-tan-son')) = 1;
+insert into results select 'WP: nothing far from the point, nothing in another placement', get_weekly_picks('nearby', 'food', (select v::float8 + 0.2 from promo where k = 'lat'), (select v::float8 from promo where k = 'lon')) = '[]'::jsonb
+  and get_weekly_picks('passport', 'food') = '[]'::jsonb;
+insert into results select 'WP: a sample with a weekly slot is never shown', get_weekly_picks('category_list', 'sport') = '[]'::jsonb;
+-- (one call per statement: the tap must see the view the earlier statement recorded)
+insert into promo select 'wslot', x->>'slot_id' from jsonb_array_elements(get_weekly_picks('category_list', 'food', null, null, 'viewer-ffff6666')) x where x->>'establishment_id' = 'goi-cuon-chi-lien-67-bui-quang-la';
+insert into promo select 'wtap', record_ad_tap((select v from promo where k = 'wslot'), 'viewer-ffff6666', 'category_list')::text;
+reset role;
+insert into results select 'WP: a tap on a weekly pick is counted once, never charged', (select v::jsonb->>'counted' from promo where k = 'wtap') = 'true' and (select v::jsonb->>'charged' from promo where k = 'wtap') = 'false'
+  and not exists (select 1 from promotion_ledger where kind = 'tap' and establishment_id = 'goi-cuon-chi-lien-67-bui-quang-la');
+update partner_publications set hidden = true where establishment_id = 'goi-cuon-chi-lien-67-bui-quang-la';
+set role anon;
+set request.jwt.claim.sub = '';
+insert into results select 'WP: a page hidden by K''s drops out of the block', (select array_agg(x->>'establishment_id') from jsonb_array_elements(get_weekly_picks('category_list', 'food')) x) = array['pho-bo-nam-dinh-725-tan-son'];
+reset role;
+update partner_publications set hidden = false where establishment_id = 'goi-cuon-chi-lien-67-bui-quang-la';
+insert into results select 'WP: get_weekly_picks is callable by the public, internal helpers are not', has_function_privilege('anon', 'get_weekly_picks(text, text, double precision, double precision, text, text)', 'execute')
+  and has_function_privilege('authenticated', 'get_weekly_picks(text, text, double precision, double precision, text, text)', 'execute');
 reset role;
 set role authenticated;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000105';
@@ -1300,6 +1338,7 @@ insert into results select 'AD: internal promotion functions are not executable 
   where n.nspname = 'public' and p.proname in ('promotion_ledger_guard', 'promotion_report_check', 'promotion_balance', 'promotion_unit_price', 'promotion_auto_stop', 'promotion_listing_ok', 'promotion_campaign_ok', 'promotion_spent_today', 'promotion_charge_booking', 'promotion_refund_booking')
     and (has_function_privilege('anon', p.oid, 'execute') or has_function_privilege('authenticated', p.oid, 'execute')));
 insert into results select 'AD: switched off → nothing is shown', get_sponsored('category_list', 'food') is null;
+insert into results select 'WP: switched off → no weekly block', get_weekly_picks('category_list', 'food') = '[]'::jsonb;
 -- 0035 D189: booking requests + pay at the studio -----------------------------------------------------------
 reset role;
 insert into auth.users (id, email, email_confirmed_at) values

@@ -267,7 +267,7 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | PROMO-03 | PO | VAT invoices for top-ups; terms for unused balance; whether a per-booking charge needs the booking to come from the ad | ⬜ needs PO |
 | PROMO-04 | CC | Wire `promotion_charge_booking` / `promotion_refund_booking` into the D189 booking confirm / no-show functions (attribution: signed-in ad tap ≤ 7 days before the request) | ✅ in 0036; final attribution rule needs PO |
 | PROMO-05 | PO | Automatic top-up credit from a bank-notification service (payOS / SePay / Casso) — paid/external service (rule 8) | ⬜ needs PO |
-| PROMO-06 | CC | Map pins for ads ("later" on the B4 board); a "Gợi ý tuần này" block beyond the list's top slot | ⬜ later |
+| PROMO-06 | CC | Map pins for ads ("later" on the B4 board); a "Gợi ý tuần này" block beyond the list's top slot | 🟡 PR open (D200, migration 0040): labelled map callouts for the list's ads; this week's weekly-slot holders as a block after the 8th result; `test:db` `WP:` + unit + auth e2e; block position needs PO confirmation |
 ## Dishes with places (D192, PO 2026-12-03)
 
 | ID | Owner | Item | Status |

@@ -8,6 +8,7 @@ import { getDestination, type Destination } from "@/lib/places/destinations";
 import { CLUSTER_MAX_ZOOM, CLUSTER_RADIUS_PX, fanOffsets, groupSharedPins, isApproximatePin } from "@/lib/geo/pin-groups";
 import { useT } from "@/lib/i18n/use-t";
 import { dishSvg } from "@/components/food/illustrations";
+import { fillP, promotionDict } from "@/lib/i18n/promotion-dict";
 
 /**
  * HCMC establishment map. Uses an optional street basemap (NEXT_PUBLIC_BASEMAP_STYLE_URL,
@@ -33,8 +34,10 @@ async function loadStyle(): Promise<{ style: StyleSpecification | string; basema
 
 /** Shared HCMC establishment map (Food Nearby and every other module's map slot). */
 export interface MarkerVisual { svg: string; accent: string }
+/** PROMO-06 (D200): an ad shown in the list, pinned on the map as a labelled callout. Callers memoise the array. */
+export interface MapAd { id: string; name: string; coordinates: LngLat; onOpen: () => void }
 
-export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art, radiusKm, destination = getDestination("vn-hcmc") }: {
+export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art, radiusKm, destination = getDestination("vn-hcmc"), ads }: {
   venues: Pick<Restaurant, "id" | "name" | "isSample" | "coordinates" | "coordinatePrecision">[]; origin: LngLat; selected: string | null; onSelect: (id: string) => void;
   /** Experience-specific marker art per venue (shared engine modules); Food keeps its dot markers. */
   marker?: (id: string) => MarkerVisual;
@@ -46,6 +49,11 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
   radiusKm?: number | null;
   /** D183 — whose city outline and centre to show (defaults to Ho Chi Minh City; other modules are HCMC-only). */
   destination?: Destination;
+  /**
+   * PROMO-06 (D200): the ads shown in the list (top slot + "Gợi ý tuần này"), each as a "Quảng cáo / Sponsored" callout
+   * standing above its point — never clustered, never replacing the place's own pin (organic pins stay as they are).
+   */
+  ads?: MapAd[];
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MLMap | null>(null);
@@ -200,7 +208,38 @@ export function HcmcMap({ venues, origin, selected, onSelect, marker, photo, art
       el.onclick = () => map.easeTo({ center: [lng, lat], zoom: Math.min(index.getClusterExpansionZoom(props.cluster_id!) + 0.2, 17), duration: 500 });
       markers.current.push(new ml.Marker({ element: el }).setLngLat([lng, lat]).addTo(map));
     }
-  }, [ready, venues, origin, selected, locale, zoomLevel]);
+    // PROMO-06 (D200): ad callouts last, on top. A dark label pill on a stem ending in a dot at the place's point, tall
+    // enough to stand above the place's own pin. Text via textContent only (a name can never inject HTML). Opening it
+    // counts as a tap on the ad (the caller's onOpen), exactly like tapping the ad's card.
+    const pd = promotionDict(locale);
+    for (const a of ads ?? []) {
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "dish-marker flex flex-col items-center";
+      el.dataset.testid = "sponsored-marker";
+      el.dataset.id = a.id;
+      el.style.zIndex = "4";
+      const pill = document.createElement("span");
+      pill.className = "flex max-w-[190px] items-center gap-1.5 rounded-full bg-charcoal py-1 pl-1 pr-2.5 text-[11px] font-semibold text-paper shadow-md";
+      const tag = document.createElement("span");
+      tag.className = "shrink-0 rounded-full bg-paper px-1.5 text-[10px] font-bold text-charcoal";
+      tag.dataset.testid = "sponsored-marker-label";
+      tag.textContent = pd.adPin;
+      const name = document.createElement("span");
+      name.className = "truncate";
+      name.textContent = a.name;
+      pill.append(tag, name);
+      const stem = document.createElement("span");
+      stem.className = "block h-[46px] w-[2px] bg-charcoal/70";
+      const dot = document.createElement("span");
+      dot.className = "block size-2.5 rounded-full border-2 border-white bg-charcoal";
+      el.append(pill, stem, dot);
+      el.title = fillP(pd.adPinOpen, { name: a.name });
+      el.setAttribute("aria-label", el.title);
+      el.onclick = (ev) => { ev.stopPropagation(); a.onOpen(); };
+      markers.current.push(new ml.Marker({ element: el, anchor: "bottom", offset: [0, 5] }).setLngLat(a.coordinates).addTo(map));
+    }
+  }, [ready, venues, origin, selected, locale, zoomLevel, ads]);
 
   // A place chosen from the list whose pin is off-screen: glide the map to it (D119).
   useEffect(() => {

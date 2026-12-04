@@ -13,7 +13,7 @@ import { MapPin } from "lucide-react";
 import { getSupabase, supabaseEnabled } from "@/lib/supabase/client";
 import { useT } from "@/lib/i18n/use-t";
 import { fillP, promotionDict } from "@/lib/i18n/promotion-dict";
-import { getSponsored, recordAdTap } from "@/lib/promotion/api";
+import { getSponsored, getWeeklyPicks, recordAdTap } from "@/lib/promotion/api";
 import { adViewerId, type Placement, type SponsoredPick } from "@/lib/promotion/sponsored";
 import { Sheet } from "@/components/ui/sheet";
 import { Button } from "@/components/ui/button";
@@ -32,13 +32,33 @@ export function useSponsored(placement: Placement, exp: string, point: { lat: nu
   });
 }
 
+/**
+ * PROMO-06 (D200): this week's weekly-slot holders for the "Gợi ý tuần này" block. Asked only after the top slot has
+ * settled, so the business already shown first is left out (`exclude`).
+ */
+export function useWeeklyPicks(placement: Placement, exp: string, point: { lat: number; lon: number } | null, exclude: string | null, enabled = true) {
+  const p = point ? { lat: Math.round(point.lat * 100) / 100, lon: Math.round(point.lon * 100) / 100 } : null;
+  return useQuery({
+    queryKey: ["weekly-picks", placement, exp, p?.lat, p?.lon, exclude],
+    queryFn: () => getWeeklyPicks(getSupabase()!, placement, exp, p, adViewerId(), exclude),
+    enabled: supabaseEnabled && enabled,
+    staleTime: 5 * 60_000,
+    retry: false,
+  });
+}
+
+/** A tap on an ad (card, block card or map pin): counted once per browser and day by record_ad_tap, never blocking. */
+export function tapAd(ad: SponsoredPick, placement: Placement) {
+  const target = ad.campaign_id ?? ad.slot_id;
+  if (target) void recordAdTap(getSupabase()!, target, adViewerId(), placement).catch(() => undefined);
+}
+
 export function SponsoredCard({ ad, placement, href, km }: { ad: SponsoredPick; placement: Placement; href: string; km?: number }) {
   const { locale } = useT();
   const p = promotionDict(locale);
   const [why, setWhy] = useState(false);
   const [report, setReport] = useState(false);
-  const target = ad.campaign_id ?? ad.slot_id;
-  const tap = () => { if (target) void recordAdTap(getSupabase()!, target, adViewerId(), placement).catch(() => undefined); };
+  const tap = () => tapAd(ad, placement);
   return (
     <article className="flex gap-3 rounded-2xl border-[1.5px] border-charcoal bg-paper p-3" data-testid="sponsored-card" data-establishment={ad.establishment_id} data-kind={ad.kind}>
       <div className="min-w-0 flex-1">
@@ -54,7 +74,7 @@ export function SponsoredCard({ ad, placement, href, km }: { ad: SponsoredPick; 
       </div>
       <Sheet open={why} onOpenChange={setWhy} title={p.aboutAd}>
         <div className="space-y-3 text-sm leading-relaxed" data-testid="sponsored-why-sheet">
-          <p>{fillP(p.aboutAdBody, { name: ad.name, area: ad.neighbourhood })}</p>
+          <p>{fillP(ad.kind === "weekly" ? p.aboutWeeklyBody : p.aboutAdBody, { name: ad.name, area: ad.neighbourhood })}</p>
           <p>{p.aboutAdRules}</p>
           <p className="text-muted">{p.aboutAdPrivacy}</p>
           <div className="flex flex-wrap gap-2">
@@ -65,5 +85,23 @@ export function SponsoredCard({ ad, placement, href, km }: { ad: SponsoredPick; 
       </Sheet>
       {report && <ReportDialog target={{ establishmentId: ad.establishment_id, establishmentName: ad.name, experience: ad.experience as ExperienceId }} open={report} onOpenChange={setReport} />}
     </article>
+  );
+}
+
+/**
+ * PROMO-06 (D200): "Gợi ý tuần này / Suggested this week" — one labelled block of this week's weekly-slot holders,
+ * placed by withWeeklyBlock (never first, density kept). Each card is a normal SponsoredCard, so it carries the
+ * "Quảng cáo" label, "Why am I seeing this?" and "Report this ad".
+ */
+export function WeeklyPicksBlock({ ads, placement, href, km }: { ads: SponsoredPick[]; placement: Placement; href: (ad: SponsoredPick) => string; km?: (ad: SponsoredPick) => number }) {
+  const { locale } = useT();
+  const p = promotionDict(locale);
+  return (
+    <section className="rounded-3xl bg-[#F3EEE2] p-2.5" aria-label={p.weeklyTitle} data-testid="weekly-picks">
+      <h2 className="px-1 pb-2 text-xs font-semibold uppercase tracking-wide text-charcoal/80" data-testid="weekly-picks-title">{p.weeklyTitle}</h2>
+      <div className="grid gap-2">
+        {ads.map((ad) => <SponsoredCard key={ad.establishment_id} ad={ad} placement={placement} href={href(ad)} km={km?.(ad)} />)}
+      </div>
+    </section>
   );
 }

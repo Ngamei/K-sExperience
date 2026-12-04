@@ -1,5 +1,16 @@
 # QA report
 
+## Ad map pins + "Gợi ý tuần này" — D200, migration 0040 (2026-12-04, branch `claude/promo-map-pins-weekly`, from `main` @ `a16cdb0`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (11 new `WP:` checks: max per area, one view per viewer, both weekly places near the point, `exclude`, far point / other placement, samples never, a tap counted but never charged, hidden page drops out, anon-callable, off → empty) | ⏳ CI (`supabase-deploy.yml` → test:db on the PR) |
+| 2 | `tests/unit/sponsored.test.ts` (+3 `withWeeklyBlock` tests) | ⏳ CI |
+| 3 | `e2e-auth/promotion.spec.ts` new test: top ad + block after the 8th result holding the two weekly places, organic order unchanged, "weekly spot" explanation, 3 labelled map callouts, opening one counts a slot tap and opens the place, off → nothing | ⏳ CI |
+| 4 | `npm run qa` | ⏳ CI — this session could not install packages (npm registry unreachable) and has no PostGIS; the migration body was parsed on local PostgreSQL 16 only |
+
+Not verified: the live Supabase project (merge to `main` applies 0040, D65); promotion stays off until the PO sets prices.
+
 ## Book now (instant + holds) — D197, migration 0039 (2026-12-03, branch `claude/booking-instant`, up to date with `main` @ `b273113`)
 
 | # | Check | Result |

@@ -18,6 +18,30 @@ export function insertSponsored<T, A>(organic: readonly T[], ads: readonly A[]):
   return out;
 }
 
+/**
+ * "Gợi ý tuần này / Suggested this week" (PROMO-06, D200): this week's weekly-slot holders as one labelled block further
+ * down the list. The block never opens the list (that is the single top slot) and the whole list keeps the D190 density:
+ * at most one ad per 4 organic results, counting the top ad. So the block needs 8 organic results before it (4 after the
+ * top ad's own block) and holds at most floor(organic / 4) − top cards. The organic order is never changed.
+ */
+export const WEEKLY_BLOCK_AFTER = 8;
+
+export type WithWeekly<T, A> = Slotted<T, A> | { kind: "weekly"; ads: A[] };
+
+export function withWeeklyBlock<T, A>(rows: readonly Slotted<T, A>[], picks: readonly A[]): WithWeekly<T, A>[] {
+  const organic = rows.filter((r) => r.kind === "organic").length;
+  const top = rows.length - organic;
+  const take = Math.min(picks.length, Math.floor(organic / (ADS_PER_RESULTS - 1)) - top);
+  if (take <= 0 || organic < WEEKLY_BLOCK_AFTER) return [...rows];
+  const out: WithWeekly<T, A>[] = [];
+  let seen = 0;
+  for (const r of rows) {
+    out.push(r);
+    if (r.kind === "organic" && ++seen === WEEKLY_BLOCK_AFTER) out.push({ kind: "weekly", ads: picks.slice(0, take) });
+  }
+  return out;
+}
+
 export interface SponsoredPick {
   campaign_id: string | null; slot_id: string | null; kind: "campaign" | "weekly"; establishment_id: string; name: string;
   neighbourhood: string; venue_type: string; lat: number; lon: number; offer: string | null; experience: string; radius_km: number | null;
