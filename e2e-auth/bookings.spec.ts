@@ -162,15 +162,15 @@ test("D198: a class with weekly times + “Customers book on K's” publishes wi
   const old = owner.getByTestId("pilates-offer").first();
   await expect(old.locator('[data-missing="offer_booking"]')).toBeVisible();
   await expect(owner.getByTestId("partner-publish")).toBeDisabled();
+  const pack = owner.locator('[data-testid="pilates-offer"][data-kind="package"]');
+  await expect(pack.locator('[data-missing="offer_booking"]')).toBeVisible(); // no class on K's yet → the package needs a link
   await old.getByTestId("pilates-offer-toggle").click();
   await expect(old.getByTestId("pilates-offer-ks-booking")).not.toBeChecked();
   await old.getByTestId("pilates-offer-ks-booking").check();
   await expect(old.getByTestId("pilates-offer-missing")).toHaveCount(0);
   await old.getByTestId("pilates-offer-toggle").click();
-  // A package cannot be booked on K's: without a link it still blocks publishing (rule unchanged); remove it here
-  const pack = owner.locator('[data-testid="pilates-offer"][data-kind="package"]');
-  await expect(pack.locator('[data-missing="offer_booking"]')).toBeVisible();
-  await pack.getByTestId("pilates-offer-remove").click();
+  // D201 package rule: with a class booked on K's, the package needs no link (sold at the studio) — it stays on the page
+  await expect(pack.locator('[data-missing="offer_booking"]')).toHaveCount(0);
   // A new class has K's booking on by default; it needs weekly times for that to count
   await owner.getByTestId("pilates-add").click();
   await owner.getByTestId("pilates-add-class").click();
@@ -187,6 +187,8 @@ test("D198: a class with weekly times + “Customers book on K's” publishes wi
   await expect(owner).toHaveURL(new RegExp(`/partner/sample/\\?id=${SAMPLE}&published=1`));
   const pub = (await (await mock("/__partner")).json()).pubs[SAMPLE].content;
   expect(pub.booking_url).toBeUndefined();
+  expect(pub.offers.find((o: { kind: string }) => o.kind === "package")).toMatchObject({ title: "Gói 10 buổi" });
+  expect(pub.offers.find((o: { kind: string }) => o.kind === "package").booking_url).toBeUndefined();
   expect(pub.offers.find((o: { title: string }) => o.title === "Mat buổi tối")).toMatchObject({ kind: "class", ks_booking: true, slots: ["tue-18:00"], max_people: 4 });
 
   // Bookings tab: both classes take requests already (spots = max people)
@@ -205,6 +207,10 @@ test("D198: a class with weekly times + “Customers book on K's” publishes wi
   const row = customer.locator('[data-testid="pilates-public-offer"]', { hasText: "Mat buổi tối" });
   await expect(row.getByTestId("pilates-bookable-hint")).toBeVisible({ timeout: 15000 });
   await expect(row.locator('a[target="_blank"]')).toHaveCount(0);
+  // D201: the package without a link reads "Mua tại studio / Buy at the studio"
+  const packRow = customer.getByTestId("pilates-public-packages").locator('[data-testid="pilates-public-offer"]', { hasText: "Gói 10 buổi" });
+  await expect(packRow.getByTestId("pilates-buy-at-studio")).toHaveText(/^(Mua tại studio|Buy at the studio)$/);
+  await expect(packRow.locator('a[target="_blank"]')).toHaveCount(0);
   await row.locator('[data-testid="pilates-slot-book"][data-slot="tue-18:00"]').click();
   await expect(customer.getByTestId("booking-sheet")).toBeVisible();
 });

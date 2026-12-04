@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { changedFields, cleanContent, hasSchedule, nameOrAddressChanged, offerMissing, pageMissing, partnerErrorCode, PartnerContentSchema } from "@/lib/partner/content";
+import { changedFields, cleanContent, hasSchedule, nameOrAddressChanged, offerMissing, pageBooksOnKs, pageMissing, partnerErrorCode, PartnerContentSchema } from "@/lib/partner/content";
 import { applyPartnerOverlay } from "@/lib/partner/overlay";
 import type { BusinessProfileModel } from "@/lib/business/profile";
 
@@ -134,6 +134,16 @@ describe("D184 Pilates studio content (mirrors migration 0030)", () => {
     expect(offerMissing({ kind: "package", title: "Gói 10", ks_booking: true }, {}, pilates)).toEqual(["offer_booking"]);
     expect(PartnerContentSchema.safeParse({ offers: [{ ...mat, ks_booking: "yes" }] }).success).toBe(false);
     expect(pageMissing({ offers: [{ ...mat, ks_booking: true }] }, pilates)).toEqual([]);
+  });
+
+  it("D201: a package needs no link once the page has a trial / class booked on K's", () => {
+    const mat = { kind: "class" as const, title: "Mat", format: "Nhóm", slots: ["sat-08:00"] };
+    const pack = { kind: "package" as const, title: "Gói 10", sessions: 10 };
+    expect(offerMissing(pack, { offers: [{ ...mat, booking_url: "https://example.com" }, pack] }, pilates)).toEqual(["offer_booking"]);
+    expect(offerMissing(pack, { offers: [{ ...mat, by_appointment: true, slots: undefined, ks_booking: true }, pack] }, pilates)).toEqual(["offer_booking"]);
+    expect(offerMissing(pack, { offers: [{ ...mat, ks_booking: true }, pack] }, pilates)).toEqual([]);
+    expect(pageMissing({ offers: [{ ...mat, ks_booking: true }, pack] }, pilates)).toEqual([]);
+    expect(pageBooksOnKs({ offers: [pack] })).toBe(false);
   });
 
   it("cleanContent drops empty studio facts and empty slot lists", () => {

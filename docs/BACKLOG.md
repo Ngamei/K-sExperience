@@ -268,7 +268,7 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | PROMO-04 | CC | Wire `promotion_charge_booking` / `promotion_refund_booking` into the D189 booking confirm / no-show functions (attribution: signed-in ad tap ≤ 7 days before the request) | ✅ in 0036; final attribution rule needs PO |
 | PROMO-05 | PO | Automatic top-up credit from a bank-notification service (payOS / SePay / Casso) — paid/external service (rule 8) | ⬜ needs PO |
 | PROMO-06 | CC | Map pins for ads ("later" on the B4 board); a "Gợi ý tuần này" block beyond the list's top slot | ⬜ later |
-| PROMO-07 | CC | **Campaign presets** (D201, migration 0041): Khách mới · Lên đầu Gần đây / Lớp thử · Danh sách Pilates / Tăng lượt xem / Tự chọn; staff default daily cap; estimates from staff prices only. Also the first-visit discount cap = 90 % (PO) and the 30-min / 15-min defaults confirmed | ✅ PR (branch `claude/promotion-presets`) |
+| PROMO-07 | CC | **Campaign presets** (D201, migration 0041): Khách mới · Lên đầu Gần đây / Lớp thử · Danh sách Pilates / Tăng lượt xem / Tự chọn; staff default daily cap; estimates from staff prices only. Also the first-visit discount cap = 90 % (PO), the 30-min / 15-min defaults confirmed, and the package rule (no link needed for packages on a page booked on K's; "Mua tại studio") | ✅ PR (branch `claude/promotion-presets`) |
 | PROMO-08 | CC | "Gợi ý tuần này" preset (buy a weekly slot from the preset list) — after PR #80's weekly block (D200) merges | ⬜ waits for #80 |
 ## Dishes with places (D192, PO 2026-12-03)
 

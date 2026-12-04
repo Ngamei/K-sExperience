@@ -123,7 +123,7 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [x] Sponsored card in Nearby (food) and the experience category lists; "Why am I seeing this?" + report
 - [x] Tests: unit (VietQR payload/CRC, QR encoder round trip, insertion rule), e2e-auth (owner tab on `sample-pilates-studio`, public label, off → none)
 - [ ] **Needs PO:** prices, K's company bank account, VAT invoicing for top-ups, unused-balance refund terms, per-booking attribution rule, auto-credit provider (rule 8)
-- [x] D201 campaign presets (migration 0041, branch `claude/promotion-presets`): "Khách mới · Lên đầu Gần đây", "Lớp thử · Danh sách Pilates", "Tăng lượt xem", "Tự chọn"; staff default daily cap (`default_daily_cap`, null → owner chooses); estimates from staff prices only; first-visit discount cap 90 % shown + enforced (PROMO-07)
+- [x] D201 campaign presets (migration 0041, branch `claude/promotion-presets`): "Khách mới · Lên đầu Gần đây", "Lớp thử · Danh sách Pilates", "Tăng lượt xem", "Tự chọn"; staff default daily cap (`default_daily_cap`, null → owner chooses); estimates from staff prices only; first-visit discount cap 90 % shown + enforced; package rule — packages need no link when a class is booked on K's, "Mua tại studio" (PROMO-07)
 - [ ] D201 follow-up: a "Gợi ý tuần này" preset once PR #80's weekly block (D200) is on `main`
 - [x] Seam wired to D189 (in 0036): confirm / accepted suggestion → charge if the customer tapped the ad ≤ 7 days before requesting; no-show → refund; never blocks the booking (`SEAM:` DB tests)
 - [ ] Later: map pins for ads; "Gợi ý tuần này" block outside the list top slot

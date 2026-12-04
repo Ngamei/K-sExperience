@@ -1974,6 +1974,12 @@ insert into results select 'K: ks_booking + weekly times needs no outside link; 
   and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"1 kèm 1","format":"1 kèm 1","by_appointment":true,"ks_booking":true}]}'::jsonb))
   and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"trial","title":"Thử","format":"Nhóm","ks_booking":true}]}'::jsonb))
   and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"package","title":"Gói 10","sessions":10,"ks_booking":true}]}'::jsonb));
+-- D201 (0041) package rule: packages need no link once the page has a trial / class booked on K's.
+insert into results select 'D201: a package without a link is refused when no class is booked on K''s',
+  'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"Mat","format":"Nhóm","slots":["sat-08:00"],"booking_url":"https://example.com/book"},{"kind":"package","title":"Gói 10","sessions":10}]}'::jsonb))
+  and 'offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"1 kèm 1","format":"1 kèm 1","by_appointment":true,"ks_booking":true},{"kind":"package","title":"Gói 10","sessions":10}]}'::jsonb));
+insert into results select 'D201: a package without a link is allowed when a class is booked on K''s',
+  not ('offer_booking' = any(partner_page_missing('ufitu-pilates-thao-dien-3-38-quoc-huong', '{"offers":[{"kind":"class","title":"Mat","format":"Nhóm","slots":["sat-08:00"],"ks_booking":true},{"kind":"package","title":"Gói 10","sessions":10}]}'::jsonb)));
 insert into bk values ('kskey', booking_offer_key('Lớp đặt trên K''s'));
 set role authenticated;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
@@ -1992,6 +1998,15 @@ select publish_partner_page('sample-pilates-studio');
 reset role;
 insert into results select 'K: republishing keeps the owner''s choice (booking stays off)', count(*) = 1 and bool_and(mode = 'off')
   from booking_settings where establishment_id = 'sample-pilates-studio' and offer_key = (select v from bk where k = 'kskey');
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-000000000104';
+update partner_drafts set content = jsonb_set(content, '{offers}', (content->'offers') || '[{"kind":"package","title":"Gói 10 buổi","sessions":10,"price_vnd":4000000}]'::jsonb)
+  where establishment_id = 'sample-pilates-studio';
+select publish_partner_page('sample-pilates-studio');
+reset role;
+insert into results select 'D201: a page with a K''s-booked class publishes a package without a link',
+  exists (select 1 from partner_publications p, jsonb_array_elements(p.content->'offers') o
+          where p.establishment_id = 'sample-pilates-studio' and o->>'kind' = 'package' and o->>'booking_url' is null and p.content->>'booking_url' is null);
 -- end 0037 ------------------------------------------------------------------------------------------------
 -- end 0020 ------------------------------------------------------------------------------------------------
 select (case when ok then 'PASS ' else 'FAIL ' end) || name from results;

@@ -126,6 +126,8 @@ export const hasSchedule = (o: PartnerOffer) => Boolean(o.slots?.length || o.by_
 
 /** D198: a trial / class with weekly times whose customers book on K's (no outside link needed). */
 export const booksOnKs = (o: PartnerOffer) => Boolean((o.kind === "trial" || o.kind === "class") && o.ks_booking && !o.by_appointment && o.slots?.length);
+/** D201 package rule: a page where at least one trial / class is booked on K's sells its packages at the studio — no link needed. */
+export const pageBooksOnKs = (c: Pick<PartnerContent, "offers">) => (c.offers ?? []).some(booksOnKs);
 
 /** D184: what is still missing on one Pilates trial / class / package (shown on that row in the editor). */
 export function offerMissing(o: PartnerOffer, c: PartnerContent, base: BaseListing): MissingItem[] {
@@ -133,7 +135,7 @@ export function offerMissing(o: PartnerOffer, c: PartnerContent, base: BaseListi
   if (!["trial", "class", "package"].includes(o.kind)) return out;
   if (base.pilates && o.kind !== "package" && !o.format?.trim()) out.push("offer_format");
   if (o.kind !== "package" || !base.pilates) { if (!hasSchedule(o)) out.push("offer_schedule"); }
-  if (!(o.booking_url?.trim() || c.booking_url?.trim() || booksOnKs(o))) out.push("offer_booking");
+  if (!(o.booking_url?.trim() || c.booking_url?.trim() || booksOnKs(o) || (o.kind === "package" && pageBooksOnKs(c)))) out.push("offer_booking");
   return out;
 }
 

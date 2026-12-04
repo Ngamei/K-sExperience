@@ -593,8 +593,9 @@ createServer(async (req, res) => {
             if (o.kind !== "package" && !o.format) miss.push("offer_format");
             if (o.kind !== "package" && !(o.slots?.length || o.by_appointment || o.schedule)) miss.push("offer_schedule");
             // 0037 (D198): "customers book on K's" + weekly times counts as the booking method
-            const onKs = ["trial", "class"].includes(o.kind) && o.ks_booking && !o.by_appointment && (o.slots ?? []).length > 0;
-            if (!(o.booking_url || d.booking_url || onKs)) miss.push("offer_booking");
+            const ksOk = (x) => ["trial", "class"].includes(x.kind) && x.ks_booking && !x.by_appointment && (x.slots ?? []).length > 0;
+            // 0041 (D201): a package needs no link once the page has a trial / class booked on K's
+            if (!(o.booking_url || d.booking_url || ksOk(o) || (o.kind === "package" && (d.offers ?? []).some(ksOk)))) miss.push("offer_booking");
           }
         }
         // 0030 (D184, every type since D195): photos must be this branch's own uploads
