@@ -8,10 +8,11 @@
 import Link from "next/link";
 import { ArrowRight, ChevronLeft, ChevronRight, MapPin, Shuffle, Sparkles } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import type { Dish, Restaurant } from "@/lib/data/schema";
+import type { Dish } from "@/lib/data/schema";
+import type { Recommendation, VenueMatch } from "@/lib/food/what-to-eat";
 import { useT } from "@/lib/i18n/use-t";
 import { useFoodData } from "@/components/food/food-data";
-import { buildAvailabilityIndex } from "@/lib/food/availability";
+import { useWteRecommend } from "@/components/food/what-to-eat-view";
 import { sized } from "@/components/food/dish-image";
 import { DishArt } from "@/components/food/dish-art";
 import { Button } from "@/components/ui/button";
@@ -21,7 +22,8 @@ import { cn } from "@/lib/utils";
 
 const C = {
   title: { en: "What to eat today?", vi: "Hôm nay ăn gì?" },
-  lead: { en: "Can't decide? Let us pick a savory dish you can eat in Sài Gòn today.", vi: "Chưa biết ăn gì? Để chúng tôi chọn một món mặn bạn có thể ăn ở Sài Gòn hôm nay." },
+  lead: { en: "Can't decide? Let us pick a savory dish that fits your filters, with a place to eat it nearby.", vi: "Chưa biết ăn gì? Để chúng tôi chọn một món mặn hợp bộ lọc của bạn, kèm quán gần bạn." },
+  none: { en: "No savory dish with a place matches your filters. Change a filter below.", vi: "Không có món mặn nào có quán khớp bộ lọc. Hãy đổi bộ lọc bên dưới." },
   surprise: { en: "Surprise me", vi: "Gợi ý bất ngờ" },
   shuffle: { en: "Shuffle again", vi: "Xáo lại" },
   prev: { en: "Previous dish", vi: "Món trước" },
@@ -37,10 +39,10 @@ const shuffle = <T,>(xs: T[]) => { const a = [...xs]; for (let i = a.length - 1;
 export function EatTodaySurprise() {
   const { locale } = useT();
   const L = (k: keyof typeof C) => C[k][locale];
-  const { dishes, restaurants, links } = useFoodData();
-  const idx = useMemo(() => buildAvailabilityIndex(restaurants, links, { includeSamples: false }), [restaurants, links]);
-  const pool = useMemo(() => dishes.filter((d) => d.category === "savory" && (idx.linksByDish.get(d.id)?.length ?? 0) > 0), [dishes, idx]);
-  const [deck, setDeck] = useState<Dish[]>([]);
+  // D201: the same matches as the suggestions below (filters + saved preferences), savory only (D152), each with a place.
+  const { res } = useWteRecommend();
+  const pool = useMemo(() => res.allPlaced.filter((x) => x.dish.category === "savory" && x.venues.length > 0), [res]);
+  const [deck, setDeck] = useState<Recommendation[]>([]);
   // D162: endless — the deck is laid out three times; we stay in the middle copy and quietly jump back to it after
   // a swipe or glide ends in the first or last copy, so there is no first or last card.
   const n = deck.length;
@@ -65,6 +67,13 @@ export function EatTodaySurprise() {
     setActive(m);
   };
   const start = () => { const d = shuffle(pool); setDeck(d); setActive(d.length); };
+  // D201: a filter changed while the cards are showing → deal a new deck from the new matches (or none).
+  const poolKey = pool.map((x) => x.dish.id).join();
+  const [dealtKey, setDealtKey] = useState(poolKey);
+  if (dealtKey !== poolKey) {
+    setDealtKey(poolKey);
+    if (n) start();
+  }
   useEffect(() => { if (n) requestAnimationFrame(() => center(n, false)); }, [deck]); // eslint-disable-line react-hooks/exhaustive-deps
   // While an arrow/key glide runs, cards passing the middle must not change the active one.
   const go = (k: number) => {
@@ -91,8 +100,6 @@ export function EatTodaySurprise() {
     return () => io.disconnect();
   }, [slides]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const placesOf = (d: Dish) => [...new Map((idx.linksByDish.get(d.id) ?? []).map((l) => [l.restaurantId, restaurants.find((r) => r.id === l.restaurantId)])).values()].filter(Boolean) as Restaurant[];
-
   return (
     <section className="py-3 text-center md:py-10" data-testid="eat-today" aria-roledescription="carousel">
       <h1 className="px-4 font-display text-lg leading-tight text-forest md:text-4xl">{L("title")}</h1>
@@ -102,6 +109,7 @@ export function EatTodaySurprise() {
           <Button className="mt-8 h-14 rounded-full px-8 text-lg shadow-lg" onClick={start} disabled={!pool.length} data-testid="eat-surprise">
             <Sparkles className="size-5" /> {L("surprise")}
           </Button>
+          {!pool.length && <p className="mx-auto mt-3 max-w-md px-4 text-sm text-muted" data-testid="eat-surprise-none">{L("none")}</p>}
         </>
       )}
 
@@ -120,8 +128,8 @@ export function EatTodaySurprise() {
             onKeyDown={(e) => { if (e.key === "ArrowRight") { e.preventDefault(); go(active + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); go(active - 1); } }}
             data-testid="eat-surprise-track"
           >
-            {slides.map((dish, k) => (
-              <SurpriseCard key={`${dish.id}-${k}`} dish={dish} slide={k} index={k % n} total={n} active={k === active} places={placesOf(dish)}
+            {slides.map((rec, k) => (
+              <SurpriseCard key={`${rec.dish.id}-${k}`} dish={rec.dish} slide={k} index={k % n} total={n} active={k === active} places={rec.venues}
                 ref={(el) => { cards.current[k] = el; }} L={L} />
             ))}
           </div>
@@ -136,7 +144,7 @@ export function EatTodaySurprise() {
 }
 
 function SurpriseCard({ dish, slide, index, total, active, places, ref, L }: {
-  dish: Dish; slide: number; index: number; total: number; active: boolean; places: Restaurant[]; ref: (el: HTMLElement | null) => void;
+  dish: Dish; slide: number; index: number; total: number; active: boolean; places: VenueMatch[]; ref: (el: HTMLElement | null) => void;
   L: (k: keyof typeof C) => string;
 }) {
   const { locale } = useT();
@@ -168,8 +176,9 @@ function SurpriseCard({ dish, slide, index, total, active, places, ref, L }: {
           <div data-testid="eat-surprise-places">
             <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-muted">{L("where")}</p>
             <ul className="mt-1 space-y-0.5">
-              {places.slice(0, 2).map((r) => (
-                <li key={r.id}><Link href={`/places/${r.id}/`} className="group flex items-start gap-1 text-[13px]"><MapPin className="mt-0.5 size-3.5 shrink-0 text-forest" /><span className="min-w-0"><span className="block truncate font-medium text-forest group-hover:underline">{r.name}</span><span className="block truncate text-[11px] text-muted">{r.neighbourhood}</span></span></Link></li>
+              {/* D201: matching places, nearest first (from the Distance-from origin), with the distance. */}
+              {places.slice(0, 2).map(({ restaurant: r, km }) => (
+                <li key={r.id}><Link href={`/places/${r.id}/`} className="group flex items-start gap-1 text-[13px]"><MapPin className="mt-0.5 size-3.5 shrink-0 text-forest" /><span className="min-w-0"><span className="block truncate font-medium text-forest group-hover:underline">{r.name}</span><span className="block truncate text-[11px] text-muted" data-testid="eat-surprise-km">{km.toFixed(1)} km · {r.neighbourhood}</span></span></Link></li>
               ))}
             </ul>
             {places.length > 2 && <Link href={`/dishes/${dish.id}/#hcmc-block`} className="mt-0.5 inline-block text-[11px] text-muted underline">{L("more").replace("{n}", String(places.length - 2))}</Link>}

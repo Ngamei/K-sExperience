@@ -132,9 +132,11 @@ function Row({ label, children, scroll = true, labelClassName }: { label: string
   );
 }
 
-export function WhatToEatView() {
-  const { locale } = useT();
-  const l = locale as Lc;
+/**
+ * The filters the person chose (temporary choices + saved preferences) and the matching recommendations. Shared by
+ * the suggestion list and "Surprise me" (D201), so both always answer the same filters.
+ */
+export function useWteRecommend() {
   const { dishes, dishById } = useFoodData();
   const availability = useRealAvailability(); // never sample venues in recommendations
   const tried = useUser((s) => s.tried);
@@ -142,13 +144,9 @@ export function WhatToEatView() {
   const notes = useUser((s) => s.notes);
   const prefs = useUser((s) => s.preferences);
   const st = useWte();
-  const { f, set, setUi } = st;
-  const [open, setOpen] = useState(false);
-  const resultsRef = useRef<HTMLElement>(null);
+  const { f } = st;
   // C3: one shared origin (Bến Thành by default, no GPS) — the same one Nearby and the Catalogue use.
   const origin = useFilters((s) => s.originCoords);
-  useAutoLocate(true);
-
   const { savedOff, spiceOff, budgetId, budgetMode, customBudget } = st;
   const filters: WhatToEatFilters = useMemo(() => {
     const preset = BUDGET_PRESETS.find((b) => b.id === budgetId);
@@ -168,6 +166,21 @@ export function WhatToEatView() {
     history: { tried, saved, ratings: Object.fromEntries(Object.entries(notes).filter(([, n]) => n.rating).map(([id, n]) => [id, n.rating!])), notInterested: new Set(st.notInterested) },
   }), [availability, origin, dishById, tried, saved, notes, st.notInterested]);
   const res = useMemo(() => recommend(dishes, filters, ctx), [dishes, filters, ctx]);
+  return { filters, ctx, res };
+}
+
+export function WhatToEatView() {
+  const { locale } = useT();
+  const l = locale as Lc;
+  const { dishes } = useFoodData();
+  const prefs = useUser((s) => s.preferences);
+  const st = useWte();
+  const { f, set, setUi } = st;
+  const [open, setOpen] = useState(false);
+  const resultsRef = useRef<HTMLElement>(null);
+  useAutoLocate(true);
+
+  const { filters, ctx, res } = useWteRecommend();
   const blockers = useMemo(() => (res.eligible === 0 ? explainEmpty(dishes, filters, ctx) : []), [res.eligible, dishes, filters, ctx]);
   const pickedRec = st.picked ? res.results.concat(res.alternatives).find((x) => x.dish.id === st.picked) ?? null : null;
   const [pickedState] = useState<Recommendation | null>(null);

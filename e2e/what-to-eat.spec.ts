@@ -72,6 +72,32 @@ test.describe("Hôm nay ăn gì?", () => {
     await expect(page).toHaveURL(new RegExp(`/dishes/${id}/`));
   });
 
+  test("D201: Surprise me follows the chosen filters — its deck is the savory matches of the suggestions, places within the distance, re-dealt when a filter changes", async ({ page }) => {
+    await page.goto("/what-to-eat/");
+    const deck = async () => { const ids = await page.getByTestId("eat-surprise-card").evaluateAll((els) => els.map((e) => e.getAttribute("data-dish-id")!)); return ids.slice(0, ids.length / 3); };
+    await page.getByTestId("eat-surprise").click();
+    const before = await deck();
+    await page.getByTestId("wte-filters-open").click();
+    for (const id of ["wte-occasion-office-lunch", "wte-budget-u100", "wte-km-2"]) await page.getByTestId(id).evaluate((e: HTMLElement) => e.click());
+    await page.keyboard.press("Escape");
+    await expect.poll(async () => (await deck()).length).toBeLessThan(before.length); // a new, smaller deck
+    const after = await deck();
+    expect(after.length).toBeGreaterThan(0);
+    for (const t of await page.getByTestId("eat-surprise-km").allTextContents()) expect(parseFloat(t)).toBeLessThanOrEqual(2);
+    const all = page.getByTestId("wte-show-all");
+    if (await all.count()) await all.click();
+    const results = await page.getByTestId("wte-card").evaluateAll((els) => els.map((e) => e.getAttribute("data-dish-id")));
+    for (const id of after) expect(results, `${id} is one of the filtered suggestions`).toContain(id);
+    // nothing savory matches → no cards, the button is off and says why
+    await page.getByTestId("wte-filters-open").click();
+    await page.getByTestId("wte-diet-vegan").evaluate((e: HTMLElement) => e.click());
+    await page.keyboard.press("Escape");
+    if (await page.getByTestId("eat-surprise-none").count()) {
+      await expect(page.getByTestId("eat-surprise-card")).toHaveCount(0);
+      await expect(page.getByTestId("eat-surprise")).toBeDisabled();
+    }
+  });
+
   test("guest: entry from Find food near me (D154: not in the menu); D157: no page heading, three lunch suggestions, filters in a sheet; D158: cards show the description", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByRole("navigation", { name: /Main/ }).filter({ visible: true }).getByRole("link", { name: /Eat today|What to eat/ })).toHaveCount(0);
