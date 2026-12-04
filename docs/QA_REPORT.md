@@ -1,5 +1,18 @@
 # QA report
 
+## Auto-confirm (SePay) + booking e-mails (Resend) — D202, migration 0042 (2026-12-04, branch `claude/payments-notify`, merged with `main` @ `ad542d3`)
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | `npm run test:db` (PostgreSQL 16 + PostGIS) | ✅ ALL DB TESTS PASSED (**520**); 22 new `AC:` checks — off by default; on needs key + payout account; owner-only key (letters+digits, shown once, hash + hint only); customers / managers refused where expected; `booking_auto_confirm` not executable by anon / authenticated, executable by service_role; unknown or replaced key → `bad_key`, not logged; wrong amount / other account / foreign code → logged, booking still held, nothing charged; right code (lower-case, dash-less) + amount + spaced account → confirmed, `paid_marked_by` null; same SePay id → `duplicate`; second transfer → `already_paid`; ad-attributed booking charged **exactly once**; `booking-auto-paid` notice to owner + manager; turned off → `disabled`; late transfer with room → confirmed; last outcome visible to managers. 9 new `EM:` checks — studio e-mail per owner/manager, customer "confirmed" e-mail, earlier flows queued, no e-mail for a held place, outbox staff-only, opt-out skipped, claim returns e-mail + booking facts, a sent row is never claimed again |
+| 2 | `tests/unit/sepay-webhook.test.ts` | ✅ 10 tests — SePay **doc sample** (verbatim from github.com/sepayvn/laravel-sepay README) + derived variants: API-Key header forms, booking-code extraction (no false matches), refusals |
+| 3 | `tests/unit/email-templates.test.ts` | ✅ 6 tests — VI + EN for all 12 kinds, HCMC time, amount + transfer message, studio / customer links, HTML escaping, one-line subjects |
+| 4 | `e2e-auth/payments-notify.spec.ts` | ✅ 2 tests × desktop + mobile: owner adds payout account → creates key (shown once, then hint) → turns on → Book now held → wrong amount / wrong key do nothing → matching transfer (mock `/__sepay`) confirms → owner turns off; Profile e-mail opt-out persists |
+| 5 | Deno `deno check` of both Edge Functions (deno 2.9.6, supabase-js from jsr) + local smoke of `payment-webhook` against a stub RPC server | ✅ confirmed → 200 `{"success":true}`; bad / missing key → 401; money out → 200 `ignored_out`; RPC parameters as in the SQL signature |
+| 6 | `npm run qa` | ✅ exit 0 — typecheck · lint · **474** unit/integration · build · e2e **231** + 3 skipped · auth e2e **122** · modules e2e **74** |
+
+Not verified: the live Supabase project (merge applies 0042; the two Edge Functions need the PO's manual deploy); real SePay / Resend deliveries (need the PO's accounts and secrets, `docs/PAYMENTS_NOTIFY.md`); vendor pages (sepay.vn, resend.com, payos.vn) were blocked from the build environment.
+
 ## Ward labels for 128 more Food venues (2026-12-03, branch `claude/blissful-bardeen-euyn3v`)
 
 PO asked to fix the ~130 Food venues whose neighbourhood showed the city ("TP. Hồ Chí Minh") — the known issue in the Pasteur Street entry below. Traced to geocodes with no `ward`: PO-GMAPS-002 (92), PO-GMAPS-003 (13), PO-GMAPS-004 (11), PO-GMAPS-005 (7), CC-FOOD-014 (7).
