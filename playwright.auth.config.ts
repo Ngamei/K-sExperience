@@ -10,7 +10,7 @@ export default defineConfig({
   timeout: 60_000,
   expect: { timeout: 15_000 },
   workers: 1, // shared mock state
-  reporter: [["list"]],
+  reporter: [["list"], ["json", { outputFile: "reports/test-results/playwright-auth.json" }]], // D209: read by stories:coverage
   use: { baseURL: "http://localhost:3500", trace: "off", launchOptions: { args: glArgs } },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"], viewport: { width: 1440, height: 900 }, launchOptions: { args: glArgs } } },

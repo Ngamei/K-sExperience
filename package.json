@@ -39,6 +39,7 @@
     "data:profile-completeness": "node scripts/ts.mjs scripts/profile-completeness.ts",
     "data:pilot": "node scripts/ts.mjs scripts/pilot-readiness.ts",
     "research:score": "node scripts/ts.mjs scripts/research-score.ts",
+    "stories:coverage": "node scripts/ts.mjs scripts/stories-coverage.ts",
     "data:dish-photos": "node scripts/ts.mjs scripts/apply-dish-photos.ts",
     "data:maps-share-list": "node scripts/ts.mjs scripts/maps-share-list.ts",
     "hub:snapshot": "node scripts/ts.mjs scripts/hub-snapshot.ts",

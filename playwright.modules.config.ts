@@ -12,7 +12,7 @@ export default defineConfig({
   expect: { timeout: 15_000 },
   fullyParallel: false,
   workers: 1, // cache.spec rewrites a data file of the served build
-  reporter: [["list"]],
+  reporter: [["list"], ["json", { outputFile: "reports/test-results/playwright-modules.json" }]], // D209: read by stories:coverage
   use: { baseURL: "http://localhost:3600", trace: "off", serviceWorkers: "block", // fixtures are served via page.route
     launchOptions: { args: glArgs } },
   projects: [

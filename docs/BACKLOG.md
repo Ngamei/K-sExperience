@@ -283,3 +283,15 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | DP-04 | CC | Thai catalogue duplicate `tod-man-pla` / `thot-man-pla` → one dish | ⬜ |
 | DP-05 | PO | Allow food sites (Time Out, Wongnai, Burpple, Malay Mail, Michelin, SAYS) in the environment network so researchers read pages, not excerpts | ⬜ PO setting |
 
+## Requirements in the repo — D209 (2026-12-08)
+
+| ID | Owner | Ticket | Status |
+| --- | --- | --- | --- |
+| STORY-01 | CC | `docs/stories/` structure, 73 stories migrated, rules, flow map, open-decision register, `npm run stories:coverage` | ✅ branch `claude/charming-feynman-4m4432` (not merged) |
+| STORY-02 | CC | Add automated tests for built stories with no linked test (US-4.4, US-4.9, US-5.2, US-5.4, US-9.11 — see `docs/stories/COVERAGE.md`) | ⬜ |
+| STORY-03 | ChatGPT | Customer-journey requirements in `docs/stories/customer/` (Explore, Nearby, Inspo, Passport, discovery, personalisation, languages) | ⬜ |
+| STORY-04 | ChatGPT | Business rules for OD-07, OD-08, OD-10 (packages, attendance corrections, reschedule / studio cancel / duplicate payments) as `proposed` | ⬜ |
+| STORY-05 | ChatGPT → CC | Add the 21-module list to the repo; Claude maps it against `docs/stories/ARCHITECTURE.md` (OD-18) | ⬜ |
+| STORY-06 | Nail/Restaurant session → CC | NS/RS alias table + profile differences into `experiences/nail.md`, `experiences/restaurant.md` (DISC-08) | ✅ 08/12 (`experiences/aliases.md`, nail.md, restaurant.md) |
+| STORY-07 | CC | Fix canvas board P2 title (DISC-01) | ⬜ |
+| SCHED-01 | PO | Approve Phase 0 + 1 of the scheduling design (stable offer IDs) — OD-11 | ⬜ PO |
