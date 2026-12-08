@@ -1,5 +1,22 @@
 # QA report
 
+## Requirements in the repo + story coverage — D209 (2026-12-08, branch `claude/charming-feynman-4m4432`, from `main` @ `76f1095`)
+- Documentation only, plus a report script and test-reporter settings: no app code, no migration.
+- `npm run qa` (exit 0):
+  - typecheck ✓ · lint ✓
+  - unit + integration **505/505** (65 files, including the new `tests/unit/stories-coverage.test.ts`, 12 tests)
+  - build ✓ · `build:e2e` ✓
+  - `test:e2e` **235 passed** · `test:e2e-auth` **128 passed** · `test:e2e-modules` **74 passed**
+- The JSON reporters now also write `reports/test-results/{vitest,playwright-main,playwright-auth,playwright-modules}.json` (git-ignored).
+- After the run, a test fixture that falsely linked to US-1.2 was renamed to a made-up ID. Re-run: unit + integration **505/505**, typecheck ✓, eslint ✓ on the changed files.
+- `npm run stories:coverage` → **73 stories** (62 approved, 11 proposed):
+  - **1 · implemented:** 55 yes, 7 partial, 11 no (all 11 are proposed).
+  - **2 · test linked:** 57.
+  - **3 · automated passed:** 57 (0 failed).
+  - **4 · manual QA:** 0.
+  - **5 · production:** 0. Levels 4 and 5 need dated records from QA / the PO.
+- **Built but with no linked test** (STORY-02): US-4.4, US-4.9, US-5.2, US-5.4, US-9.11.
+
 ## Eat today filter audit + fixes — D208 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, `main` @ `f3ceade` merged in; was D203 → D206 → D207, renumbered — D203–D207 taken on main)
 - **Audit** (vitest script over the real data, lunch, Bến Thành, 2026-12-04 12:00; script not committed): diet 0 violations for all 7 preferences; distance ≤2/5/10 km never shows a farther place; open now never keeps a known-closed place (hours known for 300/1,053 places); allergens remove 3–33 dishes; spice limits drop unknown-spice dishes (49/204) by design. Weak/empty: meal is ranking-only (Lunch: 56 of 135 placed dishes fit; "Only lunch" narrows); budget — price tier on 22/1,053 places, Under 30k leaves 133/135 shown branches "unconfirmed"; dine-in = takeaway = delivery (0 places with delivery links); atmosphere — 0 places with atmosphere; office lunch = everyday top 6; goals barely change the top 6.
 - **After the fix:** "thịt heo" excludes 58 dishes (was 1), "tôm" = "shrimp" (24), "nghêu" 3 (was 0); taste umami/herbal/rich/sweet/sour/savory → 6/6 matches in the top 6 (was 3–5/6), salty 0→2/6, spicy 1→3/6; protein poultry 3→6/6, fish 4→6/6, egg 2→4/6.

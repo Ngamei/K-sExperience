@@ -20,7 +20,7 @@ manual_qa: none
 production: none${extra}
 \`\`\`
 `;
-const files = new Map([["e2e-auth/a.spec.ts", 'test("books a class at the studio", …)'], ["tests/unit/b.test.ts", 'it("[US-1.2] tags its story", …)']]);
+const files = new Map([["e2e-auth/a.spec.ts", 'test("books a class at the studio", …)'], ["tests/unit/b.test.ts", 'it("[US-99.2] tags its story", …)']]);
 const noRun: Results = { runs: [], tests: [] };
 
 describe("D209 stories:coverage — parsing", () => {
@@ -47,7 +47,7 @@ describe("D209 stories:coverage — parsing", () => {
 });
 
 describe("D209 stories:coverage — the five levels stay separate", () => {
-  const { stories } = parseStories([{ name: "x.md", text: story("US-9.3") + "\n" + story("US-1.2").replace(/tests:\n {2}- .*\n/, "tests: []\n") }]);
+  const { stories } = parseStories([{ name: "x.md", text: story("US-9.3") + "\n" + story("US-99.2").replace(/tests:\n {2}- .*\n/, "tests: []\n") }]);
 
   it("a linked test without results is 'not run', never passed", () => {
     const { rows } = coverage(stories, files, noRun);
@@ -56,7 +56,7 @@ describe("D209 stories:coverage — the five levels stay separate", () => {
 
   it("links a test that names the story ID in its title", () => {
     const { rows } = coverage(stories, files, noRun);
-    expect(rows.find((r) => r.id === "US-1.2")?.linked).toEqual([{ ref: "tests/unit/b.test.ts :: [US-1.2]", via: "story ID in title", found: true }]);
+    expect(rows.find((r) => r.id === "US-99.2")?.linked).toEqual([{ ref: "tests/unit/b.test.ts :: [US-99.2]", via: "story ID in title", found: true }]);
   });
 
   it("passes only when every linked test ran and passed; one failure fails the story", () => {
@@ -82,8 +82,8 @@ describe("D209 stories:coverage — the five levels stay separate", () => {
 
 describe("D209 stories:coverage — reporters", () => {
   it("reads Vitest and Playwright JSON (every project, nested describes)", () => {
-    const v = readVitest({ startTime: 0, testResults: [{ name: path.join(root, "tests/unit/b.test.ts"), assertionResults: [{ fullName: "group [US-1.2] tags its story", status: "passed" }] }] }, root);
-    expect(v.tests).toEqual([{ file: "tests/unit/b.test.ts", title: "group [US-1.2] tags its story", status: "passed" }]);
+    const v = readVitest({ startTime: 0, testResults: [{ name: path.join(root, "tests/unit/b.test.ts"), assertionResults: [{ fullName: "group [US-99.2] tags its story", status: "passed" }] }] }, root);
+    expect(v.tests).toEqual([{ file: "tests/unit/b.test.ts", title: "group [US-99.2] tags its story", status: "passed" }]);
     const p = readPlaywright({ config: { rootDir: path.join(root, "e2e-auth") }, stats: { startTime: "2026-12-08T00:00:00Z" },
       suites: [{ title: "a.spec.ts", file: "a.spec.ts", specs: [{ title: "books a class at the studio", file: "a.spec.ts", tests: [{ status: "expected" }, { status: "unexpected" }] }] }] }, root, "auth");
     expect(p.tests.map((t) => [t.file, t.title, t.status])).toEqual([["e2e-auth/a.spec.ts", "books a class at the studio", "passed"], ["e2e-auth/a.spec.ts", "books a class at the studio", "failed"]]);

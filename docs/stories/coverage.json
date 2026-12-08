@@ -1,8 +1,20 @@
 {
  "runs": [
   {
+   "name": "playwright-auth",
+   "startedAt": "2026-12-08T16:12:13.265Z"
+  },
+  {
+   "name": "playwright-main",
+   "startedAt": "2026-12-08T16:07:28.295Z"
+  },
+  {
+   "name": "playwright-modules",
+   "startedAt": "2026-12-08T16:18:53.310Z"
+  },
+  {
    "name": "vitest",
-   "startedAt": "2026-12-08T16:02:37.654Z"
+   "startedAt": "2026-12-08T16:20:19.361Z"
   }
  ],
  "stories": [
@@ -13,7 +25,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -28,7 +40,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -43,7 +55,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -57,7 +69,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -73,7 +85,7 @@
    "requirement": "approved",
    "implemented": "partial",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -88,7 +100,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -102,7 +114,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -117,7 +129,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -143,7 +155,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -170,7 +182,7 @@
    "requirement": "approved",
    "implemented": "partial",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -185,13 +197,12 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes",
-    "e2e-auth/partner-portal.spec.ts :: a listing that already has an owner goes to an ownership review",
-    "tests/unit/stories-coverage.test.ts :: [US-1.2]"
+    "e2e-auth/partner-portal.spec.ts :: a listing that already has an owner goes to an ownership review"
    ]
   },
   {
@@ -201,7 +212,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -215,7 +226,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -229,7 +240,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -243,7 +254,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -270,7 +281,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -297,7 +308,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -323,7 +334,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -457,7 +468,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -475,7 +486,7 @@
    "requirement": "approved",
    "implemented": "partial",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -491,7 +502,7 @@
    "requirement": "approved",
    "implemented": "partial",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -506,7 +517,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -522,7 +533,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -536,7 +547,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -550,7 +561,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -564,7 +575,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -578,7 +589,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -592,7 +603,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -606,7 +617,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -620,7 +631,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -634,7 +645,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -648,7 +659,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -674,7 +685,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -688,7 +699,7 @@
    "requirement": "approved",
    "implemented": "partial",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -702,7 +713,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -717,7 +728,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -731,7 +742,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -745,7 +756,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -759,7 +770,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -773,7 +784,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -787,7 +798,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -801,7 +812,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -816,7 +827,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -830,7 +841,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -844,7 +855,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -858,7 +869,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -872,7 +883,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -886,7 +897,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -900,7 +911,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -914,7 +925,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -928,7 +939,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -942,7 +953,7 @@
    "requirement": "approved",
    "implemented": "partial",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -956,7 +967,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -970,7 +981,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -985,7 +996,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -999,7 +1010,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
@@ -1013,7 +1024,7 @@
    "requirement": "approved",
    "implemented": "yes",
    "testLinked": true,
-   "automated": "not run",
+   "automated": "passed",
    "manualQa": null,
    "production": null,
    "tests": [
