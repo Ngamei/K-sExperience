@@ -15,6 +15,8 @@ id: US-1.7
 role: system
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [1]
 canvas: [Flow1-User-Stories]
 rules: [BR-ACC-01, BR-ACC-07, BR-ACC-06]
@@ -41,6 +43,8 @@ id: US-9.12
 role: system
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [Flow9-User-Stories]
 rules: [BR-BOOK-12, BR-BOOK-13, BR-PLAT-02]

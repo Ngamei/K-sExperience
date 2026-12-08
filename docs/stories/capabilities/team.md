@@ -15,6 +15,8 @@ id: US-7.1
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [7]
 canvas: [T1, Flow7-User-Stories]
 rules: []
@@ -39,6 +41,8 @@ id: US-7.2
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [7]
 canvas: [T1, T2, Flow7-User-Stories]
 rules: [BR-TEAM-01]
@@ -64,6 +68,8 @@ id: US-7.3
 role: manager
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [7]
 canvas: [T3, Flow7-User-Stories]
 rules: [BR-TEAM-01]
@@ -89,6 +95,8 @@ id: US-7.4
 role: manager
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [7]
 canvas: [T4, Flow7-User-Stories]
 rules: [BR-TEAM-02]
@@ -114,6 +122,8 @@ id: US-7.5
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [7]
 canvas: [T5, Flow7-User-Stories]
 rules: [BR-TEAM-03]
@@ -139,6 +149,8 @@ id: US-7.6
 role: system
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [7]
 canvas: [Flow7-User-Stories]
 rules: [BR-TEAM-02, BR-ACC-07]

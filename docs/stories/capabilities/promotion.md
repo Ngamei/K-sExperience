@@ -15,6 +15,8 @@ id: US-9.13
 role: owner
 requirement: approved
 implemented: partial
+priority: unset
+phase: released
 flows: [9]
 canvas: [B3, Flow9-User-Stories]
 rules: [BR-PROMO-03, BR-PROMO-04]
@@ -44,6 +46,8 @@ id: US-9.14
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [B4, Flow9-User-Stories]
 rules: [BR-PROMO-01, BR-PROMO-02, BR-PROMO-05]

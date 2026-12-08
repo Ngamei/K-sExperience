@@ -38,7 +38,7 @@ code and the database that has one clear job.
 | --- | --- | --- | --- | --- |
 | PF-ID | Identity and sign-in (email, Google, Facebook, phone) | `src/lib/auth/`, `src/lib/supabase/` · `docs/AUTH_SETUP.md` | exists | Owner phone verification by code is future (BR-ACC-08). |
 | PF-SEC | Access control, roles, audit, privacy | RLS + RPCs in `supabase/migrations/`, `src/lib/membership/` (staff roles kept separate from tiers, KEX-SEC-02), `src/lib/privacy.ts`, `tests/db/rls.sql` | exists | Stories in [platform/access-audit-privacy.md](platform/access-audit-privacy.md). |
-| PF-NOT | Notifications (in-app, e-mail; Zalo / WhatsApp future) | in-app notices; booking e-mails via an Edge Function + Resend (D205) | partial | E-mail is built but not switched on (OD-05). No shared notification centre or preference model beyond the booking e-mail opt-out. |
+| PF-NOT | Notifications (in-app, e-mail; Zalo / WhatsApp future); stories in SB-NOT | in-app notices; booking e-mails via an Edge Function + Resend (D205) | partial | E-mail is built but not switched on (OD-05). No shared notification centre or preference model beyond the booking e-mail opt-out. |
 | PF-PAYR | Payment rails (VietQR generation, bank list, SePay webhook) | `src/lib/payments/`, `src/lib/booking/payment.ts` | exists | Rails only. The business rules are in SB-PAY. |
 | PF-MED | Media (partner photos, dish and venue photos, video links) | `src/lib/media/videos.ts`, `src/lib/partner/photos.ts`, dish / venue photo scripts, `partner-media` bucket | exists | |
 | PF-GEO | Geography, boundary, places, maps | `src/lib/geo/`, `src/lib/places/`, `data/hcmc-boundary.geojson` | exists | Enforces BR-PLAT-03. |
@@ -63,6 +63,7 @@ code and the database that has one clear job.
 | SB-PAY | Booking payments | US-9.7, 9.8 | exists; auto-confirm not switched on |
 | SB-PRO | Promotion and sponsored placement | US-9.13, 9.14 | exists; hidden until OD-04 |
 | SB-QA | Business Q&A | US-9.15 | exists |
+| SB-NOT | Notifications to partners and customers (on PF-NOT) | NOTIF-01–06 ([capabilities/notifications.md](capabilities/notifications.md), D210) | in-app exists; e-mail built, not switched on (OD-05); settings page and Zalo proposed |
 | SB-LOY | Passport stamps and K Points | US-9.16 (+ stamps from US-9.11) | Passport exists; K Points proposed (OD-03) |
 | SB-MEM | Customer membership plans and limits | none yet | partial: plans and limits exist, limits are not enforced (`access-membership` tests) |
 | SB-RPT | Customer information reports (“report wrong info”) | none yet | exists (`e2e-auth/info-reports.spec.ts`) |

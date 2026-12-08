@@ -15,6 +15,8 @@ id: US-5.1
 role: reporter
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [5]
 canvas: [L2, P14, P3, Flow5-User-Stories]
 rules: [BR-DISP-02]
@@ -42,6 +44,8 @@ id: US-5.2
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [5]
 canvas: [P14, Flow5-User-Stories]
 rules: [BR-DISP-01]
@@ -66,6 +70,8 @@ id: US-5.3
 role: admin
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [5]
 canvas: [A4, Flow5-User-Stories]
 rules: [BR-DISP-03, BR-DISP-02]
@@ -91,6 +97,8 @@ id: US-5.4
 role: reporter
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [5]
 canvas: [P14, P3, Flow5-User-Stories]
 rules: [BR-DISP-03]
@@ -114,6 +122,8 @@ id: US-5.5
 role: system
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [5]
 canvas: [Flow5-User-Stories]
 rules: [BR-DISP-02, BR-ACC-07]

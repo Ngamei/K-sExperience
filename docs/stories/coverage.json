@@ -19,6 +19,143 @@
  ],
  "stories": [
   {
+   "id": "NFR-MOB-01",
+   "title": "Every screen works on a phone",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "NFR-I18N-01",
+   "title": "Everything in Vietnamese and English",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/email-templates.test.ts :: has a Vietnamese and an English e-mail for every outbox kind"
+   ]
+  },
+  {
+   "id": "NFR-SEC-01",
+   "title": "The database enforces who can see and change what",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: signed-out visitors are asked to sign in",
+    "e2e-auth/bookings.spec.ts :: a customer cannot open the studio's Bookings tab"
+   ]
+  },
+  {
+   "id": "NFR-SEC-02",
+   "title": "No secrets in the code or the browser",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "NFR-DATA-01",
+   "title": "Nothing made up, samples always labelled",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/food-logic.test.ts :: sample venues never count unless explicitly included",
+    "tests/unit/engine.test.ts :: ranks the best public status, hides samples and candidates"
+   ]
+  },
+  {
+   "id": "NFR-DATA-02",
+   "title": "Payment events are safe to receive twice",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/sepay-webhook.test.ts :: refuses anything else",
+    "e2e-auth/payments-notify.spec.ts :: a matching transfer confirms the held booking"
+   ]
+  },
+  {
+   "id": "NFR-PRIV-01",
+   "title": "Privacy notice and data deletion",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "NFR-A11Y-01",
+   "title": "Accessible to people using screen readers or the keyboard",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "NFR-PERF-01",
+   "title": "Fast on a mid-range phone on 4G",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
    "id": "US-9.1",
    "title": "Tap a class time on the studio’s weekly grid",
    "source": "capabilities/booking.md",
@@ -28,6 +165,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/bookings.spec.ts :: guests are asked to sign in before booking",
     "e2e-auth/bookings.spec.ts :: D198: a class with weekly times"
@@ -43,6 +182,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/booking-instant.spec.ts :: Book now at the studio",
     "e2e-auth/booking-instant.spec.ts :: Book now with prepayment"
@@ -58,6 +199,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/bookings.spec.ts :: customer sends a request from the week grid"
    ]
@@ -72,6 +215,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "tests/unit/booking-slots.test.ts :: counts places taken",
     "tests/unit/booking-slots.test.ts :: skips today",
@@ -88,6 +233,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/bookings.spec.ts :: customer sends a request from the week grid",
     "tests/unit/email-templates.test.ts :: has a Vietnamese and an English"
@@ -103,6 +250,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/bookings.spec.ts :: the studio suggests another time"
    ]
@@ -117,6 +266,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/bookings.spec.ts :: customer sends a request from the week grid",
     "tests/unit/booking-slots.test.ts :: builds a valid .ics event"
@@ -132,6 +283,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/bookings.spec.ts :: D198: a class with weekly times"
    ]
@@ -146,6 +299,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": []
   },
   {
@@ -158,6 +313,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: Q&A (D191)",
     "tests/unit/partner-qa.test.ts :: customers only see answered questions"
@@ -173,6 +330,102 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "NOTIF-01",
+   "title": "Partners are told in the portal when something changes on their business",
+   "source": "capabilities/notifications.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Admin can remove it",
+    "e2e-auth/partner-portal.spec.ts :: the owner invites a manager",
+    "e2e-auth/partner-evidence.spec.ts :: PARTNER-15"
+   ]
+  },
+  {
+   "id": "NOTIF-02",
+   "title": "Booking e-mails to the studio and the customer, in Vietnamese or English",
+   "source": "capabilities/notifications.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/email-templates.test.ts :: has a Vietnamese and an English e-mail for every outbox kind",
+    "tests/unit/email-templates.test.ts :: tells the customer what to pay, to whom and with which message",
+    "tests/unit/email-templates.test.ts :: links the studio to its own bookings page"
+   ]
+  },
+  {
+   "id": "NOTIF-03",
+   "title": "Turn booking e-mails off",
+   "source": "capabilities/notifications.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/payments-notify.spec.ts :: Members can opt out of booking e-mails in their profile"
+   ]
+  },
+  {
+   "id": "NOTIF-04",
+   "title": "Choose which notices I get and where",
+   "source": "capabilities/notifications.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "NOTIF-05",
+   "title": "Notices by Zalo or WhatsApp",
+   "source": "capabilities/notifications.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "NOTIF-06",
+   "title": "Customers are told when the studio changes or cancels their session",
+   "source": "capabilities/notifications.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -185,6 +438,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/accounts.spec.ts :: phone sign-in",
     "e2e-auth/partner-portal.spec.ts :: signed-out visitors are asked to sign in"
@@ -200,6 +455,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes",
     "e2e-auth/partner-portal.spec.ts :: a listing that already has an owner goes to an ownership review"
@@ -215,6 +472,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -229,6 +488,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -243,6 +504,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -257,6 +520,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-new-business.spec.ts :: not listed → duplicate check",
     "e2e-auth/partner-new-business.spec.ts :: a declined submission shows its reason"
@@ -272,6 +537,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": []
   },
   {
@@ -284,6 +551,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: a listing that already has an owner goes to an ownership review",
     "e2e-auth/partner-evidence.spec.ts :: PARTNER-06"
@@ -299,6 +568,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": []
   },
   {
@@ -311,6 +582,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-evidence.spec.ts :: PARTNER-06"
    ]
@@ -325,6 +598,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": []
   },
   {
@@ -337,6 +612,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-evidence.spec.ts :: PARTNER-06"
    ]
@@ -351,6 +628,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -363,6 +642,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -375,6 +656,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -387,6 +670,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -399,6 +684,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -411,6 +698,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -423,6 +712,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -435,6 +726,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -447,6 +740,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -459,6 +754,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "unset",
    "tests": []
   },
   {
@@ -471,6 +768,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/booking-prepay.spec.ts :: deposit by VietQR",
     "e2e-auth/booking-prepay.spec.ts :: unpaid in time",
@@ -489,6 +788,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/booking-prepay.spec.ts :: deposit by VietQR",
     "e2e-auth/payments-notify.spec.ts :: Studio turns on auto-confirm",
@@ -505,6 +806,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/promotion.spec.ts :: owner Promotion tab",
     "tests/unit/promotion-presets.test.ts :: is blocked while promotion is off"
@@ -520,6 +823,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/promotion.spec.ts :: customers see one labelled ad first",
     "e2e-auth/promotion.spec.ts :: PROMO-06",
@@ -536,6 +841,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -550,6 +857,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -564,6 +873,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -578,6 +889,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: one draft per branch"
    ]
@@ -592,6 +905,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "tests/unit/partner-content.test.ts :: page complete: address + hours for everyone"
    ]
@@ -606,6 +921,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -620,6 +937,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -634,6 +953,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -648,6 +969,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -662,6 +985,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "tests/unit/partner-content.test.ts :: page complete: address + hours for everyone"
    ]
@@ -676,6 +1001,8 @@
    "automated": "no tests",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": []
   },
   {
@@ -688,6 +1015,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -702,6 +1031,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "tests/unit/partner-content.test.ts :: detects changed fields and name/address changes"
    ]
@@ -716,6 +1047,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes",
     "e2e-auth/partner-evidence.spec.ts :: PARTNER-15"
@@ -731,6 +1064,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -745,6 +1080,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -759,6 +1096,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: one draft per branch"
    ]
@@ -773,6 +1112,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -787,6 +1128,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: one draft per branch"
    ]
@@ -801,6 +1144,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
    ]
@@ -815,10 +1160,26 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts",
     "tests/unit/partner-content.test.ts :: page complete: address + hours for everyone"
    ]
+  },
+  {
+   "id": "PUB-HIST-01",
+   "title": "See my page's history and restore an earlier version",
+   "source": "capabilities/publishing.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
   },
   {
    "id": "US-7.1",
@@ -830,6 +1191,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
    ]
@@ -844,6 +1207,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
    ]
@@ -858,6 +1223,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
    ]
@@ -872,6 +1239,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
    ]
@@ -886,6 +1255,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
    ]
@@ -900,6 +1271,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
    ]
@@ -914,6 +1287,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
    ]
@@ -928,6 +1303,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
    ]
@@ -942,6 +1319,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
    ]
@@ -956,6 +1335,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
    ]
@@ -970,6 +1351,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
    ]
@@ -984,6 +1367,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts",
     "tests/unit/partner-content.test.ts :: page complete: address + hours for everyone"
@@ -999,9 +1384,25 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
    ]
+  },
+  {
+   "id": "PIL-INST-01",
+   "title": "Show my instructors on my studio page",
+   "source": "experiences/pilates.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
   },
   {
    "id": "US-1.7",
@@ -1013,6 +1414,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/partner-portal.spec.ts :: signed-out visitors are asked to sign in"
    ]
@@ -1027,6 +1430,8 @@
    "automated": "passed",
    "manualQa": null,
    "production": null,
+   "priority": "unset",
+   "phase": "released",
    "tests": [
     "e2e-auth/bookings.spec.ts :: guests are asked to sign in before booking"
    ]

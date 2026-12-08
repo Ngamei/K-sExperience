@@ -15,6 +15,8 @@ id: US-9.15
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [Q&A, Flow9-User-Stories]
 rules: [BR-QA-01]

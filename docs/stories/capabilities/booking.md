@@ -15,6 +15,8 @@ id: US-9.1
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [B1, Flow9-User-Stories]
 rules: [BR-BOOK-01, BR-BOOK-02]
@@ -42,6 +44,8 @@ id: US-9.2
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [B1, Flow9-User-Stories]
 rules: [BR-BOOK-03, BR-BOOK-08]
@@ -69,6 +73,8 @@ id: US-9.3
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [B1, Flow9-User-Stories]
 rules: [BR-BOOK-04, BR-BOOK-13, BR-BOOK-14]
@@ -94,6 +100,8 @@ id: US-9.4
 role: system
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [Flow9-User-Stories]
 rules: [BR-BOOK-03, BR-BOOK-06, BR-BOOK-14]
@@ -121,6 +129,8 @@ id: US-9.5
 role: owner
 requirement: approved
 implemented: partial
+priority: unset
+phase: released
 flows: [9]
 canvas: [B2, Flow9-User-Stories]
 rules: [BR-BOOK-05, BR-PAY-08]
@@ -150,6 +160,8 @@ id: US-9.6
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [B1, Flow9-User-Stories]
 rules: [BR-BOOK-05]
@@ -175,6 +187,8 @@ id: US-9.9
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [B1, Flow9-User-Stories]
 rules: [BR-BOOK-07, BR-BOOK-10]
@@ -202,6 +216,8 @@ id: US-9.10
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [B2, Flow9-User-Stories]
 rules: [BR-BOOK-02, BR-BOOK-05, BR-BOOK-06, BR-BOOK-07, BR-PAY-06]
@@ -227,6 +243,8 @@ id: US-9.11
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [B2, Flow9-User-Stories]
 rules: [BR-BOOK-11]

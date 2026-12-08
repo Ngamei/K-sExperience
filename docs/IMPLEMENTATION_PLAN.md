@@ -140,3 +140,11 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] PO: OD-11 (Phase 0 + 1), OD-05, OD-06, OD-09 and the rest of `OPEN_DECISIONS.md`
 - [ ] ChatGPT: customer journeys (STORY-03), booking rules (STORY-04), 21-module list (STORY-05)
 - [x] Nail / Restaurant alias table + profile differences (STORY-06, `experiences/aliases.md`)
+
+## Full story format, glossary, NFRs, notifications, manual QA — D210 (2026-12-08, same branch)
+- [x] Story fields `priority`, `phase`, `preconditions`, `permissions`, `error_cases`, `depends_on`; completeness reported by `stories:coverage`
+- [x] `GLOSSARY.md`, `NON_FUNCTIONAL.md` (9 NFRs), `RELEASE_SCOPE.md` (proposal), `capabilities/notifications.md` (NOTIF-01…06), PUB-HIST-01, PIL-INST-01
+- [x] `qa/MANUAL_QA_TEMPLATE.md` + generated `qa/MANUAL_QA_CHECKLIST.md`
+- [ ] PO: OD-22 (release scope, priorities), OD-23 (quality targets)
+- [ ] ChatGPT: STORY-04 (booking edge cases), STORY-08 (fill the new fields on the 73)
+- [ ] CC: STORY-09 (i18n check), STORY-10 (measure accessibility and speed)

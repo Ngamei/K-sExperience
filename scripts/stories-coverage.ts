@@ -19,6 +19,9 @@ import path from "node:path";
 
 export const IMPLEMENTED = ["yes", "partial", "no"] as const;
 export const REQUIREMENT = ["approved", "proposed"] as const;
+/** Priority and release phase (D210). `unset` until the PO decides; a proposal lives in RELEASE_SCOPE.md. */
+export const PRIORITY = ["must", "should", "could", "unset"] as const;
+export const PHASE = ["released", "mvp", "phase-2", "later", "unset"] as const;
 const ID_RE = /^(US-\d+\.\d+|[A-Z]{2,5}(-[A-Z0-9]{2,8})?-\d{1,3}(\.\d+)?)$/; // US-9.3 · CX-NEAR-03 · PF-SEC-01
 /** A manual record: "2026-12-08 · who · evidence" (date first, then at least who and what). */
 const RECORD_RE = /^\d{4}-\d{2}-\d{2}\s*·\s*[^·]+·\s*.+$/;
@@ -28,6 +31,10 @@ export interface Story {
   id: string; title: string; source: string; role: string; requirement: string; implemented: string;
   flows: string[]; canvas: string[]; rules: string[]; decisions: string[]; tests: TestRef[];
   manual_qa: string; production: string;
+  /** D210 optional fields; missing lists are empty, missing priority / phase are "unset". */
+  priority: string; phase: string; preconditions: string[]; permissions: string[]; depends_on: string[]; error_cases: string[];
+  /** Acceptance-criteria bullets under "Acceptance criteria:" (used for the manual QA checklist). */
+  criteria: string[];
 }
 export interface TestResult { file: string; title: string; status: "passed" | "failed" | "skipped" }
 export interface Results { runs: { name: string; startedAt: string | null }[]; tests: TestResult[] }
@@ -36,6 +43,7 @@ export interface StoryCoverage {
   id: string; title: string; source: string; requirement: string; implemented: string;
   linked: { ref: string; via: "tests field" | "story ID in title"; found: boolean }[];
   testLinked: boolean; automated: AutoStatus; manualQa: string | null; production: string | null;
+  priority: string; phase: string;
 }
 
 // ------------------------------------------------------------------------------------------------- parsing
@@ -61,9 +69,9 @@ export function parseStories(files: { name: string; text: string }[]): { stories
   const stories: Story[] = [];
   const errors: string[] = [];
   for (const f of files) {
-    const re = /^### (\S+) · (.+)\n+```yaml\n([\s\S]*?)\n```/gm;
+    const re = /^### (\S+) · (.+)\n+```yaml\n([\s\S]*?)\n```([\s\S]*?)(?=^#{1,3} |(?![\s\S]))/gm;
     for (const m of f.text.matchAll(re)) {
-      const [, id, title, block] = m;
+      const [, id, title, block, body] = m;
       const at = `${f.name} ${id}`;
       let y: Record<string, string | string[]>;
       try { y = parseYaml(block); } catch (e) { errors.push(`${at}: ${(e as Error).message}`); continue; }
@@ -79,6 +87,11 @@ export function parseStories(files: { name: string; text: string }[]): { stories
         if (v !== "none" && !RECORD_RE.test(v)) errors.push(`${at}: ${k} must be "none" or "YYYY-MM-DD · who · evidence"`);
       }
       if (!s("role")) errors.push(`${at}: role is missing`);
+      const priority = s("priority") || "unset", phase = s("phase") || "unset";
+      if (!(PRIORITY as readonly string[]).includes(priority)) errors.push(`${at}: priority must be ${PRIORITY.join(" | ")}`);
+      if (!(PHASE as readonly string[]).includes(phase)) errors.push(`${at}: phase must be ${PHASE.join(" | ")}`);
+      if (phase === "released" && s("implemented") === "no") errors.push(`${at}: phase "released" needs implemented yes or partial`);
+      if (s("implemented") === "yes" && phase !== "released" && phase !== "unset") errors.push(`${at}: an implemented story is phase "released"`);
       const tests: TestRef[] = [];
       for (const t of l("tests")) {
         const [file, title] = t.split(" :: ");
@@ -86,16 +99,35 @@ export function parseStories(files: { name: string; text: string }[]): { stories
         else tests.push({ file: file.trim(), title: title.trim() });
       }
       stories.push({ id, title: title.trim(), source: f.name, role: s("role"), requirement: s("requirement"), implemented: s("implemented"),
-        flows: l("flows"), canvas: l("canvas"), rules: l("rules"), decisions: l("decisions"), tests, manual_qa: s("manual_qa"), production: s("production") });
+        flows: l("flows"), canvas: l("canvas"), rules: l("rules"), decisions: l("decisions"), tests, manual_qa: s("manual_qa"), production: s("production"),
+        priority, phase, preconditions: l("preconditions"), permissions: l("permissions"), depends_on: l("depends_on"), error_cases: l("error_cases"),
+        criteria: acceptanceCriteria(body ?? "") });
     }
   }
   const seen = new Map<string, string>();
+  const ids = new Set(stories.map((x) => x.id));
+  for (const st of stories) for (const d of st.depends_on) if (!ids.has(d)) errors.push(`${st.source} ${st.id}: depends on unknown story ${d}`);
   for (const st of stories) {
     if (seen.has(st.id)) errors.push(`${st.source} ${st.id}: duplicate ID (also in ${seen.get(st.id)})`);
     seen.set(st.id, st.source);
   }
   return { stories, errors };
 }
+
+/** The bullets under "Acceptance criteria:" in a story's body. */
+export function acceptanceCriteria(body: string): string[] {
+  const lines = body.split("\n");
+  const start = lines.findIndex((x) => /^Acceptance criteria/i.test(x.trim()));
+  if (start < 0) return [];
+  const out: string[] = [];
+  for (const x of lines.slice(start + 1)) {
+    if (/^\s*-\s+/.test(x)) out.push(x.replace(/^\s*-\s+/, "").trim());
+    else if (x.trim() && out.length) break;
+  }
+  return out;
+}
+/** A story's criteria are in Given / When / Then form when every bullet has a "Then". */
+export const isGwt = (s: Story) => s.criteria.length > 0 && s.criteria.every((c) => /\bThen\b/.test(c));
 
 /** Rule IDs (first column of BUSINESS_RULES.md tables) and open-decision IDs (OPEN_DECISIONS.md). */
 export const tableIds = (text: string, prefix: string) => new Set([...text.matchAll(new RegExp(`^\\| (${prefix}-[A-Z0-9-]+) \\|`, "gm"))].map((m) => m[1]));
@@ -164,14 +196,14 @@ export function coverage(stories: Story[], testFiles: Map<string, string>, resul
       else automated = "not run";
     }
     return { id: s.id, title: s.title, source: s.source, requirement: s.requirement, implemented: s.implemented, linked, testLinked, automated,
-      manualQa: s.manual_qa === "none" ? null : s.manual_qa, production: s.production === "none" ? null : s.production };
+      manualQa: s.manual_qa === "none" ? null : s.manual_qa, production: s.production === "none" ? null : s.production, priority: s.priority, phase: s.phase };
   });
   return { rows, errors };
 }
 
 const idKey = (id: string) => id.split(/[-.]/).map((p) => (/^\d+$/.test(p) ? p.padStart(4, "0") : p)).join("-");
 
-export function render(rows: StoryCoverage[], results: Results, errors: string[]): string {
+export function render(rows: StoryCoverage[], results: Results, errors: string[], stories: Story[] = []): string {
   const n = rows.length;
   const count = (f: (r: StoryCoverage) => boolean) => rows.filter(f).length;
   const runs = results.runs.length ? results.runs.map((r) => `${r.name} ${r.startedAt ?? "(time unknown)"}`).join(" · ") : "none found in reports/test-results/";
@@ -187,18 +219,48 @@ export function render(rows: StoryCoverage[], results: Results, errors: string[]
     `| 4 · Manual QA verified | ${count((r) => r.manualQa !== null)} of ${n} | story field, dated record |`,
     `| 5 · Production verified | ${count((r) => r.production !== null)} of ${n} | story field, dated record |`, "",
   ];
+  if (stories.length) {
+    const has = (f: (s: Story) => boolean) => `${stories.filter(f).length} of ${stories.length}`;
+    out.push("## Story completeness (D210)", "", "How much of the full story format is filled in. Priority and phase stay `unset` until the PO decides (proposal: RELEASE_SCOPE.md).", "",
+      "| Field | Filled |", "| --- | --- |",
+      `| Acceptance criteria | ${has((s) => s.criteria.length > 0)} |`,
+      `| … all in Given / When / Then | ${has(isGwt)} |`,
+      `| Preconditions | ${has((s) => s.preconditions.length > 0)} |`,
+      `| Permissions | ${has((s) => s.permissions.length > 0)} |`,
+      `| Error cases | ${has((s) => s.error_cases.length > 0)} |`,
+      `| Dependencies | ${has((s) => s.depends_on.length > 0)} |`,
+      `| Priority set | ${has((s) => s.priority !== "unset")} |`,
+      `| Phase | ${PHASE.map((p) => `${p} ${stories.filter((s) => s.phase === p).length}`).join(" · ")} |`, "");
+  }
   const gaps = rows.filter((r) => r.implemented !== "no" && !r.testLinked).sort((a, b) => idKey(a.id).localeCompare(idKey(b.id)));
   out.push("## Built but no linked test", "", gaps.length ? gaps.map((r) => `- ${r.id} · ${r.title} (${r.source})`).join("\n") : "None.", "");
-  out.push("## All stories", "", "| Story | Requirement | 1 Implemented | 2 Test linked | 3 Automated | 4 Manual QA | 5 Production | File |", "| --- | --- | --- | --- | --- | --- | --- | --- |");
+  out.push("## All stories", "", "| Story | Requirement | Phase | 1 Implemented | 2 Test linked | 3 Automated | 4 Manual QA | 5 Production | File |", "| --- | --- | --- | --- | --- | --- | --- | --- | --- |");
   for (const r of [...rows].sort((a, b) => idKey(a.id).localeCompare(idKey(b.id)))) {
-    out.push(`| ${r.id} | ${r.requirement} | ${r.implemented} | ${r.testLinked ? `yes (${r.linked.filter((x) => x.found).length})` : "no"} | ${r.automated} | ${r.manualQa ?? "—"} | ${r.production ?? "—"} | ${r.source} |`);
+    out.push(`| ${r.id} | ${r.requirement} | ${r.phase} | ${r.implemented} | ${r.testLinked ? `yes (${r.linked.filter((x) => x.found).length})` : "no"} | ${r.automated} | ${r.manualQa ?? "—"} | ${r.production ?? "—"} | ${r.source} |`);
   }
   out.push("");
   if (errors.length) out.push("## Errors (fix and re-run)", "", ...errors.map((e) => `- ${e}`), "");
   return out.join("\n");
 }
 
+/** Manual QA checklist (D210): every built story's acceptance criteria as steps, with its current level-4 record. */
+export function renderChecklist(stories: Story[]): string {
+  const built = stories.filter((s) => s.implemented !== "no").sort((a, b) => idKey(a.id).localeCompare(idKey(b.id)));
+  const out = [
+    "# Manual QA checklist", "",
+    "_Generated by `npm run stories:coverage` from the acceptance criteria of every built story (D210). Do not edit here: test with [MANUAL_QA_TEMPLATE.md](MANUAL_QA_TEMPLATE.md), then record the result in the story’s `manual_qa:` field (`YYYY-MM-DD · who · evidence`)._", "",
+    `${built.length} built stories · ${built.filter((s) => s.manual_qa !== "none").length} manually verified`, "",
+  ];
+  for (const s of built) {
+    out.push(`## ${s.id} · ${s.title}`, "", `Role: ${s.role} · implemented: ${s.implemented} · file: ${s.source} · manual QA: ${s.manual_qa === "none" ? "not yet" : s.manual_qa}`, "");
+    if (s.preconditions.length) out.push("Before you start:", ...s.preconditions.map((p) => `- ${p}`), "");
+    out.push(...(s.criteria.length ? s.criteria.map((c) => `- [ ] ${c}`) : ["- [ ] (no acceptance criteria written yet)"]), "");
+  }
+  return out.join("\n");
+}
+
 // ------------------------------------------------------------------------------------------------- files
+const GENERATED_OR_EXAMPLES = new Set(["COVERAGE.md", "README.md", "MANUAL_QA_CHECKLIST.md", "MANUAL_QA_TEMPLATE.md"]);
 /** Story files: every .md under docs/stories except COVERAGE.md and READMEs (they hold format examples, not stories). */
 export function storyFiles(dir: string): { name: string; text: string }[] {
   const out: { name: string; text: string }[] = [];
@@ -206,7 +268,7 @@ export function storyFiles(dir: string): { name: string; text: string }[] {
     for (const e of readdirSync(d).sort()) {
       const p = path.join(d, e);
       if (statSync(p).isDirectory()) walk(p);
-      else if (e.endsWith(".md") && e !== "COVERAGE.md" && e !== "README.md") out.push({ name: path.relative(dir, p), text: readFileSync(p, "utf8") });
+      else if (e.endsWith(".md") && !GENERATED_OR_EXAMPLES.has(e)) out.push({ name: path.relative(dir, p), text: readFileSync(p, "utf8") });
     }
   };
   walk(dir);
@@ -245,7 +307,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(__filename
   const results = readResults(path.join(root, "reports/test-results"), root);
   const cov = coverage(stories, testFileMap(root), results);
   errors.push(...cov.errors);
-  writeFileSync(path.join(dir, "COVERAGE.md"), render(cov.rows, results, errors));
+  writeFileSync(path.join(dir, "COVERAGE.md"), render(cov.rows, results, errors, stories));
+  writeFileSync(path.join(dir, "qa/MANUAL_QA_CHECKLIST.md"), renderChecklist(stories));
   writeFileSync(path.join(dir, "coverage.json"), JSON.stringify({ runs: results.runs, stories: cov.rows.map(({ linked, ...r }) => ({ ...r, tests: linked.filter((x) => x.found).map((x) => x.ref) })), errors }, null, 1) + "\n");
   const c = (f: (r: StoryCoverage) => boolean) => cov.rows.filter(f).length;
   console.log(`${errors.length ? "✗" : "✓"} ${stories.length} stories · implemented ${c((r) => r.implemented !== "no")} · test linked ${c((r) => r.testLinked)} · automated passed ${c((r) => r.automated === "passed")} · manual QA ${c((r) => r.manualQa !== null)} · production ${c((r) => r.production !== null)}${errors.length ? ` · ${errors.length} errors — see docs/stories/COVERAGE.md` : ""}`);

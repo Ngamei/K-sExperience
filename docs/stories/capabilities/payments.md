@@ -15,6 +15,8 @@ id: US-9.7
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [9]
 canvas: [B1, Flow9-User-Stories]
 rules: [BR-PAY-01, BR-PAY-02, BR-PAY-03, BR-PAY-07, BR-BOOK-09]
@@ -45,6 +47,8 @@ id: US-9.8
 role: owner
 requirement: approved
 implemented: partial
+priority: unset
+phase: released
 flows: [9]
 canvas: [B2, Flow9-User-Stories]
 rules: [BR-PAY-04, BR-PAY-05]

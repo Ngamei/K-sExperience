@@ -15,6 +15,8 @@ id: US-1.1
 role: owner
 requirement: approved
 implemented: partial
+priority: unset
+phase: released
 flows: [1]
 canvas: [P1, P4, Flow1-User-Stories]
 rules: [BR-ACC-08]
@@ -44,6 +46,8 @@ id: US-1.2
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [1]
 canvas: [P2, Flow1-User-Stories]
 rules: [BR-ACC-04, BR-ACC-06]
@@ -71,6 +75,8 @@ id: US-1.3
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [1]
 canvas: [P2, Flow1-User-Stories]
 rules: [BR-ACC-02]
@@ -97,6 +103,8 @@ id: US-1.4
 role: admin
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [1]
 canvas: [A1, A2, A3, A8, Flow1-User-Stories]
 rules: [BR-ACC-01, BR-ACC-03]
@@ -123,6 +131,8 @@ id: US-1.5
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [1]
 canvas: [P1, O1, Flow1-User-Stories]
 rules: [BR-ACC-01, BR-PUB-08]
@@ -149,6 +159,8 @@ id: US-1.6
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [1]
 canvas: [P2, Flow1-User-Stories]
 rules: [BR-ACC-05, BR-PLAT-03]
@@ -178,6 +190,8 @@ id: US-4.9
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [4]
 canvas: [P8, A5, A2, A3, P1, Flow4-User-Stories]
 rules: [BR-ACC-01, BR-ACC-07]

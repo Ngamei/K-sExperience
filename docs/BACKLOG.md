@@ -295,3 +295,7 @@ Keep discovery open; hold the broader launch. Someone near Bến Thành picks a 
 | STORY-06 | Nail/Restaurant session → CC | NS/RS alias table + profile differences into `experiences/nail.md`, `experiences/restaurant.md` (DISC-08) | ✅ 08/12 (`experiences/aliases.md`, nail.md, restaurant.md) |
 | STORY-07 | CC | Fix canvas board P2 title (DISC-01) | ⬜ |
 | SCHED-01 | PO | Approve Phase 0 + 1 of the scheduling design (stable offer IDs) — OD-11 | ⬜ PO |
+| STORY-08 | ChatGPT | Fill `preconditions`, `permissions`, `error_cases`, `depends_on` and Given/When/Then criteria on the original 73 stories (D210; progress in `docs/stories/COVERAGE.md` → Story completeness) | ⬜ |
+| STORY-09 | CC | Test that every screen string exists in both Vietnamese and English (NFR-I18N-01) | ⬜ |
+| STORY-10 | CC | Measure first: one automated accessibility check and one speed measurement on the main journeys, free tools only (NFR-A11Y-01, NFR-PERF-01, OD-23) | ⬜ |
+| STORY-11 | PO | Decide release scope and priorities from `docs/stories/RELEASE_SCOPE.md` (OD-22) | ⬜ PO |

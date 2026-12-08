@@ -15,6 +15,8 @@ id: US-2.1
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [2]
 canvas: [O2, Flow2-User-Stories]
 rules: [BR-PUB-08]
@@ -40,6 +42,8 @@ id: US-2.2
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [2]
 canvas: [O3, O3b, Flow2-User-Stories]
 rules: [BR-PUB-08]
@@ -66,6 +70,8 @@ id: US-2.3
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [2]
 canvas: [O4, Flow2-User-Stories]
 rules: []
@@ -91,6 +97,8 @@ id: US-2.4
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [2]
 canvas: [O2, Flow2-User-Stories]
 rules: [BR-PUB-01]
@@ -116,6 +124,8 @@ id: US-2.5
 role: system
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [2]
 canvas: [O3, O3b, Flow2-User-Stories]
 rules: [BR-PUB-02, BR-PUB-03]
@@ -142,6 +152,8 @@ id: US-2.6
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [2]
 canvas: [O5, L2, Flow2-User-Stories]
 rules: [BR-PUB-04, BR-PUB-05]
@@ -168,6 +180,8 @@ id: US-2.7
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [2]
 canvas: [L2, L7, Flow2-User-Stories]
 rules: [BR-PUB-09, BR-PLAT-02]
@@ -193,6 +207,8 @@ id: US-4.1
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [4]
 canvas: [O3, O3b, Flow4-User-Stories]
 rules: [BR-PUB-01]
@@ -218,6 +234,8 @@ id: US-4.2
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [4]
 canvas: [O4, Flow4-User-Stories]
 rules: []
@@ -243,6 +261,8 @@ id: US-4.3
 role: system
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [4]
 canvas: [O3, Flow4-User-Stories]
 rules: [BR-PUB-02]
@@ -267,6 +287,8 @@ id: US-4.4
 role: owner
 requirement: approved
 implemented: partial
+priority: unset
+phase: released
 flows: [4]
 canvas: [P4, Flow4-User-Stories]
 rules: [BR-ACC-08]
@@ -293,6 +315,8 @@ id: US-4.5
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [4]
 canvas: [O5, L4, L6, Flow4-User-Stories]
 rules: [BR-PUB-05]
@@ -318,6 +342,8 @@ id: US-4.6
 role: owner
 requirement: approved
 implemented: partial
+priority: unset
+phase: released
 flows: [4]
 canvas: [P13, Flow4-User-Stories]
 rules: [BR-PUB-06]
@@ -345,6 +371,8 @@ id: US-4.8
 role: admin
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [4]
 canvas: [A6, Flow4-User-Stories]
 rules: [BR-PUB-07]
@@ -372,6 +400,8 @@ id: US-4.10
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [4]
 canvas: [L4, L6, Flow4-User-Stories]
 rules: [BR-PUB-05]
@@ -397,6 +427,8 @@ id: US-6.1
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [6]
 canvas: [O1, Flow6-User-Stories]
 rules: [BR-PUB-08]
@@ -422,6 +454,8 @@ id: US-6.2
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [6]
 canvas: [O2, Flow6-User-Stories]
 rules: [BR-PUB-01]
@@ -447,6 +481,8 @@ id: US-6.3
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [6]
 canvas: [O3, O3b, Flow6-User-Stories]
 rules: []
@@ -472,6 +508,8 @@ id: US-6.4
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [6]
 canvas: [O3, Flow6-User-Stories]
 rules: [BR-PUB-01]
@@ -496,6 +534,8 @@ id: US-6.5
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [6]
 canvas: [O4, O5, Flow6-User-Stories]
 rules: [BR-PUB-08]
@@ -521,6 +561,8 @@ id: US-6.6
 role: system
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [6]
 canvas: [O3b, Flow6-User-Stories]
 rules: [BR-PUB-02, BR-PIL-01, BR-PIL-02, BR-PIL-03]
@@ -541,3 +583,40 @@ Acceptance criteria:
 _Source: Flow 6 step 10_
 
 > Note: Story text says “booking link”; the built rule accepts a booking link OR “Customers book on K’s” (D198) — see DISC-02.
+
+### PUB-HIST-01 · See my page's history and restore an earlier version
+
+```yaml
+id: PUB-HIST-01
+role: owner
+requirement: proposed
+implemented: no
+priority: unset
+phase: unset
+flows: [4]
+canvas: []
+rules: [BR-PUB-07]
+decisions: []
+depends_on: [US-4.8]
+preconditions:
+  - My page has been published at least twice.
+permissions:
+  - Owners restore; managers can see the history but not restore (proposal, to confirm with OD-06's permission split).
+error_cases:
+  - Restoring a version that lists a photo K’s removed must not bring that photo back (known limit of D206).
+  - Restoring while someone else has a newer draft asks first, as with D101.
+tests: []
+manual_qa: none
+production: none
+```
+
+**As an** owner, **I want** to see my last published versions and put one back, **so that** I can undo a mistake
+without asking K’s.
+
+Acceptance criteria:
+- Given I open History, Then I see each published version with date, who published it and what changed.
+- When I restore a version, Then it becomes a new draft that I preview and publish; nothing goes live without publishing.
+- Given K’s removed something for a reason, Then restoring an older version does not bring it back.
+
+_Source: ChatGPT review (“restore a previous version”). Today `partner_publication_history` keeps the last versions and
+only K’s Admin uses it (“remove this update” puts the previous version back, US-4.8). The owner cannot see it._

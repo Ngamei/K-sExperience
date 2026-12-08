@@ -15,6 +15,8 @@ id: US-9.16
 role: customer
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [9]
 canvas: [Flow9-User-Stories]
 rules: [BR-KPTS-01, BR-KPTS-02]

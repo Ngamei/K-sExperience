@@ -103,6 +103,18 @@ Canvas: https://claude.ai/artifact/SsfxBBwUkStd5GAK4eTJG4 (Pilates page). Every 
 - **SB-KYB (K’s Partner)** is used by Flow 3, and by Flow 4 steps 13–14 (US-4.7).
 - **PF-SEC (access, audit, privacy)** sits under every flow. Its stories are US-1.7 and US-9.12, and its rules are BR-PLAT-04, BR-ACC-07 and BR-BOOK-13.
 
+## Stories added after the canvas (D210)
+
+These come from the ChatGPT review, not from a canvas flow. They are listed here so the map stays complete.
+
+| Story | Capability | Related flows | Requirement |
+| --- | --- | --- | --- |
+| NOTIF-01 – NOTIF-03 | SB-NOT notifications | 2, 4, 5, 7, 9 | approved (built) |
+| NOTIF-04 – NOTIF-06 | SB-NOT notifications | 1, 9 | proposed |
+| PUB-HIST-01 | SB-PUB publishing | 4 | proposed |
+| PIL-INST-01 | Pilates profile | 8 | proposed |
+| NFR-* (9) | Platform foundation (every flow) | all | 7 approved, 2 proposed ([NON_FUNCTIONAL.md](NON_FUNCTIONAL.md)) |
+
 ## Other experiences
 
 Nail salon and Restaurant pages on the canvas carry NS-/RS- story boards (102 stories, 08/12/2026). They are **aliases** of the US stories above, plus the differences recorded in [experiences/nail.md](experiences/nail.md) and [experiences/restaurant.md](experiences/restaurant.md). They are not separate requirements (DISC-08).

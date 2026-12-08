@@ -15,6 +15,8 @@ id: US-3.1
 role: owner
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [3]
 canvas: [P11, P9, Flow3-User-Stories]
 rules: [BR-KYB-01]
@@ -40,6 +42,8 @@ id: US-3.2
 role: owner
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [3]
 canvas: [P9, Flow3-User-Stories]
 rules: [BR-KYB-02]
@@ -65,6 +69,8 @@ id: US-3.3
 role: system
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [3]
 canvas: [P9, Flow3-User-Stories]
 rules: [BR-KYB-05]
@@ -90,6 +96,8 @@ id: US-3.4
 role: admin
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [3]
 canvas: [A7, Flow3-User-Stories]
 rules: [BR-KYB-06]
@@ -115,6 +123,8 @@ id: US-3.5
 role: owner
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [3]
 canvas: [P9, Flow3-User-Stories]
 rules: []
@@ -139,6 +149,8 @@ id: US-3.6
 role: owner
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [3]
 canvas: [P10, Flow3-User-Stories]
 rules: [BR-KYB-03]
@@ -164,6 +176,8 @@ id: US-3.7
 role: customer
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [3]
 canvas: [P10, L7, Flow3-User-Stories]
 rules: [BR-KYB-03, BR-PLAT-02]
@@ -189,6 +203,8 @@ id: US-3.8
 role: owner
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [3]
 canvas: [P10, L7, Flow3-User-Stories]
 rules: [BR-KYB-03]
@@ -213,6 +229,8 @@ id: US-3.9
 role: admin
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [3]
 canvas: [Flow3-User-Stories]
 rules: [BR-KYB-02, BR-ACC-07]
@@ -237,6 +255,8 @@ id: US-4.7
 role: system
 requirement: proposed
 implemented: no
+priority: unset
+phase: unset
 flows: [4]
 canvas: [L7, Flow4-User-Stories]
 rules: [BR-KYB-04]

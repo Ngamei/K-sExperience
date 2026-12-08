@@ -1,7 +1,7 @@
 import path from "node:path";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { checkReferences, coverage, parseStories, readPlaywright, readVitest, storyFiles, tableIds, testFileMap, type Results } from "../../scripts/stories-coverage";
+import { checkReferences, coverage, isGwt, parseStories, renderChecklist, readPlaywright, readVitest, storyFiles, tableIds, testFileMap, type Results } from "../../scripts/stories-coverage";
 
 const root = path.resolve(__dirname, "../..");
 const story = (id: string, extra = "") => `### ${id} · Do a thing
@@ -106,7 +106,49 @@ describe("D209 docs/stories in the repo", () => {
     expect([...errors, ...refs, ...cov.errors]).toEqual([]);
   });
 
+  it("D210 stories exist and phases are consistent: built = released, nothing unbuilt is released", () => {
+    const { stories } = parseStories(storyFiles(path.join(root, "docs/stories")));
+    const ids = new Set(stories.map((s) => s.id));
+    for (const id of ["NOTIF-01", "NOTIF-06", "PUB-HIST-01", "PIL-INST-01", "NFR-SEC-01", "NFR-A11Y-01"]) expect(ids.has(id), id).toBe(true);
+    expect(stories.filter((s) => s.implemented !== "no" && s.phase !== "released").map((s) => s.id)).toEqual([]);
+    expect(stories.filter((s) => s.implemented === "no" && s.phase === "released").map((s) => s.id)).toEqual([]);
+    expect(stories.filter((s) => s.priority !== "unset").map((s) => s.id)).toEqual([]); // PO decides (OD-22)
+  });
+
   it("nothing proposed is marked as built", () => {
     expect(stories.filter((s) => s.requirement === "proposed" && s.implemented !== "no").map((s) => s.id)).toEqual([]);
+  });
+});
+
+describe("D210 stories:coverage — full story format and the manual QA checklist", () => {
+  const withBody = (id: string, extra = "") => story(id, extra) + "\n**As a** customer…\n\nAcceptance criteria:\n- Given a class has room, When I book, Then I get a place.\n- Given it is full, Then I am told.\n\n_Source: test_\n";
+
+  it("reads optional fields, defaults priority and phase to unset and collects the acceptance criteria", () => {
+    const extra = "\npreconditions:\n  - I am signed in.\npermissions:\n  - Customers only.\nerror_cases:\n  - Full → told.\ndepends_on: [US-9.2]";
+    const { stories, errors } = parseStories([{ name: "x.md", text: withBody("US-9.3", extra) + "\n" + withBody("US-9.2") }]);
+    expect(errors).toEqual([]);
+    expect(stories[0]).toMatchObject({ priority: "unset", phase: "unset", preconditions: ["I am signed in."], permissions: ["Customers only."], error_cases: ["Full → told."], depends_on: ["US-9.2"] });
+    expect(stories[0].criteria).toEqual(["Given a class has room, When I book, Then I get a place.", "Given it is full, Then I am told."]);
+    expect(isGwt(stories[0])).toBe(true);
+  });
+
+  it("refuses unknown priority / phase values, an unbuilt 'released' story and an unknown dependency", () => {
+    const bad = withBody("US-9.3", "\npriority: urgent\nphase: soon\ndepends_on: [US-77.7]");
+    const unbuilt = withBody("US-9.4").replace("implemented: yes", "implemented: no").replace("production: none", "production: none\nphase: released");
+    const e = parseStories([{ name: "x.md", text: bad + "\n" + unbuilt }]).errors.join("\n");
+    expect(e).toMatch(/priority must be/);
+    expect(e).toMatch(/phase must be/);
+    expect(e).toMatch(/depends on unknown story US-77.7/);
+    expect(e).toMatch(/US-9.4: phase "released" needs implemented/);
+  });
+
+  it("the checklist lists built stories only, with their criteria as unticked steps", () => {
+    const unbuilt = withBody("US-9.4").replace("implemented: yes", "implemented: no");
+    const { stories } = parseStories([{ name: "x.md", text: withBody("US-9.3") + "\n" + unbuilt }]);
+    const md = renderChecklist(stories);
+    expect(md).toContain("## US-9.3 · Do a thing");
+    expect(md).toContain("- [ ] Given a class has room, When I book, Then I get a place.");
+    expect(md).not.toContain("US-9.4");
+    expect(md).toContain("1 built stories · 0 manually verified");
   });
 });

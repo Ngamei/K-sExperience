@@ -47,6 +47,8 @@ id: US-8.1
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [8]
 canvas: [O3c, Flow8-User-Stories]
 rules: [BR-PIL-04]
@@ -71,6 +73,8 @@ id: US-8.2
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [8]
 canvas: [O3c, Flow8-User-Stories]
 rules: [BR-PIL-01]
@@ -96,6 +100,8 @@ id: US-8.3
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [8]
 canvas: [O3c, Flow8-User-Stories]
 rules: [BR-PIL-02]
@@ -120,6 +126,8 @@ id: US-8.4
 role: owner
 requirement: approved
 implemented: partial
+priority: unset
+phase: released
 flows: [8]
 canvas: [O3c, Flow8-User-Stories]
 rules: [BR-PIL-05]
@@ -146,6 +154,8 @@ id: US-8.5
 role: owner
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [8]
 canvas: [O3c, O4, Flow8-User-Stories]
 rules: [BR-PUB-01, BR-PUB-02]
@@ -170,6 +180,8 @@ id: US-8.6
 role: system
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [8]
 canvas: [O3c, Flow8-User-Stories]
 rules: [BR-PIL-01, BR-PIL-02, BR-PIL-03]
@@ -198,6 +210,8 @@ id: US-8.7
 role: customer
 requirement: approved
 implemented: yes
+priority: unset
+phase: released
 flows: [8]
 canvas: [L8, L8m, Flow8-User-Stories]
 rules: [BR-PIL-04]
@@ -216,3 +230,47 @@ Acceptance criteria:
 - Booking follows Flow 9 (Booking page).
 
 _Source: Flow 8 steps 12–13_
+
+## Instructors (added D210)
+
+**Today:** there is no instructor record. A studio can say which languages its instructors speak (`instructorLanguages`,
+a filter on the sport experience) and tag its audience (e.g. “Có huấn luyện viên nam”). The Passport model already
+allows an `instructor` item type, but nothing creates one. Instructors as bookable resources are part of the proposed
+scheduling model (technical/SCHEDULING_DATA_MODEL.md, `resource`).
+
+### PIL-INST-01 · Show my instructors on my studio page
+
+```yaml
+id: PIL-INST-01
+role: owner
+requirement: proposed
+implemented: no
+priority: unset
+phase: unset
+flows: [8]
+canvas: []
+rules: [BR-PUB-01]
+decisions: [OD-11]
+depends_on: [US-8.5]
+preconditions:
+  - Each instructor agreed to be shown (name and photo are personal data).
+permissions:
+  - Owners and managers edit instructors; changes go through draft → preview → publish.
+error_cases:
+  - An instructor leaves → they are removed from the page and from future classes; past bookings keep the name.
+  - A certification cannot be checked → it is shown as stated by the studio, never as verified.
+tests: []
+manual_qa: none
+production: none
+```
+
+**As a** studio owner, **I want** to list my instructors with photo, languages, certifications and the classes they
+teach, **so that** customers can choose a class by who teaches it.
+
+Acceptance criteria:
+- Given I add an instructor, When I publish, Then the public page shows them with the classes they teach.
+- Given a class has an instructor, Then the class card names them.
+- Given a customer filters by instructor language, Then only studios with an instructor speaking it match.
+
+_Source: ChatGPT review (“add instructors”). Proposal only; whether instructors also become bookable resources
+(one instructor cannot teach two sessions at once) is part of OD-11._
