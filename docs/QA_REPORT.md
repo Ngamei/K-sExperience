@@ -1,5 +1,34 @@
 # QA report
 
+## Full story format, NFRs, notifications, manual QA — D210 (2026-12-08, branch `claude/charming-feynman-4m4432`, `main` @ `76f1095`)
+- Docs, the coverage script and its tests, plus a test fix (below). No app code, no migration.
+- `npm run qa`, first run: typecheck ✓ · lint ✓ · unit + integration **509/509** (65 files; `stories-coverage.test.ts` now 17 tests) · build ✓ · `test:e2e` **235 passed** · `test:e2e-auth` **122 passed, 6 failed**.
+- **Cause of the 6 failures (already on `main`, not from this change):** the run crossed midnight into **Wednesday** in HCMC. The tests book the `wed-18:00` class, so the booking was correctly listed under the owner's **Today** list. The tests looked only in **Upcoming**: `booking-instant` “Book now with prepayment”, `booking-prepay` “unpaid in time → expired”, `payments-notify` “auto-confirm”, each on desktop and mobile. They failed every Wednesday (HCMC time).
+- **Fix:** those assertions accept the booking in Today or Upcoming and still require `confirmed` (`e2e-auth/{booking-instant,booking-prepay,payments-notify,bookings}.spec.ts`). The four files: **22/22 passed**. The full `test:e2e-auth` then gave **128 passed**, and `test:e2e-modules` **74 passed**. eslint ✓ on the changed files; typecheck ✓.
+- A unit-test fixture contained `[US-9.2]` and was auto-linked to the real story; it now uses a made-up ID. Unit + integration re-run: **509/509**.
+- `npm run stories:coverage` → **90 stories** (72 approved, 18 proposed):
+  - implemented: 63 yes, 9 partial, 18 no;
+  - test linked: 64; automated passed: 64 (0 failed);
+  - manual QA: 0; production: 0.
+- Story completeness: acceptance criteria 90/90; preconditions, permissions and error cases only on the new stories. ChatGPT is filling in the original 73 (STORY-08, brief `research-exchange/briefs/STORY-08-CHATGPT.md`).
+
+## Requirements in the repo + story coverage — D209 (2026-12-08, branch `claude/charming-feynman-4m4432`, from `main` @ `76f1095`)
+- Documentation only, plus a report script and test-reporter settings: no app code, no migration.
+- `npm run qa` (exit 0):
+  - typecheck ✓ · lint ✓
+  - unit + integration **505/505** (65 files, including the new `tests/unit/stories-coverage.test.ts`, 12 tests)
+  - build ✓ · `build:e2e` ✓
+  - `test:e2e` **235 passed** · `test:e2e-auth` **128 passed** · `test:e2e-modules` **74 passed**
+- The JSON reporters now also write `reports/test-results/{vitest,playwright-main,playwright-auth,playwright-modules}.json` (git-ignored).
+- After the run, a test fixture that falsely linked to US-1.2 was renamed to a made-up ID. Re-run: unit + integration **505/505**, typecheck ✓, eslint ✓ on the changed files.
+- `npm run stories:coverage` → **73 stories** (62 approved, 11 proposed):
+  - **1 · implemented:** 55 yes, 7 partial, 11 no (all 11 are proposed).
+  - **2 · test linked:** 57.
+  - **3 · automated passed:** 57 (0 failed).
+  - **4 · manual QA:** 0.
+  - **5 · production:** 0. Levels 4 and 5 need dated records from QA / the PO.
+- **Built but with no linked test** (STORY-02): US-4.4, US-4.9, US-5.2, US-5.4, US-9.11.
+
 ## Eat today filter audit + fixes — D208 (2026-12-04, branch `claude/adoring-mccarthy-9r0toc`, `main` @ `f3ceade` merged in; was D203 → D206 → D207, renumbered — D203–D207 taken on main)
 - **Audit** (vitest script over the real data, lunch, Bến Thành, 2026-12-04 12:00; script not committed): diet 0 violations for all 7 preferences; distance ≤2/5/10 km never shows a farther place; open now never keeps a known-closed place (hours known for 300/1,053 places); allergens remove 3–33 dishes; spice limits drop unknown-spice dishes (49/204) by design. Weak/empty: meal is ranking-only (Lunch: 56 of 135 placed dishes fit; "Only lunch" narrows); budget — price tier on 22/1,053 places, Under 30k leaves 133/135 shown branches "unconfirmed"; dine-in = takeaway = delivery (0 places with delivery links); atmosphere — 0 places with atmosphere; office lunch = everyday top 6; goals barely change the top 6.
 - **After the fix:** "thịt heo" excludes 58 dishes (was 1), "tôm" = "shrimp" (24), "nghêu" 3 (was 0); taste umami/herbal/rich/sweet/sour/savory → 6/6 matches in the top 6 (was 3–5/6), salty 0→2/6, spicy 1→3/6; protein poultry 3→6/6, fish 4→6/6, egg 2→4/6.

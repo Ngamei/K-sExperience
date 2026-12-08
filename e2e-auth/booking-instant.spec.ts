@@ -79,7 +79,7 @@ test("Book now at the studio: real places left on the page → confirmed at once
   // The studio has nothing to answer; the booking is in its upcoming list
   await owner.reload();
   await expect(owner.getByTestId("booking-request")).toHaveCount(0);
-  await expect(owner.getByTestId("booking-upcoming").getByTestId("booking-scheduled")).toHaveAttribute("data-status", "confirmed");
+  await expect(owner.locator('[data-testid="booking-today"], [data-testid="booking-upcoming"]').getByTestId("booking-scheduled") /* today on Wednesdays (HCMC) */).toHaveAttribute("data-status", "confirmed");
 });
 
 test("Book now with prepayment: the place is held while paying by VietQR → Received → confirmed (D197)", async ({ browser }) => {
@@ -101,7 +101,7 @@ test("Book now with prepayment: the place is held while paying by VietQR → Rec
   const due = owner.getByTestId("booking-due");
   await expect(due).toHaveAttribute("data-status", "held");
   await due.getByTestId("booking-received").click();
-  await expect(owner.getByTestId("booking-upcoming").getByTestId("booking-scheduled")).toHaveAttribute("data-status", "confirmed");
+  await expect(owner.locator('[data-testid="booking-today"], [data-testid="booking-upcoming"]').getByTestId("booking-scheduled") /* today on Wednesdays (HCMC) */).toHaveAttribute("data-status", "confirmed");
 
   await customer.reload();
   await expect(customer.getByTestId("my-booking")).toHaveAttribute("data-status", "confirmed");

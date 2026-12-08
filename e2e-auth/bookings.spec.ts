@@ -80,7 +80,7 @@ test("customer sends a request from the week grid → the studio confirms → th
   await expect(req.getByTestId("booking-request-phone")).toContainText("0901 234 567");
   await req.getByTestId("booking-confirm").click();
   await expect(owner.getByTestId("booking-request")).toHaveCount(0);
-  await expect(owner.getByTestId("booking-upcoming").getByTestId("booking-scheduled")).toHaveAttribute("data-status", "confirmed");
+  await expect(owner.locator('[data-testid="booking-today"], [data-testid="booking-upcoming"]').getByTestId("booking-scheduled") /* today on Wednesdays (HCMC) */).toHaveAttribute("data-status", "confirmed");
   await expect(owner.getByTestId("tab-bookings-badge")).toHaveCount(0);
 
   // Customer: confirmed, with code, pay at the studio and add-to-calendar

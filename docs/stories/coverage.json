@@ -1,0 +1,1441 @@
+{
+ "runs": [
+  {
+   "name": "playwright-auth",
+   "startedAt": "2026-12-08T17:18:43.214Z"
+  },
+  {
+   "name": "playwright-main",
+   "startedAt": "2026-12-08T17:01:29.401Z"
+  },
+  {
+   "name": "playwright-modules",
+   "startedAt": "2026-12-08T17:25:01.309Z"
+  },
+  {
+   "name": "vitest",
+   "startedAt": "2026-12-08T17:26:32.843Z"
+  }
+ ],
+ "stories": [
+  {
+   "id": "NFR-MOB-01",
+   "title": "Every screen works on a phone",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "NFR-I18N-01",
+   "title": "Everything in Vietnamese and English",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/email-templates.test.ts :: has a Vietnamese and an English e-mail for every outbox kind"
+   ]
+  },
+  {
+   "id": "NFR-SEC-01",
+   "title": "The database enforces who can see and change what",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: signed-out visitors are asked to sign in",
+    "e2e-auth/bookings.spec.ts :: a customer cannot open the studio's Bookings tab"
+   ]
+  },
+  {
+   "id": "NFR-SEC-02",
+   "title": "No secrets in the code or the browser",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "NFR-DATA-01",
+   "title": "Nothing made up, samples always labelled",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/food-logic.test.ts :: sample venues never count unless explicitly included",
+    "tests/unit/engine.test.ts :: ranks the best public status, hides samples and candidates"
+   ]
+  },
+  {
+   "id": "NFR-DATA-02",
+   "title": "Payment events are safe to receive twice",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/sepay-webhook.test.ts :: refuses anything else",
+    "e2e-auth/payments-notify.spec.ts :: a matching transfer confirms the held booking"
+   ]
+  },
+  {
+   "id": "NFR-PRIV-01",
+   "title": "Privacy notice and data deletion",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "NFR-A11Y-01",
+   "title": "Accessible to people using screen readers or the keyboard",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "NFR-PERF-01",
+   "title": "Fast on a mid-range phone on 4G",
+   "source": "NON_FUNCTIONAL.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-9.1",
+   "title": "Tap a class time on the studio’s weekly grid",
+   "source": "capabilities/booking.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/bookings.spec.ts :: guests are asked to sign in before booking",
+    "e2e-auth/bookings.spec.ts :: D198: a class with weekly times"
+   ]
+  },
+  {
+   "id": "US-9.2",
+   "title": "Book instantly when the studio allows it",
+   "source": "capabilities/booking.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/booking-instant.spec.ts :: Book now at the studio",
+    "e2e-auth/booking-instant.spec.ts :: Book now with prepayment"
+   ]
+  },
+  {
+   "id": "US-9.3",
+   "title": "Send a booking request with my details",
+   "source": "capabilities/booking.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/bookings.spec.ts :: customer sends a request from the week grid"
+   ]
+  },
+  {
+   "id": "US-9.4",
+   "title": "Check every booking against the timetable and the spots left",
+   "source": "capabilities/booking.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/booking-slots.test.ts :: counts places taken",
+    "tests/unit/booking-slots.test.ts :: skips today",
+    "e2e-auth/booking-instant.spec.ts :: Book now at the studio"
+   ]
+  },
+  {
+   "id": "US-9.5",
+   "title": "See new requests and answer them quickly",
+   "source": "capabilities/booking.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/bookings.spec.ts :: customer sends a request from the week grid",
+    "tests/unit/email-templates.test.ts :: has a Vietnamese and an English"
+   ]
+  },
+  {
+   "id": "US-9.6",
+   "title": "Accept or refuse a time the studio suggests",
+   "source": "capabilities/booking.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/bookings.spec.ts :: the studio suggests another time"
+   ]
+  },
+  {
+   "id": "US-9.9",
+   "title": "My confirmed booking with its code and directions",
+   "source": "capabilities/booking.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/bookings.spec.ts :: customer sends a request from the week grid",
+    "tests/unit/booking-slots.test.ts :: builds a valid .ics event"
+   ]
+  },
+  {
+   "id": "US-9.10",
+   "title": "Set booking rules per class",
+   "source": "capabilities/booking.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/bookings.spec.ts :: D198: a class with weekly times"
+   ]
+  },
+  {
+   "id": "US-9.11",
+   "title": "Mark Attended or No-show after class",
+   "source": "capabilities/booking.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "US-9.15",
+   "title": "Answers to common questions on the studio page",
+   "source": "capabilities/business-qa.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Q&A (D191)",
+    "tests/unit/partner-qa.test.ts :: customers only see answered questions"
+   ]
+  },
+  {
+   "id": "US-9.16",
+   "title": "Buy K Points once and spend them at many partner places",
+   "source": "capabilities/loyalty-k-points.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "NOTIF-01",
+   "title": "Partners are told in the portal when something changes on their business",
+   "source": "capabilities/notifications.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Admin can remove it",
+    "e2e-auth/partner-portal.spec.ts :: the owner invites a manager",
+    "e2e-auth/partner-evidence.spec.ts :: PARTNER-15"
+   ]
+  },
+  {
+   "id": "NOTIF-02",
+   "title": "Booking e-mails to the studio and the customer, in Vietnamese or English",
+   "source": "capabilities/notifications.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/email-templates.test.ts :: has a Vietnamese and an English e-mail for every outbox kind",
+    "tests/unit/email-templates.test.ts :: tells the customer what to pay, to whom and with which message",
+    "tests/unit/email-templates.test.ts :: links the studio to its own bookings page"
+   ]
+  },
+  {
+   "id": "NOTIF-03",
+   "title": "Turn booking e-mails off",
+   "source": "capabilities/notifications.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/payments-notify.spec.ts :: Members can opt out of booking e-mails in their profile"
+   ]
+  },
+  {
+   "id": "NOTIF-04",
+   "title": "Choose which notices I get and where",
+   "source": "capabilities/notifications.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "NOTIF-05",
+   "title": "Notices by Zalo or WhatsApp",
+   "source": "capabilities/notifications.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "NOTIF-06",
+   "title": "Customers are told when the studio changes or cancels their session",
+   "source": "capabilities/notifications.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-1.1",
+   "title": "Sign in or create an account",
+   "source": "capabilities/onboarding.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/accounts.spec.ts :: phone sign-in",
+    "e2e-auth/partner-portal.spec.ts :: signed-out visitors are asked to sign in"
+   ]
+  },
+  {
+   "id": "US-1.2",
+   "title": "Find my listing and state my role",
+   "source": "capabilities/onboarding.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes",
+    "e2e-auth/partner-portal.spec.ts :: a listing that already has an owner goes to an ownership review"
+   ]
+  },
+  {
+   "id": "US-1.3",
+   "title": "Ask K’s for one with my details",
+   "source": "capabilities/onboarding.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-1.4",
+   "title": "Verify a request and send a one-time invite link",
+   "source": "capabilities/onboarding.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-1.5",
+   "title": "Accept it in one tap",
+   "source": "capabilities/onboarding.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-1.6",
+   "title": "Tell K’s about it",
+   "source": "capabilities/onboarding.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-new-business.spec.ts :: not listed → duplicate check",
+    "e2e-auth/partner-new-business.spec.ts :: a declined submission shows its reason"
+   ]
+  },
+  {
+   "id": "US-4.9",
+   "title": "Hand my business to a new owner",
+   "source": "capabilities/onboarding.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "US-5.1",
+   "title": "Report “I own this business”",
+   "source": "capabilities/ownership-disputes.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: a listing that already has an owner goes to an ownership review",
+    "e2e-auth/partner-evidence.spec.ts :: PARTNER-06"
+   ]
+  },
+  {
+   "id": "US-5.2",
+   "title": "Keep access and be told about the report",
+   "source": "capabilities/ownership-disputes.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "US-5.3",
+   "title": "Review each dispute with the evidence and the current owner side by side",
+   "source": "capabilities/ownership-disputes.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-evidence.spec.ts :: PARTNER-06"
+   ]
+  },
+  {
+   "id": "US-5.4",
+   "title": "Get access when my claim is accepted",
+   "source": "capabilities/ownership-disputes.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "US-5.5",
+   "title": "Dispute records to be restricted",
+   "source": "capabilities/ownership-disputes.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-evidence.spec.ts :: PARTNER-06"
+   ]
+  },
+  {
+   "id": "US-3.1",
+   "title": "Start “Become a K’s Partner” from my portal",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-3.2",
+   "title": "Enter my tax number (MST) and my business bank account once",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-3.3",
+   "title": "Check the MST and bank-account name automatically",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-3.4",
+   "title": "Review verification mismatches",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-3.5",
+   "title": "See exactly what to fix",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-3.6",
+   "title": "Choose a K’s Partner plan and pay for it",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-3.7",
+   "title": "See the K’s Partner badge on verified businesses",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-3.8",
+   "title": "My page to stay live if my plan ends or I cancel",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-3.9",
+   "title": "Every Partner step to leave a record",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-4.7",
+   "title": "Pause the K’s Partner badge when the name or address no longer matches the MST record",
+   "source": "capabilities/partner-verification.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-9.7",
+   "title": "Pay a deposit, the full price or a first-visit offer by VietQR",
+   "source": "capabilities/payments.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/booking-prepay.spec.ts :: deposit by VietQR",
+    "e2e-auth/booking-prepay.spec.ts :: unpaid in time",
+    "e2e-auth/booking-prepay.spec.ts :: first-visit offer",
+    "tests/unit/booking-payment.test.ts :: refuses a missing published price",
+    "tests/unit/vietqr.test.ts :: builds the NAPAS"
+   ]
+  },
+  {
+   "id": "US-9.8",
+   "title": "Confirm payments",
+   "source": "capabilities/payments.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/booking-prepay.spec.ts :: deposit by VietQR",
+    "e2e-auth/payments-notify.spec.ts :: Studio turns on auto-confirm",
+    "tests/unit/sepay-webhook.test.ts :: parses an incoming transfer"
+   ]
+  },
+  {
+   "id": "US-9.13",
+   "title": "Promote my studio from a prepaid balance",
+   "source": "capabilities/promotion.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/promotion.spec.ts :: owner Promotion tab",
+    "tests/unit/promotion-presets.test.ts :: is blocked while promotion is off"
+   ]
+  },
+  {
+   "id": "US-9.14",
+   "title": "Paid placements clearly labelled",
+   "source": "capabilities/promotion.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/promotion.spec.ts :: customers see one labelled ad first",
+    "e2e-auth/promotion.spec.ts :: PROMO-06",
+    "tests/unit/sponsored.test.ts :: puts the ad first"
+   ]
+  },
+  {
+   "id": "US-2.1",
+   "title": "Open my business from Settings → Your business",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-2.2",
+   "title": "Complete my page in the same layout customers see",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-2.3",
+   "title": "Preview my page as a customer",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-2.4",
+   "title": "Save and come back later",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: one draft per branch"
+   ]
+  },
+  {
+   "id": "US-2.5",
+   "title": "Check the page is complete before it is published",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/partner-content.test.ts :: page complete: address + hours for everyone"
+   ]
+  },
+  {
+   "id": "US-2.6",
+   "title": "Go live as Business ready when complete",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-2.7",
+   "title": "See a “Đã xác minh liên hệ / Contact verified” badge on owner-managed pages",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-4.1",
+   "title": "Edit my live page in a draft",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-4.2",
+   "title": "Preview my changes before publishing",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-4.3",
+   "title": "The same completeness check as first publishing",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/partner-content.test.ts :: page complete: address + hours for everyone"
+   ]
+  },
+  {
+   "id": "US-4.4",
+   "title": "Change my business phone safely",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": []
+  },
+  {
+   "id": "US-4.5",
+   "title": "My changes to go live at once with the previous version kept",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-4.6",
+   "title": "Be told when the business name or address changes",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "tests/unit/partner-content.test.ts :: detects changed fields and name/address changes"
+   ]
+  },
+  {
+   "id": "US-4.8",
+   "title": "Spot-check updates and act on “this isn’t me” reports",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes",
+    "e2e-auth/partner-evidence.spec.ts :: PARTNER-15"
+   ]
+  },
+  {
+   "id": "US-4.10",
+   "title": "Always see the latest published version",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-6.1",
+   "title": "Land on my public page with a short note",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-6.2",
+   "title": "Pick the branch I edit",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: one draft per branch"
+   ]
+  },
+  {
+   "id": "US-6.3",
+   "title": "Edit the page in place and save",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-6.4",
+   "title": "Be warned if someone else changed the draft",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: one draft per branch"
+   ]
+  },
+  {
+   "id": "US-6.5",
+   "title": "Preview and publish from the editor",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: owner claims, Admin invites, owner publishes"
+   ]
+  },
+  {
+   "id": "US-6.6",
+   "title": "Check completeness per experience before publishing",
+   "source": "capabilities/publishing.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts",
+    "tests/unit/partner-content.test.ts :: page complete: address + hours for everyone"
+   ]
+  },
+  {
+   "id": "PUB-HIST-01",
+   "title": "See my page's history and restore an earlier version",
+   "source": "capabilities/publishing.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-7.1",
+   "title": "See my team and pending invites",
+   "source": "capabilities/team.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
+   ]
+  },
+  {
+   "id": "US-7.2",
+   "title": "Invite a manager by email",
+   "source": "capabilities/team.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
+   ]
+  },
+  {
+   "id": "US-7.3",
+   "title": "Accept the invite with my own account",
+   "source": "capabilities/team.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
+   ]
+  },
+  {
+   "id": "US-7.4",
+   "title": "Edit and publish the page",
+   "source": "capabilities/team.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
+   ]
+  },
+  {
+   "id": "US-7.5",
+   "title": "Cancel an invite or remove a manager",
+   "source": "capabilities/team.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
+   ]
+  },
+  {
+   "id": "US-7.6",
+   "title": "Team permissions checked on the server",
+   "source": "capabilities/team.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: the owner invites a manager"
+   ]
+  },
+  {
+   "id": "US-8.1",
+   "title": "Add my studio facts",
+   "source": "experiences/pilates.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
+   ]
+  },
+  {
+   "id": "US-8.2",
+   "title": "Add a trial and classes",
+   "source": "experiences/pilates.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
+   ]
+  },
+  {
+   "id": "US-8.3",
+   "title": "Set a weekly schedule or “by appointment”",
+   "source": "experiences/pilates.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
+   ]
+  },
+  {
+   "id": "US-8.4",
+   "title": "Offer packages",
+   "source": "experiences/pilates.md",
+   "requirement": "approved",
+   "implemented": "partial",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
+   ]
+  },
+  {
+   "id": "US-8.5",
+   "title": "Save a draft, preview and publish",
+   "source": "experiences/pilates.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
+   ]
+  },
+  {
+   "id": "US-8.6",
+   "title": "Check a Pilates page has class format, schedule and a booking link",
+   "source": "experiences/pilates.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts",
+    "tests/unit/partner-content.test.ts :: page complete: address + hours for everyone"
+   ]
+  },
+  {
+   "id": "US-8.7",
+   "title": "See the trial, classes with a weekly grid, packages and studio facts on one page",
+   "source": "experiences/pilates.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: Pilates studio: studio facts"
+   ]
+  },
+  {
+   "id": "PIL-INST-01",
+   "title": "Show my instructors on my studio page",
+   "source": "experiences/pilates.md",
+   "requirement": "proposed",
+   "implemented": "no",
+   "testLinked": false,
+   "automated": "no tests",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "unset",
+   "tests": []
+  },
+  {
+   "id": "US-1.7",
+   "title": "Record and check every invite, acceptance and request on the server",
+   "source": "platform/access-audit-privacy.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/partner-portal.spec.ts :: signed-out visitors are asked to sign in"
+   ]
+  },
+  {
+   "id": "US-9.12",
+   "title": "Bookings to protect privacy and never use samples as real",
+   "source": "platform/access-audit-privacy.md",
+   "requirement": "approved",
+   "implemented": "yes",
+   "testLinked": true,
+   "automated": "passed",
+   "manualQa": null,
+   "production": null,
+   "priority": "unset",
+   "phase": "released",
+   "tests": [
+    "e2e-auth/bookings.spec.ts :: guests are asked to sign in before booking"
+   ]
+  }
+ ],
+ "errors": []
+}

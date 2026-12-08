@@ -132,3 +132,19 @@ Legend: ✅ done and verified by automated test and/or browser evidence · 🟡 
 - [ ] Later: map pins for ads; "Gợi ý tuần này" block outside the list top slot
 - [ ] D195 Photos for every business type (PARTNER-19, no migration): clickable editor banner "Change photo", shared gallery, public gallery — PR open; unit + auth e2e (desktop + mobile)
 - [ ] D191 Q&A (migration 0034, PARTNER-17): suggested questions per business type + own questions in the editor, public "Hỏi đáp" accordion (answered only) — PR open; next: customer questions / chat (PARTNER-18, later)
+
+## Requirements and story coverage — D209 (2026-12-08, branch `claude/charming-feynman-4m4432`)
+- [x] `docs/stories/`: 73 stories in capabilities / platform / experiences, `BUSINESS_RULES.md` (BR-…), `FLOW_MAP.md`, `OPEN_DECISIONS.md` (OD-01…21), `DISCREPANCIES.md` (DISC-01…10), `ARCHITECTURE.md` (3 layers, 26 candidate modules)
+- [x] `npm run stories:coverage` with five separate levels; JSON reporters on Vitest + Playwright; unit tests `tests/unit/stories-coverage.test.ts`
+- [x] Technical design: `docs/stories/technical/SCHEDULING_DATA_MODEL.md` (proposal; nothing executed)
+- [ ] PO: OD-11 (Phase 0 + 1), OD-05, OD-06, OD-09 and the rest of `OPEN_DECISIONS.md`
+- [ ] ChatGPT: customer journeys (STORY-03), booking rules (STORY-04), 21-module list (STORY-05)
+- [x] Nail / Restaurant alias table + profile differences (STORY-06, `experiences/aliases.md`)
+
+## Full story format, glossary, NFRs, notifications, manual QA — D210 (2026-12-08, same branch)
+- [x] Story fields `priority`, `phase`, `preconditions`, `permissions`, `error_cases`, `depends_on`; completeness reported by `stories:coverage`
+- [x] `GLOSSARY.md`, `NON_FUNCTIONAL.md` (9 NFRs), `RELEASE_SCOPE.md` (proposal), `capabilities/notifications.md` (NOTIF-01…06), PUB-HIST-01, PIL-INST-01
+- [x] `qa/MANUAL_QA_TEMPLATE.md` + generated `qa/MANUAL_QA_CHECKLIST.md`
+- [ ] PO: OD-22 (release scope, priorities), OD-23 (quality targets)
+- [ ] ChatGPT: STORY-04 (booking edge cases), STORY-08 (fill the new fields on the 73)
+- [ ] CC: STORY-09 (i18n check), STORY-10 (measure accessibility and speed)

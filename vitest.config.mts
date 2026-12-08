@@ -8,5 +8,7 @@ export default defineConfig({
   test: {
     include: ["tests/**/*.test.ts"],
     environment: "node",
+    // D209: results for `npm run stories:coverage` (a later partial run, e.g. data:validate, replaces this file)
+    reporters: ["default", ["json", { outputFile: "reports/test-results/vitest.json" }]],
   },
 });
