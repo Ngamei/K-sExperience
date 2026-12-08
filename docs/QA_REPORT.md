@@ -1,5 +1,17 @@
 # QA report
 
+## Full story format, NFRs, notifications, manual QA — D210 (2026-12-08, branch `claude/charming-feynman-4m4432`, `main` @ `76f1095`)
+- Docs, the coverage script and its tests, plus a test fix (below). No app code, no migration.
+- `npm run qa`, first run: typecheck ✓ · lint ✓ · unit + integration **509/509** (65 files; `stories-coverage.test.ts` now 17 tests) · build ✓ · `test:e2e` **235 passed** · `test:e2e-auth` **122 passed, 6 failed**.
+- **Cause of the 6 failures (already on `main`, not from this change):** the run crossed midnight into **Wednesday** in HCMC. The tests book the `wed-18:00` class, so the booking was correctly listed under the owner's **Today** list. The tests looked only in **Upcoming**: `booking-instant` “Book now with prepayment”, `booking-prepay` “unpaid in time → expired”, `payments-notify` “auto-confirm”, each on desktop and mobile. They failed every Wednesday (HCMC time).
+- **Fix:** those assertions accept the booking in Today or Upcoming and still require `confirmed` (`e2e-auth/{booking-instant,booking-prepay,payments-notify,bookings}.spec.ts`). The four files: **22/22 passed**. The full `test:e2e-auth` then gave **128 passed**, and `test:e2e-modules` **74 passed**. eslint ✓ on the changed files; typecheck ✓.
+- A unit-test fixture contained `[US-9.2]` and was auto-linked to the real story; it now uses a made-up ID. Unit + integration re-run: **509/509**.
+- `npm run stories:coverage` → **90 stories** (72 approved, 18 proposed):
+  - implemented: 63 yes, 9 partial, 18 no;
+  - test linked: 64; automated passed: 64 (0 failed);
+  - manual QA: 0; production: 0.
+- Story completeness: acceptance criteria 90/90; preconditions, permissions and error cases only on the new stories. ChatGPT is filling in the original 73 (STORY-08, brief `research-exchange/briefs/STORY-08-CHATGPT.md`).
+
 ## Requirements in the repo + story coverage — D209 (2026-12-08, branch `claude/charming-feynman-4m4432`, from `main` @ `76f1095`)
 - Documentation only, plus a report script and test-reporter settings: no app code, no migration.
 - `npm run qa` (exit 0):

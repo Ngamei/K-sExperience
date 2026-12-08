@@ -124,10 +124,10 @@ describe("D210 stories:coverage — full story format and the manual QA checklis
   const withBody = (id: string, extra = "") => story(id, extra) + "\n**As a** customer…\n\nAcceptance criteria:\n- Given a class has room, When I book, Then I get a place.\n- Given it is full, Then I am told.\n\n_Source: test_\n";
 
   it("reads optional fields, defaults priority and phase to unset and collects the acceptance criteria", () => {
-    const extra = "\npreconditions:\n  - I am signed in.\npermissions:\n  - Customers only.\nerror_cases:\n  - Full → told.\ndepends_on: [US-9.2]";
-    const { stories, errors } = parseStories([{ name: "x.md", text: withBody("US-9.3", extra) + "\n" + withBody("US-9.2") }]);
+    const extra = "\npreconditions:\n  - I am signed in.\npermissions:\n  - Customers only.\nerror_cases:\n  - Full → told.\ndepends_on: [US-99.3]";
+    const { stories, errors } = parseStories([{ name: "x.md", text: withBody("US-9.3", extra) + "\n" + withBody("US-99.3") }]);
     expect(errors).toEqual([]);
-    expect(stories[0]).toMatchObject({ priority: "unset", phase: "unset", preconditions: ["I am signed in."], permissions: ["Customers only."], error_cases: ["Full → told."], depends_on: ["US-9.2"] });
+    expect(stories[0]).toMatchObject({ priority: "unset", phase: "unset", preconditions: ["I am signed in."], permissions: ["Customers only."], error_cases: ["Full → told."], depends_on: ["US-99.3"] });
     expect(stories[0].criteria).toEqual(["Given a class has room, When I book, Then I get a place.", "Given it is full, Then I am told."]);
     expect(isGwt(stories[0])).toBe(true);
   });

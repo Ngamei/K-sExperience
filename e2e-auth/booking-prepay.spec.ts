@@ -110,7 +110,7 @@ test("deposit by VietQR to the studio: request → studio confirms → customer 
   await expect(owner.getByTestId("booking-due-told")).toBeVisible();
   await owner.getByTestId("booking-received").click();
   await expect(owner.getByTestId("booking-due")).toHaveCount(0);
-  await expect(owner.getByTestId("booking-upcoming").getByTestId("booking-scheduled")).toHaveAttribute("data-status", "confirmed");
+  await expect(owner.locator('[data-testid="booking-today"], [data-testid="booking-upcoming"]').getByTestId("booking-scheduled") /* today on Wednesdays (HCMC) */).toHaveAttribute("data-status", "confirmed");
 
   await customer.reload();
   await expect(customer.getByTestId("my-booking")).toHaveAttribute("data-status", "confirmed");
@@ -137,7 +137,7 @@ test("unpaid in time → expired; a late transfer can still be marked Received w
   const late = owner.getByTestId("booking-due");
   await expect(late).toHaveAttribute("data-status", "expired");
   await late.getByTestId("booking-received").click();
-  await expect(owner.getByTestId("booking-upcoming").getByTestId("booking-scheduled")).toHaveAttribute("data-status", "confirmed");
+  await expect(owner.locator('[data-testid="booking-today"], [data-testid="booking-upcoming"]').getByTestId("booking-scheduled") /* today on Wednesdays (HCMC) */).toHaveAttribute("data-status", "confirmed");
 });
 
 test("first-visit offer: owner sets it below the published price → card on top → prepaid booking, once per customer (D199)", async ({ browser }) => {

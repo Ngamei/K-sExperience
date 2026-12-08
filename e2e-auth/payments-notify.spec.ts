@@ -91,7 +91,7 @@ test("Studio turns on auto-confirm with its own SePay key; a matching transfer c
   expect((await (await mock(`/__sepay?key=${key}&ref=3&code=${msg}&amount=450000&account=0123456789`)).json()).outcome).toBe("confirmed");
   await owner.reload();
   await expect(owner.getByTestId("booking-due")).toHaveCount(0);
-  await expect(owner.getByTestId("booking-upcoming").getByTestId("booking-scheduled")).toHaveAttribute("data-status", "confirmed");
+  await expect(owner.locator('[data-testid="booking-today"], [data-testid="booking-upcoming"]').getByTestId("booking-scheduled") /* today on Wednesdays (HCMC) */).toHaveAttribute("data-status", "confirmed");
   await expect(owner.getByTestId("auto-confirm-last")).toContainText("confirmed");
   await customer.goto("/bookings/");
   await expect(customer.getByTestId("my-booking")).toHaveAttribute("data-status", "confirmed");
